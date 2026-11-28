@@ -11,7 +11,7 @@ import specification from '../apps/api/openapi.json' with {type:'json'};
 import schema from '../data/schemas/catalogue.schema.json' with {type:'json'};
 import typeSchema from '../data/schemas/component-type.schema.json' with {type:'json'};
 import {makeOpenApi} from '../apps/api/openapi.mjs';
-import {manufacturers,groupsets,components} from '../apps/web/src/lib/catalogue.mjs';
+import {manufacturers,groupsets,components,componentTypes} from '../apps/web/src/lib/catalogue.mjs';
 const ajv=new Ajv2020({strict:false,allErrors:true,allowUnionTypes:true});addFormats(ajv);
 ajv.addSchema({$id:'urn:velogroupsets:api-contract',components:{schemas:specification.components.schemas}});
 const validate=(name,body)=>{
@@ -33,7 +33,7 @@ test('OpenAPI 3.1 validates offline, derives canonical records and documents sta
 
 test('static collections, every canonical detail and bulk export preserve all data and match OpenAPI',()=>{
   const bulk=validate('CatalogueResponse',read('catalogue'));
-  const canonical={manufacturers,groupsets,components,component_types:typeSchema.oneOf.map(t=>({id:t.const,name:t.title}))};
+  const canonical={manufacturers,groupsets,components,component_types:componentTypes};
   assert.deepEqual(bulk.data,canonical);assert.match(bulk.catalogue_version,/^[a-f0-9]{64}$/);
   const index=validate('ApiIndex',read('index'));assert.equal(index.catalogue_version,bulk.catalogue_version);
   assert.equal(index.data.endpoints.catalogue,'/api/v1/catalogue.json');
@@ -56,6 +56,16 @@ test('riding category is additive to groupsets and shared components keep their 
   assert.equal(read('components/shimano-bb-7700').data.id,'shimano-bb-7700');
   assert.equal(read('components/shimano-rd-m8000-sgs').data.specifications.maximum_sprocket_teeth,40);
   assert.equal(read('components/shimano-rd-m6000-gs').data.weight_g,null);
+});
+
+test('every public catalogue record requires a Git-derived modification date',()=>{
+  for(const [resource,name] of [['manufacturers','Manufacturer'],['groupsets','Groupset'],['components','Component'],['component-types','ComponentType']]){
+    const records=read(resource).data;
+    const check=ajv.compile({$ref:'urn:velogroupsets:api-contract#/components/schemas/'+name});
+    for(const record of records) assert.match(record.last_modified,/^\d{4}-\d{2}-\d{2}$/);
+    const missing={...records[0]};delete missing.last_modified;
+    assert.equal(check(missing),false,name+' must require last_modified');
+  }
 });
 
 test('every Shimano range has sourced components in the public catalogue',()=>{

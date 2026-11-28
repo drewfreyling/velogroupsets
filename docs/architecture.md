@@ -12,6 +12,8 @@ Use one GitHub repository for code, curated catalogue data, database migrations,
 
 The catalogue models shifter sets as left/right pairs and genuine single right-hand 1× controls as an explicit single-control configuration. Required hand and speed fields are validated in the canonical schema and generated OpenAPI contract. Both variants are generated as static assets; the exception introduces no runtime API or storage requests. See the [catalogue contract](catalogue.md#shifter-configurations-and-aliases).
 
+The static build derives public catalogue `last_modified` dates from full Git history and uses them in the sitemap. Parent records include changes to their contained records, including removals. Dates and the OpenAPI contract are emitted with the assets; Cloudflare serves them without request-time Git, Worker or database lookups. See [date provenance](catalogue.md#required-component-and-groupset-details).
+
 ## System diagram
 
 ```mermaid

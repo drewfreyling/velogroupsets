@@ -13,8 +13,13 @@ export function makeOpenApi(catalogueSchema,typeSchema){
   };
   const object=properties=>({type:'object',additionalProperties:false,required:Object.keys(properties),properties});
   const schemas=Object.fromEntries(Object.entries(catalogueSchema.$defs).map(([name,schema])=>[schemaName(name),rewrite(schema)]));
+  schemas.LastModified={type:'string',format:'date',description:'UTC date derived from Git committer history at build time. Groupsets and manufacturers include changes to their contained records, including removals and membership changes. Never the deployment date.'};
+  for(const name of ['Manufacturer','Groupset','Component']){
+    schemas[name].properties.last_modified=ref('LastModified');
+    schemas[name].required=[...schemas[name].required,'last_modified'];
+  }
   schemas.ComponentTypeId={type:'string',enum:typeSchema.oneOf.map(t=>t.const)};
-  schemas.ComponentType=object({id:ref('ComponentTypeId'),name:{type:'string'}});
+  schemas.ComponentType=object({id:ref('ComponentTypeId'),name:{type:'string'},last_modified:ref('LastModified')});
   schemas.CatalogueVersion={type:'string',pattern:'^[a-f0-9]{64}$',description:'SHA-256 of the canonical public catalogue snapshot. Compare across files to detect different releases.'};
   const envelope=data=>object({catalogue_version:ref('CatalogueVersion'),data});
   schemas.ApiIndex=envelope(object({api_version:{const:'v1'},endpoints:object(Object.fromEntries(['manufacturers','groupsets','components','component_types','catalogue','openapi','documentation'].map(k=>[k,{type:'string',pattern:'^/'}])))}));

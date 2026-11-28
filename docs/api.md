@@ -25,7 +25,7 @@ All documented files accept GET and HEAD.
 | `/api/v1/groupsets/{id}.json` | One groupset |
 | `/api/v1/components.json` | All components |
 | `/api/v1/components/{id}.json` | One component |
-| `/api/v1/component-types.json` | All taxonomy entries, each with id and name |
+| `/api/v1/component-types.json` | All taxonomy entries, each with id, name and last_modified |
 | `/api/v1/component-types/{id}.json` | One taxonomy entry |
 | `/api/v1/catalogue.json` | Complete manufacturers, groupsets, components and component types |
 
@@ -41,6 +41,8 @@ Every response includes the snapshot revision:
 The example shows a collection; detail files contain one record in data, while the catalogue file contains an object with manufacturers, groupsets, components and component_types arrays. Each array retains canonical snapshot order. Clients choose their own sorting.
 
 Records preserve canonical field names, source references, technical documents, model variants and explicit nulls. `technical_document` is always present: a document object when linked, or `null` when no matching document is available. Clients must check for null before accessing its URL; `sources` remains required. Shared components retain one identity. Detail files use **canonical IDs only**, not slugs or historical aliases. Alias metadata remains in component records so clients can resolve it locally.
+
+Every manufacturer, groupset, component and component type also has a required **`last_modified`** date (`YYYY-MM-DD`, UTC). The build backfills it from Git committer history. Groupset and manufacturer dates include their contained records, including removals and membership changes; component-type dates follow the taxonomy schema. The sitemap uses the same entity dates. Unchanged rebuilds preserve them, while `catalogue_version` still identifies the complete snapshot. See [catalogue date provenance](catalogue.md#required-component-and-groupset-details). This metadata is generated into static JSON and adds no request-time Worker, database or Git work.
 
 ## Client example
 

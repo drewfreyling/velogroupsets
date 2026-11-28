@@ -1,12 +1,12 @@
 import type { APIRoute } from 'astro';
 import {createHash} from 'node:crypto';
-import {manufacturers,groupsets,components,types} from '../../../lib/catalogue.mjs';
+import {manufacturers,groupsets,components,componentTypes} from '../../../lib/catalogue.mjs';
 
 // These are build-time files, served by Workers Static Assets before the Worker.
 // Wrangler excludes /api/v1/* from Worker-first routing. Query strings never
 // select static data: clients search and filter the returned records locally.
 export function getStaticPaths() {
-  const catalogue={manufacturers,groupsets,components,component_types:types.map(t=>({id:t.const,name:t.title}))};
+  const catalogue={manufacturers,groupsets,components,component_types:componentTypes};
   const version=createHash('sha256').update(JSON.stringify(catalogue)).digest('hex');
   const entry=(path:string,data:unknown)=>({params:{path},props:{body:{catalogue_version:version,data}}});
   const collections=[

@@ -1607,6 +1607,9 @@
           },
           "website_url": {
             "$ref": "#/components/schemas/HttpsUrl"
+          },
+          "last_modified": {
+            "$ref": "#/components/schemas/LastModified"
           }
         },
         "required": [
@@ -1614,7 +1617,8 @@
           "slug",
           "name",
           "sources",
-          "website_url"
+          "website_url",
+          "last_modified"
         ],
         "additionalProperties": false
       },
@@ -1651,6 +1655,9 @@
           },
           "category": {
             "$ref": "#/components/schemas/GroupsetCategory"
+          },
+          "last_modified": {
+            "$ref": "#/components/schemas/LastModified"
           }
         },
         "required": [
@@ -1661,7 +1668,8 @@
           "manufacturer_id",
           "model_number",
           "start_year",
-          "category"
+          "category",
+          "last_modified"
         ],
         "additionalProperties": false
       },
@@ -1785,6 +1793,9 @@
                 }
               }
             }
+          },
+          "last_modified": {
+            "$ref": "#/components/schemas/LastModified"
           }
         },
         "required": [
@@ -1798,7 +1809,8 @@
           "model_number",
           "weight_g",
           "technical_document",
-          "weight_description"
+          "weight_description",
+          "last_modified"
         ],
         "additionalProperties": false,
         "allOf": [
@@ -2231,6 +2243,11 @@
           }
         ]
       },
+      "LastModified": {
+        "type": "string",
+        "format": "date",
+        "description": "UTC date derived from Git committer history at build time. Groupsets and manufacturers include changes to their contained records, including removals and membership changes. Never the deployment date."
+      },
       "ComponentTypeId": {
         "type": "string",
         "enum": [
@@ -2257,7 +2274,8 @@
         "additionalProperties": false,
         "required": [
           "id",
-          "name"
+          "name",
+          "last_modified"
         ],
         "properties": {
           "id": {
@@ -2265,6 +2283,9 @@
           },
           "name": {
             "type": "string"
+          },
+          "last_modified": {
+            "$ref": "#/components/schemas/LastModified"
           }
         }
       },

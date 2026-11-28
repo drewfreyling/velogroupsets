@@ -50,6 +50,8 @@ Validation runs formatting, backend-free initialization, schema validation, mock
 
 The application job in [CI](../.github/workflows/ci.yml) runs inside the official Playwright Noble image, pinned by version and registry digest. It uses the project's pinned Node version and skips browser/system-package installation. Keep the image and `@playwright/test` versions aligned when updating dependencies. Node tests validate every generated rear-derailleur page; Playwright retains representative desktop/mobile rendering and interaction coverage, and the separate production suite. The application job name and required deployment gate are unchanged.
 
+Application CI and the protected website deployment build fetch full Git history (`fetch-depth: 0`) to derive catalogue `last_modified` dates and sitemap `lastmod`. Shallow or dirty catalogue/page checkouts fail the CI build instead of publishing guessed dates. Metadata is generated into the static assets; no Git executable or history is needed at Cloudflare request time. The manual trigger, exact-revision CI gate and environment approvals remain in place.
+
 ## GitHub Actions pins
 
 All external actions use full commit SHAs. Release tags and their resolved commits were checked against the official repositories on **28 November 2026**:

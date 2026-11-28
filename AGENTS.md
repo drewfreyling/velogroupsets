@@ -86,6 +86,8 @@ Read [docs/design.md](docs/design.md) before changing visual styles. Use the sha
 
 ## Public catalogue API
 
+Generate required public `last_modified` dates from full Git committer history at build time; never hand-maintain them in curated JSON or reset them to deployment time. Groupset/manufacturer dates include child changes, removals and membership moves. Use the same entity dates in sitemap `lastmod`. Keep application CI and website deployment checkouts at `fetch-depth: 0`, fail on shallow history, and preserve static asset delivery with no request-time Git or database access. Local dirty previews may use the current UTC date; CI/deployment builds require committed catalogue/page inputs. See [date provenance](docs/catalogue.md#required-component-and-groupset-details).
+
 Serve curated data as generated JSON under `/api/v1/*.json` using Workers Static Assets. Keep this namespace excluded from Worker-first routing; successful catalogue reads must not execute application code or access D1/R2/KV. Search, filtering and pagination run in clients; static files ignore query strings. Preserve the OpenAPI 3.1 contract, canonical records, explicit nulls, source citations and body-level catalogue revision. Run the failing-Worker routing probe, schema validation and desktop/mobile browser tests when changing delivery. Do not enable a broad cache rule or Workers Cache over private community routes or the direct static-asset path. Preserve the production v1 contract: endpoint paths, envelopes, existing fields and canonical IDs. Additive fields/records and sourced data corrections are permitted; incompatible contract changes require a new major API namespace.
 
 ## Community uploads and policies
