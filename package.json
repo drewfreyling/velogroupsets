@@ -18,21 +18,21 @@
     "api:spec:check": "node scripts/build-openapi.mjs --check"
   },
   "dependencies": {
-    "@fontsource-variable/source-sans-3": "5.3.1",
-    "@tailwindcss/vite": "4.3.5",
-    "astro": "7.4.13",
-    "jose": "6.2.18",
-    "tailwindcss": "4.3.5"
+    "@fontsource-variable/source-sans-3": "~5.3.1",
+    "@tailwindcss/vite": "~4.3.5",
+    "astro": "~7.4.13",
+    "jose": "~6.2.18",
+    "tailwindcss": "~4.3.5"
   },
   "devDependencies": {
-    "@apidevtools/swagger-parser": "13.1.0",
-    "@playwright/test": "1.65.1",
-    "ajv": "8.20.0",
-    "ajv-formats": "3.0.1",
-    "miniflare": "5.20261104.0-beta",
-    "parse5": "8.1.1",
-    "sharp": "0.35.5",
-    "wrangler": "4.168.0"
+    "@apidevtools/swagger-parser": "~13.1.0",
+    "@playwright/test": "~1.65.1",
+    "ajv": "~8.20.0",
+    "ajv-formats": "~3.0.1",
+    "miniflare": "~5.20261104.0-beta",
+    "parse5": "~8.1.1",
+    "sharp": "~0.35.6",
+    "wrangler": "~4.169.0"
   },
   "allowScripts": {
     "workerd@1.20261104.1": true,
