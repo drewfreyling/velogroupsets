@@ -52,6 +52,8 @@ The application job in [CI](../.github/workflows/ci.yml) runs inside the officia
 
 Application CI and the protected website deployment build fetch full Git history (`fetch-depth: 0`) to derive catalogue `last_modified` dates and sitemap `lastmod`. Shallow or dirty catalogue/page checkouts fail the CI build instead of publishing guessed dates. Metadata is generated into the static assets; no Git executable or history is needed at Cloudflare request time. The manual trigger, exact-revision CI gate and environment approvals remain in place.
 
+The containerised application job explicitly trusts its checked-out `$GITHUB_WORKSPACE` for Git commands in subsequent steps. Checkout configures trust under a temporary home directory; its setting does not persist into the build's container home. The exception covers only this checkout path.
+
 ## GitHub Actions pins
 
 All external actions use full commit SHAs. Release tags and their resolved commits were checked against the official repositories on **28 November 2026**:

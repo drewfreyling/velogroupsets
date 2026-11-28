@@ -92,6 +92,10 @@ jobs:
         with:
           fetch-depth: 0 # Catalogue last_modified dates require full history.
           persist-credentials: false
+      # Checkout's temporary HOME does not carry its trust setting into later
+      # container steps, where the mounted workspace can have a different owner.
+      - name: Trust the checked-out repository for build-time Git history
+        run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version-file: .node-version
