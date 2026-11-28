@@ -8,8 +8,8 @@
   ],
   "type": "rear-derailleur",
   "model_number": "RD-M971-SGS",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the 2009 table identifies RD-M971 SGS and its limits but does not publish a weight for this cage. Weights for other models or cages are not transferred.",
+  "weight_g": 197,
+  "weight_description": "Manufacturer-listed 197 g for the exact RD-M971-SGS SGS-cage reference in the 2007 dealer manual. The model and cage have separately printed weights; RD-M970 figures are not transferred.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=208",
     "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed page 208: RD-M971 SGS model, group, cage-specific limits; no cage-specific weight",
@@ -20,6 +20,16 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=208",
       "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed page 208: RD-M971 SGS model, group, cage-specific limits; no cage-specific weight",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2007_Trade_Sales_Support_Manual.pdf#page=91",
+      "title": "Shimano 2007 TSS manual, PDF/printed page 91: RD-M971-GS 196 g and RD-M971-SGS 197 g, separately identified exact-model cage weights",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2007_Trade_Sales_Support_Manual.pdf#page=212",
+      "title": "Shimano 2007 TSS manual, PDF/printed page 212: RD-M971 GS/SGS specification column: 196 g / 197 g; 2007 capacities 33T / 43T",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {

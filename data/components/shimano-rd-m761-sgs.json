@@ -1,0 +1,49 @@
+{
+  "id": "shimano-rd-m761-sgs",
+  "slug": "rd-m761-sgs",
+  "name": "Deore XT SGS rear derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m760"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-M761-SGS",
+  "weight_g": 265,
+  "weight_description": "Manufacturer-listed 265 g for RD-M761-SGS, the nine-speed SGS-cage top-normal rear derailleur. The 2007 product page and specification table separately identify GS and SGS masses. RD-M760 reverse-spring weights are not transferred.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/RD-M761-2551/EV-RD-M761-2551.pdf",
+    "title": "Shimano RD-M761-GS / RD-M761-SGS exploded view: exact nine-speed models and separate cage assemblies",
+    "retrieved_on": "2026-11-29"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/RD-M761-2551/EV-RD-M761-2551.pdf",
+      "title": "Shimano RD-M761-GS / RD-M761-SGS exploded view: exact nine-speed models and separate cage assemblies",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2007_Trade_Sales_Support_Manual.pdf#page=101",
+      "title": "Shimano 2007 TSS manual, PDF/printed page 101: Deore XT RD-M761 top-normal family, GS 233 g / SGS 265 g; separate RD-M760 reverse-spring references",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2007_Trade_Sales_Support_Manual.pdf#page=212",
+      "title": "Shimano 2007 TSS manual, PDF/printed page 212: RD-M761-GS/SGS exact column, cage-specific weights and all four derailleur limits",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/5W00A/SI-5W00A-002-ENG.pdf",
+      "title": "Shimano SI-5W00A: RD-M761 GS / SGS limits, 33T / 45T capacity, 34T largest sprocket, 11T smallest sprocket, 22T front difference",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "cage": "SGS",
+    "rear_speeds": 9,
+    "total_capacity_teeth": 45,
+    "maximum_sprocket_teeth": 34,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 22,
+    "spring_type": "Top normal"
+  }
+}

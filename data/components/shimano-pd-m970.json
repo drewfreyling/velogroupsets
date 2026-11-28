@@ -1,0 +1,41 @@
+{
+  "id": "shimano-pd-m970",
+  "slug": "pd-m970",
+  "name": "XTR SPD pedal pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m970"
+  ],
+  "type": "pedals",
+  "model_number": "PD-M970",
+  "weight_g": 325,
+  "weight_description": "Manufacturer-listed 325 g for the left/right PD-M970 SPD pedal pair, excluding cleats. The 2010 specification handbook explicitly labels the mass as Weight(pair), and the 2007 XTR product page independently lists the same 325 g without cleats. No individual pedal is doubled and no cleat mass is subtracted.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/PD-M970-2620/EV-PD-M970-2620.pdf",
+    "title": "Shimano PD-M970 XTR SPD exploded view: exact model and separate left/right pedal axle assemblies",
+    "retrieved_on": "2026-11-29"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/PD-M970-2620/EV-PD-M970-2620.pdf",
+      "title": "Shimano PD-M970 XTR SPD exploded view: exact model and separate left/right pedal axle assemblies",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2010_SPECIFICATION.pdf#page=143",
+      "title": "Shimano 2010 specification handbook, PDF page 143 / printed page 188: PD-M970 exact column, Weight(pair) 325 g",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2007_Trade_Sales_Support_Manual.pdf#page=93",
+      "title": "Shimano 2007 TSS manual, PDF/printed page 93: XTR PD-M970 product and membership, 325 g explicitly without cleats",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "pedal_system": "SPD",
+    "pedal_binding": "Dual sided",
+    "includes_cleats": false
+  }
+}

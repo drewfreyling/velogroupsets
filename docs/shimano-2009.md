@@ -22,6 +22,8 @@ This batch adds **21 component records**, including **15 known weights**, fills 
 
 Existing generic model IDs that already select an SGS reference are preserved; no second record is added for that same variant. Saint RD-M810 SS/GS figures are left for a separate review because their sprocket limits and total capacities change with the mode converter.
 
+The subsequent [2007 product-page review](shimano-2007-rear-hub-pedal-weights.md#cage-specific-weights-and-publication-dates) fills RD-M971-GS at **196 g** and RD-M971-SGS at **197 g**. The table above records the evidence available in the 2009 manual itself. The later review preserves its existing limit references and explicitly documents the 2007/2009 GS-capacity difference.
+
 ## Hubs
 
 The MTB table footnotes explicitly say **without QR (QR weight)**. The road table carries the equivalent **Average Weight w/o QR (QR weight)** row label on the facing page 218. The parenthesised skewer figures are not part of the canonical hub weight and have not been subtracted from a combined weight. None of these tables identifies a single weighed spoke-hole variant.

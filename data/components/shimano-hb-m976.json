@@ -1,0 +1,50 @@
+{
+  "id": "shimano-hb-m976",
+  "slug": "hb-m976",
+  "name": "XTR 20 mm through-axle front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m970"
+  ],
+  "type": "front-hub",
+  "model_number": "HB-M976",
+  "weight_g": 230,
+  "weight_description": "Manufacturer-listed 230 g for the complete HB-M976 XTR Center Lock front hub, the 20 mm through-axle model with 110 mm over-locknut width. The table defines hub weights as without QR; no skewer or axle mass is deducted. The factory internal hub axle remains part of the assembly. The weighed spoke-hole variant is not identified.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/HB-M976-2578/EV-HB-M976-2578C.pdf",
+    "title": "Shimano HB-M976 exploded view: complete factory hub and internal axle assembly, Center Lock rotor mounting",
+    "retrieved_on": "2026-11-29"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HB-M976-2578/EV-HB-M976-2578C.pdf",
+      "title": "Shimano HB-M976 exploded view: complete factory hub and internal axle assembly, Center Lock rotor mounting",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2007_Trade_Sales_Support_Manual.pdf#page=93",
+      "title": "Shimano 2007 TSS manual, PDF/printed page 93: XTR HB-M976 front hub for 20 mm axle, 230 g, separately listed from QR hub models and quick releases",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2007_Trade_Sales_Support_Manual.pdf#page=212",
+      "title": "Shimano 2007 TSS manual, PDF/printed page 212: HB-M976 front hub, 20 mm through axle, 110 mm O.L.D., 32/36 hole options; 230 g under the without-QR footnote",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/26H0A/SI-26H0A-001-ENG.pdf",
+      "title": "Shimano SI-26H0A: HB-M976 front hub and suspension-fork mounting",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "axle_type": "20 mm through axle",
+    "rotor_mount": "Center Lock",
+    "over_locknut_dimension_mm": 110,
+    "spoke_hole_options": [
+      32,
+      36
+    ]
+  },
+  "weight_excludes_skewers": true
+}

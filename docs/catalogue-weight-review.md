@@ -173,3 +173,5 @@ The [modern Shimano SPD pedal review](shimano-modern-spd-weights.md) adds seven 
 The [twelve-speed front-derailleur and BB-MT801 review](shimano-12-speed-front-weights.md) adds six XTR, Deore XT and SLX direct/middle-clamp references and the 84 g threaded bottom bracket, with actual clamp sizes, mounting-screw inclusion and source-backed range listings.
 
 The [MTB cassette, GS derailleur and crankset review](shimano-mtb-cassette-crank-weights.md) adds both CS-M9101-12 ranges, CS-M8200-12 at 10–51T, the 286 g RD-M8100-GS and a qualified 170 mm FC-M8200 reference, preserving exact model identities and later manufacturer-listed range options.
+
+The [2007 rear derailleur, hub and pedal review](shimano-2007-rear-hub-pedal-weights.md) fills two RD-M971 weights and adds both RD-M761 cages, the 230 g HB-M976 front hub and the 325 g PD-M970 pedal pair, with publication differences and hardware exclusions recorded.
