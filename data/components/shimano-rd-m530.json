@@ -8,8 +8,8 @@
   ],
   "type": "rear-derailleur",
   "model_number": "RD-M530",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the reviewed manufacturer service drawing identifies this assembly but does not give a compliant configuration-specific weight.",
+  "weight_g": 316,
+  "weight_description": "Manufacturer average for the nine-speed RD-M530-SGS Deore low-normal rear derailleur, SGS cage: 316 g. This selects the exact SGS reference in the 2008 specification table; the adjacent RD-M531-SGS weight cell is blank and is not assigned this figure.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/RD-M530-2453/EV-RD-M530-2453.pdf",
     "title": "Shimano RD-M530 manufacturer exploded view: model identification, series and replacement parts",
@@ -20,12 +20,19 @@
       "url": "https://si.shimano.com/en/pdfs/ev/RD-M530-2453/EV-RD-M530-2453.pdf",
       "title": "Shimano RD-M530 manufacturer exploded view: model identification, series and replacement parts",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=195",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 195: Deore RD-M530-SGS low-normal, 316 g, nine-speed and all four compatibility limits; RD-M531-SGS weight blank",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
-    "total_capacity_teeth": null,
-    "maximum_sprocket_teeth": null,
-    "minimum_sprocket_teeth": null,
-    "maximum_front_difference_teeth": null
+    "total_capacity_teeth": 45,
+    "maximum_sprocket_teeth": 34,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 22,
+    "cage": "SGS",
+    "rear_speeds": 9
   }
 }

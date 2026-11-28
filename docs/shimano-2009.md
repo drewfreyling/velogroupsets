@@ -50,6 +50,8 @@ The Sora product spread on page 143 explicitly names the shared HB-2200 front hu
 
 ## Figures withheld and remaining scope
 
+The later [2008 manual review](shimano-2008-rear-weights.md) supplies the exact RD-M972 GS/SGS weights from its product page. The 2009 table remains the source of the existing limit fields; the review documents the GS capacity difference between publications.
+
 - The FC-M970/FC-M770/FC-M660 crank tables explicitly include the bottom bracket in their published totals. No subtraction is used to produce a standalone crank weight.
 - Several road crank weights on page 218 likewise include the integrated bottom bracket and do not identify one chainring configuration. Existing standalone crank weights remain unknown.
 - The Tiagra and Sora derailleur/control weight cells on page 217 are largely blank. Their capacities do not establish weights.

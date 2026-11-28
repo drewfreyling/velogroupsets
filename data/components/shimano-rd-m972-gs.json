@@ -8,8 +8,8 @@
   ],
   "type": "rear-derailleur",
   "model_number": "RD-M972-GS",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the 2009 table identifies RD-M972 GS and its limits but does not publish a weight for this cage. Weights for other models or cages are not transferred.",
+  "weight_g": 180,
+  "weight_description": "Manufacturer-listed 2008 weight for the nine-speed RD-M972-GS Shimano Shadow rear derailleur, GS cage: 180 g. The 2008 weight reference lists 33T total capacity; the independently sourced 2009 specification retains 35T. The earlier weight is not evidence of a weighed later revision.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=208",
     "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed page 208: RD-M972 GS model, group, cage-specific limits; no cage-specific weight",
@@ -20,6 +20,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=208",
       "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed page 208: RD-M972 GS model, group, cage-specific limits; no cage-specific weight",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=65",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 65: XTR RD-M972 GS 180 g and SGS 182 g, with separate cage-specific capacities",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {

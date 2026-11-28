@@ -175,3 +175,5 @@ The [twelve-speed front-derailleur and BB-MT801 review](shimano-12-speed-front-w
 The [MTB cassette, GS derailleur and crankset review](shimano-mtb-cassette-crank-weights.md) adds both CS-M9101-12 ranges, CS-M8200-12 at 10–51T, the 286 g RD-M8100-GS and a qualified 170 mm FC-M8200 reference, preserving exact model identities and later manufacturer-listed range options.
 
 The [2007 rear derailleur, hub and pedal review](shimano-2007-rear-hub-pedal-weights.md) fills two RD-M971 weights and adds both RD-M761 cages, the 230 g HB-M976 front hub and the 325 g PD-M970 pedal pair, with publication differences and hardware exclusions recorded.
+
+The [2008 rear derailleur review](shimano-2008-rear-weights.md) fills both RD-M972 cage weights and the SGS RD-M530 reference, including its four previously unknown limits, while distinguishing blank neighbouring model cells and the GS capacity difference between publications.
