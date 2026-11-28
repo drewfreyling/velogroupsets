@@ -1,0 +1,42 @@
+{
+  "id": "shimano-fd-m9100-d",
+  "slug": "fd-m9100-d",
+  "name": "XTR direct-mount front derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m9100"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-M9100-D",
+  "weight_g": 110,
+  "weight_description": "Manufacturer-listed average 110 g for FD-M9100-D, a 2×12-speed side-swing front derailleur with direct mount, including its mounting screw. The exact model column identifies Direct mount and the weight heading explicitly specifies direct type with screw. E-type and clamp versions do not inherit this mass.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/FD-M9100-4380/EV-FD-M9100-4380B.pdf",
+    "title": "Shimano FD-M9100 manufacturer exploded view: separate D-type, E-type and middle clamp-band assemblies, 2×12-speed",
+    "retrieved_on": "2026-11-29"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FD-M9100-4380/EV-FD-M9100-4380B.pdf",
+      "title": "Shimano FD-M9100 manufacturer exploded view: separate D-type, E-type and middle clamp-band assemblies, 2×12-speed",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=33",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 33 / printed page 30: FD-M9100-D, 110 g; exact model and mount column, band-type L-size / direct-type with screw reference; 2×12-speed and 10T capacity",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=8",
+      "title": "Shimano 2025–2026 line-up v3.3, PDF page 8 / printed page 6: XTR double-crank range explicitly lists FD-M9100-D Direct mount and FD-M9100-M Middle clamp band type",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "mount": "Direct mount",
+    "front_speeds": 2,
+    "rear_speeds": 12,
+    "swing_type": "Side swing",
+    "total_capacity_teeth": 10
+  }
+}

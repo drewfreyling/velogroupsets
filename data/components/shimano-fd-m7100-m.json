@@ -1,0 +1,44 @@
+{
+  "id": "shimano-fd-m7100-m",
+  "slug": "fd-m7100-m",
+  "name": "SLX middle clamp front derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-slx-m7100"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-M7100-M",
+  "weight_g": 114,
+  "weight_description": "Manufacturer-listed average 114 g for FD-M7100-M, a 2×12-speed side-swing front derailleur with 34.9 mm middle clamp band. The weight heading specifies L-size band type: the 34.9 mm reference without the 31.8 mm M-size reducer adapter. The model’s -M suffix identifies the middle clamp position, not a 31.8 mm weighed band. Other clamp sizes and mounting versions do not inherit this mass.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/FD-M7100-4602/EV-FD-M7100-4602.pdf",
+    "title": "Shimano FD-M7100 manufacturer exploded view: separate D-type, E-type and middle clamp-band assemblies, 2×12-speed",
+    "retrieved_on": "2026-11-29"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FD-M7100-4602/EV-FD-M7100-4602.pdf",
+      "title": "Shimano FD-M7100 manufacturer exploded view: separate D-type, E-type and middle clamp-band assemblies, 2×12-speed",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=34",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 34 / printed page 31: FD-M7100-M, 114 g; exact model and mount column, band-type L-size / direct-type with screw reference; 2×12-speed and 10T capacity",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=22",
+      "title": "Shimano 2025–2026 line-up v3.3, PDF page 22 / printed page 20: SLX double-crank range explicitly lists FD-M7100-D Direct mount and FD-M7100-M Middle clamp band type",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "mount": "Clamp",
+    "front_speeds": 2,
+    "rear_speeds": 12,
+    "swing_type": "Side swing",
+    "total_capacity_teeth": 10,
+    "clamp_diameter_mm": 34.9,
+    "clamp_position": "Middle clamp"
+  }
+}

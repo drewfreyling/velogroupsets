@@ -169,3 +169,5 @@ The [crankset revision and power-meter review](shimano-crank-weight-revisions.md
 The [MTB crank option and bottom-bracket review](shimano-mtb-cranks-bottom-brackets.md) adds two FC-MT700 crankset references and four distinct threaded/press-fit assemblies, retaining the actual crank lengths and shell-width qualifications.
 
 The [modern Shimano SPD pedal review](shimano-modern-spd-weights.md) adds seven explicitly published pair weights across XTR, Deore XT, Saint, SLX, Deore and GRX range options, including PD-M9100’s selected normal-axle reference and PD-ES600’s single-sided binding distinction.
+
+The [twelve-speed front-derailleur and BB-MT801 review](shimano-12-speed-front-weights.md) adds six XTR, Deore XT and SLX direct/middle-clamp references and the 84 g threaded bottom bracket, with actual clamp sizes, mounting-screw inclusion and source-backed range listings.

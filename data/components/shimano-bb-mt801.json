@@ -1,0 +1,50 @@
+{
+  "id": "shimano-bb-mt801",
+  "slug": "bb-mt801",
+  "name": "MTB threaded bottom bracket",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m8100",
+    "shimano-deore-xt-di2-m8050",
+    "shimano-slx-m7100"
+  ],
+  "type": "bottom-bracket",
+  "model_number": "BB-MT801",
+  "weight_g": 84,
+  "weight_description": "Manufacturer-listed average 84 g for the exact BB-MT801 HOLLOWTECH II threaded bottom-bracket assembly. The specification table lists 68 mm and 73 mm shell-width options without selecting one weighed width. BB-MT800 and the press-fit BB-MT800-PA remain distinct models with their existing references.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61",
+    "title": "Shimano 2025–2026 specifications v3.5, PDF page 61 / printed page 58: BB-MT801 exact threaded HOLLOWTECH II assembly, 84 g average, 68/73 mm available shell widths",
+    "retrieved_on": "2026-11-29"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 61 / printed page 58: BB-MT801 exact threaded HOLLOWTECH II assembly, 84 g average, 68/73 mm available shell widths",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=14",
+      "title": "Shimano 2025–2026 line-up v3.3, PDF page 14 / printed page 12: M8100 double-crank range lists BB-MT801 threaded bottom bracket",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=15",
+      "title": "Shimano 2025–2026 line-up v3.3, PDF page 15 / printed page 13: M8000/M8050 2×11-speed Di2 range explicitly lists BB-MT801 threaded bottom bracket",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=22",
+      "title": "Shimano 2025–2026 line-up v3.3, PDF page 22 / printed page 20: M7100 double-crank range lists BB-MT801 threaded bottom bracket",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "interface": "HOLLOWTECH II",
+    "bottom_bracket_type": "Threaded external cups",
+    "available_shell_widths_mm": [
+      68,
+      73
+    ]
+  }
+}
