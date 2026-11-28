@@ -1,0 +1,54 @@
+{
+  "id": "shimano-cs-m9101-12",
+  "slug": "cs-m9101-12",
+  "name": "XTR twelve-speed 10–51T cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m9100"
+  ],
+  "type": "cassette",
+  "model_number": "CS-M9101-12",
+  "weight_g": 367,
+  "weight_description": "Manufacturer-listed average 367 g for the complete CS-M9101-12 twelve-speed 10–51T cassette. The exact model column specifies the tooth sequence and range-specific weight. Includes lockring under the contribution convention. CS-M9100-12 and the other tooth range remain distinct references.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/CS-M9101-4715/EV-CS-M9101-4715.pdf",
+    "title": "Shimano CS-M9101 twelve-speed exploded view: distinct model, complete assemblies and both 10–45T / 10–51T tooth sequences",
+    "retrieved_on": "2026-11-29"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/CS-M9101-4715/EV-CS-M9101-4715.pdf",
+      "title": "Shimano CS-M9101 twelve-speed exploded view: distinct model, complete assemblies and both 10–45T / 10–51T tooth sequences",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=63",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 63 / printed page 60: CS-M9101-12, 367 g for twelve-speed 10–51T; full tooth sequence and MICRO SPLINE interface",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=7",
+      "title": "Shimano 2025–2026 line-up v3.3, PDF page 7 / printed page 5: XTR M9100 1×12 range explicitly lists CS-M9101-12 in 10–45T and 10–51T configurations",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 12,
+    "sprocket_range": "10–51T",
+    "sprockets_teeth": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      21,
+      24,
+      28,
+      33,
+      39,
+      45,
+      51
+    ],
+    "freehub_interface": "MICRO SPLINE"
+  }
+}

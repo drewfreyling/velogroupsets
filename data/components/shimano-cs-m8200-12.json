@@ -1,0 +1,66 @@
+{
+  "id": "shimano-cs-m8200-12",
+  "slug": "cs-m8200-12",
+  "name": "Deore XT twelve-speed 10–51T cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m8100",
+    "shimano-grx-di2-rx825",
+    "shimano-grx-rx820"
+  ],
+  "type": "cassette",
+  "model_number": "CS-M8200-12",
+  "weight_g": 463,
+  "weight_description": "Manufacturer-listed average 463 g for the complete CS-M8200-12 twelve-speed 10–51T cassette. The separate 9–45T option has a different weight and assembly and is not represented by this reference. Includes lockring under the contribution convention; CS-M8100-12 retains its own identity and weight.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/CS-M8200-12-5110/EV-CS-M8200-12-5110.pdf",
+    "title": "Shimano CS-M8200-12 exploded view: separate 9–45T and 10–51T assemblies, lockrings and complete tooth sequences",
+    "retrieved_on": "2026-11-29"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/CS-M8200-12-5110/EV-CS-M8200-12-5110.pdf",
+      "title": "Shimano CS-M8200-12 exploded view: separate 9–45T and 10–51T assemblies, lockrings and complete tooth sequences",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=63",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 63 / printed page 60: CS-M8200-12, 463 g for twelve-speed 10–51T; exact tooth sequence and MICRO SPLINE interface",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=12",
+      "title": "Shimano 2025–2026 line-up v3.3, PDF page 12 / printed page 10: M8100 1×12 range continuation from PDF page 11: RD-M8100-GS for 10–45T, CS-M8200-12 10–51T option and FC-M8200 crank option",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=30",
+      "title": "Shimano 2025–2026 line-up v3.3, PDF page 30 / printed page 28: GRX RX825 Di2 1×12 range explicitly lists CS-M8200-12 10–51T",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=32",
+      "title": "Shimano 2025–2026 line-up v3.3, PDF page 32 / printed page 30: GRX RX820 mechanical 1×12 range explicitly lists CS-M8200-12 as a 10–51T option",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 12,
+    "sprocket_range": "10–51T",
+    "sprockets_teeth": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      21,
+      24,
+      28,
+      33,
+      39,
+      45,
+      51
+    ],
+    "freehub_interface": "MICRO SPLINE"
+  }
+}
