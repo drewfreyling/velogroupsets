@@ -179,3 +179,5 @@ The [2007 rear derailleur, hub and pedal review](shimano-2007-rear-hub-pedal-wei
 The [2008 rear derailleur review](shimano-2008-rear-weights.md) fills both RD-M972 cage weights and the SGS RD-M530 reference, including its four previously unknown limits, while distinguishing blank neighbouring model cells and the GS capacity difference between publications.
 
 The [2008 control, hub and pedal review](shimano-2008-controls-hub-pedals.md) adds five weighted Deore XT/XTR records: two complete Dual Control pairs, BL-M975 brake levers, PD-M770 pedals and the HB-M776-L through-axle hub, with pair labels and lockring/skewer qualifications.
+
+The [SRAM Eagle cassette revision review](sram-eagle-cassette-revision-weights.md) adds the exact A1 XG-1299/XG-1295 10–50T references and the B1 XG-1295 10–52T reference, preserving the existing A3 records and their unresolved weights.

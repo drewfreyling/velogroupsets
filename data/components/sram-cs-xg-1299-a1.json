@@ -1,0 +1,52 @@
+{
+  "id": "sram-cs-xg-1299-a1",
+  "slug": "cs-xg-1299-a1",
+  "name": "Eagle 10\u201350T cassette, gold",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-xx1-eagle"
+  ],
+  "type": "cassette",
+  "model_number": "CS-XG-1299-A1",
+  "weight_g": 357,
+  "weight_description": "Manufacturer-listed 357 g for the exact CS-XG-1299-A1 twelve-speed 10\u201350T Eagle cassette, gold finish, XD driver interface. Lockring inclusion follows the catalogue convention. This revision-specific figure is not transferred to another model revision or tooth range.",
+  "technical_document": {
+    "url": "https://www.sram.com/en/service/models/cs-xg-1299-a1",
+    "title": "SRAM CS-XG-1299-A1 exact-model service specifications: twelve-speed 10\u201350T gold XD cassette, full sprocket sequence and manufacturer-listed 357 g",
+    "retrieved_on": "2026-11-29"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/en/service/models/cs-xg-1299-a1",
+      "title": "SRAM CS-XG-1299-A1 exact-model service specifications: twelve-speed 10\u201350T gold XD cassette, full sprocket sequence and manufacturer-listed 357 g",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://www.sram.com/en/sram/mountain/series/xx1-eagle",
+      "title": "SRAM XX1 Eagle manufacturer range: XG-1299 cassette family association; exact revision identified separately by its service specification",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 12,
+    "sprocket_range": "10\u201350T",
+    "sprockets_teeth": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      21,
+      24,
+      28,
+      32,
+      36,
+      42,
+      50
+    ],
+    "freehub_interface": "XD",
+    "finish": "Gold",
+    "drivetrain_configuration": "1x",
+    "chain_technology": "Eagle"
+  }
+}
