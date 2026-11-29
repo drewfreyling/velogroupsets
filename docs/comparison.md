@@ -10,7 +10,7 @@ Duplicate IDs are removed, unavailable IDs are omitted with an explanation, and 
 
 ## Reading a comparison
 
-Columns retain model numbers as the component hyperlink text, with manufacturer and descriptive name adjacent. Rows show component types, groupsets, weights, complete weight descriptions, the union of recorded specification fields, Git-derived modification dates, technical documents and all source references. Source links use the shared external-link presentation, new-tab behaviour and accessible name.
+Columns retain model numbers as the component hyperlink text, with manufacturer and descriptive name adjacent. Rows show component types, groupsets, weights, complete weight descriptions, the union of recorded specification fields, technical documents and all source references. Modification dates are omitted from comparisons. Source links use the shared external-link presentation, new-tab behaviour and accessible name.
 
 Unknown weights and fields say **Not yet sourced**. Numeric values retain their units, including millimetres and tooth counts; false inclusions remain **No**, and zero remains a numeric value. Crank BCD fields are combined into one comparable row, retaining a documented chainring mount where no numeric BCD applies. Hub skewer exclusions and single-control versus pair weight bases remain explicit. Values are not converted, added, divided or inferred across records. There is no lightest-part ranking or compatibility verdict.
 

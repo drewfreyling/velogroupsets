@@ -67,6 +67,5 @@ export function comparisonRows(records, metadata) {
     if (key === 'weight_basis' && value === 'Single' && r.type === 'shifters') return 'Single right-hand control';
     return formatSpecification(key, value);
   }), key === 'weight_basis'));
-  rows.push(row('modified', 'Last modified', records.map(r => r.last_modified)));
   return rows;
 }
