@@ -8,8 +8,8 @@
   ],
   "type": "crankset",
   "model_number": "FC-M660",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the reviewed manufacturer service drawing identifies this assembly but does not give a compliant configuration-specific weight.",
+  "weight_g": 796,
+  "weight_description": "Calculated crankset-only weight: 889 g manufacturer-listed FC-M660 assembly including BB minus 93 g matching SM-BB70 bottom bracket including spacers = 796 g. Reference configuration: 175 mm crank arms, 44/32/22T chainrings, without chain guard; excludes bottom bracket and its spacers. Both input figures appear together in the 2009 manual, PDF/printed page 205; the double-asterisk footnote explicitly identifies the crank total as including BB. This is a calculated result, not a directly published crankset-only weight.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/FC-M660-2790/EV-FC-M660-2790C.pdf",
     "title": "Shimano FC-M660 manufacturer exploded view: model identification, series and replacement parts",
@@ -25,12 +25,32 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-M660-2790/EV-FC-M660-2790C.pdf#page=1",
       "title": "Shimano FC-M660 exploded view, PDF page 1: 104 / 64 mm bolt circle diameters",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=205",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed page 205: FC-M660, 889 g total including BB, 175 mm, 44/32/22T; matching SM-BB70 93 g including spacers",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
     "bolt_circle_diameters_mm": [
       104,
       64
-    ]
+    ],
+    "crank_length_mm": 175,
+    "chainrings_teeth": [
+      44,
+      32,
+      22
+    ],
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "includes_bottom_bracket": false,
+    "weight_method": "Manufacturer assembly minus bottom bracket",
+    "assembly_weight_g": 889,
+    "bottom_bracket_weight_g": 93,
+    "bottom_bracket_model": "SM-BB70",
+    "chainline_mm": 50,
+    "includes_chain_guard": false
   }
 }

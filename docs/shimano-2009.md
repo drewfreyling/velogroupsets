@@ -52,7 +52,7 @@ The Sora product spread on page 143 explicitly names the shared HB-2200 front hu
 
 The later [2008 manual review](shimano-2008-rear-weights.md) supplies the exact RD-M972 GS/SGS weights from its product page. The 2009 table remains the source of the existing limit fields; the review documents the GS capacity difference between publications.
 
-- The FC-M970/FC-M770/FC-M660 crank tables explicitly include the bottom bracket in their published totals. No subtraction is used to produce a standalone crank weight.
+- The original review withheld the FC-M970/FC-M770/FC-M660 BB-inclusive totals. The [29 November calculated crankset follow-up](shimano-calculated-mtb-crank-weights.md) now resolves FC-M770 and FC-M660 and adds FC-M665 by subtracting their matching, explicitly published 93 g SM-BB70 references. FC-M970 remains unknown because this table does not give a separate SM-BB90 weight.
 - Several road crank weights on page 218 likewise include the integrated bottom bracket and do not identify one chainring configuration. Existing standalone crank weights remain unknown.
 - The Tiagra and Sora derailleur/control weight cells on page 217 are largely blank. Their capacities do not establish weights.
 - The SL-M660 shift-lever set figure was held as a research lead in this batch. The subsequent [complete-set follow-up](shimano-stx-mc32-altus-c90.md#complete-shifter-set-references) resolves its assembly basis and publishes the 256 g pair reference.

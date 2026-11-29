@@ -273,6 +273,8 @@ The [dealer-manual source index and review](shimano-dealer-manuals.md) preserves
 
 ## MTB and gravel coverage
 
+The [calculated MTB crankset review](shimano-calculated-mtb-crank-weights.md) fills FC-M770 and FC-M660 and adds FC-M665, using matching BB-inclusive and standalone BB figures from the 2009 manual. Calculations, 175 mm reference lengths, chainrings and guard configurations remain explicit.
+
 The [Shimano MTB and GRX source guide](shimano-mtb.md) documents 65 MTB series and four GRX offerings, conservative reference dates, the first 32 component records, and remaining gaps. Series records do not imply complete component coverage.
 
 The [rear-derailleur weight review](shimano-rear-derailleur-weights.md) checks 52 requested model/cage records, adds 11 manufacturer-listed weights and documents why 41 remain unknown. Existing contributor measurements are retained.
