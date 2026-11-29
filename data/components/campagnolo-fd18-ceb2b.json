@@ -8,8 +8,8 @@
   ],
   "type": "front-derailleur",
   "model_number": "FD18-CEB2B",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: no compliant weight for this complete assembly and reference configuration has been established.",
+  "weight_g": 103,
+  "weight_description": "Manufacturer-listed 103 g for the complete Centaur eleven-speed front derailleur, braze-on mount.",
   "technical_document": {
     "url": "https://www.campagnolo.com/us-en/centaur-front-derailleur/CFDCENTAURBLACK11S.html",
     "title": "Campagnolo FD18-CEB2B family manufacturer specifications and technical downloads",
@@ -18,8 +18,8 @@
   "sources": [
     {
       "url": "https://www.campagnolo.com/us-en/centaur-front-derailleur/CFDCENTAURBLACK11S.html",
-      "title": "Campagnolo FD18-CEB2B family manufacturer specifications and technical downloads",
-      "retrieved_on": "2026-11-15"
+      "title": "Campagnolo FD18-CEB2B Centaur front derailleur: manufacturer specifications, 103 g product weight and technical downloads; eleven-speed braze-on reference",
+      "retrieved_on": "2026-11-29"
     },
     {
       "url": "https://www.jbi.bike/site/product_details.php?part_number=250289",

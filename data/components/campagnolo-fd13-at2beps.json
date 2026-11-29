@@ -9,7 +9,7 @@
   "type": "front-derailleur",
   "model_number": "FD13-AT2BEPS",
   "weight_g": null,
-  "weight_description": "Not yet sourced: no compliant weight for this complete assembly and reference configuration has been established.",
+  "weight_description": "Weight not yet sourced for the braze-on reference: the 2013 catalogue lists 149 g alongside 32/35 mm clamp-kit options without identifying the weighed kit configuration. No clamp mass is inferred or deducted.",
   "technical_document": {
     "url": "https://www.starbike.com/data-sheets/Campagnolo/2014/campagnolo-super-record-eps-2014-groupset-configuration-comparison.pdf#page=5",
     "title": "Original Campagnolo 2014 EPS configuration chart: Athena EPS MY2013 complete assembly codes",
@@ -25,10 +25,18 @@
       "url": "https://www.vieiragraca.com/pub_docs/149/CAMPY13VG.pdf",
       "title": "Campagnolo 2013 distributor range sheet: complete assembly codes and named groups, pages 6–8 and 12–13",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2013_Campagnolo%20product%20catalogue.pdf#page=125",
+      "title": "Original Campagnolo 2013 Product Catalogue, PDF page 125 / printed page 200: Athena EPS double front derailleur, 16T capacity and 55T maximum chainring; 149 g reference has unresolved clamp-kit inclusion",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
     "rear_speeds": 11,
-    "mount": "Braze-on"
+    "mount": "Braze-on",
+    "front_speeds": 2,
+    "total_capacity_teeth": 16,
+    "maximum_chainring_teeth": 55
   }
 }

@@ -20,11 +20,20 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2003_Shimano_STI.pdf#page=54",
       "title": "Shimano 2003 STI technical manual, PDF page 54 / printed page 53: named Deore crank/BB/chainline table: exact suffix, square versus splined interface and chaincase option",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/F740I/SI-F740I-000-ENG.pdf",
+      "title": "Shimano SI-F740I: FC-M510 (OCTALINK) 104/64 mm BCD and explicit FC-M510-KO / BB-ES51-K chaincase combination",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
     "bottom_bracket_interface": "Splined",
     "includes_bottom_bracket": false,
-    "chaincase_compatible": true
+    "chaincase_compatible": true,
+    "bolt_circle_diameters_mm": [
+      104,
+      64
+    ]
   }
 }

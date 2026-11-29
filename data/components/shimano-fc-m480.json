@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2003_Shimano_STI.pdf#page=52",
       "title": "Shimano 2003 STI technical manual, PDF page 52 / printed page 51: exact base-model crank columns and published ring combinations; no crank length or mass",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-M480-S-1956/EV-FC-M480-S-1956A.pdf",
+      "title": "Shimano EV-FC-M480-S-1956A: silver FC-M480 assembly, 104 mm outer/middle and 64 mm inner chainring BCD",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -34,6 +39,10 @@
       44,
       32,
       22
+    ],
+    "bolt_circle_diameters_mm": [
+      104,
+      64
     ]
   }
 }

@@ -23,8 +23,8 @@
     },
     {
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2001_Shimano_STI.pdf#page=136",
-      "title": "Shimano 2001 STI technical manual, PDF page 136 / printed page 142: exact FC-M510 / FC-M510-K crank table: 170/175 mm arms, 44/32/22T rings and separately listed BB-UN40 / BB-UN40-K",
-      "retrieved_on": "2026-11-23"
+      "title": "Shimano 2001 STI technical manual, PDF page 136 / printed page 142, SI-F740C: exact square-taper FC-M510-K column with 104/64 mm BCD and BB-UN40-K",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -41,6 +41,10 @@
       170,
       175
     ],
-    "front_speeds": 3
+    "front_speeds": 3,
+    "bolt_circle_diameters_mm": [
+      104,
+      64
+    ]
   }
 }
