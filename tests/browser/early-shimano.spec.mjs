@@ -48,5 +48,5 @@ test('Integer BB-SL32 weight is separate from BB-AX31 and unweighed crank option
   await expect(page.getByText('Not yet sourced',{exact:true}).first()).toBeVisible();
   const long=(await (await request.get('/api/v1/components/shimano-rd-6101.json')).json()).data;
   expect(long.weight_g).toBeNull();
-  expect(long.specifications.maximum_sprocket_teeth).toBeNull();
+  expect(long.specifications).toMatchObject({total_capacity_teeth:28,maximum_sprocket_teeth:28,maximum_front_difference_teeth:13,minimum_sprocket_teeth:null});
 });

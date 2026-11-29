@@ -36,7 +36,7 @@ The model number stays exactly as printed. Front/rear suffixes in internal hub I
 ## Other specifications
 
 - RD-7100 records **26T largest sprocket** and **13T front difference**; total capacity and smallest sprocket remain null.
-- RD-6100 records **28T total capacity**, **28T largest sprocket** and **13T front difference**. Its smallest sprocket remains null. The optional long-cage RD-6101 retains unknown limits and weight rather than inheriting the short-cage block.
+- RD-6100 records **28T total capacity**, **28T largest sprocket** and **13T front difference**. Its smallest sprocket remains null. The [29 November source recheck](shimano-1982-specifications-follow-up.md) corrects the earlier short-cage-only interpretation: the same block explicitly names RD-6101, whose record now includes those three published limits. Its weight remains unknown.
 - FD-7100 has a **16T** front capacity in the 1981 spread. FD-7322 and FD-AX10 each have an explicit **14T** figure in 1982.
 - **FD-7322 uses oval C tubing, 18 × 34.1 mm**. **SP-7322 and SP-6322 use oval E tubing, 18.5 × 29 mm**. A common numeric suffix does not establish a common tube profile across different component types.
 - BB-7200’s 112/113 mm spindle options are tied to 68/70 mm shells respectively. These are available configurations, not a weighed reference.

@@ -1,5 +1,7 @@
 # Shimano April 1982: full catalogue gap review
 
+**29 November specification follow-up:** the [43-value specification review](shimano-1982-specifications-follow-up.md) fills the shared published limits for RD-6101 on PDF page 65 / printed page 62 and RD-6210 on PDF page 53 / printed page 50. The model headings explicitly name both cage versions; the earlier restriction of those capacity blocks to short cages is corrected. It also adds RD-7300 total capacity, RD-6300 front difference, front-derailleur capacities, control mounting information and hub dimensions without changing weights.
+
 **29 November brake follow-up:** the [Standard Components review](shimano-standard-components-1982.md) adds 16 explicit pair weights from PDF pages 114–116 / printed pages 111–113: eight Tourney caliper configurations and eight generic brake-lever pairs. The system chart on PDF pages 142–143 explicitly supplies their Standard Components grouping. It resolves part of the original general-component backlog below.
 
 **29 November source follow-up and contributor clarification:** PDF page 33 / printed page 30 lists **PD-7300 at 214 g including toe clip and toe strap**. The project owner [confirmed that this is one pedal](contributor-weights.md#pd-7300-weight-basis-clarified-on-29-november-2026). Its record now publishes 214 g with `weight_basis: "Single"`, citing both the original catalogue and that clarification. No pair total is calculated. This replaces the earlier decision to withhold the figure pending its basis.

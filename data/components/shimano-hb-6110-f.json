@@ -25,10 +25,20 @@
       "url": "https://www.goatsurfer.com/assets/Shimano_1981.pdf#page=32",
       "title": "Original Shimano catalogue archived as 1981, printed p. 31 / PDF p. 32: original Shimano 600 HB-6110 front/rear hub offering",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Shimano Bicycle System Components, April 1982, PDF page 66 / printed page 63: HB-6110 small-flange / HB-6120 large-flange front models: 36 holes, quick release, 100 mm OLD and M9 × 108 mm axle; skewer-free weight not established",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
-    "hub_position": "Front"
+    "hub_position": "Front",
+    "spoke_holes": 36,
+    "axle_type": "Quick release",
+    "over_locknut_dimension_mm": 100,
+    "axle_length_mm": 108,
+    "flange": "Small"
   },
   "weight_excludes_skewers": true
 }

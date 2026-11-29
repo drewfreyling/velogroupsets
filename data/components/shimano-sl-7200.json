@@ -20,9 +20,19 @@
       "url": "https://si.shimano.com/en/pdfs/ev/SL-7200-0338/EV-SL-7200-0338D.pdf",
       "title": "Shimano SL-7200 exploded view and replacement parts",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Shimano Bicycle System Components, April 1982, PDF page 45 / printed page 42: SL-7200 band mounting, 1⅛-inch clamp, friction shifting and down-tube position",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "mount": "Clamp",
+    "attachment_position": "Down tube",
+    "shift_mode": "Friction",
+    "clamp_diameter_in": 1.125,
+    "clamp_diameter_mm": 28.575
   }
 }

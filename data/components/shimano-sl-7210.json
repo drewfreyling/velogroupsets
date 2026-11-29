@@ -20,9 +20,17 @@
       "url": "https://si.shimano.com/en/pdfs/ev/SL-7210_7220-0528/EV-SL-7210_7220-0528.pdf",
       "title": "Shimano SL-7210 exploded view and replacement parts",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Shimano Bicycle System Components, April 1982, PDF page 45 / printed page 42: SL-7210 braze-on A mounting, friction shifting and down-tube position",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "mount": "Braze-on A",
+    "attachment_position": "Down tube",
+    "shift_mode": "Friction"
   }
 }

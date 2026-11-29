@@ -1,5 +1,7 @@
 # Shimano 600 EX: April 1982 catalogue review
 
+**29 November specification follow-up:** the [source recheck](shimano-1982-specifications-follow-up.md) confirms that PDF page 53 / printed page 50 explicitly names both RD-6200 and RD-6210 above the common 28T total / 28T largest / 13T front-difference specification. RD-6210 now records those published limits. The separate 190 g figure is explicitly restricted to the short-cage type and is not assigned to RD-6210.
+
 Reviewed on 21 November 2026 from the [original Shimano Bicycle System Components catalogue scan supplied by the project owner](https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view). The scan has 144 PDF pages; the final page states “© Apr. 1982 by Shimano Industrial Co., Ltd” and the print code `0482 C1/22M`. The PDF creation timestamp is not the publication date. The 600 EX section occupies printed pages 50–57 / PDF pages 53–60.
 
 This review adds ten records to the existing **600 EX 6200** group and fills the existing FD-6200 weight. The group now has thirteen records; the full catalogue has 1,427 components. Existing identities, group memberships and primary technical documents remain unchanged. No records are assigned to the later 6207 generation merely because their model numbers start with 62.

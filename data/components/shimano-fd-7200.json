@@ -25,9 +25,15 @@
       "url": "https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_june_1984_-_page_41.html",
       "title": "Shimano Bicycle System Components, June 1984, page 41: FD-7200/7210 shared 102 g figure and different mounting assemblies",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Shimano Bicycle System Components, April 1982, PDF page 44 / printed page 41: FD-7200 band and FD-7210 braze-on models: shared 14T front capacity; separate mounts retained",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
-    "mount": "Clamp"
+    "mount": "Clamp",
+    "capacity_teeth": 14
   }
 }

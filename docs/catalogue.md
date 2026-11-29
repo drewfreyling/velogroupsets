@@ -273,6 +273,8 @@ The [dealer-manual source index and review](shimano-dealer-manuals.md) preserves
 
 ## MTB and gravel coverage
 
+The [1982 specification follow-up](shimano-1982-specifications-follow-up.md) adds or corrects 43 values across 15 existing Shimano records, including the explicitly shared RD-6101 and RD-6210 capacity references, other derailleur limits, control mounting details and hub dimensions.
+
 The [calculated MTB crankset review](shimano-calculated-mtb-crank-weights.md) fills FC-M770 and FC-M660 and adds FC-M665, using matching BB-inclusive and standalone BB figures from the 2009 manual. Calculations, 175 mm reference lengths, chainrings and guard configurations remain explicit.
 
 The [Shimano MTB and GRX source guide](shimano-mtb.md) documents 65 MTB series and four GRX offerings, conservative reference dates, the first 32 component records, and remaining gaps. Series records do not imply complete component coverage.

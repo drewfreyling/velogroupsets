@@ -14,13 +14,15 @@
   "sources": [
     {
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
-      "title": "Shimano Bicycle System Components, 1982, PDF page 65 / printed page 62: SL-6100 identity, configuration and listed specifications",
-      "retrieved_on": "2026-11-22"
+      "title": "Shimano Bicycle System Components, April 1982, PDF page 65 / printed page 62: SL-6100 friction downtube pair and 1⅛-inch band; attachment position distinguished from mount",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "mount": "Down tube",
-    "clamp_diameter_mm": 28.575
+    "mount": "Clamp",
+    "clamp_diameter_mm": 28.575,
+    "attachment_position": "Down tube",
+    "shift_mode": "Friction"
   }
 }

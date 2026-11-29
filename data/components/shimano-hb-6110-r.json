@@ -14,8 +14,8 @@
   "sources": [
     {
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
-      "title": "Shimano Bicycle System Components, 1982, PDF page 66 / printed page 63: HB-6110 identity, configuration and listed specifications",
-      "retrieved_on": "2026-11-22"
+      "title": "Shimano Bicycle System Components, April 1982, PDF page 66 / printed page 63: HB-6110 / HB-6120 rear models: 36 holes, quick release; 5-speed 120 mm OLD / 131 mm axle and 6-speed 126 mm OLD / 137 mm axle; skewer-free weight not established",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -27,7 +27,10 @@
     "available_rear_speeds": [
       5,
       6
-    ]
+    ],
+    "spoke_holes": 36,
+    "axle_type": "Quick release",
+    "axle_configuration": "5-speed: 120 mm over-locknut dimension, M10 × 131 mm axle; 6-speed: 126 mm over-locknut dimension, M10 × 137 mm axle"
   },
   "weight_excludes_skewers": true
 }
