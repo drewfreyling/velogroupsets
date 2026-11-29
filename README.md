@@ -232,7 +232,7 @@ Keep OpenTofu alongside the application in `infra/opentofu/` so infrastructure a
 | Wrangler + GitHub Actions | Worker definition and code, static assets, runtime bindings/configuration, and application deployment |
 | Database migration tooling | D1 tables, indexes, and schema changes in `db/migrations/` |
 
-Each resource or setting must have one owner. OpenTofu provisions databases/buckets; Wrangler references their IDs/names as bindings. Keep OpenTofu state in a secured remote backend with locking, separate staging and production state, and no state or credentials in Git. Commit the OpenTofu dependency lock file and only non-secret environment inputs. Private R2 stores encrypted state, plans, and snapshots with separate staging/production keys. GitHub Actions runs OpenTofu, verifies backend locking, and requires environment approval before applying the saved plan. See [the bootstrap guide](infra/README.md#bootstrap-the-state-bucket).
+Each resource or setting must have one owner. OpenTofu provisions databases and buckets. Wrangler references them as bindings. Private R2 buckets store encrypted OpenTofu state, plans, and snapshots with separate credentials for staging and production. Commit the OpenTofu dependency lock file and non-secret environment inputs. GitHub Actions verifies backend locking and uses GitHub environment approvals for credential-bearing planning jobs and applies. See [the bootstrap guide](infra/README.md#bootstrap-the-state-buckets).
 
 See [infrastructure and deployment](docs/architecture.md#infrastructure-and-deployment) for the proposed OpenTofu layout, ownership boundaries, imports, and plan/apply workflow.
 
