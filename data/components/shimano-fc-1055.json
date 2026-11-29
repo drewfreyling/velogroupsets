@@ -33,6 +33,7 @@
     }
   ],
   "specifications": {
+    "front_speeds": 2,
     "crank_length_mm": 170,
     "chainrings_teeth": [
       52,
