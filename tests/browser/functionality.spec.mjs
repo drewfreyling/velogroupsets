@@ -1,5 +1,28 @@
 import { test, expect } from '@playwright/test';
 
+test('catalogue controls wait for filtering to load before accepting input', async ({page}) => {
+  let release;
+  const scripts = new Promise(resolve => { release = resolve; });
+  await page.route('**/_astro/*.js', async route => { await scripts; await route.continue(); });
+  try {
+    await page.goto('/catalogue/?type=rear-derailleur', {waitUntil:'commit'});
+    const query = page.getByLabel('Search components');
+    await expect(query).toBeVisible();
+    await expect(query).toBeDisabled();
+    for (const label of ['Component type', 'Riding category', 'Groupset']) {
+      await expect(page.getByRole('combobox', {name:label,exact:true})).toBeDisabled();
+    }
+    await expect(page.getByRole('link', {name:'RD-R7000-GS',exact:true})).toBeVisible();
+    release();
+    await expect(query).toBeEnabled();
+    await expect(page.getByRole('combobox', {name:'Component type',exact:true})).toHaveValue('rear-derailleur');
+    await query.fill('RD-R7000-GS');
+    await expect(page.locator('#result-count')).toHaveText('1 component');
+    await expect(query).toHaveValue('RD-R7000-GS');
+    expect(new URL(page.url()).searchParams.get('q')).toBe('RD-R7000-GS');
+  } finally { release(); }
+});
+
 test('combine description search, type and groupset filters and restore them on reload', async ({page}) => {
   await page.goto('/catalogue/');
   const query = page.getByLabel('Search components');

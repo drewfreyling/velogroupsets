@@ -8,6 +8,8 @@ Tailwind CSS is the chosen UI styling system. Astro generates the frontend and c
 
 See the [colour and theme guide](design.md) for semantic colour tokens, the dark-mode toggle and contrast requirements.
 
+The catalogue search field, filter selects and buttons remain disabled until the filtering script has restored URL filters and attached its event handlers. This prevents input during page loading from being cleared by initialization. All component links and records remain readable while filters load and without JavaScript; the no-JavaScript notice explains that filtering requires JavaScript. Browser regression tests delay the catalogue module to check initialization and immediate search after navigation.
+
 ## Hierarchy and storage
 
 ```mermaid

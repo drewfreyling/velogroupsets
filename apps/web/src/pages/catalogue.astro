@@ -5,15 +5,15 @@ import { components, groupsets, types, categories, categoriesFor, manufacturerFo
 ---
 <Layout title="Component catalogue"><div class="wrap py-12"><h1 class="text-5xl tracking-tight">Component catalogue</h1><p class="mt-5 text-muted">Search by model number, manufacturer or groupset. Filter by riding category and component type to narrow the results.</p>
   <form id="filters" class="panel mt-9 grid gap-5 p-6 md:grid-cols-2 xl:grid-cols-[2fr_1fr_1fr_1fr]" role="search">
-    <label class="text-xs font-semibold">Search components<input id="query" name="q" type="search" autocomplete="off" placeholder="Try FC-R7000 or Shimano…" class="mt-2 w-full rounded-lg border bg-surface px-4 py-3 text-base font-normal"/></label>
-    <label class="text-xs font-semibold">Component type<select id="type" name="type" class="mt-2 w-full rounded-lg border bg-surface px-3 py-3 text-base font-normal"><option value="">All component types</option>{types.map(t=><option value={t.const}>{t.title}</option>)}</select></label>
-    <label class="text-xs font-semibold">Riding category<select id="category" name="category" class="mt-2 w-full rounded-lg border bg-surface px-3 py-3 text-base font-normal"><option value="">All riding categories</option>{categories.map(c=><option value={c.const}>{c.title}</option>)}</select></label>
-    <label class="text-xs font-semibold">Groupset<select id="groupset" name="groupset" class="mt-2 w-full rounded-lg border bg-surface px-3 py-3 text-base font-normal"><option value="">All groupsets</option>{groupsets.map(g=><option value={g.id} data-category={g.category}>{manufacturerFor(g).name} {groupsetName(g)}</option>)}</select></label>
-    <button class="button md:hidden" type="submit">Search the catalogue</button>
+    <label class="text-xs font-semibold">Search components<input id="query" disabled name="q" type="search" autocomplete="off" placeholder="Try FC-R7000 or Shimano…" class="mt-2 w-full rounded-lg border bg-surface px-4 py-3 text-base font-normal"/></label>
+    <label class="text-xs font-semibold">Component type<select id="type" disabled name="type" class="mt-2 w-full rounded-lg border bg-surface px-3 py-3 text-base font-normal"><option value="">All component types</option>{types.map(t=><option value={t.const}>{t.title}</option>)}</select></label>
+    <label class="text-xs font-semibold">Riding category<select id="category" disabled name="category" class="mt-2 w-full rounded-lg border bg-surface px-3 py-3 text-base font-normal"><option value="">All riding categories</option>{categories.map(c=><option value={c.const}>{c.title}</option>)}</select></label>
+    <label class="text-xs font-semibold">Groupset<select id="groupset" disabled name="groupset" class="mt-2 w-full rounded-lg border bg-surface px-3 py-3 text-base font-normal"><option value="">All groupsets</option>{groupsets.map(g=><option value={g.id} data-category={g.category}>{manufacturerFor(g).name} {groupsetName(g)}</option>)}</select></label>
+    <button class="button md:hidden" type="submit" disabled>Search the catalogue</button>
   </form>
   <p id="result-count" class="my-6 text-sm text-muted" role="status" aria-live="polite">{components.length} components</p>
   <div class="divide-y divide-line border-y border-line" id="results">{components.map(c=><article class="grid grid-cols-1 items-center gap-4 py-6 sm:grid-cols-2" data-record data-categories={categoriesFor(c).join(' ')} data-groups={c.groupset_ids.join(' ')} data-type={c.type} data-search={`${c.name} ${modelNumbersFor(c).join(' ')} ${manufacturerFor(c).name} ${groupsets.filter(g=>c.groupset_ids.includes(g.id)).map(groupsetName).join(' ')}`.toLowerCase()}><div><h2 class="break-words font-mono text-lg font-semibold"><a class="text-link" href={componentUrl(c)}>{c.model_number}</a></h2><p class="mt-1 text-sm text-muted">{manufacturerFor(c).name} · {c.name}</p></div><div class="flex flex-wrap items-center justify-between gap-3"><p class="text-sm text-muted">{typeName(c.type)}</p><CompareButton component={c}/></div></article>)}</div>
-  <div id="empty" class="panel p-10 text-center" hidden><h2 class="text-2xl">No components found</h2><p class="mt-3 text-muted">No components match these filters. Clear the filters or try another model number.</p><button id="reset" class="button mt-5" type="button">Clear filters</button></div>
+  <div id="empty" class="panel p-10 text-center" hidden><h2 class="text-2xl">No components found</h2><p class="mt-3 text-muted">No components match these filters. Clear the filters or try another model number.</p><button id="reset" class="button mt-5" type="button" disabled>Clear filters</button></div>
   <noscript><p class="mt-6 text-muted">All components are listed above. Enable JavaScript to search and filter.</p></noscript>
 </div></Layout>
 <script>
@@ -45,4 +45,7 @@ import { components, groupsets, types, categories, categoriesFor, manufacturerFo
   form.addEventListener('submit',event=>{event.preventDefault();filter();});
   document.querySelector('#reset')!.addEventListener('click',()=>{form.reset();filter();query.focus();});
   window.addEventListener('popstate',()=>{restore();filter(false);});
+  // Reveal interactive controls only once URL restoration and handlers are ready.
+  for (const control of form.querySelectorAll<HTMLInputElement | HTMLSelectElement | HTMLButtonElement>('input, select, button')) control.disabled = false;
+  document.querySelector<HTMLButtonElement>('#reset')!.disabled = false;
 </script>
