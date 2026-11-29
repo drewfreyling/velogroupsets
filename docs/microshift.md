@@ -37,7 +37,7 @@ Coverage in this first review follows this edition. The later [modern range revi
 Use the [weight guidelines](weights-guidelines.md). These weights are manufacturer catalogue references, not contributor measurements.
 
 - **Road rear derailleurs:** printed p. 24 supplies separate capacities, largest sprockets, 11T smallest sprockets and weights. A 25–32T range describes the allowed **largest** cassette sprocket, not the smallest. Front chainring difference stays null because the table does not specify it.
-- **Mounts:** front-derailleur band and braze-on options have separate identities. The F/B suffix selects the actual mount-specific table weight; a braze-on mass is not copied to a clamp model. Clamp references identify 34.9 mm. The source's smaller diameters require optional reducers; they are not separate weighed clamp configurations. Nine road mount variants remain unknown. Product pages sometimes omit the extra hyphen used before F/B in the technical table; component records follow the product-page spelling and cite both pages.
+- **Mounts:** front-derailleur band and braze-on options have separate identities. The F/B suffix selects the actual mount-specific table weight; a braze-on mass is not copied to a clamp model. Clamp references identify 34.9 mm. The source's smaller diameters require optional reducers; they are not separate weighed clamp configurations. Nine road mount variants were unknown in the original import; the [R8/R9 follow-up](#r8-and-r9-braze-on-front-derailleur-weights) fills four of those weights from explicit manufacturer product specifications. Product pages sometimes omit the extra hyphen used before F/B in the technical table; component records follow the product-page spelling and cite both pages.
 - **Shifters:** all 30 records represent complete left/right pairs. Printed pp. 5–11 and 18–20 illustrate the pairs and identify the relevant configurations; the technical tables give the corresponding model averages. These entries use published pair totals. The [revised shifter rule](weights-guidelines.md#shifters) also allows separately published matching left/right weights to be added; neither side may be inferred. The three MTB triple options SL-M860-3, SL-M850-3 and SL-M760-3 remain null because their numerical table entries are assigned to the double-chainring base models. SL-M861R was omitted from the first import under the former pair-only contract. The [single-control exception](weights-guidelines.md#shifters) now permits it as one right-hand 1×11 shifter: 104 g with its 22.2 mm clamp, sourced from printed pp. 17 and 26. The 87-record counts above describe the original import.
 - **Cassettes:** the two CS-G110 configurations are explicitly shown with XCD 11, and the five CS-H100 configurations with XLE 10. Each range has its own record, exact sprocket sequence and supplied lockring. Merely sharing cassette spacing does not establish membership in other ranges. The 11–40T and 11–42T ten-speed sequences omit 19T; they are not copied from the eleven-speed versions.
 - **Direct-mount front options:** this pass imports the documented band-mounted MTB versions. It does not relabel the separate direct-mount options as braze-on assemblies to fit the existing weight contract.
@@ -58,6 +58,21 @@ The detailed technical table is the selected numerical reference where the same 
 **RD-M46S** is explicitly named with 307 g and 35T capacity on printed p. 20. The option row on printed p. 25 instead names **RD-M48S**, with a 39T capacity spanning that part of the table. These identities are not silently merged: RD-M46S uses p. 20, its smallest-sprocket limit remains null, and no RD-M48S record is inferred. RD-M62L's product prose calls it a short cage despite its model suffix; its cage classification is omitted rather than inferred from the letter L. Its 285 g, 42T largest sprocket and 47T capacity come from the exact technical-table column.
 
 Earlier launch dates, additional mount-specific masses and later catalogue generations can be added when the corresponding manufacturer references are reviewed.
+
+## R8 and R9 braze-on front-derailleur weights
+
+Reviewed on **29 November 2026**. The manufacturer's product specifications give separate **F (braze-on)** and **B (band-clamp)** weights for four existing R8/R9 models. These explicit F figures fill gaps left by the 2016–2017 technical table, whose selected weight entries belong to the B mount.
+
+| Existing component | Reference configuration | Braze-on weight | Manufacturer source |
+| --- | --- | ---: | --- |
+| [FD-R252F](../data/components/microshift-fd-r252f.json) | R8, 2×8, braze-on, without clamp adapter | 100 g | [R8 double specifications](https://www.microshift.com/models/fd-r252/) |
+| [FD-R253F](../data/components/microshift-fd-r253f.json) | R8, 3×8, braze-on, without clamp adapter | 116 g | [R8 triple specifications](https://www.microshift.com/models/fd-r253/) |
+| [FD-R352F](../data/components/microshift-fd-r352f.json) | R9, 2×9, braze-on, without clamp adapter | 100 g | [R9 double specifications](https://www.microshift.com/models/fd-r352/) |
+| [FD-R353F](../data/components/microshift-fd-r353f.json) | R9, 3×9, braze-on, without clamp adapter | 115 g | [R9 triple specifications](https://www.microshift.com/models/fd-r353/) |
+
+The corresponding B figures are 126, 141, 125 and 140 g, respectively. They agree with the existing clamp references and are not used to calculate the braze-on weights. No clamp or adapter mass is estimated. These are manufacturer-listed reference figures, not contributor measurements.
+
+The product pages use F/B suffixes in their mounting rows and sometimes an extra hyphen or a finish suffix in headings. Each record keeps its existing model spelling, stable ID, groupset membership, mount and original technical-document link; the exact product page is added as the weight source. This review does not assign the figures to an undocumented clamp configuration, transfer them to other front derailleurs or change groupset introduction years. The table above describing the first 87-record import remains a historical snapshot.
 
 ## Acolyte 2025 component revisions
 

@@ -8,8 +8,8 @@
   ],
   "type": "front-derailleur",
   "model_number": "FD-R253F",
-  "weight_g": null,
-  "weight_description": "No mount-specific weight established for this braze-on variant; the selected technical table gives the other mount’s weight.",
+  "weight_g": 116,
+  "weight_description": "Manufacturer-listed 116 g for the FD-R253F braze-on 3×8 front derailleur, without a band-clamp adapter. The manufacturer product specification explicitly assigns this figure to the F (braze-on) mount and gives a separate B (clamp) weight; no clamp mass is estimated or deducted.",
   "technical_document": {
     "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=23",
     "title": "microSHIFT 2016–2017 catalogue, printed p. 22 (PDF p. 23): FD-R253F: manufacturer specifications",
@@ -18,13 +18,18 @@
   "sources": [
     {
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=23",
-      "title": "microSHIFT 2016–2017 catalogue, printed p. 22 (PDF p. 23): FD-R253F: manufacturer specifications and reference weight",
+      "title": "microSHIFT 2016–2017 catalogue, printed p. 22 (PDF p. 23): FD-R253F: manufacturer specifications and braze-on model identity; the technical-table weight belongs to the clamp variant",
       "retrieved_on": "2026-11-14"
     },
     {
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=11",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 10 (PDF p. 11): range membership, mount options and illustrated reference",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.microshift.com/models/fd-r253/",
+      "title": "microSHIFT FD-R253F manufacturer product specifications: 3×8 braze-on F mount, 116 g listed separately from the B clamp weight",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
