@@ -251,6 +251,8 @@ def validate_catalogue(catalogue):
                 failures.append(f"{kind}/{identifier}: duplicate slug within its manufacturer")
             slugs.add(scope)
             urls = [source["url"] for source in record["sources"]]
+            for reference in record.get('position_weights', {}).values():
+                urls.extend(source['url'] for source in reference['sources'])
             if kind == "manufacturers":
                 urls.append(record["website_url"])
             if kind == "components" and record["technical_document"] is not None:
@@ -267,6 +269,14 @@ def validate_catalogue(catalogue):
         return failures
     # Merged records reserve their previous IDs and manufacturer-scoped slugs.
     component_slugs = {(c['manufacturer_id'], c['slug']) for c in catalogue['components']}
+    caliper_models = {}
+    for component in catalogue['components']:
+        if component['type'] == 'brake-calipers':
+            key = (component['manufacturer_id'], component['model_number'])
+            caliper_models.setdefault(key, []).append(component)
+    for key, records in caliper_models.items():
+        if len(records) > 1 and any(c.get('specifications', {}).get('weight_basis') in ('Front', 'Rear') for c in records):
+            failures.append(f'brake-calipers/{key[1]}: combine front and rear references in one model record using position_weights')
     for component in catalogue['components']:
         for alias in component.get('aliases', []):
             if alias['id'] in ids:

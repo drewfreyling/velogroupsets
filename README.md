@@ -29,7 +29,7 @@ Each component requires a model number, a weight field with an identifying descr
 
 The initial component types are Crankset, Bottom Bracket, Front Derailleur, Rear Derailleur, Shifters, Brake Levers, Brake Calipers, Disc Brake Calipers, Disc Brake Rotors, Disc Brake Systems, Cassettes, Headset, Seatpost, Pedals, Front Hub, and Rear Hub.
 
-[Brake calipers](docs/brake-calipers.md) support sourced front/rear pair weights or separate front and rear records, including pads and mounting bolts. Unknown weights remain explicit.
+[Brake calipers](docs/brake-calipers.md) support sourced front/rear pair weights or separate front and rear weights in one model record, including pads and mounting bolts. Unknown weights remain explicit.
 
 [Disc brakes](docs/disc-brakes.md) distinguish calipers, diameter-specific rotors and complete hydraulic systems. Their weights identify the actual included hardware; a complete system weight is never presented as a caliper weight. The [MTB inventory review](docs/mtb-inventory-review.md) documents the expanded Shimano inventories, Eagle AXS controls and newly sourced crank references.
 

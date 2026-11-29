@@ -58,6 +58,23 @@ test('riding category is additive to groupsets and shared components keep their 
   assert.equal(read('components/shimano-rd-m6000-gs').data.weight_g,null);
 });
 
+test('caliper model API and search keep position references together without a fabricated pair total',()=>{
+  const record=validate('ComponentResponse',read('components/shimano-br-r8000')).data;
+  assert.equal(record.weight_g,null);
+  assert.equal(record.position_weights.front.weight_g,182);
+  assert.equal(record.position_weights.rear.weight_g,178);
+  const collection=read('components').data.filter(c=>c.manufacturer_id==='shimano'&&c.model_number==='BR-R8000');
+  assert.equal(collection.length,1);
+  const index=JSON.parse(readFileSync(new URL('../apps/web/dist/search-index.json',import.meta.url),'utf8'));
+  assert.deepEqual(index.filter(c=>c.model==='BR-R8000').map(c=>c.id),[record.id]);
+  assert.deepEqual(index.find(c=>c.id===record.id).position_weights,record.position_weights);
+  const check=ajv.compile({$ref:'urn:velogroupsets:api-contract#/components/schemas/Component'});
+  for(const field of ['sources','weight_description','includes_brake_pads','includes_mounting_bolts']){
+    const invalid=structuredClone(record);delete invalid.position_weights.front[field];
+    assert.equal(check(invalid),false,'Position reference requires '+field);
+  }
+});
+
 test('every public catalogue record requires a Git-derived modification date',()=>{
   for(const [resource,name] of [['manufacturers','Manufacturer'],['groupsets','Groupset'],['components','Component'],['component-types','ComponentType']]){
     const records=read(resource).data;
