@@ -8,8 +8,8 @@
   ],
   "type": "front-derailleur",
   "model_number": "FD-R552B",
-  "weight_g": null,
-  "weight_description": "No mount-specific weight established for this clamp variant; the selected technical table gives the other mount’s weight.",
+  "weight_g": 119,
+  "weight_description": "Manufacturer-listed 119 g for the complete FD-R552B 2×10 clamp-mounted front derailleur, 34.9 mm band. The source does not identify a finish-specific weight. The 2025 catalogue row explicitly pairs FD-R552-B, a 34.9 mm clamp specification and this mass (PDF page 23, printed page 41). This is the documented 34.9 mm reference, not a 31.8 mm reducer configuration or a weight transferred from the braze-on model. This 2025 weight reference lists 46–52T top chainrings; the existing 56T maximum specification comes from the older 2016–2017 catalogue and does not establish a 56T rating for the 2025 reference.",
   "technical_document": {
     "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=23",
     "title": "microSHIFT 2016–2017 catalogue, printed p. 22 (PDF p. 23): FD-R552B: manufacturer specifications",
@@ -18,13 +18,18 @@
   "sources": [
     {
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=23",
-      "title": "microSHIFT 2016–2017 catalogue, printed p. 22 (PDF p. 23): FD-R552B: manufacturer specifications and reference weight",
+      "title": "microSHIFT 2016–2017 catalogue, printed p. 22 (PDF p. 23): FD-R552B: manufacturer specifications and clamp model identity; the technical-table weight belongs to the braze-on variant",
       "retrieved_on": "2026-11-14"
     },
     {
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=8",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 7 (PDF p. 8): range membership, mount options and illustrated reference",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=23",
+      "title": "microSHIFT 2025 catalogue, PDF page 23 / printed page 41: exact FD-R552-B 2×10 model, 34.9 mm clamp reference and manufacturer-listed 119 g",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
