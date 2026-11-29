@@ -2,6 +2,12 @@
 
 These notes preserve weight reports and distinguish them from manufacturer specifications. Follow the [weight guidelines](weights-guidelines.md) when supplying further details.
 
+## PD-7200 weight basis clarified on 29 November 2026
+
+The project owner confirmed that **173 g is for one [PD-7200 pedal](../data/components/shimano-pd-7200.json)**, including the toe clip and strap. The figure is manufacturer-listed in the 1981 catalogue and the [April 1982 catalogue, PDF page 49 / printed page 46](https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view); the contributor clarification identifies its single-pedal basis. It is not a new personal measurement or an explicit printed single/pair statement in the catalogue. The 1982 page lists a steel toe clip and an optional light-alloy clip but does not identify the weighed clip size.
+
+The record now uses `weight_g: 173` and `specifications.weight_basis: "Single"`. Its stable ID and URL are preserved. No pair total is calculated, and this confirmation is not applied to other pedal models.
+
 ## PD-7300 weight basis clarified on 29 November 2026
 
 The project owner confirmed that the [PD-7300](../data/components/shimano-pd-7300.json) **214 g** reference is for **one pedal**, including the toe clip and toe strap. The weight comes from Shimano's [April 1982 catalogue, PDF page 33 / printed page 30](https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view); the contributor clarification establishes its single-pedal basis. This is not a new personal measurement or an explicitly printed single/pair statement in the catalogue. The June 1984 reference identifies a size L toe clip.

@@ -1,7 +1,7 @@
 {
   "id": "shimano-fc-7200",
   "slug": "fc-7200",
-  "name": "Dura-Ace crankset",
+  "name": "Dura-Ace EX double crankset",
   "manufacturer_id": "shimano",
   "groupset_ids": [
     "shimano-dura-ace-ex-7200"
@@ -9,7 +9,7 @@
   "type": "crankset",
   "model_number": "FC-7200",
   "weight_g": null,
-  "weight_description": "A configuration-specific weight has not yet been sourced.",
+  "weight_description": "Crankset-only weight not yet sourced. The April 1982 catalogue, PDF page 48 / printed page 45, identifies the double crankset, available arm lengths and chainring options, and matching BB-7500, but gives no weight. Available options are not a weighed configuration; no FC-7300 figure or assumed bottom-bracket deduction is substituted.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/FC-7200-0375/EV-FC-7200-0375B.pdf",
     "title": "Shimano FC-7200 exploded view and replacement parts",
@@ -20,6 +20,51 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-7200-0375/EV-FC-7200-0375B.pdf",
       "title": "Shimano FC-7200 exploded view and replacement parts",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Shimano Bicycle System Components, April 1982, PDF page 48 / printed page 45: FC-7200 double, crank-length/chainring options, DD pedal thread, BB-7500 spindle/shell combinations and cup threads; no weight listed",
+      "retrieved_on": "2026-11-29"
     }
-  ]
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      172.5,
+      175
+    ],
+    "available_inner_chainrings_teeth": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "available_outer_chainrings_teeth": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "crank_type": "Cotterless",
+    "crank_material": "Anodized light alloy",
+    "chainring_material": "Anodized light alloy",
+    "chain_size": "1/2 × 3/32 inch",
+    "pedal_thread": "BC 1 inch × 24 TPI",
+    "required_pedal_model": "PD-7200",
+    "bottom_bracket_model": "BB-7500",
+    "bottom_bracket_reference": "68 mm shell: 107 mm spindle; 70 mm shell: 109 mm spindle",
+    "available_bottom_bracket_cup_threads": [
+      "English 1.37 inch × 24 TPI",
+      "French 35 × 1.0 mm",
+      "Italian 36 mm × 24 TPI (available by request)"
+    ],
+    "includes_bottom_bracket": false
+  }
 }

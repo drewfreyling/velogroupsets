@@ -23,7 +23,7 @@ SL-BC10’s pair figure is explicit in both editions. The 1981 catalogue also id
 | Existing range | Additions |
 | --- | --- |
 | Original Dura-Ace | RD-7100, FD-7100, FC-7110, BB-7200, HP-7100, HB-7120 front/rear |
-| Dura-Ace EX | PD-7200 pedal pair |
+| Dura-Ace EX | PD-7200 pedal; originally withheld, now 173 g for one pedal following the owner's 29 November clarification |
 | Dura-Ace AX | FD-7322 oval C-tube front derailleur; SP-7322 oval E-tube seatpost |
 | Original Shimano 600 | RD-6100, RD-6101, SL-6100, SL-QB11, SL-BC10, HB-6120 front/rear and HB-6110 rear |
 | Shimano 600 AX | SP-6322 oval E-tube seatpost |
@@ -47,7 +47,7 @@ The five new hub records remain unweighed because the QR assembly references do 
 
 The generic AX braze-on front-derailleur figure does not select FD-7322’s oval C mounting. SP-7322/SP-6322 do not inherit adjacent round/semi-oval seatpost weights. FD-AX10 lists body and separate cable-guide figures with more than one inlet size; no complete mount-specific total is inferred.
 
-SL-6100/SL-QB11, the Adamas mounting variants and SL-AT12 remain unknown because their figures do not explicitly establish complete-pair weights for the selected models. PD-7200’s 173 g reference includes a toe clip and strap but does not establish a complete pedal pair. SL-AX10’s 140 g is labelled as a bracket figure, not a complete-pair total.
+SL-6100/SL-QB11, the Adamas mounting variants and SL-AT12 remain unknown because their figures do not explicitly establish complete-pair weights for the selected models. PD-7200’s 173 g reference includes a toe clip and strap; the [owner confirmed on 29 November](contributor-weights.md#pd-7200-weight-basis-clarified-on-29-november-2026) that it is one pedal, and the record now publishes that single-pedal reference. SL-AX10’s 140 g is labelled as a bracket figure, not a complete-pair total.
 
 Unlike the earlier combined front/rear Positron console, **SL-AX10 explicitly has separate front and rear levers**, shown in the original parts list. It therefore fits the existing pair model without a schema change. No console-specific or BMX category/type extension is introduced.
 

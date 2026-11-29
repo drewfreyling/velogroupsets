@@ -114,4 +114,4 @@ The [early Shimano import](shimano-early-catalogue-import.md) adds eleven origin
 
 ## 1981–82 component follow-up
 
-The [22 November follow-up](shimano-early-followup-2026-11-22.md) adds RD-7100 (174 g), FD-7100 (110 g with its identified clamp), the FC-7110/BB-7200 assemblies, HP-7100 and large-flange HB-7120 hubs. PD-7200 and the FD-7322/SP-7322 oval variants are also included with unknown weights. These period availability references do not date the numbered models to the 1973 launch.
+The [22 November follow-up](shimano-early-followup-2026-11-22.md) adds RD-7100 (174 g), FD-7100 (110 g with its identified clamp), the FC-7110/BB-7200 assemblies, HP-7100 and large-flange HB-7120 hubs. PD-7200 was initially unweighed and now records **173 g for one pedal including toe clip and strap**, following the [owner's 29 November clarification](contributor-weights.md#pd-7200-weight-basis-clarified-on-29-november-2026). The FD-7322/SP-7322 oval variants retain unknown weights. These period availability references do not date the numbered models to the 1973 launch.
