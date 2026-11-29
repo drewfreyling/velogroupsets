@@ -9,8 +9,8 @@
   ],
   "type": "bottom-bracket",
   "model_number": "BB-ES70",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the manufacturer technical note identifies BB-ES70 and its spline geometry but does not publish an assembly weight. Different spline engagement on BB-M950 / BB-M952 is not treated as interchangeable.",
+  "weight_g": 255,
+  "weight_description": "Manufacturer-listed 255 g for the complete BB-ES70 eight-spline bottom-bracket assembly. The 2000 table publishes a shared average across BB-ES70 / BB-ES70-E columns with 113/118 mm spindle options; it does not identify one weighed spindle length or shell/thread variant. No option is selected as the actual measurement, no crankset mass is included and no weight is derived by subtraction.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2001_Shimano_STI.pdf#page=60",
     "title": "Shimano 2001 STI technical manual, PDF page 60 / printed page 66: BB-ES70 dimensions explicitly described for Deore XT/LX; eight serrations with 9 mm engagement, distinct from BB-M950 / BB-M952",
@@ -21,10 +21,25 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2001_Shimano_STI.pdf#page=60",
       "title": "Shimano 2001 STI technical manual, PDF page 60 / printed page 66: BB-ES70 dimensions explicitly described for Deore XT/LX; eight serrations with 9 mm engagement, distinct from BB-M950 / BB-M952",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2000_Shimano_Trade_Sales_Support_Manual.pdf#page=22",
+      "title": "Shimano 2000 Trade Sales Support Manual, PDF page 22 / printed page 20: BB-ES70 / BB-ES70-E model columns, shared 255 g average and separately specified spindle/shell options",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
     "spindle_interface": "8-spline",
-    "spline_length_mm": 9
+    "spline_length_mm": 9,
+    "interface": "8-spline",
+    "available_spindle_lengths_mm": [
+      113,
+      118
+    ],
+    "available_shell_widths_mm": [
+      68,
+      70,
+      73
+    ]
   }
 }

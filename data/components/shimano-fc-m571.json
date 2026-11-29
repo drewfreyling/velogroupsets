@@ -8,8 +8,8 @@
   ],
   "type": "crankset",
   "model_number": "FC-M571",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: selected 170 mm, 44/32/22T crankset reference excluding bottom bracket. The service table does not publish a crankset mass.",
+  "weight_g": 656,
+  "weight_description": "Manufacturer-listed 656 g for the exact FC-M571 triple crankset with 175 mm arms and 44/32/22T chainrings, excluding the separately listed bottom bracket. This selects the published 175 mm weight reference rather than estimating a weight for the previously unweighed 170 mm option. Chain-guard inclusion is not specified in the weight row.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2004_Shimano_STI.pdf#page=134",
     "title": "Shimano 2004 STI technical manual, PDF page 134 / printed page 130: XT / LX named-series front-drive table: exact crank models, 44/32/22T rings, 170 mm arm option and separate bottom brackets",
@@ -20,16 +20,29 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2004_Shimano_STI.pdf#page=134",
       "title": "Shimano 2004 STI technical manual, PDF page 134 / printed page 130: XT / LX named-series front-drive table: exact crank models, 44/32/22T rings, 170 mm arm option and separate bottom brackets",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2000_Shimano_Trade_Sales_Support_Manual.pdf#page=22",
+      "title": "Shimano 2000 Trade Sales Support Manual, PDF page 22 / printed page 20: exact FC-M571 column, 656 g at 175 mm and 44/32/22T, 104/64 mm BCD, bottom brackets listed separately",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
-    "crank_length_mm": 170,
+    "crank_length_mm": 175,
     "chainrings_teeth": [
       44,
       32,
       22
     ],
     "includes_bottom_bracket": false,
-    "front_speeds": 3
+    "front_speeds": 3,
+    "bolt_circle_diameters_mm": [
+      104,
+      64
+    ],
+    "available_crank_lengths_mm": [
+      170,
+      175
+    ]
   }
 }

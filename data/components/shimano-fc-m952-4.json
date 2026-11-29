@@ -1,0 +1,44 @@
+{
+  "id": "shimano-fc-m952-4",
+  "slug": "fc-m952-4",
+  "name": "XTR four-arm triple crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m950"
+  ],
+  "type": "crankset",
+  "model_number": "FC-M952-4",
+  "weight_g": 685,
+  "weight_description": "Manufacturer-listed 685 g for the four-arm FC-M952-4 crankset with 175 mm crank arms and 46/34/24T chainrings, excluding the separately listed bottom bracket. Other arm lengths or ring combinations do not inherit this weight.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/FC-M952-4-1757/EV-FC-M952-4-1757.pdf",
+    "title": "Shimano FC-M952-4 manufacturer exploded view: exact four-arm identity, left/right crank arms, ring sizes and BCDs",
+    "retrieved_on": "2026-11-29"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-M952-4-1757/EV-FC-M952-4-1757.pdf",
+      "title": "Shimano FC-M952-4 manufacturer exploded view: exact four-arm identity, left/right crank arms, ring sizes and BCDs",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2000_Shimano_Trade_Sales_Support_Manual.pdf#page=22",
+      "title": "Shimano 2000 Trade Sales Support Manual, PDF page 22 / printed page 20: FC-M952 four-arm exact column, 685 g at 175 mm, complete ring combination and BCDs, named manufacturer range and separate bottom-bracket row",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "crank_length_mm": 175,
+    "chainrings_teeth": [
+      46,
+      34,
+      24
+    ],
+    "includes_bottom_bracket": false,
+    "bolt_circle_diameters_mm": [
+      112,
+      68
+    ],
+    "front_speeds": 3
+  }
+}

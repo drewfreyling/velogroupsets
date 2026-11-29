@@ -181,3 +181,5 @@ The [2008 rear derailleur review](shimano-2008-rear-weights.md) fills both RD-M9
 The [2008 control, hub and pedal review](shimano-2008-controls-hub-pedals.md) adds five weighted Deore XT/XTR records: two complete Dual Control pairs, BL-M975 brake levers, PD-M770 pedals and the HB-M776-L through-axle hub, with pair labels and lockring/skewer qualifications.
 
 The [SRAM Eagle cassette revision review](sram-eagle-cassette-revision-weights.md) adds the exact A1 XG-1299/XG-1295 10–50T references and the B1 XG-1295 10–52T reference, preserving the existing A3 records and their unresolved weights.
+
+The [2000 crankset and bottom-bracket review](shimano-2000-crank-bottom-bracket-weights.md) fills FC-M571, FC-M510 and BB-ES70 weights and adds FC-M570-5 plus both four-/five-arm FC-M952 references, with actual 175 mm lengths, ring combinations, BCDs and separate bottom-bracket averages.

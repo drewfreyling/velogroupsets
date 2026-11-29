@@ -1,0 +1,44 @@
+{
+  "id": "shimano-fc-m570-5",
+  "slug": "fc-m570-5",
+  "name": "Deore LX five-arm triple crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-lx-m570"
+  ],
+  "type": "crankset",
+  "model_number": "FC-M570-5",
+  "weight_g": 749,
+  "weight_description": "Manufacturer-listed 749 g for the five-arm FC-M570-5 crankset with 175 mm crank arms and 44/32/22T chainrings, excluding the separately listed bottom bracket. Other arm lengths or ring combinations do not inherit this weight.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/FC-M570-5-1764/EV-FC-M570-5-1764.pdf",
+    "title": "Shimano FC-M570-5 manufacturer exploded view: exact five-arm identity, left/right crank arms, ring sizes and BCDs",
+    "retrieved_on": "2026-11-29"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-M570-5-1764/EV-FC-M570-5-1764.pdf",
+      "title": "Shimano FC-M570-5 manufacturer exploded view: exact five-arm identity, left/right crank arms, ring sizes and BCDs",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2000_Shimano_Trade_Sales_Support_Manual.pdf#page=22",
+      "title": "Shimano 2000 Trade Sales Support Manual, PDF page 22 / printed page 20: FC-M570-5 exact column, 749 g at 175 mm, complete ring combination and BCDs, named manufacturer range and separate bottom-bracket row",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "crank_length_mm": 175,
+    "chainrings_teeth": [
+      44,
+      32,
+      22
+    ],
+    "includes_bottom_bracket": false,
+    "bolt_circle_diameters_mm": [
+      94,
+      58
+    ],
+    "front_speeds": 3
+  }
+}

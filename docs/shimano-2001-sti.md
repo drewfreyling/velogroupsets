@@ -45,6 +45,8 @@ The [front-drive service table, PDF page 136 / printed page 142](https://na.s-te
 
 The FC-M510 suffix variants added in the [2003 review](shimano-2003-sti.md) remain distinct. The newly sourced base/K crank lengths are not transferred to FC-M510-O or FC-M510-KO without an exact-model reference.
 
+The subsequent [2000 crankset and bottom-bracket weight review](shimano-2000-crank-bottom-bracket-weights.md) fills BB-ES70's manufacturer-listed average and selects the published 175 mm FC-M510 weight reference. The earlier 170 mm option remains available; FC-M510-K keeps its own unweighed configuration. The service tables above remain identification/dimension evidence rather than weight sources.
+
 ## Further source limits
 
 The manual also contains older road hub tables, wheel specifications, flat-bar road controls, pedal instructions and hybrid/Nexave systems. Those sections are follow-up leads, not a claim of complete review. Whole-wheel masses are not bare-hub masses; generic pedal compatibility does not assign a pedal to an arbitrary groupset; hybrid assemblies are not forced into road or MTB. The selected pages do not establish a new compliant component weight.
