@@ -1,5 +1,7 @@
 # Shimano April 1982: full catalogue gap review
 
+**29 November brake follow-up:** the [Standard Components review](shimano-standard-components-1982.md) adds 16 explicit pair weights from PDF pages 114–116 / printed pages 111–113: eight Tourney caliper configurations and eight generic brake-lever pairs. The system chart on PDF pages 142–143 explicitly supplies their Standard Components grouping. It resolves part of the original general-component backlog below.
+
 **29 November source follow-up and contributor clarification:** PDF page 33 / printed page 30 lists **PD-7300 at 214 g including toe clip and toe strap**. The project owner [confirmed that this is one pedal](contributor-weights.md#pd-7300-weight-basis-clarified-on-29-november-2026). Its record now publishes 214 g with `weight_basis: "Single"`, citing both the original catalogue and that clarification. No pair total is calculated. This replaces the earlier decision to withhold the figure pending its basis.
 
 **29 November calculated crankset reference:** the owner also approved subtracting the explicitly listed BB weight from its matching complete-assembly figure. PDF page 32 / printed page 29 gives FC-7300 / BB-7500 at 909 g for 170 mm arms and 52/42T rings, with BB parts separately listed at 256 g. FC-7300 now records **653 g calculated: 909 g − 256 g**, excluding the bottom bracket, with both input values and the calculation method retained. See the [crankset weight guidelines](weights-guidelines.md#cranksets).

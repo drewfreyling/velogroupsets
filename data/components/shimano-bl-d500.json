@@ -1,0 +1,33 @@
+{
+  "id": "shimano-bl-d500",
+  "slug": "bl-d500",
+  "name": "Dual Extension brake-lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-standard-components-1982"
+  ],
+  "type": "brake-levers",
+  "model_number": "BL-D500",
+  "weight_g": 274,
+  "weight_description": "Manufacturer-listed 274 g pair weight. Complete left/right Dual Extension Lever pair; 22.2 mm and 23.8 mm clamp options are listed, but the weighed clamp option is not identified. Cable/housing inclusion is unspecified.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Shimano Bicycle System Components, April 1982, PDF page 116 / printed page 113: BL-D500: explicit 274 g left/right pair weight, clamp options and assembly/cover configuration",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Shimano Bicycle System Components, April 1982, PDF page 143 / printed page 140: Standard Components system-chart continuation: exact Tourney caliper and general brake-lever model options; grouping heading on PDF page 142 / printed page 139",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "available_clamp_diameters_mm": [
+      22.2,
+      23.8
+    ]
+  }
+}

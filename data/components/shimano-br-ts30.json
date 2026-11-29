@@ -1,0 +1,38 @@
+{
+  "id": "shimano-br-ts30",
+  "slug": "br-ts30",
+  "name": "Tourney side pull caliper pair (CS-S72, 54–72 mm)",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-standard-components-1982"
+  ],
+  "type": "brake-calipers",
+  "model_number": "BR-TS30",
+  "weight_g": 309,
+  "weight_description": "Manufacturer-listed complete front/rear BR-TS30 caliper pair, CS-S72 type with 54–72 mm reach and Synpul mechanism and quick release: 309 g. Includes the standard brake pads and mounting bolts shown in the catalogue assembly. The weight table explicitly states pair; it is not applied to another reach variant. Cable/hanger inclusion is not separately specified.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Shimano Bicycle System Components, April 1982, PDF page 114 / printed page 111: BR-TS30 CS-S72, 54–72 mm reach, explicit 309 g pair weight and complete factory assembly with pads and front/rear mounting bolts",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Shimano Bicycle System Components, April 1982, PDF page 143 / printed page 140: Standard Components system-chart continuation: exact Tourney caliper and general brake-lever model options; grouping heading on PDF page 142 / printed page 139",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "manufacturer_type": "CS-S72",
+    "reach_range_mm": [
+      54,
+      72
+    ],
+    "actuation": "Side pull",
+    "quick_release": true
+  }
+}

@@ -12,14 +12,14 @@
   "weight_description": "Weight not yet sourced for the complete front and rear pair, 57-type calipers with brake pads and mounting bolts. The published 360 g figure applies only to the 49-type pair.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/BR-1055-1031/EV-BR-1055-1031A.pdf",
-    "title": "Shimano BR-1055 exploded view: caliper variants, factory brake shoes and mounting hardware",
-    "retrieved_on": "2026-11-14"
+    "title": "Shimano EV-BR-1055-1031A: single-pivot caliper assembly; 49-type 39–50 mm and 57-type 47–58 mm adjustment ranges; standard pads and mounting hardware",
+    "retrieved_on": "2026-11-29"
   },
   "sources": [
     {
       "url": "https://si.shimano.com/en/pdfs/ev/BR-1055-1031/EV-BR-1055-1031A.pdf",
-      "title": "Shimano BR-1055 exploded view: caliper variants, factory brake shoes and mounting hardware",
-      "retrieved_on": "2026-11-14"
+      "title": "Shimano EV-BR-1055-1031A: single-pivot caliper assembly; 49-type 39–50 mm and 57-type 47–58 mm adjustment ranges; standard pads and mounting hardware",
+      "retrieved_on": "2026-11-29"
     },
     {
       "url": "https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_24.html",
@@ -29,11 +29,12 @@
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "brake_type": "Super SLR dual pivot rim brake",
+    "brake_type": "Super SLR single pivot rim brake",
     "nominal_reach_mm": 57,
     "reach_range_mm": [
       47,
       58
-    ]
+    ],
+    "reach_note": "57-type means 57 mm nominal reach. Shimano EV-BR-1055-1031A explicitly gives an actual adjustment range of 47–58 mm; the type number is not the adjustment-range maximum."
   }
 }

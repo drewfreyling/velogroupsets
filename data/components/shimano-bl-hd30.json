@@ -1,0 +1,33 @@
+{
+  "id": "shimano-bl-hd30",
+  "slug": "bl-hd30",
+  "name": "Hooded brake-lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-standard-components-1982"
+  ],
+  "type": "brake-levers",
+  "model_number": "BL-HD30",
+  "weight_g": 100,
+  "weight_description": "Manufacturer-listed 100 g pair weight. Complete left/right hooded-lever pair; 22.2 mm and 23.8 mm clamp options are listed, but the weighed clamp option and cover inclusion are not separately identified. Cable/housing inclusion is unspecified.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Shimano Bicycle System Components, April 1982, PDF page 116 / printed page 113: BL-HD30: explicit 100 g left/right pair weight, clamp options and assembly/cover configuration",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Shimano Bicycle System Components, April 1982, PDF page 143 / printed page 140: Standard Components system-chart continuation: exact Tourney caliper and general brake-lever model options; grouping heading on PDF page 142 / printed page 139",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "available_clamp_diameters_mm": [
+      22.2,
+      23.8
+    ]
+  }
+}

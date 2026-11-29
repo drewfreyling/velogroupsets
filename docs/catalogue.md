@@ -301,4 +301,6 @@ The [MTB inventory and crankset review](mtb-inventory-review.md) expands existin
 
 ## Components without technical-document links
 
+The [1982 Standard Components brake review](shimano-standard-components-1982.md) adds 16 manufacturer-listed caliper/lever pair weights, retaining exact reach and cover configurations. A manufacturer-defined catalogue grouping supplies their navigation membership without assigning generic period components to the later Tourney A070 range.
+
 The owner approved components without matching technical-document links on 21 November 2026. The field remains required and uses explicit `null`; sources remain required and weight/configuration rules are unchanged. Component pages explain that no technical document is linked and display the actual source citations. Existing document links and stable component identities are preserved. The [early Shimano import](shimano-early-catalogue-import.md) applies this policy to the reviewed 1973 and June 1978 ranges.

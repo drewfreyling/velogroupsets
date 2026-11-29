@@ -1,0 +1,37 @@
+{
+  "id": "shimano-br-ts40-cs-s88",
+  "slug": "br-ts40-cs-s88",
+  "name": "Tourney side pull caliper pair (CS-S88, 70–88 mm)",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-standard-components-1982"
+  ],
+  "type": "brake-calipers",
+  "model_number": "BR-TS40",
+  "weight_g": 325,
+  "weight_description": "Manufacturer-listed complete front/rear BR-TS40 caliper pair, CS-S88 type with 70–88 mm reach and Synpul mechanism: 325 g. Includes the standard brake pads and mounting bolts shown in the catalogue assembly. The weight table explicitly states pair; it is not applied to another reach variant. Cable/hanger inclusion is not separately specified.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Shimano Bicycle System Components, April 1982, PDF page 114 / printed page 111: BR-TS40 CS-S88, 70–88 mm reach, explicit 325 g pair weight and complete factory assembly with pads and front/rear mounting bolts",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Shimano Bicycle System Components, April 1982, PDF page 143 / printed page 140: Standard Components system-chart continuation: exact Tourney caliper and general brake-lever model options; grouping heading on PDF page 142 / printed page 139",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "manufacturer_type": "CS-S88",
+    "reach_range_mm": [
+      70,
+      88
+    ],
+    "actuation": "Side pull"
+  }
+}

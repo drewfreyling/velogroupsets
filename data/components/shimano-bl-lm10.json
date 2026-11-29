@@ -1,0 +1,31 @@
+{
+  "id": "shimano-bl-lm10",
+  "slug": "bl-lm10",
+  "name": "Soft LM brake-lever pair without grips",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-standard-components-1982"
+  ],
+  "type": "brake-levers",
+  "model_number": "BL-LM10",
+  "weight_g": 128,
+  "weight_description": "Manufacturer-listed 128 g pair weight. Complete left/right Soft LM brake-lever pair with 22.2 mm handlebar clamps, excluding the separate grips. The catalogue explicitly lists the levers at 128 g per pair and grips separately at 124 g per pair; no subtraction or combined total is used. Cable/housing inclusion is unspecified.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Shimano Bicycle System Components, April 1982, PDF page 116 / printed page 113: BL-LM10: explicit 128 g left/right pair weight, clamp options and assembly/cover configuration",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Shimano Bicycle System Components, April 1982, PDF page 143 / printed page 140: Standard Components system-chart continuation: exact Tourney caliper and general brake-lever model options; grouping heading on PDF page 142 / printed page 139",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "clamp_diameter_mm": 22.2,
+    "includes_grips": false
+  }
+}

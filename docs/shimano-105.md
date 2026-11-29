@@ -65,7 +65,7 @@ The catalogue uses this direct measurement instead of the 1993 catalogue’s 427
 
 ## Additional brake calipers
 
-1050 now includes the original BR-1050-49 and BR-1050-57 single-pivot pairs; the December 1987 manufacturer catalogue gives **335 g for the 49 type only**. 105 SC includes the separate BR-1055-49 and BR-1055-57 dual-pivot pairs, with **360 g for the 49 type only** in the 1990 dealer manual. Both 57-type weights remain unknown.
+1050 now includes the original BR-1050-49 and BR-1050-57 single-pivot pairs; the December 1987 manufacturer catalogue gives **335 g for the 49 type only**. 105 SC includes the separate BR-1055-49 and BR-1055-57 Super SLR single-pivot pairs, with **360 g for the 49 type only** in the 1990 dealer manual. Both 57-type weights remain unknown. Shimano EV-BR-1055-1031A gives 39–50 mm adjustment for the nominal 49-type and 47–58 mm for the nominal 57-type.
 
 BR-5700 retains an unknown pair weight because the selected 2010–2011 specification table has no weight row. BR-5800 uses the explicit **388 g/pair** reference with standard R55C4 pads from the 2014–2015 specifications. Both include factory mounting hardware in the intended reference configuration. The [caliper source guide](brake-calipers.md#additional-shimano-road-calipers) records the exact publications and remaining gaps, including the later 105 SC BR-1056 revision.
 
