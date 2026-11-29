@@ -1,0 +1,40 @@
+{
+  "id": "shimano-pd-m770",
+  "slug": "pd-m770",
+  "name": "Deore XT SPD pedal pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m770"
+  ],
+  "type": "pedals",
+  "model_number": "PD-M770",
+  "weight_g": 350,
+  "weight_description": "Manufacturer-listed 350 g for the complete left/right PD-M770 dual-sided SPD pedal pair. The 2010 handbook explicitly labels Weight(pair); no single pedal is doubled. Cleat and reflector inclusion in this weight is unspecified.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/PD-M770-2704/EV-PD-M770-2704.pdf",
+    "title": "Shimano PD-M770 manufacturer exploded view: exact model and factory assemblies",
+    "retrieved_on": "2026-11-29"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/PD-M770-2704/EV-PD-M770-2704.pdf",
+      "title": "Shimano PD-M770 manufacturer exploded view: exact model and factory assemblies",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=75",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 75: Deore XT M770 product spread names ST-M770, ST-M775, PD-M770 and HB-M776",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2010_SPECIFICATION.pdf#page=143",
+      "title": "Shimano 2010 specification handbook, PDF page 143 / printed page 188: exact PD-M770 column, Weight(pair) 350 g",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "pedal_system": "SPD",
+    "pedal_binding": "Dual sided"
+  }
+}

@@ -177,3 +177,5 @@ The [MTB cassette, GS derailleur and crankset review](shimano-mtb-cassette-crank
 The [2007 rear derailleur, hub and pedal review](shimano-2007-rear-hub-pedal-weights.md) fills two RD-M971 weights and adds both RD-M761 cages, the 230 g HB-M976 front hub and the 325 g PD-M970 pedal pair, with publication differences and hardware exclusions recorded.
 
 The [2008 rear derailleur review](shimano-2008-rear-weights.md) fills both RD-M972 cage weights and the SGS RD-M530 reference, including its four previously unknown limits, while distinguishing blank neighbouring model cells and the GS capacity difference between publications.
+
+The [2008 control, hub and pedal review](shimano-2008-controls-hub-pedals.md) adds five weighted Deore XT/XTR records: two complete Dual Control pairs, BL-M975 brake levers, PD-M770 pedals and the HB-M776-L through-axle hub, with pair labels and lockring/skewer qualifications.

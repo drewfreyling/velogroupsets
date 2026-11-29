@@ -1,0 +1,46 @@
+{
+  "id": "shimano-hb-m776-l",
+  "slug": "hb-m776-l",
+  "name": "Deore XT black 20 mm through-axle front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m770"
+  ],
+  "type": "front-hub",
+  "model_number": "HB-M776-L",
+  "weight_g": 236,
+  "weight_description": "Manufacturer-listed 236 g for the complete black HB-M776-L Center Lock front hub, 20 mm through-axle design and 110 mm over-locknut width, including the rotor lockring and excluding skewers. The factory internal hub axle remains included; no axle or skewer mass is subtracted. The weighed spoke-hole variant is not specified.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/HB-M776-2703/EV-HB-M776-2703B.pdf",
+    "title": "Shimano HB-M776-L manufacturer exploded view: exact model and factory assemblies",
+    "retrieved_on": "2026-11-29"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HB-M776-2703/EV-HB-M776-2703B.pdf",
+      "title": "Shimano HB-M776-L manufacturer exploded view: exact model and factory assemblies",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=75",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 75: Deore XT M770 product spread names ST-M770, ST-M775, PD-M770 and HB-M776",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=194",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 194: HB-M776-L exact column, 20 mm through axle, 110 mm O.L.D., 32/36 hole options, 236 g with lockring under the without-QR hub footnote",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "axle_type": "20 mm through axle",
+    "rotor_mount": "Center Lock",
+    "over_locknut_dimension_mm": 110,
+    "spoke_hole_options": [
+      32,
+      36
+    ],
+    "includes_rotor_lockring": true
+  },
+  "weight_excludes_skewers": true
+}
