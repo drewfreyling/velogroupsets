@@ -20,6 +20,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=32",
       "title": "Shimano 1997 dealer sales/support manual, PDF/printed page 32: FC-MC36 exact model, STX-RC membership and 170 mm 42/32/22T reference",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/F320D/SI-F320D-000-00-ENG.pdf#page=1",
+      "title": "Shimano service instructions SI-F320D, PDF page 1: FC-MC36 in the shared 94/58 mm chainwheel row: sourced bolt circle diameters",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -29,6 +34,10 @@
       32,
       22
     ],
-    "front_speeds": 3
+    "front_speeds": 3,
+    "bolt_circle_diameters_mm": [
+      94,
+      58
+    ]
   }
 }

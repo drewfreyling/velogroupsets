@@ -20,6 +20,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1990_Dealer_Product_Manual.pdf#page=47",
       "title": "Shimano 1990 dealer product manual, PDF page 47 / printed page 44: FC-MT60-SG exact assembly, group and published reference configuration",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/T-30A/SI-T-30A-000-00-ENG.pdf#page=1",
+      "title": "Shimano service instructions T-30A, PDF page 1: explicitly named FC-MT60-SG, 110 mm outer/middle and 74 mm inner: sourced bolt circle diameters",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -30,6 +35,10 @@
       28
     ],
     "front_speeds": 3,
-    "includes_bottom_bracket": false
+    "includes_bottom_bracket": false,
+    "bolt_circle_diameters_mm": [
+      110,
+      74
+    ]
   }
 }

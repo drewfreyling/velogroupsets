@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2017_TRADE_SALES_SUPPORT_MANUAL.pdf#page=345",
       "title": "Shimano 2017 Trade Sales Support Manual, PDF/printed page 345: FC-5700, 756 g at 170 mm and 53/39T, without BB",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=127",
+      "title": "Shimano 2014–2015 specification handbook, PDF page 127 / printed page 124: exact FC-5700 P.C.D. row: sourced bolt circle diameter",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -34,6 +39,7 @@
     ],
     "rear_speeds": 10,
     "crank_length_mm": 170,
-    "includes_bottom_bracket": false
+    "includes_bottom_bracket": false,
+    "bolt_circle_diameter_mm": 130
   }
 }

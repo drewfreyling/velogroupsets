@@ -2,6 +2,8 @@
 
 Reviewed on **27 November 2026**. This pass adds explicit bolt circle diameters to **63 existing cranksets**, using each model’s original Shimano exploded view. The links below identify the exact drawing and PDF page. Scanned statements were visually checked after OCR; native-text statements were checked against the rendered drawing.
 
+The [29 November weight and BCD follow-up](weights-bcd-followup-2026-11-29.md) fills 14 further existing crankset dimensions from exact service-instruction model tables and adds a spindle-specific BB-7400 weight. The counts in this original review describe its own batch.
+
 Existing IDs, model numbers, groupset memberships, weights, weight descriptions and primary technical documents are unchanged. Unknown weights remain unknown. These are dimensional facts, not a claim of chainring interchangeability: bolt arrangement, ring shape and other manufacturer compatibility requirements still matter.
 
 ## Sourced diameters

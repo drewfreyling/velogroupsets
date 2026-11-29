@@ -25,7 +25,17 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1998_Shimano_Dealer_Sales_Support_Manual.pdf#page=34",
       "title": "Shimano 1998 dealer sales/support manual, PDF page 34: FC-M739 chainring options and weight-reference limitations",
       "retrieved_on": "2026-11-20"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/F530A/SI-F530A-000-00-ENG.pdf#page=1",
+      "title": "Shimano service instructions SI-F530A, PDF page 1: FC-M739-4 Arm column, distinct from the five-arm version: sourced bolt circle diameters",
+      "retrieved_on": "2026-11-29"
     }
   ],
-  "specifications": {}
+  "specifications": {
+    "bolt_circle_diameters_mm": [
+      104,
+      64
+    ]
+  }
 }

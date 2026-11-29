@@ -91,6 +91,8 @@ The original IDs, model spellings, memberships and primary technical-document li
 
 The 2025 Centos rows list **46–52T** top chainrings. The existing FD-R58B and FD-R552B maximum of **56T** comes from their older 2016–2017 specification; that historical field is retained and the newer weight descriptions disclose the difference. It must not be read as a 56T rating for the 2025 reference. No model-wide gearing equivalence is inferred from an unchanged base model number. FD-R68B remains unweighed because this reviewed publication does not establish its clamp-specific reference.
 
+The [29 November weight and BCD follow-up](weights-bcd-followup-2026-11-29.md#microshift-short-reach-control-pairs) adds two R10 short-reach control pairs at 456 g each, calculated from explicitly published left and right weights. The standard-reach records retain their own manufacturer references.
+
 ## Acolyte 2025 component revisions
 
 The [22 November MTB review](mtb-catalogue-followup-2026-11-22.md) adds nine weighted Acolyte records: two Ver.2 derailleurs, five single right-hand controls and two CS-H083 gearing variants. The original SpringLock derailleur remains unweighed and the existing 12–46T cassette retains 576 g. That batch brought the group to thirteen components; its 2021 documented availability does not date the later revisions to that year.

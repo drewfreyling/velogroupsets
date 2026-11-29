@@ -20,6 +20,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2000_Shimano_Trade_Sales_Support_Manual.pdf#page=22",
       "title": "Shimano 2000 trade sales/support manual, PDF page 22 / printed page 20: FC-M751, 647 g for 175 mm and 44/32/22T; BB-ES70 listed separately",
       "retrieved_on": "2026-11-20"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/F650F/SI-F650F-000-ENG.pdf#page=1",
+      "title": "Shimano service instructions SI-F650F, PDF page 1: exact FC-M751 chainwheel column: sourced bolt circle diameters",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -31,6 +36,10 @@
     ],
     "includes_bottom_bracket": false,
     "front_speeds": 3,
-    "reference_edition": "2000 trade sales/support manual"
+    "reference_edition": "2000 trade sales/support manual",
+    "bolt_circle_diameters_mm": [
+      104,
+      64
+    ]
   }
 }

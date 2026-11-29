@@ -30,6 +30,11 @@
       "url": "https://drive.google.com/file/d/1xB-btuu8aJkkBD1JzsDKX5ki0wtZ1U9_/view",
       "title": "Original Shimano 1986 catalogue (copyright August 1986), PDF page 8: standard FC-6207 672 g, 170 mm, 52/42T reference, separate from the Biopace reference on page 16",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/N-30/SI-N-30-000-00-ENG.pdf#page=1",
+      "title": "Shimano service instruction N-30, PDF page 1: FC-6207 gear setting pitch diameter: sourced bolt circle diameter",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -40,6 +45,7 @@
     ],
     "front_speeds": 2,
     "includes_bottom_bracket": false,
-    "chainring_shape": "Round"
+    "chainring_shape": "Round",
+    "bolt_circle_diameter_mm": 130
   }
 }

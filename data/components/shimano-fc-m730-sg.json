@@ -20,6 +20,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1991_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=54",
       "title": "Shimano 1991 dealer product manual, PDF page 54 / printed page 51: FC-M730-SG, 730 g for 170 mm and 46/36/26T; BB-M730 listed separately",
       "retrieved_on": "2026-11-20"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/T-30A/SI-T-30A-000-00-ENG.pdf#page=1",
+      "title": "Shimano service instructions T-30A, PDF page 1: explicitly named FC-M730-SG, 110 mm outer/middle and 74 mm inner: sourced bolt circle diameters",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -31,6 +36,10 @@
     ],
     "includes_bottom_bracket": false,
     "front_speeds": 3,
-    "reference_edition": "1991 dealer product manual"
+    "reference_edition": "1991 dealer product manual",
+    "bolt_circle_diameters_mm": [
+      110,
+      74
+    ]
   }
 }

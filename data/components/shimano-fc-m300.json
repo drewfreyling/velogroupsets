@@ -20,6 +20,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1991_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=73",
       "title": "Shimano 1991 dealer product manual, PDF page 73 / printed 70: Exage 300LX named range: unsuffixed FC-M300 170 mm 48/38/28T 756 g, BL-M250-C 362 g per pair, SL-M300-B/C and BR-M250",
       "retrieved_on": "2026-11-24"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/T-30A/SI-T-30A-000-00-ENG.pdf#page=1",
+      "title": "Shimano service instructions T-30A, PDF page 1: explicitly named FC-M300, 110 mm outer/middle and 74 mm inner: sourced bolt circle diameters",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -35,6 +40,10 @@
     ],
     "front_speeds": 3,
     "includes_bottom_bracket": false,
-    "chainring_profile": "Biopace SG"
+    "chainring_profile": "Biopace SG",
+    "bolt_circle_diameters_mm": [
+      110,
+      74
+    ]
   }
 }
