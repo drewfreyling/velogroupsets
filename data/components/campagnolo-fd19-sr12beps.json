@@ -8,8 +8,8 @@
   ],
   "type": "front-derailleur",
   "model_number": "FD19-SR12BEPS",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: no compliant weight for this complete assembly and reference configuration has been established.",
+  "weight_g": 132,
+  "weight_description": "Manufacturer-listed 132 g for the complete twelve-speed Super Record EPS front derailleur, braze-on mount.",
   "technical_document": {
     "url": "https://www.campagnolo.com/us-en/super-record-eps-front-derailleur/CFDSUPERRECORDEPS12S.html",
     "title": "Campagnolo FD19-SR12BEPS family manufacturer specifications and technical downloads",
@@ -18,8 +18,8 @@
   "sources": [
     {
       "url": "https://www.campagnolo.com/us-en/super-record-eps-front-derailleur/CFDSUPERRECORDEPS12S.html",
-      "title": "Campagnolo FD19-SR12BEPS family manufacturer specifications and technical downloads",
-      "retrieved_on": "2026-11-15"
+      "title": "Campagnolo FD19-SR12BEPS Super Record EPS front derailleur: manufacturer product weight 132 g and technical downloads; twelve-speed braze-on reference",
+      "retrieved_on": "2026-11-29"
     },
     {
       "url": "https://bicimondo.com/brand/campagnolo/derailleurs",

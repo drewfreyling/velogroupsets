@@ -26,6 +26,11 @@
       "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202017%20-%20Part%20D.pdf#page=6",
       "title": "Original Campagnolo 2017 assembly-code and group-membership table, part D, PDF page 6; archived copy",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2015_Campagnolo%20product%20catalogue.pdf#page=22",
+      "title": "Original Campagnolo 2015 Product Catalogue, printed pp. 54–55 / PDF spread 22: Super Record four-arm crankset, 145 mm outer and 112 mm inner BCD for all listed ring combinations; manufacturer catalogue preserved by Campagnolo distributor",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -35,6 +40,11 @@
     "chainrings_teeth": [
       52,
       36
-    ]
+    ],
+    "bolt_circle_diameters_mm": [
+      145,
+      112
+    ],
+    "chainring_mount": "Asymmetric four-arm spider"
   }
 }

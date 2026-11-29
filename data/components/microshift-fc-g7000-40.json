@@ -18,8 +18,8 @@
   "sources": [
     {
       "url": "https://www.microshift.com/models/fc-g7000-40/",
-      "title": "FC-G7000-40 microSHIFT manufacturer specifications: crank lengths, chainrings and Sword membership",
-      "retrieved_on": "2026-11-15"
+      "title": "microSHIFT FC-G7000-40 manufacturer specifications: 110 mm asymmetric BCD; mounting reference only",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -28,6 +28,8 @@
     "chainrings_teeth": [
       40
     ],
-    "interface": "24 mm"
+    "interface": "24 mm",
+    "bolt_circle_diameter_mm": 110,
+    "chainring_mount": "Asymmetric bolt pattern"
   }
 }

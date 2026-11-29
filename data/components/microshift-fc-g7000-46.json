@@ -18,8 +18,8 @@
   "sources": [
     {
       "url": "https://www.microshift.com/models/fc-g7000-46/",
-      "title": "FC-G7000-46 microSHIFT manufacturer specifications: crank lengths, chainrings and Sword membership",
-      "retrieved_on": "2026-11-15"
+      "title": "microSHIFT FC-G7000-46 manufacturer specifications: 110 mm outer / 80 mm inner asymmetric BCD; mounting reference only",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -29,6 +29,11 @@
       46,
       29
     ],
-    "interface": "24 mm"
+    "interface": "24 mm",
+    "bolt_circle_diameters_mm": [
+      110,
+      80
+    ],
+    "chainring_mount": "Asymmetric bolt pattern"
   }
 }
