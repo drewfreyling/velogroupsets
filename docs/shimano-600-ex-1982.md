@@ -18,7 +18,7 @@ The original specification and exploded assembly on **printed page 55 / PDF page
 | BR-6210 | Rear | 147 g | CS-49 type, 39–49 mm |
 | BL-6200 | Complete left/right pair | 209 g | Rubber covers explicitly included; 23.8 mm handlebar clamps |
 
-The caliper figures describe complete factory assemblies with NBM brake shoes and pivot/mounting bolts. Both the period catalogue and manufacturer drawings show the complete shoe and bolt assemblies. Optional sunken pivot bolts are listed separately; the weighed mounting-bolt/nut variant is not specified, and that limitation is retained. The four position records preserve the actual manufacturer model numbers BR-6200 and BR-6210. Position appears in the stable ID and description, not an invented manufacturer suffix. Front/rear weights are not divided, doubled or combined into an additional pair record.
+The caliper figures describe complete factory assemblies with NBM brake shoes and pivot/mounting bolts. Both the period catalogue and manufacturer drawings show the complete shoe and bolt assemblies. Optional sunken pivot bolts are listed separately; the weighed mounting-bolt/nut variant is not specified, and that limitation is retained. Since the 29 November 2026 model consolidation, the four position references live in two model records, BR-6200 and BR-6210. Each retains its original weight, description and sources; no manufacturer suffix is invented. Front/rear weights are not divided, doubled or combined into an additional pair record.
 
 Primary technical documents use Shimano-hosted originals:
 

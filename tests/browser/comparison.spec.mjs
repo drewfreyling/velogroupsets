@@ -63,6 +63,29 @@ test('differences retain weight configurations, unknowns, source links and units
   await expect(row(page, 'BCD / chainring mount')).toContainText('110 mm');
 });
 
+test('caliper comparison uses one slot per model and keeps separate position references', async ({page}) => {
+  await page.goto('/catalogue/?q=BR-R8000');
+  await expect(page.getByRole('button', {name:'Add BR-R8000 to comparison', exact:true})).toHaveCount(1);
+  await page.getByRole('button', {name:'Add BR-R8000 to comparison', exact:true}).click();
+  await expect(page.getByRole('complementary', {name:'Comparison selection'})).toContainText('1 of 4');
+  await page.goto(address(['shimano-br-r8000','shimano-br-r8100']));
+  await expect(page.locator('#comparison-status')).toHaveText('2 of 4 components selected. 2 loaded.');
+  await expect(row(page, 'Front caliper weight').locator('td')).toHaveText(['182 g','182 g']);
+  await expect(row(page, 'Rear caliper weight').locator('td')).toHaveText(['178 g','180 g']);
+  await expect(row(page, 'Weight').locator('td')).toHaveText(['Front and rear listed separately','Front and rear listed separately']);
+  await page.getByLabel('Show only differences').check();
+  await expect(row(page, 'Front caliper weight')).toBeHidden();
+  await expect(row(page, 'Rear caliper weight')).toBeVisible();
+  await expect(row(page, 'Front caliper reference')).toBeVisible();
+  await expect(row(page, 'Rear caliper reference')).toBeVisible();
+  await row(page, 'Source references').locator('summary').first().click();
+  await expect(row(page, 'Source references').locator('a').first()).toHaveAccessibleName(/opens in new tab/);
+  await page.goto(address(['shimano-br-r8000','shimano-br-r7000']));
+  await expect(row(page, 'Weight').locator('td')).toHaveText(['Front and rear listed separately','379 g']);
+  await expect(row(page, 'Front caliper weight').locator('td')).toHaveText(['182 g','Not yet sourced']);
+  await expect(row(page, 'Rear caliper weight').locator('td')).toHaveText(['178 g','Not yet sourced']);
+});
+
 test('shared URLs discard unavailable IDs, deduplicate and limit the comparison to four', async ({page}) => {
   const selected = [...ids, ids[0], 'not-a-real-component', 'shimano-fc-r7000', 'shimano-fc-m950', 'shimano-g-520'];
   await page.goto(address(selected));

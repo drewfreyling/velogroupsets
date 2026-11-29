@@ -41,9 +41,20 @@ export function comparisonRows(records, metadata) {
   const rows = [
     row('type', 'Component type', metadata.map(m => m.typeName)),
     row('groupsets', 'Groupsets', metadata.map(m => m.groupsets)),
-    row('weight', 'Weight', records.map(r => r.weight_g == null ? 'Not yet sourced' : `${r.weight_g} g`)),
+    row('weight', 'Weight', records.map(r => r.weight_g == null ? r.position_weights ? 'Front and rear listed separately' : 'Not yet sourced' : `${r.weight_g} g`)),
     row('weight-reference', 'Weight configuration and source notes', records.map(r => r.weight_description), true),
   ];
+  if (records.some(r => r.position_weights)) {
+    for (const position of ['front', 'rear']) {
+      const label = position === 'front' ? 'Front' : 'Rear';
+      rows.push(row(`${position}-weight`, `${label} caliper weight`, records.map(r => {
+        const grams = r.position_weights?.[position]?.weight_g;
+        return grams == null ? 'Not yet sourced' : `${grams} g`;
+      })));
+      rows.push(row(`${position}-weight-reference`, `${label} caliper reference`, records.map(r =>
+        r.position_weights?.[position]?.weight_description || 'Not yet sourced'), true));
+    }
+  }
   if (records.some(r => r.weight_excludes_skewers != null)) rows.push(row('skewers', 'Excludes skewers',
     records.map(r => r.weight_excludes_skewers == null ? 'Not applicable' : r.weight_excludes_skewers ? 'Yes' : 'No'), true));
   const keys = new Set(records.flatMap(r => Object.keys(r.specifications || {})));
@@ -62,6 +73,7 @@ export function comparisonRows(records, metadata) {
   for (const key of [...keys].sort()) rows.push(row(key, specificationLabel(key), records.map(r => {
     const value = r.specifications?.[key];
     if (key === 'weight_basis' && value === 'Pair') {
+      if (r.position_weights) return 'Front and rear listed separately';
       return r.type === 'brake-calipers' || r.type === 'disc-brake-caliper' ? 'Front and rear pair' : 'Left and right pair';
     }
     if (key === 'weight_basis' && value === 'Single' && r.type === 'shifters') return 'Single right-hand control';

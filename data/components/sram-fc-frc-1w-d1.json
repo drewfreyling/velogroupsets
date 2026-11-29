@@ -18,8 +18,8 @@
   "sources": [
     {
       "url": "https://www.sram.com/en/service/models/fc-frc-1w-d1",
-      "title": "SRAM FC-FRC-1W-D1 manufacturer service specifications and technical documents",
-      "retrieved_on": "2026-11-08"
+      "title": "SRAM FC-FRC-1W-D1 exact-model manufacturer specifications: Direct Mount (DM) chainring attachment; mounting reference only, not weight evidence",
+      "retrieved_on": "2026-11-29"
     },
     {
       "url": "https://www.cyclingnews.com/news/sram-zipp-and-rockshox-combine-to-create-xplr-a-new-gravel-component-range/",
@@ -29,6 +29,7 @@
   ],
   "specifications": {
     "front_speeds": 1,
-    "spindle_interfaces": "DUB"
+    "spindle_interfaces": "DUB",
+    "chainring_mount": "Direct mount"
   }
 }

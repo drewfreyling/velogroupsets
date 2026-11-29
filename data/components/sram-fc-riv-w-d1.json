@@ -18,8 +18,8 @@
   "sources": [
     {
       "url": "https://www.sram.com/en/service/models/fc-riv-w-d1",
-      "title": "SRAM FC-RIV-W-D1 manufacturer Model ID, Wide specification and service documents",
-      "retrieved_on": "2026-11-09"
+      "title": "SRAM FC-RIV-W-D1 exact-model manufacturer specifications: 94 mm BCD; mounting reference only, not weight evidence",
+      "retrieved_on": "2026-11-29"
     },
     {
       "url": "https://bikerumor.com/hands-on-complete-rival-etap-axs-wireless-road-group-with-actual-weights/",
@@ -34,6 +34,7 @@
     "chainrings_teeth": [
       43,
       30
-    ]
+    ],
+    "bolt_circle_diameter_mm": 94
   }
 }

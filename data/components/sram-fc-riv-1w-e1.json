@@ -30,6 +30,11 @@
       "url": "https://www.slowtwitch.com/wp-content/uploads/2025/06/SR_ForceRival_AXS_WeightSheets_en_v05.pdf#page=3",
       "title": "SRAM 2025 XPLR crank methodology: 172.5 mm / 40T; BB and power-meter options identified separately",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.sram.com/en/sram/models/fc-riv-1w-e1",
+      "title": "SRAM FC-RIV-1W-E1 exact-model manufacturer specifications: Direct Mount (DM) chainring attachment; mounting reference only, not weight evidence",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -42,6 +47,7 @@
     "includes_bottom_bracket": false,
     "includes_power_meter": false,
     "weight_reference_spindle_interface": "DUB",
-    "weight_source_type": "Manufacturer-listed"
+    "weight_source_type": "Manufacturer-listed",
+    "chainring_mount": "Direct mount"
   }
 }

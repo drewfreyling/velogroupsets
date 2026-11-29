@@ -19,12 +19,13 @@
   "sources": [
     {
       "url": "https://www.sram.com/en/service/models/fc-apx-1w-d1",
-      "title": "SRAM FC-APX-1W-D1 manufacturer service specifications and technical documents",
-      "retrieved_on": "2026-11-08"
+      "title": "SRAM FC-APX-1W-D1 exact-model manufacturer specifications: Direct Mount (DM) chainring attachment; mounting reference only, not weight evidence",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
     "front_speeds": 1,
-    "spindle_interfaces": "DUB"
+    "spindle_interfaces": "DUB",
+    "chainring_mount": "Direct mount"
   }
 }

@@ -18,8 +18,8 @@
   "sources": [
     {
       "url": "https://www.sram.com/en/service/models/fc-frc-w-d1",
-      "title": "SRAM FC-FRC-W-D1 manufacturer Model ID, Wide specification and service documents",
-      "retrieved_on": "2026-11-09"
+      "title": "SRAM FC-FRC-W-D1 exact-model manufacturer specifications: 94 mm BCD; mounting reference only, not weight evidence",
+      "retrieved_on": "2026-11-29"
     },
     {
       "url": "https://bikerumor.com/sram-force-axs-wide-actual-weights-first-ride-review/",
@@ -34,6 +34,7 @@
     "chainrings_teeth": [
       43,
       30
-    ]
+    ],
+    "bolt_circle_diameter_mm": 94
   }
 }

@@ -18,8 +18,8 @@
   "sources": [
     {
       "url": "https://www.sram.com/en/service/models/fc-frc-1w-e1",
-      "title": "SRAM FC-FRC-1W-E1 manufacturer service specifications and technical documents",
-      "retrieved_on": "2026-11-08"
+      "title": "SRAM FC-FRC-1W-E1 exact-model manufacturer specifications: Direct Mount (DM) chainring attachment; mounting reference only, not weight evidence",
+      "retrieved_on": "2026-11-29"
     },
     {
       "url": "https://www.slowtwitch.com/wp-content/uploads/2025/06/SR_ForceRival_AXS_WeightSheets_en_v05.pdf#page=4",
@@ -42,6 +42,7 @@
     "includes_bottom_bracket": false,
     "includes_power_meter": false,
     "weight_reference_spindle_interface": "DUB",
-    "weight_source_type": "Manufacturer-listed"
+    "weight_source_type": "Manufacturer-listed",
+    "chainring_mount": "Direct mount"
   }
 }

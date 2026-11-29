@@ -20,11 +20,17 @@
       "url": "https://www.sram.com/en/sram/models/fc-xx-d1",
       "title": "SRAM FC-XX-D1 manufacturer product specifications, assembly and reference configuration",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://www.sram.com/en/service/models/fc-xx-d1",
+      "title": "SRAM FC-XX-D1 exact-model manufacturer specifications: Direct Mount (DM) chainring attachment; mounting reference only, not weight evidence",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
     "front_speeds": 1,
     "rear_speeds": 12,
-    "interface": "DUB"
+    "interface": "DUB",
+    "chainring_mount": "Direct mount"
   }
 }

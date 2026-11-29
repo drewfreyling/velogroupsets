@@ -1,0 +1,53 @@
+{
+  "id": "microshift-fd-m853d",
+  "slug": "fd-m853d",
+  "name": "XCD triple direct-mount front derailleur",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-xcd-10"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-M853D",
+  "weight_g": 143,
+  "weight_description": "Manufacturer technical-table reference: 143 g for the complete FD-M853D direct-mount 3×10 front derailleur, 50 mm chainline. No band-clamp or braze-on weight is transferred. The 2017 product caption lists 138 g; the selected 143 g comes from its detailed technical table and is repeated in the 2018 technical table. The conflicting caption is retained as a source limitation, following the catalogue technical-table selection policy.",
+  "technical_document": {
+    "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=26",
+    "title": "microSHIFT 2016–2017 catalogue, PDF page 26 / printed page 25: exact FD-M853D direct-mount 3×10 column and 143 g manufacturer technical-table reference",
+    "retrieved_on": "2026-11-29"
+  },
+  "sources": [
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=26",
+      "title": "microSHIFT 2016–2017 catalogue, PDF page 26 / printed page 25: exact FD-M853D direct-mount 3×10 column and 143 g manufacturer technical-table reference",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=19",
+      "title": "microSHIFT 2016–2017 catalogue, PDF page 19 / printed page 18: XCD 10 range explicitly identifies FD-M853D direct-mount option; photo caption lists 138 g",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf",
+      "title": "microSHIFT 2018 catalogue, printed page 36: exact FD-M853D direct-mount technical-table column repeats 143 g",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://www.disraeligears.co.uk/site/microshift_2018_-_page_36.html",
+      "title": "Original microSHIFT 2018 catalogue, printed page 36, preserved by Disraeli Gears: visually reviewed FD-M853D direct-mount specifications and 143 g",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "mount": "Direct mount",
+    "front_speeds": 3,
+    "rear_speeds": 10,
+    "chainline_mm": 50,
+    "chainring_capacity_teeth": 18,
+    "maximum_chainring_teeth": 42,
+    "chainstay_angle_range_degrees": [
+      66,
+      69
+    ],
+    "cable_route": "Dual pull or top pull"
+  }
+}

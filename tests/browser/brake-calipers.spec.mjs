@@ -30,20 +30,37 @@ test('calipers filter by groupset and retain a published pair total', async ({pa
   expect(index.find(c=>c.id==='shimano-br-r7000')).toMatchObject({weight_g:379, weight_basis:'Pair'});
 });
 
-test('separate front and rear calipers keep the same manufacturer model number', async ({page, request}) => {
+test('one caliper model retains independently sourced front and rear weights', async ({page, request}) => {
   await page.goto('/groupsets/shimano/ultegra-r8000/');
   const links = page.getByRole('link', {name:'BR-R8000', exact:true});
-  await expect(links).toHaveCount(2);
-  await expect(links.nth(0)).toHaveAttribute('href', '/components/shimano/br-r8000-front/');
-  await expect(links.nth(1)).toHaveAttribute('href', '/components/shimano/br-r8000-rear/');
+  await expect(links).toHaveCount(1);
+  await expect(links).toHaveAttribute('href', '/components/shimano/br-r8000/');
+  await links.click();
+  await expect(page.getByRole('heading', {name:'BR-R8000', exact:true, level:1})).toBeVisible();
   for (const [position, grams] of [['Front',182], ['Rear',178]]) {
-    await page.goto(`/components/shimano/br-r8000-${position.toLowerCase()}/`);
-    await expect(page.getByRole('heading', {name:'BR-R8000', exact:true, level:1})).toBeVisible();
-    await expect(detailRow(page, 'Weight').locator('dd > span')).toHaveText(`${grams} g`);
-    await expect(detailRow(page, 'Weight basis')).toContainText(`${position} caliper`);
-    const {data} = await (await request.get(`/api/v1/components/shimano-br-r8000-${position.toLowerCase()}.json`)).json();
-    expect(data).toMatchObject({model_number:'BR-R8000',weight_g:grams,specifications:{weight_basis:position,includes_brake_pads:true,includes_mounting_bolts:true}});
+    const reference = page.getByRole('region', {name:`${position} caliper weight`});
+    await expect(reference.getByRole('heading')).toHaveText(`${position}: ${grams} g`);
+    await expect(reference).toContainText('mounting bolts included');
+    await expect(reference.getByRole('link').first()).toHaveAccessibleName(/opens in new tab/);
   }
+  await expect(detailRow(page, 'Weight basis')).toContainText('Front and rear listed separately');
+  const {data} = await (await request.get('/api/v1/components/shimano-br-r8000.json')).json();
+  expect(data).toMatchObject({model_number:'BR-R8000',weight_g:null,specifications:{weight_basis:'Pair'},
+    position_weights:{front:{weight_g:182,includes_brake_pads:true,includes_mounting_bolts:true},
+      rear:{weight_g:178,includes_brake_pads:true,includes_mounting_bolts:true}}});
+  await page.goto('/catalogue/?groupset=shimano-ultegra-r8000&type=brake-calipers');
+  await expect(page.getByRole('link', {name:'BR-R8000', exact:true})).toHaveCount(1);
+});
+
+test('front and rear references remain readable without JavaScript', async ({browser}) => {
+  const context = await browser.newContext({javaScriptEnabled:false,baseURL:'http://127.0.0.1:8787'});
+  try {
+    const page = await context.newPage();
+    await page.goto('/components/shimano/br-r8000/');
+    await expect(page.getByRole('region', {name:'Front caliper weight'})).toContainText('182 g');
+    await expect(page.getByRole('region', {name:'Rear caliper weight'})).toContainText('178 g');
+    await expect(page.getByRole('region', {name:'Rear caliper weight'}).getByRole('link')).toBeVisible();
+  } finally { await context.close(); }
 });
 
 test('unknown caliper weights keep their basis and remain readable without JavaScript', async ({page, request}) => {

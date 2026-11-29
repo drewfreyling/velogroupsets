@@ -73,6 +73,51 @@ class CatalogueTests(unittest.TestCase):
             part['specifications']['weight_basis'] = basis
             self.assertEqual(validate_catalogue(data), [])
 
+    def test_model_caliper_position_references_require_sources_configuration_and_hardware(self):
+        data = fixture()
+        part = data['components'][0]
+        part.update(type='brake-calipers', weight_g=None, specifications={'weight_basis':'Pair'})
+        reference = dict(weight_g=150, weight_description='Complete factory caliper with pads and bolts',
+                         sources=deepcopy(part['sources']), includes_brake_pads=True, includes_mounting_bolts=True)
+        part['position_weights'] = {'front':deepcopy(reference), 'rear':deepcopy(reference)}
+        self.assertEqual(validate_catalogue(data), [])
+        part['position_weights']['rear']['weight_g'] = None
+        del part['position_weights']['rear']['includes_brake_pads']
+        del part['position_weights']['rear']['includes_mounting_bolts']
+        self.assertEqual(validate_catalogue(data), [], 'Unknown position retains its configuration and sources')
+        for field, values in {
+            'weight_g':[0, -1, True, '150'], 'weight_description':['', None], 'sources':[[], None],
+            'includes_brake_pads':[False, None, 1], 'includes_mounting_bolts':[False, None, 1],
+        }.items():
+            for value in values:
+                with self.subTest(field=field, value=value):
+                    part['position_weights']['front'] = {**deepcopy(reference), field:value}
+                    self.assertTrue(validate_catalogue(data))
+            part['position_weights']['front'] = deepcopy(reference)
+            del part['position_weights']['front'][field]
+            self.assertTrue(validate_catalogue(data), field)
+            part['position_weights']['front'] = deepcopy(reference)
+        for position in ('front', 'rear'):
+            saved = part['position_weights'].pop(position)
+            self.assertTrue(validate_catalogue(data))
+            part['position_weights'][position] = saved
+        part['specifications']['weight_basis'] = 'Front'
+        self.assertTrue(validate_catalogue(data))
+        part['specifications']['weight_basis'] = 'Pair'
+        part['type'] = 'brake-levers'
+        self.assertTrue(validate_catalogue(data), 'Position references belong to rim-caliper models')
+
+    def test_duplicate_front_rear_caliper_model_records_are_rejected(self):
+        data = fixture()
+        front = data['components'][0]
+        front.update(type='brake-calipers', weight_g=None, specifications={'weight_basis':'Front'})
+        rear = deepcopy(front)
+        rear.update(id='example-rear', slug='example-rear', specifications={'weight_basis':'Rear'})
+        data['components'].append(rear)
+        self.assertTrue(any('one model record' in error for error in validate_catalogue(data)))
+        rear['model_number'] = 'EC-100-R'
+        self.assertEqual(validate_catalogue(data), [], 'Genuine distinct manufacturer codes stay separate')
+
     def test_disc_calipers_do_not_accept_system_weights_without_caliper_hardware(self):
         data = fixture()
         part = data['components'][0]

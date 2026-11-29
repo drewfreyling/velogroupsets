@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "SL-M860-3",
-  "weight_g": null,
-  "weight_description": "Left/right triple-chainring pair. The technical table gives the double-chainring model’s reference weight and lists this triple version only as an option; its specific pair mass remains unconfirmed.",
+  "weight_g": 207,
+  "weight_description": "Manufacturer-listed 207 g for the complete left/right SL-M860-3 3×10 Xpress+ shifter pair, with aluminum shift levers and bearings in the mechanism. The 2018 catalogue, printed page 31, explicitly names both the double and triple versions in the same block and labels 207 g as Pair. This is a directly published pair reference, not a doubled side weight. Cable and housing inclusion is not stated.",
   "technical_document": {
     "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=27",
     "title": "microSHIFT 2016–2017 catalogue, printed p. 26 (PDF p. 27): SL-M860-3: manufacturer specifications",
@@ -25,12 +25,23 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=19",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 18 (PDF p. 19): illustrated left/right pair and range membership",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf",
+      "title": "microSHIFT 2018 original manufacturer catalogue, printed page 31: SL-M860-2 / SL-M860-3 block explicitly labels 207 g as a pair weight",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://www.disraeligears.co.uk/site/microshift_2018_-_page_31.html",
+      "title": "Original microSHIFT 2018 catalogue, printed page 31, preserved by Disraeli Gears: visually reviewed SL-M860-3 207 g Pair statement",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
     "front_speeds": 3,
     "rear_speeds": 10,
-    "handlebar_type": "Flat bar"
+    "handlebar_type": "Flat bar",
+    "control_type": "Xpress+ trigger"
   }
 }

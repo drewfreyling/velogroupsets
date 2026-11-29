@@ -14,6 +14,8 @@ Columns retain model numbers as the component hyperlink text, with manufacturer 
 
 Unknown weights and fields say **Not yet sourced**. Numeric values retain their units, including millimetres and tooth counts; false inclusions remain **No**, and zero remains a numeric value. Crank BCD fields are combined into one comparable row, retaining a documented chainring mount where no numeric BCD applies. Hub skewer exclusions and single-control versus pair weight bases remain explicit. Values are not converted, added, divided or inferred across records. There is no lightest-part ranking or compatibility verdict.
 
+Brake-caliper models with position references occupy one comparison slot and show separate front/rear weights and reference descriptions. Pair totals remain intact; a pair-only record has unknown position weights, and individual figures are never summed into a total. Each position’s configuration remains visible in the differences view.
+
 **Show only differences** hides equal specification rows while retaining weight descriptions, weight bases, skewer exclusions and source references. The tool permits different component types and explains that the numbers may describe different assemblies. Even matching model numbers can represent different configurations, so names and weight-reference descriptions remain visible.
 
 The table has row/column headers and a labelled, keyboard-focusable horizontal scroll region. Its first column stays visible while scrolling. The page remains within the viewport on mobile, and colours/focus states use the shared light/dark theme tokens. Without JavaScript, an explanation links to the fully rendered catalogue; inactive selection buttons stay hidden.

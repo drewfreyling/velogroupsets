@@ -4,17 +4,34 @@ Brake calipers use the `brake-calipers` component type, separate from standalone
 
 ## Weight contract
 
-Every caliper record declares `specifications.weight_basis` as `Pair`, `Front` or `Rear`, even when `weight_g` is null. A pair record contains the complete front/rear total. Separate weights use separate records; for example, `shimano-br-r8000-front` and `shimano-br-r8000-rear` both retain the manufacturer model number **BR-R8000**. The description identifies the position; the hyperlink remains the model number.
+Every caliper record declares `specifications.weight_basis` as `Pair`, `Front` or `Rear`, even when `weight_g` is null. Each manufacturer model and configuration has one record. A published complete front/rear total stays in its top-level `weight_g`. Separate weights of the same model use `position_weights.front` and `.rear`, each containing a positive or null `weight_g`, identifying `weight_description` and `sources`. Both positions are required and the parent uses `weight_basis: "Pair"`. Its top-level weight remains null unless a complete pair total is independently sourced; no sum is calculated. Each known position requires its own hardware inclusion flags. Distinct manufacturer model codes and reach variants remain separate.
 
 Known weights require `includes_brake_pads: true` and `includes_mounting_bolts: true`, supported by the cited complete factory assembly or contributor measurement. They are not automatic assumptions for bare calipers. Keep a published pair total intact: never divide it, double an individual weight or derive a missing side by subtraction. See the [weight guidelines](weights-guidelines.md#brake-calipers).
 
-The component page labels the weight basis, the search index includes `weight_basis`, and the static API preserves these fields in `specifications`. Unknown weights remain null throughout. No database or Worker execution is added to curated catalogue reads.
+The component page displays each position with its own notes and source links. The search index and static API include the nested references. The comparison tool uses one slot per model and shows separate front/rear weight and configuration rows; a pair-only reference does not supply estimated position weights. Unknown weights remain null throughout. No database or Worker execution is added to curated catalogue reads.
+
+## Model consolidation — 29 November 2026
+
+Eight models previously used separate position records. Each now has one catalogue entry, page, API detail and comparison slot. All individual weights, hardware inclusions, configuration descriptions and citations are preserved.
+
+| Model | Front | Rear |
+| --- | --- | --- |
+| BA-200 | 164 g | 166 g |
+| BB-330 | 159 g | 157 g |
+| BR-6200 | 159 g | 157 g |
+| BR-6210 | 150 g | 147 g |
+| BR-7200 | 160 g | 158 g |
+| BR-7210 | 180 g | 178 g |
+| BR-R8000 | 182 g | 178 g |
+| BR-R8100 | 182 g | 180 g |
+
+For example, BR-R8000 is `shimano-br-r8000` at `/components/shimano/br-r8000/` and `/api/v1/components/shimano-br-r8000.json`. The owner explicitly approved retiring the former position page/API URLs without compatibility redirects. Old IDs/slugs remain reserved aliases for community identity resolution, not additional public API records. This is a specific owner-approved exception to the usual production v1 identity guarantee.
 
 ## Sourced records
 
 The [June 1984 600-series review](shimano-600-ex-1984.md#caliper-variants) adds the distinct BR-6207-49 and BR-6207-57 pairs. Only the 57 type receives the explicitly published 353 g reference.
 
-The [April 1982 600 EX review](shimano-600-ex-1982.md) adds BR-6200 and BR-6210 as separate front/rear records, preserving their four explicitly published weights and actual reach ranges.
+The [April 1982 600 EX review](shimano-600-ex-1982.md) documents BR-6200 and BR-6210 with separate front/rear weight references in one record per model, preserving their four explicitly published weights and actual reach ranges.
 
 | Caliper | Weight basis | Weight | Reference |
 | --- | --- | --- | --- |

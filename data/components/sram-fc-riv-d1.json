@@ -18,8 +18,8 @@
   "sources": [
     {
       "url": "https://www.sram.com/en/service/models/fc-riv-d1",
-      "title": "SRAM FC-RIV-D1 manufacturer service specifications and technical documents",
-      "retrieved_on": "2026-11-08"
+      "title": "SRAM FC-RIV-D1 exact-model manufacturer specifications: 107 mm BCD; mounting reference only, not weight evidence",
+      "retrieved_on": "2026-11-29"
     },
     {
       "url": "https://www.slowtwitch.com/wp-content/uploads/2025/06/SR_ForceRival_AXS_WeightSheets_en_v05.pdf#page=2",
@@ -29,6 +29,7 @@
   ],
   "specifications": {
     "front_speeds": 2,
-    "spindle_interfaces": "DUB"
+    "spindle_interfaces": "DUB",
+    "bolt_circle_diameter_mm": 107
   }
 }

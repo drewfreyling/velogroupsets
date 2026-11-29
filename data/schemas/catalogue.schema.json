@@ -265,6 +265,23 @@
               }
             }
           }
+        },
+        "position_weights": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "front",
+            "rear"
+          ],
+          "properties": {
+            "front": {
+              "$ref": "#/$defs/position_weight"
+            },
+            "rear": {
+              "$ref": "#/$defs/position_weight"
+            }
+          },
+          "description": "Separate front and rear rim-caliper references within one model record. The main weight_g remains the sourced pair total, or null; never infer a pair total from these references."
         }
       },
       "required": [
@@ -656,6 +673,33 @@
               }
             }
           }
+        },
+        {
+          "if": {
+            "required": [
+              "position_weights"
+            ]
+          },
+          "then": {
+            "properties": {
+              "type": {
+                "const": "brake-calipers"
+              },
+              "specifications": {
+                "required": [
+                  "weight_basis"
+                ],
+                "properties": {
+                  "weight_basis": {
+                    "const": "Pair"
+                  }
+                }
+              }
+            },
+            "required": [
+              "specifications"
+            ]
+          }
         }
       ]
     },
@@ -708,6 +752,62 @@
         {
           "const": "track",
           "title": "Track"
+        }
+      ]
+    },
+    "position_weight": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "weight_g",
+        "weight_description",
+        "sources"
+      ],
+      "properties": {
+        "weight_g": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0,
+          "description": "Weight of one caliper at the specified position, or null when not sourced."
+        },
+        "weight_description": {
+          "$ref": "#/$defs/text"
+        },
+        "sources": {
+          "$ref": "#/$defs/sources"
+        },
+        "includes_brake_pads": {
+          "type": "boolean"
+        },
+        "includes_mounting_bolts": {
+          "type": "boolean"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "weight_g": {
+                "type": "number"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "includes_brake_pads",
+              "includes_mounting_bolts"
+            ],
+            "properties": {
+              "includes_brake_pads": {
+                "const": true
+              },
+              "includes_mounting_bolts": {
+                "const": true
+              }
+            }
+          }
         }
       ]
     }
