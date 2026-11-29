@@ -24,6 +24,8 @@ When the source identifies a direct-mount or riveted assembly instead of a numer
 
 An example configuration is “170 mm crank arms, 50/34T chainrings; excludes bottom bracket.” A manufacturer figure for a crankset with an integrated bottom bracket does not meet this rule. Find a weight for the crankset alone rather than silently relabelling the combined figure or subtracting an assumed bottom-bracket weight.
 
+**A calculated crankset-only weight may subtract an explicitly published bottom-bracket weight from its matching complete-assembly weight.** Both figures must refer to the same manufacturer reference configuration, including the weighed crank length and chainrings. Label the result as calculated, retain both inputs and the arithmetic in `weight_description`, and record `weight_method: "Manufacturer assembly minus bottom bracket"`, `assembly_weight_g` and `bottom_bracket_weight_g`. Keep `includes_bottom_bracket: false`. This does not permit guessed deductions, using a BB weight from another configuration or presenting the result as directly manufacturer-listed. The project owner approved this method for FC-7300 on 29 November 2026: **909 g − 256 g = 653 g**, with 170 mm arms and 52/42T rings.
+
 Use the [contribution form](https://github.com/drewfreyling/velogroupsets/issues/new?template=contribution.yml) and select “Component weight” to supply a measurement or manufacturer reference for any component type. Include the configuration required by these guidelines. The [Shimano MTB crank review](shimano-mtb-crank-weights.md) lists specific gaps and the evidence still needed.
 
 ## Bottom brackets
@@ -77,6 +79,10 @@ A braze-on derailleur weighed with a clamp adapter must be described as a clamp-
 ## Hubs
 
 **Front and rear hubs are weighed without skewers.** State that exclusion, identify the spoke-hole count and other dimensions when known, and retain `weight_excludes_skewers: true`. Do not estimate the skewer's mass to derive a hub-only weight.
+
+## Pedals
+
+Identify whether a pedal reference describes **one pedal** or a **left/right pair**, using `specifications.weight_basis: "Single"` or `"Pair"`, and state included toe clips, straps, cleats or other hardware. A confirmed single-pedal reference is valid without calculating a pair total. Distinguish a manufacturer-published weight from a contributor's clarification of its basis; do not label a source interpretation as a personal measurement or generalise it to other models. See the [PD-7300 clarification](contributor-weights.md#pd-7300-weight-basis-clarified-on-29-november-2026).
 
 ## Validation fields
 

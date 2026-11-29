@@ -90,7 +90,7 @@ Each row below retains an explicit null. The linked record contains the original
 | [FC-6700](../data/components/shimano-fc-6700.json) | Weight withheld: the cited figure includes a bottom bracket. A crankset-only weight for an identified crank length and chainring combination has not been sourced. |
 | [FC-7000](../data/components/shimano-fc-7000.json) | No separate crankset weight with identified arm length and every chainring tooth count was established. BB-inclusive totals and option lists are insufficient. |
 | [FC-7200](../data/components/shimano-fc-7200.json) | No separate crankset weight with identified arm length and every chainring tooth count was established. BB-inclusive totals and option lists are insufficient. |
-| [FC-7300](../data/components/shimano-fc-7300.json) | Weight withheld: the June 1984 catalogue lists 909 g for the 170 mm, 52/42T crank and bottom-bracket assembly, with 256 g listed separately for BB parts. A crankset-only figure is not established; the BB figure is not subtracted. |
+| [FC-7300](../data/components/shimano-fc-7300.json) | Resolved on 29 November 2026 under the [calculated crankset rule](weights-guidelines.md#cranksets): 653 g calculated from the manufacturer-listed 909 g assembly minus 256 g BB parts, for 170 mm arms and 52/42T rings. Both inputs appear together on April 1982 PDF page 32 / printed page 29 and in the June 1984 reference. The result excludes the BB and is not a directly published crankset-only figure. |
 | [FC-7800](../data/components/shimano-fc-7800.json) | The 2008 catalogue lists 740 g for 170 mm, 53/39T including the bottom bracket. A crankset-only weight has not yet been sourced. |
 | [FC-7800-C](../data/components/shimano-fc-7800-c.json) | No separate crankset weight with identified arm length and every chainring tooth count was established. BB-inclusive totals and option lists are insufficient. |
 | [FC-7803](../data/components/shimano-fc-7803.json) | No separate crankset weight with identified arm length and every chainring tooth count was established. BB-inclusive totals and option lists are insufficient. |
@@ -229,7 +229,7 @@ Each row below retains an explicit null. The linked record contains the original
 
 | Requested model / variant | Why the weight remains unknown |
 | --- | --- |
-| [PD-7300](../data/components/shimano-pd-7300.json) | Weight not yet sourced for an identified pedal pair. The June 1984 catalogue lists 214 g including a size L toe clip and toe strap, without establishing a left/right pair basis. This figure is not doubled or presented as a pair. |
+| [PD-7300](../data/components/shimano-pd-7300.json) | Resolved on 29 November 2026: 214 g for one pedal, including toe clip and strap. The [project owner's clarification](contributor-weights.md#pd-7300-weight-basis-clarified-on-29-november-2026) identifies the single-pedal basis of the original April 1982 / June 1984 manufacturer reference; no pair total is calculated. |
 | [PD-A450](../data/components/shimano-pd-a450.json) | No manufacturer weight with an identified single/pair and hardware basis was established. |
 
 ### Seatposts

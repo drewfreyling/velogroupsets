@@ -1,15 +1,15 @@
 {
   "id": "shimano-pd-7300",
   "slug": "pd-7300",
-  "name": "Dura-Ace pedals",
+  "name": "Dura-Ace AX DD pedal",
   "manufacturer_id": "shimano",
   "groupset_ids": [
     "shimano-dura-ace-ax-7300"
   ],
   "type": "pedals",
   "model_number": "PD-7300",
-  "weight_g": null,
-  "weight_description": "The April 1982 catalogue (PDF page 33 / printed page 30) lists 214 g including toe clip and toe strap, without stating whether this is one pedal or a left/right pair. The June 1984 reference also lists 214 g and identifies a size L toe clip. A pair weight remains unconfirmed; the published figure is not doubled or presented as a pair.",
+  "weight_g": 214,
+  "weight_description": "Manufacturer-listed weight for one PD-7300 Dura-Ace AX DD pedal, including toe clip and toe strap. The project owner confirmed the single-pedal basis on 29 November 2026; this is a catalogue figure, not a contributor measurement. The June 1984 reference identifies a size L toe clip. This is not a pair weight.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/PD-7300-0448/EV-PD-7300-0448E.pdf",
     "title": "Shimano PD-7300 exploded view and replacement parts",
@@ -23,13 +23,21 @@
     },
     {
       "url": "https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_june_1984_-_page_117.html",
-      "title": "Shimano Bicycle System Components, June 1984, page 117: PD-7300, 214 g with size L toe clip and strap; pair basis not established",
+      "title": "Shimano Bicycle System Components, June 1984, page 117: PD-7300, 214 g with size L toe clip and strap",
       "retrieved_on": "2026-11-14"
     },
     {
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
-      "title": "Shimano Bicycle System Components, April 1982, PDF page 33 / printed page 30: PD-7300, 214 g including toe clip and toe strap; single/pair basis not stated",
+      "title": "Shimano Bicycle System Components, April 1982, PDF page 33 / printed page 30: PD-7300, 214 g including toe clip and toe strap",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://github.com/drewfreyling/velogroupsets/blob/main/docs/contributor-weights.md#pd-7300-weight-basis-clarified-on-29-november-2026",
+      "title": "Project owner's clarification, 29 November 2026: the manufacturer-listed PD-7300 214 g reference is for one pedal, not a pair",
       "retrieved_on": "2026-11-29"
     }
-  ]
+  ],
+  "specifications": {
+    "weight_basis": "Single"
+  }
 }

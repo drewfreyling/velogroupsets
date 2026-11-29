@@ -1,6 +1,8 @@
 # Shimano April 1982: full catalogue gap review
 
-**29 November source follow-up:** PDF page 33 / printed page 30 explicitly lists **PD-7300 at 214 g including toe clip and toe strap**. The component now cites this page alongside its June 1984 reference. The 1982 page does not identify a single-pedal or left/right-pair weight basis, so the canonical pair weight remains null; the figure is retained in its weight notes without doubling it.
+**29 November source follow-up and contributor clarification:** PDF page 33 / printed page 30 lists **PD-7300 at 214 g including toe clip and toe strap**. The project owner [confirmed that this is one pedal](contributor-weights.md#pd-7300-weight-basis-clarified-on-29-november-2026). Its record now publishes 214 g with `weight_basis: "Single"`, citing both the original catalogue and that clarification. No pair total is calculated. This replaces the earlier decision to withhold the figure pending its basis.
+
+**29 November calculated crankset reference:** the owner also approved subtracting the explicitly listed BB weight from its matching complete-assembly figure. PDF page 32 / printed page 29 gives FC-7300 / BB-7500 at 909 g for 170 mm arms and 52/42T rings, with BB parts separately listed at 256 g. FC-7300 now records **653 g calculated: 909 g − 256 g**, excluding the bottom bracket, with both input values and the calculation method retained. See the [crankset weight guidelines](weights-guidelines.md#cranksets).
 
 **22 November follow-up:** the [early-model import](shimano-early-followup-2026-11-22.md) resolves further inventory/document-link gaps under the optional-link policy, adding 26 components and five weights across the reviewed editions. The original review below records the earlier batch and its findings.
 
@@ -70,11 +72,11 @@ BB-SL31 keeps its existing identity and primary document, with Adamas AX members
 
 The Adamas page 81 banner reverses the single/double labels, but its detailed specification text and the Shimano assembly drawing both identify **FC-AD11 as single** and **FC-AD21 as double**. The records follow that corroborated identification rather than the contradictory banner.
 
-Unknown records retain explicit null weights. Shifter and pedal records represent complete pairs, without doubling an individual figure. Standalone levers likewise require pair weights: BL-7300’s 107 g each and BL-6300’s 109 g each are not doubled into canonical pair totals. The Adamas lever figures also do not explicitly establish a complete pair reference.
+Unknown records retain explicit null weights. Shifter records and the other pedal records in this review represent complete pairs, without doubling an individual figure; PD-7300 now uses the explicitly identified single-pedal reference described above. Standalone levers require pair weights: BL-7300’s 107 g each and BL-6300’s 109 g each are not doubled into canonical pair totals. The Adamas lever figures also do not explicitly establish a complete pair reference.
 
 The BR-6300/6310 table gives one shared **375 g front/rear** figure despite listing different long/short-reach configurations. Both model-specific records remain unweighed until a specific reference resolves which configuration was weighed. The unambiguous BR-7300 and BR-AD20 pair references are retained as complete pairs, not divided into front/rear values.
 
-No new crankset weight meets the arm-length/configuration rule. The Adamas and Integer tables offer partial chainwheel figures and/or multiple arm lengths without selecting the weighed length. No missing crank, protector or BB mass is inferred or subtracted.
+The original import added no crankset weights. FC-7300 is now resolved through the explicitly labelled calculation described above. The Adamas and Integer tables still offer partial chainwheel figures and/or multiple arm lengths without selecting the weighed length; no missing crank, protector or BB mass is inferred for those models.
 
 ## Altus limits resolved
 

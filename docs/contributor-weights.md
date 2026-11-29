@@ -2,6 +2,12 @@
 
 These notes preserve weight reports and distinguish them from manufacturer specifications. Follow the [weight guidelines](weights-guidelines.md) when supplying further details.
 
+## PD-7300 weight basis clarified on 29 November 2026
+
+The project owner confirmed that the [PD-7300](../data/components/shimano-pd-7300.json) **214 g** reference is for **one pedal**, including the toe clip and toe strap. The weight comes from Shimano's [April 1982 catalogue, PDF page 33 / printed page 30](https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view); the contributor clarification establishes its single-pedal basis. This is not a new personal measurement or an explicitly printed single/pair statement in the catalogue. The June 1984 reference identifies a size L toe clip.
+
+The record uses `weight_g: 214` and `specifications.weight_basis: "Single"`. No pair total is calculated, and this clarification is not automatically applied to other pedal models.
+
 ## Rear derailleur weights reported on 9 November 2026
 
 The project owner reported these Shimano rear-derailleur weights:
