@@ -1,5 +1,7 @@
 # Shimano April 1982: full catalogue gap review
 
+**29 November source follow-up:** PDF page 33 / printed page 30 explicitly lists **PD-7300 at 214 g including toe clip and toe strap**. The component now cites this page alongside its June 1984 reference. The 1982 page does not identify a single-pedal or left/right-pair weight basis, so the canonical pair weight remains null; the figure is retained in its weight notes without doubling it.
+
 **22 November follow-up:** the [early-model import](shimano-early-followup-2026-11-22.md) resolves further inventory/document-link gaps under the optional-link policy, adding 26 components and five weights across the reviewed editions. The original review below records the earlier batch and its findings.
 
 
