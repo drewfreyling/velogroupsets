@@ -18,12 +18,14 @@
   "sources": [
     {
       "url": "https://www.sram.com/en/service/models/fc-apx-1-a1",
-      "title": "SRAM FC-APX-1-A1 manufacturer service specifications and technical documents",
-      "retrieved_on": "2026-11-08"
+      "title": "SRAM FC-APX-1-A1 exact-model manufacturer specifications: 110 mm BCD with four-bolt pattern; mounting reference only, not weight evidence",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
     "front_speeds": 1,
-    "spindle_interfaces": "30mm, GXP"
+    "spindle_interfaces": "30mm, GXP",
+    "bolt_circle_diameter_mm": 110,
+    "chainring_bolt_count": 4
   }
 }

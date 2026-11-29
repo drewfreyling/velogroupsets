@@ -18,12 +18,13 @@
   "sources": [
     {
       "url": "https://www.sram.com/en/service/models/fc-riv-2x11-a1",
-      "title": "SRAM FC-RIV-2X11-A1 manufacturer service specifications and technical documents",
-      "retrieved_on": "2026-11-08"
+      "title": "SRAM FC-RIV-2X11-A1 exact-model manufacturer specifications: 110 mm BCD; mounting reference only, not weight evidence",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
     "front_speeds": 2,
-    "spindle_interfaces": "24mm, 30mm, BB30 (68or73orBBRight), English/BSA 68mm, English/BSA 73mm, GXP, PF30 (68-73), PressFit (MTB: 89/91.5mm), PressFit (Road: 86.5mm)"
+    "spindle_interfaces": "24mm, 30mm, BB30 (68or73orBBRight), English/BSA 68mm, English/BSA 73mm, GXP, PF30 (68-73), PressFit (MTB: 89/91.5mm), PressFit (Road: 86.5mm)",
+    "bolt_circle_diameter_mm": 110
   }
 }
