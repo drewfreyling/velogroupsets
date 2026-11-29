@@ -13,13 +13,13 @@
   "technical_document": {
     "url": "https://www.sram.com/en/sram/models/rd-90-a1",
     "title": "SRAM RD-90-A1 manufacturer product specifications, assembly and reference configuration",
-    "retrieved_on": "2026-11-15"
+    "retrieved_on": "2026-11-29"
   },
   "sources": [
     {
       "url": "https://www.sram.com/en/sram/models/rd-90-a1",
-      "title": "SRAM RD-90-A1 manufacturer product specifications, assembly and reference configuration",
-      "retrieved_on": "2026-11-15"
+      "title": "SRAM RD-90-A1 specifications: maximum tooth, minimum largest sprocket and drivetrain configuration",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -30,6 +30,8 @@
     "total_capacity_teeth": null,
     "maximum_sprocket_teeth": 52,
     "minimum_sprocket_teeth": null,
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": null,
+    "chain_technology": "T-Type",
+    "cable_pull_ratio": "T-Type Actuation"
   }
 }

@@ -13,13 +13,13 @@
   "technical_document": {
     "url": "https://www.sram.com/en/service/models/rd-riv-a1",
     "title": "SRAM RD-RIV-A1 manufacturer service specifications and technical documents",
-    "retrieved_on": "2026-11-08"
+    "retrieved_on": "2026-11-29"
   },
   "sources": [
     {
       "url": "https://www.sram.com/en/service/models/rd-riv-a1",
-      "title": "SRAM RD-RIV-A1 manufacturer service specifications and technical documents",
-      "retrieved_on": "2026-11-08"
+      "title": "SRAM RD-RIV-A1 specifications: maximum tooth, minimum largest sprocket and drivetrain configuration",
+      "retrieved_on": "2026-11-29"
     },
     {
       "url": "https://issuu.com/monzaimports/docs/sram_road_11/24",
@@ -46,6 +46,7 @@
     "weight_reference_cage": "Short",
     "weight_source_type": "Manufacturer-listed",
     "cage": "Short",
-    "reference_configuration": "Original ten-speed 2010 technical-manual reference; excludes later WiFLi and eleven-speed revisions."
+    "reference_configuration": "Original ten-speed 2010 technical-manual reference; excludes later WiFLi and eleven-speed revisions.",
+    "minimum_largest_sprocket_teeth": 25
   }
 }

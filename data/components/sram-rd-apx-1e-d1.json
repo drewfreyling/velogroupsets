@@ -28,8 +28,8 @@
     },
     {
       "url": "https://www.sram.com/en/sram/models/rd-apx-1e-d1",
-      "title": "SRAM RD-APX-1E-D1: manufacturer compatibility includes cassettes with a 10T smallest sprocket",
-      "retrieved_on": "2026-11-14"
+      "title": "SRAM RD-APX-1E-D1 specifications: maximum tooth, minimum largest sprocket and drivetrain configuration",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -43,6 +43,7 @@
     "drivetrain_configuration": "1x",
     "includes_battery": false,
     "weight_reference_maximum_sprocket_teeth": 44,
-    "weight_source_type": "Manufacturer-listed"
+    "weight_source_type": "Manufacturer-listed",
+    "minimum_largest_sprocket_teeth": 36
   }
 }

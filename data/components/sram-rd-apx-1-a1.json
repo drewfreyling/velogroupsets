@@ -25,6 +25,11 @@
       "url": "https://velo.outsideonline.com/road/road-racing/sram-appeals-to-simplicity-and-low-cost-with-1x-apex-drivetrain/",
       "title": "Velo, 25 February 2016: Apex 1 launch, 314 g rear derailleur, up to 42T",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.sram.com/en/sram/models/rd-apx-1-a1",
+      "title": "SRAM RD-APX-1-A1 specifications: maximum tooth, minimum largest sprocket and drivetrain configuration",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -38,6 +43,7 @@
     "drivetrain_configuration": "1x",
     "weight_reference_cage": "Long",
     "weight_reference_maximum_sprocket_teeth": 42,
-    "weight_source_type": "Manufacturer claim reported by publication"
+    "weight_source_type": "Manufacturer claim reported by publication",
+    "minimum_largest_sprocket_teeth": 36
   }
 }

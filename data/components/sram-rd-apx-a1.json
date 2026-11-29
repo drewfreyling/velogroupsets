@@ -25,6 +25,11 @@
       "url": "https://issuu.com/monzaimports/docs/sram_road_11/28",
       "title": "SRAM Road Bicycle 2011 Catalogue, Monza Imports archive, viewer page 28: Apex ten-speed rear derailleur, 200 g, short cage",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.sram.com/en/sram/models/rd-apx-a1",
+      "title": "SRAM RD-APX-A1 specifications: maximum tooth, minimum largest sprocket and drivetrain configuration",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -39,6 +44,7 @@
     "drivetrain_configuration": "2x",
     "weight_reference_maximum_sprocket_teeth": 28,
     "weight_reference_cage": "Short",
-    "weight_source_type": "Manufacturer-listed"
+    "weight_source_type": "Manufacturer-listed",
+    "minimum_largest_sprocket_teeth": 25
   }
 }

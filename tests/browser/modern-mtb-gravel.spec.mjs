@@ -63,5 +63,5 @@ test('SRAM separates Eagle from Transmission and explains ambidextrous Pod confi
   await expect(detail(page,'reference configuration').locator('dd')).toContainText('Hardware supports left or right installation');
   const {data}=await(await request.get('/api/v1/components/sram-rd-gx-1-b2.json')).json();
   expect(data.groupset_ids).toEqual(['sram-gx-eagle']);
-  expect(data.specifications).toMatchObject({maximum_sprocket_teeth:52,minimum_largest_sprocket_teeth:50,minimum_sprocket_teeth:null});
+  expect(data.specifications).toMatchObject({maximum_sprocket_teeth:52,minimum_largest_sprocket_teeth:50,minimum_sprocket_teeth:10,chain_technology:'Eagle',cable_pull_ratio:'X-Actuation'});
 });

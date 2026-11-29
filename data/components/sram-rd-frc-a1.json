@@ -30,6 +30,11 @@
       "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=6",
       "title": "SRAM 2010 Technical Manual, page 6: original RED, Force and Rival ten-speed short-cage rear derailleur technical data",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://www.sram.com/en/sram/models/rd-frc-a1",
+      "title": "SRAM RD-FRC-A1 specifications: maximum tooth, minimum largest sprocket and drivetrain configuration",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -41,6 +46,7 @@
     "weight_reference_maximum_sprocket_teeth": 28,
     "weight_source_type": "Manufacturer-listed",
     "cage": "Short",
-    "reference_configuration": "Original ten-speed 2010 technical-manual reference; excludes later WiFLi and eleven-speed revisions."
+    "reference_configuration": "Original ten-speed 2010 technical-manual reference; excludes later WiFLi and eleven-speed revisions.",
+    "minimum_largest_sprocket_teeth": 25
   }
 }

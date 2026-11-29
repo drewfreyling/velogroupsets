@@ -25,6 +25,11 @@
       "url": "https://www.universalcycles.com/shopping/product_details.php?id=83799",
       "title": "Universal Cycles: RED eleven-speed rear derailleur, short cage 145 g / 28T max, medium cage separately 165 g",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.sram.com/en/sram/models/rd-red-c2",
+      "title": "SRAM RD-RED-C2 specifications: maximum tooth, minimum largest sprocket and drivetrain configuration",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -39,6 +44,7 @@
     "drivetrain_configuration": "2x",
     "weight_reference_cage": "Short",
     "weight_reference_maximum_sprocket_teeth": 28,
-    "weight_source_type": "Retailer-listed"
+    "weight_source_type": "Retailer-listed",
+    "minimum_largest_sprocket_teeth": 25
   }
 }

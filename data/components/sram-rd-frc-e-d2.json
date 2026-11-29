@@ -30,19 +30,30 @@
       "url": "https://www.slowtwitch.com/wp-content/uploads/2025/06/SR_ForceRival_AXS_WeightSheets_en_v05.pdf#page=1",
       "title": "SRAM Force and Rival Weight Overview, 2025, PDF page 1: road rear-derailleur weights exclude battery",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.sram.com/en/sram/models/rd-frc-e-d2",
+      "title": "SRAM RD-FRC-E-D2 description: 10–28T through 10–36T cassettes in 1x or 2x configurations",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://support.sram.com/hc/en-us/articles/6496373326619-What-is-the-total-drivetrain-tooth-capacity-of-the-Force-eTap-AXS-36t-max-rear-derailleur",
+      "title": "SRAM Force eTap AXS 36T-max rear derailleur FAQ: explicitly published 39T total capacity",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
-    "total_capacity_teeth": null,
+    "total_capacity_teeth": 39,
     "maximum_sprocket_teeth": 36,
-    "minimum_sprocket_teeth": null,
+    "minimum_sprocket_teeth": 10,
     "maximum_front_difference_teeth": null,
     "rear_speeds": 12,
     "minimum_largest_sprocket_variants": "28T; these values describe the largest sprocket, not the smallest",
     "shifting_protocol": "AXS",
-    "drivetrain_configuration": "2x",
+    "drivetrain_configuration": "1x, 2x",
     "includes_battery": false,
     "weight_reference_maximum_sprocket_teeth": 36,
-    "weight_source_type": "Manufacturer-listed"
+    "weight_source_type": "Manufacturer-listed",
+    "minimum_largest_sprocket_teeth": 28
   }
 }

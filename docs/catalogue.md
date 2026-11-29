@@ -259,6 +259,8 @@ The [Campagnolo expansion guide](campagnolo-groupsets.md) documents early C-Reco
 
 The [SRAM guide](sram.md) documents 28 road/cyclocross/gravel offerings and 103 component identities, including mechanical ten/eleven-speed, original RED eTap, road AXS and both XPLR systems. Shared controls and cassettes have one identity. It also explains pair weights, the distinction between SRAM’s minimum-largest-sprocket field and the smallest sprocket, manufacturer reference editions and remaining coverage gaps.
 
+The [29 November rear-derailleur specification review](sram-derailleur-specifications.md) adds 69 sourced values across 36 existing SRAM models, including 16 smallest-sprocket limits, Force D2 capacity, numeric minimum-largest-sprocket fields, Rival 1 cage options and Eagle/T-Type actuation details.
+
 ## Additional road coverage
 
 The [road groupset review](road-groupsets.md) adds 29 Shimano and 46 Campagnolo ranges, plus SRAM Wide options within existing families. It documents dated sources, shared parts, reference-year limits, unknown weights and 33 groups awaiting verified component lists.

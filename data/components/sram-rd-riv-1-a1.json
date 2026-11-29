@@ -13,13 +13,13 @@
   "technical_document": {
     "url": "https://www.sram.com/en/service/models/rd-riv-1-a1",
     "title": "SRAM RD-RIV-1-A1 manufacturer service specifications and technical documents",
-    "retrieved_on": "2026-11-08"
+    "retrieved_on": "2026-11-29"
   },
   "sources": [
     {
       "url": "https://www.sram.com/en/service/models/rd-riv-1-a1",
-      "title": "SRAM RD-RIV-1-A1 manufacturer service specifications and technical documents",
-      "retrieved_on": "2026-11-08"
+      "title": "SRAM RD-RIV-1-A1 specifications: maximum tooth, minimum largest sprocket and drivetrain configuration",
+      "retrieved_on": "2026-11-29"
     },
     {
       "url": "https://www.cyclingweekly.com/reviews/bike-accessories/sram-rival-1",
@@ -34,6 +34,10 @@
     "maximum_front_difference_teeth": null,
     "weight_reference_cage": "Medium",
     "weight_source_type": "Manufacturer claim reported by publication",
-    "rear_speeds": 11
+    "rear_speeds": 11,
+    "largest_sprocket_variants": "28, 36, 42T; select the exact cage/version before applying a limit",
+    "minimum_largest_sprocket_variants": "26, 34, 40T; these values describe the largest sprocket, not the smallest",
+    "cage_variants": "Long, Medium, Short",
+    "drivetrain_configuration": "1x"
   }
 }

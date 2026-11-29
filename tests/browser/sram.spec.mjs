@@ -35,6 +35,14 @@ test('filter XPLR systems without confusing the minimum largest sprocket with th
   await page.goto('/components/sram/rd-red-e-d1/');
   await expect(detail(page,'Largest sprocket').locator('dd')).toHaveText('Not yet sourced');
   await expect(detail(page,'largest sprocket variants')).toContainText('33, 36T');
+  await expect(detail(page,'Smallest sprocket').locator('dd')).toHaveText('10T');
+  await page.goto('/components/sram/rd-frc-e-d2/');
+  await expect(detail(page,'Total capacity').locator('dd')).toHaveText('39T');
+  await expect(detail(page,'Smallest sprocket').locator('dd')).toHaveText('10T');
+  await expect(detail(page,'minimum largest sprocket teeth').locator('dd')).toHaveText('28');
+  await page.goto('/components/sram/rd-riv-1-a1/');
+  await expect(detail(page,'Largest sprocket').locator('dd')).toHaveText('Not yet sourced');
+  await expect(detail(page,'largest sprocket variants')).toContainText('28, 36, 42T');
 });
 
 test('road and gravel share one control pair while cassette weights retain their reference gearing',async({page,request})=>{

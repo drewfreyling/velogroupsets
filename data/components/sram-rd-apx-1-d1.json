@@ -25,6 +25,11 @@
       "url": "https://wheelproject.com/product/sram-apex-xplr-rear-derailleur-12-speed-44t/",
       "title": "Wheelproject: RD-APX-1-D1, part 00.7518.177.000; 288 g in technical text and unexplained 372 g additional-information field",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.sram.com/en/sram/models/rd-apx-1-d1",
+      "title": "SRAM RD-APX-1-D1 specifications: maximum tooth, minimum largest sprocket and drivetrain configuration",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -34,6 +39,7 @@
     "maximum_front_difference_teeth": null,
     "rear_speeds": 12,
     "minimum_largest_sprocket_variants": "44T; these values describe the largest sprocket, not the smallest",
-    "drivetrain_configuration": "1x"
+    "drivetrain_configuration": "1x",
+    "minimum_largest_sprocket_teeth": 44
   }
 }
