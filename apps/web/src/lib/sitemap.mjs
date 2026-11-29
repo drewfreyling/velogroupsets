@@ -5,6 +5,7 @@ import { latestDate } from './git-history.mjs';
 const pages = [
   ['/', 'index.astro', true], ['/manufacturers/', 'manufacturers/index.astro', true],
   ['/catalogue/', 'catalogue.astro', true], ['/api-docs/', 'api-docs.astro', false],
+  ['/compare/', 'compare.astro', true],
   ...['terms', 'privacy', 'community', 'copyright'].map(name => [`/policies/${name}/`, `policies/${name}.astro`, false]),
 ];
 export const sitemapRecords = [

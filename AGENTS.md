@@ -71,6 +71,8 @@ Disc brakes use additive `disc-brake-caliper`, `disc-brake-rotor` and `disc-brak
 
 Rear derailleurs require all four sourced-or-null limits in `specifications`: `total_capacity_teeth`, `maximum_sprocket_teeth`, `minimum_sprocket_teeth`, and `maximum_front_difference_teeth`. Display tooth units and explicit unknowns. Keep cage-code explanations in the shared `DerailleurCageHelp` component; never duplicate them in component records or infer compatibility from cage length. Preserve keyboard, hover, touch and no-JavaScript access to the explanation.
 
+Keep component comparisons browser-side over the existing static search index and canonical JSON detail assets. Preserve the four-component limit, canonical-ID shared URLs, explicit unknowns, units, weight configurations and source links. Do not infer compatibility or rank unlike weight bases. See [comparison behaviour and checks](docs/comparison.md); keep the no-JavaScript catalogue fallback, accessible table scrolling and storage/clipboard failure handling usable.
+
 ## UI copy
 
 Write as a knowledgeable bicycle component reference: state what a page contains, cite sources and describe limitations precisely. Avoid slogans, lifestyle claims and promises of complete coverage. Link and button labels should name the action or destination, such as “Search the catalogue”, “See Shimano groupsets” and “Add a missing part”. Distinguish working features from planned ones; contribution links should explain the GitHub workflow.

@@ -1,5 +1,6 @@
 ---
 import ExternalLink from '../components/ExternalLink.astro';
+import ComparisonSelection from '../components/ComparisonSelection.astro';
 import { communityEnabled } from '../lib/features.mjs';
 import '../styles/global.css';
 import sourceSansFont from '@fontsource-variable/source-sans-3/files/source-sans-3-latin-wght-normal.woff2?url';
@@ -33,6 +34,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
           <a href="/manufacturers/" class="nav-link" aria-current={Astro.url.pathname === '/manufacturers/' ? 'page' : undefined}>Manufacturers</a>
           {communityEnabled && <a href="/account/" class="nav-link" aria-current={Astro.url.pathname === '/account/' ? 'page' : undefined}>Account</a>}
           <a href="/catalogue/" class="nav-link" aria-current={Astro.url.pathname === '/catalogue/' ? 'page' : undefined}>Catalogue</a>
+          <a href="/compare/" class="nav-link" aria-current={Astro.url.pathname === '/compare/' ? 'page' : undefined}>Compare</a>
           <ExternalLink href="https://github.com/drewfreyling/velogroupsets/blob/main/docs/catalogue.md" class="hidden items-center gap-2 font-semibold sm:flex">Add a missing part</ExternalLink>
         </nav>
         <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false" hidden>
@@ -43,6 +45,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       </div>
     </header>
     <main id="main" class="flex-1"><slot /></main>
+    <ComparisonSelection />
     <footer class="mt-20 border-t border-line py-8">
       <div class="wrap flex flex-col justify-between gap-5 text-sm text-muted sm:flex-row">
         <p>An independent catalogue of bicycle groupsets and components.</p>

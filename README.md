@@ -35,6 +35,8 @@ The initial component types are Crankset, Bottom Bracket, Front Derailleur, Rear
 
 See [the catalogue and UI guide](docs/catalogue.md) for the JSON schemas, relationships, component taxonomy, examples, and validation commands. Astro generates the frontend with Tailwind compiled at build time; browser search and riding-category/type/groupset filters work without API requests.
 
+The [component comparison tool](docs/comparison.md) selects up to four parts from catalogue, groupset or component pages and compares their specifications, weight configurations and sources. Comparisons have shareable links and a differences-only view, using the existing static JSON assets without database requests.
+
 The [design guide](docs/design.md) documents the teal palette, self-hosted Source Sans 3 typography, contrast rules and dark-mode behaviour.
 
 The [Shimano component coverage audit](docs/shimano-component-coverage.md) fills 57 previously empty ranges with 141 sourced components. The [Campagnolo coverage audit](docs/campagnolo-component-coverage.md) adds 61 identities and fills the remaining 30 empty Campagnolo groupsets. The [inventory and specification review](docs/catalogue-gaps.md) adds another 68 identities and 201 derailleur limit fields, including Campagnolo/SRAM calipers and SRAM bottom brackets. Every groupset across all four manufacturers now has at least two sourced components; individual inventories and weights remain incomplete.

@@ -59,3 +59,16 @@ test('production indexing, policies and 404 responses match launch settings', as
   await expect(page.locator('a[href="mailto:contact@velogroupsets.com"]')).toBeVisible();
   expect((await request.get('/not-a-real-page/')).status()).toBe(404);
 });
+
+test('production comparisons use static catalogue assets with community features disabled', async ({page}) => {
+  const dynamic = [];
+  page.on('request', request => {
+    const path = new URL(request.url()).pathname;
+    if (path.startsWith('/api/') && !path.startsWith('/api/v1/')) dynamic.push(path);
+  });
+  await page.goto('/compare/?ids=shimano-rd-r7000-gs,shimano-rd-r8000-gs');
+  await expect(page.locator('#comparison-status')).toHaveText('2 of 4 components selected. 2 loaded.');
+  await expect(page.locator('#comparison-table')).toContainText('210 g');
+  await expect(page.getByRole('link', { name: 'Account', exact: true })).toHaveCount(0);
+  expect(dynamic).toEqual([]);
+});

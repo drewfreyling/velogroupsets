@@ -86,4 +86,6 @@ Use semantic colours throughout, including illustrations, form controls, cards, 
 
 ## Verification
 
+The [comparison tool](comparison.md) uses the same semantic colours and form controls. Component model links remain monospace with readable supporting names. A labelled scroll region contains the wide specification table on mobile; its first column stays visible. Selection controls show an explicit add/remove action and the selection tray reports the count. Differences-only filtering retains weight configurations and source references, and does not use colour or weight rankings to imply compatibility.
+
 Run `npm run build`, `npm test`, `npm run worker:check` and `npm run test:browser` from the repository root. Browser coverage includes system-theme changes, keyboard operation, saved preference across reloads/pages, storage-disabled operation, no-JavaScript fallback, button/link colours and dark form controls. Inspect mobile/tablet/desktop pages in both themes before changing token roles.

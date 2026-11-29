@@ -106,4 +106,15 @@
 @layer components {
   .field { @apply block w-full rounded-lg border bg-surface px-4 py-3 text-base text-ink; }
   .button:disabled { cursor: wait; opacity: 0.65; }
+  .comparison-toggle:hover, .comparison-toggle[data-selected="true"] { background: var(--selected); border-color: var(--link); }
+  .comparison-toggle:disabled { cursor: not-allowed; opacity: 0.6; }
+  .comparison-tray { position: fixed; inset: auto 0 0; z-index: 30; box-shadow: 0 -4px 20px #0002; }
+  body.has-comparison { padding-bottom: 10rem; }
+  .comparison-scroll { position: relative; overflow-x: auto; scroll-margin-top: 1rem; }
+  .comparison-scroll table { border-collapse: separate; border-spacing: 0; width: 100%; }
+  .comparison-scroll th, .comparison-scroll td { min-width: 15rem; max-width: 24rem; padding: 1rem; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+  .comparison-scroll thead th { background: var(--selected); }
+  .comparison-scroll tbody th { font-weight: 400; color: var(--muted); }
+  .comparison-scroll tr > :first-child { position: sticky; left: 0; z-index: 1; min-width: 10rem; width: 12rem; max-width: 12rem; background: var(--surface); border-right: 1px solid var(--border); }
+  .comparison-scroll thead tr > :first-child { background: var(--selected); }
 }

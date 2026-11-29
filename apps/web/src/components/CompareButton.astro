@@ -1,0 +1,4 @@
+---
+const { component } = Astro.props;
+---
+<button type="button" class="comparison-toggle shrink-0 rounded-lg border border-line px-3 py-2 text-sm font-semibold" data-compare-id={component.id} data-compare-model={component.model_number} aria-label={`Add ${component.model_number} to comparison`} hidden>Add to comparison</button>

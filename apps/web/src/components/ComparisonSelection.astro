@@ -1,0 +1,47 @@
+---
+const showTray = Astro.url.pathname !== '/compare/';
+---
+{showTray && <aside id="comparison-selection" class="comparison-tray border-t border-line bg-surface" aria-label="Comparison selection" hidden>
+  <div class="wrap flex flex-wrap items-center justify-between gap-3 py-4">
+    <p id="comparison-selection-status" class="text-sm" role="status" aria-live="polite"></p>
+    <div class="flex flex-wrap items-center gap-4"><a id="comparison-open" class="button" href="/compare/">Compare selected components</a><button id="comparison-clear" type="button" class="text-link text-sm">Clear selection</button></div>
+  </div>
+</aside>}
+<script>
+  import { comparisonLimit, comparisonUrl, comparisonStorageKey } from '../lib/comparison.mjs';
+  import { readSelection, saveSelection } from '../scripts/comparison-state';
+  const controls = [...document.querySelectorAll<HTMLButtonElement>('[data-compare-id]')];
+  const tray = document.querySelector<HTMLElement>('#comparison-selection');
+  const status = document.querySelector<HTMLElement>('#comparison-selection-status');
+  function refresh(message = '') {
+    const selected = readSelection();
+    for (const button of controls) {
+      const added = selected.includes(button.dataset.compareId!);
+      button.hidden = false;
+      button.dataset.selected = String(added);
+      button.textContent = added ? 'Remove from comparison' : 'Add to comparison';
+      button.setAttribute('aria-label', `${added ? 'Remove' : 'Add'} ${button.dataset.compareModel} ${added ? 'from' : 'to'} comparison`);
+    }
+    if (tray) {
+      tray.hidden = selected.length === 0;
+      document.body.classList.toggle('has-comparison', selected.length > 0);
+      status!.textContent = message || `${selected.length} of ${comparisonLimit} components selected`;
+      document.querySelector<HTMLAnchorElement>('#comparison-open')!.href = comparisonUrl(selected);
+    }
+  }
+  for (const button of controls) button.addEventListener('click', () => {
+    const selected = readSelection(), id = button.dataset.compareId!;
+    if (selected.includes(id)) saveSelection(selected.filter(item => item !== id));
+    else if (selected.length < comparisonLimit) saveSelection([...selected, id]);
+    else refresh(`You can compare up to ${comparisonLimit} components. Remove one to add another.`);
+  });
+  document.querySelector('#comparison-clear')?.addEventListener('click', () => {
+    saveSelection([]);
+    const main = document.querySelector<HTMLElement>('#main')!;
+    main.tabIndex = -1; main.focus();
+  });
+  window.addEventListener('comparisonchange', () => refresh());
+  window.addEventListener('pageshow', () => refresh());
+  window.addEventListener('storage', event => { if (event.key === comparisonStorageKey || event.key === null) refresh(); });
+  refresh();
+</script>
