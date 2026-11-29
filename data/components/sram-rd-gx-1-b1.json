@@ -1,0 +1,42 @@
+{
+  "id": "sram-rd-gx-1-b1",
+  "slug": "rd-gx-1-b1",
+  "name": "GX Eagle 50T rear derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-gx-eagle"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-GX-1-B1",
+  "weight_g": 290,
+  "weight_description": "Manufacturer-listed 290 g for the complete RD-GX-1-B1 mechanical Eagle 1×12 rear derailleur, with a 50T maximum largest sprocket, long cage. The published weight does not identify a finish-specific reference. This B1 figure is not applied to the later B2 revision or its 52T configuration.",
+  "technical_document": {
+    "url": "https://www.sram.com/en/service/models/rd-gx-1-b1",
+    "title": "SRAM RD-GX-1-B1 exact-model service specifications: Eagle 1×12, 50T maximum largest sprocket and manufacturer-listed 290 g",
+    "retrieved_on": "2026-11-29"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/en/service/models/rd-gx-1-b1",
+      "title": "SRAM RD-GX-1-B1 exact-model service specifications: Eagle 1×12, 50T maximum largest sprocket and manufacturer-listed 290 g",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=48",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed page 48: exact RD-GX-1-B1 identity in the GX Eagle rear-derailleur assembly listing",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "cage": "Long",
+    "front_speeds": 1,
+    "rear_speeds": 12,
+    "minimum_largest_sprocket_teeth": 50,
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 50,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null,
+    "chain_technology": "Eagle",
+    "cable_pull_ratio": "X-Actuation"
+  }
+}

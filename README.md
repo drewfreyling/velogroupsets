@@ -45,6 +45,8 @@ The [microSHIFT catalogue review](docs/microshift.md) adds 11 road/MTB offerings
 
 The [modern MTB and gravel review](docs/modern-mtb-gravel.md) adds SRAM Eagle/AXS and Transmission, microSHIFT ADVENT X, Acolyte and Sword, and Shimano GRX RX820/RX825. Shifter records support complete pairs and explicitly configured single right-hand 1× controls; weights retain their actual basis.
 
+The [Eagle revision weight review](docs/sram-eagle-control-revision-weights.md) adds six earlier XX1, X01 and GX mechanical derailleur/trigger-shifter revisions with manufacturer-listed weights, keeping their identities and reference limits separate from later revisions.
+
 The [Shimano MTB and GRX review](docs/shimano-mtb.md) adds 65 MTB series, four GRX offerings and sourced starter components. Groupsets carry Road, MTB, Gravel or Track categories, with category filters on manufacturer and component catalogue pages. Component coverage remains incomplete.
 
 The [catalogue source review](docs/dealer-catalogues.md) indexes manufacturer scans and specification handbooks used to fill weights and derailleur limits, including exact pages, reference configurations and unresolved conflicts.

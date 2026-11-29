@@ -1,0 +1,39 @@
+{
+  "id": "sram-sl-xx-1-b1",
+  "slug": "sl-xx-1-b1",
+  "name": "XX1 Eagle right-hand trigger shifter",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-xx1-eagle"
+  ],
+  "type": "shifters",
+  "model_number": "SL-XX-1-B1",
+  "weight_g": 122,
+  "weight_description": "Manufacturer-listed 122 g for one SL-XX-1-B1 right-hand mechanical Eagle 1×12 trigger shifter, not a left/right pair. SRAM lists a 2200 mm cable and versions with or without a clamp, but does not identify cable or clamp inclusion in this weight reference. The weight applies only to this exact model revision.",
+  "technical_document": {
+    "url": "https://www.sram.com/en/service/models/sl-xx-1-b1",
+    "title": "SRAM SL-XX-1-B1 exact-model service specifications: single Eagle 1×12 trigger shifter and manufacturer-listed 122 g",
+    "retrieved_on": "2026-11-29"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/en/service/models/sl-xx-1-b1",
+      "title": "SRAM SL-XX-1-B1 exact-model service specifications: single Eagle 1×12 trigger shifter and manufacturer-listed 122 g",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=67",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed page 67: exact SL-XX-1-B1 identity and right-hand XX1 Eagle trigger-shifter parts",
+      "retrieved_on": "2026-11-29"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 12,
+    "control_type": "Trigger",
+    "cable_pull_ratio": "X-Actuation",
+    "chain_technology": "Eagle"
+  }
+}
