@@ -25,7 +25,17 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=32",
       "title": "Shimano 1997 dealer sales/support manual, PDF page 32: FC-M950 configurations; weight blank",
       "retrieved_on": "2026-11-20"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/F360E/SI-F360E-000-00-ENG.pdf",
+      "title": "Shimano SI-F360E, front-chainwheel table: exact FC-M950 IG column, 112/68 mm BCD; separate FC-M950-HG column has 110/74 mm",
+      "retrieved_on": "2026-11-29"
     }
   ],
-  "specifications": {}
+  "specifications": {
+    "bolt_circle_diameters_mm": [
+      112,
+      68
+    ]
+  }
 }

@@ -1,5 +1,9 @@
 # Campagnolo component coverage audit
 
+The [later MTB and Centaur follow-up](shimano-mtb-bcd-centaur-weight.md) adds FD18-CEB2B's 103 g braze-on reference and Athena EPS front-derailleur limits while documenting its unresolved clamp-kit weight reference.
+
+The later [29 November weight and BCD follow-up](campagnolo-microshift-bcd-weights.md) adds four twelve-speed braze-on front-derailleur weights and the 145/112 mm mounting circles for six existing 2015 four-arm cranksets. The counts below describe the original audit.
+
 Reviewed on **15 November 2026**. This update fills all **30 previously empty Campagnolo groupsets**, adding **61 component identities** and documenting further memberships for four existing shared components. All **61 Campagnolo groupsets** now contain at least one sourced component. Stable IDs and start years are preserved. At the end of this audit, the catalogue contained **1,179 components across 238 groupsets and four manufacturers**; see the later [inventory and specification review](catalogue-gaps.md) for current coverage.
 
 These are starter inventories. A populated group is not a complete build kit: Further caliper and hub variants still need review; the later [gap review](catalogue-gaps.md) adds the first Campagnolo caliper records. Weights remain unknown for 48 of the new identities; no crank or hub weight is inferred from a generic family figure.

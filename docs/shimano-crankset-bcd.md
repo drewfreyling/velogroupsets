@@ -1,5 +1,7 @@
 # Shimano crankset BCD source review
 
+The [later MTB and Centaur follow-up](shimano-mtb-bcd-centaur-weight.md) adds seven further MTB crankset references, including the FC-M950 IG 112/68 mm pattern and separately documented square-taper/OCTALINK FC-M510 configurations.
+
 Reviewed on **27 November 2026**. This pass adds explicit bolt circle diameters to **63 existing cranksets**, using each model’s original Shimano exploded view. The links below identify the exact drawing and PDF page. Scanned statements were visually checked after OCR; native-text statements were checked against the rendered drawing.
 
 The [29 November weight and BCD follow-up](weights-bcd-followup-2026-11-29.md) fills 14 further existing crankset dimensions from exact service-instruction model tables and adds a spindle-specific BB-7400 weight. The counts in this original review describe its own batch.

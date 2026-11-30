@@ -8,8 +8,8 @@
   ],
   "type": "front-derailleur",
   "model_number": "FD19-RE12B",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: no compliant weight for this complete assembly and reference configuration has been established.",
+  "weight_g": 81,
+  "weight_description": "Manufacturer-listed 81 g for the complete twelve-speed Record front derailleur, braze-on mount.",
   "technical_document": {
     "url": "https://www.campagnolo.com/us-en/record-front-derailleur/CFDRECORD12S.html",
     "title": "Campagnolo FD19-RE12B family manufacturer specifications and technical downloads",
@@ -18,8 +18,8 @@
   "sources": [
     {
       "url": "https://www.campagnolo.com/us-en/record-front-derailleur/CFDRECORD12S.html",
-      "title": "Campagnolo FD19-RE12B family manufacturer specifications and technical downloads",
-      "retrieved_on": "2026-11-15"
+      "title": "Campagnolo FD19-RE12B Record front derailleur: manufacturer product weight 81 g and technical downloads; twelve-speed braze-on reference",
+      "retrieved_on": "2026-11-29"
     },
     {
       "url": "https://www.universalcycles.com/shopping/product_details.php?id=117217",

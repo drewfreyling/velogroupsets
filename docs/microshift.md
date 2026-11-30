@@ -1,5 +1,7 @@
 # microSHIFT catalogue coverage
 
+The [29 November Sword and Campagnolo follow-up](campagnolo-microshift-bcd-weights.md) fills the six missing Sword/Sword Black crankset BCDs from exact manufacturer model pages, preserving the asymmetric patterns and distinct single/double configurations.
+
 The first microSHIFT import was reviewed on **14 November 2026**, using the original manufacturer [2017 catalogue download](https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf), also linked from its [official catalogue archive](https://www.microshift.com/pdf-catalog/). The uploaded copy was inspected locally; the canonical citations retain the original manufacturer URL. The PDF and page images are not redistributed in the repository.
 
 The publication's index explicitly labels it **2016–2017**, and its opening pages say **2016 New Product Information**. Groupsets use **2016 as documented availability**, not as a claim that every family was first launched that year. The generation notes preserve that distinction. Printed page numbers are one less than PDF page numbers: printed p. 24 is PDF p. 25.

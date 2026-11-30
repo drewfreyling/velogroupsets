@@ -20,6 +20,11 @@
       "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=20",
       "title": "microSHIFT 2025 manufacturer catalogue, PDF spread 20: FC-G7900-4670 170 mm crankset, exact tooth configuration and compatible 68×113 mm JIS bottom bracket",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://www.microshift.com/models/fc-g7900-46/",
+      "title": "microSHIFT FC-G7900-46 manufacturer specifications: 110 mm outer / 80 mm inner asymmetric BCD; four-bolt pattern; mounting reference only",
+      "retrieved_on": "2026-11-29"
     }
   ],
   "specifications": {
@@ -30,6 +35,12 @@
     ],
     "front_speeds": 2,
     "spindle_interface": "JIS square taper",
-    "compatible_bb_spindle_length_mm": 113
+    "compatible_bb_spindle_length_mm": 113,
+    "bolt_circle_diameters_mm": [
+      110,
+      80
+    ],
+    "chainring_mount": "Asymmetric bolt pattern",
+    "chainring_bolt_count": 4
   }
 }
