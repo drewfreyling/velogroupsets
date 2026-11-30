@@ -1,5 +1,7 @@
 # Campagnolo component coverage audit
 
+The [30 November caliper and BCD follow-up](sram-caliper-weights-campagnolo-bcd.md) adds Potenza MY2017 mounting circles and the explicitly published BCD/chainline references for Athena and Centaur Power-Torque triples, retaining their unknown inner-ring diameters.
+
 The [later MTB and Centaur follow-up](shimano-mtb-bcd-centaur-weight.md) adds FD18-CEB2B's 103 g braze-on reference and Athena EPS front-derailleur limits while documenting its unresolved clamp-kit weight reference.
 
 The later [29 November weight and BCD follow-up](campagnolo-microshift-bcd-weights.md) adds four twelve-speed braze-on front-derailleur weights and the 145/112 mm mounting circles for six existing 2015 four-arm cranksets. The counts below describe the original audit.

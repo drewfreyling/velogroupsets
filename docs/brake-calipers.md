@@ -100,7 +100,7 @@ The [inventory gap review](catalogue-gaps.md) adds 15 Campagnolo and six SRAM ca
 
 SRAM's 2020 parts catalogue identifies original RED RB-RED-A1, later RB-RED-B1/B2, Force RB-FRC-A1, Rival RB-RIV-A1 and Apex RB-APX-A1. These records represent complete front/rear rim-caliper pairs. RB calipers remain separate from SB/ED integrated control systems.
 
-All 21 weights remain explicitly unknown under the weight contract above. The manufacturer drawings establish assemblies and hardware, while the complete-product tables establish the pair or individual position; no lever-plus-caliper brakeset total or hydraulic system mass is used as a caliper weight. Further generations remain unlisted.
+The original inventory review left all 21 weights unknown. Later source reviews fill compliant references, including the [30 November SRAM A1 pair-weight review](sram-caliper-weights-campagnolo-bcd.md) for RED, Force, Rival and Apex. Unresolved variants retain null weights. The manufacturer drawings establish assemblies and hardware, while the complete-product tables establish the pair or individual position; no lever-plus-caliper brakeset total or hydraulic system mass is used as a caliper weight. Further generations remain unlisted.
 
 ## Claris R2000
 

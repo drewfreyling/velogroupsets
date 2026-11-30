@@ -25,6 +25,11 @@
       "url": "https://www.vieiragraca.com/pub_docs/149/CAMPY13VG.pdf",
       "title": "Campagnolo 2013 distributor range sheet: complete assembly codes and named groups, pages 6–8 and 12–13",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2950#page=1",
+      "title": "Original Campagnolo Power-Torque System Triple Crankset technical manual, Rev. 01 / February 2014, page 1: 10-speed 52/39/30T reference, 135 mm listed BCD and 45.2 mm chainline; inner-ring diameter not stated; archived manufacturer PDF",
+      "retrieved_on": "2026-11-30"
     }
   ],
   "specifications": {
@@ -35,6 +40,10 @@
       39,
       30
     ],
-    "includes_bottom_bracket": false
+    "includes_bottom_bracket": false,
+    "bolt_circle_diameter_mm": 135,
+    "front_speeds": 3,
+    "chainline_mm": 45.2,
+    "bcd_reference_note": "Manufacturer lists a 135 mm BCD; inner-ring BCD is not specified in the reviewed table."
   }
 }

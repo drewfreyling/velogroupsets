@@ -20,6 +20,11 @@
       "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202017%20-%20Part%20D.pdf#page=17",
       "title": "Original Campagnolo 2017 assembly-code and group-membership table, part D, PDF page 17; archived copy",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://forum.customframeforum.com/uploads/short-url/6kmrTUIHmMwg8FxsUWw1gioZXfZ.pdf#page=1",
+      "title": "Original Campagnolo Potenza 11 MY2017 Power-Torque+ technical manual, Rev. 02 / July 2017, page 1: 145 mm large-ring and 112 mm small-ring BCD, 43.5 mm chainline; archived manufacturer PDF",
+      "retrieved_on": "2026-11-30"
     }
   ],
   "specifications": {
@@ -29,6 +34,12 @@
     "chainrings_teeth": [
       52,
       36
-    ]
+    ],
+    "bolt_circle_diameters_mm": [
+      145,
+      112
+    ],
+    "front_speeds": 2,
+    "chainline_mm": 43.5
   }
 }
