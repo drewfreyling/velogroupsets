@@ -25,12 +25,19 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=94",
       "title": "Shimano 2006 specification handbook, PDF page 94: FD-6600-F Capacity 16T (maximum front chainring difference); same model and mount; g finish does not select a different front capacity",
       "retrieved_on": "2026-11-30"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=94",
+      "title": "Shimano 2009 specification handbook, PDF page 94: FD-6600-GF table column, rear 10 speeds; 43.5 mm chainline",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
     "mount": "Braze-on",
     "front_speeds": 2,
     "finish": "Ice grey",
-    "maximum_front_difference_teeth": 16
+    "maximum_front_difference_teeth": 16,
+    "rear_speeds": 10,
+    "chainline_mm": 43.5
   }
 }

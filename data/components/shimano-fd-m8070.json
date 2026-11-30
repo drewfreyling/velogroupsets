@@ -25,9 +25,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=11",
       "title": "Shimano 2025 specification handbook, PDF page 11: FD-M8070 Total capacity 10T (maximum front chainring difference); exact model column",
       "retrieved_on": "2026-11-30"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=11",
+      "title": "Shimano 2025–2026 specification handbook, PDF page 11: FD-M8070 table column, front 2 speeds; rear 11 speeds",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
-    "maximum_front_difference_teeth": 10
+    "maximum_front_difference_teeth": 10,
+    "front_speeds": 2,
+    "rear_speeds": 11
   }
 }

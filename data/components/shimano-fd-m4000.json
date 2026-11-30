@@ -25,9 +25,17 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=50",
       "title": "Shimano 2017 specification handbook, PDF page 50: FD-M4000-DS6 Total capacity 18T (maximum front chainring difference); named manufacturer mount/band variants share this total capacity in the selected edition (fd-m4000-ds3, fd-m4000-ds6, fd-m4000-ts3, fd-m4000-ts6)",
       "retrieved_on": "2026-11-30"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=50",
+      "title": "Shimano 2017–2018 specification handbook, PDF page 50: FD-M4000-DS6 table column, front 3 speeds; rear 9 speeds; 50 mm chainline",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
-    "maximum_front_difference_teeth": 18
+    "maximum_front_difference_teeth": 18,
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "chainline_mm": 50
   }
 }

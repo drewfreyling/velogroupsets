@@ -25,9 +25,17 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=38",
       "title": "Shimano 2014 specification handbook, PDF page 38: FD-M390-6 Total capacity 22T (maximum front chainring difference); named manufacturer mount/band variants share this total capacity in the selected edition (fd-m390-3, fd-m390-6)",
       "retrieved_on": "2026-11-30"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=38",
+      "title": "Shimano 2014–2015 specification handbook, PDF page 38: FD-M390-6 table column, front 3 speeds; rear 9 speeds; 50 mm chainline",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
-    "maximum_front_difference_teeth": 22
+    "maximum_front_difference_teeth": 22,
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "chainline_mm": 50
   }
 }

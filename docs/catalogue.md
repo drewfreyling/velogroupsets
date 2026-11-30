@@ -219,6 +219,8 @@ Shimano's front-derailleur **Capacity** / **Total capacity** rows supply this li
 
 The [Campagnolo front-derailleur follow-up](campagnolo-front-derailleur-limits.md) supplies 23 model/configuration-specific maximum differences, preserves the unresolved 2013 triple discrepancy, records Shimano FD-7900 as 2 front / 10 rear speeds, and adds FD-3400’s double/nine-speed application, mounting options and source-backed weight-gap explanation. Both Shimano records gain their sourced chainlines and top-chainring limits. Original capacity fields and weight references are retained.
 
+The [Shimano front-gearing review](shimano-front-derailleur-gearing.md) adds 128 sourced values across 52 existing records, including front/rear speed counts, explicit speed choices and chainlines. Multi-speed or multi-chainline references keep their documented options and qualifications instead of receiving an arbitrary default.
+
 ## Rear derailleur limits and cage codes
 
 Every `rear-derailleur` requires these keys inside `specifications`:
