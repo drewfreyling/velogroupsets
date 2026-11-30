@@ -43,6 +43,8 @@
       47.5,
       50
     ],
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": 22,
+    "maximum_top_middle_difference_teeth": 8,
+    "maximum_chainring_teeth": 42
   }
 }

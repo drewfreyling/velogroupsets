@@ -20,11 +20,24 @@
       "url": "https://si.shimano.com/en/pdfs/si/5US0B/SI-5US0B-000-00-ENG.pdf",
       "title": "Shimano RD-A416 service instructions SI-5US0B",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/5EU0A/SI-5EU0A-000-00-ENG.pdf#page=1",
+      "title": "Shimano RSX FD-A417 SI-5EU0A, April 1998, page 1: 22 teeth or less, band/brazed-on options and 28.6 / 31.8 mm band sizes",
+      "retrieved_on": "2026-11-30"
     }
   ],
   "specifications": {
     "front_speeds": 3,
     "rear_speeds": 8,
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": 22,
+    "available_mount_types": [
+      "Clamp",
+      "Braze-on"
+    ],
+    "available_clamp_diameters_mm": [
+      28.6,
+      31.8
+    ]
   }
 }

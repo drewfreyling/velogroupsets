@@ -1,6 +1,8 @@
 # Shimano front derailleur chainring limits
 
-Reviewed on **30 November 2026**. All **250 Shimano front derailleurs** now include the canonical `maximum_front_difference_teeth` field. **206** have a sourced unconditional limit, **16** retain distinct Biopace/round-chainring limits and **28** remain explicitly unknown. This review supplies **119 newly sourced Shimano limits**; the other known figures were already recorded under capacity fields.
+Reviewed on **30 November 2026**. All **250 Shimano front derailleurs** now include the canonical `maximum_front_difference_teeth` field. **215** have a sourced unconditional limit, **16** retain distinct Biopace/round-chainring limits and **19** remain explicitly unknown. The original handbook pass supplied **119 newly sourced Shimano limits**, alongside existing capacity figures; the linked service-instruction follow-up adds nine more.
+
+The [service-instruction follow-up](shimano-front-derailleur-service-followup.md) adds nine further sourced limits and related mounting/gearing details. The original handbook batch below supplied 119 newly sourced limits.
 
 ## Meaning and presentation
 
@@ -179,6 +181,6 @@ The following table records every additional handbook citation used in this pass
 
 ## Remaining gaps
 
-The 28 unresolved Shimano models retain `null`; their existing records and source references remain available.
+The 19 unresolved Shimano models retain `null`; their existing records and source references remain available.
 
-`E-304`, `FD-1056-B`, `FD-5500-F`, `FD-5503-F`, `FD-6400-B`, `FD-7700`, `FD-7970`, `FD-A250`, `FD-A416`, `FD-A417`, `FD-A451`, `FD-AT10`, `FD-AT11`, `FD-AT20`, `FD-CT10-C`, `FD-CT50`, `FD-M301`, `FD-M550`, `FD-M650`, `FD-M730`, `FD-M732`, `FD-M735`, `FD-MC10`, `FD-MC11`, `FD-MC30`, `FD-MC31-CHT`, `FD-MT60`, `FD-MT62`.
+`E-304`, `FD-A250`, `FD-A416`, `FD-A451`, `FD-AT10`, `FD-AT11`, `FD-AT20`, `FD-CT10-C`, `FD-CT50`, `FD-M301`, `FD-M550`, `FD-M650`, `FD-M730`, `FD-M732`, `FD-M735`, `FD-MC30`, `FD-MC31-CHT`, `FD-MT60`, `FD-MT62`.
