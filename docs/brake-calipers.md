@@ -1,5 +1,7 @@
 # Brake calipers
 
+The [BR-5700 follow-up](shimano-5700-stx-weight-bcd.md) adds Shimano's explicitly listed 358 g complete-pair reference from the 2013–2014 handbook.
+
 Brake calipers use the `brake-calipers` component type, separate from standalone brake levers and integrated shift/brake controls. The catalogue, groupset lists, search and static API expose these records through the shared taxonomy.
 
 ## Weight contract

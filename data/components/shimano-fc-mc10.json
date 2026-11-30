@@ -30,6 +30,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=31",
       "title": "Shimano 1994 dealer product manual, PDF page 31 / printed 31: Alivio RD-MC10 261 g, FD-MC10 146 g with its sole 28.0–28.6 mm band, ST-MC10 pair 415 g and FC-MC10 170 mm 42/34/24T 843 g; exact MC11 options, brake/hub/cassette inventory",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/F110B/SI-F110B-000-00-ENG.pdf#page=1",
+      "title": "Shimano SI-F110B, May 1993, front-chainwheel table: FC-MC10 explicitly Integrated; neighbouring FC-MC11 / MC30 / MC31 dimensions do not apply",
+      "retrieved_on": "2026-11-30"
     }
   ],
   "specifications": {
@@ -44,6 +49,7 @@
       24
     ],
     "front_speeds": 3,
-    "includes_bottom_bracket": false
+    "includes_bottom_bracket": false,
+    "chainring_mount": "Integrated"
   }
 }

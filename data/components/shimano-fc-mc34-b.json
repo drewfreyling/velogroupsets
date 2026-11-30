@@ -20,6 +20,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=44",
       "title": "Shimano 1997 manufacturer dealer manual, PDF/printed page 44: FC-MC34 / FC-MC34-B exact models and crank configuration; page 40 describes chainguard availability",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-MC34-B-1616/EV-FC-MC34-B-1616.pdf#page=1",
+      "title": "Shimano manufacturer exploded view STX FC-MC34-B, June 1996: exact chain-guard model and explicit 94 / 58 mm mounting circles",
+      "retrieved_on": "2026-11-30"
     }
   ],
   "specifications": {
@@ -29,6 +34,10 @@
       32,
       22
     ],
-    "includes_bottom_bracket": false
+    "includes_bottom_bracket": false,
+    "bolt_circle_diameters_mm": [
+      94,
+      58
+    ]
   }
 }
