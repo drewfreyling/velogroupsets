@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1990_Dealer_Product_Manual.pdf#page=51",
       "title": "Shimano 1990 dealer product manual, PDF page 51 / printed page 48: FD-M550 normal-band weight and actual 28.0–28.6 mm fitting range",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1990_Dealer_Product_Manual.pdf#page=51",
+      "title": "Shimano 1990 dealer product manual, PDF page 51 / printed page 48: FD-M550 explicitly listed front capacity: 24T Biopace HP and 26T round chainrings; no unconditional maximum",
+      "retrieved_on": "2026-11-30"
     }
   ],
   "specifications": {
@@ -34,6 +39,8 @@
       28.6
     ],
     "reference_mount": "Normal band",
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": null,
+    "capacity_teeth_biopace": 24,
+    "capacity_teeth_round": 26
   }
 }

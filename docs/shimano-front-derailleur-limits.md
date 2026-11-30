@@ -1,6 +1,6 @@
 # Shimano front derailleur chainring limits
 
-Reviewed on **30 November 2026**. All **250 Shimano front derailleurs** now include the canonical `maximum_front_difference_teeth` field. **215** have a sourced unconditional limit, **16** retain distinct Biopace/round-chainring limits and **19** remain explicitly unknown. The original handbook pass supplied **119 newly sourced Shimano limits**, alongside existing capacity figures; the linked service-instruction follow-up adds nine more.
+Reviewed on **30 November 2026**. All **250 Shimano front derailleurs** now include the canonical `maximum_front_difference_teeth` field. **217** have a sourced unconditional limit, **22** retain distinct Biopace/round-chainring limits and **11** remain explicitly unknown. The original handbook pass supplied **119 newly sourced Shimano limits**, alongside existing capacity figures; the linked service-instruction follow-up adds nine more.
 
 The [service-instruction follow-up](shimano-front-derailleur-service-followup.md) adds nine further sourced limits and related mounting/gearing details. The original handbook batch below supplied 119 newly sourced limits.
 
@@ -12,7 +12,7 @@ Component pages and comparisons use **Maximum front chainring difference**, with
 
 ## Profile-specific and edition-specific references
 
-The 16 older Shimano references with separate Biopace and round-chainring limits keep a null unconditional maximum and their original profile-specific fields. The website displays both labelled limits, such as **24T (Biopace); 26T (round chainrings)**, without choosing 26T for every configuration.
+The 22 older Shimano references with separate Biopace and round-chainring limits keep a null unconditional maximum and their original profile-specific fields. The website displays both labelled limits, such as **24T (Biopace); 26T (round chainrings)**, without choosing 26T for every configuration.
 
 FD-6703-F and FD-6703-B use the **22T triple reference** in the [2012–2013 handbook, PDF p. 124](https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=124), corroborated by the 2010/2011 tables. The [2017–2018 table, PDF p. 163](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=163) prints a conflicting 16T for both triple columns. Both records disclose that discrepancy; no double limit is substituted.
 
@@ -179,8 +179,10 @@ The following table records every additional handbook citation used in this pass
 | [FD-RX825](../data/components/shimano-fd-rx825.json) | 17T | [2025, PDF p. 103](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=103) |
 | [FD-U6030-F](../data/components/shimano-fd-u6030-f.json) | 16T | [2025, PDF p. 219](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=219) |
 
+The [vintage dealer-table follow-up](shimano-vintage-front-capacities.md) fills eight more front-capacity gaps: six profile-specific references and two unconditional limits. It also adds the FC-MC31-CH reference weight.
+
 ## Remaining gaps
 
-The 19 unresolved Shimano models retain `null`; their existing records and source references remain available.
+The 11 unresolved Shimano models retain `null`; their existing records and source references remain available.
 
-`E-304`, `FD-A250`, `FD-A416`, `FD-A451`, `FD-AT10`, `FD-AT11`, `FD-AT20`, `FD-CT10-C`, `FD-CT50`, `FD-M301`, `FD-M550`, `FD-M650`, `FD-M730`, `FD-M732`, `FD-M735`, `FD-MC30`, `FD-MC31-CHT`, `FD-MT60`, `FD-MT62`.
+`E-304`, `FD-A250`, `FD-A416`, `FD-A451`, `FD-AT20`, `FD-CT10-C`, `FD-CT50`, `FD-M730`, `FD-M732`, `FD-MT60`, `FD-MT62`.

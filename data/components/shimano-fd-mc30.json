@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=29",
       "title": "Shimano 1994 dealer product manual, PDF page 29 / printed 29: STX exact FC/FD/BR/FH/HB-MC30 inventory; BB-LP20 341 g with 113 mm spindle; CS-HG70-C ac seven-speed 11–28T 299 g including spacers",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=29",
+      "title": "Shimano 1994 dealer product manual, PDF page 29 / printed page 29: FD-MC30 22T top-low maximum, 8T top-middle minimum and 42T-only top gear",
+      "retrieved_on": "2026-11-30"
     }
   ],
   "specifications": {
@@ -43,6 +48,8 @@
       47.5,
       50
     ],
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": 22,
+    "minimum_top_middle_difference_teeth": 8,
+    "maximum_chainring_teeth": 42
   }
 }

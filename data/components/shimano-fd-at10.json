@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=10",
       "title": "Shimano 1993 STI manual, PDF page 10 / printed 9: Altus A10/A20/C10 front combinations, exact crank and front codes, 110/74 mm or Integrated chainring mounting, separate bottom brackets",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=34",
+      "title": "Shimano 1993 dealer product manual, PDF page 34 / printed page 34: FD-AT10 explicitly listed front capacity: 24T Biopace HP and 26T round chainrings; no unconditional maximum",
+      "retrieved_on": "2026-11-30"
     }
   ],
   "specifications": {
@@ -33,6 +38,8 @@
     "cable_route": "Normal bottom route",
     "mount": "Clamp",
     "available_clamp_options": "28.0–28.6 mm band or 31.8 mm band",
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": null,
+    "capacity_teeth_biopace": 24,
+    "capacity_teeth_round": 26
   }
 }
