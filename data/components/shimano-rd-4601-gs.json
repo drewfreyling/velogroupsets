@@ -20,14 +20,26 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=30",
       "title": "Shimano 2012-2013 line-up chart, PDF page 30: Tiagra 4600 and listed component options",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=121",
+      "title": "Shimano 2014–2015 specification handbook, PDF page 121 / printed 118: RD-4601-GS front double 40T capacity/30T largest/22T front difference; front triple 37T/32T/16T; both 11T smallest sprocket",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
     "rear_speeds": 10,
     "total_capacity_teeth": null,
     "maximum_sprocket_teeth": null,
-    "minimum_sprocket_teeth": null,
+    "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": null,
-    "cage": "GS"
+    "cage": "GS",
+    "front_double_total_capacity_teeth": 40,
+    "front_double_maximum_sprocket_teeth": 30,
+    "front_double_maximum_front_difference_teeth": 22,
+    "front_triple_total_capacity_teeth": 37,
+    "front_triple_maximum_sprocket_teeth": 32,
+    "front_triple_maximum_front_difference_teeth": 16,
+    "configuration_reference_note": "The 2014–2015 handbook lists separate GS front-double and front-triple references. Their total capacities, largest sprockets and front differences must not be combined as one configuration. Both permit an 11T smallest sprocket."
   }
 }
