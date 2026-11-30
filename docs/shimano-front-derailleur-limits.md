@@ -8,7 +8,7 @@ The [service-instruction follow-up](shimano-front-derailleur-service-followup.md
 
 The maximum is the tooth difference between the largest and smallest front chainrings. Shimano front-derailleur tables call it **Capacity** or **Total capacity**. It is separate from largest-chainring size and minimum top-to-middle tooth difference. No limit is calculated from a list of available crankset options.
 
-Component pages and comparisons use **Maximum front chainring difference**, with tooth units and explicit unknowns. Existing capacity keys remain in public API records; they are not renamed or removed. Other manufacturers receive the same required field with explicit nulls unless a maximum was already recorded. Their existing capacity fields remain unchanged; this pass does not reinterpret those sources. This is an additive v1 change. Existing identities, memberships, weights, weight configurations and primary technical documents are preserved.
+Component pages and comparisons use **Maximum front chainring difference**, with tooth units and explicit unknowns. Existing capacity keys remain in public API records; they are not renamed or removed. Other manufacturers receive the same required field with explicit nulls unless a maximum was already recorded. Their existing capacity fields remain unchanged; this pass does not reinterpret those sources. The later [Campagnolo source review](campagnolo-front-derailleur-limits.md) validates and fills 23 of those manufacturer limits. This is an additive v1 change. Existing identities, memberships, weights, weight configurations and primary technical documents are preserved.
 
 ## Profile-specific and edition-specific references
 

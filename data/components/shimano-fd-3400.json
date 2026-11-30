@@ -9,7 +9,7 @@
   "type": "front-derailleur",
   "model_number": "FD-3400",
   "weight_g": null,
-  "weight_description": "Not yet sourced: a compliant configuration-specific weight for FD-3400 has not been established.",
+  "weight_description": "Weight not yet sourced: Shimano's 2008 and 2009 dealer tables identify FD-3400-B clamp and FD-3400-F braze-on versions but leave their weight cells blank. No weighed mount or clamp size is selected; older FD-3300/FD-4400 masses are not assigned to FD-3400.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/FD-3400-2752/EV-FD-3400-2752D.pdf",
     "title": "Shimano FD-3400 exploded view and replacement parts",
@@ -25,10 +25,33 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=84",
       "title": "Shimano 2011 specification handbook, PDF page 84: FD-3400-F Capacity 16T (maximum front chainring difference); named manufacturer mount/band variants share this total capacity in the selected edition (fd-3400-b, fd-3400-f)",
       "retrieved_on": "2026-11-30"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=84",
+      "title": "Shimano 2011 specification handbook, PDF/printed page 84: FD-3400-B and FD-3400-F double/nine-speed columns, separate clamp/braze-on mounts, 28.6/31.8/34.9 mm options with multi-clamp-band footnote, 43.5 mm chainline and 50–53T top gear",
+      "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=217",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF page 217: FD-3400-B/FD-3400-F Sora nine-speed front-derailleur column, mount options and blank weight cell; adjacent FD-2200/FD-R440 masses do not describe Sora",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
     "rear_speeds": 9,
-    "maximum_front_difference_teeth": 16
+    "maximum_front_difference_teeth": 16,
+    "front_speeds": 2,
+    "available_mount_types": [
+      "Clamp",
+      "Braze-on"
+    ],
+    "available_clamp_diameters_mm": [
+      28.6,
+      31.8,
+      34.9
+    ],
+    "chainline_mm": 43.5,
+    "maximum_chainring_teeth": 53,
+    "clamp_reference_note": "The 2011 table lists 28.6/31.8/34.9 mm options for FD-3400-B; 28.6 mm carries the manufacturer's multi-clamp-band footnote. FD-3400-F is the separate braze-on version."
   }
 }

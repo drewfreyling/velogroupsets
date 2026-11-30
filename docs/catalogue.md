@@ -217,6 +217,8 @@ Every `front-derailleur` also requires `specifications.maximum_front_difference_
 
 Shimano's front-derailleur **Capacity** / **Total capacity** rows supply this limit when tied to the exact model and reference configuration. Existing capacity keys are retained in API records; matching values are consolidated into one component-page row. Original Biopace and round-chainring limits remain separately recorded and are displayed together when there is no unconditional maximum. See the [Shimano source review](shimano-front-derailleur-limits.md) for model/page references, edition conflicts and unresolved records. Front derailleurs do not gain rear cassette limits or cage-code help.
 
+The [Campagnolo front-derailleur follow-up](campagnolo-front-derailleur-limits.md) supplies 23 model/configuration-specific maximum differences, preserves the unresolved 2013 triple discrepancy, records Shimano FD-7900 as 2 front / 10 rear speeds, and adds FD-3400’s double/nine-speed application, mounting options and source-backed weight-gap explanation. Both Shimano records gain their sourced chainlines and top-chainring limits. Original capacity fields and weight references are retained.
+
 ## Rear derailleur limits and cage codes
 
 Every `rear-derailleur` requires these keys inside `specifications`:

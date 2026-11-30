@@ -25,12 +25,20 @@
       "url": "https://www.vieiragraca.com/pub_docs/149/CAMPAGNOLO2012.pdf",
       "title": "Campagnolo distributor 2012 range sheet: complete FD7-CO3B and FC7-CO0000 Comp Triple codes",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2008_Campagnolo%20product%20catalogue.pdf#page=23",
+      "title": "Original Campagnolo 2008 product catalogue, PDF page 23 / printed 60: Comp Triple front derailleur, explicit 22T capacity, 53T maximum/30T minimum chainring and triple application; 98 g weighed mount not identified",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
     "mount": "Braze-on",
     "rear_speeds": 10,
     "chainring_capacity_teeth": 22,
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": 22,
+    "front_speeds": 3,
+    "maximum_chainring_teeth": 53,
+    "minimum_chainring_teeth": 30
   }
 }

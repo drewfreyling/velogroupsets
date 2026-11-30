@@ -25,6 +25,11 @@
       "url": "https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2015_Campagnolo%20product%20catalogue.pdf#page=39",
       "title": "Campagnolo 2015 Product Catalogue, printed page 136 (PDF page 39): original manufacturer technical table, archived by Campagnolo Sirer",
       "retrieved_on": "2026-11-10"
+    },
+    {
+      "url": "https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2017_Campagnolo%20product%20catalogue.pdf#page=38",
+      "title": "Original Campagnolo 2017 product catalogue, PDF page 38 / printed 120–121: exact FD11-VLB2C2 family/mount and STD, S2 or EPS row, explicit 16T front-derailleur capacity; doubles identified in the row where stated",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
@@ -35,6 +40,7 @@
     "capacity_teeth": 16,
     "maximum_chainring_teeth": 55,
     "minimum_chainring_teeth": 34,
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": 16,
+    "front_speeds": 2
   }
 }

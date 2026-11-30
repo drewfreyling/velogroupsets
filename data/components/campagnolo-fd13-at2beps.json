@@ -30,6 +30,11 @@
       "url": "https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2013_Campagnolo%20product%20catalogue.pdf#page=125",
       "title": "Original Campagnolo 2013 Product Catalogue, PDF page 125 / printed page 200: Athena EPS double front derailleur, 16T capacity and 55T maximum chainring; 149 g reference has unresolved clamp-kit inclusion",
       "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2013_Campagnolo%20product%20catalogue.pdf#page=125",
+      "title": "Original Campagnolo 2013 product catalogue, PDF page 125 / printed 200: exact Athena EPS double front-derailleur table, explicit 16T capacity, 55T maximum and 34T minimum chainring; no new weight assigned",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
@@ -38,6 +43,7 @@
     "front_speeds": 2,
     "total_capacity_teeth": 16,
     "maximum_chainring_teeth": 55,
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": 16,
+    "minimum_chainring_teeth": 34
   }
 }
