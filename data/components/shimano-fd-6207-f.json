@@ -30,6 +30,7 @@
   "specifications": {
     "mount": "Braze-on",
     "capacity_teeth": 18,
-    "minimum_front_difference_teeth": 3
+    "minimum_front_difference_teeth": 3,
+    "maximum_front_difference_teeth": 18
   }
 }

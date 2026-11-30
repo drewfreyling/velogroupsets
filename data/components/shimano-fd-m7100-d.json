@@ -37,6 +37,7 @@
     "front_speeds": 2,
     "rear_speeds": 12,
     "swing_type": "Side swing",
-    "total_capacity_teeth": 10
+    "total_capacity_teeth": 10,
+    "maximum_front_difference_teeth": 10
   }
 }

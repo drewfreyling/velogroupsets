@@ -29,6 +29,7 @@
     "total_capacity_teeth": 17,
     "chainline_mm": 47,
     "maximum_chainring_teeth": 52,
-    "minimum_large_chainring_teeth": 46
+    "minimum_large_chainring_teeth": 46,
+    "maximum_front_difference_teeth": null
   }
 }

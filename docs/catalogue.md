@@ -211,6 +211,12 @@ The FH-A550's published 420 g includes its quick release, so the catalogue uses 
 
 The later eight-speed RD-A551-SS is listed separately with a [273 g contributor measurement](contributor-weights.md#rear-derailleur-weights-reported-on-9-november-2026). It does not replace the earlier RD-A550 or date the eight-speed revision to the family’s 1989 introduction.
 
+## Front derailleur chainring difference
+
+Every `front-derailleur` also requires `specifications.maximum_front_difference_teeth`, as a positive integer or explicit `null`. Pages and comparisons label it **Maximum front chainring difference**, show known values with a `T` suffix and retain **Not yet sourced** for unknowns. It means the largest-to-smallest front chainring difference. Do not confuse it with the largest usable chainring or a minimum top-to-middle difference, and do not derive it by subtracting unrelated available chainring options.
+
+Shimano's front-derailleur **Capacity** / **Total capacity** rows supply this limit when tied to the exact model and reference configuration. Existing capacity keys are retained in API records; matching values are consolidated into one component-page row. Original Biopace and round-chainring limits remain separately recorded and are displayed together when there is no unconditional maximum. See the [Shimano source review](shimano-front-derailleur-limits.md) for model/page references, edition conflicts and unresolved records. Front derailleurs do not gain rear cassette limits or cage-code help.
+
 ## Rear derailleur limits and cage codes
 
 Every `rear-derailleur` requires these keys inside `specifications`:

@@ -25,6 +25,7 @@
   "specifications": {
     "mount": "Clamp",
     "cable_route": "Top pull",
-    "front_speeds": 3
+    "front_speeds": 3,
+    "maximum_front_difference_teeth": null
   }
 }

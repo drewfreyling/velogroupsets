@@ -35,6 +35,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2002_Shimano_STI.pdf#page=135",
       "title": "Shimano 2002 STI manual, PDF page 135 / printed page 133: named Dura-Ace triple ST-7703 system explicitly identifies nine rear gears",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=100",
+      "title": "Shimano 2005 specification handbook, PDF page 100: FD-7703-F Capacity 23T (maximum front chainring difference); exact braze-on (-f) column for the existing braze-on record",
+      "retrieved_on": "2026-11-30"
     }
   ],
   "specifications": {
@@ -43,6 +48,7 @@
     "rear_speeds": 9,
     "capacity_teeth": 23,
     "minimum_top_middle_difference_teeth": 14,
-    "chainline_mm": 45
+    "chainline_mm": 45,
+    "maximum_front_difference_teeth": 23
   }
 }

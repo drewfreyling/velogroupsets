@@ -31,6 +31,7 @@
     "mount": "Clamp",
     "clamp_diameter_mm": 28.575,
     "clamp_diameter_inches": 1.125,
-    "capacity_teeth": 20
+    "capacity_teeth": 20,
+    "maximum_front_difference_teeth": 20
   }
 }

@@ -38,6 +38,7 @@
     "chainline_mm": 48.8,
     "cable_route": "Dual pull",
     "clamp_diameter_mm": 34.9,
-    "optional_adapter_diameter_mm": 31.8
+    "optional_adapter_diameter_mm": 31.8,
+    "maximum_front_difference_teeth": null
   }
 }

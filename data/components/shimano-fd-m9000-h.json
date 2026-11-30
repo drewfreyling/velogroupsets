@@ -33,6 +33,7 @@
     "clamp_position": "High clamp",
     "front_speeds": 3,
     "rear_speeds": 11,
-    "swing_type": "Side swing"
+    "swing_type": "Side swing",
+    "maximum_front_difference_teeth": 18
   }
 }

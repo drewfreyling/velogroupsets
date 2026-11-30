@@ -25,6 +25,7 @@
   "specifications": {
     "front_speeds": 2,
     "front_sis_compatible": true,
-    "capacity_teeth": 14
+    "capacity_teeth": 14,
+    "maximum_front_difference_teeth": 14
   }
 }

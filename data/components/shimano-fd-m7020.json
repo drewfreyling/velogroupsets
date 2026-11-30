@@ -30,6 +30,7 @@
   "specifications": {
     "mount": "Clamp",
     "clamp_diameter_mm": 34.9,
-    "reference_model": "FD-M7020-11-H"
+    "reference_model": "FD-M7020-11-H",
+    "maximum_front_difference_teeth": 10
   }
 }

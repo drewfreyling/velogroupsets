@@ -33,6 +33,7 @@
     "rear_speeds": 10,
     "swing_type": "Side swing",
     "clamp_diameter_mm": 34.9,
-    "clamp_position": "Low clamp"
+    "clamp_position": "Low clamp",
+    "maximum_front_difference_teeth": 18
   }
 }

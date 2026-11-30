@@ -20,11 +20,17 @@
       "url": "https://sportresort.ru/pdf/eng2008_Consumer_Road.pdf#page=9",
       "title": "Shimano 2008 Road consumer catalogue, PDF page 9: Ultegra SL and shared components, including separate hub/skewer weights (archived manufacturer PDF)",
       "retrieved_on": "2026-11-07"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=94",
+      "title": "Shimano 2006 specification handbook, PDF page 94: FD-6600-F Capacity 16T (maximum front chainring difference); same model and mount; g finish does not select a different front capacity",
+      "retrieved_on": "2026-11-30"
     }
   ],
   "specifications": {
     "mount": "Braze-on",
     "front_speeds": 2,
-    "finish": "Ice grey"
+    "finish": "Ice grey",
+    "maximum_front_difference_teeth": 16
   }
 }

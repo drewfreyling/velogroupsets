@@ -25,12 +25,18 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=123",
       "title": "Shimano 2014–2015 specifications v2.0, PDF page 123 / printed page 120: FD-4603-F, 114 g, braze-on assembly without a clamp adapter; 3×10-speed",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=167",
+      "title": "Shimano 2017 specification handbook, PDF page 167: FD-4603-F Total capacity 20T (maximum front chainring difference); exact model column",
+      "retrieved_on": "2026-11-30"
     }
   ],
   "specifications": {
     "mount": "Braze-on",
     "front_speeds": 3,
     "rear_speeds": 10,
-    "swing_type": "Down swing"
+    "swing_type": "Down swing",
+    "maximum_front_difference_teeth": 20
   }
 }

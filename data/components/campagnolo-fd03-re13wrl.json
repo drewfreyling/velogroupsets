@@ -35,6 +35,7 @@
   "specifications": {
     "mount": "Braze-on",
     "rear_speeds": 13,
-    "front_speeds": 2
+    "front_speeds": 2,
+    "maximum_front_difference_teeth": null
   }
 }

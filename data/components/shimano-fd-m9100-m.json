@@ -39,6 +39,7 @@
     "swing_type": "Side swing",
     "total_capacity_teeth": 10,
     "clamp_diameter_mm": 34.9,
-    "clamp_position": "Middle clamp"
+    "clamp_position": "Middle clamp",
+    "maximum_front_difference_teeth": 10
   }
 }

@@ -32,6 +32,7 @@
     "front_speeds": 2,
     "rear_speeds": 9,
     "capacity_teeth": 15,
-    "chainline_mm": 43.5
+    "chainline_mm": 43.5,
+    "maximum_front_difference_teeth": 15
   }
 }

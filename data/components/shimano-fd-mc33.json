@@ -46,6 +46,7 @@
     "available_chainlines_mm": [
       47.5,
       50
-    ]
+    ],
+    "maximum_front_difference_teeth": 22
   }
 }

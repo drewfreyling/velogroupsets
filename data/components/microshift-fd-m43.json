@@ -34,6 +34,7 @@
     "clamp_diameter_mm": 34.9,
     "cable_route": "Dual pull",
     "chainring_capacity_teeth": 22,
-    "maximum_chainring_teeth": 44
+    "maximum_chainring_teeth": 44,
+    "maximum_front_difference_teeth": null
   }
 }

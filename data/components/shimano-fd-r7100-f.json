@@ -31,6 +31,7 @@
     "front_speeds": 2,
     "rear_speeds": 12,
     "mount": "Braze-on",
-    "shifting": "Mechanical"
+    "shifting": "Mechanical",
+    "maximum_front_difference_teeth": 16
   }
 }

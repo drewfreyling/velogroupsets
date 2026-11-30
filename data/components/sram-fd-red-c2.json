@@ -36,6 +36,7 @@
     "mount": "Braze-on",
     "front_speeds": 2,
     "includes_chain_spotter": false,
-    "weight_source_type": "Retailer-listed"
+    "weight_source_type": "Retailer-listed",
+    "maximum_front_difference_teeth": null
   }
 }

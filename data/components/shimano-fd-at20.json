@@ -23,6 +23,7 @@
     }
   ],
   "specifications": {
-    "reference_edition": "Original Altus AX drawing 0494A; not the later Altus A20 drawing 1255"
+    "reference_edition": "Original Altus AX drawing 0494A; not the later Altus A20 drawing 1255",
+    "maximum_front_difference_teeth": null
   }
 }

@@ -46,6 +46,7 @@
     "small_band_range_mm": [
       28.0,
       28.6
-    ]
+    ],
+    "maximum_front_difference_teeth": 18
   }
 }

@@ -75,8 +75,31 @@ test('front derailleurs do not display rear cassette limits or cage help', async
   await expect(page.getByRole('button', {name:'Explain rear derailleur cage codes'})).toHaveCount(0);
 });
 
+test('front derailleurs show sourced maximum chainring differences in pages, API and comparison', async ({page,request}) => {
+  for (const [slug,teeth] of [['fd-r7000-f',16],['fd-m9000-h',18],['fd-m9000-l',18],['fd-m9000-d',18],['fd-6703-f',22]]) {
+    const response = await request.get(`/api/v1/components/shimano-${slug}.json`);
+    const {data} = await response.json();
+    expect(data.specifications.maximum_front_difference_teeth).toBe(teeth);
+    await page.goto(`/components/shimano/${slug}/`);
+    const row = page.locator('dl > div').filter({has:page.getByRole('term').filter({hasText:/^Maximum front chainring difference$/})});
+    await expect(row.locator('dd')).toHaveText(`${teeth}T`);
+    await expect(page.getByRole('term').filter({hasText:/^Largest sprocket$/})).toHaveCount(0);
+  }
+  await page.goto('/compare/?ids=shimano-fd-r7000-f,shimano-fd-m9000-h,shimano-fd-m300');
+  const row = page.locator('#comparison-table tbody tr').filter({has:page.getByRole('rowheader',{name:'Maximum front chainring difference',exact:true})});
+  await expect(row.locator('td')).toHaveText(['16T','18T','24T (Biopace); 26T (round chainrings)']);
+});
+
 test.describe('without JavaScript', () => {
   test.use({javaScriptEnabled:false});
+  test('front difference and conditional profile limits remain readable without JavaScript', async ({page}) => {
+    await page.goto('/components/shimano/fd-m300/');
+    const row = page.locator('dl > div').filter({has:page.getByRole('term').filter({hasText:/^Maximum front chainring difference$/})});
+    await expect(row.locator('dd')).toHaveText('24T (Biopace); 26T (round chainrings)');
+    await expect(page.getByRole('term').filter({hasText:/^Smallest sprocket$/})).toHaveCount(0);
+    await page.goto('/components/shimano/e-304/');
+    await expect(row.locator('dd')).toHaveText('Not yet sourced');
+  });
   test('rear limits and the shared cage explanation remain readable', async ({page}) => {
     await page.goto('/components/shimano/rd-r7000-gs/');
     await expect(page.getByText('39T', {exact:true})).toBeVisible();

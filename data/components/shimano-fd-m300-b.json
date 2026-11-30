@@ -36,6 +36,7 @@
       28.6
     ],
     "capacity_biopace_teeth": 24,
-    "capacity_round_chainrings_teeth": 26
+    "capacity_round_chainrings_teeth": 26,
+    "maximum_front_difference_teeth": null
   }
 }

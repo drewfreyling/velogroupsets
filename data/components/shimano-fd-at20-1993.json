@@ -38,6 +38,7 @@
     ],
     "capacity_teeth_biopace": 20,
     "capacity_teeth_round": 22,
-    "reference_edition": "1993 Altus MTB assembly; distinct from the earlier reused road model code."
+    "reference_edition": "1993 Altus MTB assembly; distinct from the earlier reused road model code.",
+    "maximum_front_difference_teeth": null
   }
 }

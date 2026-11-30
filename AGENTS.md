@@ -75,6 +75,8 @@ Disc brakes use additive `disc-brake-caliper`, `disc-brake-rotor` and `disc-brak
 
 Rear derailleurs require all four sourced-or-null limits in `specifications`: `total_capacity_teeth`, `maximum_sprocket_teeth`, `minimum_sprocket_teeth`, and `maximum_front_difference_teeth`. Display tooth units and explicit unknowns. Keep cage-code explanations in the shared `DerailleurCageHelp` component; never duplicate them in component records or infer compatibility from cage length. Preserve keyboard, hover, touch and no-JavaScript access to the explanation.
 
+Front derailleurs require `specifications.maximum_front_difference_teeth`: a sourced positive integer or explicit null. This is the difference between largest and smallest front chainrings, not maximum chainring size or minimum top-to-middle difference. Preserve source editions and distinct Biopace/round-chainring limits; never select the larger conditional figure as an unconditional maximum. Retain existing capacity fields for API compatibility. See [front derailleur limits](docs/shimano-front-derailleur-limits.md).
+
 Keep component comparisons browser-side over the existing static search index and canonical JSON detail assets. Preserve the four-component limit, canonical-ID shared URLs, explicit unknowns, units, weight configurations and source links. Do not infer compatibility or rank unlike weight bases. See [comparison behaviour and checks](docs/comparison.md); keep the no-JavaScript catalogue fallback, accessible table scrolling and storage/clipboard failure handling usable.
 
 ## UI copy

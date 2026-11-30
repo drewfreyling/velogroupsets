@@ -20,9 +20,15 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=28",
       "title": "Shimano 2005 line-up chart, PDF page 28: A050 A050 and listed component options",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=169",
+      "title": "Shimano 2017 specification handbook, PDF page 169: FD-A050 Total capacity 16T (maximum front chainring difference); exact model column",
+      "retrieved_on": "2026-11-30"
     }
   ],
   "specifications": {
-    "rear_speeds": 7
+    "rear_speeds": 7,
+    "maximum_front_difference_teeth": 16
   }
 }

@@ -30,6 +30,7 @@
   "specifications": {
     "mount": "Clamp",
     "front_speeds": 3,
-    "rear_speeds": 6
+    "rear_speeds": 6,
+    "maximum_front_difference_teeth": null
   }
 }

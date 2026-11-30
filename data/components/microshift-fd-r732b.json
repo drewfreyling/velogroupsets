@@ -40,6 +40,7 @@
     "maximum_chainring_teeth": 52,
     "chainline_mm": 45,
     "cable_route": "Down pull",
-    "clamp_diameter_mm": 34.9
+    "clamp_diameter_mm": 34.9,
+    "maximum_front_difference_teeth": null
   }
 }

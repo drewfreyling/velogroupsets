@@ -33,6 +33,7 @@
     "chainline_mm": 47.5,
     "chainring_compatibility": "43/30T",
     "mount": "Braze-on",
-    "mounting_options": "Braze-on or Clamp-High; reference weight remains unknown"
+    "mounting_options": "Braze-on or Clamp-High; reference weight remains unknown",
+    "maximum_front_difference_teeth": null
   }
 }

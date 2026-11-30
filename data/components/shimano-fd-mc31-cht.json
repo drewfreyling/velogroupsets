@@ -29,6 +29,7 @@
   ],
   "specifications": {
     "cable_route": "Top pull",
-    "finish": "Chromica"
+    "finish": "Chromica",
+    "maximum_front_difference_teeth": null
   }
 }

@@ -22,5 +22,7 @@
       "retrieved_on": "2026-11-15"
     }
   ],
-  "specifications": {}
+  "specifications": {
+    "maximum_front_difference_teeth": null
+  }
 }

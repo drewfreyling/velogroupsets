@@ -30,10 +30,16 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=183",
       "title": "Shimano 2006 Trade Sales Support Manual, PDF page 183: FD-M530 reference weight and configuration",
       "retrieved_on": "2026-11-16"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=12",
+      "title": "Shimano 2009 specification handbook, PDF page 12: FD-M530-6 Total Capacity 22T (maximum front chainring difference); named manufacturer mount/band variants share this total capacity in the selected edition (fd-m530-3, fd-m530-6)",
+      "retrieved_on": "2026-11-30"
     }
   ],
   "specifications": {
     "mount": "Clamp",
-    "clamp_diameter_mm": 34.9
+    "clamp_diameter_mm": 34.9,
+    "maximum_front_difference_teeth": 22
   }
 }

@@ -36,6 +36,7 @@
     "mount": "Clamp",
     "clamp_diameter_mm": 28.6,
     "capacity_teeth": 14,
-    "reference_model": "FD-5000-B"
+    "reference_model": "FD-5000-B",
+    "maximum_front_difference_teeth": 14
   }
 }

@@ -36,6 +36,7 @@
     "mount": "Braze-on",
     "front_speeds": 2,
     "includes_battery": false,
-    "weight_source_type": "Manufacturer-listed"
+    "weight_source_type": "Manufacturer-listed",
+    "maximum_front_difference_teeth": null
   }
 }

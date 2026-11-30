@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=122",
       "title": "Shimano 2014–2015 specifications v2.0, PDF page 122 / printed page 119: FD-6703-B, 131 g, L-size 34.9 mm integral clamp band; 3×10-speed",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=124",
+      "title": "Shimano 2013 specification handbook, PDF page 124: FD-6703-B Capacity 22T (maximum front chainring difference); exact model column",
+      "retrieved_on": "2026-11-30"
     }
   ],
   "specifications": {
@@ -32,6 +37,8 @@
     "front_speeds": 3,
     "rear_speeds": 10,
     "swing_type": "Down swing",
-    "clamp_diameter_mm": 34.9
+    "clamp_diameter_mm": 34.9,
+    "front_difference_reference_note": "Selected 2012–2013 triple reference: 22T. Later 2014–2015 and 2017–2018 tables print a conflicting 16T; neither a double limit nor a chainring subtraction is substituted.",
+    "maximum_front_difference_teeth": 22
   }
 }

@@ -37,6 +37,7 @@
     "mount": "Braze-on",
     "front_speeds": 2,
     "total_capacity_teeth": 16,
-    "maximum_chainring_teeth": 55
+    "maximum_chainring_teeth": 55,
+    "maximum_front_difference_teeth": null
   }
 }

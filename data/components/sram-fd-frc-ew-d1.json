@@ -35,6 +35,7 @@
     "mount": "Braze-on",
     "mounting_options": "Braze-on or Clamp-High; weight reference is braze-on without a clamp adapter",
     "includes_battery": false,
-    "weight_source_type": "Published measurement"
+    "weight_source_type": "Published measurement",
+    "maximum_front_difference_teeth": null
   }
 }

@@ -25,10 +25,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=162",
       "title": "Shimano 2017–2018 specifications, PDF page 162",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=160",
+      "title": "Shimano 2025 specification handbook, PDF page 160: FD-9000-F Total capacity 16T (maximum front chainring difference); exact braze-on (-f) column for the existing braze-on record",
+      "retrieved_on": "2026-11-30"
     }
   ],
   "specifications": {
     "mount": "Braze-on",
-    "front_speeds": 2
+    "front_speeds": 2,
+    "maximum_front_difference_teeth": 16
   }
 }

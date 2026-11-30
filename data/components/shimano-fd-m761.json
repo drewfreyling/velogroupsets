@@ -37,6 +37,7 @@
       44,
       48
     ],
-    "chainring_configuration_note": "48T with a 63–66° chainstay angle; 44T with a 66–69° chainstay angle."
+    "chainring_configuration_note": "48T with a 63–66° chainstay angle; 44T with a 66–69° chainstay angle.",
+    "maximum_front_difference_teeth": 22
   }
 }

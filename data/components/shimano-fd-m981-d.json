@@ -32,6 +32,7 @@
     "front_speeds": 3,
     "rear_speeds": 10,
     "swing_type": "Down swing",
-    "total_capacity_teeth": 18
+    "total_capacity_teeth": 18,
+    "maximum_front_difference_teeth": 18
   }
 }
