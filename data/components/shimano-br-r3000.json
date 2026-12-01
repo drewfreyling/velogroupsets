@@ -20,12 +20,39 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2022-2023_Specifications_v035_en.pdf#page=159",
       "title": "Shimano 2022–2023 specifications, PDF page 159: BR-R3000 standard pads, fixing hardware and average weights",
       "retrieved_on": "2026-11-11"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=301",
+      "title": "Shimano 2021 specification reference, PDF p. 301: exact BR-R3000 column, pad configuration, reach, tyre/rim limits, hardware and published weight",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
     "brake_type": "Dual pivot rim brake",
     "reach_mm": 51,
-    "standard_brake_pads": "R50T5"
+    "standard_brake_pads": "R50T5",
+    "lever_compatibility": "NEW SUPER SLR",
+    "maximum_tyre_size": "28 mm",
+    "rim_width_range_mm": [
+      19,
+      28
+    ],
+    "optional_brake_pads": [
+      "R50T4"
+    ],
+    "cartridge_shoe_holder": false,
+    "tyre_guide_bumpers": false,
+    "caliper_quick_release_lever": true,
+    "shoe_angle_adjustable": true,
+    "spring_tension_adjustable": false,
+    "available_front_pivot_nut_lengths_mm": [
+      10.5,
+      12.5,
+      18,
+      27,
+      32
+    ],
+    "rear_pivot_nut_length_mm": 10.5
   }
 }

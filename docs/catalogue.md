@@ -99,6 +99,8 @@ These are the supported categories. A groupset need not contain every category, 
 
 Standalone brake levers use `brake-levers` and a left/right pair weight with `specifications.weight_basis: "Pair"`. Integrated shift/brake controls remain `shifters`. Brake calipers use `brake-calipers`; see the [caliper contract and source review](brake-calipers.md). Each record identifies `specifications.weight_basis` as `Pair`, `Front` or `Rear`, including unknown weights. A model has one canonical record; separately sourced front/rear weights live in `position_weights.front` and `.rear`, each with its own weight, configuration description and sources. Such records use `weight_basis: "Pair"`; the top-level `weight_g` contains a genuinely sourced complete pair total or null. Never calculate a pair total from these references. Distinct manufacturer model codes and reach variants remain separate. Known weights require `includes_brake_pads: true` and `includes_mounting_bolts: true`. Do not divide pair totals or double individual weights. See the [standalone brake-lever source notes](brake-levers.md) for documented group membership, variants and remaining gaps. BL-A500’s source specifies pairing with BR-A500 brakes and Shimano outer cable.
 
+The [Shimano road-caliper follow-up](shimano-road-caliper-specifications.md) adds ten weighted Dura-Ace/Ultegra models and 109 existing-model specifications, including qualified tyre/rim limits, pad choices and caliper controls. Original line-up charts establish shared mechanical/Di2 membership and actual front-fork, bottom-bracket and seatstay model codes.
+
 ## Record examples
 
 These examples are deliberately fictional and show the contract, not bicycle specifications to publish.

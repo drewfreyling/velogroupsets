@@ -2,6 +2,8 @@
 
 The [BR-5700 follow-up](shimano-5700-stx-weight-bcd.md) adds Shimano's explicitly listed 358 g complete-pair reference from the 2013–2014 handbook.
 
+The [2 December 2026 road-caliper review](shimano-road-caliper-specifications.md) adds ten weighted Dura-Ace/Ultegra models, fills 109 specification gaps across ten existing calipers and documents BR-R8000's shared R8050 membership. It preserves actual manufacturer mount codes, pad-specific rim limits and publication-specific weight references.
+
 Brake calipers use the `brake-calipers` component type, separate from standalone brake levers and integrated shift/brake controls. The catalogue, groupset lists, search and static API expose these records through the shared taxonomy.
 
 ## Weight contract
