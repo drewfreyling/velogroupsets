@@ -25,6 +25,11 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=10",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 9 (PDF p. 10): range membership, mount options and illustrated reference",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=23",
+      "title": "microSHIFT 2016–2017 catalogue, printed p. 22 (PDF p. 23): exact FD-R353B column, front capacity and chainstay angle",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
@@ -36,6 +41,10 @@
     "chainline_mm": 45,
     "cable_route": "Down pull",
     "clamp_diameter_mm": 34.9,
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": 20,
+    "chainstay_angle_range_degrees": [
+      63,
+      66
+    ]
   }
 }

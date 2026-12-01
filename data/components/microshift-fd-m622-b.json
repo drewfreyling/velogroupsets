@@ -20,6 +20,11 @@
       "url": "https://www.microshift.com/wp-content/uploads/2021/04/microSHIFT_Catalog_2021-20210401.pdf#page=10",
       "title": "microSHIFT 2021 Drivetrain manufacturer catalogue, PDF spread 10, printed pp. 15–16: FD-M622-B exact identity, configuration and published specifications",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2021/04/microSHIFT_Catalog_2021-20210401.pdf#page=10",
+      "title": "microSHIFT 2021 catalogue, printed pp. 15–16 (PDF spread 10): exact FD-M622-B front-capacity column",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
@@ -39,6 +44,6 @@
     "cable_route": "Dual pull",
     "clamp_diameter_mm": 34.9,
     "optional_adapter_diameter_mm": 31.8,
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": 10
   }
 }

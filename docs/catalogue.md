@@ -223,6 +223,8 @@ The [Shimano front-gearing review](shimano-front-derailleur-gearing.md) adds 128
 
 The [SRAM front-derailleur review](sram-front-derailleur-specifications.md) fills 15 rear-speed gaps and adds model-specific chain, routing, protocol and mounting details across all 17 existing records. The original Force/Rival ten-speed references gain explicit 16T front limits; their conflicting chainline figures remain documented and unresolved.
 
+The [microSHIFT front-derailleur review](microshift-front-derailleur-limits.md) fills 36 maximum front differences, 30 chainstay-angle ranges and three Sword dimensions. It adds the separately documented FD-M462D, FD-M612D and FD-M613D direct-mount assemblies at 140 g, 142 g and 144 g. FD-M462B, FD-M462D and FD-M30 retain unknown capacities rather than limits inferred from chainring combinations.
+
 ## Rear derailleur limits and cage codes
 
 Every `rear-derailleur` requires these keys inside `specifications`:
