@@ -25,6 +25,11 @@
       "url": "https://bikerumor.com/sram-force-axs-wide-actual-weights-first-ride-review/",
       "title": "BikeRumor: Force AXS Wide actual weights and review; 156 g front derailleur, batteries excluded; braze-on assembly pictured",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.sram.com/en/service/models/fd-frc-ew-d1",
+      "title": "SRAM FD-FRC-EW-D1 current manufacturer service-table reference: exact model rear speeds, chain technology, routing, mounting and clamp options; fields explicitly marked n/a are not selected as defaults",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
@@ -36,6 +41,18 @@
     "mounting_options": "Braze-on or Clamp-High; weight reference is braze-on without a clamp adapter",
     "includes_battery": false,
     "weight_source_type": "Published measurement",
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": null,
+    "cable_route": "Wireless",
+    "front_derailleur_technology": "Road-Yaw",
+    "chain_technology": "Road Flattop D1/E1",
+    "shifting_protocol": "AXS",
+    "available_clamp_diameters_mm": [
+      31.8,
+      34.9
+    ],
+    "chainstay_angle_range_degrees": [
+      61,
+      66
+    ]
   }
 }

@@ -25,6 +25,11 @@
       "url": "https://www.theproscloset.com/products/6660168057024-sram-rival-etap-axs-wide-front-derailleur-12-speed-braze-on",
       "title": "The Pro’s Closet: Rival AXS Wide braze-on used sample, 180 g; battery not supplied, weighed battery basis unspecified",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.sram.com/en/service/models/fd-riv-ew-d1",
+      "title": "SRAM FD-RIV-EW-D1 current manufacturer service-table reference: exact model rear speeds, chain technology, routing, mounting and clamp options; fields explicitly marked n/a are not selected as defaults",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
@@ -34,6 +39,18 @@
     "chainring_compatibility": "43/30T",
     "mount": "Braze-on",
     "mounting_options": "Braze-on or Clamp-High; reference weight remains unknown",
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": null,
+    "cable_route": "Wireless",
+    "front_derailleur_technology": "Road-Yaw",
+    "chain_technology": "Road Flattop D1/E1",
+    "shifting_protocol": "AXS",
+    "available_clamp_diameters_mm": [
+      31.8,
+      34.9
+    ],
+    "chainstay_angle_range_degrees": [
+      61,
+      66
+    ]
   }
 }

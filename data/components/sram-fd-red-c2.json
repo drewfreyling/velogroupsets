@@ -30,6 +30,11 @@
       "url": "https://www.worldwidecyclery.com/products/sram-red-front-braze-on-derailleur-yaw-c2",
       "title": "Worldwide Cyclery: RED C2 braze-on front derailleur, 69 g, part 00.7618.156.000",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.sram.com/en/service/models/fd-red-c2",
+      "title": "SRAM FD-RED-C2 current manufacturer service-table reference: exact model rear speeds, chain technology, routing, mounting and clamp options; fields explicitly marked n/a are not selected as defaults",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
@@ -37,6 +42,21 @@
     "front_speeds": 2,
     "includes_chain_spotter": false,
     "weight_source_type": "Retailer-listed",
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": null,
+    "rear_speeds": 11,
+    "chainline_mm": 45,
+    "chainring_compatibility": "50/34T, 52/36T",
+    "cable_route": "Bottom pull",
+    "front_derailleur_technology": "Road-Yaw",
+    "chain_technology": "11 Speed Powerchain",
+    "mounting_options": "Braze-on, Clamp-High",
+    "available_clamp_diameters_mm": [
+      31.8,
+      34.9
+    ],
+    "chainstay_angle_range_degrees": [
+      61,
+      66
+    ]
   }
 }

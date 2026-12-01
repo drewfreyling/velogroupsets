@@ -25,6 +25,11 @@
       "url": "https://www.bikeradar.com/features/sram-red-etap-actual-weights-and-installation",
       "title": "BikeRadar, 26 January 2016: original RED eTap front derailleur measured at 162 g including battery; braze-on assembly pictured",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.sram.com/en/service/models/fd-red-e-a1",
+      "title": "SRAM FD-RED-E-A1 current manufacturer service-table reference: exact model rear speeds, chain technology, routing, mounting and clamp options; fields explicitly marked n/a are not selected as defaults",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
@@ -32,6 +37,21 @@
     "front_speeds": 2,
     "includes_battery": true,
     "weight_source_type": "Published measurement",
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": null,
+    "rear_speeds": 11,
+    "chainline_mm": 45,
+    "chainring_compatibility": "46/34T, 46/36T, 50/34T, 52/36T, 53/39T, 55/42T",
+    "cable_route": "Wireless",
+    "front_derailleur_technology": "Road-Yaw",
+    "chain_technology": "11 Speed Powerchain",
+    "mounting_options": "Braze-on, Clamp-High",
+    "available_clamp_diameters_mm": [
+      31.8,
+      34.9
+    ],
+    "chainstay_angle_range_degrees": [
+      61,
+      66
+    ]
   }
 }

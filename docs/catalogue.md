@@ -221,6 +221,8 @@ The [Campagnolo front-derailleur follow-up](campagnolo-front-derailleur-limits.m
 
 The [Shimano front-gearing review](shimano-front-derailleur-gearing.md) adds 128 sourced values across 52 existing records, including front/rear speed counts, explicit speed choices and chainlines. Multi-speed or multi-chainline references keep their documented options and qualifications instead of receiving an arbitrary default.
 
+The [SRAM front-derailleur review](sram-front-derailleur-specifications.md) fills 15 rear-speed gaps and adds model-specific chain, routing, protocol and mounting details across all 17 existing records. The original Force/Rival ten-speed references gain explicit 16T front limits; their conflicting chainline figures remain documented and unresolved.
+
 ## Rear derailleur limits and cage codes
 
 Every `rear-derailleur` requires these keys inside `specifications`:
