@@ -20,8 +20,37 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=87",
       "title": "Shimano 2017-2018 line-up chart, PDF page 87: Tiagra 4700 and listed component options",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=314",
+      "title": "Shimano 2021 manufacturer specifications, PDF/printed p. 314: exact FH-RS400 column, spoke-hole options, axle/spacing and flange dimensions; 10-speed spacer qualification",
+      "retrieved_on": "2026-12-02"
     }
   ],
-  "specifications": {},
+  "specifications": {
+    "over_locknut_dimension_mm": 130,
+    "spoke_hole_options": [
+      28,
+      32,
+      36
+    ],
+    "axle_type": "Quick release",
+    "brake_type": "Rim brake",
+    "flange_distance_mm": 56.9,
+    "flange_offset_mm": 9.75,
+    "flange_pitch_circle_diameter_left_mm": 44,
+    "flange_pitch_circle_diameter_right_mm": 45,
+    "flange_outer_diameter_left_mm": 52.8,
+    "flange_outer_diameter_right_mm": 53.8,
+    "quick_release_skewer_length_options_mm": [
+      163,
+      168
+    ],
+    "available_rear_speeds": [
+      10,
+      11
+    ],
+    "rear_speed_note": "The 2021 manufacturer table permits 10-speed use with an additional spacer; no spacer thickness is inferred."
+  },
   "weight_excludes_skewers": true
 }

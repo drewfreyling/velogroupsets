@@ -1,0 +1,50 @@
+{
+  "id": "shimano-fh-r7000",
+  "slug": "fh-r7000",
+  "name": "105 rim-brake rear freehub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-r7000"
+  ],
+  "type": "rear-hub",
+  "model_number": "FH-R7000",
+  "weight_g": null,
+  "weight_description": "Weight not yet sourced for a complete FH-R7000 hub without skewers. The 2021 table’s weight heading excludes axle and lockring; the complete-hub configuration needs clarification. Spoke-hole options do not identify a weighed variant.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=314",
+    "title": "Shimano 2021 manufacturer specifications, PDF/printed p. 314: exact FH-R7000 column, spoke-hole options, axle/spacing and flange dimensions; 10-speed spacer qualification",
+    "retrieved_on": "2026-12-02"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=314",
+      "title": "Shimano 2021 manufacturer specifications, PDF/printed p. 314: exact FH-R7000 column, spoke-hole options, axle/spacing and flange dimensions; 10-speed spacer qualification",
+      "retrieved_on": "2026-12-02"
+    }
+  ],
+  "specifications": {
+    "over_locknut_dimension_mm": 130,
+    "spoke_hole_options": [
+      32,
+      36
+    ],
+    "axle_type": "Quick release",
+    "brake_type": "Rim brake",
+    "flange_distance_mm": 56.9,
+    "flange_offset_mm": 9.75,
+    "flange_pitch_circle_diameter_left_mm": 44,
+    "flange_pitch_circle_diameter_right_mm": 45,
+    "flange_outer_diameter_left_mm": 52.8,
+    "flange_outer_diameter_right_mm": 53.8,
+    "quick_release_skewer_length_options_mm": [
+      163,
+      168
+    ],
+    "available_rear_speeds": [
+      10,
+      11
+    ],
+    "rear_speed_note": "The 2021 manufacturer table permits 10-speed use with an additional spacer; no spacer thickness is inferred."
+  },
+  "weight_excludes_skewers": true
+}

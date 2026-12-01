@@ -20,10 +20,24 @@
       "url": "https://sportresort.ru/pdf/eng2008_Consumer_Road.pdf#page=11",
       "title": "Shimano 2008 Road consumer catalogue, PDF page 11: 105 5600 reference weights, including separate hub/skewer weights",
       "retrieved_on": "2026-11-07"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=127",
+      "title": "Shimano 2008 manufacturer specifications, PDF/printed p. 127: exact HB-5600 column, spoke-hole options, axle/spacing and flange dimensions",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
-    "axle_type": "Quick release"
+    "axle_type": "Quick release",
+    "over_locknut_dimension_mm": 100,
+    "spoke_hole_options": [
+      32,
+      36
+    ],
+    "flange_distance_mm": 71.6,
+    "axle_length_mm": 108,
+    "flange_pitch_circle_diameter_mm": 38,
+    "quick_release_skewer_length_mm": 133
   },
   "weight_excludes_skewers": true
 }

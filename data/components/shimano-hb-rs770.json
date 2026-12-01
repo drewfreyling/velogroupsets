@@ -36,11 +36,28 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=139",
       "title": "Shimano 2021 Trade Sales Support Manual, printed page 186 (PDF page 139): HB-RS770, 125 g, 12 mm E-THRU, 100 mm O.L.D.",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=313",
+      "title": "Shimano 2021 manufacturer specifications, PDF/printed p. 313: exact HB-RS770 column, spoke-hole options, axle/spacing and flange dimensions",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "axle_type": "12 mm E-THRU",
-    "over_locknut_dimension_mm": 100
+    "over_locknut_dimension_mm": 100,
+    "spoke_hole_options": [
+      28,
+      32,
+      36
+    ],
+    "brake_type": "Center Lock disc brake",
+    "flange_distance_mm": 59.6,
+    "flange_offset_mm": 6,
+    "flange_pitch_circle_diameter_mm": 44,
+    "flange_outer_diameter_mm": 52.8,
+    "rotor_mount": "Center Lock",
+    "thru_axle_diameter_mm": 12
   },
   "weight_excludes_skewers": true
 }

@@ -1,0 +1,40 @@
+{
+  "id": "shimano-hb-r7000",
+  "slug": "hb-r7000",
+  "name": "105 rim-brake front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-r7000"
+  ],
+  "type": "front-hub",
+  "model_number": "HB-R7000",
+  "weight_g": null,
+  "weight_description": "Weight not yet sourced for a complete HB-R7000 hub without skewers. The 2021 table’s weight heading excludes axle and lockring; the complete-hub configuration needs clarification. Spoke-hole options do not identify a weighed variant.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=312",
+    "title": "Shimano 2021 manufacturer specifications, PDF/printed p. 312: exact HB-R7000 column, spoke-hole options, axle/spacing and flange dimensions",
+    "retrieved_on": "2026-12-02"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=312",
+      "title": "Shimano 2021 manufacturer specifications, PDF/printed p. 312: exact HB-R7000 column, spoke-hole options, axle/spacing and flange dimensions",
+      "retrieved_on": "2026-12-02"
+    }
+  ],
+  "specifications": {
+    "over_locknut_dimension_mm": 100,
+    "spoke_hole_options": [
+      32,
+      36
+    ],
+    "axle_type": "Quick release",
+    "brake_type": "Rim brake",
+    "flange_distance_mm": 71.6,
+    "flange_offset_mm": 0,
+    "flange_pitch_circle_diameter_mm": 38,
+    "flange_outer_diameter_mm": 48.4,
+    "quick_release_skewer_length_mm": 133
+  },
+  "weight_excludes_skewers": true
+}

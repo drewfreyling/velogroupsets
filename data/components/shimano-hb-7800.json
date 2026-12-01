@@ -25,7 +25,32 @@
       "url": "https://sportresort.ru/pdf/eng2008_Consumer_Road.pdf#page=7",
       "title": "Shimano 2008 Road consumer catalogue, PDF page 7: Dura-Ace 7800",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=126",
+      "title": "Shimano 2008 manufacturer specifications, PDF/printed p. 126: exact HB-7800 column, spoke-hole options, axle/spacing and flange dimensions",
+      "retrieved_on": "2026-12-02"
     }
   ],
-  "weight_excludes_skewers": true
+  "weight_excludes_skewers": true,
+  "specifications": {
+    "over_locknut_dimension_mm": 100,
+    "spoke_hole_options": [
+      24,
+      28,
+      32,
+      36
+    ],
+    "flange_distance_mm": 74,
+    "axle_type": "Quick release",
+    "axle_length_mm": 108,
+    "flange_pitch_circle_diameter_mm": 40,
+    "quick_release_skewer_length_mm": 133,
+    "aero_spoke_hole_options": [
+      18,
+      24,
+      28,
+      32
+    ]
+  }
 }
