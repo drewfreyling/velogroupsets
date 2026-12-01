@@ -35,6 +35,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=308",
       "title": "Shimano 2021 TSS manual, PDF/printed page 308: exact FC-4700 P.C.D. row: 110; sourced BCD / chainring mounting interface",
       "retrieved_on": "2026-11-26"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=308",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 308: exact FC-4700 column, gearing, chain reference, chainline, Q-factor and available crank lengths",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
@@ -45,6 +50,15 @@
       "52/36T"
     ],
     "includes_bottom_bracket": false,
-    "bolt_circle_diameter_mm": 110
+    "bolt_circle_diameter_mm": 110,
+    "chainline_mm": 43.5,
+    "q_factor_mm": 150,
+    "compatible_chain": "HG-X 10-speed",
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      172.5,
+      175
+    ]
   }
 }

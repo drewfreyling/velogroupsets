@@ -30,6 +30,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=166",
       "title": "Shimano 2018 TSS manual, PDF/printed page 166: exact FC-RS510 crankset option in the manufacturer range chart",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=307",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 307: exact FC-RS510 column, gearing, chain reference, chainline, Q-factor and available crank lengths",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
@@ -45,6 +50,15 @@
     "rear_speeds": 11,
     "incompatible_front_derailleur_models": [
       "FD-5800"
+    ],
+    "chainline_mm": 43.5,
+    "q_factor_mm": 150,
+    "compatible_chain": "HG-EV 11-speed, HG-X11",
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      172.5,
+      175
     ]
   }
 }

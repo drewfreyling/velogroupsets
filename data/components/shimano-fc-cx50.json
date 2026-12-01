@@ -30,6 +30,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=171",
       "title": "Shimano 2018 TSS manual, PDF/printed page 171: exact FC-CX50 crankset option in the manufacturer range chart",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=308",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 308: exact FC-CX50 column, gearing, chain reference, chainline, Q-factor and available crank lengths",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
@@ -42,6 +47,14 @@
     "bolt_circle_diameter_mm": 110,
     "chainring_spider_arms": 5,
     "front_speeds": 2,
-    "rear_speeds": 10
+    "rear_speeds": 10,
+    "chainline_mm": 43.5,
+    "q_factor_mm": 150,
+    "compatible_chain": "HG 10-speed",
+    "available_crank_lengths_mm": [
+      170,
+      172.5,
+      175
+    ]
   }
 }

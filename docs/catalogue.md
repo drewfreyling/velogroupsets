@@ -68,6 +68,8 @@ Cranksets record a sourced BCD in `specifications.bolt_circle_diameter_mm` or `b
 
 The [Shimano MTB crankset geometry review](shimano-mtb-crankset-geometry.md) fills 118 specification gaps across 39 existing models: chainlines, Q-factors, manufacturer chain references and rear-speed applications. Distinct single/double/Boost columns retain their own geometry, and FC-M5100-1 preserves its explicit 10/11-speed options. Existing weights and their configurations remain unchanged.
 
+The [road and gravel crankset follow-up](shimano-road-crankset-geometry.md) fills 98 more specification gaps across 21 existing records and adds six Sora/Claris triple and chain-guard variants with sourced BCDs. It preserves crank-length options separately from weighed references, and leaves the two conflicting Sora triple chainlines unresolved. The six new weights remain unknown.
+
 ## Component types
 
 The ordered [component-type schema](../data/schemas/component-type.schema.json) is the single source for valid IDs and UI labels. Its `oneOf` entries provide `const` and `title`; the catalogue schema references it directly.

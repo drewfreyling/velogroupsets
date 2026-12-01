@@ -17,6 +17,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=307",
       "title": "Shimano 2021 TSS manual, PDF/printed page 307: exact FC-R7000 P.C.D. row: 110; sourced BCD / chainring mounting interface",
       "retrieved_on": "2026-11-26"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=307",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 307: exact FC-R7000 column, gearing, chain reference, chainline, Q-factor and available crank lengths",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
@@ -33,7 +38,17 @@
       50,
       34
     ],
-    "bolt_circle_diameter_mm": 110
+    "bolt_circle_diameter_mm": 110,
+    "chainline_mm": 43.5,
+    "q_factor_mm": 146,
+    "compatible_chain": "HG-EV 11-speed, HG-X11",
+    "available_crank_lengths_mm": [
+      160,
+      165,
+      170,
+      172.5,
+      175
+    ]
   },
   "model_number": "FC-R7000",
   "weight_g": 713.4,

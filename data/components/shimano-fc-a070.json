@@ -25,10 +25,27 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=310",
       "title": "Shimano 2021 TSS manual, PDF/printed page 310: exact FC-A070 P.C.D. row: Riveted; sourced BCD / chainring mounting interface",
       "retrieved_on": "2026-11-26"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=310",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 310: exact FC-A070 column, gearing, chain reference, chainline, Q-factor and available crank lengths",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
     "rear_speeds": 7,
-    "chainring_mount": "Riveted"
+    "chainring_mount": "Riveted",
+    "chainline_mm": 43.5,
+    "q_factor_mm": 169,
+    "compatible_chain": "HG",
+    "available_rear_speeds": [
+      7,
+      8
+    ],
+    "front_speeds": 2,
+    "available_crank_lengths_mm": [
+      165,
+      170
+    ]
   }
 }
