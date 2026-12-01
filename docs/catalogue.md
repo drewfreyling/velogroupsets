@@ -66,6 +66,8 @@ The start year is the documented introduction/availability year, not an inferred
 
 Cranksets record a sourced BCD in `specifications.bolt_circle_diameter_mm` or `bolt_circle_diameters_mm` (one or multiple positive diameters in millimetres). Use `chainring_mount` for explicitly documented direct-mount or riveted designs instead of inventing a diameter. Unknown BCD stays omitted/null and is shown as “Not yet sourced”. This is independent of weight qualification. The [Shimano crankset BCD source review](shimano-crankset-bcd.md) documents a further 63 model-specific dimensions. Its [handbook and drawing follow-up](shimano-crankset-dimensions-follow-up.md) adds another 31. See the [crankset guidelines](weights-guidelines.md#cranksets) for configuration and source requirements.
 
+The [Shimano MTB crankset geometry review](shimano-mtb-crankset-geometry.md) fills 118 specification gaps across 39 existing models: chainlines, Q-factors, manufacturer chain references and rear-speed applications. Distinct single/double/Boost columns retain their own geometry, and FC-M5100-1 preserves its explicit 10/11-speed options. Existing weights and their configurations remain unchanged.
+
 ## Component types
 
 The ordered [component-type schema](../data/schemas/component-type.schema.json) is the single source for valid IDs and UI labels. Its `oneOf` entries provide `const` and `title`; the catalogue schema references it directly.

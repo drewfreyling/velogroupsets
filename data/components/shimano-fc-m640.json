@@ -30,6 +30,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=258",
       "title": "Shimano 2021 TSS manual, PDF/printed page 258: exact FC-M640 P.C.D. row: 104; sourced BCD / chainring mounting interface",
       "retrieved_on": "2026-11-26"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=258",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 258: exact FC-M640 column, rear speeds, compatible chain, chainline and Q-factor",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
@@ -40,6 +45,10 @@
     "front_speeds": 1,
     "includes_bottom_bracket": false,
     "reference_model": "FC-M640",
-    "bolt_circle_diameter_mm": 104
+    "bolt_circle_diameter_mm": 104,
+    "chainline_mm": 50.4,
+    "q_factor_mm": 174.7,
+    "compatible_chain": "HG-X 10-speed",
+    "rear_speeds": 10
   }
 }

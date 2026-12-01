@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=65",
       "title": "Shimano 2017–2018 specifications v2.8, PDF page 65 / printed page 62: FC-M645, 837 g; exact weighed configuration and specifications",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=259",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 259: exact FC-M645 column, rear speeds, compatible chain, chainline and Q-factor",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
@@ -37,6 +42,8 @@
     "rear_speeds": 10,
     "chain_line_mm": 57.9,
     "bolt_circle_diameter_mm": 104,
-    "bottom_bracket_shell_width_mm": 83
+    "bottom_bracket_shell_width_mm": 83,
+    "q_factor_mm": 189.7,
+    "compatible_chain": "HG-X 10-speed"
   }
 }
