@@ -4,6 +4,8 @@ The [BR-5700 follow-up](shimano-5700-stx-weight-bcd.md) adds Shimano's explicitl
 
 The [2 December 2026 road-caliper review](shimano-road-caliper-specifications.md) adds ten weighted Dura-Ace/Ultegra models, fills 109 specification gaps across ten existing calipers and documents BR-R8000's shared R8050 membership. It preserves actual manufacturer mount codes, pad-specific rim limits and publication-specific weight references.
 
+The [earlier-generation follow-up](shimano-earlier-road-calipers.md) adds 15 Dura-Ace, 105, Tiagra, Sora, Claris and non-series models, including nine qualified weights. It fills 28 BR-6700/BR-5700 fields and preserves unknown BR-5810 reach and disputed spring-adjustment capabilities.
+
 Brake calipers use the `brake-calipers` component type, separate from standalone brake levers and integrated shift/brake controls. The catalogue, groupset lists, search and static API expose these records through the shared taxonomy.
 
 ## Weight contract

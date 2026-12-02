@@ -101,6 +101,8 @@ Standalone brake levers use `brake-levers` and a left/right pair weight with `sp
 
 The [Shimano road-caliper follow-up](shimano-road-caliper-specifications.md) adds ten weighted Dura-Ace/Ultegra models and 109 existing-model specifications, including qualified tyre/rim limits, pad choices and caliper controls. Original line-up charts establish shared mechanical/Di2 membership and actual front-fork, bottom-bracket and seatstay model codes.
 
+The [earlier-generation caliper review](shimano-earlier-road-calipers.md) adds 15 models, with nine sourced weights and six explicit unknowns. It also fills 28 control/material fields for BR-6700 and BR-5700, retaining original weights and distinguishing unresolved reach and spring-adjustment references.
+
 ## Record examples
 
 These examples are deliberately fictional and show the contract, not bicycle specifications to publish.

@@ -1,0 +1,58 @@
+{
+  "id": "shimano-br-r650",
+  "slug": "br-r650",
+  "name": "Long-reach brake caliper pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-5800"
+  ],
+  "type": "brake-calipers",
+  "model_number": "BR-R650",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete front/rear BR-R650 pair with standard R55C2 pads and mounting bolts. The selected manufacturer table leaves its average weight blank/dashed.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=151",
+    "title": "Shimano 2017 specification handbook, PDF p. 151: exact BR-R650 column, manufacturer series, pad/assembly configuration, dimensions and controls; compliant weight not supplied",
+    "retrieved_on": "2026-12-02"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=151",
+      "title": "Shimano 2017 specification handbook, PDF p. 151: exact BR-R650 column, manufacturer series, pad/assembly configuration, dimensions and controls; compliant weight not supplied",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=58",
+      "title": "Shimano 2016 line-up chart, PDF p. 58: documented family, caliper options and group membership; RS variants additionally identified by the exact manufacturer specification/installation family",
+      "retrieved_on": "2026-12-02"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "brake_type": "Super SLR dual pivot rim brake",
+    "reach_mm": 57,
+    "standard_brake_pads": "R55C2",
+    "lever_compatibility": "SUPER SLR",
+    "maximum_tyre_size": "28C",
+    "rim_width_range_mm": [
+      19,
+      26
+    ],
+    "optional_brake_pads": [
+      "R55C for Carbon rim",
+      "R55C for Ceramic rim"
+    ],
+    "cartridge_shoe_holder": true,
+    "tyre_guide_bumpers": false,
+    "caliper_quick_release_lever": true,
+    "shoe_angle_adjustable": true,
+    "spring_tension_adjustable": false,
+    "available_front_pivot_nut_lengths_mm": [
+      10.5,
+      12.5,
+      18,
+      27
+    ],
+    "rear_pivot_nut_length_mm": 10.5
+  }
+}

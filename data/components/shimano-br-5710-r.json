@@ -1,0 +1,65 @@
+{
+  "id": "shimano-br-5710-r",
+  "slug": "br-5710-r",
+  "name": "105 rear direct-mount brake caliper",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-5700"
+  ],
+  "type": "brake-calipers",
+  "model_number": "BR-5710-R",
+  "weight_g": 177,
+  "weight_description": "Manufacturer-listed 177 g for the complete rear direct-mount caliper (under bottom bracket), with standard R55C4 pads and mounting bolts. The reference bolt/nut length is not identified. The separate required SM-CB90 inline adjuster is outside this caliper reference.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=89",
+    "title": "Shimano 2013 specification handbook, PDF p. 89: exact BR-5710-R column, manufacturer series, pad/assembly configuration, dimensions and controls; explicitly published factory reference weight",
+    "retrieved_on": "2026-12-02"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=89",
+      "title": "Shimano 2013 specification handbook, PDF p. 89: exact BR-5710-R column, manufacturer series, pad/assembly configuration, dimensions and controls; explicitly published factory reference weight",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=89",
+      "title": "Shimano 2013–2014 handbook, PDF p. 89: 105 BR-5710-F/R alongside BR-5700-S/L, explicit 189/177 g single-caliper references and period 105 family",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/dm/BR0003/DM-BR0003-09-ENG.pdf#page=5",
+      "title": "Shimano DM-BR0003-09, pp. 5–6 and installation section: BR-9010/5810/5710 families, front/rear hardware and dedicated pads, RS rear assemblies and required inline adjuster",
+      "retrieved_on": "2026-12-02"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Rear",
+    "brake_type": "Direct mount rim brake",
+    "reach_mm": 51,
+    "standard_brake_pads": "R55C4",
+    "lever_compatibility": "SLR EV",
+    "maximum_tyre_size": "28C",
+    "rim_width_range_mm": [
+      19,
+      26
+    ],
+    "optional_brake_pads": [
+      "R55C4 Carbon",
+      "R55C4-1 Carbon"
+    ],
+    "cartridge_shoe_holder": true,
+    "tyre_guide_bumpers": true,
+    "caliper_quick_release_lever": false,
+    "shoe_angle_adjustable": true,
+    "spring_tension_adjustable": true,
+    "rim_width_with_r55c4_1_carbon_mm": [
+      19,
+      28
+    ],
+    "rim_width_note": "The selected handbook limits the standard pad configuration to 19–26 mm; 19–28 mm applies with R55C4-1 Carbon pads.",
+    "required_inline_cable_adjuster": "SM-CB90",
+    "mounting_position": "Under bottom bracket",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true
+  }
+}

@@ -26,12 +26,39 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=46",
       "title": "Shimano line-up chart, PDF page 46: documented caliper membership",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=90",
+      "title": "Shimano 2011 specifications, PDF/printed p. 90: exact BR-6700 column, adjustment controls, pad options, fixing-nut choices and materials; original weight reference preserved",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
     "brake_type": "Super SLR dual pivot rim brake",
     "reach_mm": 49,
-    "standard_brake_pads": "R55C3"
+    "standard_brake_pads": "R55C3",
+    "cartridge_shoe_holder": true,
+    "tyre_guide_bumpers": true,
+    "caliper_quick_release_lever": true,
+    "shoe_angle_adjustable": true,
+    "spring_tension_adjustable": true,
+    "optional_brake_pads": [
+      "R55C for carbon rim",
+      "R55C for ceramic rim"
+    ],
+    "available_pivot_nut_lengths_mm": [
+      10.5,
+      12.5,
+      18,
+      27
+    ],
+    "cartridge_shoe_holder_material": "Aluminum",
+    "c_arm_material": "Aluminum",
+    "y_arm_material": "Aluminum",
+    "gate_material": "Aluminum",
+    "quick_release_lever_material": "Aluminum",
+    "titanium_cable_fixing_bolt": false,
+    "titanium_pivot_bolt": false
   }
 }

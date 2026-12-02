@@ -1,0 +1,81 @@
+{
+  "id": "shimano-br-9000",
+  "slug": "br-9000",
+  "name": "Dura-Ace brake caliper pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-dura-ace-9000",
+    "shimano-dura-ace-di2-9070"
+  ],
+  "type": "brake-calipers",
+  "model_number": "BR-9000",
+  "weight_g": 297,
+  "weight_description": "Manufacturer-listed 297 g for the complete front/rear pair, with standard R55C4 pads and mounting bolts. The reference bolt/nut length is not identified.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=149",
+    "title": "Shimano 2017 specification handbook, PDF p. 149: exact BR-9000 column, manufacturer series, pad/assembly configuration, dimensions and controls; explicitly published factory reference weight",
+    "retrieved_on": "2026-12-02"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=149",
+      "title": "Shimano 2017 specification handbook, PDF p. 149: exact BR-9000 column, manufacturer series, pad/assembly configuration, dimensions and controls; explicitly published factory reference weight",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=47",
+      "title": "Shimano 2014 line-up chart, PDF p. 47: documented family, caliper options and group membership; RS variants additionally identified by the exact manufacturer specification/installation family",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=48",
+      "title": "Shimano 2014 line-up chart, PDF p. 48: documented family, caliper options and group membership; RS variants additionally identified by the exact manufacturer specification/installation family",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=116",
+      "title": "Shimano 2014–2015 handbook, PDF p. 116: exact BR-9000 weight corroboration; older pad-option names and control flags retained as separate publication references",
+      "retrieved_on": "2026-12-02"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "brake_type": "SLR EV dual pivot rim brake",
+    "reach_mm": 49,
+    "standard_brake_pads": "R55C4",
+    "lever_compatibility": "SLR EV",
+    "maximum_tyre_size": "25C",
+    "rim_width_range_mm": [
+      19,
+      26
+    ],
+    "optional_brake_pads": [
+      "R55C4 Carbon",
+      "R55C4-A Carbon",
+      "R55C3"
+    ],
+    "cartridge_shoe_holder": true,
+    "tyre_guide_bumpers": true,
+    "caliper_quick_release_lever": true,
+    "shoe_angle_adjustable": true,
+    "spring_tension_adjustable": true,
+    "rim_width_with_r55c4_a_carbon_mm": [
+      19,
+      28
+    ],
+    "rim_width_note": "The selected handbook limits the standard pad configuration to 19–26 mm; 19–28 mm applies with R55C4-A Carbon pads.",
+    "titanium_cable_fixing_bolt": true,
+    "titanium_pivot_bolt": true,
+    "available_front_pivot_nut_lengths_mm": [
+      10.5,
+      12.5,
+      18,
+      27,
+      32
+    ],
+    "rear_pivot_nut_length_mm": 10.5,
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "pivot_nut_note": "The selected 2017 table explicitly lists a 27 mm front pivot-nut option; the older 2014 table lists 25 mm in its generic assembly-nut list. The publication references are retained separately and do not identify the nut length of the weighed pair."
+  }
+}
