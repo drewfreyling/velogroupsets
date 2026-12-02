@@ -41,10 +41,28 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=58",
       "title": "Shimano 2018 TSS manual, PDF/printed page 58: manufacturer range chart explicitly lists PD-M647 pedal option",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=302",
+      "title": "Shimano 2025–2026 v3.5 specifications, PDF page 302 (printed page 299): exact pedal model, binding, construction, cleat and dimension rows",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "pedal_system": "SPD"
+    "pedal_system": "SPD",
+    "pedal_binding": "Dual sided",
+    "body_material": "Aluminum",
+    "axle_material": "Chromoly steel",
+    "sealed_mechanism": true,
+    "cleat_retention_adjustable": true,
+    "supplied_cleat_model": "SM-SH51",
+    "optional_cleat_models": [
+      "SM-SH56"
+    ],
+    "cartridge_axle": true,
+    "body_finish": "Painted",
+    "cage_material": "Resin",
+    "pop_up_cage": true
   }
 }

@@ -41,10 +41,30 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=174",
       "title": "Shimano 2018 TSS manual, PDF/printed page 174: Sora R3000 range chart explicitly lists PD-R550 pedal option",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=307",
+      "title": "Shimano 2025–2026 v3.5 specifications, PDF page 307 (printed page 304): exact pedal model, binding, construction, cleat and dimension rows",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "pedal_system": "SPD-SL"
+    "pedal_system": "SPD-SL",
+    "pedal_binding": "Single sided",
+    "body_material": "Resin",
+    "axle_material": "Chromoly steel",
+    "sealed_mechanism": true,
+    "cleat_retention_adjustable": true,
+    "supplied_cleat_model": "SM-SH11",
+    "optional_cleat_models": [
+      "SM-SH10",
+      "SM-SH12"
+    ],
+    "cartridge_axle": true,
+    "stack_height_mm": 16.5,
+    "pedal_center_mm": 53,
+    "road_clearance_degrees": 32,
+    "body_cover_material": "Stainless steel"
   }
 }

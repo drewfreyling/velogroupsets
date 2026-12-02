@@ -36,12 +36,35 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=29",
       "title": "Shimano 2021 TSS manual, PDF/printed page 29: XTR Di2 M9050 explicitly lists PD-M9100 and PD-M9120; Deore XT M8050 lists PD-M8100 and PD-M8120",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=300",
+      "title": "Shimano 2025–2026 v3.5 specifications, PDF page 300 (printed page 297): exact pedal model, binding, construction, cleat and dimension rows",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
     "pedal_system": "SPD",
     "pedal_binding": "Dual sided",
-    "axle_type": "Normal axle"
+    "axle_type": "Normal axle",
+    "body_material": "Aluminum",
+    "axle_material": "Chromoly steel",
+    "sealed_mechanism": true,
+    "cleat_retention_adjustable": true,
+    "supplied_cleat_model": "SM-SH51",
+    "optional_cleat_models": [
+      "SM-SH56"
+    ],
+    "cartridge_axle": true,
+    "stack_height_mm": 15.1,
+    "pedal_center_mm": 55,
+    "body_finish": "Anodized",
+    "offset_binding": true,
+    "supplied_cleat_spacer_thickness_mm": 1,
+    "available_axle_types": [
+      "Normal axle",
+      "3 mm shorter axle"
+    ]
   }
 }

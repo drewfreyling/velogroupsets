@@ -1,0 +1,49 @@
+{
+  "id": "shimano-pd-ed500",
+  "slug": "pd-ed500",
+  "name": "PD-ED500 SPD pedal pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-tiagra-r4000"
+  ],
+  "type": "pedals",
+  "model_number": "PD-ED500",
+  "weight_g": 443,
+  "weight_description": "Manufacturer average: 443 g for the complete left/right PD-ED500 pedal pair, from the explicit /pair row. The weight row does not enumerate loose accessories; supplied cleats, where listed, are package contents rather than a weight-inclusion claim.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=303",
+    "title": "Shimano 2025–2026 v3.5 specifications, PDF page 303 (printed page 300): exact pedal model, binding, construction, cleat and dimension rows",
+    "retrieved_on": "2026-12-02"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=303",
+      "title": "Shimano 2025–2026 v3.5 specifications, PDF page 303 (printed page 300): exact pedal model, binding, construction, cleat and dimension rows",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=69",
+      "title": "Shimano 2025–2026 line-up v3.3, PDF page 69: Tiagra R4000 explicitly lists SPD-SL, SPD and flat pedal options",
+      "retrieved_on": "2026-12-02"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "pedal_system": "SPD",
+    "pedal_binding": "Dual sided",
+    "body_material": "Aluminum",
+    "axle_material": "Chromoly steel",
+    "sealed_mechanism": true,
+    "cleat_retention_adjustable": true,
+    "supplied_cleat_model": "SM-SH56",
+    "optional_cleat_models": [
+      "SM-SH51"
+    ],
+    "cartridge_axle": true,
+    "stack_height_mm": 17.5,
+    "pedal_center_mm": 55,
+    "body_finish": "Painted",
+    "integrated_cage": true,
+    "spring_action": "Light action"
+  }
+}

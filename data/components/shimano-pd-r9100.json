@@ -27,9 +27,33 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=343",
       "title": "Shimano 2021 trade sales/support manual, PDF page 343 / printed page 343: PD-R9100 SPD-SL pedals; average weight explicitly per pair, cleats separately listed",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=307",
+      "title": "Shimano 2025–2026 v3.5 specifications, PDF page 307 (printed page 304): exact pedal model, binding, construction, cleat and dimension rows",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "pedal_system": "SPD-SL",
+    "pedal_binding": "Single sided",
+    "body_material": "Carbon",
+    "axle_material": "Nickel chromoly steel",
+    "sealed_mechanism": true,
+    "cleat_retention_adjustable": true,
+    "supplied_cleat_model": "SM-SH12",
+    "optional_cleat_models": [
+      "SM-SH10",
+      "SM-SH11"
+    ],
+    "stack_height_mm": 14.6,
+    "body_cover_material": "Special stainless",
+    "standard_axle_pedal_center_mm": 52,
+    "standard_axle_road_clearance_degrees": 35,
+    "available_axle_types": [
+      "Standard axle",
+      "4 mm longer axle"
+    ]
   }
 }
