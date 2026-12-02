@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=38",
       "title": "Shimano 2017–2018 specifications v2.8, PDF page 38 / printed page 35: FD-M8000-H, 151 g; band-type weight at L size, 34.9 mm without S/M adapters",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=38",
+      "title": "Shimano 2017–2018 v2.8 specifications, PDF page 38 (printed page 35): exact FD-M8000-H chainline, chainstay angle, chainring range, cable route and mounting qualifications",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -34,6 +39,24 @@
     "front_speeds": 3,
     "rear_speeds": 11,
     "swing_type": "Side swing",
-    "maximum_front_difference_teeth": 18
+    "maximum_front_difference_teeth": 18,
+    "chain_compatibility": "HG-X11",
+    "chainstay_angle_range_degrees": [
+      66,
+      69
+    ],
+    "maximum_chainring_teeth": 40,
+    "cable_route": "Front pull",
+    "largest_chainring_options_teeth": [
+      40
+    ],
+    "chainline_mm": 50,
+    "applicable_top_middle_difference_teeth": 10,
+    "available_clamp_diameters_mm": [
+      28.6,
+      31.8,
+      34.9
+    ],
+    "clamp_adapter_note": "28.6 mm uses the S-size adapter; 31.8 mm uses the M-size adapter. The existing selected band reference remains 34.9 mm."
   }
 }

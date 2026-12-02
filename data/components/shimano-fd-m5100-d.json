@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=38",
       "title": "Shimano 2025 specification handbook, PDF page 38: FD-M5100-D Total capacity 10T (maximum front chainring difference); exact model column",
       "retrieved_on": "2026-11-30"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=38",
+      "title": "Shimano 2025–2026 v3.5 specifications, PDF page 38 (printed page 35): exact FD-M5100-D chainline, chainstay angle, chainring range, cable route and mounting qualifications",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -32,6 +37,22 @@
     "rear_speeds": 11,
     "mounting_type_detail": "D-type",
     "total_capacity_teeth": 10,
-    "maximum_front_difference_teeth": 10
+    "maximum_front_difference_teeth": 10,
+    "swing_type": "Side swing",
+    "chain_compatibility": "LINKGLIDE, HG 11-speed",
+    "chainstay_angle_range_degrees": [
+      66,
+      69
+    ],
+    "maximum_chainring_teeth": 36,
+    "cable_route": "Front pull",
+    "largest_chainring_options_teeth": [
+      36
+    ],
+    "available_chainlines_mm": [
+      48.8,
+      51.8
+    ],
+    "mount": "Direct mount"
   }
 }

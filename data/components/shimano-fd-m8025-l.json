@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=39",
       "title": "Shimano 2017–2018 specifications v2.8, PDF page 39 / printed page 36: FD-M8025-L, 131 g, 34.9 mm low clamp band, without S/M reducer adapters",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=39",
+      "title": "Shimano 2017–2018 v2.8 specifications, PDF page 39 (printed page 36): exact FD-M8025-L chainline, chainstay angle, chainring range, cable route and mounting qualifications",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -34,6 +39,24 @@
     "swing_type": "Top swing",
     "clamp_diameter_mm": 34.9,
     "clamp_position": "Low clamp",
-    "maximum_front_difference_teeth": 10
+    "maximum_front_difference_teeth": 10,
+    "chain_compatibility": "HG-X11",
+    "chainstay_angle_range_degrees": [
+      66,
+      69
+    ],
+    "maximum_chainring_teeth": 38,
+    "cable_route": "Down pull exclusive",
+    "top_chainring_range_teeth": [
+      34,
+      38
+    ],
+    "chainline_mm": 48.8,
+    "available_clamp_diameters_mm": [
+      28.6,
+      31.8,
+      34.9
+    ],
+    "clamp_adapter_note": "28.6 mm uses the S-size adapter; 31.8 mm uses the M-size adapter. The existing selected band reference remains 34.9 mm."
   }
 }
