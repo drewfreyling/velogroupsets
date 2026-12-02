@@ -32,9 +32,30 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=69",
       "title": "Shimano 2025-2026 line-up chart, PDF page 69: Tiagra R4000 and listed component options",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=171",
+      "title": "Shimano 2025–2026 specifications, PDF page 171 (printed page 168): road bottom-bracket mounting types, shell widths and adapter materials",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-R3000-3992/EV-FC-R3000-3992B.pdf",
+      "title": "Shimano FC-R3000 exploded view, PDF page 1: BB-RS501 English and Italian left/right cup options",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
-    "interface": "External cups"
+    "interface": "External cups",
+    "adapter_material": "Aluminum",
+    "available_shell_widths_mm": [
+      68,
+      70
+    ],
+    "adapter_finish": "Anodized",
+    "bottom_bracket_type": "Threaded external cups",
+    "available_thread_standards": [
+      "B.C.1.37 in × 24T (English)",
+      "M36 × 24T (Italian)"
+    ]
   }
 }

@@ -20,11 +20,31 @@
       "url": "https://www.charlie-taylor.net/bikes/library/shimano/2001/32-33.htm",
       "title": "Shimano 2001 Bicycle Components, pages 32–33: 105 5500 reference configurations and weights (archived by Charlie Taylor)",
       "retrieved_on": "2026-11-07"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=310",
+      "title": "Shimano 2021 Trade Sales Support Manual, page 310: BB-7700, BB-7710 and BB-5500 hollow Octalink spindles and supported spindle/shell/thread configurations",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "bb_shell_width_mm": 68,
     "interface": "Octalink V1",
-    "front_speeds": 2
+    "front_speeds": 2,
+    "hollow_spindle": true,
+    "available_spindle_lengths_mm": [
+      109.5,
+      118.5
+    ],
+    "available_shell_widths_mm": [
+      68,
+      70
+    ],
+    "available_spindle_shell_configurations": [
+      "109.5 mm spindle; 68 mm shell; BC1.37; double",
+      "109.5 mm spindle; 70 mm shell; M36; double",
+      "118.5 mm spindle; 68 mm shell; BC1.37; triple",
+      "118.5 mm spindle; 70 mm shell; M36; triple"
+    ]
   }
 }

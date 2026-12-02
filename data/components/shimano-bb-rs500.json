@@ -38,10 +38,30 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2020_TRADE_SALES_SUPPORT_MANUAL.pdf#page=168",
       "title": "Shimano 2020 TSS manual, PDF/printed page 168: GRX RX810 mechanical/Di2, RX600 and RX400 lineups with named cranksets, front derailleurs, bottom brackets and calipers",
       "retrieved_on": "2026-11-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=171",
+      "title": "Shimano 2025–2026 specifications, PDF page 171 (printed page 168): road bottom-bracket mounting types, shell widths and adapter materials",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-R3000-3992/EV-FC-R3000-3992B.pdf",
+      "title": "Shimano FC-R3000 exploded view, PDF page 1: BB-RS500 English and Italian left/right cup options",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "interface": "HOLLOWTECH II",
-    "bottom_bracket_type": "Threaded external cups"
+    "bottom_bracket_type": "Threaded external cups",
+    "adapter_material": "Aluminum",
+    "available_shell_widths_mm": [
+      68,
+      70
+    ],
+    "adapter_finish": "Anodized",
+    "available_thread_standards": [
+      "B.C.1.37 in × 24T (English)",
+      "M36 × 24T (Italian)"
+    ]
   }
 }

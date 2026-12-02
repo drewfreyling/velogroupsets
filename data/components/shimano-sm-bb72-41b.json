@@ -33,10 +33,19 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2020_TRADE_SALES_SUPPORT_MANUAL.pdf#page=168",
       "title": "Shimano 2020 TSS manual, PDF/printed page 168: GRX RX810 mechanical/Di2, RX600 and RX400 lineups with named cranksets, front derailleurs, bottom brackets and calipers",
       "retrieved_on": "2026-11-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=171",
+      "title": "Shimano 2025–2026 specifications, PDF page 171 (printed page 168): road bottom-bracket mounting types, shell widths and adapter materials",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "interface": "HOLLOWTECH II",
-    "bottom_bracket_type": "Press fit"
+    "bottom_bracket_type": "Press fit",
+    "adapter_material": "Resin",
+    "available_shell_widths_mm": [
+      86.5
+    ]
   }
 }

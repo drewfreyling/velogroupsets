@@ -33,10 +33,21 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=34",
       "title": "Shimano 2021 TSS manual, PDF/printed page 34: Deore M6100 / M5100 / M4100 lineups, shared SM-BB52 and BB-MT500-PA, front/double cranks and caliper options",
       "retrieved_on": "2026-11-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61",
+      "title": "Shimano 2025–2026 specifications, PDF page 61 (printed page 58): exact MTB bottom-bracket models, shell widths and adapter/spacer materials",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "interface": "HOLLOWTECH II",
-    "bottom_bracket_type": "Press-fit"
+    "bottom_bracket_type": "Press-fit",
+    "available_shell_widths_mm": [
+      89.5,
+      92
+    ],
+    "adapter_material": "Resin",
+    "spacer_material": "Resin"
   }
 }

@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=27",
       "title": "Shimano 2025–2026 line-up v3.3, PDF page 27 / printed page 25: Saint M820 chart lists SM-BB80, SM-BB71-41C and BB-MT800-PC",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61",
+      "title": "Shimano 2025–2026 specifications, PDF page 61 (printed page 58): exact MTB bottom-bracket models, shell widths and adapter/spacer materials",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
@@ -38,6 +43,8 @@
     "available_shell_widths_mm": [
       104.5,
       107
-    ]
+    ],
+    "adapter_material": "Resin",
+    "spacer_material": "Resin"
   }
 }
