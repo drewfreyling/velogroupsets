@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=7",
       "title": "Shimano 2025–2026 line-up v3.3, PDF page 7 / printed page 5: XTR M9100 1×12 range explicitly lists CS-M9101-12 in 10–45T and 10–51T configurations",
       "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=63",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 63 (printed page 60): exact cassette gearing, chain, spline and construction columns",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
@@ -49,6 +54,13 @@
       40,
       45
     ],
-    "freehub_interface": "MICRO SPLINE"
+    "freehub_interface": "MICRO SPLINE",
+    "cassette_system": "HYPERGLIDE+",
+    "chain_compatibility": "HG 12-speed",
+    "steel_sprocket_count": 4,
+    "lockring_material": "Aluminum",
+    "aluminum_sprocket_count": 3,
+    "titanium_sprocket_count": 5,
+    "aluminum_spider_count": 1
   }
 }

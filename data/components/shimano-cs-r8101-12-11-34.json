@@ -1,0 +1,53 @@
+{
+  "id": "shimano-cs-r8101-12-11-34",
+  "slug": "cs-r8101-12-11-34",
+  "name": "Ultegra 12-speed 11–34T cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-ultegra-di2-r8100"
+  ],
+  "type": "cassette",
+  "model_number": "CS-R8101-12",
+  "weight_g": 345,
+  "weight_description": "Manufacturer average: CS-R8101-12 12-speed 11–34T cassette, 345 g. Lockring inclusion follows the catalogue weight guidelines; other tooth ranges have separate reference weights.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=173",
+    "title": "Shimano 2025–2026 specifications v3.5, PDF page 173 (printed page 170): exact cassette gearing, chain, spline and construction columns",
+    "retrieved_on": "2026-12-02"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=173",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 173 (printed page 170): exact cassette gearing, chain, spline and construction columns",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=55",
+      "title": "Shimano manufacturer line-up chart, PDF page 55: CS-R8101-12 cassette options in the documented series",
+      "retrieved_on": "2026-12-02"
+    }
+  ],
+  "specifications": {
+    "cassette_system": "HYPERGLIDE+",
+    "chain_compatibility": "HG 12-speed",
+    "steel_sprocket_count": 12,
+    "lockring_material": "Aluminum",
+    "aluminum_spider_count": 2,
+    "rear_speeds": 12,
+    "sprocket_range": "11–34T",
+    "sprockets_teeth": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      19,
+      21,
+      24,
+      27,
+      30,
+      34
+    ]
+  }
+}

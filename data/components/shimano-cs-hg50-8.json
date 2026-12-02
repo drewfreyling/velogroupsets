@@ -43,6 +43,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2007_Trade_Sales_Support_Manual.pdf#page=223",
       "title": "Shimano 2007 Trade Sales Support Manual, PDF/printed page 223: CS-HG50-8, 278 g for U group; eight-speed 12-13-14-15-17-19-21-23T",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=237",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 237 (printed page 234): exact cassette gearing, chain, spline and construction columns",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
@@ -58,6 +63,11 @@
       21,
       23
     ],
-    "cassette_group": "U"
+    "cassette_group": "U",
+    "cassette_system": "HG",
+    "chain_compatibility": "HG 8/7/6-speed",
+    "steel_sprocket_count": 8,
+    "lockring_material": "Steel",
+    "freehub_interface": "HG spline M"
   }
 }

@@ -26,6 +26,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=311",
       "title": "Shimano 2021 trade sales/support manual, PDF page 311 / printed page 311: CS-R9100, 11-speed 11–25T, full sprocket sequence and average weight",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=174",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 174 (printed page 171): exact cassette gearing, chain, spline and construction columns",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
@@ -43,6 +48,14 @@
       21,
       23,
       25
-    ]
+    ],
+    "cassette_system": "HG-EV",
+    "chain_compatibility": "LINKGLIDE, HG 11-speed",
+    "steel_sprocket_count": 6,
+    "lockring_material": "Aluminum",
+    "titanium_sprocket_count": 5,
+    "aluminum_spider_count": 1,
+    "carbon_spider_count": 1,
+    "freehub_interface": "HG spline L"
   }
 }

@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2015_TSS_MANUAL.pdf#page=28",
       "title": "Shimano 2015 XT product page 28: CS-M771-10 ten-speed cassette and available 11–32/34/36T ranges",
       "retrieved_on": "2026-11-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=64",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 64 (printed page 61): exact cassette gearing, chain, spline and construction columns",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
@@ -41,6 +46,12 @@
       26,
       30,
       34
-    ]
+    ],
+    "cassette_system": "HG",
+    "chain_compatibility": "HG-X 10-speed",
+    "steel_sprocket_count": 10,
+    "lockring_material": "Aluminum",
+    "aluminum_spider_count": 2,
+    "freehub_interface": "HG spline M"
   }
 }

@@ -25,10 +25,35 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=173",
       "title": "Shimano 2025–2026 specifications, PDF page 173",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=173",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 173 (printed page 170): exact cassette gearing, chain, spline and construction columns",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "rear_speeds": 12,
-    "sprocket_range": "11–30T"
+    "sprocket_range": "11–30T",
+    "cassette_system": "HYPERGLIDE+",
+    "chain_compatibility": "HG 12-speed",
+    "steel_sprocket_count": 7,
+    "lockring_material": "Aluminum",
+    "titanium_sprocket_count": 5,
+    "aluminum_spider_count": 2,
+    "sprockets_teeth": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      21,
+      24,
+      27,
+      30
+    ]
   }
 }

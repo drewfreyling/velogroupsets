@@ -12,6 +12,11 @@
       "url": "https://bike.shimano.com/en-AU/products/components/pdp.P-CS-R7000.html",
       "title": "Shimano CS-R7000 product reference",
       "retrieved_on": "2026-11-07"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=174",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 174 (printed page 171): exact cassette gearing, chain, spline and construction columns",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "model_number": "CS-R7000",
@@ -24,6 +29,25 @@
   "weight_description": "Manufacturer average: eleven-speed 11–28T cassette.",
   "specifications": {
     "rear_speeds": 11,
-    "sprocket_range": "11–28T"
+    "sprocket_range": "11–28T",
+    "cassette_system": "HG-EV",
+    "chain_compatibility": "LINKGLIDE, HG 11-speed",
+    "steel_sprocket_count": 11,
+    "lockring_material": "Steel",
+    "aluminum_spider_count": 1,
+    "freehub_interface": "HG spline L",
+    "sprockets_teeth": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      19,
+      21,
+      23,
+      25,
+      28
+    ]
   }
 }

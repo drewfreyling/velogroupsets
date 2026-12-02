@@ -23,8 +23,10 @@ test('browse manufacturer → groupset → component with sources', async ({page
 test('search, URL filters, empty state and reset work at mobile width', async ({page}) => {
   await page.setViewportSize({width:390,height:844});
   await page.goto('/catalogue/?type=cassette&groupset=shimano-105-r7000');
-  await expect(page.locator('#result-count')).toHaveText('1 component');
-  await expect(page.getByRole('link', {name:'CS-R7000',exact:true})).toBeVisible();
+  const cassettes = components.filter(part => part.type === 'cassette' && part.groupset_ids.includes('shimano-105-r7000'));
+  await expect(page.locator('#result-count')).toHaveText(`${cassettes.length} components`);
+  await expect(page.getByRole('link', {name:'CS-R7000',exact:true})).toHaveCount(cassettes.length);
+  await expect(page.locator('a[href="/components/shimano/cs-r7000/"]')).toBeVisible();
   await expect(page.getByText('Shimano · 105 cassette', {exact:true})).toBeVisible();
   await page.getByLabel('Search components').fill('does-not-exist');
   await expect(page.getByRole('heading', {name:'No components found'})).toBeVisible();

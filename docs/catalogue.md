@@ -252,6 +252,10 @@ An optional `specifications.cage` records the manufacturer's sourced cage code. 
 
 The [1 December Shimano rear-derailleur handbook follow-up](shimano-rear-derailleur-handbook-followup.md) fills 18 core limit gaps across existing records, preserves distinct Tiagra double/triple and ZEE mode references, and adds the two documented STX Special Edition cage variants, including the 266 g SGS weight. Conditional specification fields retain their configuration names; an unselected generic limit stays null.
 
+## Cassette gearing and construction
+
+The [Shimano cassette specification review](shimano-cassette-specifications.md) adds 218 fields across 31 existing records and eleven weighted road cassette configurations. Each weight retains its exact sprocket range and sequence; material counts follow that configuration. Model-wide options, unknown weights and source-edition differences remain explicit.
+
 ## Bottom-bracket fit specifications
 
 The [Shimano bottom-bracket fit review](shimano-bottom-bracket-fits.md) adds 63 fields across 21 existing records: shell widths, mounting types, adapter/spacer materials, exact English/Italian thread options and supported Octalink spindle/shell configurations. Existing weights and selected configurations are preserved, including source-edition differences and explicit unknown weights. Available dimensions do not imply arbitrary combinations or groupset membership.

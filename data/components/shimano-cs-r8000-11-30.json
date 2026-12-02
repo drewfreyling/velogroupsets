@@ -1,0 +1,60 @@
+{
+  "id": "shimano-cs-r8000-11-30",
+  "slug": "cs-r8000-11-30",
+  "name": "Ultegra 11-speed 11–30T cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-ultegra-r8000",
+    "shimano-ultegra-di2-r8050"
+  ],
+  "type": "cassette",
+  "model_number": "CS-R8000",
+  "weight_g": 269,
+  "weight_description": "Manufacturer average: CS-R8000 11-speed 11–30T cassette, 269 g. Lockring inclusion follows the catalogue weight guidelines; other tooth ranges have separate reference weights.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=174",
+    "title": "Shimano 2025–2026 specifications v3.5, PDF page 174 (printed page 171): exact cassette gearing, chain, spline and construction columns",
+    "retrieved_on": "2026-12-02"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=174",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 174 (printed page 171): exact cassette gearing, chain, spline and construction columns",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=73",
+      "title": "Shimano manufacturer line-up chart, PDF page 73: CS-R8000 cassette options in the documented series",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=75",
+      "title": "Shimano manufacturer line-up chart, PDF page 75: CS-R8000 cassette options in the documented series",
+      "retrieved_on": "2026-12-02"
+    }
+  ],
+  "specifications": {
+    "cassette_system": "HG-EV",
+    "chain_compatibility": "LINKGLIDE, HG 11-speed",
+    "steel_sprocket_count": 11,
+    "lockring_material": "Aluminum",
+    "aluminum_spider_count": 1,
+    "carbon_spider_count": 1,
+    "freehub_interface": "HG spline L",
+    "rear_speeds": 11,
+    "sprocket_range": "11–30T",
+    "sprockets_teeth": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      19,
+      21,
+      24,
+      27,
+      30
+    ]
+  }
+}
