@@ -20,12 +20,34 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=32",
       "title": "Shimano 2012-2013 line-up chart, PDF page 32: Sora 3500 and listed component options",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=138",
+      "title": "Shimano 2017–2018 v2.8 specifications, PDF page 138 (printed page 135): exact shift/brake control columns, operation, connections and construction",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "rear_speeds": 9,
     "weight_basis": "Pair",
     "left_model": "ST-3500-L",
-    "right_model": "ST-3500-R"
+    "right_model": "ST-3500-R",
+    "control_type": "Dual control",
+    "shifting": "Mechanical",
+    "reach_adjustable": true,
+    "brake_lever_material": "Aluminum",
+    "bracket_material": "GFRP",
+    "handlebar_clamp_diameter_range_mm": [
+      23.8,
+      24.2
+    ],
+    "front_speeds": 2,
+    "brake_actuation": "Cable",
+    "brake_system": "New Super SLR",
+    "reach_adjustment_type": "Spacer",
+    "optical_gear_display": true,
+    "shift_outer_casing_lever": "OT-SP41",
+    "shift_outer_casing_rear_derailleur": "OT-SP41 sealed",
+    "shift_inner_cable_material": "SUS"
   }
 }

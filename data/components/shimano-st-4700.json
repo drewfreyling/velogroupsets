@@ -25,11 +25,31 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2016_Bicycle_Components_usa.pdf#page=160",
       "title": "Shimano 2016 USA Bicycle Components catalogue, PDF/printed page 160: Tiagra exact 2x10/3x10 controls, FD-4700 16T / FD-4703 20T capacities, FC-4700 double / FC-4703 50/39/30T triple and separate BB-RS500-PB press-fit option",
       "retrieved_on": "2026-11-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=136",
+      "title": "Shimano 2025–2026 v3.5 specifications, PDF page 136 (printed page 133): exact shift/brake control columns, operation, connections and construction",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "rear_speeds": 10,
     "weight_basis": "Pair",
-    "front_speeds": 2
+    "front_speeds": 2,
+    "control_type": "Dual control",
+    "shifting": "Mechanical",
+    "reach_adjustable": true,
+    "brake_lever_material": "Aluminum",
+    "bracket_material": "GFRP",
+    "handlebar_clamp_diameter_range_mm": [
+      23.8,
+      24.2
+    ],
+    "brake_actuation": "Cable",
+    "brake_system": "SLR-EV",
+    "reach_adjustment_type": "Screw",
+    "shift_outer_casing_lever": "OT-SP41",
+    "shift_outer_casing_rear_derailleur": "OT-SP41 sealed",
+    "shift_inner_cable_finish": "OPTISLICK"
   }
 }

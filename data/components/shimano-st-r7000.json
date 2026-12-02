@@ -20,6 +20,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=136",
       "title": "Shimano 2025–2026 specifications, PDF page 136: ST-R7000-L 249 g and ST-R7000-R 251 g individual-unit average weights",
       "retrieved_on": "2026-11-19"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=136",
+      "title": "Shimano 2025–2026 v3.5 specifications, PDF page 136 (printed page 133): exact shift/brake control columns, operation, connections and construction",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
@@ -30,7 +35,22 @@
     "front_speeds": 2,
     "weight_method": "Sum of manufacturer side weights",
     "left_weight_g": 249,
-    "right_weight_g": 251
+    "right_weight_g": 251,
+    "control_type": "Dual control",
+    "shifting": "Mechanical",
+    "reach_adjustable": true,
+    "brake_lever_material": "Aluminum",
+    "bracket_material": "GFRP",
+    "handlebar_clamp_diameter_range_mm": [
+      23.8,
+      24.2
+    ],
+    "brake_actuation": "Cable",
+    "brake_system": "SLR-EV",
+    "reach_adjustment_type": "Screw",
+    "shift_outer_casing_lever": "OT-SP41",
+    "shift_outer_casing_rear_derailleur": "OT-RS900",
+    "shift_inner_cable_finish": "OPTISLICK"
   },
   "aliases": [
     {

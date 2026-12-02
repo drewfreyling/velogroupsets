@@ -252,6 +252,10 @@ An optional `specifications.cage` records the manufacturer's sourced cage code. 
 
 The [1 December Shimano rear-derailleur handbook follow-up](shimano-rear-derailleur-handbook-followup.md) fills 18 core limit gaps across existing records, preserves distinct Tiagra double/triple and ZEE mode references, and adds the two documented STX Special Edition cage variants, including the 266 g SGS weight. Conditional specification fields retain their configuration names; an unselected generic limit stays null.
 
+## Shift/brake control specifications
+
+The [Shimano control specification review](shimano-control-specifications.md) adds 599 fields across 33 existing pairs, including 23 missing front/rear speed values, and four weighted control pairs. It preserves GRX 1×/2× options, distinguishes per-lever Di2 sockets from connectors, and keeps TT inner-bar dimensions separate from clamp diameters.
+
 ## Pedal specifications and axle references
 
 The [Shimano pedal specification review](shimano-pedal-specifications.md) adds 290 fields across 27 existing records and nine weighted pedal configurations. It distinguishes supplied cleats from weight inclusions, preserves source-edition differences, and keeps alternate-axle weights separate from standard-axle dimensions.

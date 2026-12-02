@@ -20,12 +20,42 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=69",
       "title": "Shimano 2025-2026 line-up chart, PDF page 69: Tiagra R4000 and listed component options",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=133",
+      "title": "Shimano 2025–2026 v3.5 specifications, PDF page 133 (printed page 130): exact shift/brake control columns, operation, connections and construction",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "rear_speeds": 11,
     "weight_basis": "Pair",
     "left_model": "ST-R4020-L",
-    "right_model": "ST-R4020-R"
+    "right_model": "ST-R4020-R",
+    "control_type": "Dual control",
+    "shifting": "Mechanical",
+    "reach_adjustable": true,
+    "brake_lever_material": "Aluminum",
+    "bracket_material": "Engineering composite",
+    "handlebar_clamp_diameter_range_mm": [
+      23.8,
+      24.2
+    ],
+    "front_speeds": 2,
+    "brake_actuation": "Hydraulic",
+    "brake_type": "Hydraulic disc",
+    "brake_fluid": "Shimano mineral oil",
+    "brake_hose_options": [
+      "SM-BH59-JK-SSR"
+    ],
+    "hose_joint": "Straight",
+    "recommended_caliper_models": [
+      "BR-RS405"
+    ],
+    "funnel_bleeding": true,
+    "clamp_band_material": "Steel",
+    "shift_outer_casing_lever": "OT-SP41",
+    "shift_inner_cable_finish": "OPTISLICK",
+    "maximum_multiple_rear_shifts": 2
   }
 }

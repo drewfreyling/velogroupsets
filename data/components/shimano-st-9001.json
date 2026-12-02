@@ -25,10 +25,31 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=135",
       "title": "Shimano 2017–2018 specifications, PDF page 135",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=135",
+      "title": "Shimano 2025–2026 v3.5 specifications, PDF page 135 (printed page 132): exact shift/brake control columns, operation, connections and construction",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "rear_speeds": 11
+    "rear_speeds": 11,
+    "control_type": "Dual control",
+    "shifting": "Mechanical",
+    "reach_adjustable": true,
+    "brake_lever_material": "Carbon",
+    "bracket_material": "CFRP",
+    "handlebar_clamp_diameter_range_mm": [
+      23.8,
+      24.2
+    ],
+    "front_speeds": 2,
+    "brake_actuation": "Cable",
+    "brake_system": "SLR-EV",
+    "reach_adjustment_type": "Screw",
+    "shift_outer_casing_lever": "OT-SP41",
+    "shift_outer_casing_rear_derailleur": "OT-SP41 sealed",
+    "shift_inner_cable_finish": "Polymer-coated"
   }
 }

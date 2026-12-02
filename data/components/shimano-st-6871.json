@@ -1,0 +1,55 @@
+{
+  "id": "shimano-st-6871",
+  "slug": "st-6871",
+  "name": "Ultegra Di2 TT/Triathlon shift/brake control pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-ultegra-di2-6870"
+  ],
+  "type": "shifters",
+  "model_number": "ST-6871",
+  "weight_g": 148,
+  "weight_description": "Manufacturer-listed average: 148 g for the complete left/right ST-6871 shift/brake control pair, using the handbook’s explicit /pair weight. TT/Triathlon bar-end configuration; 19.0–22.5 mm handlebar inner diameter.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=126",
+    "title": "Shimano 2025–2026 v3.5 specifications, PDF page 126 (printed page 123): exact shift/brake control columns, operation, connections and construction",
+    "retrieved_on": "2026-12-02"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=126",
+      "title": "Shimano 2025–2026 v3.5 specifications, PDF page 126 (printed page 123): exact shift/brake control columns, operation, connections and construction",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=54",
+      "title": "Shimano 2016–2017 line-up, PDF page 54: exact ST-6871 control option in the named series",
+      "retrieved_on": "2026-12-02"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "control_type": "TT/Triathlon Dual Control",
+    "shifting": "Electronic Di2",
+    "reach_adjustable": true,
+    "brake_lever_material": "Aluminum",
+    "bracket_material": "CFRP",
+    "handlebar_inner_diameter_range_mm": [
+      19,
+      22.5
+    ],
+    "di2_wired_shifting": true,
+    "di2_wireless_shifting": false,
+    "etube_firmware_update": true,
+    "sd50_ports_per_lever": 0,
+    "sd300_ports_per_lever": 0,
+    "sd50_remote_sprinter_ports_per_lever": 0,
+    "sd300_satellite_ports_per_lever": 0,
+    "sd50_connectors_per_lever": 1,
+    "electric_button_material": "GFRP",
+    "brake_actuation": "Cable",
+    "brake_system": "SLR-EV",
+    "front_speeds": 2,
+    "rear_speeds": 11
+  }
+}
