@@ -252,6 +252,10 @@ An optional `specifications.cage` records the manufacturer's sourced cage code. 
 
 The [1 December Shimano rear-derailleur handbook follow-up](shimano-rear-derailleur-handbook-followup.md) fills 18 core limit gaps across existing records, preserves distinct Tiagra double/triple and ZEE mode references, and adds the two documented STX Special Edition cage variants, including the 266 g SGS weight. Conditional specification fields retain their configuration names; an unselected generic limit stays null.
 
+## MTB rear-hub specifications
+
+The [Shimano MTB rear-hub review](shimano-mtb-hub-specifications.md) adds thirteen manufacturer-weighted XTR, Deore XT and SLX rear hubs with explicit axle/quick-release/lockring exclusions, plus 100 fields across six existing hubs. It preserves model-specific lacing restrictions, spoke-hole qualifications and the distinction between PCD, outside flange diameter, axle length and skewer length.
+
 ## Shift/brake control specifications
 
 The [Shimano control specification review](shimano-control-specifications.md) adds 599 fields across 33 existing pairs, including 23 missing front/rear speed values, and four weighted control pairs. It preserves GRX 1×/2× options, distinguishes per-lever Di2 sockets from connectors, and keeps TT inner-bar dimensions separate from clamp diameters.

@@ -20,11 +20,46 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=209",
       "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed page 209: FH-M665 group, hub specification and 384 g without QR; separate 64 g QR",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=56",
+      "title": "Shimano 2011_SPECIFICATION archive, PDF/printed page 56: exact FH-M665 column, dimensions, model options and construction; no new weight assigned",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
     "axle_type": "Quick release",
-    "rotor_mount": "Center Lock"
+    "rotor_mount": "Center Lock",
+    "over_locknut_dimension_mm": 135,
+    "available_spoke_holes": [
+      32,
+      36
+    ],
+    "flange_distance_mm": 57.4,
+    "dish_mm": 6.6,
+    "available_rear_speeds": [
+      8,
+      9,
+      10
+    ],
+    "freehub_body_material": "Steel",
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "axle_material": "Steel",
+    "axle_length_mm": 146,
+    "sealed_hub": true,
+    "sealed_freehub_body": true,
+    "axle_thread": "M10",
+    "quick_release_skewer_length_options_mm": [
+      168,
+      173
+    ],
+    "flange_pitch_circle_diameter_left_mm": 44,
+    "flange_pitch_circle_diameter_right_mm": 45,
+    "flange_outer_diameter_left_mm": 52.8,
+    "flange_outer_diameter_right_mm": 53.8,
+    "axle_diameter_mm": 10,
+    "internal_grease_sleeve": true
   },
   "weight_excludes_skewers": true
 }
