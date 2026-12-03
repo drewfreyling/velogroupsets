@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=173",
       "title": "Shimano 2025–2026 specifications, printed page 170 (PDF page 173): CS-R8101-12, 291 g for 11–30T; 345 g for 11–34T",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=173",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 173 (printed page 170): exact cassette gearing, chain, spline and construction columns",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
@@ -43,6 +48,11 @@
       24,
       27,
       30
-    ]
+    ],
+    "cassette_system": "HYPERGLIDE+",
+    "chain_compatibility": "HG 12-speed",
+    "steel_sprocket_count": 12,
+    "lockring_material": "Aluminum",
+    "aluminum_spider_count": 2
   }
 }

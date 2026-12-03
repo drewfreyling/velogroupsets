@@ -30,12 +30,34 @@
       "url": "https://images.performancebike.com/images/resources/SRAMREDAXSGROUP-PB/Manuals/2-SRAM-RED-Weights.pdf#page=1",
       "title": "SRAM 2024 weight methodology: front derailleur is braze-on with wedge, mounting bolt and washer, without battery",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.sram.com/en/service/models/fd-red-e-e1",
+      "title": "SRAM FD-RED-E-E1 current manufacturer service-table reference: exact model rear speeds, chain technology, routing, mounting and clamp options; fields explicitly marked n/a are not selected as defaults",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
     "mount": "Braze-on",
     "front_speeds": 2,
     "includes_battery": false,
-    "weight_source_type": "Manufacturer-listed"
+    "weight_source_type": "Manufacturer-listed",
+    "maximum_front_difference_teeth": null,
+    "rear_speeds": 12,
+    "chainline_mm": 45,
+    "chainring_compatibility": "46/33T, 48/35T, 50/37T",
+    "cable_route": "Wireless",
+    "front_derailleur_technology": "Road-Yaw",
+    "chain_technology": "Road Flattop D1/E1",
+    "shifting_protocol": "AXS",
+    "mounting_options": "Braze-on, Clamp-High",
+    "available_clamp_diameters_mm": [
+      31.8,
+      34.9
+    ],
+    "chainstay_angle_range_degrees": [
+      61,
+      66
+    ]
   }
 }

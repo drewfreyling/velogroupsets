@@ -35,6 +35,11 @@
       "url": "https://www.disraeligears.co.uk/site/microshift_2018_-_page_36.html",
       "title": "Original microSHIFT 2018 catalogue, printed page 36, preserved by Disraeli Gears: visually reviewed FD-M853D direct-mount specifications and 143 g",
       "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=26",
+      "title": "microSHIFT 2016–2017 catalogue, printed p. 25 (PDF p. 26): exact FD-M853D column, front capacity and chainstay angle",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
@@ -48,6 +53,7 @@
       66,
       69
     ],
-    "cable_route": "Dual pull or top pull"
+    "cable_route": "Dual pull or top pull",
+    "maximum_front_difference_teeth": 18
   }
 }

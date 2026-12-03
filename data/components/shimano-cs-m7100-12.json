@@ -25,10 +25,36 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=63",
       "title": "Shimano 2025 specifications handbook, PDF p. 63: CS-M7100-12 exact cassette reference and gearing",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=63",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 63 (printed page 60): exact cassette gearing, chain, spline and construction columns",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "rear_speeds": 12,
-    "sprocket_range": "10–51T"
+    "sprocket_range": "10–51T",
+    "cassette_system": "HYPERGLIDE+",
+    "chain_compatibility": "HG 12-speed",
+    "steel_sprocket_count": 11,
+    "lockring_material": "Aluminum",
+    "aluminum_sprocket_count": 1,
+    "aluminum_spider_count": 1,
+    "freehub_interface": "MICRO SPLINE",
+    "sprockets_teeth": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      21,
+      24,
+      28,
+      33,
+      39,
+      45,
+      51
+    ]
   }
 }

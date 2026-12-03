@@ -35,6 +35,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=291",
       "title": "Shimano 2021 TSS manual, PDF/printed page 291: exact FC-RX600-10 P.C.D. row: 110/80; sourced BCD / chainring mounting interface",
       "retrieved_on": "2026-11-26"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=291",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 291: exact FC-RX600-10 column, gearing, chain reference, chainline, Q-factor and available crank lengths",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
@@ -49,6 +54,15 @@
     "bolt_circle_diameters_mm": [
       110,
       80
+    ],
+    "chainline_mm": 46.9,
+    "q_factor_mm": 151,
+    "compatible_chain": "HG-10-speed",
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      172.5,
+      175
     ]
   }
 }

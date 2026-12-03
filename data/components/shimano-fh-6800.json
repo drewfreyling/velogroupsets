@@ -30,8 +30,36 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=178",
       "title": "Shimano 2025–2026 specifications, printed page 175 (PDF page 178): FH-6800, 330 g with axle exclusion in weight-row heading",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=314",
+      "title": "Shimano 2021 manufacturer specifications, PDF/printed p. 314: exact FH-6800 column, spoke-hole options, axle/spacing and flange dimensions; 10-speed spacer qualification",
+      "retrieved_on": "2026-12-02"
     }
   ],
-  "specifications": {},
+  "specifications": {
+    "over_locknut_dimension_mm": 130,
+    "spoke_hole_options": [
+      32,
+      36
+    ],
+    "axle_type": "Quick release",
+    "brake_type": "Rim brake",
+    "flange_distance_mm": 56.9,
+    "flange_offset_mm": 9.7,
+    "flange_pitch_circle_diameter_left_mm": 44,
+    "flange_pitch_circle_diameter_right_mm": 45,
+    "flange_outer_diameter_left_mm": 52.8,
+    "flange_outer_diameter_right_mm": 53.8,
+    "quick_release_skewer_length_options_mm": [
+      163,
+      168
+    ],
+    "available_rear_speeds": [
+      10,
+      11
+    ],
+    "rear_speed_note": "The 2021 manufacturer table permits 10-speed use with an additional spacer; no spacer thickness is inferred."
+  },
   "weight_excludes_skewers": true
 }

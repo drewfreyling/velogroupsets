@@ -25,10 +25,18 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=193",
       "title": "Shimano 2014–2015 specifications, PDF page 193",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=193",
+      "title": "Shimano 2014–2015 specification handbook, PDF page 193: FD-9070-F table column, rear 11 speeds; 43.5 mm chainline",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
     "mount": "Braze-on",
-    "front_speeds": 2
+    "front_speeds": 2,
+    "maximum_front_difference_teeth": 16,
+    "rear_speeds": 11,
+    "chainline_mm": 43.5
   }
 }

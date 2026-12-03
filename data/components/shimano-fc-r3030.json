@@ -1,0 +1,54 @@
+{
+  "id": "shimano-fc-r3030",
+  "slug": "fc-r3030",
+  "name": "Sora triple crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-sora-r3000"
+  ],
+  "type": "crankset",
+  "model_number": "FC-R3030",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the reviewed manufacturer tables identify the FC-R3030 50/39/30T crankset but leave the average weight blank/dashed. Available arm lengths do not establish a weighed configuration.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2022-2023_Specifications_v035_en.pdf#page=177",
+    "title": "Shimano 2022–2023 specification handbook, PDF p. 177 / printed p. 174: exact FC-R3030 model, series, chainrings, BCD, spider, chain guard and geometry; average weight not supplied",
+    "retrieved_on": "2026-12-01"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2022-2023_Specifications_v035_en.pdf#page=177",
+      "title": "Shimano 2022–2023 specification handbook, PDF p. 177 / printed p. 174: exact FC-R3030 model, series, chainrings, BCD, spider, chain guard and geometry; average weight not supplied",
+      "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=309",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 309: exact FC-R3030 column, manufacturer series, gearing, crank lengths and geometry; conflicting 43.5 mm Sora triple chainline retained as unresolved",
+      "retrieved_on": "2026-12-01"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "chainrings_teeth": [
+      50,
+      39,
+      30
+    ],
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      175
+    ],
+    "chainline_mm": null,
+    "q_factor_mm": 158.8,
+    "compatible_chain": "HG 9-speed",
+    "chainring_spider_arms": 4,
+    "chain_guard_included": false,
+    "bolt_circle_diameters_mm": [
+      110,
+      74
+    ],
+    "chainline_note": "Unresolved manufacturer references: the 2021 TSS table lists 43.5 mm; the 2022–2023 handbook lists 45 mm. No hardware revision is established and no single chainline is selected."
+  }
+}

@@ -20,10 +20,32 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=50",
       "title": "Shimano 2018 TSS manual, PDF/printed page 50: Deore ten-speed cassette options: CS-HG500-10 11–32T, 11–34T, 11–42T and CS-HG50-10 11–36T",
       "retrieved_on": "2026-11-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=64",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 64 (printed page 61): exact cassette gearing, chain, spline and construction columns",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "rear_speeds": 10,
-    "sprocket_range": "11–36T"
+    "sprocket_range": "11–36T",
+    "cassette_system": "HG",
+    "chain_compatibility": "HG-X 10-speed",
+    "steel_sprocket_count": 10,
+    "lockring_material": "Steel",
+    "freehub_interface": "HG spline M",
+    "sprockets_teeth": [
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      24,
+      28,
+      32,
+      36
+    ]
   }
 }

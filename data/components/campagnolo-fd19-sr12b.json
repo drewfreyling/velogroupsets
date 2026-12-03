@@ -25,10 +25,17 @@
       "url": "https://www.universalcycles.com/shopping/product_details.php?id=117220",
       "title": "Complete manufacturer assembly identifier FD19-SR12B; group and braze-on model identification",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://www.campagnolo.com/on/demandware.static/-/Library-Sites-campagnoloLibrary/default/dw7613ee2f/pdf/035_2396_Technical%20manual%20-%20front%20derailleur%20for%20dual%20mechanical%20units_12s%20-%20Campagnolo_Rev01_08_19_ENG.pdf#page=1",
+      "title": "Campagnolo mechanical twelve-speed front-derailleur technical manual, Rev. 01 / August 2019, PDF/printed page 1: Super Record, Record and Chorus named columns share 16T capacity and 55T maximum chainring; mechanical assemblies only",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
     "mount": "Braze-on",
-    "rear_speeds": 12
+    "rear_speeds": 12,
+    "maximum_front_difference_teeth": 16,
+    "maximum_chainring_teeth": 55
   }
 }

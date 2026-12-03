@@ -25,10 +25,41 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=347",
       "title": "Shimano 2021 trade sales/support manual, PDF / printed page 347: ST-R9160 explicit 127 g/pair reference",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=125",
+      "title": "Shimano 2025–2026 v3.5 specifications, PDF page 125 (printed page 122): exact shift/brake control columns, operation, connections and construction",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=71",
+      "title": "Shimano line-up, PDF page 71: exact control in the documented 2×11-speed reference build",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "rear_speeds": 11
+    "rear_speeds": 11,
+    "control_type": "TT/Triathlon Dual Control",
+    "shifting": "Electronic Di2",
+    "reach_adjustable": true,
+    "brake_lever_material": "CFRP",
+    "bracket_material": "GFRP",
+    "handlebar_inner_diameter_range_mm": [
+      19,
+      22.5
+    ],
+    "di2_wired_shifting": true,
+    "di2_wireless_shifting": false,
+    "etube_firmware_update": true,
+    "sd50_ports_per_lever": 1,
+    "sd300_ports_per_lever": 0,
+    "sd50_remote_sprinter_ports_per_lever": 0,
+    "sd300_satellite_ports_per_lever": 0,
+    "sd50_connectors_per_lever": 0,
+    "electric_button_material": "CFRP",
+    "brake_actuation": "Cable",
+    "brake_system": "SLR-EV",
+    "front_speeds": 2
   }
 }

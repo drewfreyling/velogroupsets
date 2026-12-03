@@ -1,0 +1,40 @@
+{
+  "id": "shimano-pd-ef205",
+  "slug": "pd-ef205",
+  "name": "PD-EF205 flat pedal pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-tiagra-r4000"
+  ],
+  "type": "pedals",
+  "model_number": "PD-EF205",
+  "weight_g": 612,
+  "weight_description": "Manufacturer average: 612 g for the complete left/right PD-EF205 flat pedal pair, from the explicit /pair row. The handbook lists SM-PD69 reflectors separately but does not itemize accessories in the weight row.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=306",
+    "title": "Shimano 2025–2026 v3.5 specifications, PDF page 306 (printed page 303): exact pedal model, binding, construction, cleat and dimension rows",
+    "retrieved_on": "2026-12-02"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=306",
+      "title": "Shimano 2025–2026 v3.5 specifications, PDF page 306 (printed page 303): exact pedal model, binding, construction, cleat and dimension rows",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=69",
+      "title": "Shimano 2025–2026 line-up v3.3, PDF page 69: Tiagra R4000 explicitly lists SPD-SL, SPD and flat pedal options",
+      "retrieved_on": "2026-12-02"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "pedal_system": "Flat",
+    "body_material": "Aluminum",
+    "axle_material": "Chromoly steel",
+    "sealed_mechanism": true,
+    "body_finish": "Painted",
+    "stack_height_mm": 10.8,
+    "optional_reflector_model": "SM-PD69"
+  }
+}

@@ -20,9 +20,35 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=65",
       "title": "Shimano 2016-2017 line-up chart, PDF page 65: Sora R3000 and listed component options",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=237",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 237 (printed page 234): exact cassette gearing, chain, spline and construction columns",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
-    "rear_speeds": 9
+    "rear_speeds": 9,
+    "cassette_system": "HG",
+    "chain_compatibility": "HG 9-speed",
+    "steel_sprocket_count": 9,
+    "lockring_material": "Steel",
+    "freehub_interface": "HG spline M",
+    "available_sprocket_ranges": [
+      "11–25T",
+      "11–28T",
+      "11–32T",
+      "11–34T",
+      "11–36T",
+      "12–36T"
+    ],
+    "available_sprocket_combinations": [
+      "11–25T (G): 11-12-13-15-17-19-21-23-25T",
+      "11–28T (bg): 11-12-13-14-16-18-21-24-28T",
+      "11–32T (ar): 11-12-14-16-18-21-24-28-32T",
+      "11–34T (au): 11-13-15-17-20-23-26-30-34T",
+      "11–36T (cb): 11-13-15-17-20-23-26-30-36T",
+      "12–36T (bh): 12-14-16-18-21-24-28-32-36T"
+    ]
   }
 }

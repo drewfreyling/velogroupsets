@@ -26,6 +26,7 @@
     "front_speeds": 2,
     "capacity_teeth": 14,
     "mount": "Clamp",
-    "clamp_diameter_mm": 28.6
+    "clamp_diameter_mm": 28.6,
+    "maximum_front_difference_teeth": 14
   }
 }

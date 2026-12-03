@@ -1,0 +1,54 @@
+{
+  "id": "shimano-br-4600",
+  "slug": "br-4600",
+  "name": "Tiagra brake caliper pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-tiagra-4600"
+  ],
+  "type": "brake-calipers",
+  "model_number": "BR-4600",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete front/rear BR-4600 pair with standard R50T2 pads and mounting bolts. The selected manufacturer table leaves its average weight blank/dashed.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=118",
+    "title": "Shimano 2014 specification handbook, PDF p. 118: exact BR-4600 column, manufacturer series, pad/assembly configuration, dimensions and controls; compliant weight not supplied",
+    "retrieved_on": "2026-12-02"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=118",
+      "title": "Shimano 2014 specification handbook, PDF p. 118: exact BR-4600 column, manufacturer series, pad/assembly configuration, dimensions and controls; compliant weight not supplied",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=57",
+      "title": "Shimano 2014 line-up chart, PDF p. 57: documented family, caliper options and group membership; RS variants additionally identified by the exact manufacturer specification/installation family",
+      "retrieved_on": "2026-12-02"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "brake_type": "Super SLR dual pivot rim brake",
+    "reach_mm": 49,
+    "standard_brake_pads": "R50T2",
+    "lever_compatibility": "NEW SUPER SLR",
+    "maximum_tyre_size": "28C",
+    "rim_width_range_mm": [
+      19,
+      26
+    ],
+    "optional_brake_pads": [],
+    "cartridge_shoe_holder": false,
+    "tyre_guide_bumpers": false,
+    "caliper_quick_release_lever": true,
+    "shoe_angle_adjustable": true,
+    "spring_tension_adjustable": false,
+    "available_pivot_nut_lengths_mm": [
+      10.5,
+      12.5,
+      18,
+      27
+    ]
+  }
+}

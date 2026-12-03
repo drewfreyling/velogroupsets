@@ -20,6 +20,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=266",
       "title": "Shimano 2021 TSS manual, PDF/printed page 266: XTR / XT / SLX cassette ranges, complete tooth sequences and range-specific average weights; Deore masses blank",
       "retrieved_on": "2026-11-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=63",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 63 (printed page 60): exact cassette gearing, chain, spline and construction columns",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
@@ -38,6 +43,13 @@
       36,
       40,
       45
-    ]
+    ],
+    "cassette_system": "HYPERGLIDE+",
+    "chain_compatibility": "HG 12-speed",
+    "steel_sprocket_count": 11,
+    "lockring_material": "Aluminum",
+    "aluminum_sprocket_count": 1,
+    "aluminum_spider_count": 1,
+    "freehub_interface": "MICRO SPLINE"
   }
 }

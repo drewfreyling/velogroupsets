@@ -49,6 +49,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=16",
       "title": "Shimano 2014–2015 line-up v1.6, PDF page 16 / printed page 14: Deore M610 range lists SM-BB71-41A",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61",
+      "title": "Shimano 2025–2026 specifications, PDF page 61 (printed page 58): exact MTB bottom-bracket models, shell widths and adapter/spacer materials",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
@@ -57,6 +62,8 @@
     "available_shell_widths_mm": [
       89.5,
       92
-    ]
+    ],
+    "adapter_material": "Resin",
+    "spacer_material": "Resin"
   }
 }

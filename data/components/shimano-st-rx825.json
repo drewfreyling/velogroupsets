@@ -25,6 +25,21 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=101",
       "title": "Shimano 2025–2026 specifications v3.5, PDF p. 101: ST-RX825 controls and published weight basis",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=101",
+      "title": "Shimano 2025–2026 v3.5 specifications, PDF page 101 (printed page 98): exact shift/brake control columns, operation, connections and construction",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=29",
+      "title": "Shimano 2025–2026 line-up, PDF page 29: ST-RX825-L/R in the 2×12-speed GRX Di2 configuration",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=30",
+      "title": "Shimano 2025–2026 line-up, PDF page 30: ST-RX825-L/R in the 1×12-speed GRX Di2 configuration",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
@@ -32,6 +47,43 @@
     "front_speeds": 2,
     "rear_speeds": 12,
     "left_model": "ST-RX825-L",
-    "right_model": "ST-RX825-R"
+    "right_model": "ST-RX825-R",
+    "control_type": "Dual control",
+    "shifting": "Electronic Di2",
+    "reach_adjustable": true,
+    "brake_lever_material": "Aluminum",
+    "bracket_material": "CFRP",
+    "handlebar_clamp_diameter_range_mm": [
+      23.8,
+      24.2
+    ],
+    "di2_wired_shifting": false,
+    "di2_wireless_shifting": true,
+    "etube_firmware_update": true,
+    "sd50_ports_per_lever": 0,
+    "sd300_ports_per_lever": 1,
+    "sd50_remote_sprinter_ports_per_lever": 0,
+    "sd300_satellite_ports_per_lever": 1,
+    "sd50_connectors_per_lever": 0,
+    "remote_switch": true,
+    "electric_button_material": "GFRP",
+    "battery_specification_per_lever": "CR1632 × 2",
+    "brake_actuation": "Hydraulic",
+    "brake_type": "Hydraulic disc",
+    "brake_fluid": "Shimano mineral oil",
+    "brake_hose_options": [
+      "SM-BH90-JK-SSR"
+    ],
+    "hose_joint": "Straight",
+    "recommended_caliper_models": [
+      "BR-RX820"
+    ],
+    "funnel_bleeding": true,
+    "free_stroke_adjustable": true,
+    "servo_wave": true,
+    "available_front_speeds": [
+      1,
+      2
+    ]
   }
 }

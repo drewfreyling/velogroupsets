@@ -32,10 +32,22 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2019_TRADE_SALES_SUPPORT_MANUAL.pdf#page=23",
       "title": "Shimano 2019 TSS manual, PDF/printed page 23: XTR M9050 lineup explicitly lists older FC-M9000 and FC-M9020 single/double/triple crank variants and SM-BB93 / SM-BB94-41A",
       "retrieved_on": "2026-11-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61",
+      "title": "Shimano 2025–2026 specifications, PDF page 61 (printed page 58): exact MTB bottom-bracket models, shell widths and adapter/spacer materials",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "interface": "HOLLOWTECH II",
-    "bottom_bracket_type": "Threaded external cups"
+    "bottom_bracket_type": "Threaded external cups",
+    "available_shell_widths_mm": [
+      68,
+      73
+    ],
+    "adapter_material": "Aluminum",
+    "spacer_material": "Aluminum",
+    "adapter_finish": "Anodized"
   }
 }

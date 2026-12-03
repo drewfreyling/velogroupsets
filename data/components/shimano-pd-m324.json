@@ -35,10 +35,28 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=73",
       "title": "Shimano 2018 TSS manual, PDF/printed page 73: manufacturer range chart explicitly lists PD-M324 pedal option",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=302",
+      "title": "Shimano 2025–2026 v3.5 specifications, PDF page 302 (printed page 299): exact pedal model, binding, construction, cleat and dimension rows",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "pedal_system": "SPD/Flat"
+    "pedal_system": "SPD/Flat",
+    "pedal_binding": "Single sided",
+    "body_material": "Aluminum",
+    "axle_material": "Chromoly steel",
+    "sealed_mechanism": true,
+    "cleat_retention_adjustable": true,
+    "supplied_cleat_model": "SM-SH56",
+    "optional_cleat_models": [
+      "SM-SH51"
+    ],
+    "stack_height_mm": 18,
+    "pedal_center_mm": 55,
+    "body_finish": "Painted",
+    "cage_material": "Steel"
   }
 }

@@ -37,6 +37,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=22",
       "title": "Shimano 2025–2026 line-up v3.3, PDF page 22 / printed page 20: M7100 double-crank range lists BB-MT801 threaded bottom bracket",
       "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61",
+      "title": "Shimano 2025–2026 specifications, PDF page 61 (printed page 58): exact MTB bottom-bracket models, shell widths and adapter/spacer materials",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
@@ -45,6 +50,9 @@
     "available_shell_widths_mm": [
       68,
       73
-    ]
+    ],
+    "adapter_material": "Aluminum",
+    "spacer_material": "Aluminum",
+    "adapter_finish": "Anodized"
   }
 }

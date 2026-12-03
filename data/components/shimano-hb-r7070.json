@@ -1,0 +1,41 @@
+{
+  "id": "shimano-hb-r7070",
+  "slug": "hb-r7070",
+  "name": "105 Center Lock disc front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-r7000"
+  ],
+  "type": "front-hub",
+  "model_number": "HB-R7070",
+  "weight_g": null,
+  "weight_description": "Weight not yet sourced for a complete HB-R7070 hub without skewers. The 2021 table’s weight heading excludes axle and lockring; the complete-hub configuration needs clarification. Spoke-hole options do not identify a weighed variant.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=312",
+    "title": "Shimano 2021 manufacturer specifications, PDF/printed p. 312: exact HB-R7070 column, spoke-hole options, axle/spacing and flange dimensions",
+    "retrieved_on": "2026-12-02"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=312",
+      "title": "Shimano 2021 manufacturer specifications, PDF/printed p. 312: exact HB-R7070 column, spoke-hole options, axle/spacing and flange dimensions",
+      "retrieved_on": "2026-12-02"
+    }
+  ],
+  "specifications": {
+    "over_locknut_dimension_mm": 100,
+    "spoke_hole_options": [
+      32,
+      36
+    ],
+    "axle_type": "12 mm E-THRU",
+    "brake_type": "Center Lock disc brake",
+    "flange_distance_mm": 59.6,
+    "flange_offset_mm": 6,
+    "flange_pitch_circle_diameter_mm": 44,
+    "flange_outer_diameter_mm": 52.8,
+    "rotor_mount": "Center Lock",
+    "thru_axle_diameter_mm": 12
+  },
+  "weight_excludes_skewers": true
+}

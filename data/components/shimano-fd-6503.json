@@ -32,6 +32,7 @@
       "Clamp",
       "Braze-on"
     ],
-    "available_clamp_range": "28.0–28.6 mm (S)"
+    "available_clamp_range": "28.0–28.6 mm (S)",
+    "maximum_front_difference_teeth": 22
   }
 }

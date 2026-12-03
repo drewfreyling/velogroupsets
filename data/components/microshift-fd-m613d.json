@@ -1,0 +1,44 @@
+{
+  "id": "microshift-fd-m613d",
+  "slug": "fd-m613d",
+  "name": "XLE triple direct-mount front derailleur",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-xle-10"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-M613D",
+  "weight_g": 144,
+  "weight_description": "Manufacturer-listed 144 g for the complete FD-M613D direct-mount 3×10 front derailleur. This is the separately identified direct-mount assembly, not the band-clamp version.",
+  "technical_document": {
+    "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=26",
+    "title": "microSHIFT 2016–2017 catalogue, printed p. 25 (PDF p. 26): exact FD-M613D direct-mount assembly and 144 g reference",
+    "retrieved_on": "2026-12-01"
+  },
+  "sources": [
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=26",
+      "title": "microSHIFT 2016–2017 catalogue, printed p. 25 (PDF p. 26): exact FD-M613D direct-mount assembly and 144 g reference",
+      "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=20",
+      "title": "microSHIFT 2016–2017 catalogue, printed p. 19 (PDF p. 20): XLE 10 explicitly identifies FD-M613D direct-mount option with dual-pull or top-pull routing",
+      "retrieved_on": "2026-12-01"
+    }
+  ],
+  "specifications": {
+    "mount": "Direct mount",
+    "front_speeds": 3,
+    "rear_speeds": 10,
+    "cable_route": "Dual pull or top pull",
+    "maximum_front_difference_teeth": 18,
+    "chainring_capacity_teeth": 18,
+    "maximum_chainring_teeth": 42,
+    "chainline_mm": 50,
+    "chainstay_angle_range_degrees": [
+      66,
+      69
+    ]
+  }
+}

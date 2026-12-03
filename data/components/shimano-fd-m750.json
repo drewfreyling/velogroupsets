@@ -30,6 +30,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2004_Shimano_STI.pdf#page=134",
       "title": "Shimano 2004 STI technical manual, PDF page 134 / printed page 130: XT / LX front-drive table: exact clamp model, S/M/L band definitions and triple-front configuration",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=8",
+      "title": "Shimano 2008 specification handbook, PDF page 8: FD-M750 Total Capacity 22T (maximum front chainring difference); exact model column",
+      "retrieved_on": "2026-11-30"
     }
   ],
   "specifications": {
@@ -45,6 +50,7 @@
       31.8,
       34.9
     ],
-    "front_speeds": 3
+    "front_speeds": 3,
+    "maximum_front_difference_teeth": 22
   }
 }

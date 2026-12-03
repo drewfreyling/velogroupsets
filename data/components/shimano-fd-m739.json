@@ -34,6 +34,7 @@
       42,
       44
     ],
-    "rear_speeds": 8
+    "rear_speeds": 8,
+    "maximum_front_difference_teeth": 22
   }
 }

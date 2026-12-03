@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=32",
       "title": "Shimano 2017 specification handbook, PDF page 32: RD-M640 manufacturer-listed reference weight and configuration",
       "retrieved_on": "2026-11-16"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=24",
+      "title": "Shimano 2014–2015 specification handbook, PDF page 24 / printed 21: RD-M640-SS ten-speed single-chainring reference; 36T freeride versus 28T downhill largest sprocket",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
@@ -38,6 +43,11 @@
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": null,
     "cage": "SS",
-    "reference_configuration": "Manufacturer specification-table reference for the SS cage."
+    "reference_configuration": "Manufacturer specification-table reference for the SS cage.",
+    "rear_speeds": 10,
+    "front_speeds": 1,
+    "freeride_maximum_sprocket_teeth": 36,
+    "downhill_maximum_sprocket_teeth": 28,
+    "sprocket_reference_note": "The 2014–2015 handbook gives 36T for the freeride specification and 28T for the downhill specification. The selected mode is not identified, so the unconditional largest sprocket remains unknown. Shimano specifies a single front chainring, without a numeric front-difference value in this table."
   }
 }

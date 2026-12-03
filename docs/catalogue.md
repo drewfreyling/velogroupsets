@@ -54,6 +54,8 @@ The weight description identifies the weighed configuration: crank length and ch
 
 **All front and rear hub weights exclude skewers.** Hub records additionally require `weight_excludes_skewers: true`; false/missing values fail validation. Include the hub's identifying configuration in `weight_description` and ensure the source supports the weight without skewers. Do not copy a skewer-inclusive weight or estimate an undocumented skewer deduction. The UI states the exclusion beside a known hub weight. For a rear hub with unknown weight, the flag expresses the requirement for a future weight, and the UI says “Any weight added must exclude skewers.”
 
+The [Shimano hub specification review](shimano-hub-specifications.md) fills 219 gaps across 24 existing hubs and adds HB-R7000, FH-R7000, HB-R7070 and FH-R7070 to 105 R7000. It records source-specific spoke options, axle/spacing and flange dimensions, preserves FH-9000's conditional geometry, and keeps new unknown weights separate from those specifications.
+
 Each manufacturer declares an official `website_url`. When present, technical documents use HTTPS on that hostname (ignoring a leading `www.`) or one of its subdomains. The approved historical exception is reviewed original Campagnolo 1985/1987/1989 brochures and 1994/1997 spare-parts pages preserved by Disraeli Gears, plus the exact 1982 Olympic catalogue PDF hosted by Campy Only and the ten original publication paths listed in the [Campagnolo coverage audit](campagnolo-component-coverage.md#exact-archived-publications-reviewed); see the [Record source policy](campagnolo-record.md#approved-archived-manufacturer-documents). The validator limits that exception to Campagnolo and those exact publication page/scan paths. Unreviewed retailer/mirror paths, lookalike suffixes and credential-bearing URLs are rejected. Contributor review must verify domain ownership, that the document covers the exact component, and that the cited page supports the weight/description; offline validation cannot establish these facts. Manufacturer-owned specification pages or PDFs are valid; a generic homepage is not a technical specification. External CDNs need an explicit future ownership/validation design rather than weakening this rule.
 
 Every groupset requires a non-empty `model_number`, integer `start_year` and primary riding `category`: `road`, `mtb`, `gravel` or `track`. Track preserves the existing Dura-Ace track range. Category IDs and display labels come from the canonical schema; they are separate from component types. Components inherit every category represented by their groupset memberships rather than storing a duplicate category field. Classify the documented offering, not every possible use of its parts.
@@ -65,6 +67,10 @@ The [comparison tool](comparison.md) selects up to four canonical components acr
 The start year is the documented introduction/availability year, not an inferred marketing model year. End years are not collected or displayed. Existing starts and stable IDs are preserved when migrating from the former range field. Optional `generation` remains a descriptive label, separate from the manufacturer’s model number. Manufacturer pages list groupsets by ascending start year, then by name for ties.
 
 Cranksets record a sourced BCD in `specifications.bolt_circle_diameter_mm` or `bolt_circle_diameters_mm` (one or multiple positive diameters in millimetres). Use `chainring_mount` for explicitly documented direct-mount or riveted designs instead of inventing a diameter. Unknown BCD stays omitted/null and is shown as “Not yet sourced”. This is independent of weight qualification. The [Shimano crankset BCD source review](shimano-crankset-bcd.md) documents a further 63 model-specific dimensions. Its [handbook and drawing follow-up](shimano-crankset-dimensions-follow-up.md) adds another 31. See the [crankset guidelines](weights-guidelines.md#cranksets) for configuration and source requirements.
+
+The [Shimano MTB crankset geometry review](shimano-mtb-crankset-geometry.md) fills 118 specification gaps across 39 existing models: chainlines, Q-factors, manufacturer chain references and rear-speed applications. Distinct single/double/Boost columns retain their own geometry, and FC-M5100-1 preserves its explicit 10/11-speed options. Existing weights and their configurations remain unchanged.
+
+The [road and gravel crankset follow-up](shimano-road-crankset-geometry.md) fills 98 more specification gaps across 21 existing records and adds six Sora/Claris triple and chain-guard variants with sourced BCDs. It preserves crank-length options separately from weighed references, and leaves the two conflicting Sora triple chainlines unresolved. The six new weights remain unknown.
 
 ## Component types
 
@@ -92,6 +98,10 @@ The ordered [component-type schema](../data/schemas/component-type.schema.json) 
 These are the supported categories. A groupset need not contain every category, and membership must be sourced rather than inferred. In the UI, a missing category means **not yet catalogued**, not proof that the manufacturer never offered it. Additional categories can be added through a schema/documentation change without renaming existing IDs.
 
 Standalone brake levers use `brake-levers` and a left/right pair weight with `specifications.weight_basis: "Pair"`. Integrated shift/brake controls remain `shifters`. Brake calipers use `brake-calipers`; see the [caliper contract and source review](brake-calipers.md). Each record identifies `specifications.weight_basis` as `Pair`, `Front` or `Rear`, including unknown weights. A model has one canonical record; separately sourced front/rear weights live in `position_weights.front` and `.rear`, each with its own weight, configuration description and sources. Such records use `weight_basis: "Pair"`; the top-level `weight_g` contains a genuinely sourced complete pair total or null. Never calculate a pair total from these references. Distinct manufacturer model codes and reach variants remain separate. Known weights require `includes_brake_pads: true` and `includes_mounting_bolts: true`. Do not divide pair totals or double individual weights. See the [standalone brake-lever source notes](brake-levers.md) for documented group membership, variants and remaining gaps. BL-A500’s source specifies pairing with BR-A500 brakes and Shimano outer cable.
+
+The [Shimano road-caliper follow-up](shimano-road-caliper-specifications.md) adds ten weighted Dura-Ace/Ultegra models and 109 existing-model specifications, including qualified tyre/rim limits, pad choices and caliper controls. Original line-up charts establish shared mechanical/Di2 membership and actual front-fork, bottom-bracket and seatstay model codes.
+
+The [earlier-generation caliper review](shimano-earlier-road-calipers.md) adds 15 models, with nine sourced weights and six explicit unknowns. It also fills 28 control/material fields for BR-6700 and BR-5700, retaining original weights and distinguishing unresolved reach and spring-adjustment references.
 
 ## Record examples
 
@@ -211,6 +221,20 @@ The FH-A550's published 420 g includes its quick release, so the catalogue uses 
 
 The later eight-speed RD-A551-SS is listed separately with a [273 g contributor measurement](contributor-weights.md#rear-derailleur-weights-reported-on-9-november-2026). It does not replace the earlier RD-A550 or date the eight-speed revision to the family’s 1989 introduction.
 
+## Front derailleur chainring difference
+
+Every `front-derailleur` also requires `specifications.maximum_front_difference_teeth`, as a positive integer or explicit `null`. Pages and comparisons label it **Maximum front chainring difference**, show known values with a `T` suffix and retain **Not yet sourced** for unknowns. It means the largest-to-smallest front chainring difference. Do not confuse it with the largest usable chainring or a minimum top-to-middle difference, and do not derive it by subtracting unrelated available chainring options.
+
+Shimano's front-derailleur **Capacity** / **Total capacity** rows supply this limit when tied to the exact model and reference configuration. Existing capacity keys are retained in API records; matching values are consolidated into one component-page row. Original Biopace and round-chainring limits remain separately recorded and are displayed together when there is no unconditional maximum. See the [Shimano source review](shimano-front-derailleur-limits.md) for model/page references, edition conflicts and unresolved records. Front derailleurs do not gain rear cassette limits or cage-code help.
+
+The [Campagnolo front-derailleur follow-up](campagnolo-front-derailleur-limits.md) supplies 23 model/configuration-specific maximum differences, preserves the unresolved 2013 triple discrepancy, records Shimano FD-7900 as 2 front / 10 rear speeds, and adds FD-3400’s double/nine-speed application, mounting options and source-backed weight-gap explanation. Both Shimano records gain their sourced chainlines and top-chainring limits. Original capacity fields and weight references are retained.
+
+The [Shimano front-gearing review](shimano-front-derailleur-gearing.md) adds 128 sourced values across 52 existing records, including front/rear speed counts, explicit speed choices and chainlines. Multi-speed or multi-chainline references keep their documented options and qualifications instead of receiving an arbitrary default.
+
+The [SRAM front-derailleur review](sram-front-derailleur-specifications.md) fills 15 rear-speed gaps and adds model-specific chain, routing, protocol and mounting details across all 17 existing records. The original Force/Rival ten-speed references gain explicit 16T front limits; their conflicting chainline figures remain documented and unresolved.
+
+The [microSHIFT front-derailleur review](microshift-front-derailleur-limits.md) fills 36 maximum front differences, 30 chainstay-angle ranges and three Sword dimensions. It adds the separately documented FD-M462D, FD-M612D and FD-M613D direct-mount assemblies at 140 g, 142 g and 144 g. FD-M462B, FD-M462D and FD-M30 retain unknown capacities rather than limits inferred from chainring combinations.
+
 ## Rear derailleur limits and cage codes
 
 Every `rear-derailleur` requires these keys inside `specifications`:
@@ -225,6 +249,32 @@ Every `rear-derailleur` requires these keys inside `specifications`:
 Use explicit `null` when a limit has not been sourced; the page displays “Not yet sourced”. Known values display a `T` suffix. Smallest sprocket cannot exceed largest sprocket. Zero front difference is valid for a single-chainring configuration. Individual maxima need not be usable together: chain take-up is the front chainring difference plus the rear sprocket difference, and must remain within total capacity. Cite the exact model, cage variant and specification edition. See [Ultegra source notes](ultegra.md#rear-derailleur-limits) for the older Shimano records. Cassette sprocket limits do not apply to front derailleurs.
 
 An optional `specifications.cage` records the manufacturer's sourced cage code. Do not infer a code from capacity alone. The shared [cage-help component](../apps/web/src/components/DerailleurCageHelp.astro) defines SS (short), GS (medium, sometimes called long), and LS/SGS (long) once for all rear derailleur pages. These names vary by manufacturer and do not replace model-specific limits. The explanation opens on hover, keyboard focus or tap, stays available while hovered/focused, and closes with Escape or an outside press. Without JavaScript it appears as ordinary text. Keep this explanation out of individual JSON records.
+
+The [1 December Shimano rear-derailleur handbook follow-up](shimano-rear-derailleur-handbook-followup.md) fills 18 core limit gaps across existing records, preserves distinct Tiagra double/triple and ZEE mode references, and adds the two documented STX Special Edition cage variants, including the 266 g SGS weight. Conditional specification fields retain their configuration names; an unselected generic limit stays null.
+
+## MTB front-derailleur fit specifications
+
+The [Shimano MTB front-derailleur fit review](shimano-mtb-front-derailleur-fit.md) adds 273 fields across 34 existing records. It preserves chainline/frame-spacing combinations, mount-specific outboard-crank notes, cable-routing alternatives and clamp-adapter conditions, while retaining all existing capacities and weight references.
+
+## MTB rear-hub specifications
+
+The [Shimano MTB rear-hub review](shimano-mtb-hub-specifications.md) adds thirteen manufacturer-weighted XTR, Deore XT and SLX rear hubs with explicit axle/quick-release/lockring exclusions, plus 100 fields across six existing hubs. It preserves model-specific lacing restrictions, spoke-hole qualifications and the distinction between PCD, outside flange diameter, axle length and skewer length.
+
+## Shift/brake control specifications
+
+The [Shimano control specification review](shimano-control-specifications.md) adds 599 fields across 33 existing pairs, including 23 missing front/rear speed values, and four weighted control pairs. It preserves GRX 1×/2× options, distinguishes per-lever Di2 sockets from connectors, and keeps TT inner-bar dimensions separate from clamp diameters.
+
+## Pedal specifications and axle references
+
+The [Shimano pedal specification review](shimano-pedal-specifications.md) adds 290 fields across 27 existing records and nine weighted pedal configurations. It distinguishes supplied cleats from weight inclusions, preserves source-edition differences, and keeps alternate-axle weights separate from standard-axle dimensions.
+
+## Cassette gearing and construction
+
+The [Shimano cassette specification review](shimano-cassette-specifications.md) adds 218 fields across 31 existing records and eleven weighted road cassette configurations. Each weight retains its exact sprocket range and sequence; material counts follow that configuration. Model-wide options, unknown weights and source-edition differences remain explicit.
+
+## Bottom-bracket fit specifications
+
+The [Shimano bottom-bracket fit review](shimano-bottom-bracket-fits.md) adds 63 fields across 21 existing records: shell widths, mounting types, adapter/spacer materials, exact English/Italian thread options and supported Octalink spindle/shell configurations. Existing weights and selected configurations are preserved, including source-edition differences and explicit unknown weights. Available dimensions do not imply arbitrary combinations or groupset membership.
 
 ## Shimano 105 generation coverage
 
@@ -297,7 +347,7 @@ The [microSHIFT catalogue review](microshift.md) adds the fourth manufacturer, 1
 
 The [Shimano component coverage audit](shimano-component-coverage.md) fills all 57 previously empty Shimano ranges with 141 manufacturer-documented components, three compliant weights and 54 sourced derailleur limits. Every Shimano groupset now has at least one verified component; full inventories remain incomplete.
 
-The [Campagnolo component coverage audit](campagnolo-component-coverage.md) fills all 30 previously empty Campagnolo ranges with 61 additional identities and 13 compliant manufacturer-listed weights. Every groupset across all four manufacturers now has at least one sourced component. Complete inventories, brake coverage and many weights still need review.
+The [Campagnolo component coverage audit](campagnolo-component-coverage.md) fills all 30 previously empty Campagnolo ranges with 61 additional identities and 13 compliant manufacturer-listed weights. Its [2001 follow-up](campagnolo-component-coverage.md#2001-reference-weight-follow-up) adds another 14 weighted seatpost, headset, bottom-bracket and rear-derailleur references, with exact assembly codes and weighed configurations. Every groupset across all four manufacturers now has at least one sourced component. Complete inventories, brake coverage and many weights still need review.
 
 The [inventory and specification gap review](catalogue-gaps.md) expands all 31 one-component groupsets, adds 15 Campagnolo and six SRAM caliper records plus two shared SRAM DUB bottom brackets, and supplies 201 numeric rear-derailleur limit fields. Every existing group now has at least two sourced components. The dated audit lists the 143 rear derailleurs still awaiting one or more limits.
 

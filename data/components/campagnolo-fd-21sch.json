@@ -26,12 +26,18 @@
       "url": "https://mail.prestacycle.co.uk/campybike/downloads/Campagnolo_1994_1999s.zip",
       "title": "Campagnolo 1997 Technical Specifications, printed page 13 (PDF page 15); 1997CampagnoloTechnicalSpecificationsV2.pdf in Prestacycle/CampyBike archive",
       "retrieved_on": "2026-11-10"
+    },
+    {
+      "url": "https://mail.prestacycle.co.uk/campybike/downloads/Campagnolo_1994_1999s.zip",
+      "title": "Original Campagnolo 1997 Technical Specifications V2, PDF page 15 / printed 13, braze-on double table: exact model code, 15T front capacity and 54T maximum chainring; double reference only",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
     "mount": "Braze-on",
     "front_speeds": 2,
     "capacity_teeth": 15,
-    "maximum_chainring_teeth": 54
+    "maximum_chainring_teeth": 54,
+    "maximum_front_difference_teeth": 15
   }
 }

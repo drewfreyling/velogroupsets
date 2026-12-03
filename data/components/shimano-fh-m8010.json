@@ -1,0 +1,80 @@
+{
+  "id": "shimano-fh-m8010",
+  "slug": "fh-m8010",
+  "name": "Deore XT 142 mm Center Lock rear hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m8000",
+    "shimano-deore-xt-di2-m8050"
+  ],
+  "type": "rear-hub",
+  "model_number": "FH-M8010",
+  "weight_g": 359,
+  "weight_description": "Manufacturer average: 359 g for the FH-M8010 142 × 12 mm E-THRU rear hub, explicitly without axle, quick release or lock ring. The table lists 32/36 spoke holes but does not select the weighed hole count; this is the model-column average, not a promise that every hole option has identical mass.",
+  "weight_excludes_skewers": true,
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=73",
+    "title": "Shimano 2025–2026 specifications v3.5, PDF page 73 (printed page 70): FH-M8010, exact dimensions and 359 g average without axle, quick release or lock ring",
+    "retrieved_on": "2026-12-03"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=73",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 73 (printed page 70): FH-M8010, exact dimensions and 359 g average without axle, quick release or lock ring",
+      "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=15",
+      "title": "Shimano 2017–2018 line-up v2.4, PDF page 15: mechanical Deore XT M8000 explicitly lists FH-M8010",
+      "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=15",
+      "title": "Shimano 2025–2026 line-up v3.3, PDF page 15: M8000/M8050 Di2 range, continued on page 16",
+      "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=16",
+      "title": "Shimano 2025–2026 line-up v3.3, PDF page 16: M8000/M8050 continuation explicitly lists FH-M8010",
+      "retrieved_on": "2026-12-03"
+    }
+  ],
+  "specifications": {
+    "axle_type": "12 mm E-THRU",
+    "rotor_mount": "Center Lock",
+    "over_locknut_dimension_mm": 142,
+    "available_spoke_holes": [
+      32,
+      36
+    ],
+    "flange_distance_mm": 57.4,
+    "dish_mm": 6.4,
+    "flange_pitch_circle_diameter_left_mm": 44,
+    "flange_pitch_circle_diameter_right_mm": 45,
+    "flange_outer_diameter_left_mm": 52.8,
+    "flange_outer_diameter_right_mm": 53.8,
+    "freehub_interface": "HG spline M",
+    "engagement_type": "Pawl ratchet",
+    "hub_seal_type": "Labyrinth + Contact",
+    "freehub_body_seal_type": "Contact",
+    "freehub_body_material": "Steel",
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "axle_material": "Aluminum",
+    "weight_exclusions": [
+      "Axle",
+      "Quick release",
+      "Lock ring"
+    ],
+    "through_axle_diameter_mm": 12,
+    "available_rear_speeds": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "engagement_reference": "More than 36 engagements per 360° (manufacturer wording)",
+    "internal_grease_sleeve": true
+  }
+}

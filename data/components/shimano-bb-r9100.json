@@ -27,9 +27,21 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=171",
       "title": "Shimano 2025–2026 specifications, PDF page 171",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=171",
+      "title": "Shimano 2025–2026 specifications, PDF page 171 (printed page 168): road bottom-bracket mounting types, shell widths and adapter materials",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
-    "interface": "HOLLOWTECH II"
+    "interface": "HOLLOWTECH II",
+    "adapter_material": "Aluminum",
+    "available_shell_widths_mm": [
+      68,
+      70
+    ],
+    "adapter_finish": "Anodized",
+    "bottom_bracket_type": "Threaded external cups"
   }
 }

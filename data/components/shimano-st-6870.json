@@ -25,10 +25,41 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=347",
       "title": "Shimano 2021 trade sales/support manual, PDF / printed page 347: ST-6870 explicit 303.2 g/pair reference",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=126",
+      "title": "Shimano 2025–2026 v3.5 specifications, PDF page 126 (printed page 123): exact shift/brake control columns, operation, connections and construction",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=54",
+      "title": "Shimano line-up, PDF page 54: exact control in the documented 2×11-speed reference build",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "rear_speeds": 11,
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "control_type": "Dual control",
+    "shifting": "Electronic Di2",
+    "reach_adjustable": true,
+    "brake_lever_material": "Aluminum",
+    "bracket_material": "GFRP",
+    "handlebar_clamp_diameter_range_mm": [
+      23.8,
+      24.2
+    ],
+    "di2_wired_shifting": true,
+    "di2_wireless_shifting": false,
+    "etube_firmware_update": true,
+    "sd50_ports_per_lever": 2,
+    "sd300_ports_per_lever": 0,
+    "sd50_remote_sprinter_ports_per_lever": 1,
+    "sd300_satellite_ports_per_lever": 0,
+    "sd50_connectors_per_lever": 0,
+    "electric_button_material": "GFRP",
+    "brake_actuation": "Cable",
+    "brake_system": "SLR-EV",
+    "front_speeds": 2
   }
 }

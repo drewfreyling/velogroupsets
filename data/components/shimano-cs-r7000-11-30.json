@@ -1,0 +1,53 @@
+{
+  "id": "shimano-cs-r7000-11-30",
+  "slug": "cs-r7000-11-30",
+  "name": "105 11-speed 11–30T cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-r7000"
+  ],
+  "type": "cassette",
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=174",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 174 (printed page 171): exact cassette gearing, chain, spline and construction columns",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=67",
+      "title": "Shimano manufacturer line-up chart, PDF page 67: CS-R7000 cassette options in the documented series",
+      "retrieved_on": "2026-12-02"
+    }
+  ],
+  "model_number": "CS-R7000",
+  "weight_g": 304,
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=174",
+    "title": "Shimano 2025–2026 specifications v3.5, PDF page 174 (printed page 171): exact cassette gearing, chain, spline and construction columns",
+    "retrieved_on": "2026-12-02"
+  },
+  "weight_description": "Manufacturer average: CS-R7000 11-speed 11–30T cassette, 304 g. Lockring inclusion follows the catalogue weight guidelines; other tooth ranges have separate reference weights.",
+  "specifications": {
+    "cassette_system": "HG-EV",
+    "chain_compatibility": "LINKGLIDE, HG 11-speed",
+    "steel_sprocket_count": 11,
+    "lockring_material": "Steel",
+    "aluminum_spider_count": 1,
+    "freehub_interface": "HG spline L",
+    "rear_speeds": 11,
+    "sprocket_range": "11–30T",
+    "sprockets_teeth": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      19,
+      21,
+      24,
+      27,
+      30
+    ]
+  }
+}

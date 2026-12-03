@@ -8,8 +8,8 @@
   ],
   "type": "crankset",
   "model_number": "FC-MC31-CH",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the reviewed manufacturer service drawing identifies this assembly but does not give a compliant configuration-specific weight.",
+  "weight_g": 780,
+  "weight_description": "Manufacturer-listed 780 g for the Chromica FC-MC31-CH crankset with 170 mm arms and 42/34/24T chainrings, excluding the separately listed BB-UN51 bottom bracket. The 175 mm option is not the weighed reference. BCD: 95/58 mm.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/FC-MC31-CH-1348/EV-FC-MC31-CH-1348.pdf",
     "title": "Shimano FC-MC31-CH manufacturer exploded view: model identification, series and replacement parts",
@@ -30,6 +30,11 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-MC31-CH-1348/EV-FC-MC31-CH-1348.pdf#page=1",
       "title": "Shimano FC-MC31-CH exploded view, PDF page 1: 95 / 58 mm bolt circle diameters",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=26",
+      "title": "Shimano 1994 dealer product manual, PDF page 26 / printed page 26: FC-MC31-CH 780 g at 170 mm with the sole listed 42/34/24T gearing, 95/58 mm bolt circles; BB-UN51 separately listed at 316 g for 113 mm spindle",
+      "retrieved_on": "2026-11-30"
     }
   ],
   "specifications": {
@@ -37,6 +42,18 @@
     "bolt_circle_diameters_mm": [
       95,
       58
-    ]
+    ],
+    "crank_length_mm": 170,
+    "available_crank_lengths_mm": [
+      170,
+      175
+    ],
+    "chainrings_teeth": [
+      42,
+      34,
+      24
+    ],
+    "front_speeds": 3,
+    "includes_bottom_bracket": false
   }
 }

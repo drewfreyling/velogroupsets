@@ -20,9 +20,28 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=151",
       "title": "Shimano 2014–2015 specifications, PDF page 151",
       "retrieved_on": "2026-11-07"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=222",
+      "title": "Shimano 2017–2018 v2.8 specifications, PDF page 222 (printed page 219): exact pedal model, binding, construction, cleat and dimension rows",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
-    "weight_basis": "Pair, without cleats"
+    "weight_basis": "Pair, without cleats",
+    "pedal_system": "SPD-SL",
+    "pedal_binding": "Single sided",
+    "body_material": "Carbon",
+    "axle_material": "Chromoly steel",
+    "sealed_mechanism": true,
+    "cleat_retention_adjustable": true,
+    "supplied_cleat_model": "SM-SH11",
+    "optional_cleat_models": [
+      "SM-SH10",
+      "SM-SH12"
+    ],
+    "cartridge_axle": true,
+    "road_clearance_degrees": 32,
+    "body_cover_material": "Stainless"
   }
 }

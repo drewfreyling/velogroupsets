@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=52",
       "title": "Shimano 1994 dealer manual, PDF/printed page 52: FD-1056-B, 105 g, 28.0–28.6 mm band",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/55Z0B/SI-55Z0B-000-00-ENG.pdf#page=1",
+      "title": "Shimano FD-1056 / FD-A551 SI-55Z0B, July 1993, page 1: front chainwheel difference 15T or less, band and brazed-on types",
+      "retrieved_on": "2026-11-30"
     }
   ],
   "specifications": {
@@ -34,6 +39,7 @@
     "clamp_diameter_range_mm": [
       28.0,
       28.6
-    ]
+    ],
+    "maximum_front_difference_teeth": 15
   }
 }

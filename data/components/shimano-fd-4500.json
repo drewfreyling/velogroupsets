@@ -20,9 +20,22 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_LINE-UP_CHART.pdf#page=24",
       "title": "Shimano 2008 line-up chart, PDF page 24: Tiagra 4500 and listed component options",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=82",
+      "title": "Shimano 2011 specification handbook, PDF page 82: FD-4500-F Capacity 16T (maximum front chainring difference); named manufacturer mount/band variants share this total capacity in the selected edition (fd-4500-b, fd-4500-f)",
+      "retrieved_on": "2026-11-30"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=82",
+      "title": "Shimano 2011 specification handbook, PDF page 82: FD-4500-F table column, front 2 speeds; 43.5 mm chainline",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
-    "rear_speeds": 9
+    "rear_speeds": 9,
+    "maximum_front_difference_teeth": 16,
+    "front_speeds": 2,
+    "chainline_mm": 43.5
   }
 }

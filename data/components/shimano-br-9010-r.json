@@ -1,0 +1,78 @@
+{
+  "id": "shimano-br-9010-r",
+  "slug": "br-9010-r",
+  "name": "Dura-Ace rear direct-mount brake caliper",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-dura-ace-9000",
+    "shimano-dura-ace-di2-9070"
+  ],
+  "type": "brake-calipers",
+  "model_number": "BR-9010-R",
+  "weight_g": 127,
+  "weight_description": "Manufacturer-listed 127 g for the complete rear direct-mount caliper (under bottom bracket), with standard R55C4 pads and mounting bolts. The reference bolt/nut length is not identified. The separate required SM-CB90 inline adjuster is outside this caliper reference.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=150",
+    "title": "Shimano 2017 specification handbook, PDF p. 150: exact BR-9010-R column, manufacturer series, pad/assembly configuration, dimensions and controls; explicitly published factory reference weight",
+    "retrieved_on": "2026-12-02"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=150",
+      "title": "Shimano 2017 specification handbook, PDF p. 150: exact BR-9010-R column, manufacturer series, pad/assembly configuration, dimensions and controls; explicitly published factory reference weight",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=47",
+      "title": "Shimano 2014 line-up chart, PDF p. 47: documented family, caliper options and group membership; RS variants additionally identified by the exact manufacturer specification/installation family",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=48",
+      "title": "Shimano 2014 line-up chart, PDF p. 48: documented family, caliper options and group membership; RS variants additionally identified by the exact manufacturer specification/installation family",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=116",
+      "title": "Shimano 2014–2015 handbook, PDF p. 116: exact BR-9010-R weight corroboration; older pad-option names and control flags retained as separate publication references",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/dm/BR0003/DM-BR0003-09-ENG.pdf#page=5",
+      "title": "Shimano DM-BR0003-09, pp. 5–6 and installation section: BR-9010/5810/5710 families, front/rear hardware and dedicated pads, RS rear assemblies and required inline adjuster",
+      "retrieved_on": "2026-12-02"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Rear",
+    "brake_type": "Direct mount rim brake",
+    "reach_mm": 49,
+    "standard_brake_pads": "R55C4",
+    "lever_compatibility": "SLR EV",
+    "maximum_tyre_size": "25C",
+    "rim_width_range_mm": [
+      19,
+      26
+    ],
+    "optional_brake_pads": [
+      "R55C4 Carbon",
+      "R55C4-A Carbon"
+    ],
+    "cartridge_shoe_holder": true,
+    "tyre_guide_bumpers": true,
+    "caliper_quick_release_lever": false,
+    "shoe_angle_adjustable": true,
+    "spring_tension_adjustable": true,
+    "rim_width_with_r55c4_a_carbon_mm": [
+      19,
+      28
+    ],
+    "rim_width_note": "The selected handbook limits the standard pad configuration to 19–26 mm; 19–28 mm applies with R55C4-A Carbon pads.",
+    "titanium_cable_fixing_bolt": true,
+    "titanium_pivot_bolt": true,
+    "required_inline_cable_adjuster": "SM-CB90",
+    "mounting_position": "Under bottom bracket",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true
+  }
+}

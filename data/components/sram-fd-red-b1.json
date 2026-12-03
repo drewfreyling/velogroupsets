@@ -20,10 +20,26 @@
       "url": "https://www.sram.com/en/service/models/fd-red-b1",
       "title": "SRAM FD-RED-B1 manufacturer service specifications and technical documents",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://www.sram.com/en/service/models/fd-red-b1",
+      "title": "SRAM FD-RED-B1 current manufacturer service-table reference: exact model rear speeds, chain technology, routing, mounting and clamp options; fields explicitly marked n/a are not selected as defaults",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
     "mount": "Braze-on",
-    "front_speeds": 2
+    "front_speeds": 2,
+    "maximum_front_difference_teeth": null,
+    "rear_speeds": 10,
+    "chainline_mm": 45,
+    "chainring_compatibility": "46/36T, 48/34T, 50/34T, 53/39T",
+    "cable_route": "Bottom pull",
+    "front_derailleur_technology": "Road-Yaw",
+    "chain_technology": "10 Speed Powerchain",
+    "available_clamp_diameters_mm": [
+      31.8,
+      34.9
+    ]
   }
 }

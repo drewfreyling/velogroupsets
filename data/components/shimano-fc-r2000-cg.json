@@ -1,0 +1,49 @@
+{
+  "id": "shimano-fc-r2000-cg",
+  "slug": "fc-r2000-cg",
+  "name": "Claris double crankset with chain guard",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-claris-r2000"
+  ],
+  "type": "crankset",
+  "model_number": "FC-R2000-CG",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the reviewed manufacturer tables identify the FC-R2000-CG 50/34T crankset with its chain guard but leave the average weight blank/dashed. Available arm lengths do not establish a weighed configuration.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2022-2023_Specifications_v035_en.pdf#page=179",
+    "title": "Shimano 2022–2023 specification handbook, PDF p. 179 / printed p. 176: exact FC-R2000-CG model, series, chainrings, BCD, spider, chain guard and geometry; average weight not supplied",
+    "retrieved_on": "2026-12-01"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2022-2023_Specifications_v035_en.pdf#page=179",
+      "title": "Shimano 2022–2023 specification handbook, PDF p. 179 / printed p. 176: exact FC-R2000-CG model, series, chainrings, BCD, spider, chain guard and geometry; average weight not supplied",
+      "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=310",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 310: exact FC-R2000-CG column, manufacturer series, gearing, crank lengths and geometry",
+      "retrieved_on": "2026-12-01"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "rear_speeds": 8,
+    "chainrings_teeth": [
+      50,
+      34
+    ],
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      175
+    ],
+    "chainline_mm": 43.5,
+    "q_factor_mm": 150,
+    "compatible_chain": "HG 8-speed",
+    "chainring_spider_arms": 4,
+    "chain_guard_included": true,
+    "bolt_circle_diameter_mm": 110
+  }
+}

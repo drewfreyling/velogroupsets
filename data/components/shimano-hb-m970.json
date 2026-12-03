@@ -20,10 +20,25 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=208",
       "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed page 208: HB-M970 group, hub specification and 140 g without QR; separate 56 g QR",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=67",
+      "title": "Shimano 2008 manufacturer specifications, PDF/printed p. 67: exact HB-M970 column, spoke-hole options, axle/spacing and flange dimensions",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
-    "axle_type": "Quick release"
+    "axle_type": "Quick release",
+    "over_locknut_dimension_mm": 100,
+    "spoke_hole_options": [
+      28,
+      32,
+      36
+    ],
+    "flange_distance_mm": 74,
+    "axle_length_mm": 108,
+    "flange_pitch_circle_diameter_mm": 40,
+    "quick_release_skewer_length_mm": 133
   },
   "weight_excludes_skewers": true
 }

@@ -31,7 +31,29 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=176",
       "title": "Shimano 2005 Trade Sales Support Manual, PDF page 176 / printed page 188: HB-6600 140 g without QR; separate 60 g QR",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=126",
+      "title": "Shimano 2008 manufacturer specifications, PDF/printed p. 126: exact HB-6600 column, spoke-hole options, axle/spacing and flange dimensions",
+      "retrieved_on": "2026-12-02"
     }
   ],
-  "weight_excludes_skewers": true
+  "weight_excludes_skewers": true,
+  "specifications": {
+    "over_locknut_dimension_mm": 100,
+    "spoke_hole_options": [
+      24,
+      28,
+      32,
+      36
+    ],
+    "flange_distance_mm": 71.6,
+    "axle_type": "Quick release",
+    "axle_length_mm": 108,
+    "flange_pitch_circle_diameter_mm": 38,
+    "quick_release_skewer_length_mm": 133,
+    "aero_spoke_hole_options": [
+      18
+    ]
+  }
 }

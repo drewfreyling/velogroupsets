@@ -1,5 +1,7 @@
 # SRAM road and gravel groupsets
 
+The [30 November caliper and BCD follow-up](sram-caliper-weights-campagnolo-bcd.md) adds original RED, Force, Rival and Apex A1 brake-pair weights from SRAM’s 2011 dealer catalogue, preserving factory pads, mounting hardware and the pair basis.
+
 The [crank mounting review](sram-crank-mounts-microshift-weights.md) adds six numeric BCDs and sixteen explicit direct-mount references to existing cranksets, preserving their weight configurations.
 
 The catalogue contains **28 SRAM groupset records and 103 component identities across 118 memberships**. This pass covers road, cyclocross and XPLR gravel. It does not claim every component variant or complete SRAM MTB coverage.

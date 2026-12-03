@@ -25,6 +25,11 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=9",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 8 (PDF p. 9): range membership, mount options and illustrated reference",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=23",
+      "title": "microSHIFT 2016–2017 catalogue, printed p. 22 (PDF p. 23): exact FD-R712F column, front capacity and chainstay angle",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
@@ -34,6 +39,11 @@
     "chainring_capacity_teeth": 16,
     "maximum_chainring_teeth": 56,
     "chainline_mm": 43.5,
-    "cable_route": "Down pull"
+    "cable_route": "Down pull",
+    "maximum_front_difference_teeth": 16,
+    "chainstay_angle_range_degrees": [
+      61,
+      66
+    ]
   }
 }

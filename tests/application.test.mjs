@@ -109,3 +109,24 @@ test('every rear derailleur page renders all four sourced or unknown limits and 
     assert.equal(buttons.length, 1, `${component.id}: exactly one cage-help button`);
   }
 });
+
+test('every front derailleur page has one maximum chainring difference and no cassette limits', () => {
+  function* elements(node) {
+    if (node.tagName) yield node;
+    for (const child of node.childNodes || []) yield* elements(child);
+  }
+  const text = node => node.nodeName === '#text' ? node.value : (node.childNodes || []).map(text).join('');
+  for (const component of components.filter(part => part.type === 'front-derailleur')) {
+    const nodes = [...elements(parse(readFileSync(file(componentUrl(component)+'index.html'), 'utf8')))];
+    const rows = nodes.filter(node => node.tagName === 'dl').flatMap(node => node.childNodes.filter(child => child.tagName === 'div'));
+    const matches = rows.filter(row => row.childNodes.some(child => child.tagName === 'dt' && text(child).trim() === 'Maximum front chainring difference'));
+    assert.equal(matches.length, 1, `${component.id}: exactly one front limit`);
+    const actual = text(matches[0].childNodes.find(child => child.tagName === 'dd')).trim();
+    const s = component.specifications;
+    if (s.maximum_front_difference_teeth != null) assert.equal(actual, `${s.maximum_front_difference_teeth}T`, component.id);
+    else if (s.capacity_biopace_teeth != null || s.capacity_teeth_biopace != null) {
+      assert.match(actual, /T \(Biopace\); \d+T \(round chainrings\)$/, component.id);
+    } else assert.equal(actual, 'Not yet sourced', component.id);
+    for (const label of ['Largest sprocket','Smallest sprocket','Cage code']) assert.equal(nodes.some(node => node.tagName === 'dt' && text(node).trim() === label), false, component.id);
+  }
+});

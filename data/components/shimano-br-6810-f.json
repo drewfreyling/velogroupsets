@@ -1,0 +1,75 @@
+{
+  "id": "shimano-br-6810-f",
+  "slug": "br-6810-f",
+  "name": "Ultegra front direct-mount brake caliper",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-ultegra-6800",
+    "shimano-ultegra-di2-6870"
+  ],
+  "type": "brake-calipers",
+  "model_number": "BR-6810-F",
+  "weight_g": 173,
+  "weight_description": "Manufacturer-listed 173 g for the complete front direct-mount caliper (front fork), with standard R55C4 pads and mounting bolts. The reference bolt/nut length is not identified.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2022-2023_Specifications_v035_en.pdf#page=158",
+    "title": "Shimano 2022 specification reference, PDF p. 158: exact BR-6810-F column, pad configuration, reach, tyre/rim limits, hardware and published weight",
+    "retrieved_on": "2026-12-02"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2022-2023_Specifications_v035_en.pdf#page=158",
+      "title": "Shimano 2022 specification reference, PDF p. 158: exact BR-6810-F column, pad configuration, reach, tyre/rim limits, hardware and published weight",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=300",
+      "title": "Shimano 2021 specification reference, PDF p. 300: exact BR-6810-F column, pad configuration, reach, tyre/rim limits, hardware and published weight",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=53",
+      "title": "Shimano 2016 line-up chart, PDF p. 53: exact BR-6810-F in its documented groupset, with manufacturer mounting-position description",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=54",
+      "title": "Shimano 2016 line-up chart, PDF p. 54: exact BR-6810-F in its documented groupset, with manufacturer mounting-position description",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/dm/BR0003/DM-BR0003-09-ENG.pdf#page=5",
+      "title": "Shimano DM-BR0003-09, pp. 5–6 and installation section: dedicated pads, front/rear assemblies, fixing hardware and inline adjuster requirements",
+      "retrieved_on": "2026-12-02"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Front",
+    "brake_type": "Direct mount rim brake",
+    "reach_mm": 51,
+    "standard_brake_pads": "R55C4",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "lever_compatibility": "SLR EV",
+    "maximum_tyre_size": "28C",
+    "rim_width_range_mm": [
+      19,
+      26
+    ],
+    "optional_brake_pads": [
+      "R55C4 Carbon",
+      "R55C4-A Carbon"
+    ],
+    "cartridge_shoe_holder": true,
+    "tyre_guide_bumpers": true,
+    "caliper_quick_release_lever": true,
+    "shoe_angle_adjustable": true,
+    "spring_tension_adjustable": false,
+    "rim_width_with_r55c4_a_carbon_mm": [
+      19,
+      28
+    ],
+    "rim_width_note": "The manufacturer lists 19–26 mm for the standard pad configuration and 19–28 mm with R55C4-A Carbon pads. The 28 mm upper figure is conditional on the named pad option.",
+    "mounting_position": "Front fork"
+  }
+}

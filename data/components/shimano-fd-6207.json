@@ -33,6 +33,7 @@
     "available_clamp_diameters_mm": [
       28,
       28.6
-    ]
+    ],
+    "maximum_front_difference_teeth": 18
   }
 }

@@ -1,0 +1,32 @@
+{
+  "id": "microshift-fd-m462d",
+  "slug": "fd-m462d",
+  "name": "Marvo LT double direct-mount front derailleur",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-marvo-lt"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-M462D",
+  "weight_g": 140,
+  "weight_description": "Manufacturer-listed 140 g for the complete FD-M462D direct-mount 2×9 front derailleur. This is the separately identified direct-mount assembly, not the band-clamp version.",
+  "technical_document": {
+    "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=21",
+    "title": "microSHIFT 2016–2017 catalogue, printed p. 20 (PDF p. 21): exact FD-M462D direct-mount assembly and 140 g reference",
+    "retrieved_on": "2026-12-01"
+  },
+  "sources": [
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=21",
+      "title": "microSHIFT 2016–2017 catalogue, printed p. 20 (PDF p. 21): exact FD-M462D direct-mount assembly and 140 g reference",
+      "retrieved_on": "2026-12-01"
+    }
+  ],
+  "specifications": {
+    "mount": "Direct mount",
+    "front_speeds": 2,
+    "rear_speeds": 9,
+    "cable_route": "Dual pull",
+    "maximum_front_difference_teeth": null
+  }
+}

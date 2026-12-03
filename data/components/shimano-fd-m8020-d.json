@@ -25,12 +25,31 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=39",
       "title": "Shimano 2017–2018 specifications v2.8, PDF page 39 / printed page 36: FD-M8020-D direct mount, 2×11-speed, 134 g; direct-type weights include bolt",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=39",
+      "title": "Shimano 2017–2018 v2.8 specifications, PDF page 39 (printed page 36): exact FD-M8020-D chainline, chainstay angle, chainring range, cable route and mounting qualifications",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
     "mount": "Direct mount",
     "front_speeds": 2,
     "rear_speeds": 11,
-    "swing_type": "Side swing"
+    "swing_type": "Side swing",
+    "maximum_front_difference_teeth": 10,
+    "chain_compatibility": "HG-X11",
+    "chainstay_angle_range_degrees": [
+      66,
+      69
+    ],
+    "maximum_chainring_teeth": 38,
+    "cable_route": "Front pull",
+    "top_chainring_range_teeth": [
+      34,
+      38
+    ],
+    "chainline_mm": 48.8,
+    "chainline_note": "The manufacturer additionally permits a special crankset with its chainline 3 mm outboard; this footnote belongs to this direct-mount column. No new numeric chainline is calculated."
   }
 }

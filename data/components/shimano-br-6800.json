@@ -31,6 +31,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=51",
       "title": "Shimano line-up chart, PDF page 51: documented caliper membership",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=300",
+      "title": "Shimano 2021 specification reference, PDF p. 300: exact BR-6800 column, pad configuration, reach, tyre/rim limits, hardware and published weight",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
@@ -39,6 +44,34 @@
     "reach_mm": 51,
     "standard_brake_pads": "R55C4",
     "includes_brake_pads": true,
-    "includes_mounting_bolts": true
+    "includes_mounting_bolts": true,
+    "lever_compatibility": "SLR EV",
+    "maximum_tyre_size": "25C",
+    "rim_width_range_mm": [
+      19,
+      26
+    ],
+    "optional_brake_pads": [
+      "R55C4 Carbon",
+      "R55C4-A Carbon"
+    ],
+    "cartridge_shoe_holder": true,
+    "tyre_guide_bumpers": true,
+    "caliper_quick_release_lever": true,
+    "shoe_angle_adjustable": true,
+    "spring_tension_adjustable": true,
+    "available_front_pivot_nut_lengths_mm": [
+      10.5,
+      12.5,
+      18,
+      27,
+      32
+    ],
+    "rear_pivot_nut_length_mm": 10.5,
+    "rim_width_with_r55c4_a_carbon_mm": [
+      19,
+      28
+    ],
+    "rim_width_note": "The manufacturer lists 19–26 mm for the standard pad configuration and 19–28 mm with R55C4-A Carbon pads. The 28 mm upper figure is conditional on the named pad option."
   }
 }

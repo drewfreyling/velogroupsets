@@ -25,10 +25,13 @@ test('original SRAM RED has its own control pair and rim-caliper pair',async({pa
   await expect(page.getByRole('link',{name:'SB-RED-A1',exact:true})).toBeVisible();
   await page.getByRole('link',{name:'RB-RED-A1',exact:true}).click();
   await expect(page.getByRole('heading',{name:'RB-RED-A1',level:1,exact:true})).toBeVisible();
+  await expect(detail(page,'Weight').locator('dd > span')).toHaveText('265 g');
+  await expect(detail(page,'Weight basis')).toContainText('Front and rear pair');
+  await expect(detail(page,'Weight basis')).toContainText('Includes brake pads and mounting bolts.');
   const response=await request.get('/api/v1/components/sram-rb-red-a1.json');
   expect(response.headers()['x-catalogue-delivery']).toBe('static-assets');
   const {data}=await response.json();
-  expect(data).toMatchObject({weight_g:null,specifications:{weight_basis:'Pair'}});
+  expect(data).toMatchObject({weight_g:265,specifications:{weight_basis:'Pair',includes_brake_pads:true,includes_mounting_bolts:true}});
 });
 
 test('shared DUB installation options use one canonical bottom-bracket record',async({page,request})=>{

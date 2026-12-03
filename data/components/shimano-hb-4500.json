@@ -20,8 +20,24 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_LINE-UP_CHART.pdf#page=24",
       "title": "Shimano 2008 line-up chart, PDF page 24: Tiagra 4500 and listed component options",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=127",
+      "title": "Shimano 2008 manufacturer specifications, PDF/printed p. 127: exact HB-4500 column, spoke-hole options, axle/spacing and flange dimensions",
+      "retrieved_on": "2026-12-02"
     }
   ],
-  "specifications": {},
+  "specifications": {
+    "over_locknut_dimension_mm": 100,
+    "spoke_hole_options": [
+      32,
+      36
+    ],
+    "flange_distance_mm": 71.6,
+    "axle_type": "Quick release",
+    "axle_length_mm": 108,
+    "flange_pitch_circle_diameter_mm": 38,
+    "quick_release_skewer_length_mm": 133
+  },
   "weight_excludes_skewers": true
 }

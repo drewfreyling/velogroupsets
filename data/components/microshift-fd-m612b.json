@@ -25,6 +25,11 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=20",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 19 (PDF p. 20): 34.9 mm clamp, range membership and illustrated assembly",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=26",
+      "title": "microSHIFT 2016–2017 catalogue, printed p. 25 (PDF p. 26): exact FD-M612B column, front capacity and chainstay angle",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
@@ -35,6 +40,11 @@
     "cable_route": "Dual pull",
     "chainring_capacity_teeth": 14,
     "maximum_chainring_teeth": 44,
-    "chainline_mm": 48.8
+    "chainline_mm": 48.8,
+    "maximum_front_difference_teeth": 14,
+    "chainstay_angle_range_degrees": [
+      66,
+      69
+    ]
   }
 }

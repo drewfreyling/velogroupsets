@@ -33,10 +33,19 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=34",
       "title": "Shimano 2021 TSS manual, PDF/printed page 34: Deore M6100 / M5100 / M4100 lineups, shared SM-BB52 and BB-MT500-PA, front/double cranks and caliper options",
       "retrieved_on": "2026-11-26"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=263",
+      "title": "Shimano 2021 Trade Sales Support Manual, page 263: SM-BB52 threaded bottom bracket, 68/73 mm shell widths",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "interface": "HOLLOWTECH II",
-    "bottom_bracket_type": "Threaded external cups"
+    "bottom_bracket_type": "Threaded external cups",
+    "available_shell_widths_mm": [
+      68,
+      73
+    ]
   }
 }

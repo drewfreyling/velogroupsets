@@ -42,11 +42,29 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=8",
       "title": "Shimano 2021 TSS manual, PDF/printed page 8: M9100 range explicitly lists PD-M8120 for Enduro/Trail",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=301",
+      "title": "Shimano 2025–2026 v3.5 specifications, PDF page 301 (printed page 298): exact pedal model, binding, construction, cleat and dimension rows",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
     "pedal_system": "SPD",
-    "pedal_binding": "Dual sided"
+    "pedal_binding": "Dual sided",
+    "body_material": "Aluminum",
+    "axle_material": "Chromoly steel",
+    "sealed_mechanism": true,
+    "cleat_retention_adjustable": true,
+    "supplied_cleat_model": "SM-SH51",
+    "optional_cleat_models": [
+      "SM-SH56"
+    ],
+    "cartridge_axle": true,
+    "stack_height_mm": 16.2,
+    "pedal_center_mm": 55,
+    "integrated_cage": true,
+    "supplied_cleat_spacer_thickness_mm": 1
   }
 }

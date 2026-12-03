@@ -271,7 +271,7 @@ class CatalogueTests(unittest.TestCase):
     def test_front_derailleur_weights_require_mount_and_the_actual_clamp_size(self):
         data = fixture()
         part = data['components'][0]
-        part.update(type='front-derailleur', specifications={'mount':'Clamp'})
+        part.update(type='front-derailleur', specifications={'mount':'Clamp', 'maximum_front_difference_teeth':None})
         self.assertTrue(validate_catalogue(data))
         for size in (True, None, -1, [28.6, 31.8]):
             part['specifications']['clamp_diameter_mm'] = size
@@ -285,14 +285,14 @@ class CatalogueTests(unittest.TestCase):
         self.assertEqual(validate_catalogue(data), [])
         part['specifications']['clamp_diameter_range_mm'] = [31.8, 28.6]
         self.assertTrue(validate_catalogue(data))
-        part['specifications'] = {'mount':'Braze-on'}
+        part['specifications'] = {'mount':'Braze-on', 'maximum_front_difference_teeth':None}
         self.assertEqual(validate_catalogue(data), [])
 
     def test_direct_mount_front_derailleur_does_not_require_a_fictitious_clamp(self):
         data = fixture()
         part = data['components'][0]
         part.update(type='front-derailleur', weight_g=135,
-                    specifications={'mount':'Direct mount', 'front_speeds':2, 'rear_speeds':11})
+                    specifications={'mount':'Direct mount', 'front_speeds':2, 'rear_speeds':11, 'maximum_front_difference_teeth':None})
         self.assertEqual(validate_catalogue(data), [])
         for mount in (None, '', 'Other'):
             part['specifications']['mount'] = mount
@@ -300,6 +300,18 @@ class CatalogueTests(unittest.TestCase):
                 self.assertTrue(validate_catalogue(data))
         part['specifications']['mount'] = 'Clamp'
         self.assertTrue(validate_catalogue(data), 'Clamp references still need the actual diameter')
+
+    def test_front_derailleur_requires_sourced_or_unknown_maximum_chainring_difference(self):
+        data = fixture()
+        part = data['components'][0]
+        part.update(type='front-derailleur', weight_g=None, specifications={})
+        self.assertTrue(validate_catalogue(data))
+        for value in (None, 10, 16, 22):
+            part['specifications']['maximum_front_difference_teeth'] = value
+            self.assertEqual(validate_catalogue(data), [], value)
+        for value in (0, -1, True, '16T', 16.5):
+            part['specifications']['maximum_front_difference_teeth'] = value
+            self.assertTrue(validate_catalogue(data), value)
 
     def test_cassette_weights_require_matching_tooth_counts_and_speed(self):
         data = fixture()

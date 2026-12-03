@@ -1,0 +1,60 @@
+{
+  "id": "shimano-pd-r9100-long-axle",
+  "slug": "pd-r9100-long-axle",
+  "name": "Dura-Ace SPD-SL pedal pair, 4 mm longer axle",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-dura-ace-r9100",
+    "shimano-dura-ace-di2-r9150",
+    "shimano-dura-ace-di2-r9200"
+  ],
+  "type": "pedals",
+  "model_number": "PD-R9100",
+  "weight_g": 246,
+  "weight_description": "Manufacturer average: 246 g for the complete left/right PD-R9100 pedal pair with 4 mm longer axles. This is the explicitly identified axle configuration in the 2025–2026 /pair weight row; no cleat or loose-accessory inclusion is inferred.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=307",
+    "title": "Shimano 2025–2026 v3.5 specifications, PDF page 307 (printed page 304): exact pedal model, binding, construction, cleat and dimension rows",
+    "retrieved_on": "2026-12-02"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=307",
+      "title": "Shimano 2025–2026 v3.5 specifications, PDF page 307 (printed page 304): exact pedal model, binding, construction, cleat and dimension rows",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=68",
+      "title": "Shimano manufacturer line-up, PDF page 68: Dura-Ace PD-R9100 pedal option",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=70",
+      "title": "Shimano manufacturer line-up, PDF page 70: Dura-Ace PD-R9100 pedal option",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=50",
+      "title": "Shimano manufacturer line-up, PDF page 50: Dura-Ace PD-R9100 pedal option",
+      "retrieved_on": "2026-12-02"
+    }
+  ],
+  "specifications": {
+    "pedal_system": "SPD-SL",
+    "pedal_binding": "Single sided",
+    "body_material": "Carbon",
+    "axle_material": "Nickel chromoly steel",
+    "sealed_mechanism": true,
+    "cleat_retention_adjustable": true,
+    "supplied_cleat_model": "SM-SH12",
+    "optional_cleat_models": [
+      "SM-SH10",
+      "SM-SH11"
+    ],
+    "stack_height_mm": 14.6,
+    "body_cover_material": "Special stainless",
+    "weight_basis": "Pair",
+    "axle_type": "4 mm longer axle",
+    "axle_extension_mm": 4
+  }
+}

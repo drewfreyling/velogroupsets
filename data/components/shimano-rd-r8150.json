@@ -30,14 +30,20 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=128",
       "title": "Shimano 2025 specification handbook, PDF page 128: RD-R8150 cage-specific capacity, largest/lowest and smallest/top sprocket limits; front difference",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=128",
+      "title": "Shimano 2025–2026 specification handbook v3.5 (15 April 2026), PDF page 128 / printed 125: RD-R8150 34T maximum and 30T minimum largest sprocket; distinct from the 11T smallest sprocket",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
     "rear_speeds": 12,
     "total_capacity_teeth": 39,
-    "maximum_sprocket_teeth": null,
+    "maximum_sprocket_teeth": 34,
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": 16,
-    "reference_configuration": "Manufacturer specification-table reference."
+    "reference_configuration": "Manufacturer specification-table reference.",
+    "minimum_largest_sprocket_teeth": 30
   }
 }

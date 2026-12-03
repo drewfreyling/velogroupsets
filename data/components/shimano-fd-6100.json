@@ -30,6 +30,7 @@
   "specifications": {
     "mount": "Clamp",
     "clamp_diameter_mm": 28.6,
-    "chainring_capacity_teeth": 14
+    "chainring_capacity_teeth": 14,
+    "maximum_front_difference_teeth": 14
   }
 }

@@ -30,10 +30,24 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=310",
       "title": "Shimano 2021 TSS manual, PDF/printed page 310: exact FC-R2000 P.C.D. row: 110; sourced BCD / chainring mounting interface",
       "retrieved_on": "2026-11-26"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=310",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 310: exact FC-R2000 column, gearing, chain reference, chainline, Q-factor and available crank lengths",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
     "rear_speeds": 8,
-    "bolt_circle_diameter_mm": 110
+    "bolt_circle_diameter_mm": 110,
+    "chainline_mm": 43.5,
+    "q_factor_mm": 150,
+    "compatible_chain": "HG 8-speed",
+    "front_speeds": 2,
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      175
+    ]
   }
 }

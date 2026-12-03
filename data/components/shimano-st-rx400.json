@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=106",
       "title": "Shimano 2025–2026 specifications, PDF page 106: ST-RX400-L 306 g and ST-RX400-R 307 g per unit",
       "retrieved_on": "2026-11-19"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=106",
+      "title": "Shimano 2025–2026 v3.5 specifications, PDF page 106 (printed page 103): exact shift/brake control columns, operation, connections and construction",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
@@ -33,6 +38,35 @@
     "left_model": "ST-RX400-L",
     "right_model": "ST-RX400-R",
     "left_weight_g": 306,
-    "right_weight_g": 307
+    "right_weight_g": 307,
+    "control_type": "Dual control",
+    "shifting": "Mechanical",
+    "reach_adjustable": true,
+    "brake_lever_material": "Aluminum",
+    "bracket_material": "Engineering composite",
+    "handlebar_clamp_diameter_range_mm": [
+      23.8,
+      24.2
+    ],
+    "front_speeds": 2,
+    "rear_speeds": 10,
+    "brake_actuation": "Hydraulic",
+    "brake_type": "Hydraulic disc",
+    "brake_fluid": "Shimano mineral oil",
+    "brake_hose_options": [
+      "SM-BH90-JK-SSR",
+      "SM-BH90-J-SSR"
+    ],
+    "hose_joint": "Straight",
+    "recommended_caliper_models": [
+      "BR-RX400",
+      "BR-RX410"
+    ],
+    "funnel_bleeding": true,
+    "clamp_band_material": "Steel",
+    "shift_outer_casing_lever": "OT-SP41",
+    "shift_outer_casing_rear_derailleur": "OT-RS900",
+    "shift_inner_cable_finish": "OPTISLICK",
+    "maximum_multiple_rear_shifts": 2
   }
 }

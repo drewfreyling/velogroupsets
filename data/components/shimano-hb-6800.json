@@ -30,8 +30,26 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=176",
       "title": "Shimano 2025–2026 specifications, printed page 173 (PDF page 176): HB-6800, 158 g with axle exclusion in weight-row heading",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=312",
+      "title": "Shimano 2021 manufacturer specifications, PDF/printed p. 312: exact HB-6800 column, spoke-hole options, axle/spacing and flange dimensions",
+      "retrieved_on": "2026-12-02"
     }
   ],
-  "specifications": {},
+  "specifications": {
+    "over_locknut_dimension_mm": 100,
+    "spoke_hole_options": [
+      32,
+      36
+    ],
+    "axle_type": "Quick release",
+    "brake_type": "Rim brake",
+    "flange_distance_mm": 71.6,
+    "flange_offset_mm": 0,
+    "flange_pitch_circle_diameter_mm": 40,
+    "flange_outer_diameter_mm": 50.4,
+    "quick_release_skewer_length_mm": 133
+  },
   "weight_excludes_skewers": true
 }

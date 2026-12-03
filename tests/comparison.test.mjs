@@ -1,6 +1,23 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { normaliseSelection, comparisonUrl, comparisonRows, formatSpecification } from '../apps/web/src/lib/comparison.mjs';
+import { frontDifferenceText } from '../apps/web/src/lib/front-derailleur.mjs';
+
+test('front chainring differences preserve doubles, triples, profile limits and explicit unknowns', () => {
+  const records = [
+    {type:'front-derailleur', specifications:{maximum_front_difference_teeth:16}},
+    {type:'front-derailleur', specifications:{maximum_front_difference_teeth:22}},
+    {type:'front-derailleur', specifications:{maximum_front_difference_teeth:null,capacity_biopace_teeth:24,capacity_round_chainrings_teeth:26}},
+    {type:'front-derailleur', specifications:{maximum_front_difference_teeth:null}},
+  ];
+  const rows = comparisonRows(records, records.map(() => ({})));
+  const difference = rows.find(row => row.id === 'maximum_front_difference_teeth');
+  assert.equal(difference.label, 'Maximum front chainring difference');
+  assert.deepEqual(difference.values, ['16T','22T','24T (Biopace); 26T (round chainrings)','Not yet sourced']);
+  assert.equal(frontDifferenceText({capacity_teeth_biopace:20,capacity_teeth_round:22}), '20T (Biopace); 22T (round chainrings)');
+  assert.equal(frontDifferenceText(), 'Not yet sourced');
+  assert.equal(rows.some(row => row.id === 'maximum_sprocket_teeth'), false);
+});
 
 test('shareable selections retain order, deduplicate, reject unsafe IDs and cap at four', () => {
   const input = ['shimano-a', 'shimano-a', '../private', 'bad,query', 0, 'b', 'c', 'd', 'e'];

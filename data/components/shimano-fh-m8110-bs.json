@@ -1,0 +1,72 @@
+{
+  "id": "shimano-fh-m8110-bs",
+  "slug": "fh-m8110-bs",
+  "name": "Deore XT 148 mm straight-pull Center Lock rear hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m8100"
+  ],
+  "type": "rear-hub",
+  "model_number": "FH-M8110-BS",
+  "weight_g": 306,
+  "weight_description": "Manufacturer average: 306 g for the FH-M8110-BS 148 × 12 mm E-THRU rear hub, explicitly without axle, quick release or lock ring. The table lists 28 spoke holes but does not select the weighed hole count; this is the model-column average, not a promise that every hole option has identical mass. Straight-pull version; lacing restrictions are recorded separately.",
+  "weight_excludes_skewers": true,
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=72",
+    "title": "Shimano 2025–2026 specifications v3.5, PDF page 72 (printed page 69): FH-M8110-BS, exact dimensions and 306 g average without axle, quick release or lock ring",
+    "retrieved_on": "2026-12-03"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=72",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 72 (printed page 69): FH-M8110-BS, exact dimensions and 306 g average without axle, quick release or lock ring",
+      "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=13",
+      "title": "Shimano 2025–2026 line-up v3.3, PDF page 13: Deore XT M8100 explicitly lists FH-M8110-BS",
+      "retrieved_on": "2026-12-03"
+    }
+  ],
+  "specifications": {
+    "axle_type": "12 mm E-THRU",
+    "rotor_mount": "Center Lock",
+    "over_locknut_dimension_mm": 148,
+    "available_spoke_holes": [
+      28
+    ],
+    "flange_distance_mm": 55.95,
+    "dish_mm": 6.78,
+    "flange_pitch_circle_diameter_left_mm": 45,
+    "flange_pitch_circle_diameter_right_mm": 61,
+    "flange_outer_diameter_left_mm": 51,
+    "flange_outer_diameter_right_mm": 68.4,
+    "freehub_interface": "MICRO SPLINE",
+    "engagement_type": "Direct engagement",
+    "hub_seal_type": "Labyrinth + Contact",
+    "freehub_body_seal_type": "Contact",
+    "freehub_body_material": "Aluminum",
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "axle_material": "Aluminum",
+    "weight_exclusions": [
+      "Axle",
+      "Quick release",
+      "Lock ring"
+    ],
+    "through_axle_diameter_mm": 12,
+    "rear_speeds": 12,
+    "ten_tooth_cog_compatible": true,
+    "maximum_engagement_angle_degrees": 7,
+    "spoke_type": "Straight pull",
+    "compatible_effective_rim_diameter_range_mm": [
+      550,
+      610
+    ],
+    "compatible_rim_offset_range_mm": [
+      0,
+      3
+    ],
+    "lacing_note": "3 cross only, counting intersections including spoke heads inside the hub shell. Some calculators call this 2 cross; consult Shimano for details."
+  }
+}

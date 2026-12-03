@@ -1,0 +1,64 @@
+{
+  "id": "shimano-fh-m7110-b",
+  "slug": "fh-m7110-b",
+  "name": "SLX 148 mm Center Lock rear hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-slx-m7100"
+  ],
+  "type": "rear-hub",
+  "model_number": "FH-M7110-B",
+  "weight_g": 354,
+  "weight_description": "Manufacturer average: 354 g for the FH-M7110-B 148 × 12 mm E-THRU rear hub, explicitly without axle, quick release or lock ring. The table lists 28/32/36 spoke holes but does not select the weighed hole count; this is the model-column average, not a promise that every hole option has identical mass.",
+  "weight_excludes_skewers": true,
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=73",
+    "title": "Shimano 2025–2026 specifications v3.5, PDF page 73 (printed page 70): FH-M7110-B, exact dimensions and 354 g average without axle, quick release or lock ring",
+    "retrieved_on": "2026-12-03"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=73",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 73 (printed page 70): FH-M7110-B, exact dimensions and 354 g average without axle, quick release or lock ring",
+      "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=19",
+      "title": "Shimano 2025–2026 line-up v3.3, PDF page 19: SLX M7100 explicitly lists FH-M7110-B",
+      "retrieved_on": "2026-12-03"
+    }
+  ],
+  "specifications": {
+    "axle_type": "12 mm E-THRU",
+    "rotor_mount": "Center Lock",
+    "over_locknut_dimension_mm": 148,
+    "available_spoke_holes": [
+      28,
+      32,
+      36
+    ],
+    "flange_distance_mm": 62.16,
+    "dish_mm": 6.6,
+    "flange_pitch_circle_diameter_left_mm": 60,
+    "flange_pitch_circle_diameter_right_mm": 61,
+    "flange_outer_diameter_left_mm": 68.8,
+    "flange_outer_diameter_right_mm": 69.8,
+    "freehub_interface": "MICRO SPLINE",
+    "engagement_type": "Direct engagement",
+    "hub_seal_type": "Labyrinth + Contact",
+    "freehub_body_seal_type": "Contact",
+    "freehub_body_material": "Aluminum",
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "axle_material": "Steel",
+    "weight_exclusions": [
+      "Axle",
+      "Quick release",
+      "Lock ring"
+    ],
+    "through_axle_diameter_mm": 12,
+    "rear_speeds": 12,
+    "ten_tooth_cog_compatible": true,
+    "maximum_engagement_angle_degrees": 7
+  }
+}

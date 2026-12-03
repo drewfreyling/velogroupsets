@@ -1,0 +1,55 @@
+{
+  "id": "shimano-pd-r8000-long-axle",
+  "slug": "pd-r8000-long-axle",
+  "name": "Ultegra SPD-SL pedal pair, 4 mm longer axle",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-ultegra-r8000",
+    "shimano-ultegra-di2-r8050"
+  ],
+  "type": "pedals",
+  "model_number": "PD-R8000",
+  "weight_g": 258,
+  "weight_description": "Manufacturer average: 258 g for the complete left/right PD-R8000 pedal pair with 4 mm longer axles. This is the explicitly identified axle configuration in the 2025–2026 /pair weight row; no cleat or loose-accessory inclusion is inferred.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=307",
+    "title": "Shimano 2025–2026 v3.5 specifications, PDF page 307 (printed page 304): exact pedal model, binding, construction, cleat and dimension rows",
+    "retrieved_on": "2026-12-02"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=307",
+      "title": "Shimano 2025–2026 v3.5 specifications, PDF page 307 (printed page 304): exact pedal model, binding, construction, cleat and dimension rows",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=73",
+      "title": "Shimano 2017–2018 line-up, PDF page 73: Ultegra R8000/R8050 PD-R8000 pedal option",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=75",
+      "title": "Shimano 2017–2018 line-up, PDF page 75: Ultegra R8000/R8050 PD-R8000 pedal option",
+      "retrieved_on": "2026-12-02"
+    }
+  ],
+  "specifications": {
+    "pedal_system": "SPD-SL",
+    "pedal_binding": "Single sided",
+    "body_material": "Carbon",
+    "axle_material": "Chromoly steel",
+    "sealed_mechanism": true,
+    "cleat_retention_adjustable": true,
+    "supplied_cleat_model": "SM-SH11",
+    "optional_cleat_models": [
+      "SM-SH10",
+      "SM-SH12"
+    ],
+    "cartridge_axle": true,
+    "stack_height_mm": 15.8,
+    "body_cover_material": "Special stainless",
+    "weight_basis": "Pair",
+    "axle_type": "4 mm longer axle",
+    "axle_extension_mm": 4
+  }
+}

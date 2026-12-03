@@ -1,5 +1,7 @@
 # Campagnolo component coverage audit
 
+The [30 November caliper and BCD follow-up](sram-caliper-weights-campagnolo-bcd.md) adds Potenza MY2017 mounting circles and the explicitly published BCD/chainline references for Athena and Centaur Power-Torque triples, retaining their unknown inner-ring diameters.
+
 The [later MTB and Centaur follow-up](shimano-mtb-bcd-centaur-weight.md) adds FD18-CEB2B's 103 g braze-on reference and Athena EPS front-derailleur limits while documenting its unresolved clamp-kit weight reference.
 
 The later [29 November weight and BCD follow-up](campagnolo-microshift-bcd-weights.md) adds four twelve-speed braze-on front-derailleur weights and the 145/112 mm mounting circles for six existing 2015 four-arm cranksets. The counts below describe the original audit.
@@ -70,6 +72,31 @@ Current manufacturer pages establish the twelve-/thirteen-speed products. Distri
 | CS02-UL1316 | Complete thirteen-speed Ultra cassette, 11–36T | 238 g |
 
 The original [1998 technical specifications](https://www.campyonly.com/images/catalogs/1998/1998_tech_specs.pdf) provide the first five weights: PDF pages 17–18 for derailleurs and page 25 for complete control pairs. The remaining figures are attached to the current manufacturer product pages linked by their records. Do not copy weights between revisions or add a battery inclusion that the manufacturer does not state. Cassette lockring inclusion is assumed under the [weight guidelines](weights-guidelines.md). All unsupported weights and derailleur limits remain explicitly null.
+
+## 2001 reference-weight follow-up
+
+Reviewed on 3 December 2026, the original [2001 product catalogue](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2001_Campagnolo%20product%20catalogue.pdf) supplies another 14 weighted component records. The [matching spare-parts book](https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202001.pdf) identifies each complete assembly; its PDF page numbers are six greater than its printed page numbers. These are additional model records, not replacement weights for earlier revisions.
+
+| Model | Weighed reference | Weight |
+| --- | --- | --- |
+| SP00-RE272C | Record composite seatpost, 27.2 × 250 mm | 180 g |
+| SP01-CH272T | Chorus titanium seatpost, 27.2 × 250 mm | 195 g |
+| SP01-DA272 | Daytona steel seatpost, 27.2 × 250 mm | 230 g |
+| HS00-RE | Record BSC 1-inch × 24 TPI threaded headset, 36.5 mm stack | 104 g |
+| HS00-RETH | Record 1-inch threadless headset, 24.5 mm stack, cover and fixing screw | 110 g |
+| HS00-CH | Chorus BSC 1-inch × 24 TPI threaded headset, 36.5 mm stack | 106 g |
+| HS00-CHTH | Chorus 1-inch threadless headset, 24.5 mm stack, cover and fixing screw | 111 g |
+| BB99-RE02BC | Record cartridge, English thread, 102 mm spindle | 190 g |
+| BB99-CH02BC | Chorus cartridge, English thread, 102 mm spindle | 220 g |
+| BB00-AH11BC | AC-H cartridge for Racing T triples, English thread, 111 mm spindle | 288 g |
+| RD01-RE209 | Record nine-speed rear derailleur | 190 g |
+| RD01-CH209 | Chorus nine-speed rear derailleur | 211 g |
+| RD01-DA209 | Daytona nine-speed rear derailleur | 223 g |
+| RD01-DA309 | Daytona nine-speed triple rear derailleur | 229 g |
+
+Product PDF spreads 33, 34 and 35 contain the Record, Chorus and Daytona weight tables respectively. Their footnotes select **BC-thread bottom brackets**, the actual **102/111 mm spindle lengths**, and the **1-inch Record threadless headset**. They do not justify applying those weights to Italian cups, the 115.5 mm AC-H spindle or the oversize headset. The spare-parts identities are on PDF pages 7/9 (headsets), 10 (seatposts), 11/12 (bottom brackets) and 21–23 (rear derailleurs). Nine-speed RD01 references remain distinct from existing RD00 and ten-speed records; each new derailleur also retains the table's four capacity/sprocket limits.
+
+Hub figures on these spreads explicitly include quick-releases, so they are not adopted as hub-only weights. Existing unrelated unknown weights remain null.
 
 ## Exact archived publications reviewed
 

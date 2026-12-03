@@ -1,0 +1,49 @@
+{
+  "id": "shimano-fc-r3000-cg",
+  "slug": "fc-r3000-cg",
+  "name": "Sora double crankset with chain guard",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-sora-r3000"
+  ],
+  "type": "crankset",
+  "model_number": "FC-R3000-CG",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the reviewed manufacturer tables identify the FC-R3000-CG 50/34T crankset with its chain guard but leave the average weight blank/dashed. Available arm lengths do not establish a weighed configuration.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2022-2023_Specifications_v035_en.pdf#page=178",
+    "title": "Shimano 2022–2023 specification handbook, PDF p. 178 / printed p. 175: exact FC-R3000-CG model, series, chainrings, BCD, spider, chain guard and geometry; average weight not supplied",
+    "retrieved_on": "2026-12-01"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2022-2023_Specifications_v035_en.pdf#page=178",
+      "title": "Shimano 2022–2023 specification handbook, PDF p. 178 / printed p. 175: exact FC-R3000-CG model, series, chainrings, BCD, spider, chain guard and geometry; average weight not supplied",
+      "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=309",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 309: exact FC-R3000-CG column, manufacturer series, gearing, crank lengths and geometry",
+      "retrieved_on": "2026-12-01"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "rear_speeds": 9,
+    "chainrings_teeth": [
+      50,
+      34
+    ],
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      175
+    ],
+    "chainline_mm": 43.5,
+    "q_factor_mm": 150,
+    "compatible_chain": "HG 9-speed",
+    "chainring_spider_arms": 5,
+    "chain_guard_included": true,
+    "bolt_circle_diameter_mm": 110
+  }
+}

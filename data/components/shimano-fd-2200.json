@@ -20,9 +20,22 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=28",
       "title": "Shimano 2005 line-up chart, PDF page 28: 2200 2200 and listed component options",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=101",
+      "title": "Shimano 2009 specification handbook, PDF page 101: FD-2200-F Capacity 16T (maximum front chainring difference); named manufacturer mount/band variants share this total capacity in the selected edition (fd-2200-b, fd-2200-f)",
+      "retrieved_on": "2026-11-30"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=101",
+      "title": "Shimano 2009 specification handbook, PDF page 101: FD-2200-F table column, front 2 speeds; 43.5 mm chainline",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
-    "rear_speeds": 8
+    "rear_speeds": 8,
+    "maximum_front_difference_teeth": 16,
+    "front_speeds": 2,
+    "chainline_mm": 43.5
   }
 }

@@ -1,0 +1,71 @@
+{
+  "id": "shimano-br-r8010-f",
+  "slug": "br-r8010-f",
+  "name": "Ultegra front direct-mount brake caliper",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-ultegra-r8000",
+    "shimano-ultegra-di2-r8050"
+  ],
+  "type": "brake-calipers",
+  "model_number": "BR-R8010-F",
+  "weight_g": 174,
+  "weight_description": "Manufacturer-listed 174 g for the complete front direct-mount caliper (front fork), with standard R55C4 pads and mounting bolts. The reference bolt/nut length is not identified.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2022-2023_Specifications_v035_en.pdf#page=158",
+    "title": "Shimano 2022 specification reference, PDF p. 158: exact BR-R8010-F column, pad configuration, reach, tyre/rim limits, hardware and published weight",
+    "retrieved_on": "2026-12-02"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2022-2023_Specifications_v035_en.pdf#page=158",
+      "title": "Shimano 2022 specification reference, PDF p. 158: exact BR-R8010-F column, pad configuration, reach, tyre/rim limits, hardware and published weight",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=300",
+      "title": "Shimano 2021 specification reference, PDF p. 300: exact BR-R8010-F column, pad configuration, reach, tyre/rim limits, hardware and published weight",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=73",
+      "title": "Shimano 2017 line-up chart, PDF p. 73: exact BR-R8010-F in its documented groupset, with manufacturer mounting-position description",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=75",
+      "title": "Shimano 2017 line-up chart, PDF p. 75: exact BR-R8010-F in its documented groupset, with manufacturer mounting-position description",
+      "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/dm/RACBR01/DM-RACBR01-03-ENG.pdf#page=6",
+      "title": "Shimano DM-RACBR01-03, pp. 6–7 and 21–23: dedicated pad holders, exact front/rear assemblies, fixing hardware and SM-CB90 requirements",
+      "retrieved_on": "2026-12-02"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Front",
+    "brake_type": "Direct mount rim brake",
+    "reach_mm": 51,
+    "standard_brake_pads": "R55C4",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "lever_compatibility": "SLR EV",
+    "maximum_tyre_size": "28C",
+    "rim_width_range_mm": [
+      20.8,
+      28
+    ],
+    "optional_brake_pads": [
+      "R55C4 Carbon",
+      "R55C4-A Carbon",
+      "R55CT4"
+    ],
+    "cartridge_shoe_holder": true,
+    "tyre_guide_bumpers": true,
+    "caliper_quick_release_lever": true,
+    "shoe_angle_adjustable": true,
+    "spring_tension_adjustable": false,
+    "mounting_position": "Front fork"
+  }
+}

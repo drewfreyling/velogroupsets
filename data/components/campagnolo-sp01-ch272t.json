@@ -1,0 +1,36 @@
+{
+  "id": "campagnolo-sp01-ch272t",
+  "slug": "sp01-ch272t",
+  "name": "Chorus 27.2 mm seatpost",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-chorus-9-speed",
+    "campagnolo-chorus-10-speed"
+  ],
+  "type": "seatpost",
+  "model_number": "SP01-CH272T",
+  "weight_g": 195,
+  "weight_description": "Manufacturer-listed complete Chorus seatpost, 27.2 mm diameter and 250 mm length, with the saddle-clamp assembly shown in the matching 2001 spare-parts drawing.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202001.pdf#page=10",
+    "title": "Original Campagnolo 2001 spare-parts catalogue, PDF page 10: SP01-CH272T complete assembly identity",
+    "retrieved_on": "2026-12-03"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202001.pdf#page=10",
+      "title": "Original Campagnolo 2001 spare-parts catalogue, PDF page 10: SP01-CH272T complete assembly identity",
+      "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2001_Campagnolo%20product%20catalogue.pdf#page=34",
+      "title": "Original Campagnolo 2001 product catalogue, PDF spread 34: Chorus 27.2 mm seatpost, manufacturer weight and reference configuration",
+      "retrieved_on": "2026-12-03"
+    }
+  ],
+  "specifications": {
+    "diameter_mm": 27.2,
+    "length_mm": 250,
+    "shaft_material": "Titanium"
+  }
+}

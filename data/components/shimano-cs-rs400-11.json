@@ -20,9 +20,34 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=69",
       "title": "Shimano 2025-2026 line-up chart, PDF page 69: Tiagra R4000 and listed component options",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=237",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 237 (printed page 234): exact cassette gearing, chain, spline and construction columns",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
-    "rear_speeds": 11
+    "rear_speeds": 11,
+    "cassette_system": "HG",
+    "chain_compatibility": "LINKGLIDE, HG 11-speed",
+    "steel_sprocket_count": 11,
+    "lockring_material": "Steel",
+    "aluminum_spider_count": 1,
+    "freehub_interface": "HG spline M",
+    "sprocket_range": "11–36T",
+    "sprockets_teeth": [
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23,
+      25,
+      28,
+      32,
+      36
+    ]
   }
 }

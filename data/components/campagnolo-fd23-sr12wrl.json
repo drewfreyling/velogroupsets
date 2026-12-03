@@ -27,6 +27,7 @@
     "front_speeds": 2,
     "mount": "Braze-on",
     "mounting_reference": "Original single mounting-hole version; later FD01 dual-position version is distinct",
-    "identity_note": "Original Super Record Wireless reference only; matching compatibility markings do not establish that Super Record S uses an identical complete assembly"
+    "identity_note": "Original Super Record Wireless reference only; matching compatibility markings do not establish that Super Record S uses an identical complete assembly",
+    "maximum_front_difference_teeth": null
   }
 }

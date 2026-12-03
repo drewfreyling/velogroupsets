@@ -36,11 +36,35 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=139",
       "title": "Shimano 2021 Trade Sales Support Manual, printed page 186 (PDF page 139): FH-RS770, 302 g, 12 mm E-THRU, 142 mm O.L.D.",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=314",
+      "title": "Shimano 2021 manufacturer specifications, PDF/printed p. 314: exact FH-RS770 column, spoke-hole options, axle/spacing and flange dimensions; 10-speed spacer qualification",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "axle_type": "12 mm E-THRU",
-    "over_locknut_dimension_mm": 142
+    "over_locknut_dimension_mm": 142,
+    "spoke_hole_options": [
+      28,
+      32,
+      36
+    ],
+    "brake_type": "Center Lock disc brake",
+    "flange_distance_mm": 55.7,
+    "flange_offset_mm": 7.5,
+    "flange_pitch_circle_diameter_left_mm": 44,
+    "flange_pitch_circle_diameter_right_mm": 45,
+    "flange_outer_diameter_left_mm": 52.8,
+    "flange_outer_diameter_right_mm": 53.8,
+    "available_rear_speeds": [
+      10,
+      11
+    ],
+    "rotor_mount": "Center Lock",
+    "thru_axle_diameter_mm": 12,
+    "rear_speed_note": "The 2021 manufacturer table permits 10-speed use with an additional spacer; no spacer thickness is inferred."
   },
   "weight_excludes_skewers": true
 }

@@ -1,3 +1,5 @@
+import { frontDifferenceLabel, frontDifferenceText } from './front-derailleur.mjs';
+
 export const comparisonLimit = 4;
 export const comparisonStorageKey = 'velogroupsets-comparison';
 
@@ -61,6 +63,8 @@ export function comparisonRows(records, metadata) {
   if (records.some(r => r.type === 'rear-derailleur')) {
     for (const key of ['total_capacity_teeth', 'maximum_sprocket_teeth', 'minimum_sprocket_teeth', 'maximum_front_difference_teeth']) keys.add(key);
   }
+  const hasFrontDerailleur = records.some(r => r.type === 'front-derailleur');
+  if (hasFrontDerailleur) keys.add('maximum_front_difference_teeth');
   if (records.some(r => r.type === 'crankset')) {
     rows.push(row('bcd', 'BCD / chainring mount', records.map(r => {
       if (r.type !== 'crankset') return 'Not applicable';
@@ -70,7 +74,8 @@ export function comparisonRows(records, metadata) {
     })));
   }
   for (const key of ['bolt_circle_diameters_mm', 'bolt_circle_diameter_mm', 'chainring_mount']) keys.delete(key);
-  for (const key of [...keys].sort()) rows.push(row(key, specificationLabel(key), records.map(r => {
+  for (const key of [...keys].sort()) rows.push(row(key, key === 'maximum_front_difference_teeth' && hasFrontDerailleur ? frontDifferenceLabel : specificationLabel(key), records.map(r => {
+    if (key === 'maximum_front_difference_teeth' && r.type === 'front-derailleur') return frontDifferenceText(r.specifications);
     const value = r.specifications?.[key];
     if (key === 'weight_basis' && value === 'Pair') {
       if (r.position_weights) return 'Front and rear listed separately';

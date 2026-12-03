@@ -1,5 +1,11 @@
 # Brake calipers
 
+The [BR-5700 follow-up](shimano-5700-stx-weight-bcd.md) adds Shimano's explicitly listed 358 g complete-pair reference from the 2013–2014 handbook.
+
+The [2 December 2026 road-caliper review](shimano-road-caliper-specifications.md) adds ten weighted Dura-Ace/Ultegra models, fills 109 specification gaps across ten existing calipers and documents BR-R8000's shared R8050 membership. It preserves actual manufacturer mount codes, pad-specific rim limits and publication-specific weight references.
+
+The [earlier-generation follow-up](shimano-earlier-road-calipers.md) adds 15 Dura-Ace, 105, Tiagra, Sora, Claris and non-series models, including nine qualified weights. It fills 28 BR-6700/BR-5700 fields and preserves unknown BR-5810 reach and disputed spring-adjustment capabilities.
+
 Brake calipers use the `brake-calipers` component type, separate from standalone brake levers and integrated shift/brake controls. The catalogue, groupset lists, search and static API expose these records through the shared taxonomy.
 
 ## Weight contract
@@ -100,7 +106,7 @@ The [inventory gap review](catalogue-gaps.md) adds 15 Campagnolo and six SRAM ca
 
 SRAM's 2020 parts catalogue identifies original RED RB-RED-A1, later RB-RED-B1/B2, Force RB-FRC-A1, Rival RB-RIV-A1 and Apex RB-APX-A1. These records represent complete front/rear rim-caliper pairs. RB calipers remain separate from SB/ED integrated control systems.
 
-All 21 weights remain explicitly unknown under the weight contract above. The manufacturer drawings establish assemblies and hardware, while the complete-product tables establish the pair or individual position; no lever-plus-caliper brakeset total or hydraulic system mass is used as a caliper weight. Further generations remain unlisted.
+The original inventory review left all 21 weights unknown. Later source reviews fill compliant references, including the [30 November SRAM A1 pair-weight review](sram-caliper-weights-campagnolo-bcd.md) for RED, Force, Rival and Apex. Unresolved variants retain null weights. The manufacturer drawings establish assemblies and hardware, while the complete-product tables establish the pair or individual position; no lever-plus-caliper brakeset total or hydraulic system mass is used as a caliper weight. Further generations remain unlisted.
 
 ## Claris R2000
 

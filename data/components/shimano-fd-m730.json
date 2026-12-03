@@ -33,6 +33,7 @@
       28,
       28.6
     ],
-    "reference_mount": "Normal band"
+    "reference_mount": "Normal band",
+    "maximum_front_difference_teeth": null
   }
 }

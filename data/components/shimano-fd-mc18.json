@@ -33,6 +33,7 @@
     "capacity_teeth": 20,
     "maximum_chainring_teeth": 42,
     "minimum_top_middle_difference_teeth": 10,
-    "mount": "Clamp"
+    "mount": "Clamp",
+    "maximum_front_difference_teeth": 20
   }
 }

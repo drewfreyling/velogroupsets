@@ -1913,6 +1913,36 @@
             "if": {
               "properties": {
                 "type": {
+                  "const": "front-derailleur"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "specifications"
+              ],
+              "properties": {
+                "specifications": {
+                  "required": [
+                    "maximum_front_difference_teeth"
+                  ],
+                  "properties": {
+                    "maximum_front_difference_teeth": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ],
+                      "minimum": 1
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
                   "const": "shifters"
                 }
               }

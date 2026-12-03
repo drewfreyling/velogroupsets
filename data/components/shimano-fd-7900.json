@@ -25,9 +25,24 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=121",
       "title": "Shimano 2012 Trade-Sales Manual, PDF/printed page 121: FD-7900-F, 67 g",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=79",
+      "title": "Shimano 2011 specification handbook, PDF page 79: FD-7900-F Capacity 16T (maximum front chainring difference); exact braze-on (-f) column for the existing braze-on record",
+      "retrieved_on": "2026-11-30"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=79",
+      "title": "Shimano 2011 specification handbook, PDF/printed page 79: exact FD-7900-F column, double front chainrings, ten rear speeds, 43.5 mm chainline and 50–56T top-gear range",
+      "retrieved_on": "2026-12-01"
     }
   ],
   "specifications": {
-    "mount": "Braze-on"
+    "mount": "Braze-on",
+    "maximum_front_difference_teeth": 16,
+    "front_speeds": 2,
+    "rear_speeds": 10,
+    "chainline_mm": 43.5,
+    "maximum_chainring_teeth": 56
   }
 }

@@ -20,10 +20,33 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2015_TSS_MANUAL.pdf#page=28",
       "title": "Shimano 2015 TSS manual, PDF/printed page 28: XT RD-M781 GS 234 g / SGS 238 g and RD-M786 GS 262 g / SGS 266 g; 35T / 43T capacities; CS-M771-10 ten-speed 11–32T explicitly 294 g",
       "retrieved_on": "2026-11-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=64",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 64 (printed page 61): exact cassette gearing, chain, spline and construction columns",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "rear_speeds": 10,
-    "sprocket_range": "11–32T"
+    "sprocket_range": "11–32T",
+    "cassette_system": "HG",
+    "chain_compatibility": "HG-X 10-speed",
+    "steel_sprocket_count": 10,
+    "lockring_material": "Aluminum",
+    "aluminum_spider_count": 2,
+    "freehub_interface": "HG spline M",
+    "sprockets_teeth": [
+      11,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      25,
+      28,
+      32
+    ]
   }
 }

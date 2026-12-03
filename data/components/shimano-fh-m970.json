@@ -20,10 +20,33 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=208",
       "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed page 208: FH-M970 group, hub specification and 270 g without QR; separate 62 g QR",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=60",
+      "title": "Shimano 2008 manufacturer specifications, PDF/printed p. 60: exact FH-M970 column, spoke-hole options, axle/spacing and flange dimensions",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
-    "axle_type": "Quick release"
+    "axle_type": "Quick release",
+    "over_locknut_dimension_mm": 135,
+    "spoke_hole_options": [
+      32,
+      36
+    ],
+    "flange_distance_mm": 57.4,
+    "axle_length_mm": 146,
+    "flange_pitch_circle_diameter_left_mm": 44,
+    "flange_pitch_circle_diameter_right_mm": 45,
+    "quick_release_skewer_length_options_mm": [
+      168,
+      173
+    ],
+    "available_rear_speeds": [
+      8,
+      9
+    ],
+    "dish_mm": 6.6
   },
   "weight_excludes_skewers": true
 }

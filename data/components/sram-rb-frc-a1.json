@@ -8,8 +8,8 @@
   ],
   "type": "brake-calipers",
   "model_number": "RB-FRC-A1",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: no compliant weight for this complete assembly and reference configuration has been established.",
+  "weight_g": 280,
+  "weight_description": "Manufacturer-listed 280 g for the complete front/rear Force dual-pivot rim-caliper pair in the 2011 road catalogue, with factory SRAM/SwissStop compound pads and mounting bolts. The reference mounting-nut length is not specified.",
   "technical_document": {
     "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=36",
     "title": "SRAM 2020 spare-parts catalogue, PDF page 36: complete road rim-brake calipers and pad/mounting assemblies",
@@ -20,9 +20,29 @@
       "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=36",
       "title": "SRAM 2020 spare-parts catalogue, PDF page 36: complete road rim-brake calipers and pad/mounting assemblies",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://issuu.com/monzaimports/docs/sram_road_11/21",
+      "title": "Original SRAM Road Bicycle 2011 Catalogue, Monza Imports dealer edition, viewer page 21 / printed page 25: Force brakeset 280 g, standard pad/holder and assembly reference",
+      "retrieved_on": "2026-11-30"
+    },
+    {
+      "url": "https://image.isu.pub/110624023228-b1a1b76f5d0f4628a2ed27836f8c1694/jpg/page_21.jpg",
+      "title": "Original SRAM 2011 dealer-catalogue page image, printed page 25: visually reviewed Force brakeset weight, pads and factory assembly",
+      "retrieved_on": "2026-11-30"
+    },
+    {
+      "url": "https://www.sram.com/en/service/models/rb-frc-a1",
+      "title": "SRAM RB-FRC-A1 exact-model service specifications: Weight Based On = pair",
+      "retrieved_on": "2026-11-30"
     }
   ],
   "specifications": {
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "brake_type": "Dual pivot rim brake",
+    "standard_brake_pads": "SRAM / SwissStop compound",
+    "weight_reference_configuration": "Complete front and rear pair, 2011 road-catalogue factory assembly"
   }
 }

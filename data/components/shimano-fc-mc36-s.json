@@ -20,6 +20,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=32",
       "title": "Shimano 1997 dealer sales/support manual, PDF/printed page 32: FC-MC36-S exact model, STX-RC membership and 170 mm 42/32/22T reference",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-MC36-S-1615/EV-FC-MC36-S-1615.pdf#page=1",
+      "title": "Shimano manufacturer exploded view STX-RC FC-MC36-S, June 1996: exact chain-guard model and explicit 94 / 58 mm mounting circles",
+      "retrieved_on": "2026-11-30"
     }
   ],
   "specifications": {
@@ -29,6 +34,10 @@
       32,
       22
     ],
-    "front_speeds": 3
+    "front_speeds": 3,
+    "bolt_circle_diameters_mm": [
+      94,
+      58
+    ]
   }
 }

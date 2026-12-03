@@ -37,11 +37,17 @@
       "url": "https://si.shimano.com/en/pdfs/ev/BB-RS500-PB-4626/EV-BB-RS500-PB-4626.pdf",
       "title": "Shimano BB-RS500-PB exact press-fit assembly exploded view",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=171",
+      "title": "Shimano 2025–2026 specifications, PDF page 171 (printed page 168): road bottom-bracket mounting types, shell widths and adapter materials",
+      "retrieved_on": "2026-12-02"
     }
   ],
   "specifications": {
     "interface": "HOLLOWTECH II",
     "bottom_bracket_type": "Press fit",
-    "shell_width_mm": 86.5
+    "shell_width_mm": 86.5,
+    "adapter_material": "Resin"
   }
 }
