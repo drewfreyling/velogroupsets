@@ -20,6 +20,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=43",
       "title": "Shimano 2017 specification handbook, PDF page 43: exact FD-M7020-11-H model, range, capacity, chainline and manufacturer average weight",
       "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=43",
+      "title": "Shimano 2017 specification handbook, PDF page 43: FD-M7020-11-H Top gear teeth 34-38T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -30,6 +35,11 @@
     "chainline_mm": 48.8,
     "clamp_diameter_mm": 34.9,
     "swing_type": "Side swing",
-    "cable_route": "Front pull"
+    "cable_route": "Front pull",
+    "maximum_chainring_teeth": 38,
+    "top_chainring_range_teeth": [
+      34,
+      38
+    ]
   }
 }

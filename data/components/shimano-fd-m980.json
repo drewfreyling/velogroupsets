@@ -30,12 +30,18 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=30",
       "title": "Shimano 2014–2015 specification handbook, PDF page 30: FD-M980 table column, front 3 speeds; rear 10 speeds; 50 mm chainline",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=30",
+      "title": "Shimano 2014 specification handbook, PDF page 30: FD-M980 Top gear teeth 42T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
     "maximum_front_difference_teeth": 18,
     "front_speeds": 3,
     "rear_speeds": 10,
-    "chainline_mm": 50
+    "chainline_mm": 50,
+    "maximum_chainring_teeth": 42
   }
 }

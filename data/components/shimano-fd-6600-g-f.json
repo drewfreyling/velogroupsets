@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=94",
       "title": "Shimano 2009 specification handbook, PDF page 94: FD-6600-GF table column, rear 10 speeds; 43.5 mm chainline",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=99",
+      "title": "Shimano 2008 specification handbook, PDF page 99: FD-6600-GF Top gear teeth 50-56T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -38,6 +43,11 @@
     "finish": "Ice grey",
     "maximum_front_difference_teeth": 16,
     "rear_speeds": 10,
-    "chainline_mm": 43.5
+    "chainline_mm": 43.5,
+    "maximum_chainring_teeth": 56,
+    "top_chainring_range_teeth": [
+      50,
+      56
+    ]
   }
 }

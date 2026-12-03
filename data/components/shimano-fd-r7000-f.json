@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=161",
       "title": "Shimano 2025 specification handbook, PDF page 161: exact FD-R7000-F model column and Chain line (mm) row",
       "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=161",
+      "title": "Shimano 2025 specification handbook, PDF page 161: FD-R7000-F Top gear teeth 46-53T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -32,6 +37,11 @@
     "front_speeds": 2,
     "mount": "Braze-on",
     "maximum_front_difference_teeth": 16,
-    "chainline_mm": 43.5
+    "chainline_mm": 43.5,
+    "maximum_chainring_teeth": 53,
+    "top_chainring_range_teeth": [
+      46,
+      53
+    ]
   }
 }

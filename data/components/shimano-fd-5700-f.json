@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=162",
       "title": "Shimano 2025 specification handbook, PDF page 162: exact FD-5700-F model column and Chain line (mm) row",
       "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=162",
+      "title": "Shimano 2025 specification handbook, PDF page 162: FD-5700-F Top gear teeth 50-56T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -37,6 +42,11 @@
     "front_speeds": 2,
     "mount": "Braze-on",
     "maximum_front_difference_teeth": 16,
-    "chainline_mm": 43.5
+    "chainline_mm": 43.5,
+    "maximum_chainring_teeth": 56,
+    "top_chainring_range_teeth": [
+      50,
+      56
+    ]
   }
 }

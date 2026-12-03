@@ -36,6 +36,7 @@
     "largest_chainring_options_teeth": [
       44
     ],
-    "maximum_front_difference_teeth": 22
+    "maximum_front_difference_teeth": 22,
+    "maximum_chainring_teeth": 44
   }
 }

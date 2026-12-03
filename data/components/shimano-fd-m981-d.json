@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=30",
       "title": "Shimano 2014–2015 specifications v2.0, PDF page 30 / printed page 27: FD-M981-D, 143 g, 3×10-speed, down-swing, direct-mount front derailleur",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=30",
+      "title": "Shimano 2014 specification handbook, PDF page 30: FD-M981-D Top gear teeth 42T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -33,6 +38,7 @@
     "rear_speeds": 10,
     "swing_type": "Down swing",
     "total_capacity_teeth": 18,
-    "maximum_front_difference_teeth": 18
+    "maximum_front_difference_teeth": 18,
+    "maximum_chainring_teeth": 42
   }
 }

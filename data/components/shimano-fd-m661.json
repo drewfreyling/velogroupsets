@@ -35,6 +35,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=36",
       "title": "Shimano 2025 specification handbook, PDF page 36: exact FD-M661 model column and Chain line (mm) row",
       "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=36",
+      "title": "Shimano 2025 specification handbook, PDF page 36: FD-M661 Top gear teeth 44T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -44,6 +49,7 @@
     "swing_type": "Down swing",
     "clamp_diameter_mm": 34.9,
     "maximum_front_difference_teeth": 22,
-    "chainline_mm": 50
+    "chainline_mm": 50,
+    "maximum_chainring_teeth": 44
   }
 }

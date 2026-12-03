@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=95",
       "title": "Shimano 2009 specification handbook, PDF page 95: FD-6603-GF table column, rear 10 speeds; 45 mm chainline",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=100",
+      "title": "Shimano 2008 specification handbook, PDF page 100: FD-6603-GF Top gear teeth 52T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -38,6 +43,7 @@
     "finish": "Ice grey",
     "maximum_front_difference_teeth": 22,
     "rear_speeds": 10,
-    "chainline_mm": 45
+    "chainline_mm": 45,
+    "maximum_chainring_teeth": 52
   }
 }

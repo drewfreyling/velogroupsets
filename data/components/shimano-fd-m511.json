@@ -43,6 +43,7 @@
     "front_speeds": 3,
     "rear_speeds": 9,
     "mounting_configuration_note": "Mount type and clamp diameter are not established by the selected table.",
-    "maximum_front_difference_teeth": 22
+    "maximum_front_difference_teeth": 22,
+    "maximum_chainring_teeth": 48
   }
 }

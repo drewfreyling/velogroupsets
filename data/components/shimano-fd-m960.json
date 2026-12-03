@@ -35,6 +35,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=8",
       "title": "Shimano 2006 specification handbook, PDF page 8: FD-M960 table column, rear 9 speeds; 50 mm chainline; front 2/3 speeds (qualified double application); double application explicitly footnoted for MTB SAINT/HONE double front chainwheels",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=8",
+      "title": "Shimano 2006 specification handbook, PDF page 8: FD-M960 Top gear teeth 44T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -47,6 +52,7 @@
       2,
       3
     ],
-    "front_gearing_reference_note": "The 2006 handbook lists Triple/Double with a footnote restricting the double application to MTB SAINT/HONE double front chainwheels. This is not a universal double-chainset compatibility claim."
+    "front_gearing_reference_note": "The 2006 handbook lists Triple/Double with a footnote restricting the double application to MTB SAINT/HONE double front chainwheels. This is not a universal double-chainset compatibility claim.",
+    "maximum_chainring_teeth": 44
   }
 }

@@ -35,6 +35,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=237",
       "title": "Shimano 2017–2018 specification handbook, PDF page 237: FD-6770-F table column, front 2 speeds; 43.5 mm chainline",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=237",
+      "title": "Shimano 2017 specification handbook, PDF page 237: FD-6770-F Top gear teeth 50-56T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -42,6 +47,11 @@
     "mount": "Braze-on",
     "maximum_front_difference_teeth": 16,
     "front_speeds": 2,
-    "chainline_mm": 43.5
+    "chainline_mm": 43.5,
+    "maximum_chainring_teeth": 56,
+    "top_chainring_range_teeth": [
+      50,
+      56
+    ]
   }
 }

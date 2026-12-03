@@ -35,6 +35,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=36",
       "title": "Shimano 2025 specification handbook, PDF page 36: exact FD-M771-D model column and Chain line (mm) row",
       "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=36",
+      "title": "Shimano 2025 specification handbook, PDF page 36: FD-M771-D Top gear teeth 44T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -43,6 +48,7 @@
     "rear_speeds": 9,
     "swing_type": "Down swing",
     "maximum_front_difference_teeth": 22,
-    "chainline_mm": 50
+    "chainline_mm": 50,
+    "maximum_chainring_teeth": 44
   }
 }

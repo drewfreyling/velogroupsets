@@ -1,0 +1,50 @@
+{
+  "id": "campagnolo-ic15-re41",
+  "slug": "ic15-re41",
+  "name": "Ultra-Torque BB86 press-fit bottom-bracket cups",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-super-record-12-speed",
+    "campagnolo-record-12-speed",
+    "campagnolo-chorus-12-speed",
+    "campagnolo-centaur-11-speed"
+  ],
+  "type": "bottom-bracket",
+  "model_number": "IC15-RE41",
+  "weight_g": 40,
+  "weight_description": "Manufacturer-listed 2022 reference for the complete Ultra-Torque press-fit cup set, BB86: 86.5 mm shell width and 41 mm bore. This is the cup-set weight, not a crankset or a reference for other shell standards.",
+  "technical_document": {
+    "url": "https://www.campagnolo.com/on/demandware.static/-/Library-Sites-campagnoloLibrary/default/dw12beb808/pdf/035_2482_Campagnolo-catalogue-6-2022-ENG.pdf#page=85",
+    "title": "Campagnolo 2022 catalogue, PDF spread 85 / printed pages 168–169: BB86 Ultra-Torque press-fit cups, 40 g reference and IC15-RE41 assembly code",
+    "retrieved_on": "2026-12-03"
+  },
+  "sources": [
+    {
+      "url": "https://www.campagnolo.com/on/demandware.static/-/Library-Sites-campagnoloLibrary/default/dw12beb808/pdf/035_2482_Campagnolo-catalogue-6-2022-ENG.pdf#page=85",
+      "title": "Campagnolo 2022 catalogue, PDF spread 85 / printed pages 168–169: BB86 Ultra-Torque press-fit cups, 40 g reference and IC15-RE41 assembly code",
+      "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://www.campagnolo.com/on/demandware.static/-/Library-Sites-campagnoloLibrary/default/dw12beb808/pdf/035_2482_Campagnolo-catalogue-6-2022-ENG.pdf#page=82",
+      "title": "Campagnolo 2022 catalogue, PDF spread 82: Ultra-Torque BB86 press-fit cup-set membership and 40 g reference",
+      "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://www.campagnolo.com/on/demandware.static/-/Library-Sites-campagnoloLibrary/default/dw12beb808/pdf/035_2482_Campagnolo-catalogue-6-2022-ENG.pdf#page=83",
+      "title": "Campagnolo 2022 catalogue, PDF spread 83: Ultra-Torque BB86 press-fit cup-set membership and 40 g reference",
+      "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://www.campagnolo.com/on/demandware.static/-/Library-Sites-campagnoloLibrary/default/dw12beb808/pdf/035_2482_Campagnolo-catalogue-6-2022-ENG.pdf#page=84",
+      "title": "Campagnolo 2022 catalogue, PDF spread 84: Ultra-Torque BB86 press-fit cup-set membership and 40 g reference",
+      "retrieved_on": "2026-12-03"
+    }
+  ],
+  "specifications": {
+    "interface": "Ultra-Torque",
+    "bb_standard": "BB86",
+    "bb_shell_width_mm": 86.5,
+    "bb_shell_diameter_mm": 41,
+    "weight_reference_edition": "2022 manufacturer catalogue, BB86 cup-set reference"
+  }
+}

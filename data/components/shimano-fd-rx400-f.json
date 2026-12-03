@@ -40,6 +40,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=114",
       "title": "Shimano 2025 specification handbook, PDF page 114: exact FD-RX400-F model column and Chain line (mm) row",
       "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=114",
+      "title": "Shimano 2025 specification handbook, PDF page 114: FD-RX400-F Top gear teeth 46T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -48,6 +53,7 @@
     "rear_speeds": 10,
     "total_capacity_teeth": 16,
     "maximum_front_difference_teeth": 16,
-    "chainline_mm": 47
+    "chainline_mm": 47,
+    "maximum_chainring_teeth": 46
   }
 }

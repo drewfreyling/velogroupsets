@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=130",
       "title": "Shimano 2025–2026 specification handbook, PDF page 130: FD-R9150 table column, rear 11 speeds; 43.5 mm chainline",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=130",
+      "title": "Shimano 2025 specification handbook, PDF page 130: FD-R9150 Top gear teeth 50T-55T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -37,6 +42,11 @@
     "front_speeds": 2,
     "maximum_front_difference_teeth": 16,
     "rear_speeds": 11,
-    "chainline_mm": 43.5
+    "chainline_mm": 43.5,
+    "maximum_chainring_teeth": 55,
+    "top_chainring_range_teeth": [
+      50,
+      55
+    ]
   }
 }
