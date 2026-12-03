@@ -1,0 +1,35 @@
+{
+  "id": "sram-cs-pg-1170-a1-11-32t",
+  "slug": "cs-pg-1170-a1-11-32t",
+  "name": "PG-1170 11\u201332T cassette",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-force-22"
+  ],
+  "type": "cassette",
+  "model_number": "CS-PG-1170-A1",
+  "weight_g": 300,
+  "weight_description": "Manufacturer-listed complete eleven-speed PG-1170 cassette, 11\u201332T range. This weight applies to that exact tooth range; lockring inclusion is assumed under the catalogue weight guidelines.",
+  "technical_document": {
+    "url": "https://www.sram.com/en/service/models/cs-pg-1170-a1",
+    "title": "SRAM CS-PG-1170-A1 manufacturer service specifications and technical documents",
+    "retrieved_on": "2026-11-08"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/en/service/models/cs-pg-1170-a1",
+      "title": "SRAM CS-PG-1170-A1 manufacturer service specifications and technical documents",
+      "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=51",
+      "title": "Original SRAM 2016 catalogue, PDF/printed page 51: PG-1170 eleven-speed 11\u201332T cassette, 300 g",
+      "retrieved_on": "2026-12-03"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "sprocket_range": "11\u201332T",
+    "weight_source_type": "Manufacturer-listed"
+  }
+}

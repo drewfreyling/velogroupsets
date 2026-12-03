@@ -339,7 +339,7 @@ The [146-record component weight review](shimano-component-weights.md) adds 19 m
 
 The [SRAM rear-derailleur weight review](sram-rear-derailleur-weights.md) fills 27 of 28 requested records using original weight sheets, the period road catalogue and identified published/retail references. It preserves battery inclusions, reference variants and existing limits; the conflicting mechanical Apex XPLR figure remains unknown.
 
-The [69-record SRAM component weight review](sram-component-weights.md) fills 39 front-derailleur, crankset, shifter-pair and cassette weights, including all 13 requested cassette records. It documents mount/hardware, battery and BB exclusions, actual crank lengths, complete pair references and the 30 remaining unknowns.
+The original [69-record SRAM component weight review](sram-component-weights.md) filled 39 front-derailleur, crankset, shifter-pair and cassette weights, including all 13 requested cassette records, and left 30 unknown. It documents mount/hardware, battery and BB exclusions, actual crank lengths and complete pair references. Its [2016-catalogue follow-up](sram-component-weights.md#2016-catalogue-follow-up) fills four more existing weights and adds eight weighed cassette configurations, retaining manufacturer edition differences and the arithmetic for the Rival 1 control pair.
 
 The [manufacturer source review](manufacturer-source-review.md) adds two Campagnolo derailleur weights, two Shimano control-pair weights, 13 SRAM derailleur limits and six Campagnolo crankset dimensions using direct manufacturer pages and an original technical sheet. It records variant and configuration leads that remain unresolved.
 

@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "SB-RIV-B1 / BL-RIV-A1",
-  "weight_g": null,
-  "weight_description": "Weight not yet sourced: No published complete weight was established for this exact 1x pair, including the named brake-only left lever. A 2x control-pair weight, individual-side weight or complete hydraulic brakeset total is not substituted.",
+  "weight_g": 299,
+  "weight_description": "Calculated complete Rival 1 mechanical left/right control-pair reference: manufacturer-listed right SB-RIV-B1 shift/brake lever 169 g + brake-only left lever BL-RIV-A1 130 g = 299 g. The 2016 catalogue names the sides explicitly. This excludes separate calipers; cable/housing inclusion is not stated. Hydraulic lever/caliper/rotor totals are not used.",
   "technical_document": {
     "url": "https://www.sram.com/en/service/models/sb-riv-b1",
     "title": "SRAM SB-RIV-B1 manufacturer service specifications and technical documents",
@@ -30,6 +30,11 @@
       "url": "https://www.sram.com/en/sram/road/series/sram-rival-1",
       "title": "SRAM Rival 1 manufacturer component list",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=52",
+      "title": "Original SRAM 2016 catalogue, PDF/printed page 52: Rival 1 mechanical right shifter 169 g and mechanical left brake lever 130 g, distinct from complete hydraulic systems",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -37,6 +42,10 @@
     "rear_speeds": 11,
     "front_speeds": 1,
     "left_model": "BL-RIV-A1",
-    "right_model": "SB-RIV-B1"
+    "right_model": "SB-RIV-B1",
+    "weight_method": "Sum of manufacturer side weights",
+    "left_weight_g": 130,
+    "right_weight_g": 169,
+    "weight_source_type": "Calculated from manufacturer side weights"
   }
 }

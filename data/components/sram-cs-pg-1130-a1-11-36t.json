@@ -1,0 +1,35 @@
+{
+  "id": "sram-cs-pg-1130-a1-11-36t",
+  "slug": "cs-pg-1130-a1-11-36t",
+  "name": "PG-1130 11\u201336T cassette",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-rival-22"
+  ],
+  "type": "cassette",
+  "model_number": "CS-PG-1130-A1",
+  "weight_g": 423,
+  "weight_description": "Manufacturer-listed complete eleven-speed PG-1130 cassette, 11\u201336T range. This weight applies to that exact tooth range; lockring inclusion is assumed under the catalogue weight guidelines.",
+  "technical_document": {
+    "url": "https://www.sram.com/en/service/models/cs-pg-1130-a1",
+    "title": "SRAM CS-PG-1130-A1 manufacturer service specifications and technical documents",
+    "retrieved_on": "2026-11-08"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/en/service/models/cs-pg-1130-a1",
+      "title": "SRAM CS-PG-1130-A1 manufacturer service specifications and technical documents",
+      "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=52",
+      "title": "Original SRAM 2016 catalogue, PDF/printed page 52: PG-1130 eleven-speed 11\u201336T cassette, 423 g",
+      "retrieved_on": "2026-12-03"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "sprocket_range": "11\u201336T",
+    "weight_source_type": "Manufacturer-listed"
+  }
+}

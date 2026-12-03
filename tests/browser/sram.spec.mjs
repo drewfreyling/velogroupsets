@@ -68,9 +68,12 @@ test('road and gravel share one control pair while cassette weights retain their
 test('mechanical 1x control pairs identify the brake-only left lever and keep pair weights distinct',async({page})=>{
   await page.goto('/groupsets/sram/rival-1-11-speed/');
   await page.getByRole('link',{name:'SB-RIV-B1 / BL-RIV-A1',exact:true}).click();
-  await expect(detail(page,'Weight').locator('dd > span')).toHaveText('Not yet sourced');
+  await expect(detail(page,'Weight').locator('dd > span')).toHaveText('299 g');
   await expect(detail(page,'Weight basis').locator('dd')).toHaveText('Left and right pair');
   await expect(detail(page,'Weight')).toContainText('brake-only left lever');
+  await expect(detail(page,'Weight')).toContainText('Calculated');
+  await expect(detail(page,'Weight')).toContainText('169 g');
+  await expect(detail(page,'Weight')).toContainText('130 g');
   await page.goto('/groupsets/sram/rival-22/');
   await page.getByRole('link',{name:'SB-RIV-B1',exact:true}).click();
   await expect(detail(page,'Weight').locator('dd > span')).toHaveText('332 g');
