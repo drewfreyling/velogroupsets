@@ -347,7 +347,7 @@ The [microSHIFT catalogue review](microshift.md) adds the fourth manufacturer, 1
 
 The [Shimano component coverage audit](shimano-component-coverage.md) fills all 57 previously empty Shimano ranges with 141 manufacturer-documented components, three compliant weights and 54 sourced derailleur limits. Every Shimano groupset now has at least one verified component; full inventories remain incomplete.
 
-The [Campagnolo component coverage audit](campagnolo-component-coverage.md) fills all 30 previously empty Campagnolo ranges with 61 additional identities and 13 compliant manufacturer-listed weights. Every groupset across all four manufacturers now has at least one sourced component. Complete inventories, brake coverage and many weights still need review.
+The [Campagnolo component coverage audit](campagnolo-component-coverage.md) fills all 30 previously empty Campagnolo ranges with 61 additional identities and 13 compliant manufacturer-listed weights. Its [2001 follow-up](campagnolo-component-coverage.md#2001-reference-weight-follow-up) adds another 14 weighted seatpost, headset, bottom-bracket and rear-derailleur references, with exact assembly codes and weighed configurations. Every groupset across all four manufacturers now has at least one sourced component. Complete inventories, brake coverage and many weights still need review.
 
 The [inventory and specification gap review](catalogue-gaps.md) expands all 31 one-component groupsets, adds 15 Campagnolo and six SRAM caliper records plus two shared SRAM DUB bottom brackets, and supplies 201 numeric rear-derailleur limit fields. Every existing group now has at least two sourced components. The dated audit lists the 143 rear derailleurs still awaiting one or more limits.
 

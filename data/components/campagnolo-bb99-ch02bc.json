@@ -1,0 +1,37 @@
+{
+  "id": "campagnolo-bb99-ch02bc",
+  "slug": "bb99-ch02bc",
+  "name": "Chorus 102 mm English bottom bracket",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-chorus-9-speed",
+    "campagnolo-chorus-10-speed"
+  ],
+  "type": "bottom-bracket",
+  "model_number": "BB99-CH02BC",
+  "weight_g": 220,
+  "weight_description": "Manufacturer-listed complete Chorus cartridge bottom bracket, English (BC) thread and 102 mm square-taper spindle. The 2001 weight-table footnote explicitly selects the BC-thread reference and this spindle length.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202001.pdf#page=11",
+    "title": "Original Campagnolo 2001 spare-parts catalogue, PDF page 11: BB99-CH02BC complete assembly identity",
+    "retrieved_on": "2026-12-03"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202001.pdf#page=11",
+      "title": "Original Campagnolo 2001 spare-parts catalogue, PDF page 11: BB99-CH02BC complete assembly identity",
+      "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2001_Campagnolo%20product%20catalogue.pdf#page=34",
+      "title": "Original Campagnolo 2001 product catalogue, PDF spread 34: Chorus 102 mm English bottom bracket, manufacturer weight and reference configuration",
+      "retrieved_on": "2026-12-03"
+    }
+  ],
+  "specifications": {
+    "interface": "Square taper",
+    "thread": "English / BSC",
+    "spindle_length_mm": 102,
+    "reference_configuration": "BC-thread complete cartridge selected by the 2001 manufacturer weight-table footnote"
+  }
+}
