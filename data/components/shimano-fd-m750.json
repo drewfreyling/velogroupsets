@@ -45,11 +45,6 @@
     ],
     "rear_speeds": 9,
     "mount": "Clamp",
-    "available_clamp_diameters_mm": [
-      28.6,
-      31.8,
-      34.9
-    ],
     "front_speeds": 3,
     "maximum_front_difference_teeth": 22
   }

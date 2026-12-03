@@ -74,6 +74,8 @@ Use the distinct [disc-brake types and configuration rules](disc-brakes.md). A c
 
 **Every front-derailleur weight must identify the mount: braze-on, clamp or manufacturer-identified direct mount. A clamp-mounted version must include the clamp diameter in millimetres.** If reducers or shims provide several mounting sizes, identify the actual clamp/reducer configuration weighed. A single band documented to fit a range, such as 28.0–28.6 mm, may identify that manufacturer-specified band range; do not substitute a list of different available clamps.
 
+Do not add inventories of available clamp diameters or availability-only adapter notes to component records. Keep the actual weighed size or band range, and actual adjustable handlebar clamp ranges. See the [clamp-field removal and chainline source review](front-derailleur-chainlines.md#available-clamp-diameters-removed).
+
 A braze-on derailleur weighed with a clamp adapter must be described as a clamp-mounted assembly, with the adapter and clamp size included in the description. Do not present that assembly's weight as the braze-on-only weight. Also identify double/triple configuration and other relevant variants.
 
 ## Hubs

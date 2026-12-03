@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=41",
       "title": "Shimano 2017–2018 specifications v2.8, PDF page 41 / printed page 38: FD-M7000-10-L, 136.5 g, 34.9 mm low clamp band, without S/M reducer adapters",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=41",
+      "title": "Shimano 2017 specification handbook, PDF page 41: exact FD-M7000-10-L model column and Chain line (mm) row",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -34,6 +39,7 @@
     "swing_type": "Side swing",
     "clamp_diameter_mm": 34.9,
     "clamp_position": "Low clamp",
-    "maximum_front_difference_teeth": 18
+    "maximum_front_difference_teeth": 18,
+    "chainline_mm": 50
   }
 }

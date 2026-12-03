@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=32",
       "title": "Shimano 2014–2015 specifications v2.0, PDF page 32 / printed page 29: FD-M781-A-D, 143 g, 3×10-speed, down-swing, direct-mount front derailleur, dual-pull reference",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=32",
+      "title": "Shimano 2014 specification handbook, PDF page 32: exact FD-M781-A-D model column and Chain line (mm) row",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -34,6 +39,7 @@
     "swing_type": "Down swing",
     "total_capacity_teeth": 18,
     "cable_route": "Dual pull",
-    "maximum_front_difference_teeth": 18
+    "maximum_front_difference_teeth": 18,
+    "chainline_mm": 50
   }
 }

@@ -22,6 +22,19 @@ def fixture():
 
 
 class CatalogueTests(unittest.TestCase):
+    def test_available_clamp_lists_are_rejected_even_without_a_weight(self):
+        for field in ('available_clamp_diameters_mm', 'handlebar_clamp_diameter_options_mm',
+                      'available_clamp_options', 'available_clamp_range', 'clamp_options'):
+            for weight in (None, 500):
+                with self.subTest(field=field, weight=weight):
+                    data = fixture()
+                    part = data['components'][0]
+                    part['weight_g'] = weight
+                    part['specifications'][field] = [31.8, 34.9]
+                    self.assertTrue(validate_catalogue(data))
+                    del part['specifications'][field]
+                    self.assertEqual(validate_catalogue(data), [])
+
     def test_optional_crank_bcd_accepts_single_multiple_and_non_bolted_mounts(self):
         for fields in ({}, {'bolt_circle_diameter_mm': None},
                        {'bolt_circle_diameter_mm': 110},

@@ -4,6 +4,8 @@ The browsing hierarchy is **manufacturer → groupset → component**. Catalogue
 
 Before contributing weights, read the [component weight guidelines](weights-guidelines.md) for the required configurations, inclusions and exclusions. Existing source notes below describe historical records, including entries awaiting correction to meet those standards.
 
+The [front derailleur chainline review](front-derailleur-chainlines.md) fills 45 existing chainline references and Apex's 16T front capacity, and adds three weighted configurations. At the owner's request, available clamp-diameter inventories and availability-only adapter notes have been removed from all records, including the static v1 API. Actual weighed clamp sizes and adjustable handlebar clamp ranges remain; the schema rejects the retired option-list fields.
+
 Tailwind CSS is the chosen UI styling system. Astro generates the frontend and compiles pinned Tailwind into static CSS served by Cloudflare; npm dependencies are locked. Use semantic HTML, keyboard-visible focus, responsive layouts, and accessible labels. Keep Tailwind class names in source code or explicit mappings so the build can discover them; do not construct utility class names from arbitrary catalogue values. No runtime CSS CDN is required.
 
 See the [colour and theme guide](design.md) for semantic colour tokens, the dark-mode toggle and contrast requirements.

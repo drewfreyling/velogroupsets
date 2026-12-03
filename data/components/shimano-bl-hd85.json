@@ -25,10 +25,6 @@
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "available_clamp_diameters_mm": [
-      22.2,
-      23.8
-    ],
     "includes_bracket_covers": true
   }
 }

@@ -45,10 +45,6 @@
       "Clamp",
       "Braze-on"
     ],
-    "available_clamp_diameters_mm": [
-      28.6,
-      31.8
-    ],
     "mount": "Clamp",
     "clamp_diameter_mm": 31.8,
     "maximum_front_difference_teeth": 15

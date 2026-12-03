@@ -25,12 +25,18 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=114",
       "title": "Shimano 2025–2026 specifications v3.5, PDF p. 114: FD-RX820 mount and average weight",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=114",
+      "title": "Shimano 2025 specification handbook, PDF page 114: exact FD-RX820 model column and Chain line (mm) row",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
     "mount": "Braze-on",
     "front_speeds": 2,
     "rear_speeds": 12,
-    "maximum_front_difference_teeth": 17
+    "maximum_front_difference_teeth": 17,
+    "chainline_mm": 47
   }
 }

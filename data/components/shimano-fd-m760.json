@@ -38,11 +38,6 @@
     "capacity_teeth": 22,
     "minimum_top_middle_difference_teeth": 12,
     "mount": "Clamp",
-    "available_clamp_diameters_mm": [
-      28.6,
-      31.8,
-      34.9
-    ],
     "largest_chainring_options_teeth": [
       44
     ],

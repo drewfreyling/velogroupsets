@@ -26,11 +26,6 @@
     "mount": "Clamp",
     "clamp_type": "EC type",
     "front_speeds": 3,
-    "available_clamp_diameters_mm": [
-      28.6,
-      30,
-      34.9
-    ],
     "small_band_range_mm": [
       28,
       28.6

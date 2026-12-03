@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=42",
       "title": "Shimano 2017–2018 specifications v2.8, PDF page 42 / printed page 39: FD-M7005-10-D, 140.9 g, direct-mount assembly, including its mounting bolt",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=42",
+      "title": "Shimano 2017 specification handbook, PDF page 42: exact FD-M7005-10-D model column and Chain line (mm) row",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -32,6 +37,7 @@
     "front_speeds": 3,
     "rear_speeds": 10,
     "swing_type": "Down swing",
-    "maximum_front_difference_teeth": 18
+    "maximum_front_difference_teeth": 18,
+    "chainline_mm": 50
   }
 }

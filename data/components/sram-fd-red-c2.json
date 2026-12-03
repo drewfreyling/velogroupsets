@@ -50,10 +50,6 @@
     "front_derailleur_technology": "Road-Yaw",
     "chain_technology": "11 Speed Powerchain",
     "mounting_options": "Braze-on, Clamp-High",
-    "available_clamp_diameters_mm": [
-      31.8,
-      34.9
-    ],
     "chainstay_angle_range_degrees": [
       61,
       66

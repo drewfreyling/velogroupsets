@@ -64,11 +64,6 @@
     "chainline_configurations": [
       "48.8 mm with 142 mm O.L.D.",
       "51.8 mm with 148 mm O.L.D."
-    ],
-    "available_clamp_diameters_mm": [
-      31.8,
-      34.9
-    ],
-    "clamp_adapter_note": "31.8 mm uses the M-size adapter. The table marks 28.6 mm with a footnote: an S-size adapter is available only in the OTC package."
+    ]
   }
 }

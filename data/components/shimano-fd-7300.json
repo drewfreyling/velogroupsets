@@ -39,10 +39,6 @@
   ],
   "specifications": {
     "mount": "Clamp",
-    "available_clamp_diameters_mm": [
-      28.0,
-      28.6
-    ],
     "maximum_front_difference_teeth": 14
   }
 }
