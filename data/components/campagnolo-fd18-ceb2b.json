@@ -25,11 +25,17 @@
       "url": "https://www.jbi.bike/site/product_details.php?part_number=250289",
       "title": "Complete manufacturer assembly identifier FD18-CEB2B; group and braze-on model identification",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://media.campagnolo.com/seecommerce/original/C-FD-CENTAUR-BLACK-11S-TM1EN#page=1",
+      "title": "Campagnolo Front Derailleur — Current Range technical manual, Rev. 04 / August 2017, page 1: Centaur 11 (2018 range), 16T capacity and 55T maximum chainring",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
     "mount": "Braze-on",
     "rear_speeds": 11,
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": 16,
+    "maximum_chainring_teeth": 55
   }
 }

@@ -30,15 +30,20 @@
       "url": "https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2013_Campagnolo%20product%20catalogue.pdf#page=137",
       "title": "Original Campagnolo 2013 product catalogue, PDF page 137 / printed 212: Athena 11x3, Centaur 10x3 and Veloce 10x3 triple front derailleurs, 52T maximum/30T minimum chainring; internally inconsistent printed 16T capacity withheld",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://media.campagnolo.com/seecommerce/original/C-FD-VELOCE-BLACK-10S-TM2EN#page=1",
+      "title": "Campagnolo Front Derailleur 10/11×3 technical manual, Rev. 01 / November 2013, page 1: 22T capacity and 52T maximum chainring; separate ten-speed and eleven-speed Power-Torque triple compatibility rows",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
     "rear_speeds": 10,
     "mount": "Braze-on",
-    "maximum_front_difference_teeth": null,
+    "maximum_front_difference_teeth": 22,
     "front_speeds": 3,
     "maximum_chainring_teeth": 52,
     "minimum_chainring_teeth": 30,
-    "capacity_reference_note": "The 2013 product table prints 16T capacity alongside the listed triple crankset configurations. That capacity is internally inconsistent with the supplied gearing; the maximum remains unresolved and is not calculated from the cranksets."
+    "capacity_reference_note": "The 2013 product catalogue prints an inconsistent 16T capacity. The manufacturer Front Derailleur 10/11×3 technical manual, Rev. 01 / November 2013, explicitly specifies 22T for both Power-Torque ten-speed and eleven-speed triples. The manual supplies this capacity directly; it is not calculated from crankset tooth counts."
   }
 }
