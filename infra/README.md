@@ -1,6 +1,6 @@
 # Infrastructure and CI
 
-OpenTofu manages Cloudflare resources; GitHub Actions runs checks, creates plans, and applies reviewed saved plans. A dedicated **private R2 bucket** stores encrypted state, plans, and recovery snapshots. No HCP account is needed. The staging foundation was [successfully applied on 7 November 2026](https://github.com/drewfreyling/velogroupsets/actions/runs/42334477273). The catalogue-only production Worker was [deployed](https://github.com/drewfreyling/velogroupsets/actions/runs/43190107607), and its 12-create [foundation/domain plan was applied](https://github.com/drewfreyling/velogroupsets/actions/runs/43419940563/attempts/3) on 13 November 2026. [velogroupsets.com](https://velogroupsets.com/) is live; production photos/uploads/accounts remain disabled.
+OpenTofu manages Cloudflare resources. GitHub Actions runs checks, creates plans, and applies reviewed saved plans. The backend configuration assigns a private R2 bucket to each environment for encrypted state, plans, and recovery snapshots. The staging foundation was [successfully applied on 7 November 2026](https://github.com/drewfreyling/velogroupsets/actions/runs/42334477273). The catalogue-only production Worker was [deployed](https://github.com/drewfreyling/velogroupsets/actions/runs/43190107607), and its 12-create [foundation/domain plan was applied](https://github.com/drewfreyling/velogroupsets/actions/runs/43419940563/attempts/3) on 13 November 2026. [velogroupsets.com](https://velogroupsets.com/) is live, with production photos, uploads, and accounts disabled.
 
 ## Deployed staging foundation
 
@@ -11,7 +11,7 @@ OpenTofu manages Cloudflare resources; GitHub Actions runs checks, creates plans
 | Approved-photo R2 bucket, public access disabled | `velogroupsets-staging-photos` |
 | Turnstile widget | `velogroupsets-staging-submissions` |
 
-The apply also configured upload CORS, lifecycle policies, and disabled public `r2.dev` access. State and saved plans use the separately bootstrapped `velogroupsets-infra-state` bucket, with encrypted pre/post-apply snapshots. The staging GitHub environment has a required reviewer. Runtime binding IDs and the public Turnstile site key are available in secured OpenTofu outputs; the widget secret stays private.
+The apply also configured upload CORS and lifecycle policies and disabled public `r2.dev` access. The initial deployment used the `velogroupsets-infra-state` bucket. Follow the [state migration](#migrate-the-existing-shared-state) to move to the per-environment backends. Runtime binding IDs and the public Turnstile site key are available in secured OpenTofu outputs. The widget secret stays private.
 
 D1 read replication is explicitly disabled, matching the provisioned single-primary default. Change that setting deliberately if the application later needs read replicas.
 
@@ -21,12 +21,12 @@ This provisions the data/storage/abuse-prevention foundation. The Worker/static 
 
 Each environment defines one D1 community database, temporary-upload and approved-photo R2 buckets, upload CORS, cleanup policies, and a hostname-restricted managed Turnstile widget. D1 and application buckets have `prevent_destroy = true`. Both application buckets have public `r2.dev` access disabled. Approved-photo custom-domain access defaults to off.
 
-Temporary originals expire after seven days; processing must finish first. Incomplete multipart uploads expire after one day. Published photos do not expire automatically. The state bucket is separate from these application buckets and is bootstrapped independently.
+Temporary originals expire after seven days. Incomplete multipart uploads expire after one day. Published photos have no automatic expiry. Bootstrap both state buckets independently of the application buckets.
 
-| Environment | Website | Backend key |
-| --- | --- | --- |
-| staging | `staging.velogroupsets.com` | `state/staging/terraform.tfstate` |
-| production | `velogroupsets.com` | `state/production/terraform.tfstate` |
+| Environment | Website | State bucket | Backend key |
+| --- | --- | --- | --- |
+| staging | `staging.velogroupsets.com` | `velogroupsets-infra-state-staging` | `state/staging/terraform.tfstate` |
+| production | `velogroupsets.com` | `velogroupsets-infra-state-production` | `state/production/terraform.tfstate` |
 
 Account ID and hostnames in [environment inputs](opentofu/environments/) are non-secret. Backend settings in [backends](opentofu/backends/) contain no credentials. The backend uses the default CLI workspace and separate state keys; environment input files alone do not isolate state.
 
@@ -68,14 +68,14 @@ All external actions use full commit SHAs. Release tags and their resolved commi
 
 The setup-node v7 migration keeps the existing Node version-file and npm-cache inputs. Its removal of the dummy `NODE_AUTH_TOKEN` fallback does not affect these workflows: none configures `registry-url` or package publishing. Both updated setup actions run on Node 24, supported by the hosted Ubuntu runners and the existing Playwright Noble container. Deployment triggers, CI gates, environment approval, permissions and toolchain versions are unchanged.
 
-## Bootstrap the state bucket
+## Bootstrap the state buckets
 
-Create `velogroupsets-infra-state` in account `5ccb67114ff0fa1a13cb46ef3d08cb49` through the Cloudflare dashboard before initializing the backend. This avoids making a state store depend on its own state. Bootstrap settings are an explicit exception to application IaC ownership; do not later adopt this bucket into the application root without a separate recovery design.
+Create both state buckets in Cloudflare account `5ccb67114ff0fa1a13cb46ef3d08cb49` before initializing either backend. The application OpenTofu root depends on these buckets, so provision them independently.
 
 - Use Standard storage. Disable `r2.dev` and custom domains. Do not add browser CORS.
 - Never apply the application's seven-day upload lifecycle policy to state storage.
 - Add prefix-scoped lifecycle rules: delete `plans/` after two days, `lock-checks/` after seven days, and optionally `snapshots/` after your chosen retention period (at least 90 days initially). Do not expire `state/` or real `.tflock` objects. Retention must match your recovery needs.
-- Create bucket-scoped **Object Read & Write** R2 S3 credentials for this bucket. These supply `R2_ACCESS_KEY_ID` and `R2_SECRET_ACCESS_KEY`; they are different from a Cloudflare API bearer token.
+- Create a distinct bucket-scoped **Object Read & Write** R2 S3 credential pair for each bucket. These supply `R2_ACCESS_KEY_ID` and `R2_SECRET_ACCESS_KEY`. The Cloudflare provider uses a separate API bearer token.
 - Restrict bucket administration and retain an independent encrypted copy of important recovery snapshots. Same-bucket snapshots do not survive bucket deletion. Do not assume that S3 bucket versioning is available on R2.
 
 The backend enables `use_lockfile = true` and the R2-specific S3 compatibility flags. Before **every live plan and apply**, the script initializes a unique `lock-checks/<random>/terraform.tfstate` key, holds a lock using the built-in `terraform_data` resource, verifies that another OpenTofu process fails with a lock error, releases it, verifies a subsequent operation succeeds, and cleans up that disposable state. This checks actual pinned CLI/backend behavior, not just raw S3 conditional writes. A local probe cannot establish R2 compatibility: the successful live plan/apply runs have now passed this R2 locking probe.
@@ -86,7 +86,7 @@ There is a reported [conditional-write retry/orphan-lock edge case](https://gith
 
 OpenTofu's native PBKDF2/AES-GCM encryption is enforced for state and saved plans. The wrapper passes key configuration through `TF_ENCRYPTION`, not files or command arguments. Generate a separate key per environment using `openssl rand -hex 32` in your own secure terminal, and back it up in a password manager. **Losing the key makes state, plans, and snapshots unrecoverable.** Keep key-provider/method names stable; rotation requires the documented OpenTofu fallback/migration procedure, not simply replacing the secret.
 
-Create four GitHub environments: `staging-plan`, `staging`, `production-plan`, and `production`. Restrict all to the `main` branch. The apply environments (`staging` and `production`) **must have a required reviewer**. The apply script checks this through the GitHub API and fails closed if the policy is missing or unreadable. Ensure maintainers can approve a solo-maintainer run if that is your operating model. Configure reviewers and bypass permissions deliberately.
+In GitHub **Settings → Environments**, set **Selected branches and tags** on `staging-plan`, `staging`, `production-plan`, and `production`. Add exactly one branch rule for `main` to each environment. Require a reviewer on all four environments. The `-plan` approval covers the state-access, OpenTofu plan and inspect, and website preflight jobs that use credentials. The apply script also checks the apply environment's reviewer policy. Disable administrator bypass so an approval is required. Choose a reviewer who can approve the run. Leave self-review enabled only if the repository relies on a solo maintainer approving their own dispatches.
 
 Set these secrets in both the plan and apply environments for a given target:
 
@@ -97,9 +97,17 @@ Set these secrets in both the plan and apply environments for a given target:
 | `R2_SECRET_ACCESS_KEY` | Corresponding S3 secret |
 | `TOFU_ENCRYPTION_PASSPHRASE` | Strong passphrase of at least 16 characters; 64 random hex characters recommended; identical in that target's plan/apply environments |
 
-Use provider **read** permissions in plan environments and **edit/write** permissions in apply environments for D1, Workers R2 Storage, and Turnstile Sites. Backend S3 credentials need writes for locking and snapshots even during planning. For website deployment and custom-domain activation, add the permissions described below. CAA records additionally require zone-scoped DNS Read in the plan environment and DNS Edit in the apply environment; zone TLS/HSTS settings use Zone Settings permissions. WAF permissions are not used by the current resources. Shared-bucket S3 credentials can access both environment prefixes; use separate state buckets/credentials if stronger environment isolation is required.
+Use provider **read** permissions in plan environments and **edit/write** permissions in apply environments for D1, Workers R2 Storage, and Turnstile Sites. Backend S3 credentials need writes for locking and snapshots even during planning. Install the staging pair only in `staging-plan` and `staging`, and the production pair only in `production-plan` and `production`. For website deployment and custom-domain activation, add the permissions described below. CAA records additionally require zone-scoped DNS Read in the plan environment and DNS Edit in the apply environment. Zone TLS and HSTS settings use Zone Settings permissions.
 
 No secrets belong in Git, environment `.tfvars`, public artifacts, or chat. GitHub needs Environments write permission to configure these settings. Configure required branch checks for **Repository checks**, **OpenTofu checks (no credentials)**, **Workflow lint**, and **Application build and tests**. Fork PR checks have no deployment credentials. Remove unused HCP tokens/variables if you created any previously.
+
+## Migrate the existing shared state
+
+1. Configure the GitHub environment protections and bootstrap both private buckets. Pause website deployments and infrastructure workflows for both environments and confirm that local state writers and in-flight applies have stopped. The running Workers can continue serving traffic during the migration.
+2. In a private operator session, use the old shared-bucket credentials to download each live encrypted state object from `velogroupsets-infra-state`. Confirm that the corresponding `.tflock` objects are absent. Use each new bucket's own credentials to upload the original encrypted bytes to the same key in the matching bucket. Use a conditional put (`If-None-Match: *`) to prevent overwriting state. Retain an independent encrypted backup. Leave old saved plans with the archived bucket and generate fresh plans after the cutover.
+3. Download each destination object again with its new credentials and compare its SHA-256 digest with the source. The byte-for-byte copy preserves state lineage and serial. Keep the existing encryption passphrase for each environment. Verify that each new credential pair can list its own bucket and is denied access to the other new bucket and the old shared bucket.
+4. While workflows remain paused, replace `R2_ACCESS_KEY_ID` and `R2_SECRET_ACCESS_KEY` in the four GitHub environments with the scoped pairs and merge the backend changes. Resume the OpenTofu workflow on `main` with `inspect` for staging and production. Confirm that both states decrypt and contain the expected resources. Then generate fresh plans with approval and review them for unexpected creates, deletes, or replacements before resuming normal deployments. The workflow refuses to plan or apply against missing state.
+5. Revoke the old shared-bucket CI credential after verification and retain the old encrypted state and recovery artifacts under restricted operator access. If verification fails before any write to a new live state key, keep deployments paused and resolve the discrepancy against the verified source copy. After a write, reconcile the latest state lineage and serial before redirecting any writer to the legacy bucket.
 
 ## Plan and apply
 
@@ -117,7 +125,7 @@ No secrets belong in Git, environment `.tfvars`, public artifacts, or chat. GitH
 
 Workflow concurrency `deploy-<environment>` spans planning, approval and apply; it does not cancel an active apply. Backend locking protects against other writers, including local CLI operations. The website deployment workflow uses this same release lock. Review promptly: plans expire after two days, and a newer pending GitHub run can replace an older pending run.
 
-Snapshots use immutable keys under `snapshots/<environment>/<run>/<attempt>/`. They are taken before plans, before applies, and after applies; a first deployment may have no pre-existing state. Live command output is suppressed because provider/backend errors and plan values may be sensitive. Diagnose failures in an authorized private terminal; do not enable `TF_LOG` or upload debug logs publicly. No automated destroy operation is provided. The isolated lock probe's local `terraform_data` apply/destroy does not create Cloudflare resources.
+Snapshots use immutable keys under `snapshots/<environment>/<run>/<attempt>/`. They are taken before plans, before applies, and after applies. The two live environments require existing encrypted state. Live command output is suppressed because provider and backend errors and plan values may be sensitive. Diagnose failures in an authorized private terminal with `TF_LOG` disabled. The isolated lock probe's local `terraform_data` apply and destroy are limited to a disposable state key.
 
 ## Imports, recovery, and remaining work
 

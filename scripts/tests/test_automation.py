@@ -49,6 +49,8 @@ class PlanSafetyTests(unittest.TestCase):
         self.assertNotIn('test-private-state-value', output.getvalue())
         client.put_object.assert_not_called()
         client.delete_object.assert_not_called()
+        client.get_object.assert_called_once_with(Bucket='velogroupsets-infra-state-staging',
+                                                  Key='state/staging/terraform.tfstate')
 
     def test_inspection_rejects_cross_environment_keys_before_reading(self):
         client = Mock()
@@ -103,6 +105,7 @@ class PlanSafetyTests(unittest.TestCase):
         client = Mock()
         client.get_object.return_value = {'Body': io.BytesIO(b'{"encryption_version":"v0"}')}
         snapshot(client, 'staging', '42', '1', 'before-apply')
+        self.assertEqual(client.put_object.call_args.kwargs['Bucket'], 'velogroupsets-infra-state-staging')
         self.assertEqual(client.put_object.call_args.kwargs['IfNoneMatch'], '*')
         self.assertEqual(client.put_object.call_args.kwargs['Key'], 'snapshots/staging/42/1/before-apply.tfstate')
         client.reset_mock()
@@ -111,12 +114,15 @@ class PlanSafetyTests(unittest.TestCase):
             snapshot(client, 'staging', '42', '1', 'before-apply')
         client.put_object.assert_not_called()
 
-    def test_missing_initial_state_is_ok_but_denied_access_is_not(self):
+    def test_missing_migrated_state_and_denied_access_both_fail_closed(self):
         from botocore.exceptions import ClientError
         client = Mock()
         client.get_object.side_effect = ClientError({'Error': {'Code': 'NoSuchKey'}}, 'GetObject')
-        snapshot(client, 'staging', '42', '1', 'before-plan')
+        with self.assertRaisesRegex(ValueError, 'Verify the state migration'):
+            snapshot(client, 'staging', '42', '1', 'before-plan')
         client.put_object.assert_not_called()
+        with patch('infra.tofu'), self.assertRaisesRegex(ValueError, 'Verify the state migration'):
+            inspect_state(client, {}, 'staging', '')
         client.get_object.side_effect = ClientError({'Error': {'Code': 'AccessDenied'}}, 'GetObject')
         with self.assertRaises(ClientError):
             snapshot(client, 'staging', '42', '1', 'before-plan')

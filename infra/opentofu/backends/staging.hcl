@@ -1,4 +1,4 @@
-bucket = "velogroupsets-infra-state"
+bucket = "velogroupsets-infra-state-staging"
 key    = "state/staging/terraform.tfstate"
 region = "auto"
 endpoints = {
