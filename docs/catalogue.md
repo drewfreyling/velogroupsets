@@ -10,6 +10,10 @@ The [Shimano front chainring size review](shimano-front-chainring-sizes.md) fill
 
 The [2018 Campagnolo weight reference review](campagnolo-2018-weights.md) fills eight existing weights: three 170 mm, 50/34T cranksets and five eleven-speed cassettes, using the manufacturer’s explicit weight-reference column.
 
+On 4 December 2026, the owner retired `top_chainring_range_teeth` across all 82 affected records, including the static v1 API. The existing `maximum_chainring_teeth` values, source citations and capacity fields are unchanged. The schema rejects the duplicate field; this is an explicit owner-authorized exception to preserving optional v1 specification fields. See the [chainring size review](shimano-front-chainring-sizes.md#meaning-and-source-selection).
+
+The [Super Record Wireless weight review](campagnolo-wireless-weights.md) fills FC23-SR12 at 585 g for the manufacturer’s 172.5 mm, 45/29T reference, with its crank-mounted bearings and without bottom-bracket cups.
+
 Tailwind CSS is the chosen UI styling system. Astro generates the frontend and compiles pinned Tailwind into static CSS served by Cloudflare; npm dependencies are locked. Use semantic HTML, keyboard-visible focus, responsive layouts, and accessible labels. Keep Tailwind class names in source code or explicit mappings so the build can discover them; do not construct utility class names from arbitrary catalogue values. No runtime CSS CDN is required.
 
 See the [colour and theme guide](design.md) for semantic colour tokens, the dark-mode toggle and contrast requirements.

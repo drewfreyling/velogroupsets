@@ -22,9 +22,10 @@ def fixture():
 
 
 class CatalogueTests(unittest.TestCase):
-    def test_available_clamp_lists_are_rejected_even_without_a_weight(self):
+    def test_retired_specification_fields_are_rejected_even_without_a_weight(self):
         for field in ('available_clamp_diameters_mm', 'handlebar_clamp_diameter_options_mm',
-                      'available_clamp_options', 'available_clamp_range', 'clamp_options'):
+                      'available_clamp_options', 'available_clamp_range', 'clamp_options',
+                      'top_chainring_range_teeth'):
             for weight in (None, 500):
                 with self.subTest(field=field, weight=weight):
                     data = fixture()

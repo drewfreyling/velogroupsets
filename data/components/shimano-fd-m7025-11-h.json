@@ -51,10 +51,6 @@
     "clamp_position": "High clamp",
     "maximum_front_difference_teeth": 10,
     "chainline_mm": 48.8,
-    "maximum_chainring_teeth": 38,
-    "top_chainring_range_teeth": [
-      34,
-      38
-    ]
+    "maximum_chainring_teeth": 38
   }
 }

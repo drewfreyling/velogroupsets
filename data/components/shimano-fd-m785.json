@@ -51,10 +51,6 @@
     ],
     "maximum_chainring_teeth": 44,
     "cable_route": "Dual pull",
-    "top_chainring_range_teeth": [
-      38,
-      44
-    ],
     "chainline_mm": 48.8
   }
 }

@@ -43,10 +43,6 @@
     "maximum_front_difference_teeth": 16,
     "front_speeds": 2,
     "chainline_mm": 44.5,
-    "maximum_chainring_teeth": 52,
-    "top_chainring_range_teeth": [
-      46,
-      52
-    ]
+    "maximum_chainring_teeth": 52
   }
 }

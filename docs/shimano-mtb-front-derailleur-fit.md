@@ -45,7 +45,7 @@ All 34 reviewed columns specify a **66–69° chainstay-angle range**, recorded 
 | FD-M5100-D, FD-M4100-D | 36T |
 | FD-M6020 D/E | 34–38T |
 
-Printed ranges remain endpoint ranges in `top_chainring_range_teeth`; no intermediate tooth-count options are invented. Single values and the explicitly separate 44T/48T choices use `largest_chainring_options_teeth`. The upper supported figure supplies `maximum_chainring_teeth`.
+The upper supported figure is recorded as `maximum_chainring_teeth`. At the owner’s request on 4 December 2026, the duplicate `top_chainring_range_teeth` field was removed; the printed ranges remain in the manufacturer citations and the historical source table above. No intermediate tooth-count options are invented. Single values and explicitly separate 44T/48T choices retain `largest_chainring_options_teeth`.
 
 The manufacturer's **Applicable Top-Mid tooth difference** is separately retained in `applicable_top_middle_difference_teeth`: 10T for the reviewed FD-M9000/FD-M8000 triples and FD-M6000 D/E, and 12T for FD-M770. This is not substituted for the already sourced maximum front chainring difference or total capacity. Existing capacity values remain unchanged.
 

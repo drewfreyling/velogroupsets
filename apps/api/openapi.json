@@ -1719,7 +1719,8 @@
                   "handlebar_clamp_diameter_options_mm",
                   "available_clamp_options",
                   "available_clamp_range",
-                  "clamp_options"
+                  "clamp_options",
+                  "top_chainring_range_teeth"
                 ]
               }
             },

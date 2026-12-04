@@ -36,10 +36,6 @@
     "clamp_diameter_mm": 34.9,
     "swing_type": "Side swing",
     "cable_route": "Front pull",
-    "maximum_chainring_teeth": 38,
-    "top_chainring_range_teeth": [
-      34,
-      38
-    ]
+    "maximum_chainring_teeth": 38
   }
 }

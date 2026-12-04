@@ -45,10 +45,6 @@
     ],
     "maximum_chainring_teeth": 38,
     "cable_route": "Front pull",
-    "top_chainring_range_teeth": [
-      34,
-      38
-    ],
     "chainline_mm": 48.8,
     "chainline_note": "The manufacturer additionally permits a special crankset with its chainline 3 mm outboard; this footnote belongs to this direct-mount column. No new numeric chainline is calculated."
   }

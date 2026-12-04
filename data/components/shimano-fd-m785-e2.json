@@ -44,10 +44,6 @@
     "swing_type": "Top swing",
     "maximum_front_difference_teeth": 14,
     "chainline_mm": 48.8,
-    "maximum_chainring_teeth": 44,
-    "top_chainring_range_teeth": [
-      38,
-      44
-    ]
+    "maximum_chainring_teeth": 44
   }
 }

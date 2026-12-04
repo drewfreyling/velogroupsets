@@ -43,10 +43,6 @@
     "mount": "Braze-on",
     "maximum_front_difference_teeth": 16,
     "chainline_mm": 43.5,
-    "maximum_chainring_teeth": 56,
-    "top_chainring_range_teeth": [
-      50,
-      56
-    ]
+    "maximum_chainring_teeth": 56
   }
 }
