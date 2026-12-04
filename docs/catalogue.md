@@ -8,6 +8,8 @@ The [front derailleur chainline review](front-derailleur-chainlines.md) fills 45
 
 The [Shimano front chainring size review](shimano-front-chainring-sizes.md) fills 96 maximum-chainring references, retaining their manufacturer ranges and discrete options, and adds a qualified BB86 cup-set weight.
 
+The [2018 Campagnolo weight reference review](campagnolo-2018-weights.md) fills eight existing weights: three 170 mm, 50/34T cranksets and five eleven-speed cassettes, using the manufacturer’s explicit weight-reference column.
+
 Tailwind CSS is the chosen UI styling system. Astro generates the frontend and compiles pinned Tailwind into static CSS served by Cloudflare; npm dependencies are locked. Use semantic HTML, keyboard-visible focus, responsive layouts, and accessible labels. Keep Tailwind class names in source code or explicit mappings so the build can discover them; do not construct utility class names from arbitrary catalogue values. No runtime CSS CDN is required.
 
 See the [colour and theme guide](design.md) for semantic colour tokens, the dark-mode toggle and contrast requirements.
@@ -186,7 +188,7 @@ Original Shimano material is preserved by Disraeli Gears: [page 30 introduces th
 | Crankset | FC-A500 | 720 g; 170 mm, 52/42T Biopace; bottom bracket separate |
 | Bottom bracket | BB-A450 | 333 g; set with 113 mm spindle; weight's thread variant unspecified |
 | Front derailleur | FD-A500-B | 115 g; band-on, 28.0–28.6 mm |
-| Rear derailleur | RD-A500 | 279 g; double-chainset version, 28T total capacity |
+| Rear derailleur | RD-A500 | 279 g; SS short cage, double-chainset version, 28T total capacity |
 | Shifters | SL-A500-FCAI | 76 g; seven-speed braze-on downtube lever set, M5 Italian-type bosses |
 | Brake calipers | BR-A500-49 / BR-A500-57 | 326 g per complete 49-type front/rear pair; 57-type weight unknown |
 | Brake levers | BL-A500 | 258 g; pair of aero levers for 23.8–24.2 mm handlebars |
@@ -199,6 +201,12 @@ Original Shimano material is preserved by Disraeli Gears: [page 30 introduces th
 Known weights other than the contributor-measured front hub are manufacturer-listed references, not new measurements or claims about every available option. The rear hub and 57-type brake pair retain unknown weights. BB-A450, CS-HG50, HP-R500 and PD-A550 retain their own component identities; membership is documented by the group specification table, even where a service drawing labels a shared part as another series.
 
 The manual lists FH-HG50 at 436 g **with quick release**; this number is not used. The rear hub is included with `weight_g: null`, pending a sourced weight without its skewer. Its Shimano drawing covers the seven-speed quick-release and nutted variants; the catalogue record describes the quick-release version listed in the group manual, without inferring axle dimensions from a later drawing. The HB-RM50-F front hub uses a contributor-reported weight because the manual's weight does not explicitly establish skewer exclusion. No seatpost is listed on that page. The chain is outside the current component taxonomy. BR-A500-49 and BR-A500-57 have separate front/rear pair records; only the 49-type weight is published in this table.
+
+### RD-A500 cage clarification
+
+On **4 December 2026**, the project owner identified [RD-A500](../data/components/shimano-rd-a500.json) as **SS (short cage)**. The record now includes `specifications.cage: "SS"`; its model number, ID, 279 g manufacturer weight and all four gearing limits remain unchanged.
+
+This cage designation is a contributor clarification. The reviewed [Shimano 1990 dealer manual, printed page 32](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_32.html) and [manufacturer exploded view](https://si.shimano.com/en/pdfs/ev/RD-A500-1052/EV-RD-A500-1052A.pdf) identify the assembly as RD-A500 without an SS suffix. The cage code is not inferred from its capacity, and no new manufacturer model number is invented.
 
 ## Historical Shimano RX100
 
