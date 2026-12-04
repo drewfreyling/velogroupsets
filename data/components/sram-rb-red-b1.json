@@ -8,8 +8,8 @@
   ],
   "type": "brake-calipers",
   "model_number": "RB-RED-B1",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: no compliant weight for this complete assembly and reference configuration has been established.",
+  "weight_g": 240,
+  "weight_description": "2016 manufacturer-listed 240 g reference for the complete front/rear RED 22 AeroLink mechanical rim-brake pair, with SwissStop pads, pad holders and mounting hardware.",
   "technical_document": {
     "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=34",
     "title": "SRAM 2020 spare-parts catalogue, PDF page 34: complete road rim-brake calipers and pad/mounting assemblies",
@@ -20,9 +20,28 @@
       "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=34",
       "title": "SRAM 2020 spare-parts catalogue, PDF page 34: complete road rim-brake calipers and pad/mounting assemblies",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://www.sram.com/en/service/models/rb-red-b1",
+      "title": "SRAM RB-RED-B1 service page: exact model identified as RED 22 Mechanical Brakeset; cartridge pads and front/pair/rear assemblies",
+      "retrieved_on": "2026-12-04"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=50",
+      "title": "Original SRAM 2016 catalogue, PDF/printed page 50: RED 22 AeroLink brakeset, 240 g Pair; complete assembly with SwissStop pads and hardware",
+      "retrieved_on": "2026-12-04"
+    },
+    {
+      "url": "https://www.cykelportalen.dk/wp-content/uploads/SRAM-22-Booklet-April-2014-Web-version.pdf#page=42",
+      "title": "Original SRAM 22 booklet, PDF/printed page 42: matching RED 22 AeroLink 240 g pair reference with SwissStop pads and mechanical hardware",
+      "retrieved_on": "2026-12-04"
     }
   ],
   "specifications": {
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2016 manufacturer catalogue, RED 22 AeroLink pair"
   }
 }

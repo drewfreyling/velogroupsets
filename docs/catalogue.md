@@ -14,6 +14,8 @@ On 4 December 2026, the owner retired `top_chainring_range_teeth` across all 82 
 
 The [Super Record Wireless weight review](campagnolo-wireless-weights.md) fills FC23-SR12 at 585 g for the manufacturer’s 172.5 mm, 45/29T reference, with its crank-mounted bearings and without bottom-bracket cups.
 
+The [SRAM RED reference weight review](sram-red-weight-references.md) fills a 557 g BB30 crankset reference and a 240 g complete AeroLink brake-pair reference from the original 2016 manufacturer catalogue, retaining the actual configuration and publication edition.
+
 Tailwind CSS is the chosen UI styling system. Astro generates the frontend and compiles pinned Tailwind into static CSS served by Cloudflare; npm dependencies are locked. Use semantic HTML, keyboard-visible focus, responsive layouts, and accessible labels. Keep Tailwind class names in source code or explicit mappings so the build can discover them; do not construct utility class names from arbitrary catalogue values. No runtime CSS CDN is required.
 
 See the [colour and theme guide](design.md) for semantic colour tokens, the dark-mode toggle and contrast requirements.
