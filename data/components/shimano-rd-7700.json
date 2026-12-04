@@ -30,6 +30,11 @@
       "url": "https://www.charlie-taylor.net/bikes/library/shimano/2001/large/01Shimano64-65.jpg",
       "title": "Shimano 2001 Bicycle Components, printed page 64: original manufacturer catalogue scan archived by Charlie Taylor",
       "retrieved_on": "2026-11-10"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=98",
+      "title": "Shimano 2005 specification archive, PDF p. 98: RD-7700 rear speeds",
+      "retrieved_on": "2026-12-04"
     }
   ],
   "specifications": {
@@ -38,6 +43,7 @@
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": 14,
     "cage": "SS",
-    "catalogue_capacity_note": "The 2001 catalogue lists 29T total capacity; service instruction SI-5TJ1G lists 26T. The existing service-instruction limit is retained rather than treating the sources as interchangeable."
+    "catalogue_capacity_note": "The 2001 catalogue lists 29T total capacity; service instruction SI-5TJ1G lists 26T. The existing service-instruction limit is retained rather than treating the sources as interchangeable.",
+    "rear_speeds": 9
   }
 }

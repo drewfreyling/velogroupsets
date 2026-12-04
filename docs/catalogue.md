@@ -18,6 +18,8 @@ The [SRAM RED reference weight review](sram-red-weight-references.md) fills a 55
 
 The [Shimano front derailleur information audit](shimano-front-derailleur-audit.md) reviews all 252 Shimano FD records, adds 51 sourced fields across 33 existing records, and lists remaining specification gaps while distinguishing supported alternatives and profile-specific capacities.
 
+The [Shimano rear derailleur information audit](shimano-rear-derailleur-audit.md) reviews all 297 Shimano RD records, fills rear-speed and cage references, and distinguishes remaining scalar gaps from cage-dependent or mode-dependent limits.
+
 Tailwind CSS is the chosen UI styling system. Astro generates the frontend and compiles pinned Tailwind into static CSS served by Cloudflare; npm dependencies are locked. Use semantic HTML, keyboard-visible focus, responsive layouts, and accessible labels. Keep Tailwind class names in source code or explicit mappings so the build can discover them; do not construct utility class names from arbitrary catalogue values. No runtime CSS CDN is required.
 
 See the [colour and theme guide](design.md) for semantic colour tokens, the dark-mode toggle and contrast requirements.
