@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=8",
       "title": "Shimano 2008 specification handbook, PDF page 8: FD-M751 Top gear teeth 44/48T; largest supported front chainring, separate from total capacity",
       "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=8",
+      "title": "Shimano 2008 specification handbook, PDF page 8: FD-M751; chainline: 47.5 / 50mm; exact column reference",
+      "retrieved_on": "2026-12-04"
     }
   ],
   "specifications": {
@@ -43,6 +48,10 @@
     "largest_chainring_options_teeth": [
       44,
       48
+    ],
+    "available_chainlines_mm": [
+      47.5,
+      50
     ]
   }
 }

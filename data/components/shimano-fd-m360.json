@@ -35,6 +35,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=38",
       "title": "Shimano 2014–2015 specification handbook, PDF page 38: FD-M360-6 table column, front 3 speeds; rear 7/8 speeds; 47.5/50 mm chainline options",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=38",
+      "title": "Shimano 2014 specification handbook, PDF page 38: FD-M360-3, FD-M360-6; maximum chainring teeth: 42/48T; exact column reference",
+      "retrieved_on": "2026-12-04"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=12",
+      "title": "Shimano 2012 specification handbook, PDF page 12: FD-M360-3, FD-M360-6; mount: Clamp; exact column reference",
+      "retrieved_on": "2026-12-04"
     }
   ],
   "specifications": {
@@ -47,6 +57,12 @@
     "available_chainlines_mm": [
       47.5,
       50
-    ]
+    ],
+    "maximum_chainring_teeth": 48,
+    "largest_chainring_options_teeth": [
+      42,
+      48
+    ],
+    "mount": "Clamp"
   }
 }

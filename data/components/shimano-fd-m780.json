@@ -30,11 +30,24 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=13",
       "title": "Shimano 2012–2013 specification handbook, PDF page 13: FD-M780 table column, rear 10 speeds; 50 mm chainline",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=7",
+      "title": "Shimano 2012 specification handbook, PDF page 7: FD-M780; front speeds: Triple; mount: Clamp; exact column reference",
+      "retrieved_on": "2026-12-04"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=13",
+      "title": "Shimano 2013 specification handbook, PDF page 13: FD-M780; maximum chainring teeth: 42T; exact column reference",
+      "retrieved_on": "2026-12-04"
     }
   ],
   "specifications": {
     "maximum_front_difference_teeth": 18,
     "rear_speeds": 10,
-    "chainline_mm": 50
+    "chainline_mm": 50,
+    "front_speeds": 3,
+    "maximum_chainring_teeth": 42,
+    "mount": "Clamp"
   }
 }

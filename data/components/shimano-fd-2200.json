@@ -30,12 +30,27 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=101",
       "title": "Shimano 2009 specification handbook, PDF page 101: FD-2200-F table column, front 2 speeds; 43.5 mm chainline",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=101",
+      "title": "Shimano 2009 specification handbook, PDF page 101: FD-2200-B, FD-2200-F; maximum chainring teeth: 50-53T; exact column reference",
+      "retrieved_on": "2026-12-04"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=101",
+      "title": "Shimano 2008 specification handbook, PDF page 101: FD-2200-B, FD-2200-F; mount: Clamp / Braze-on; exact column reference",
+      "retrieved_on": "2026-12-04"
     }
   ],
   "specifications": {
     "rear_speeds": 8,
     "maximum_front_difference_teeth": 16,
     "front_speeds": 2,
-    "chainline_mm": 43.5
+    "chainline_mm": 43.5,
+    "maximum_chainring_teeth": 53,
+    "available_mount_types": [
+      "Clamp",
+      "Braze-on"
+    ]
   }
 }
