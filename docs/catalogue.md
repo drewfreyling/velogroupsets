@@ -40,6 +40,8 @@ See the [colour and theme guide](design.md) for semantic colour tokens, the dark
 
 The catalogue search field, filter selects and buttons remain disabled until the filtering script has restored URL filters and attached its event handlers. This prevents input during page loading from being cleared by initialization. Once ready, the first search input receives focus, including on reload and browser Back/Forward restoration, so typing can start immediately without a click. All component links and records remain readable while filters load and without JavaScript; the no-JavaScript notice explains that filtering requires JavaScript. Browser regression tests delay the catalogue module to check initialization, focus and immediate search after navigation.
 
+The [period Shimano control-weight follow-up](shimano-period-control-weights.md) fills another 15 existing shifter-set weights, retaining exact mounts, dated references and the older SL-AT21 figure.
+
 ## Hierarchy and storage
 
 ```mermaid

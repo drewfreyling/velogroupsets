@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "SL-7310",
-  "weight_g": null,
-  "weight_description": "Weight not yet sourced for the complete left/right SL-7310 braze-on a friction shifter pair. The catalogue’s individual mount-specific figures do not explicitly identify a pair basis; no single-side figure is doubled.",
+  "weight_g": 50,
+  "weight_description": "Complete left/right SL-7310 friction shifter set, braze-on A mount: 50 g in the April 1982 Shimano catalogue, PDF page 30 / printed page 27. The catalogue depicts both levers and their mounting parts, so its model-specific figure is used as the pair weight without doubling. The June 1984 catalogue, PDF page 52 / printed page 51, still lists SL-7310 but does not give its weight; its 61 g SL-7300 band-mount figure is not transferred.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/SL-7300_7310_7311_7321_7322-0443/EV-SL-7300_7310_7311_7321_7322-0443D.pdf",
     "title": "Shimano SL-7310 original manufacturer exploded view: exact assembly and replacement parts",
@@ -25,6 +25,16 @@
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
       "title": "Original Shimano Bicycle System Components, April 1982, PDF page 30 / printed page 27: SL-7310 group membership and reference specifications",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Original Shimano Bicycle System Components, April 1982, PDF page 30 / printed page 27: SL-7310 50 g braze-on A shifter set",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1sLOMGjcPBzkKLw70IicwaOOS7qI4zAAn/view",
+      "title": "Original Shimano Bicycle System Components, June 1984, PDF page 52 / printed page 51: SL-7310 listed without a weight",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

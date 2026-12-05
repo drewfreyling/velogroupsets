@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "ST-M071",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: complete left/right seven-speed combined-control pair. The unqualified ST-M071 mass does not establish a pair basis in this selected source and is not doubled or transferred to ST-M070.",
+  "weight_g": 535,
+  "weight_description": "Complete left/right Deore DX ST-M071 seven-speed Rapidfire combined shifter/brake-lever set, two-finger levers and 22.2 mm handlebar clamps: 535 g in the 1991 Shimano dealer manual, PDF page 59 / printed page 56. The per-model figure is used for the documented complete control set without doubling; the same 535 g figure appears in the 1990 dealer manual, PDF page 47 / printed page 44. The adjacent four-finger ST-M070 has no mass in this table and does not inherit this figure.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1991_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=59",
     "title": "Shimano 1991 dealer product manual, PDF page 59 / printed 56: Deore DX ST-M070 four-finger / ST-M071 two-finger controls, seven-speed indexing and 22.2 mm clamps; the unqualified 535 g figure belongs to ST-M071",
@@ -20,6 +20,16 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1991_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=59",
       "title": "Shimano 1991 dealer product manual, PDF page 59 / printed 56: Deore DX ST-M070 four-finger / ST-M071 two-finger controls, seven-speed indexing and 22.2 mm clamps; the unqualified 535 g figure belongs to ST-M071",
       "retrieved_on": "2026-11-24"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1991_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=59",
+      "title": "Shimano 1991 dealer product manual, PDF page 59 / printed page 56: ST-M071 two-finger complete control-set reference, 535 g",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1990_Dealer_Product_Manual.pdf#page=47",
+      "title": "Shimano 1990 dealer product manual, PDF page 47 / printed page 44: earlier ST-M071 two-finger 535 g reference",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

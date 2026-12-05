@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "SL-7300",
-  "weight_g": null,
-  "weight_description": "Left/right pair: A configuration-specific weight has not yet been sourced.",
+  "weight_g": 61,
+  "weight_description": "Complete left/right SL-7300 friction shifter set, band A mount: 61 g in the June 1984 Shimano catalogue, PDF page 52 / printed page 51. The model-specific figure is used as the pair weight because the catalogue documents the front/rear lever set; it is not doubled.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/SL-7300_7310_7311_7321_7322-0443/EV-SL-7300_7310_7311_7321_7322-0443D.pdf",
     "title": "Shimano SL-7300 exploded view and replacement parts",
@@ -20,9 +20,16 @@
       "url": "https://si.shimano.com/en/pdfs/ev/SL-7300_7310_7311_7321_7322-0443/EV-SL-7300_7310_7311_7321_7322-0443D.pdf",
       "title": "Shimano SL-7300 exploded view and replacement parts",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1sLOMGjcPBzkKLw70IicwaOOS7qI4zAAn/view",
+      "title": "Original Shimano Bicycle System Components, June 1984, PDF page 52 / printed page 51: SL-7300 mount-specific mass and front/rear lever set",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "mount": "Band A",
+    "shift_mode": "Friction"
   }
 }
