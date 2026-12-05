@@ -25,6 +25,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=6",
       "title": "Shimano 2014–2015 specifications, PDF page 6: SL-M610-L 130 g and SL-M610-R 135 g per unit",
       "retrieved_on": "2026-11-19"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=11",
+      "title": "Shimano 2017 specification archive, PDF p. 11: exact SL-M610-L, SL-M610-R control columns; clamp bolt material, compatible rear derailleur type, control type, front mode converter, front speeds, maximum multiple rear shifts, mounting system, optical gear display, rear instant release, rear multi release, rear speeds, rear two way release, shift main lever material, shift release lever material",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=6",
+      "title": "Shimano 2014 specification archive, PDF p. 6: exact SL-M610-L, SL-M610-R control columns; bracket material, shift cable adjustable, shift inner cable material, shift outer casing lever",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -33,6 +43,27 @@
     "left_model": "SL-M610-L",
     "right_model": "SL-M610-R",
     "left_weight_g": 130,
-    "right_weight_g": 135
+    "right_weight_g": 135,
+    "front_speeds": [
+      2,
+      3
+    ],
+    "rear_speeds": 10,
+    "control_type": "RAPIDFIRE PLUS",
+    "shift_main_lever_material": "GFRP & Steel",
+    "mounting_system": "Band clamp",
+    "shift_release_lever_material": "GFRP & Steel",
+    "optical_gear_display": true,
+    "clamp_bolt_material": "Stainless steel",
+    "compatible_rear_derailleur_type": "MTB 10-speed RD",
+    "maximum_multiple_rear_shifts": 3,
+    "rear_multi_release": false,
+    "rear_instant_release": false,
+    "rear_two_way_release": true,
+    "front_mode_converter": true,
+    "bracket_material": "Aluminum",
+    "shift_outer_casing_lever": "OT-SP41",
+    "shift_inner_cable_material": "Stainless steel",
+    "shift_cable_adjustable": true
   }
 }

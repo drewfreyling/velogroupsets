@@ -30,6 +30,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=135",
       "title": "Shimano 2025–2026 v3.5 specifications, PDF page 135 (printed page 132): exact shift/brake control columns, operation, connections and construction",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=135",
+      "title": "Shimano 2025 specification archive, PDF p. 135: exact ST-R9100-L, ST-R9100-R control columns; left model, right model",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=135",
+      "title": "Shimano 2017 specification archive, PDF p. 135: exact ST-R9100-L, ST-R9100-R control columns; optical gear display",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -50,6 +60,9 @@
     "reach_adjustment_type": "Screw",
     "shift_outer_casing_lever": "OT-SP41",
     "shift_outer_casing_rear_derailleur": "OT-RS900",
-    "shift_inner_cable_finish": "Polymer-coated"
+    "shift_inner_cable_finish": "Polymer-coated",
+    "left_model": "ST-R9100-L",
+    "right_model": "ST-R9100-R",
+    "optical_gear_display": false
   }
 }

@@ -20,11 +20,32 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=108",
       "title": "Shimano 2014–2015 specifications, PDF page 108",
       "retrieved_on": "2026-11-07"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=136",
+      "title": "Shimano 2017 specification archive, PDF p. 136: exact ST-5700 control columns; bracket material, brake lever material, brake system, control type, handlebar clamp diameter range mm, optical gear display, shift outer casing lever",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=108",
+      "title": "Shimano 2014 specification archive, PDF p. 108: exact ST-5700 control columns; shift outer casing rear derailleur",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "rear_speeds": 10,
     "front_speeds": 2,
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "control_type": "Dual control",
+    "bracket_material": "GFRP",
+    "brake_system": "New Super SLR",
+    "handlebar_clamp_diameter_range_mm": [
+      23.8,
+      24.2
+    ],
+    "brake_lever_material": "Aluminum",
+    "shift_outer_casing_lever": "OT-SP41",
+    "optical_gear_display": false,
+    "shift_outer_casing_rear_derailleur": "OT-SP41 Sealed"
   }
 }

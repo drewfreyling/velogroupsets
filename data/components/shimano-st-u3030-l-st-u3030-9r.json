@@ -25,12 +25,28 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=95",
       "title": "Shimano 2025–2026 line-up, PDF page 95: drop-bar U3030 listed configuration",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=213",
+      "title": "Shimano 2025 specification archive, PDF p. 213: exact ST-U3030-9R, ST-U3030-L control columns; bracket material, brake system, control type, front speeds, handlebar clamp diameter range mm, reach adjustable, reach adjustment type, shift outer casing lever",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "rear_speeds": 9,
     "weight_basis": "Pair",
     "left_model": "ST-U3030-L",
-    "right_model": "ST-U3030-9R"
+    "right_model": "ST-U3030-9R",
+    "front_speeds": 2,
+    "control_type": "Dual control",
+    "reach_adjustable": true,
+    "bracket_material": "GFRP",
+    "brake_system": "New Super SLR",
+    "handlebar_clamp_diameter_range_mm": [
+      23.8,
+      24.2
+    ],
+    "shift_outer_casing_lever": "OT-SP41",
+    "reach_adjustment_type": "Screw"
   }
 }

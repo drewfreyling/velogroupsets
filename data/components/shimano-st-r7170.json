@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=123",
       "title": "Shimano 2025–2026 v3.5 specifications, PDF page 123 (printed page 120): exact shift/brake control columns, operation, connections and construction",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=123",
+      "title": "Shimano 2025 specification archive, PDF p. 123: exact ST-R7170-L, ST-R7170-R control columns; left model, right model",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -67,6 +72,8 @@
       "BR-R7170"
     ],
     "funnel_bleeding": true,
-    "free_stroke_adjustable": true
+    "free_stroke_adjustable": true,
+    "left_model": "ST-R7170-L",
+    "right_model": "ST-R7170-R"
   }
 }

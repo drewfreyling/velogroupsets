@@ -20,9 +20,40 @@
       "url": "https://si.shimano.com/en/pdfs/ev/SL-7700-1663/EV-SL-7700-1663.pdf",
       "title": "Shimano SL-7700 exploded view and replacement parts",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=140",
+      "title": "Shimano 2025 specification archive, PDF p. 140: exact SL-7700 control columns; compatible rear derailleur type, control type, front speeds, optical gear display, rear instant release, rear multi release, rear speeds, rear two way release, shift cable adjustable, shift main lever material, shift outer casing lever",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=112",
+      "title": "Shimano 2014 specification archive, PDF p. 112: exact SL-7700 control columns; shift inner cable material",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=108",
+      "title": "Shimano 2008 specification archive, PDF p. 108: exact SL-7700 control columns; shift outer casing rear derailleur",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "front_speeds": [
+      2,
+      3
+    ],
+    "rear_speeds": 9,
+    "control_type": "Down tube shifter",
+    "shift_outer_casing_lever": "OT-SP41",
+    "shift_main_lever_material": "Aluminum",
+    "shift_cable_adjustable": false,
+    "optical_gear_display": false,
+    "compatible_rear_derailleur_type": "ROAD 9-speed",
+    "rear_multi_release": false,
+    "rear_instant_release": false,
+    "rear_two_way_release": false,
+    "shift_inner_cable_material": "Stainless steel",
+    "shift_outer_casing_rear_derailleur": "SP40 Sealed"
   }
 }

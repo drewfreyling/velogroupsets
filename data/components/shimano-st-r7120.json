@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=132",
       "title": "Shimano 2025–2026 v3.5 specifications, PDF page 132 (printed page 129): exact shift/brake control columns, operation, connections and construction",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=132",
+      "title": "Shimano 2025 specification archive, PDF p. 132: exact ST-R7120-L, ST-R7120-R control columns; left model, right model",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -61,6 +66,8 @@
     "shift_outer_casing_lever": "OT-SP41",
     "shift_outer_casing_rear_derailleur": "OT-RS900",
     "shift_inner_cable_finish": "OPTISLICK",
-    "maximum_multiple_rear_shifts": 2
+    "maximum_multiple_rear_shifts": 2,
+    "left_model": "ST-R7120-L",
+    "right_model": "ST-R7120-R"
   }
 }

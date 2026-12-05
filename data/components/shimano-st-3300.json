@@ -25,11 +25,28 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=175",
       "title": "Shimano 2005 Trade Sales Support Manual, PDF page 175 / printed page 187: ST-3300 / ST-3304 Dual Control lever table, explicit 445 g/pair weight",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=110",
+      "title": "Shimano 2008 specification archive, PDF p. 110: exact ST-3300 control columns; bracket material, brake lever material, control type, optical gear display, shift outer casing lever, shift outer casing rear derailleur",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=103",
+      "title": "Shimano 2006 specification archive, PDF p. 103: exact ST-3300 control columns; reach adjustable",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "rear_speeds": 8,
     "weight_basis": "Pair",
-    "front_speeds": 2
+    "front_speeds": 2,
+    "control_type": "Dual control",
+    "bracket_material": "Engineering Plastic",
+    "brake_lever_material": "Aluminum",
+    "shift_outer_casing_lever": "SP41",
+    "shift_outer_casing_rear_derailleur": "SP41 Sealed",
+    "optical_gear_display": false,
+    "reach_adjustable": true
   }
 }

@@ -20,10 +20,26 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_LINE-UP_CHART.pdf#page=24",
       "title": "Shimano 2008 line-up chart, PDF page 24: Tiagra 4500 and listed component options",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=110",
+      "title": "Shimano 2008 specification archive, PDF p. 110: exact ST-4500 control columns; available front speeds, bracket material, brake lever material, control type, front speed reference note, optical gear display, shift outer casing lever, shift outer casing rear derailleur",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "rear_speeds": 9,
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "control_type": "Dual control",
+    "bracket_material": "Engineering Plastic",
+    "brake_lever_material": "Aluminum",
+    "shift_outer_casing_lever": "SP41",
+    "shift_outer_casing_rear_derailleur": "SP41 Sealed",
+    "optical_gear_display": true,
+    "available_front_speeds": [
+      2,
+      3
+    ],
+    "front_speed_reference_note": "The 2008 manufacturer handbook groups double/triple front-control variants under ST-4500. This record does not select the actual left-hand variant, so that family row supplies supported alternatives rather than an unconditional front-speed count."
   }
 }

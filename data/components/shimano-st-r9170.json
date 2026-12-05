@@ -40,6 +40,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=69",
       "title": "Shimano line-up, PDF page 69: exact control in the documented 2×11-speed reference build",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=124",
+      "title": "Shimano 2025 specification archive, PDF p. 124: exact ST-R9170-L, ST-R9170-R control columns; left model, right model",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=233",
+      "title": "Shimano 2017 specification archive, PDF p. 233: exact ST-R9170-R control columns; compatible rear derailleur type",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -75,6 +85,9 @@
     "funnel_bleeding": true,
     "free_stroke_adjustable": true,
     "front_speeds": 2,
-    "rear_speeds": 11
+    "rear_speeds": 11,
+    "left_model": "ST-R9170-L",
+    "right_model": "ST-R9170-R",
+    "compatible_rear_derailleur_type": "Road 11speed"
   }
 }

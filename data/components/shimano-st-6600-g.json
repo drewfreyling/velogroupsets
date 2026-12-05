@@ -20,12 +20,24 @@
       "url": "https://sportresort.ru/pdf/eng2008_Consumer_Road.pdf#page=9",
       "title": "Shimano 2008 Road consumer catalogue, PDF page 9: Ultegra SL and shared components, including separate hub/skewer weights (archived manufacturer PDF)",
       "retrieved_on": "2026-11-07"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=109",
+      "title": "Shimano 2008 specification archive, PDF p. 109: exact ST-6600-G control columns; bracket material, brake lever material, brake system, control type, optical gear display, shift outer casing lever, shift outer casing rear derailleur",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "rear_speeds": 10,
     "front_speeds": 2,
     "finish": "Ice grey",
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "control_type": "Dual control",
+    "bracket_material": "Engineering Plastic",
+    "brake_system": "Super SLR",
+    "brake_lever_material": "Aluminum",
+    "shift_outer_casing_lever": "SP41",
+    "shift_outer_casing_rear_derailleur": "SP41 Sealed",
+    "optical_gear_display": false
   }
 }

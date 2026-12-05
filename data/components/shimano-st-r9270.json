@@ -35,6 +35,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=49",
       "title": "Shimano line-up, PDF page 49: exact control in the documented 2×12-speed reference build",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=123",
+      "title": "Shimano 2025 specification archive, PDF p. 123: exact ST-R9270-L, ST-R9270-R control columns; left model, right model",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -73,6 +78,8 @@
     "funnel_bleeding": true,
     "free_stroke_adjustable": true,
     "servo_wave": true,
-    "front_speeds": 2
+    "front_speeds": 2,
+    "left_model": "ST-R9270-L",
+    "right_model": "ST-R9270-R"
   }
 }

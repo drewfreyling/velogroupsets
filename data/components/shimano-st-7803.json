@@ -25,9 +25,15 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=133",
       "title": "Shimano 2006 Trade Sales Support Manual, PDF page 133: ST-7803 reference weight and configuration",
       "retrieved_on": "2026-11-16"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=108",
+      "title": "Shimano 2008 specification archive, PDF p. 108: exact ST-7803 control columns; front speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "front_speeds": 3
   }
 }

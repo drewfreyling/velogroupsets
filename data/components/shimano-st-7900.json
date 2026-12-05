@@ -25,11 +25,29 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=107",
       "title": "Shimano 2014 specifications, PDF page 107 / printed page 104: ST-7900 379 g/pair",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=107",
+      "title": "Shimano 2014 specification archive, PDF p. 107: exact ST-7900 control columns; bracket material, brake lever material, brake system, control type, handlebar clamp diameter range mm, optical gear display, reach adjustable, reach adjustment type, shift outer casing lever, shift outer casing rear derailleur",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
     "rear_speeds": 10,
-    "front_speeds": 2
+    "front_speeds": 2,
+    "control_type": "Dual control",
+    "reach_adjustable": true,
+    "bracket_material": "CFRP",
+    "brake_system": "New Super SLR",
+    "handlebar_clamp_diameter_range_mm": [
+      23.8,
+      24.2
+    ],
+    "brake_lever_material": "Carbon",
+    "shift_outer_casing_lever": "OT-SP41",
+    "reach_adjustment_type": "Screw",
+    "shift_outer_casing_rear_derailleur": "OT-SP41 Sealed",
+    "optical_gear_display": false
   }
 }

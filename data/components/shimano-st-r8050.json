@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=125",
       "title": "Shimano 2025–2026 v3.5 specifications, PDF page 125 (printed page 122): exact shift/brake control columns, operation, connections and construction",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=125",
+      "title": "Shimano 2025 specification archive, PDF p. 125: exact ST-R8050-L, ST-R8050-R control columns; left model, right model",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -56,6 +61,8 @@
     "remote_switch": true,
     "electric_button_material": "GFRP",
     "brake_actuation": "Cable",
-    "brake_system": "SLR-EV"
+    "brake_system": "SLR-EV",
+    "left_model": "ST-R8050-L",
+    "right_model": "ST-R8050-R"
   }
 }

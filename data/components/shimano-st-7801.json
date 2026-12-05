@@ -25,10 +25,23 @@
       "url": "https://sportresort.ru/pdf/eng2008_Consumer_Road.pdf#page=7",
       "title": "Shimano 2008 Road consumer catalogue, PDF page 7: Dura-Ace 7800",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=108",
+      "title": "Shimano 2008 specification archive, PDF p. 108: exact ST-7801 control columns; bracket material, brake lever material, brake system, control type, front speeds, optical gear display, shift outer casing lever, shift outer casing rear derailleur",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "rear_speeds": 10,
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "front_speeds": 2,
+    "control_type": "Dual control",
+    "bracket_material": "Engineering Composite",
+    "brake_system": "Super SLR",
+    "brake_lever_material": "Aluminum",
+    "shift_outer_casing_lever": "SP41",
+    "shift_outer_casing_rear_derailleur": "SP41 Sealed",
+    "optical_gear_display": true
   }
 }

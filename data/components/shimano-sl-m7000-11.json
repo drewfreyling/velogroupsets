@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=19",
       "title": "Shimano 2025–2026 specifications, PDF page 19: SL-M7000-L 130 g and SL-M7000-11-R 135 g per unit",
       "retrieved_on": "2026-11-19"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=19",
+      "title": "Shimano 2025 specification archive, PDF p. 19: exact SL-M7000-11-R, SL-M7000-L control columns; bracket material, clamp bolt material, compatible rear derailleur type, control type, front mode converter, maximum multiple rear shifts, mounting system, optical gear display options, rear instant release, rear multi release, rear two way release, shift cable adjustable, shift main lever material, shift outer casing lever, shift release lever material",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -38,6 +43,24 @@
     "left_model": "SL-M7000-L",
     "right_model": "SL-M7000-11-R",
     "left_weight_g": 130,
-    "right_weight_g": 135
+    "right_weight_g": 135,
+    "control_type": "RAPIDFIRE PLUS",
+    "mounting_system": "Band clamp",
+    "bracket_material": "Aluminum",
+    "shift_outer_casing_lever": "OT-SP41",
+    "shift_main_lever_material": "Steel+GFRP",
+    "optical_gear_display_options": [
+      "With (removable)",
+      "Without"
+    ],
+    "shift_release_lever_material": "Steel+GFRP",
+    "shift_cable_adjustable": true,
+    "clamp_bolt_material": "Stainless steel",
+    "compatible_rear_derailleur_type": "MTB 11-speed",
+    "maximum_multiple_rear_shifts": 3,
+    "rear_multi_release": false,
+    "rear_instant_release": false,
+    "rear_two_way_release": true,
+    "front_mode_converter": false
   }
 }

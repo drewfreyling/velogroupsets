@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2017_TRADE_SALES_SUPPORT_MANUAL.pdf#page=36",
       "title": "Shimano 2017 TSS manual, PDF/printed page 36: SLX eleven-speed shifter mount variants and FC-M7000-11-1 crankset gearing and weights without BB",
       "retrieved_on": "2026-11-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=9",
+      "title": "Shimano 2017 specification archive, PDF p. 9: exact SL-M7000-11-B-IR, SL-M7000-B-IL control columns; compatible rear derailleur type, control type, front mode converter, maximum multiple rear shifts, optical gear display, rear instant release, rear multi release, rear two way release, shift main lever material, shift release lever material",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -36,6 +41,16 @@
     "right_weight_g": 127,
     "rear_speeds": 11,
     "front_speeds": 2,
-    "mounting_system": "I-spec B"
+    "mounting_system": "I-spec B",
+    "control_type": "RAPIDFIRE PLUS",
+    "shift_main_lever_material": "GFRP & Steel",
+    "shift_release_lever_material": "GFRP & Steel",
+    "optical_gear_display": false,
+    "compatible_rear_derailleur_type": "MTB 11-speed",
+    "maximum_multiple_rear_shifts": 3,
+    "rear_multi_release": false,
+    "rear_instant_release": false,
+    "rear_two_way_release": true,
+    "front_mode_converter": false
   }
 }

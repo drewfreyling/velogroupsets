@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=131",
       "title": "Shimano 2025–2026 v3.5 specifications, PDF page 131 (printed page 128): exact shift/brake control columns, operation, connections and construction",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=142",
+      "title": "Shimano 2017 specification archive, PDF p. 142: exact ST-R8020-L, ST-R8020-R control columns; compatible rear derailleur type, front mode converter, rear instant release, rear multi release, rear two way release",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -64,6 +69,11 @@
     "shift_inner_cable_finish": "Polymer-coated",
     "maximum_multiple_rear_shifts": 2,
     "free_stroke_adjustable": true,
-    "servo_wave": true
+    "servo_wave": true,
+    "compatible_rear_derailleur_type": "Road 11-speed RD",
+    "rear_multi_release": false,
+    "rear_instant_release": false,
+    "rear_two_way_release": false,
+    "front_mode_converter": false
   }
 }

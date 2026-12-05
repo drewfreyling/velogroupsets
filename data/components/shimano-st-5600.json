@@ -20,10 +20,27 @@
       "url": "https://sportresort.ru/pdf/eng2008_Consumer_Road.pdf#page=11",
       "title": "Shimano 2008 Road consumer catalogue, PDF page 11: 105 5600 reference weights, including separate hub/skewer weights",
       "retrieved_on": "2026-11-07"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=110",
+      "title": "Shimano 2008 specification archive, PDF p. 110: exact ST-5600 control columns; available front speeds, bracket material, brake lever material, brake system, control type, front speed reference note, optical gear display, shift outer casing lever, shift outer casing rear derailleur",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "rear_speeds": 10,
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "control_type": "Dual control",
+    "bracket_material": "Engineering Plastic",
+    "brake_system": "Super SLR",
+    "brake_lever_material": "Aluminum",
+    "shift_outer_casing_lever": "SP41",
+    "shift_outer_casing_rear_derailleur": "SP41 Sealed",
+    "optical_gear_display": false,
+    "available_front_speeds": [
+      2,
+      3
+    ],
+    "front_speed_reference_note": "The 2008 manufacturer handbook groups double/triple front-control variants under ST-5600. This record does not select the actual left-hand variant, so that family row supplies supported alternatives rather than an unconditional front-speed count."
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "shimano-st-m775",
   "slug": "st-m775",
-  "name": "Deore XT 3\u00d79 combined hydraulic shift/brake pair",
+  "name": "Deore XT 3×9 combined hydraulic shift/brake pair",
   "manufacturer_id": "shimano",
   "groupset_ids": [
     "shimano-deore-xt-m770"
@@ -30,12 +30,27 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=192",
       "title": "Shimano 2008 Trade Support Manual, PDF/printed page 192: complete triple-front/nine-speed-rear Shift Lever Set columns, ST-M770 454 g and ST-M775 526 g; hydraulic lever table explicitly labels pair weight",
       "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=16",
+      "title": "Shimano 2008 specification archive, PDF p. 16: exact ST-M775 control columns; bracket material, control type, front shift mode, optical gear display, rear instant release, rear multi release, rear shift mode, rear two way release, shift cable adjustable, shift outer casing lever",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
     "front_speeds": 3,
     "rear_speeds": 9,
-    "brake_compatibility": "Hydraulic disc brake"
+    "brake_compatibility": "Hydraulic disc brake",
+    "control_type": "Dual control",
+    "bracket_material": "Aluminum",
+    "shift_outer_casing_lever": "SP41 sealed",
+    "shift_cable_adjustable": true,
+    "optical_gear_display": true,
+    "rear_multi_release": true,
+    "rear_instant_release": true,
+    "rear_two_way_release": false,
+    "front_shift_mode": "3-speed SIS",
+    "rear_shift_mode": "9-speed SIS"
   }
 }
