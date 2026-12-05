@@ -25,12 +25,25 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-M590-2926/EV-FC-M590-2926B.pdf#page=1",
       "title": "Shimano FC-M590 exploded view, PDF page 1: 104 / 64 mm bolt circle diameters",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=81",
+      "title": "Shimano 2013 specification archive, PDF p. 81: exact FC-M590 column; chainring choices, chainline, chain reference, front speeds, rear speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "bolt_circle_diameters_mm": [
       104,
       64
-    ]
+    ],
+    "available_chainring_combinations": [
+      "44/32/22T",
+      "48/36/26T"
+    ],
+    "chainline_mm": 50,
+    "compatible_chain": "Super Narrow HG for 9-speed",
+    "front_speeds": 3,
+    "rear_speeds": 9
   }
 }

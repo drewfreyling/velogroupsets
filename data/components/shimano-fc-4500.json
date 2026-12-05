@@ -25,10 +25,20 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-4500-2593/EV-FC-4500-2593B.pdf#page=1",
       "title": "Shimano FC-4500 exploded view, PDF page 1: 130 mm bolt circle diameter",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=120",
+      "title": "Shimano 2008 specification archive, PDF p. 120: exact FC-4500 column; chainring choices, chain reference, front speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "rear_speeds": 9,
-    "bolt_circle_diameter_mm": 130
+    "bolt_circle_diameter_mm": 130,
+    "available_chainring_combinations": [
+      "52/39T"
+    ],
+    "compatible_chain": "Super Narrow HG for 9-speed",
+    "front_speeds": 2
   }
 }

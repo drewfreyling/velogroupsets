@@ -30,6 +30,11 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-M960-2152/EV-FC-M960-2152D.pdf#page=1",
       "title": "Shimano FC-M960 exploded view, PDF page 1: 146 / 102 / 64 mm bolt circle diameters",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=48",
+      "title": "Shimano 2006 specification archive, PDF p. 48: exact FC-M960 column; chainring choices, chain reference, front speeds, rear speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -37,6 +42,13 @@
       146,
       102,
       64
-    ]
+    ],
+    "available_chainring_combinations": [
+      "44/32/22T",
+      "44/32/24T"
+    ],
+    "compatible_chain": "Super Narrow HG for 9-speed",
+    "front_speeds": 3,
+    "rear_speeds": 9
   }
 }

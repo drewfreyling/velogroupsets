@@ -36,6 +36,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=307",
       "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 307: exact FC-R9100 column, gearing, chain reference, chainline, Q-factor and available crank lengths",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=165",
+      "title": "Shimano 2025 specification archive, PDF p. 165: exact FC-R9100 column; chainring choices, HOLLOWTECH II designation, spider arms",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -59,6 +64,15 @@
       175,
       177.5,
       180
-    ]
+    ],
+    "available_chainring_combinations": [
+      "50/34T",
+      "52/36T",
+      "53/39T",
+      "54/42T",
+      "55/42T"
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "chainring_spider_arms": 4
   }
 }

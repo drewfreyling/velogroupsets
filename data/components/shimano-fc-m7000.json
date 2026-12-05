@@ -35,6 +35,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=257",
       "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 257: exact FC-M7000-11-2 column, rear speeds, compatible chain, chainline and Q-factor",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=63",
+      "title": "Shimano 2017 specification archive, PDF p. 63: exact FC-M7000-11-2 column; chainring choices, available arm lengths, HOLLOWTECH II designation",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -53,6 +58,16 @@
     "chainline_mm": 48.8,
     "q_factor_mm": 176,
     "compatible_chain": "HG-X11",
-    "rear_speeds": 11
+    "rear_speeds": 11,
+    "available_chainring_combinations": [
+      "38/28T",
+      "36/26T",
+      "34/24T"
+    ],
+    "available_crank_lengths_mm": [
+      170,
+      175
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II"
   }
 }

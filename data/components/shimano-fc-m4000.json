@@ -25,12 +25,30 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-M4000-3659/EV-FC-M4000-3659.pdf#page=1",
       "title": "Shimano FC-M4000 exploded view, PDF page 1: 96 / 64 mm bolt circle diameters",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=67",
+      "title": "Shimano 2017 specification archive, PDF p. 67: exact FC-M4000 column; chainring choices, available arm lengths, chainline, chain reference, front speeds, Q-factor, rear speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "bolt_circle_diameters_mm": [
       96,
       64
-    ]
+    ],
+    "available_chainring_combinations": [
+      "40/30/22T"
+    ],
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      175
+    ],
+    "chainline_mm": 50,
+    "compatible_chain": "HG 9-speed",
+    "front_speeds": 3,
+    "q_factor_mm": 179.8,
+    "rear_speeds": 9
   }
 }

@@ -41,12 +41,37 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-U6040-4854/EV-FC-U6040-4854.pdf#page=1",
       "title": "Shimano FC-U6040-2 exploded view, PDF page 1: explicit chainring bolt circle diameters",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=230",
+      "title": "Shimano 2025 specification archive, PDF p. 230: exact FC-U6040-2 column; chainring choices, available arm lengths, HOLLOWTECH II designation, chainline, spider arms, chain reference, front speeds, Q-factor, rear speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "bolt_circle_diameters_mm": [
       110,
       80
+    ],
+    "available_chainring_combinations": [
+      "46/32T",
+      "50/34T"
+    ],
+    "available_crank_lengths_mm": [
+      170,
+      172.5,
+      175
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "chainline_mm": 47,
+    "chainring_spider_arms": 4,
+    "compatible_chain": "LINKGLIDE, HG 11-speed",
+    "front_speeds": 2,
+    "q_factor_mm": 152,
+    "rear_speeds": [
+      9,
+      10,
+      11
     ]
   }
 }

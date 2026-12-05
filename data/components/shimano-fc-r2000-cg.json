@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=310",
       "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 310: exact FC-R2000-CG column, manufacturer series, gearing, crank lengths and geometry",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=169",
+      "title": "Shimano 2025 specification archive, PDF p. 169: exact FC-R2000-CG column; chainring choices",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -44,6 +49,9 @@
     "compatible_chain": "HG 8-speed",
     "chainring_spider_arms": 4,
     "chain_guard_included": true,
-    "bolt_circle_diameter_mm": 110
+    "bolt_circle_diameter_mm": 110,
+    "available_chainring_combinations": [
+      "50/34T"
+    ]
   }
 }

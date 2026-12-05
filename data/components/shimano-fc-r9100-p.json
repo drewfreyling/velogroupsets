@@ -36,6 +36,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=307",
       "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 307: exact FC-R9100-P column, gearing, chain reference, chainline, Q-factor and available crank lengths",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=170",
+      "title": "Shimano 2017 specification archive, PDF p. 170: exact FC-R9100-P column; chainring choices, HOLLOWTECH II designation",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -55,6 +60,12 @@
       170,
       172.5,
       175
-    ]
+    ],
+    "available_chainring_combinations": [
+      "53/39T",
+      "52/36T",
+      "50/34T"
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II"
   }
 }

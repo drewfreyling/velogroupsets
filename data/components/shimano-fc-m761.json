@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=54",
       "title": "Shimano 2005 specification handbook, PDF page 54: FC-M761 exact PCD table column",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=49",
+      "title": "Shimano 2006 specification archive, PDF p. 49: exact FC-M761 column; chainring choices, chain reference, rear speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -40,6 +45,12 @@
     "bolt_circle_diameters_mm": [
       104,
       64
-    ]
+    ],
+    "available_chainring_combinations": [
+      "48/36/26T",
+      "44/32/22T"
+    ],
+    "compatible_chain": "Super Narrow HG for 9-speed",
+    "rear_speeds": 9
   }
 }

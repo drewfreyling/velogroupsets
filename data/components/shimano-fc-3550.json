@@ -25,10 +25,27 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-3550-3413/EV-FC-3550-3413.pdf#page=1",
       "title": "Shimano FC-3550 exploded view, PDF page 1: explicit chainring bolt circle diameters",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=128",
+      "title": "Shimano 2014 specification archive, PDF p. 128: exact FC-3550 column; chainring choices, available arm lengths, chainline, chain reference, front speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "rear_speeds": 9,
-    "bolt_circle_diameter_mm": 110
+    "bolt_circle_diameter_mm": 110,
+    "available_chainring_combinations": [
+      "46/34T",
+      "50/34T"
+    ],
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      175
+    ],
+    "chainline_mm": 43.5,
+    "compatible_chain": "HG 9-speed",
+    "front_speeds": 2
   }
 }

@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=119",
       "title": "Shimano 2008 specification handbook, PDF page 119: FC-6650-G exact PCD table column",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=119",
+      "title": "Shimano 2008 specification archive, PDF p. 119: exact FC-6650-G column; chainring choices, HOLLOWTECH II designation, chain reference",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -36,6 +41,11 @@
     "front_speeds": 2,
     "rear_speeds": 10,
     "finish": "Ice grey",
-    "bolt_circle_diameter_mm": 110
+    "bolt_circle_diameter_mm": 110,
+    "available_chainring_combinations": [
+      "50/34T"
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "compatible_chain": "Super Narrow HG for 10-speed"
   }
 }

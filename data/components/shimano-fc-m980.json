@@ -30,12 +30,26 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-M980-3086/EV-FC-M980-3086A.pdf#page=1",
       "title": "Shimano FC-M980 exploded view, PDF page 1: explicit chainring bolt circle diameters",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=49",
+      "title": "Shimano 2014 specification archive, PDF p. 49: exact FC-M980 column; available arm lengths, HOLLOWTECH II designation, chain reference, rear speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "bolt_circle_diameters_mm": [
       104,
       64
-    ]
+    ],
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      175,
+      180
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "compatible_chain": "HG-X 10-speed",
+    "rear_speeds": 10
   }
 }

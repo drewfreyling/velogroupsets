@@ -20,6 +20,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=205",
       "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed page 205: FC-M665, 999 g total including BB, 175 mm, 36/22T; matching SM-BB70 93 g including spacers",
       "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=80",
+      "title": "Shimano 2013 specification archive, PDF p. 80: exact FC-M665 column; chainring choices, chain reference",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -40,6 +45,10 @@
     "bolt_circle_diameters_mm": [
       104,
       64
-    ]
+    ],
+    "available_chainring_combinations": [
+      "36/22T"
+    ],
+    "compatible_chain": "Super Narrow HG for 9-speed"
   }
 }

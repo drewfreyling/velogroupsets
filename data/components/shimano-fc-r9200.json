@@ -30,6 +30,11 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-R9200-4809/EV-FC-R9200-4809A.pdf#page=1",
       "title": "Shimano FC-R9200 exploded view, PDF page 1: 110 mm bolt circle diameter",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=165",
+      "title": "Shimano 2025 specification archive, PDF p. 165: exact FC-R9200 column; chainring choices, available arm lengths, HOLLOWTECH II designation, chainline, spider arms, chain reference, front speeds, Q-factor, rear speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -39,6 +44,28 @@
       34
     ],
     "includes_bottom_bracket": false,
-    "bolt_circle_diameter_mm": 110
+    "bolt_circle_diameter_mm": 110,
+    "available_chainring_combinations": [
+      "46/36T",
+      "50/34T",
+      "52/36T",
+      "54/40T"
+    ],
+    "available_crank_lengths_mm": [
+      160,
+      165,
+      167.5,
+      170,
+      172.5,
+      175,
+      177.5
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "chainline_mm": 44.5,
+    "chainring_spider_arms": 4,
+    "compatible_chain": "HG 12-speed",
+    "front_speeds": 2,
+    "q_factor_mm": 148,
+    "rear_speeds": 12
   }
 }

@@ -35,6 +35,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=291",
       "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 291: exact FC-RX600-11 column, gearing, chain reference, chainline, Q-factor and available crank lengths",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=118",
+      "title": "Shimano 2025 specification archive, PDF p. 118: exact FC-RX600-11 column; chainring choices, spider arms",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -59,6 +64,10 @@
       170,
       172.5,
       175
-    ]
+    ],
+    "available_chainring_combinations": [
+      "46/30T"
+    ],
+    "chainring_spider_arms": 4
   }
 }

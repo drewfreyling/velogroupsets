@@ -41,6 +41,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=256",
       "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 256: exact FC-M9000-1 column, rear speeds, compatible chain, chainline and Q-factor",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=62",
+      "title": "Shimano 2017 specification archive, PDF p. 62: exact FC-M9000-1 column; available arm lengths, HOLLOWTECH II designation",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -55,6 +60,11 @@
     "chainline_mm": 50.4,
     "q_factor_mm": 158,
     "compatible_chain": "HG-X11",
-    "rear_speeds": 11
+    "rear_speeds": 11,
+    "available_crank_lengths_mm": [
+      170,
+      175
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II"
   }
 }

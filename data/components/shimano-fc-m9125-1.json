@@ -23,13 +23,18 @@
     },
     {
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=49",
-      "title": "Shimano 2025\u20132026 specifications v3.5, PDF page 49 / printed page 46: FC-M9125-1, 578 g at 170 mm with 32T, without bottom bracket",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 49 / printed page 46: FC-M9125-1, 578 g at 170 mm with 32T, without bottom bracket",
       "retrieved_on": "2026-11-28"
     },
     {
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=7",
-      "title": "Shimano 2025\u20132026 line-up v3.3, PDF page 7 / printed page 5: M9100 1\u00d712 range explicitly lists FC-M9125-1, 32T/34T",
+      "title": "Shimano 2025–2026 line-up v3.3, PDF page 7 / printed page 5: M9100 1×12 range explicitly lists FC-M9125-1, 32T/34T",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=49",
+      "title": "Shimano 2025 specification archive, PDF p. 49: exact FC-M9125-1 column; chainring choices, available arm lengths, HOLLOWTECH II designation, spider arms, chain reference, Q-factor",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -41,6 +46,19 @@
     "front_speeds": 1,
     "rear_speeds": 12,
     "chainring_mount": "Direct mount",
-    "chain_line_mm": 55
+    "chain_line_mm": 55,
+    "available_chainring_combinations": [
+      "32T",
+      "34T"
+    ],
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      175
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "chainring_spider_arms": 4,
+    "compatible_chain": "HG 12-speed",
+    "q_factor_mm": 174
   }
 }

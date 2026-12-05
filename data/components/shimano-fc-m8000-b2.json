@@ -30,6 +30,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=257",
       "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 257: exact FC-M8000-B2 column, rear speeds, compatible chain, chainline and Q-factor",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=53",
+      "title": "Shimano 2025 specification archive, PDF p. 53: exact FC-M8000-B2 column; chainring choices, available arm lengths, HOLLOWTECH II designation, spider arms",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -47,6 +52,16 @@
       64
     ],
     "q_factor_mm": 176,
-    "compatible_chain": "HG-X11"
+    "compatible_chain": "HG-X11",
+    "available_chainring_combinations": [
+      "34/24T",
+      "36/26T"
+    ],
+    "available_crank_lengths_mm": [
+      170,
+      175
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "chainring_spider_arms": 4
   }
 }

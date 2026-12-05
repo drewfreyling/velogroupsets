@@ -25,10 +25,26 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-3301-2406/EV-FC-3301-2406.pdf#page=1",
       "title": "Shimano FC-3301 exploded view, PDF page 1: 130 mm bolt circle diameter",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=120",
+      "title": "Shimano 2008 specification archive, PDF p. 120: exact FC-3301 column; chain reference",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=111",
+      "title": "Shimano 2006 specification archive, PDF p. 111: exact FC-3301 column; chainring choices, front speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "rear_speeds": 8,
-    "bolt_circle_diameter_mm": 130
+    "bolt_circle_diameter_mm": 130,
+    "compatible_chain": "HG",
+    "available_chainring_combinations": [
+      "52/39T",
+      "50/39T"
+    ],
+    "front_speeds": 2
   }
 }

@@ -24,6 +24,8 @@ The [Shimano brake and bottom-bracket weight audit](shimano-brake-bottom-bracket
 
 The [2005 Shimano hub weight review](shimano-2005-hub-weight-references.md) fills HB-M510/FH-M510, adds the distinct HB-M800A and resolves BB-7703 and BR-R600 with explicit manufacturer assembly references.
 
+The [Shimano crankset information audit](shimano-crankset-information-audit.md) fills 572 specification fields across 143 existing cranksets, preserving weighed configurations and distinguishing available ring/arm options from actual weight references.
+
 Tailwind CSS is the chosen UI styling system. Astro generates the frontend and compiles pinned Tailwind into static CSS served by Cloudflare; npm dependencies are locked. Use semantic HTML, keyboard-visible focus, responsive layouts, and accessible labels. Keep Tailwind class names in source code or explicit mappings so the build can discover them; do not construct utility class names from arbitrary catalogue values. No runtime CSS CDN is required.
 
 See the [colour and theme guide](design.md) for semantic colour tokens, the dark-mode toggle and contrast requirements.

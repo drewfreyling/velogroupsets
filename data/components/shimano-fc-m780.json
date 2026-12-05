@@ -30,12 +30,31 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2017_TRADE_SALES_SUPPORT_MANUAL.pdf#page=296",
       "title": "Shimano 2017 TSS manual, page 296: exact FC-M780 P.C.D. row, 104/64 mm",
       "retrieved_on": "2026-11-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=50",
+      "title": "Shimano 2014 specification archive, PDF p. 50: exact FC-M780 column; chainring choices, available arm lengths, HOLLOWTECH II designation, chainline, chain reference, front speeds, rear speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "bolt_circle_diameters_mm": [
       104,
       64
-    ]
+    ],
+    "available_chainring_combinations": [
+      "42/32/24T"
+    ],
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      175,
+      180
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "chainline_mm": 50,
+    "compatible_chain": "HG-X 10-speed",
+    "front_speeds": 3,
+    "rear_speeds": 10
   }
 }

@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=165",
       "title": "Shimano 2025–2026 specifications, PDF page 165 / printed page 162: FC-R8100 exact 110 mm PCD column",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=165",
+      "title": "Shimano 2025 specification archive, PDF p. 165: exact FC-R8100 column; chainring choices, available arm lengths, HOLLOWTECH II designation, chainline, spider arms, chain reference, front speeds, Q-factor",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -40,6 +45,24 @@
       34
     ],
     "includes_bottom_bracket": false,
-    "bolt_circle_diameter_mm": 110
+    "bolt_circle_diameter_mm": 110,
+    "available_chainring_combinations": [
+      "46/36T",
+      "50/34T",
+      "52/36T"
+    ],
+    "available_crank_lengths_mm": [
+      160,
+      165,
+      170,
+      172.5,
+      175
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "chainline_mm": 44.5,
+    "chainring_spider_arms": 4,
+    "compatible_chain": "HG 12-speed",
+    "front_speeds": 2,
+    "q_factor_mm": 148
   }
 }
