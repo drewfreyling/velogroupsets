@@ -112,7 +112,7 @@ These links are indexed for later source review; they were not audited as part o
 - [1987 Shimano](https://vintagecannondale.com/cannondale/shimano/1987%20Shimano.pdf)
 - [shimano78](https://vintagecannondale.com/cannondale/shimano/shimano78.pdf)
 - [2021 SHIMANO MTB PRODUCT GUIDE USA](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf)
-- [2021 Entry Catalog ENG v01](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf)
+- [2021 Entry Catalog ENG v01](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf) — [entry-level/MTB review](shimano-2021-entry-catalogue.md): 30 new components, 27 specification fields and documented weight limitations.
 - [2021 DC Ebike US 0820h](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_DC_Ebike_US_0820h.pdf)
 - [2020 PRO Catalog](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2020_PRO_Catalog.pdf)
 

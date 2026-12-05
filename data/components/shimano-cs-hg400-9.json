@@ -4,7 +4,9 @@
   "name": "Sora cassette",
   "manufacturer_id": "shimano",
   "groupset_ids": [
-    "shimano-sora-r3000"
+    "shimano-sora-r3000",
+    "shimano-alivio-m3100",
+    "shimano-acera-m3000"
   ],
   "type": "cassette",
   "model_number": "CS-HG400-9",
@@ -25,6 +27,21 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=237",
       "title": "Shimano 2025–2026 specifications v3.5, PDF page 237 (printed page 234): exact cassette gearing, chain, spline and construction columns",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=56",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 56: CS-HG400-9: explicit RD-M3100 exclusion for 11–25T and 11–28T configurations",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=29",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 29: Alivio M3100 cassette lineup includes CS-HG400-9",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=31",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 31: Acera nine-speed cassette lineup includes CS-HG400-9",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -49,6 +66,7 @@
       "11–34T (au): 11-13-15-17-20-23-26-30-34T",
       "11–36T (cb): 11-13-15-17-20-23-26-30-36T",
       "12–36T (bh): 12-14-16-18-21-24-28-32-36T"
-    ]
+    ],
+    "compatibility_note": "The 2021 catalogue excludes the 11–25T and 11–28T configurations from use with RD-M3100."
   }
 }

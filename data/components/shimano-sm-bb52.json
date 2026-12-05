@@ -7,7 +7,8 @@
     "shimano-deore-m6000",
     "shimano-deore-m6100",
     "shimano-deore-m5100",
-    "shimano-deore-m4100"
+    "shimano-deore-m4100",
+    "shimano-acera-m3000"
   ],
   "type": "bottom-bracket",
   "model_number": "SM-BB52",
@@ -38,6 +39,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=263",
       "title": "Shimano 2021 Trade Sales Support Manual, page 263: SM-BB52 threaded bottom bracket, 68/73 mm shell widths",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=31",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 31: Acera nine-speed bottom-bracket lineup lists SM-BB52 and BB-MT500-PA",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

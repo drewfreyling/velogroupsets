@@ -1,0 +1,45 @@
+{
+  "id": "shimano-cs-hg201-9",
+  "slug": "cs-hg201-9",
+  "name": "HG cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-alivio-m3100",
+    "shimano-altus-m2000"
+  ],
+  "type": "cassette",
+  "model_number": "CS-HG201-9",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: Complete 9-speed CS-HG201-9 cassette; the weight for a selected tooth range is unknown. The reviewed 2021 entry catalogue identifies this model/configuration but does not publish its weight.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=56",
+    "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 56: CS-HG201-9 manufacturer specifications",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=56",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 56: CS-HG201-9 manufacturer specifications",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=29",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 29: Manufacturer alivio-m3100 lineup lists CS-HG201-9",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=33",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 33: Manufacturer altus-m2000 lineup lists CS-HG201-9",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "cassette_system": "HG",
+    "available_sprocket_ranges": [
+      "11–32T",
+      "11–34T",
+      "11–36T"
+    ]
+  }
+}

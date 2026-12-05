@@ -42,6 +42,8 @@ The catalogue search field, filter selects and buttons remain disabled until the
 
 The [period Shimano control-weight follow-up](shimano-period-control-weights.md) fills another 15 existing shifter-set weights, retaining exact mounts, dated references and the older SL-AT21 figure.
 
+The [2021 entry-level/MTB catalogue review](shimano-2021-entry-catalogue.md) adds 30 components and 27 missing fields, expanding Alivio, Acera and Altus inventories with exact gearing, mount variants and dated manufacturer lineups.
+
 ## Hierarchy and storage
 
 ```mermaid

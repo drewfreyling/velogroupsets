@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=215",
       "title": "Shimano 2025 specification archive, PDF p. 215: RD-M3100 rear speeds",
       "retrieved_on": "2026-12-04"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=30",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 30: RD-M3100-SGS SHADOW construction and adjustment barrel",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -39,6 +44,8 @@
     "maximum_front_difference_teeth": 22,
     "cage": "SGS",
     "reference_configuration": "Manufacturer specification-table reference for the SGS cage.",
-    "rear_speeds": 9
+    "rear_speeds": 9,
+    "construction": "SHIMANO SHADOW RD",
+    "cable_adjuster": true
   }
 }

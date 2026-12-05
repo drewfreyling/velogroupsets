@@ -1,0 +1,47 @@
+{
+  "id": "shimano-fc-m315-b2",
+  "slug": "fc-m315-b2",
+  "name": "MTB crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-acera-m360",
+    "shimano-altus-m310"
+  ],
+  "type": "crankset",
+  "model_number": "FC-M315-B2",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: Crankset-only FC-M315-B2 weight excluding the bottom bracket, for an identified crank length and chainring combination, remains unknown. The reviewed 2021 entry catalogue identifies this model/configuration but does not publish its weight.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=41",
+    "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 41: FC-M315-B2 manufacturer specifications",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=41",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 41: FC-M315-B2 manufacturer specifications",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=37",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 37: Manufacturer acera-m360 component lineup lists FC-M315-B2 or its explicitly expanded B2 variant",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=37",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 37: Manufacturer altus-m310 component lineup lists FC-M315-B2 or its explicitly expanded B2 variant",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "rear_speeds": [
+      7,
+      8
+    ],
+    "available_chainring_combinations": [
+      "36/22T"
+    ],
+    "chainline_mm": 51.8
+  }
+}

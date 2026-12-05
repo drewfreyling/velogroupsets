@@ -1,0 +1,39 @@
+{
+  "id": "shimano-st-m310",
+  "slug": "st-m310",
+  "name": "Altus combined shifter/brake-lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-altus-m310"
+  ],
+  "type": "shifters",
+  "model_number": "ST-M310",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: Complete ST-M310-L2 / ST-M310-8R2 left/right combined-control pair, triple front and eight rear speeds. The reviewed 2021 entry catalogue identifies this model/configuration but does not publish its weight.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=39",
+    "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 39: ST-M310 manufacturer specifications",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=39",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 39: ST-M310 manufacturer specifications",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=37",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 37: Acera/Altus eight/seven-speed component offering; exact M310 control pair appears on page 39",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 8,
+    "control_type": "RAPIDFIRE PLUS",
+    "left_model": "ST-M310-L2",
+    "right_model": "ST-M310-8R2",
+    "combined_brake_levers": true
+  }
+}
