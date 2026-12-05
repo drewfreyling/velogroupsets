@@ -146,10 +146,12 @@ async function renderSelection() {
   if (ids.length !== readSelection().length) { saveSelection(ids); return; }
   history.replaceState(null, '', comparisonUrl(ids));
   (element('comparison-link') as HTMLInputElement).value = new URL(comparisonUrl(ids), location.origin).href;
-  element('comparison-sharing').hidden = !ids.length;
+  element('comparison-sharing').hidden = true;
+  element('comparison-copy').hidden = !ids.length;
   element('comparison-clear-all').hidden = !ids.length;
   if (!ids.length) picker.open = true;
   element('comparison-copy-status').textContent = '';
+  element('comparison-copy-status').hidden = true;
   element('comparison-table').hidden = true;
   element('comparison-mixed-types').hidden = true;
   element('comparison-cage-help').hidden = true;
@@ -201,8 +203,19 @@ differences.addEventListener('change', applyDifferences);
 element('comparison-clear-all').addEventListener('click', () => { saveSelection([]); focusSearch(); });
 element('comparison-copy').addEventListener('click', async () => {
   const input = element<HTMLInputElement>('comparison-link');
-  try { await navigator.clipboard.writeText(input.value); element('comparison-copy-status').textContent = 'Comparison link copied.'; }
-  catch { input.focus(); input.select(); element('comparison-copy-status').textContent = 'Select and copy the comparison link above.'; }
+  const link = input.value;
+  try {
+    await navigator.clipboard.writeText(link);
+    if (input.value !== link || element('comparison-copy').hidden) return;
+    element('comparison-sharing').hidden = true;
+    element('comparison-copy-status').textContent = 'Comparison link copied.';
+  } catch {
+    if (input.value !== link || element('comparison-copy').hidden) return;
+    element('comparison-sharing').hidden = false;
+    input.focus(); input.select();
+    element('comparison-copy-status').textContent = 'Select and copy the comparison link below.';
+  }
+  element('comparison-copy-status').hidden = false;
 });
 element('comparison-retry').addEventListener('click', initialise);
 window.addEventListener('comparisonchange', () => { if (ready) void renderSelection(); });
