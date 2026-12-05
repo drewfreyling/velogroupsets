@@ -30,10 +30,30 @@
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3ceUiQnLgtq0q46nVPXGlBE8LxDoO7Saereub2jeJrGAuTv2Uj2WpUZaB36bsMgSy4Muo7k16Pxvs7gDR-z6sv_JGRh9HgmnH-fI6yjWXajIJEm_uX55ySe-GCvJEkyS_vLz6bYL5T2Yt/s1600/SHIMANO+CYCLE+CATALOG+1982+%252819%2529.jpg",
       "title": "Exact archived Shimano 1982 scan 19: printed page 16, Dura-Ace AX seatpost variants",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Original Shimano Bicycle System Components, April 1982, PDF p. 36 / printed p. 33: exact Dura-Ace AX seatpost variants, material/finish, shaft dimensions and clamp assembly",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "shaft_diameter_mm": 26.8,
-    "seatpost_style": "A-type"
+    "seatpost_style": "A-type",
+    "material": "Light alloy",
+    "finish": "Anodized",
+    "release_mechanism": "Hexagon release",
+    "available_shaft_diameters_mm": [
+      25.4,
+      26,
+      26.2,
+      26.4,
+      26.6,
+      26.8,
+      27,
+      27.2,
+      27.4
+    ],
+    "saddle_clamp": "Single fixing bolt with a separate spring-loaded M4 saddle-angle adjustment screw"
   }
 }

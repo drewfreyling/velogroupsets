@@ -31,9 +31,24 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=123",
       "title": "Shimano 2005 Trade Sales Support Manual, PDF page 123 / printed page 135: SP-6600 214 g",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=132",
+      "title": "Shimano 2005 specification handbook, PDF/printed p. 132: exact SP-6600 round shaft, diameter options, 270 mm length, clamp, adjustment and material/finish; Easton tubing only for SP-7410",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
-    "length_mm": 270
+    "length_mm": 270,
+    "tube_profile": "Round",
+    "available_shaft_diameters_mm": [
+      27,
+      27.2
+    ],
+    "one_bolt_clamp": true,
+    "easy_adjust": true,
+    "special_easton_tubing": false,
+    "material": "Aluminum",
+    "finish": "Anodized"
   }
 }

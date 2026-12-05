@@ -28,6 +28,8 @@ The [Shimano crankset information audit](shimano-crankset-information-audit.md) 
 
 The [Shimano shifter information audit](shimano-shifter-information-audit.md) fills 896 specification fields across 100 existing controls, preserving pair/single weight references and qualifying supported modes, display options and rear-only release features.
 
+The [Shimano seatpost information audit](shimano-seatpost-information-audit.md) fills 77 specification fields across all 14 existing models, distinguishing shaft options from weighed dimensions and retaining source editions for older weight references.
+
 Tailwind CSS is the chosen UI styling system. Astro generates the frontend and compiles pinned Tailwind into static CSS served by Cloudflare; npm dependencies are locked. Use semantic HTML, keyboard-visible focus, responsive layouts, and accessible labels. Keep Tailwind class names in source code or explicit mappings so the build can discover them; do not construct utility class names from arbitrary catalogue values. No runtime CSS CDN is required.
 
 See the [colour and theme guide](design.md) for semantic colour tokens, the dark-mode toggle and contrast requirements.

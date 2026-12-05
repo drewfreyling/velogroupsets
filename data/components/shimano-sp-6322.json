@@ -16,6 +16,11 @@
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
       "title": "Shimano Bicycle System Components, 1982, PDF page 42 / printed page 39: SP-6322 identity, configuration and listed specifications",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Original Shimano Bicycle System Components, April 1982, PDF p. 42 / printed p. 39: exact 600 AX seatpost variants, material, shaft diameters and clamp assembly",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -23,6 +28,9 @@
     "tube_dimensions_mm": [
       18.5,
       29
-    ]
+    ],
+    "material": "Light alloy",
+    "release_mechanism": "Hexagon release",
+    "aerodynamic_profile": true
   }
 }

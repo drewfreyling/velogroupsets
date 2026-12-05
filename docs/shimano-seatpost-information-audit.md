@@ -1,0 +1,26 @@
+# Shimano seatpost information audit
+
+Reviewed on 5 December 2026 against the 14 Shimano seatposts in the catalogue. This pass adds **77 specification fields across all 14 existing records**: shaft dimensions and options, materials and finishes, clamp mechanisms, adjustment features and the manufacturer’s profile distinctions.
+
+The 11 existing weights and their reference descriptions are retained. **SP-6322, SP-7320 and SP-7322 still have unknown weights**: the figures for the neighbouring round and semi-oval models do not establish weights for those exact oval variants. No component identity, membership or primary technical-document link changes.
+
+## Sources and model references
+
+These are original manufacturer publications, including scans preserved by archives. Shaft diameter options describe the seatpost itself, not a list of available clamp diameters. They remain separate from the actual diameter or length identified by an existing weight reference.
+
+| Records | New fields | Manufacturer source and information |
+| --- | ---: | --- |
+| [SP-6300](../data/components/shimano-sp-6300.json), [SP-6310](../data/components/shimano-sp-6310.json), [SP-6322](../data/components/shimano-sp-6322.json) | 12 | [April 1982 catalogue](https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view), PDF p. 42 / printed p. 39: light alloy, hexagon release, round/semi-oval shaft diameter choices and the separate fixing/adjustment hardware. The aerodynamic designation applies to SP-6310 and SP-6322. |
+| [SP-7300](../data/components/shimano-sp-7300.json), [SP-7310](../data/components/shimano-sp-7310.json), [SP-7320](../data/components/shimano-sp-7320.json), [SP-7322](../data/components/shimano-sp-7322.json) | 21 | [April 1982 catalogue](https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view), PDF p. 36 / printed p. 33: light alloy, anodized finish, hexagon release and model-specific shaft options. The C-type SP-7320 section is 18 × 34.1 mm; the E-type dimensions already recorded for SP-7322 remain 18.5 × 29 mm. |
+| [SP-7200](../data/components/shimano-sp-7200.json) | 5 | [June 1984 catalogue, printed p. 150](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_june_1984_-_page_150.html): light alloy, shaft options, aerodynamic design and hexagon release. Its [manufacturer exploded view](https://si.shimano.com/en/pdfs/ev/SP-7200-0373/EV-SP-7200-0373B.pdf) identifies a fixing bolt and a separate spring-loaded M4 adjustment screw. |
+| [SP-6400-B](../data/components/shimano-sp-6400-b.json), [SP-7400-A](../data/components/shimano-sp-7400-a.json), [SP-7400-B](../data/components/shimano-sp-7400-b.json) | 18 | [1997 dealer manual, PDF/printed p. 64](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=64): exact model columns for aluminum construction, shaft diameter options, 205 mm length and absence of Easton tubing. The [SP-6400 drawing](https://si.shimano.com/en/pdfs/ev/SP-6400-0842/EV-SP-6400-0842.pdf) and [SP-7400 drawing](https://si.shimano.com/en/pdfs/ev/SP-7400-0747/EV-SP-7400-0747.pdf) identify the separate fixing and M4 adjustment hardware. |
+| [SP-6600](../data/components/shimano-sp-6600.json), [SP-7410](../data/components/shimano-sp-7410.json) | 14 | [2005 specification handbook, PDF/printed p. 132](https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=132): round shaft, model-specific diameter options, aluminum/anodized construction, one-bolt clamp and easy adjustment. Easton tubing is specified for SP-7410 only. Both records already identify their 270 mm length. |
+| [SP-M650](../data/components/shimano-sp-m650.json) | 7 | [1997 dealer manual, PDF/printed p. 34](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=34): chromoly steel, one-bolt clamp, easy adjustment, no Easton tubing and available shaft sizes. The 360 mm length is explicitly restricted to a 27.2 mm shaft; this matches the existing 325 g reference. |
+
+## Reference boundaries
+
+The 1997 table lists different weights for some older models: SP-7400-B is 224 g there, while the existing 1989 reference is 244 g; SP-6400-B is 286 g there, while the existing 1990 reference is 284 g. Those later figures do not replace the earlier references. The added 205 mm length is an available model dimension from the 1997 edition, not a newly established length for the older weighed configuration. Each affected record carries this qualification.
+
+A clamp with one main fixing bolt and a separate angle-adjustment screw is described explicitly; it is not represented as having only one fastener in total. The drawings establish the shared arrangement for the named A/B/C models, but no such hardware is inferred for the E-type oval models from neighbouring drawings. No saddle offset, insertion limit, undocumented post length or weighed diameter is estimated.
+
+The [catalogue contract](catalogue.md) and [weight guidelines](weights-guidelines.md) govern future additions. Original source citations and existing specification keys are preserved, and public modification dates continue to come from Git history.

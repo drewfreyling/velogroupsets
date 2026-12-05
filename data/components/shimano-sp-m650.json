@@ -21,10 +21,32 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=34",
       "title": "Shimano 1997 dealer sales/support manual, PDF/printed page 34: SP-M650 325 g at 360 mm; footnote explicitly restricts 360 mm to 27.2 mm diameter",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=34",
+      "title": "Shimano 1997 dealer sales/support manual, PDF/printed p. 34: SP-M650 chromoly steel, one-bolt clamp, easy adjustment, no Easton tubing, shaft diameter/length options and 360 mm / 27.2 mm footnote",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "length_mm": 360,
-    "diameter_mm": 27.2
+    "diameter_mm": 27.2,
+    "material": "Chrome-molybdenum steel",
+    "one_bolt_clamp": true,
+    "easy_adjust": true,
+    "special_easton_tubing": false,
+    "available_shaft_diameters_mm": [
+      26.4,
+      26.6,
+      26.8,
+      27,
+      27.2
+    ],
+    "available_lengths_mm": [
+      280,
+      330,
+      360
+    ],
+    "shaft_size_reference_note": "The 1997 table restricts the 360 mm length to 27.2 mm diameter. The listed diameter and length options do not establish every possible combination."
   }
 }

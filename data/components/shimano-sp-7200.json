@@ -25,9 +25,33 @@
       "url": "https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_june_1984_-_page_150.html",
       "title": "Shimano Bicycle System Components, June 1984, page 150: SP-7200, 224 g for 27.2 mm outside diameter",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_june_1984_-_page_150.html",
+      "title": "Original Shimano Bicycle System Components, June 1984, printed p. 150: SP-7200 material, shaft diameters and release mechanism; original scan preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/SP-7200-0373/EV-SP-7200-0373B.pdf",
+      "title": "Shimano SP-7200 exploded view: fixing bolt, upper/lower plates and separate M4 adjusting bolt with spring",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
-    "outside_diameter_mm": 27.2
+    "outside_diameter_mm": 27.2,
+    "material": "Light alloy",
+    "available_shaft_diameters_mm": [
+      25.4,
+      26,
+      26.2,
+      26.4,
+      26.6,
+      26.8,
+      27,
+      27.2
+    ],
+    "release_mechanism": "Hexagon release",
+    "aerodynamic_profile": true,
+    "saddle_clamp": "Single fixing bolt with a separate spring-loaded M4 saddle-angle adjustment screw"
   }
 }

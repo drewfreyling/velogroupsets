@@ -20,10 +20,36 @@
       "url": "https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_20.html",
       "title": "Shimano Dealers’ 1990 Product Manual, page 20: 600 Ultegra components and weights (published August 1989; archived by Disraeli Gears)",
       "retrieved_on": "2026-11-07"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/SP-6400-0842/EV-SP-6400-0842.pdf",
+      "title": "Shimano SP-6400-B exploded view: fixing bolt, upper/lower plates and separate M4 adjusting bolt with spring",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=64",
+      "title": "Shimano 1997 dealer sales/support manual, PDF/printed p. 64: exact SP-6400-B shaft options, 205 mm length, aluminum material and no Easton tubing; earlier weight reference retained",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "diameter_mm": 27.2,
-    "shaft_type": "Semi-oval, B type"
+    "shaft_type": "Semi-oval, B type",
+    "saddle_clamp": "Single fixing bolt with a separate spring-loaded M4 saddle-angle adjustment screw",
+    "material": "Aluminum",
+    "special_easton_tubing": false,
+    "available_lengths_mm": [
+      205
+    ],
+    "available_shaft_diameters_mm": [
+      25,
+      25.8,
+      26,
+      26.6,
+      26.8,
+      27,
+      27.2
+    ],
+    "specification_reference_note": "Shaft options, 205 mm length and material are from the 1997 table; the existing weight retains its earlier catalogue reference and does not identify a weighed length."
   }
 }

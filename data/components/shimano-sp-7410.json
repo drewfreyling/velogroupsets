@@ -25,9 +25,25 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=64",
       "title": "Shimano 1997 Dealer Sales Support Manual, PDF/printed page 64: SP-7410, 270 mm, 195 g; weighed diameter not specified",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=132",
+      "title": "Shimano 2005 specification handbook, PDF/printed p. 132: exact SP-7410 round shaft, diameter options, 270 mm length, clamp, adjustment and material/finish; Easton tubing only for SP-7410",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
-    "length_mm": 270
+    "length_mm": 270,
+    "tube_profile": "Round",
+    "available_shaft_diameters_mm": [
+      26.8,
+      27,
+      27.2
+    ],
+    "one_bolt_clamp": true,
+    "easy_adjust": true,
+    "special_easton_tubing": true,
+    "material": "Aluminum",
+    "finish": "Anodized"
   }
 }
