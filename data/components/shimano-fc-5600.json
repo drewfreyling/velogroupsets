@@ -25,6 +25,11 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-5600-2439/EV-FC-5600-2439C.pdf#page=1",
       "title": "Shimano FC-5600 exploded view, PDF page 1: 130 mm bolt circle diameter",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=119",
+      "title": "Shimano 2008 specification archive, PDF p. 119: exact FC-5600 column; chainring choices, chain reference, front speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -34,6 +39,13 @@
       39
     ],
     "rear_speeds": 10,
-    "bolt_circle_diameter_mm": 130
+    "bolt_circle_diameter_mm": 130,
+    "available_chainring_combinations": [
+      "52/39T",
+      "53/39T",
+      "50/39T"
+    ],
+    "compatible_chain": "Super Narrow HG for 10-speed",
+    "front_speeds": 2
   }
 }

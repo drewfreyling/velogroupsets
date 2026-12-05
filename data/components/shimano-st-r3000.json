@@ -25,6 +25,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=137",
       "title": "Shimano 2025–2026 v3.5 specifications, PDF page 137 (printed page 134): exact shift/brake control columns, operation, connections and construction",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=138",
+      "title": "Shimano 2017 specification archive, PDF p. 138: exact ST-R3000-L control columns; optical gear display",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=137",
+      "title": "Shimano 2017 specification archive, PDF p. 137: exact ST-R3000-R control columns; optical gear display",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -47,6 +57,7 @@
     "reach_adjustment_type": "Screw",
     "shift_outer_casing_lever": "OT-SP41",
     "shift_outer_casing_rear_derailleur": "OT-SP41 sealed",
-    "shift_inner_cable_finish": "OPTISLICK"
+    "shift_inner_cable_finish": "OPTISLICK",
+    "optical_gear_display": false
   }
 }

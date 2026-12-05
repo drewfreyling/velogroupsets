@@ -4,6 +4,26 @@ const ids = ['shimano-rd-r7000-gs', 'shimano-rd-r8000-gs'];
 const address = selected => '/compare/?' + new URLSearchParams({ ids: selected.join(',') });
 const row = (page, label) => page.locator('#comparison-table tbody tr').filter({ has: page.getByRole('rowheader', { name: label, exact: true }) });
 
+test('saved comparisons focus search after the catalogue arrives and allow typing without a click', async ({page}) => {
+  await page.addInitScript(selected => localStorage.setItem('velogroupsets-comparison', JSON.stringify(selected)), ids);
+  let release;
+  const catalogue = new Promise(resolve => { release = resolve; });
+  await page.route('**/search-index.json', async route => { await catalogue; await route.continue(); });
+  try {
+    await page.goto('/compare/');
+    const query = page.getByLabel('Find components to compare');
+    await expect(query).toBeHidden();
+    release();
+    await expect(query).toBeFocused();
+    await page.keyboard.type('CS-R7000');
+    await expect(page.locator('#comparison-results a[href="/components/shimano/cs-r7000/"]')).toBeVisible();
+    await expect(page.locator('#comparison-status')).toHaveText('2 of 4 components selected. 2 loaded.');
+    await expect(query).toHaveValue('CS-R7000');
+    await page.locator('#comparison-picker > summary').click();
+    await expect(query).toBeHidden();
+  } finally { release(); }
+});
+
 test('select from catalogue, component and groupset pages, then compare and retain selection', async ({page}) => {
   await page.goto('/catalogue/?q=RD-R7000-GS');
   await page.getByRole('button', { name: 'Add RD-R7000-GS to comparison', exact: true }).click();
@@ -14,10 +34,12 @@ test('select from catalogue, component and groupset pages, then compare and reta
   await expect(page.getByRole('button', { name: 'Remove RD-R7000-GS from comparison', exact: true })).toBeVisible();
   await page.getByRole('link', { name: 'Compare selected components', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Compare components', exact: true })).toBeVisible();
+  await expect(page.getByLabel('Find components to compare')).toBeFocused();
   await expect(row(page, 'Weight')).toContainText('210 g');
   await expect(row(page, 'Largest sprocket')).toContainText('34T');
   await expect(page.locator('#comparison-table thead').getByRole('link', { name: 'RD-R7000-GS', exact: true })).toHaveAttribute('href', '/components/shimano/rd-r7000-gs/');
   await page.reload();
+  await expect(page.getByLabel('Find components to compare')).toBeFocused();
   await expect(page.locator('#comparison-status')).toHaveText('2 of 4 components selected. 2 loaded.');
   await page.getByRole('button', { name: 'Remove RD-R7000-GS from comparison', exact: true }).click();
   await expect(page.locator('#comparison-status')).toContainText('1 of 4');
@@ -29,7 +51,8 @@ test('select from catalogue, component and groupset pages, then compare and reta
 
 test('picker searches model aliases, filters by type and prevents duplicate selections', async ({page}) => {
   await page.goto('/compare/');
-  await page.getByLabel('Find components to compare').fill('RD-R7000-GS');
+  await expect(page.getByLabel('Find components to compare')).toBeFocused();
+  await page.keyboard.type('RD-R7000-GS');
   await expect(page.locator('#comparison-results > li')).toHaveCount(1);
   await page.getByLabel('Component type', { exact: true }).selectOption('cassette');
   await expect(page.locator('#comparison-results > li')).toHaveCount(0);
@@ -92,7 +115,7 @@ test('shared URLs discard unavailable IDs, deduplicate and limit the comparison 
   await expect(page.locator('#comparison-status')).toHaveText('4 of 4 components selected. 4 loaded.');
   expect(new URL(page.url()).searchParams.get('ids').split(',')).toEqual([...ids, 'shimano-fc-r7000', 'shimano-fc-m950']);
   await expect(page.locator('#comparison-notice')).toContainText('unavailable');
-  await page.locator('#comparison-picker > summary').click();
+  await expect(page.getByLabel('Find components to compare')).toBeFocused();
   await page.getByLabel('Find components to compare').fill('CS-R7000');
   await expect(page.locator('#comparison-results button').first()).toBeDisabled();
   await expect(page.locator('#comparison-mixed-types')).toBeVisible();
@@ -109,7 +132,7 @@ test('comparison works with blocked storage and clipboard and keeps table scroll
     Object.defineProperty(navigator, 'clipboard', { value: { writeText: () => Promise.reject(new Error('Denied')) } });
   });
   await page.goto(address([ids[0]]));
-  await page.locator('#comparison-picker > summary').click();
+  await expect(page.getByLabel('Find components to compare')).toBeFocused();
   await page.getByLabel('Find components to compare').fill('RD-R8000-GS');
   await page.getByRole('button', { name: 'Add RD-R8000-GS to comparison', exact: true }).click();
   await expect(page.locator('#comparison-status')).toHaveText('2 of 4 components selected. 2 loaded.');
@@ -132,6 +155,7 @@ test('failed catalogue and component requests offer a working retry', async ({pa
   await expect(page.getByRole('alert')).toContainText('Could not load the component catalogue');
   indexFails = false;
   await page.getByRole('button', { name: 'Try again', exact: true }).click();
+  await expect(page.getByLabel('Find components to compare')).toBeFocused();
   await expect(page.getByRole('alert')).toContainText('RD-R7000-GS');
   await expect(page.locator('#comparison-status')).toContainText('1 loaded');
   detailFails = false;

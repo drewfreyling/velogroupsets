@@ -20,9 +20,22 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1990_Dealer_Product_Manual.pdf#page=47",
       "title": "Shimano 1990 dealer product manual, PDF page 47 / printed page 44: HP-M651 exact assembly, group and published reference configuration",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1990_Dealer_Product_Manual.pdf#page=47",
+      "title": "Shimano 1990 dealer product manual, PDF p. 47 / printed p. 44: exact HP-M651 1 1/8-inch thread, race dimensions, upper/lower heights, black finish and sealed mechanism",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
-    "headset_type": "Threaded"
+    "headset_type": "Threaded",
+    "steerer_diameter_inches": 1.125,
+    "thread": "BC 1 1/8 inch × 26 TPI",
+    "cup_race_diameter_mm": 34,
+    "crown_race_diameter_mm": 30,
+    "upper_cone_height_mm": 22,
+    "lower_cone_height_mm": 11.5,
+    "finish": "Black",
+    "sealed_mechanism": true
   }
 }

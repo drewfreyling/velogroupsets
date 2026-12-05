@@ -48,10 +48,6 @@
       "Dual pull",
       "Top pull exclusive"
     ],
-    "top_chainring_range_teeth": [
-      38,
-      44
-    ],
     "chainline_mm": 48.8
   }
 }

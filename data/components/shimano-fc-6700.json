@@ -31,6 +31,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2010_SPECIFICATION.pdf#page=113",
       "title": "Shimano 2010 specification handbook, PDF page 113: FC-6700 exact PCD table column",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=126",
+      "title": "Shimano 2014 specification archive, PDF p. 126: exact FC-6700 column; chainring choices, available arm lengths, HOLLOWTECH II designation, chainline, chain reference",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -41,6 +46,19 @@
     ],
     "front_speeds": 2,
     "rear_speeds": 10,
-    "bolt_circle_diameter_mm": 130
+    "bolt_circle_diameter_mm": 130,
+    "available_chainring_combinations": [
+      "52/39T",
+      "53/39T"
+    ],
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      172.5,
+      175
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "chainline_mm": 43.5,
+    "compatible_chain": "HG 10-speed"
   }
 }

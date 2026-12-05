@@ -35,6 +35,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=99",
       "title": "Shimano 2008 specification handbook, PDF page 99: FD-7803-F table column, front 3 speeds; rear 10 speeds; 45 mm chainline",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=99",
+      "title": "Shimano 2008 specification handbook, PDF page 99: FD-7803-F Top gear teeth 52T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -42,6 +47,7 @@
     "maximum_front_difference_teeth": 22,
     "front_speeds": 3,
     "rear_speeds": 10,
-    "chainline_mm": 45
+    "chainline_mm": 45,
+    "maximum_chainring_teeth": 52
   }
 }

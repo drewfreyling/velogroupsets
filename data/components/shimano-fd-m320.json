@@ -32,11 +32,6 @@
     "cable_route": "Bottom pull",
     "front_speeds": 3,
     "rear_speeds": 7,
-    "available_clamp_diameters_mm": [
-      28.6,
-      31.8,
-      34.9
-    ],
     "small_band_range_mm": [
       28.0,
       28.6

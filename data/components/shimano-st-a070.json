@@ -20,10 +20,39 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=34",
       "title": "Shimano 2012-2013 line-up chart, PDF page 34: Tourney A070 and listed component options",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=213",
+      "title": "Shimano 2025 specification archive, PDF p. 213: exact ST-A070 control columns; bracket material, brake system, control type, front speeds, handlebar clamp diameter range mm, reach adjustable, reach adjustment type, shift outer casing lever",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=139",
+      "title": "Shimano 2017 specification archive, PDF p. 139: exact ST-A070 control columns; brake lever material, optical gear display",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=110",
+      "title": "Shimano 2014 specification archive, PDF p. 110: exact ST-A070 control columns; shift outer casing rear derailleur",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "rear_speeds": 7,
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "front_speeds": 2,
+    "control_type": "Dual control",
+    "reach_adjustable": true,
+    "bracket_material": "GFRP",
+    "brake_system": "Super SLR",
+    "handlebar_clamp_diameter_range_mm": [
+      23.8,
+      24.2
+    ],
+    "shift_outer_casing_lever": "OT-SIS40",
+    "reach_adjustment_type": "Screw",
+    "brake_lever_material": "Aluminum",
+    "optical_gear_display": true,
+    "shift_outer_casing_rear_derailleur": "SIS40"
   }
 }

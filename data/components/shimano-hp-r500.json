@@ -26,7 +26,23 @@
   },
   "specifications": {
     "upper_cone_height_mm": 22,
-    "lower_cone_height_mm": 11.5
+    "lower_cone_height_mm": 11.5,
+    "headset_type": "Threaded",
+    "bearing_type": "Retained balls",
+    "bearing_ball_size": "5/32 inch",
+    "available_threads": [
+      "BC 1 inch × 24 TPI (English/JIS)",
+      "M25 × 1.0 mm (French)"
+    ],
+    "english_cup_race_diameter_mm": 30.2,
+    "english_crown_race_diameter_mm": 26.4,
+    "jis_cup_race_diameter_mm": 30,
+    "jis_crown_race_diameter_mm": 27,
+    "sealed_mechanism": true,
+    "upper_cup_material": "Resin/steel",
+    "lower_cup_material": "Resin/steel",
+    "locknut_material": "Steel",
+    "locknut_finish": "Pearl bright"
   },
   "sources": [
     {
@@ -78,6 +94,16 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1992_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=35",
       "title": "Shimano 1992 dealer product manual, PDF page 35 / printed 32: Exage 300LX exact inventory: RD-M300-SGS 319 g and separate GS limits, FD-M300-B/FD-M300/FD-M301, FC-M300-SG 170 mm 48/38/28T 756 g, shared controls and bottom brackets",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HP-R500-1051/EV-HP-R500-1051.pdf",
+      "title": "Shimano HP-R500 manufacturer exploded view: exact model bearing assembly, thread alternatives and separately identified English/JIS race dimensions where listed",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=31",
+      "title": "Shimano 1993 dealer product manual, PDF/printed p. 31: exact HP-R500 thread/race geometry, shared upper/lower heights, sealed mechanism and material/finish row; only HP-R500 has a listed weight",
+      "retrieved_on": "2026-12-05"
     }
   ]
 }

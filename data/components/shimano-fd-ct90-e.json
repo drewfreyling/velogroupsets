@@ -33,10 +33,6 @@
     "maximum_chainring_teeth": 38,
     "minimum_top_middle_difference_teeth": 8,
     "easy_set_adapter": true,
-    "clamp_options": [
-      "28.0–28.6 mm",
-      "31.8 mm"
-    ],
     "mounting_type": "Bottom-bracket Easy-Set mount",
     "maximum_front_difference_teeth": 14
   }

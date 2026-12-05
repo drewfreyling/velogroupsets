@@ -25,9 +25,26 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2007_Trade_Sales_Support_Manual.pdf#page=210",
       "title": "Shimano 2007 Trade Sales Support Manual, PDF page 210: SL-M970 reference weight and configuration",
       "retrieved_on": "2026-11-16"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=16",
+      "title": "Shimano 2008 specification archive, PDF p. 16: exact SL-M970 control columns; bracket material, control type, front shift mode, front speeds, optical gear display, rear instant release, rear multi release, rear shift mode, rear speeds, rear two way release, shift cable adjustable, shift outer casing lever",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "control_type": "Rapidfire-M9",
+    "bracket_material": "Aluminum",
+    "shift_outer_casing_lever": "SP41 sealed",
+    "shift_cable_adjustable": true,
+    "optical_gear_display": false,
+    "rear_multi_release": true,
+    "rear_instant_release": true,
+    "rear_two_way_release": true,
+    "front_shift_mode": "3-speed SIS",
+    "rear_shift_mode": "9-speed SIS"
   }
 }

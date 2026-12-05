@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=25",
       "title": "Shimano 2014 specification handbook, PDF page 25: RD-M390 cage-specific capacity, largest/lowest and smallest/top sprocket limits; front difference",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=25",
+      "title": "Shimano 2014 specification archive, PDF p. 25: RD-M390 rear speeds",
+      "retrieved_on": "2026-12-04"
     }
   ],
   "specifications": {
@@ -33,6 +38,7 @@
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": 22,
     "cage": "SGS",
-    "reference_configuration": "Manufacturer specification-table reference for the SGS cage."
+    "reference_configuration": "Manufacturer specification-table reference for the SGS cage.",
+    "rear_speeds": 9
   }
 }

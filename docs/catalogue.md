@@ -4,11 +4,39 @@ The browsing hierarchy is **manufacturer → groupset → component**. Catalogue
 
 Before contributing weights, read the [component weight guidelines](weights-guidelines.md) for the required configurations, inclusions and exclusions. Existing source notes below describe historical records, including entries awaiting correction to meet those standards.
 
+The [front derailleur chainline review](front-derailleur-chainlines.md) fills 45 existing chainline references and Apex's 16T front capacity, and adds three weighted configurations. At the owner's request, available clamp-diameter inventories and availability-only adapter notes have been removed from all records, including the static v1 API. Actual weighed clamp sizes and adjustable handlebar clamp ranges remain; the schema rejects the retired option-list fields.
+
+The [Shimano front chainring size review](shimano-front-chainring-sizes.md) fills 96 maximum-chainring references, retaining their manufacturer ranges and discrete options, and adds a qualified BB86 cup-set weight.
+
+The [2018 Campagnolo weight reference review](campagnolo-2018-weights.md) fills eight existing weights: three 170 mm, 50/34T cranksets and five eleven-speed cassettes, using the manufacturer’s explicit weight-reference column.
+
+On 4 December 2026, the owner retired `top_chainring_range_teeth` across all 82 affected records, including the static v1 API. The existing `maximum_chainring_teeth` values, source citations and capacity fields are unchanged. The schema rejects the duplicate field; this is an explicit owner-authorized exception to preserving optional v1 specification fields. See the [chainring size review](shimano-front-chainring-sizes.md#meaning-and-source-selection).
+
+The [Super Record Wireless weight review](campagnolo-wireless-weights.md) fills FC23-SR12 at 585 g for the manufacturer’s 172.5 mm, 45/29T reference, with its crank-mounted bearings and without bottom-bracket cups.
+
+The [SRAM RED reference weight review](sram-red-weight-references.md) fills a 557 g BB30 crankset reference and a 240 g complete AeroLink brake-pair reference from the original 2016 manufacturer catalogue, retaining the actual configuration and publication edition.
+
+The [Shimano front derailleur information audit](shimano-front-derailleur-audit.md) reviews all 252 Shimano FD records, adds 51 sourced fields across 33 existing records, and lists remaining specification gaps while distinguishing supported alternatives and profile-specific capacities.
+
+The [Shimano rear derailleur information audit](shimano-rear-derailleur-audit.md) reviews all 297 Shimano RD records, fills rear-speed and cage references, and distinguishes remaining scalar gaps from cage-dependent or mode-dependent limits.
+
+The [Shimano brake and bottom-bracket weight audit](shimano-brake-bottom-bracket-weight-audit.md) distinguishes 153 records awaiting usable weights from eight caliper models already covered by separate front/rear references, with manufacturer-source findings and the evidence needed to fill each type of gap.
+
+The [2005 Shimano hub weight review](shimano-2005-hub-weight-references.md) fills HB-M510/FH-M510, adds the distinct HB-M800A and resolves BB-7703 and BR-R600 with explicit manufacturer assembly references.
+
+The [Shimano crankset information audit](shimano-crankset-information-audit.md) fills 572 specification fields across 143 existing cranksets, preserving weighed configurations and distinguishing available ring/arm options from actual weight references.
+
+The [Shimano shifter information audit](shimano-shifter-information-audit.md) fills 896 specification fields across 100 existing controls, preserving pair/single weight references and qualifying supported modes, display options and rear-only release features.
+
+The [Shimano seatpost information audit](shimano-seatpost-information-audit.md) fills 77 specification fields across all 14 existing models, distinguishing shaft options from weighed dimensions and retaining source editions for older weight references.
+
+The [Shimano headset information audit](shimano-headset-information-audit.md) fills 311 specification fields across all 30 existing models and adds HP-M564/HP-MC31 weight references, retaining source-edition discrepancies and separate English/JIS race dimensions.
+
 Tailwind CSS is the chosen UI styling system. Astro generates the frontend and compiles pinned Tailwind into static CSS served by Cloudflare; npm dependencies are locked. Use semantic HTML, keyboard-visible focus, responsive layouts, and accessible labels. Keep Tailwind class names in source code or explicit mappings so the build can discover them; do not construct utility class names from arbitrary catalogue values. No runtime CSS CDN is required.
 
 See the [colour and theme guide](design.md) for semantic colour tokens, the dark-mode toggle and contrast requirements.
 
-The catalogue search field, filter selects and buttons remain disabled until the filtering script has restored URL filters and attached its event handlers. This prevents input during page loading from being cleared by initialization. All component links and records remain readable while filters load and without JavaScript; the no-JavaScript notice explains that filtering requires JavaScript. Browser regression tests delay the catalogue module to check initialization and immediate search after navigation.
+The catalogue search field, filter selects and buttons remain disabled until the filtering script has restored URL filters and attached its event handlers. This prevents input during page loading from being cleared by initialization. Once ready, the first search input receives focus, including on reload and browser Back/Forward restoration, so typing can start immediately without a click. All component links and records remain readable while filters load and without JavaScript; the no-JavaScript notice explains that filtering requires JavaScript. Browser regression tests delay the catalogue module to check initialization, focus and immediate search after navigation.
 
 ## Hierarchy and storage
 
@@ -182,7 +210,7 @@ Original Shimano material is preserved by Disraeli Gears: [page 30 introduces th
 | Crankset | FC-A500 | 720 g; 170 mm, 52/42T Biopace; bottom bracket separate |
 | Bottom bracket | BB-A450 | 333 g; set with 113 mm spindle; weight's thread variant unspecified |
 | Front derailleur | FD-A500-B | 115 g; band-on, 28.0–28.6 mm |
-| Rear derailleur | RD-A500 | 279 g; double-chainset version, 28T total capacity |
+| Rear derailleur | RD-A500 | 279 g; SS short cage, double-chainset version, 28T total capacity |
 | Shifters | SL-A500-FCAI | 76 g; seven-speed braze-on downtube lever set, M5 Italian-type bosses |
 | Brake calipers | BR-A500-49 / BR-A500-57 | 326 g per complete 49-type front/rear pair; 57-type weight unknown |
 | Brake levers | BL-A500 | 258 g; pair of aero levers for 23.8–24.2 mm handlebars |
@@ -195,6 +223,12 @@ Original Shimano material is preserved by Disraeli Gears: [page 30 introduces th
 Known weights other than the contributor-measured front hub are manufacturer-listed references, not new measurements or claims about every available option. The rear hub and 57-type brake pair retain unknown weights. BB-A450, CS-HG50, HP-R500 and PD-A550 retain their own component identities; membership is documented by the group specification table, even where a service drawing labels a shared part as another series.
 
 The manual lists FH-HG50 at 436 g **with quick release**; this number is not used. The rear hub is included with `weight_g: null`, pending a sourced weight without its skewer. Its Shimano drawing covers the seven-speed quick-release and nutted variants; the catalogue record describes the quick-release version listed in the group manual, without inferring axle dimensions from a later drawing. The HB-RM50-F front hub uses a contributor-reported weight because the manual's weight does not explicitly establish skewer exclusion. No seatpost is listed on that page. The chain is outside the current component taxonomy. BR-A500-49 and BR-A500-57 have separate front/rear pair records; only the 49-type weight is published in this table.
+
+### RD-A500 cage clarification
+
+On **4 December 2026**, the project owner identified [RD-A500](../data/components/shimano-rd-a500.json) as **SS (short cage)**. The record now includes `specifications.cage: "SS"`; its model number, ID, 279 g manufacturer weight and all four gearing limits remain unchanged.
+
+This cage designation is a contributor clarification. The reviewed [Shimano 1990 dealer manual, printed page 32](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_32.html) and [manufacturer exploded view](https://si.shimano.com/en/pdfs/ev/RD-A500-1052/EV-RD-A500-1052A.pdf) identify the assembly as RD-A500 without an SS suffix. The cage code is not inferred from its capacity, and no new manufacturer model number is invented.
 
 ## Historical Shimano RX100
 
@@ -227,7 +261,7 @@ Every `front-derailleur` also requires `specifications.maximum_front_difference_
 
 Shimano's front-derailleur **Capacity** / **Total capacity** rows supply this limit when tied to the exact model and reference configuration. Existing capacity keys are retained in API records; matching values are consolidated into one component-page row. Original Biopace and round-chainring limits remain separately recorded and are displayed together when there is no unconditional maximum. See the [Shimano source review](shimano-front-derailleur-limits.md) for model/page references, edition conflicts and unresolved records. Front derailleurs do not gain rear cassette limits or cage-code help.
 
-The [Campagnolo front-derailleur follow-up](campagnolo-front-derailleur-limits.md) supplies 23 model/configuration-specific maximum differences, preserves the unresolved 2013 triple discrepancy, records Shimano FD-7900 as 2 front / 10 rear speeds, and adds FD-3400’s double/nine-speed application, mounting options and source-backed weight-gap explanation. Both Shimano records gain their sourced chainlines and top-chainring limits. Original capacity fields and weight references are retained.
+The [Campagnolo front-derailleur follow-up](campagnolo-front-derailleur-limits.md) originally supplied 23 model/configuration-specific maximum differences, recorded Shimano FD-7900 as 2 front / 10 rear speeds, and added FD-3400’s double/nine-speed application, mounting references and source-backed weight-gap explanation. Its [3 December follow-up](campagnolo-front-derailleur-limits.md#3-december-technical-manual-and-weight-follow-up) resolves the triple discrepancy using an explicit 22T technical-manual reference, adds Centaur's 16T capacity and fills four existing manufacturer-listed weight gaps. Both Shimano records retain their sourced chainlines and top-chainring limits.
 
 The [Shimano front-gearing review](shimano-front-derailleur-gearing.md) adds 128 sourced values across 52 existing records, including front/rear speed counts, explicit speed choices and chainlines. Multi-speed or multi-chainline references keep their documented options and qualifications instead of receiving an arbitrary default.
 
@@ -339,7 +373,7 @@ The [146-record component weight review](shimano-component-weights.md) adds 19 m
 
 The [SRAM rear-derailleur weight review](sram-rear-derailleur-weights.md) fills 27 of 28 requested records using original weight sheets, the period road catalogue and identified published/retail references. It preserves battery inclusions, reference variants and existing limits; the conflicting mechanical Apex XPLR figure remains unknown.
 
-The [69-record SRAM component weight review](sram-component-weights.md) fills 39 front-derailleur, crankset, shifter-pair and cassette weights, including all 13 requested cassette records. It documents mount/hardware, battery and BB exclusions, actual crank lengths, complete pair references and the 30 remaining unknowns.
+The original [69-record SRAM component weight review](sram-component-weights.md) filled 39 front-derailleur, crankset, shifter-pair and cassette weights, including all 13 requested cassette records, and left 30 unknown. It documents mount/hardware, battery and BB exclusions, actual crank lengths and complete pair references. Its [2016-catalogue follow-up](sram-component-weights.md#2016-catalogue-follow-up) fills four more existing weights and adds eight weighed cassette configurations, retaining manufacturer edition differences and the arithmetic for the Rival 1 control pair.
 
 The [manufacturer source review](manufacturer-source-review.md) adds two Campagnolo derailleur weights, two Shimano control-pair weights, 13 SRAM derailleur limits and six Campagnolo crankset dimensions using direct manufacturer pages and an original technical sheet. It records variant and configuration leads that remain unresolved.
 

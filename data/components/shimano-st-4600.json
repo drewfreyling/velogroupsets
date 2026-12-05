@@ -25,12 +25,34 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=108",
       "title": "Shimano 2014 specification handbook, PDF page 108: ST-4600 manufacturer-listed reference weight and configuration",
       "retrieved_on": "2026-11-16"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=137",
+      "title": "Shimano 2017 specification archive, PDF p. 137: exact ST-4600 control columns; bracket material, brake lever material, brake system, control type, front speeds, handlebar clamp diameter range mm, optical gear display, shift outer casing lever",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=108",
+      "title": "Shimano 2014 specification archive, PDF p. 108: exact ST-4600 control columns; shift outer casing rear derailleur",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "rear_speeds": 10,
     "weight_basis": "Pair",
     "left_model": "ST-4600-L",
-    "right_model": "ST-4600-R"
+    "right_model": "ST-4600-R",
+    "front_speeds": 2,
+    "control_type": "Dual control",
+    "bracket_material": "GFRP",
+    "brake_system": "New Super SLR",
+    "handlebar_clamp_diameter_range_mm": [
+      23.8,
+      24.2
+    ],
+    "brake_lever_material": "Aluminum",
+    "shift_outer_casing_lever": "OT-SP41",
+    "optical_gear_display": true,
+    "shift_outer_casing_rear_derailleur": "OT-SP41 Sealed"
   }
 }

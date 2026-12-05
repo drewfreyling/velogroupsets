@@ -45,13 +45,7 @@
       "Clamp",
       "Braze-on"
     ],
-    "available_clamp_diameters_mm": [
-      28.6,
-      31.8,
-      34.9
-    ],
     "chainline_mm": 43.5,
-    "maximum_chainring_teeth": 53,
-    "clamp_reference_note": "The 2011 table lists 28.6/31.8/34.9 mm options for FD-3400-B; 28.6 mm carries the manufacturer's multi-clamp-band footnote. FD-3400-F is the separate braze-on version."
+    "maximum_chainring_teeth": 53
   }
 }

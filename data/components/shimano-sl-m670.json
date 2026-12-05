@@ -25,9 +25,45 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=10",
       "title": "Shimano 2017 specification handbook, PDF page 10: SL-M670 manufacturer-listed reference weight and configuration",
       "retrieved_on": "2026-11-16"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=10",
+      "title": "Shimano 2017 specification archive, PDF p. 10: exact SL-M670-L, SL-M670-R control columns; clamp bolt material, compatible rear derailleur type, control type, front mode converter, front speeds, left model, maximum multiple rear shifts, mounting system, optical gear display options, rear instant release, rear multi release, rear speeds, rear two way release, right model, shift main lever material, shift release lever material",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=6",
+      "title": "Shimano 2014 specification archive, PDF p. 6: exact SL-M670-L, SL-M670-R control columns; bracket material, shift cable adjustable, shift inner cable material, shift outer casing lever",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "front_speeds": [
+      2,
+      3
+    ],
+    "rear_speeds": 10,
+    "control_type": "RAPIDFIRE PLUS",
+    "shift_main_lever_material": "GFRP & Steel",
+    "optical_gear_display_options": [
+      "With (removable)",
+      "Without"
+    ],
+    "mounting_system": "Band clamp",
+    "shift_release_lever_material": "GFRP & Steel",
+    "clamp_bolt_material": "Stainless steel",
+    "compatible_rear_derailleur_type": "MTB 10-speed RD",
+    "maximum_multiple_rear_shifts": 3,
+    "rear_multi_release": false,
+    "rear_instant_release": false,
+    "rear_two_way_release": true,
+    "front_mode_converter": true,
+    "left_model": "SL-M670-L",
+    "right_model": "SL-M670-R",
+    "bracket_material": "Aluminum",
+    "shift_outer_casing_lever": "OT-SP41",
+    "shift_inner_cable_material": "Stainless steel",
+    "shift_cable_adjustable": true
   }
 }

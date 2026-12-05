@@ -25,9 +25,50 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=6",
       "title": "Shimano 2014 specification handbook, PDF page 6: SL-M780 manufacturer-listed reference weight and configuration",
       "retrieved_on": "2026-11-16"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=18",
+      "title": "Shimano 2025 specification archive, PDF p. 18: exact SL-M780-L control columns; bracket material, clamp bolt material, control type, front mode converter, front speeds, left model, mounting system, optical gear display options, shift cable adjustable, shift main lever material, shift outer casing lever, shift release lever material",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=17",
+      "title": "Shimano 2025 specification archive, PDF p. 17: exact SL-M780-R control columns; bracket material, clamp bolt material, compatible rear derailleur type, control type, maximum multiple rear shifts, mounting system, optical gear display options, rear instant release, rear multi release, rear speeds, rear two way release, right model, shift cable adjustable, shift main lever material, shift outer casing lever, shift release lever material",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=6",
+      "title": "Shimano 2014 specification archive, PDF p. 6: exact SL-M780-L, SL-M780-R control columns; shift inner cable material",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "front_speeds": [
+      2,
+      3
+    ],
+    "rear_speeds": 10,
+    "control_type": "RAPIDFIRE PLUS",
+    "mounting_system": "Band clamp",
+    "bracket_material": "Aluminum",
+    "shift_outer_casing_lever": "OT-SP41",
+    "shift_main_lever_material": "Aluminum",
+    "optical_gear_display_options": [
+      "With (removable)",
+      "Without"
+    ],
+    "shift_release_lever_material": "Steel+GFRP",
+    "shift_cable_adjustable": true,
+    "clamp_bolt_material": "Stainless steel",
+    "compatible_rear_derailleur_type": "MTB 10-speed",
+    "maximum_multiple_rear_shifts": 4,
+    "rear_multi_release": true,
+    "rear_instant_release": true,
+    "rear_two_way_release": true,
+    "front_mode_converter": true,
+    "left_model": "SL-M780-L",
+    "right_model": "SL-M780-R",
+    "shift_inner_cable_material": "Stainless steel"
   }
 }

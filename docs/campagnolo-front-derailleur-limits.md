@@ -1,6 +1,6 @@
 # Campagnolo front-derailleur limits and Shimano specification follow-up
 
-Reviewed on **1 December 2026**. This pass adds **68 specification values across 28 existing records**, including **23 Campagnolo maximum front chainring differences** and the requested **FD-7900 front/rear speed counts** plus **FD-3400 gearing and mounting options**. Campagnolo front-derailleur coverage is now **23 sourced canonical limits and 17 unresolved records**, out of 40.
+The original **1 December 2026** review added **68 specification values across 28 existing records**, including **23 Campagnolo maximum front chainring differences** and the requested **FD-7900 front/rear speed counts** plus **FD-3400 gearing and mounting options**. The [3 December follow-up](#3-december-technical-manual-and-weight-follow-up) resolves four more capacities and fills four existing weight gaps. Campagnolo front-derailleur coverage is now **27 sourced canonical limits and 13 unresolved records**, out of 40.
 
 Original manufacturer specification pages were checked by group, mount, STD/S2/EPS variant and publication edition. Existing IDs, memberships, primary technical documents, weights and weight configurations are preserved. Existing capacity fields remain in the public API alongside the canonical maximum; no field is renamed or removed. No capacity is calculated from supplied crankset rings.
 
@@ -48,7 +48,7 @@ These mechanical limits are not transferred to EPS or Wireless assemblies. Their
 
 The [2013 product catalogue, PDF p. 137 / printed p. 212](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2013_Campagnolo%20product%20catalogue.pdf#page=137) identifies Athena 11x3, Centaur 10x3 and Veloce 10x3 front derailleurs. It supplies **three front speeds**, **52T maximum chainring** and **30T minimum chainring** for [FD13-ATB3B](../data/components/campagnolo-fd13-atb3b.json), [FD13-CEB3B](../data/components/campagnolo-fd13-ceb3b.json) and [FD13-VLB3B](../data/components/campagnolo-fd13-vlb3b.json).
 
-The same page prints **16T capacity** beside triple cranksets including 50/39/30T and 52/39/30T options. That is internally inconsistent. Their canonical maxima stay null with an explicit source note; neither 20T nor 22T is calculated as a replacement. Another manufacturer specification is needed to resolve the capacity. The 101 g figures do not identify a weighed mount and remain withheld.
+The same page prints **16T capacity** beside triple cranksets including 50/39/30T and 52/39/30T options. That is internally inconsistent, so the first review kept their canonical maxima null. The [technical-manual follow-up](#3-december-technical-manual-and-weight-follow-up) now supplies an explicit **22T** reference for both ten-speed and eleven-speed Power-Torque triples. No replacement limit is calculated from crankset tooth counts. The 101 g catalogue figures still do not identify a weighed mount and remain withheld.
 
 ## Shimano FD-7900
 
@@ -56,12 +56,38 @@ The exact FD-7900-F column in the [2011 Shimano handbook, PDF/printed p. 79](htt
 
 ## Shimano FD-3400
 
-The exact FD-3400-B/F columns in the [2011 Shimano handbook, PDF/printed p. 84](https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=84) identify **double front chainrings, nine rear speeds**, **clamp and braze-on mounts**, a **43.5 mm chainline** and a **53T maximum chainring**. [FD-3400](../data/components/shimano-fd-3400.json) gains the missing front-speed count, both available mount types and the **28.6/31.8/34.9 mm** clamp options, retaining the manufacturer's multi-clamp-band footnote for 28.6 mm. No single mount is selected for a record that covers both B and F versions.
+The exact FD-3400-B/F columns in the [2011 Shimano handbook, PDF/printed p. 84](https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=84) identify **double front chainrings, nine rear speeds**, **clamp and braze-on mounts**, a **43.5 mm chainline** and a **53T maximum chainring**. The original review filled [FD-3400](../data/components/shimano-fd-3400.json)'s missing front-speed count and both available mount types. Its available-clamp-diameter fields and availability note were subsequently [removed at the owner's request](front-derailleur-chainlines.md#available-clamp-diameters-removed). No single mount is selected for a record that covers both B and F versions.
 
 Its weight stays null: the [2008 TSS, PDF p. 201](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=201) and [2009 TSS, PDF p. 217](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=217) both leave the Sora FD-3400 weight cells blank. The weight description now records that evidence. Adjacent R440/2200 or older 3300/4400 figures are not substitutes. A mount-specific manufacturer figure or contributor measurement is still needed.
 
+## 3 December technical-manual and weight follow-up
+
+The manufacturer **Front Derailleur 10/11×3** technical manual, **Rev. 01 / November 2013**, page 1, explicitly specifies **22T capacity and 52T maximum chainring** in both its ten-speed and eleven-speed triple rows. Its compatibility table identifies the Power-Torque triple systems, matching the Athena 11-speed and Centaur/Veloce 10-speed assemblies already identified by their original spare-parts sources.
+
+| Existing record | Capacity | Manufacturer technical manual |
+| --- | --- | --- |
+| [FD13-ATB3B](../data/components/campagnolo-fd13-atb3b.json) | 22T | [10/11×3 manual, p. 1](https://media.campagnolo.com/seecommerce/original/C-FD-ATHENA-BLACK-11S-TM2EN#page=1) |
+| [FD13-CEB3B](../data/components/campagnolo-fd13-ceb3b.json) | 22T | Same manual's ten-speed Power-Torque triple row |
+| [FD13-VLB3B](../data/components/campagnolo-fd13-vlb3b.json) | 22T | [Manufacturer's Veloce copy of the 10/11×3 manual, p. 1](https://media.campagnolo.com/seecommerce/original/C-FD-VELOCE-BLACK-10S-TM2EN#page=1) |
+| [FD18-CEB2B](../data/components/campagnolo-fd18-ceb2b.json) | 16T | [Current-range eleven-speed manual, Rev. 04 / August 2017, p. 1](https://media.campagnolo.com/seecommerce/original/C-FD-CENTAUR-BLACK-11S-TM1EN#page=1): explicitly includes Centaur 11 from the 2018 range and a 55T maximum chainring |
+
+The earlier product-catalogue citations remain attached to the triple records, with an updated note explaining the discrepancy and the selected technical-manual reference. Their weights remain unknown. Centaur's existing 103 g braze-on weight is unchanged. These limits are not transferred to unrelated EPS or Wireless systems.
+
+Four existing records gain manufacturer-listed weights:
+
+| Existing record | Weight and actual reference | Manufacturer source |
+| --- | --- | --- |
+| [FD23-SR12WRL](../data/components/campagnolo-fd23-sr12wrl.json) | 160 g; original twelve-speed Wireless braze-on front derailleur | [Original Super Record Wireless product page](https://www.campagnolo.com/gb-en/super-record-wireless-front-derailleur/CFDSUPERRECORDWRLDB12S.html); original assembly code corroborated by the [manufacturer configuration chart, p. 1](https://media.campagnolo.com/seecommerce/original/C-CL-SUPER-RECORD-WRL-DB-12S-GC1#page=1) |
+| [CS23-SR12](../data/components/campagnolo-cs23-sr12.json) | 210 g; complete twelve-speed **10–25T** cassette, N3W body | [Original Super Record twelve-speed Wireless sprockets page](https://www.campagnolo.com/gb-en/super-record-12-speed-wireless-sprockets/CCSSUPERRECORDWRLDB12S.html), explicitly labelled 210 g (10–25) |
+| [OC12-SRG](../data/components/campagnolo-oc12-srg.json) | 43 g; Super Record Ultra-Torque threaded cup set, **BSA / 68 mm** | [2022 catalogue, PDF spread 82 / printed pp. 162–163](https://www.campagnolo.com/on/demandware.static/-/Library-Sites-campagnoloLibrary/default/dw12beb808/pdf/035_2482_Campagnolo-catalogue-6-2022-ENG.pdf#page=82), weight-reference column explicitly selects BSA |
+| [OC12-REG](../data/components/campagnolo-oc12-reg.json) | 45 g; Record Ultra-Torque threaded cup set, **BSA / 68 mm** | [2022 catalogue, PDF spread 85 / printed pp. 168–169](https://www.campagnolo.com/on/demandware.static/-/Library-Sites-campagnoloLibrary/default/dw12beb808/pdf/035_2482_Campagnolo-catalogue-6-2022-ENG.pdf#page=85), BSA weight reference and grade-specific OC12-SRG / OC12-REG code lookup |
+
+The Wireless front-derailleur weight page does **not** state battery inclusion. That uncertainty is explicit in the record; no battery mass is added or deducted. The configuration chart's delivery contents are not treated as evidence of the weight's battery basis. The separate Super Record S 130 g reference is unchanged. Cassette lockring inclusion follows the established convention, and the 210 g reference is not copied to another tooth range. The two cup weights are not assigned to their Italian-thread counterparts; these are Ultra-Torque cup sets, not square-taper spindle assemblies.
+
+Source review on 3 December 2026 used live manufacturer product pages and the downloaded original 2022 catalogue, including visual checks of its weight-reference and model-code tables. The capacity manuals' complete first-page specification and compatibility tables were reviewed in indexed manufacturer PDF content; direct downloads from those media endpoints returned HTTP 503 here. The citations retain the original manufacturer URLs. No facts from unseen manual pages are adopted.
+
 ## Remaining Campagnolo limits
 
-The 17 unresolved models retain null canonical maxima:
+The 13 unresolved models retain null canonical maxima:
 
-`0104007`, `1005/2`, `3600/NT`, `C022`, `C023`, `FD-11SMI`, `FD-41SVL`, `FD02-SR13WRL`, `FD03-RE13WRL`, `FD13-ATB3B`, `FD13-CEB3B`, `FD13-VLB3B`, `FD18-CEB2B`, `FD19-SR12BEPS`, `FD23-SR12WRL`, `FDI01SAV`, `FDSRS-2WL`.
+`0104007`, `1005/2`, `3600/NT`, `C022`, `C023`, `FD-11SMI`, `FD-41SVL`, `FD02-SR13WRL`, `FD03-RE13WRL`, `FD19-SR12BEPS`, `FD23-SR12WRL`, `FDI01SAV`, `FDSRS-2WL`.

@@ -20,10 +20,31 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=85",
       "title": "Shimano 2025–2026 line-up, PDF page 85: drop-bar U6030 listed configuration",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=212",
+      "title": "Shimano 2025 specification archive, PDF p. 212: exact ST-U6030-L, ST-U6030-R control columns; bracket material, control type, front speeds, handlebar clamp diameter range mm, left model, maximum multiple rear shifts, reach adjustable, rear speeds, right model, shift outer casing lever",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "rear_speed_options": "10 or 11; match the right-hand lever variant"
+    "rear_speed_options": "10 or 11; match the right-hand lever variant",
+    "front_speeds": 2,
+    "rear_speeds": [
+      10,
+      11
+    ],
+    "control_type": "Dual control",
+    "reach_adjustable": true,
+    "bracket_material": "Engineering composite",
+    "handlebar_clamp_diameter_range_mm": [
+      23.8,
+      24.2
+    ],
+    "shift_outer_casing_lever": "OT-SP41",
+    "maximum_multiple_rear_shifts": 2,
+    "left_model": "ST-U6030-L",
+    "right_model": "ST-U6030-R"
   }
 }

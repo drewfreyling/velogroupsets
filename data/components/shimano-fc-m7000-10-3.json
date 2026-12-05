@@ -30,6 +30,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2017_TRADE_SALES_SUPPORT_MANUAL.pdf#page=297",
       "title": "Shimano 2017 TSS manual, page 297: exact FC-M7000-10-3 P.C.D. row, 96/64 mm",
       "retrieved_on": "2026-11-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=64",
+      "title": "Shimano 2017 specification archive, PDF p. 64: exact FC-M7000-10-3 column; chainring choices, available arm lengths, HOLLOWTECH II designation, chain reference, Q-factor",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -46,6 +51,16 @@
     "bolt_circle_diameters_mm": [
       96,
       64
-    ]
+    ],
+    "available_chainring_combinations": [
+      "40/30/22T"
+    ],
+    "available_crank_lengths_mm": [
+      170,
+      175
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "compatible_chain": "HG-X",
+    "q_factor_mm": 176
   }
 }

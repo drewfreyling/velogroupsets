@@ -30,12 +30,18 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=10",
       "title": "Shimano 2005 specification handbook, PDF page 10: FD-M580 table column, front 3 speeds; rear 9 speeds; 50 mm chainline",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=10",
+      "title": "Shimano 2005 specification handbook, PDF page 10: FD-M580; maximum chainring teeth: 44T; exact column reference",
+      "retrieved_on": "2026-12-04"
     }
   ],
   "specifications": {
     "maximum_front_difference_teeth": 22,
     "front_speeds": 3,
     "rear_speeds": 9,
-    "chainline_mm": 50
+    "chainline_mm": 50,
+    "maximum_chainring_teeth": 44
   }
 }

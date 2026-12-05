@@ -40,6 +40,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=75",
       "title": "Shimano line-up, PDF page 75: exact control in the documented 2×11-speed reference build",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=233",
+      "title": "Shimano 2017 specification archive, PDF p. 233: exact ST-R8070-R control columns; compatible rear derailleur type",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -80,6 +85,7 @@
     ],
     "funnel_bleeding": true,
     "free_stroke_adjustable": true,
-    "front_speeds": 2
+    "front_speeds": 2,
+    "compatible_rear_derailleur_type": "Road 11speed"
   }
 }

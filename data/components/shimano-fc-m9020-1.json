@@ -41,6 +41,16 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=256",
       "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 256: exact FC-M9020-1 column, rear speeds, compatible chain, chainline and Q-factor",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=61",
+      "title": "Shimano 2017 specification archive, PDF p. 61: exact FC-M9020-1 column; available arm lengths",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=49",
+      "title": "Shimano 2014 specification archive, PDF p. 49: exact FC-M9020-1 column; HOLLOWTECH II designation",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -54,6 +64,13 @@
     "bolt_circle_diameter_mm": 96,
     "chainline_mm": 50.4,
     "q_factor_mm": 168,
-    "compatible_chain": "HG-X11"
+    "compatible_chain": "HG-X11",
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      175,
+      180
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II"
   }
 }

@@ -8,8 +8,8 @@
   ],
   "type": "cassette",
   "model_number": "CS23-SR12",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: a compliant weight for this reference configuration has not been established.",
+  "weight_g": 210,
+  "weight_description": "Manufacturer-listed 210 g reference for the original Super Record Wireless twelve-speed cassette in the 10–25T configuration. Lockring inclusion is assumed under the catalogue weight guidelines. Other tooth ranges are not assigned this weight.",
   "technical_document": {
     "url": "https://media.campagnolo.com/seecommerce/original/C-CL-SUPER-RECORD-S-WRL-DB-12S-CT2EN",
     "title": "Campagnolo Super Record S / Super Record Wireless compatibility and component markings, December 2024",
@@ -20,11 +20,19 @@
       "url": "https://media.campagnolo.com/seecommerce/original/C-CL-SUPER-RECORD-S-WRL-DB-12S-CT2EN",
       "title": "Campagnolo Super Record S / Super Record Wireless compatibility and component markings, December 2024",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://www.campagnolo.com/gb-en/super-record-12-speed-wireless-sprockets/CCSSUPERRECORDWRLDB12S.html",
+      "title": "Campagnolo original Super Record twelve-speed Wireless sprockets: explicitly 210 g for 10–25T, N3W body",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
     "rear_speeds": 12,
     "sprocket_options": "10–25T, 10–27T, 10–29T in the reviewed Super Record reference",
-    "identity_note": "Original Super Record Wireless reference only; matching compatibility markings do not establish that Super Record S uses an identical complete assembly"
+    "identity_note": "Original Super Record Wireless reference only; matching compatibility markings do not establish that Super Record S uses an identical complete assembly",
+    "sprocket_range": "10–25T",
+    "weight_source_type": "Manufacturer-listed",
+    "freehub_interface": "N3W"
   }
 }

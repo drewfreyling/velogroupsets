@@ -35,6 +35,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2010_SPECIFICATION.pdf#page=13",
       "title": "Shimano 2010 specification handbook, PDF page 13: FD-M330 table column, front 3 speeds; rear 7/8 speeds; 47.5/50 mm chainline options",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=12",
+      "title": "Shimano 2008 specification handbook, PDF page 12: FD-M330 Top gear teeth 42T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=14",
+      "title": "Shimano 2006 specification handbook, PDF page 14: FD-M330; mount: Clamp; exact column reference",
+      "retrieved_on": "2026-12-04"
     }
   ],
   "specifications": {
@@ -47,6 +57,8 @@
     "available_chainlines_mm": [
       47.5,
       50
-    ]
+    ],
+    "maximum_chainring_teeth": 42,
+    "mount": "Clamp"
   }
 }

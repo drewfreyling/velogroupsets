@@ -20,11 +20,37 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=21",
       "title": "Shimano 1994 dealer product manual, PDF / printed page 21: HP-M563 assembly, specifications and group membership",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1995_Shimano_Dealer_Sales_Support_Manual.pdf#page=73",
+      "title": "Shimano 1995 dealer sales/support manual, PDF/printed p. 73: exact HP-M563 upper/lower heights, thread and race dimensions; English/JIS and French options only where separately listed; bearing unit seals",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=34",
+      "title": "Shimano 1997 dealer sales/support manual, PDF/printed p. 34: exact HP-M563 cartridge bearings, locknut/seal and component materials; thread geometry retained from the detailed 1995 table",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "headset_type": "Threaded cartridge",
     "stack_height_mm": 37.6,
-    "steerer_diameter_inches": 1
+    "steerer_diameter_inches": 1,
+    "upper_cone_height_mm": 24.1,
+    "lower_cone_height_mm": 13.5,
+    "english_cup_race_diameter_mm": 30.2,
+    "english_crown_race_diameter_mm": 26.4,
+    "jis_cup_race_diameter_mm": 30,
+    "jis_crown_race_diameter_mm": 27,
+    "thread": "BC 1 inch × 24 TPI",
+    "bearing_unit_seal": "Resin",
+    "sealed_cartridge_bearings": true,
+    "bearing_type": "Cartridge",
+    "locknut_material": "Aluminum",
+    "locknut_seal": "Rubber",
+    "lockwasher_material": "Stainless steel",
+    "upper_stem_cone_material": "Aluminum",
+    "upper_head_tube_cup_material": "Steel",
+    "lower_stem_cone_material": "Steel"
   }
 }

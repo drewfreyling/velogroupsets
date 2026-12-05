@@ -41,6 +41,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=219",
       "title": "Shimano 2025–2026 specification handbook, PDF page 219: FD-U6030-F table column, front 2 speeds; rear 9/10/11 speeds; 47 mm chainline",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=219",
+      "title": "Shimano 2025 specification handbook, PDF page 219: FD-U6030-F Top gear teeth 46T, 50T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -52,6 +57,11 @@
       10,
       11
     ],
-    "chainline_mm": 47
+    "chainline_mm": 47,
+    "maximum_chainring_teeth": 50,
+    "largest_chainring_options_teeth": [
+      46,
+      50
+    ]
   }
 }

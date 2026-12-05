@@ -30,6 +30,11 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=26",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 25 (PDF p. 26): exact FD-M20 column, front capacity and chainstay angle",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=26",
+      "title": "microSHIFT 2016–2017 catalogue, PDF page 26 / printed 25: FD-M43, FD-M22 and FD-M20 columns, explicitly listed 50.0/47.5 mm chainline options",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -44,6 +49,11 @@
     "chainstay_angle_range_degrees": [
       66,
       69
-    ]
+    ],
+    "available_chainlines_mm": [
+      47.5,
+      50
+    ],
+    "chainline_reference_note": "The 2016–2017 manufacturer table prints 50.0/47.5 mm for this model without assigning one value to a particular frame or crankset configuration."
   }
 }

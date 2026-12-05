@@ -40,6 +40,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=41",
       "title": "Shimano 2025–2026 line-up, PDF page 41: ST-RX815-L/R in the 1×11-speed GRX Di2 configuration",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=101",
+      "title": "Shimano 2025 specification archive, PDF p. 101: exact ST-RX815-L, ST-RX815-R control columns; left model, right model",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -80,6 +85,8 @@
     "available_front_speeds": [
       1,
       2
-    ]
+    ],
+    "left_model": "ST-RX815-L",
+    "right_model": "ST-RX815-R"
   }
 }

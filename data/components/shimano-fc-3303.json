@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2000_Shimano_STI.pdf#page=93",
       "title": "Shimano 2000 STI technical manual, PDF/printed page 93: named Sora triple front-drive table identifies FC-3303 separately from FC-3300",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=111",
+      "title": "Shimano 2006 specification archive, PDF p. 111: exact FC-3303 column; chainring choices, chain reference",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -39,6 +44,10 @@
       130,
       74
     ],
-    "includes_bottom_bracket": false
+    "includes_bottom_bracket": false,
+    "available_chainring_combinations": [
+      "52/42/30T"
+    ],
+    "compatible_chain": "HG"
   }
 }

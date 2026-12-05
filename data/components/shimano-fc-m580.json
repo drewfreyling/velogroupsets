@@ -30,12 +30,23 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-M580-2356/EV-FC-M580-2356C.pdf#page=1",
       "title": "Shimano FC-M580 exploded view, PDF page 1: 104 / 64 mm bolt circle diameters",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=49",
+      "title": "Shimano 2006 specification archive, PDF p. 49: exact FC-M580 column; chainring choices, chain reference, front speeds, rear speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "bolt_circle_diameters_mm": [
       104,
       64
-    ]
+    ],
+    "available_chainring_combinations": [
+      "44/32/22T"
+    ],
+    "compatible_chain": "Super Narrow HG for 9-speed",
+    "front_speeds": 3,
+    "rear_speeds": 9
   }
 }

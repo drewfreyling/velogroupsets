@@ -25,10 +25,28 @@
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
       "title": "Original Shimano Bicycle System Components, April 1982, PDF page 42 / printed page 39: SP-6300 group membership and reference specifications",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Original Shimano Bicycle System Components, April 1982, PDF p. 42 / printed p. 39: exact 600 AX seatpost variants, material, shaft diameters and clamp assembly",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "diameter_mm": 26.8,
-    "profile": "Round A"
+    "profile": "Round A",
+    "material": "Light alloy",
+    "release_mechanism": "Hexagon release",
+    "available_shaft_diameters_mm": [
+      25.4,
+      26,
+      26.2,
+      26.4,
+      26.6,
+      26.8,
+      27,
+      27.2
+    ],
+    "saddle_clamp": "Single fixing bolt with a separate spring-loaded M4 saddle-angle adjustment screw"
   }
 }

@@ -25,10 +25,21 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=191",
       "title": "Shimano 2014–2015 specifications, PDF page 191",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=191",
+      "title": "Shimano 2014 specification archive, PDF p. 191: exact ST-9070 control columns; bracket material, brake lever material, brake system, control type, front speeds, reach adjustable",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "rear_speeds": 11
+    "rear_speeds": 11,
+    "front_speeds": 2,
+    "control_type": "Dual control",
+    "reach_adjustable": true,
+    "bracket_material": "CFRP",
+    "brake_system": "SLR-EV",
+    "brake_lever_material": "CFRP"
   }
 }

@@ -50,10 +50,6 @@
     "chain_technology": "Road Flattop D1/E1",
     "shifting_protocol": "AXS",
     "mounting_options": "Braze-on, Clamp-High",
-    "available_clamp_diameters_mm": [
-      31.8,
-      34.9
-    ],
     "chainstay_angle_range_degrees": [
       61,
       66

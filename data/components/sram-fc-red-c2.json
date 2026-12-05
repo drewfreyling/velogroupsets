@@ -8,8 +8,8 @@
   ],
   "type": "crankset",
   "model_number": "FC-RED-C2",
-  "weight_g": null,
-  "weight_description": "Weight not yet sourced: No qualified reference combining exact crank length, every chainring tooth count and BB exclusion was established in the selected sources.",
+  "weight_g": 557,
+  "weight_description": "2016 manufacturer-listed complete non-power RED 22 crankset reference: 172.5 mm arms, 53/39T chainrings and BB30 spindle, without the bottom bracket.",
   "technical_document": {
     "url": "https://www.sram.com/en/service/models/fc-red-c2",
     "title": "SRAM FC-RED-C2 manufacturer service specifications and technical documents",
@@ -20,10 +20,30 @@
       "url": "https://www.sram.com/en/service/models/fc-red-c2",
       "title": "SRAM FC-RED-C2 manufacturer service specifications and technical documents",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=50",
+      "title": "Original SRAM 2016 catalogue, PDF/printed page 50: RED 22 non-power crankset, 557 g BB30, 172.5 mm, 53/39T, explicit BB exclusion; GXP reference listed separately",
+      "retrieved_on": "2026-12-04"
+    },
+    {
+      "url": "https://www.cykelportalen.dk/wp-content/uploads/SRAM-22-Booklet-April-2014-Web-version.pdf#page=42",
+      "title": "Original SRAM 22 booklet, PDF/printed page 42: matching 557 g BB30, 172.5 mm, 53/39T reference without bottom bracket",
+      "retrieved_on": "2026-12-04"
     }
   ],
   "specifications": {
     "front_speeds": 2,
-    "spindle_interfaces": "30mm, GXP"
+    "spindle_interfaces": "30mm, GXP",
+    "crank_length_mm": 172.5,
+    "chainrings_teeth": [
+      53,
+      39
+    ],
+    "includes_bottom_bracket": false,
+    "includes_power_meter": false,
+    "weight_reference_spindle_interface": "BB30",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2016 manufacturer catalogue"
   }
 }

@@ -25,12 +25,27 @@
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
       "title": "Original Shimano Bicycle System Components catalogue, April 1982, PDF page 60 / printed page 57: HP-6200 complete headset, 150 g and factory assembly",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HP-7200_6200-0466/EV-HP-7200_6200-0466.pdf",
+      "title": "Shimano HP-6200 manufacturer exploded view: exact model bearing assembly, thread alternatives and separately identified English/JIS race dimensions where listed",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "headset_type": "Threaded",
     "seal_type": "Labyrinth",
     "cup_material": "Light alloy",
-    "cone_material": "Chromed steel"
+    "cone_material": "Chromed steel",
+    "bearing_type": "Retained balls",
+    "bearing_ball_size": "3/16 inch",
+    "available_threads": [
+      "BC 1 inch × 24 TPI (English/JIS)",
+      "M25 × 1.0 mm (French)"
+    ],
+    "english_cup_race_diameter_mm": 30.2,
+    "english_crown_race_diameter_mm": 26.36,
+    "jis_cup_race_diameter_mm": 30,
+    "jis_crown_race_diameter_mm": 27
   }
 }

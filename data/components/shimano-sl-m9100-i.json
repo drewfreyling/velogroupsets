@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2019_TRADE_SALES_SUPPORT_MANUAL.pdf#page=16",
       "title": "Shimano 2019 TSS manual, PDF/printed page 16: XTR M9100 band-clamp and I-spec EV controls, MONO double-front left control and 11/12-speed right converter",
       "retrieved_on": "2026-11-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=14",
+      "title": "Shimano 2025 specification archive, PDF p. 14: exact SL-M9100-IL, SL-M9100-IR control columns; bracket material, clamp bolt material, compatible rear derailleur type, front mode converter, maximum multiple rear shifts, optical gear display, rear instant release, rear multi release, rear two way release, shift cable adjustable, shift main lever material, shift outer casing lever",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -36,6 +41,18 @@
     "right_weight_g": 117,
     "front_speeds": 2,
     "rear_speeds": 12,
-    "mounting_system": "I-spec EV"
+    "mounting_system": "I-spec EV",
+    "bracket_material": "Aluminum",
+    "shift_outer_casing_lever": "OT-SP41",
+    "shift_main_lever_material": "Aluminum",
+    "shift_cable_adjustable": true,
+    "optical_gear_display": false,
+    "clamp_bolt_material": "Stainless steel",
+    "compatible_rear_derailleur_type": "12-speed",
+    "maximum_multiple_rear_shifts": 4,
+    "rear_multi_release": true,
+    "rear_instant_release": true,
+    "rear_two_way_release": true,
+    "front_mode_converter": false
   }
 }

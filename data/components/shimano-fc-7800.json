@@ -30,9 +30,27 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-7800-2251/EV-FC-7800-2251E.pdf#page=1",
       "title": "Shimano FC-7800 exploded view, PDF page 1: 130 mm bolt circle diameter",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=118",
+      "title": "Shimano 2008 specification archive, PDF p. 118: exact FC-7800 column; chainring choices, HOLLOWTECH II designation, chain reference, front speeds, rear speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
-    "bolt_circle_diameter_mm": 130
+    "bolt_circle_diameter_mm": 130,
+    "available_chainring_combinations": [
+      "53/42T",
+      "52/39T",
+      "53/39T",
+      "50/39T",
+      "54/42T",
+      "55/42T",
+      "56/44T"
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "compatible_chain": "Super Narrow HG for 10-speed",
+    "front_speeds": 2,
+    "rear_speeds": 10
   }
 }

@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=54",
       "title": "Shimano 2005 specification handbook, PDF page 54: FC-M800-1 exact PCD table column",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=47",
+      "title": "Shimano 2008 specification archive, PDF p. 47: exact FC-M800-1 column; HOLLOWTECH II designation, chain reference, rear speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -44,6 +49,9 @@
     "bolt_circle_diameters_mm": [
       104,
       64
-    ]
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "compatible_chain": "Super Narrow HG for 9-speed",
+    "rear_speeds": 9
   }
 }

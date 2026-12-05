@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=63",
       "title": "Shimano 2017–2018 specifications v2.8, PDF page 63 / printed page 60: FC-M782, 778 g for 175 mm / 40/30/22T, without BB; BCD 96/64 mm",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=63",
+      "title": "Shimano 2017 specification archive, PDF p. 63: exact FC-M782 column; chainring choices, available arm lengths, HOLLOWTECH II designation, chain reference, Q-factor",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -41,6 +46,18 @@
       96,
       64
     ],
-    "chainline_mm": 50
+    "chainline_mm": 50,
+    "available_chainring_combinations": [
+      "40/30/22T"
+    ],
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      175,
+      180
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "compatible_chain": "HG-X 10-speed",
+    "q_factor_mm": 175
   }
 }

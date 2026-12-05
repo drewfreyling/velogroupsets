@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=12",
       "title": "Shimano 2025–2026 line-up v3.3, PDF page 12 / printed page 10: M8100 1×12 range continuation from PDF page 11: RD-M8100-GS for 10–45T, CS-M8200-12 10–51T option and FC-M8200 crank option",
       "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=49",
+      "title": "Shimano 2025 specification archive, PDF p. 49: exact FC-M8200 column; chainring choices, available arm lengths, HOLLOWTECH II designation, chain reference, Q-factor",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -41,6 +46,22 @@
     "front_speeds": 1,
     "rear_speeds": 12,
     "chainring_mount": "Direct mount",
-    "chain_line_mm": 55
+    "chain_line_mm": 55,
+    "available_chainring_combinations": [
+      "28T",
+      "30T",
+      "32T",
+      "34T",
+      "36T"
+    ],
+    "available_crank_lengths_mm": [
+      160,
+      165,
+      170,
+      175
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "compatible_chain": "HG 12-speed",
+    "q_factor_mm": 176
   }
 }

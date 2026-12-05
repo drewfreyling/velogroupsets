@@ -30,6 +30,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=166",
       "title": "Shimano 2018 TSS manual, PDF/printed page 166: exact FC-RS500 crankset option in the manufacturer range chart",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=171",
+      "title": "Shimano 2017 specification archive, PDF p. 171: exact FC-RS500 column; chainring choices, available arm lengths, chainline, chain reference, Q-factor",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -45,6 +50,19 @@
     "rear_speeds": 11,
     "incompatible_front_derailleur_models": [
       "FD-5801"
-    ]
+    ],
+    "available_chainring_combinations": [
+      "52/36T",
+      "46/36T"
+    ],
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      172.5,
+      175
+    ],
+    "chainline_mm": 43.5,
+    "compatible_chain": "HG-EV 11-speed/ HG-X11",
+    "q_factor_mm": 150.3
   }
 }

@@ -30,6 +30,21 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=136",
       "title": "Shimano 2025–2026 v3.5 specifications, PDF page 136 (printed page 133): exact shift/brake control columns, operation, connections and construction",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=136",
+      "title": "Shimano 2025 specification archive, PDF p. 136: exact ST-4700-L, ST-4700-R control columns; left model, right model",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=137",
+      "title": "Shimano 2017 specification archive, PDF p. 137: exact ST-4700-L control columns; optical gear display",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=136",
+      "title": "Shimano 2017 specification archive, PDF p. 136: exact ST-4700-R control columns; optical gear display",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -50,6 +65,9 @@
     "reach_adjustment_type": "Screw",
     "shift_outer_casing_lever": "OT-SP41",
     "shift_outer_casing_rear_derailleur": "OT-SP41 sealed",
-    "shift_inner_cable_finish": "OPTISLICK"
+    "shift_inner_cable_finish": "OPTISLICK",
+    "left_model": "ST-4700-L",
+    "right_model": "ST-4700-R",
+    "optical_gear_display": false
   }
 }

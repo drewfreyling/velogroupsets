@@ -48,4 +48,6 @@ import { components, groupsets, types, categories, categoriesFor, manufacturerFo
   // Reveal interactive controls only once URL restoration and handlers are ready.
   for (const control of form.querySelectorAll<HTMLInputElement | HTMLSelectElement | HTMLButtonElement>('input, select, button')) control.disabled = false;
   document.querySelector<HTMLButtonElement>('#reset')!.disabled = false;
+  query.focus();
+  window.addEventListener('pageshow', event => { if (event.persisted) query.focus(); });
 </script>

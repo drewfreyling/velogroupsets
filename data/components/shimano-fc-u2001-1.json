@@ -25,9 +25,26 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=231",
       "title": "Shimano 2025–2026 specifications, printed page 228 (PDF page 231): FC-U2001-1, no published average weight in selected table",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=231",
+      "title": "Shimano 2025 specification archive, PDF p. 231: exact FC-U2001-1 column; chainring choices, available arm lengths, chainline, chainring attachment, chain reference, front speeds, Q-factor",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
-    "rear_speeds": 8
+    "rear_speeds": 8,
+    "available_chainring_combinations": [
+      "40T"
+    ],
+    "available_crank_lengths_mm": [
+      170,
+      175
+    ],
+    "chainline_mm": 50,
+    "chainring_mount": "Riveted",
+    "compatible_chain": "HG 8/7/6-speed",
+    "front_speeds": 1,
+    "q_factor_mm": 178
   }
 }

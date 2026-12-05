@@ -30,9 +30,25 @@
       "url": "https://www.disraeligears.co.uk/site/shimano_new_dura-ace_-_brochure_scan_6.html",
       "title": "Shimano New Dura-Ace brochure, January 1985, scan 6: original 7400 specifications and weights (archived by Disraeli Gears)",
       "retrieved_on": "2026-11-13"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HP-7400-0672/EV-HP-7400-0672B.pdf",
+      "title": "Shimano HP-7400 manufacturer exploded view: exact model bearing assembly, thread alternatives and separately identified English/JIS race dimensions where listed",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
-    "total_stack_height_mm": 36.3
+    "total_stack_height_mm": 36.3,
+    "headset_type": "Threaded",
+    "bearing_type": "Retained balls",
+    "bearing_ball_size": "3/16 inch",
+    "available_threads": [
+      "BC 1 inch × 24 TPI (English/JIS)",
+      "M25 × 1.0 mm (French)"
+    ],
+    "english_cup_race_diameter_mm": 30.2,
+    "english_crown_race_diameter_mm": 26.4,
+    "jis_cup_race_diameter_mm": 30,
+    "jis_crown_race_diameter_mm": 27
   }
 }

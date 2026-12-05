@@ -30,6 +30,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=34",
       "title": "Shimano 2025 specification handbook, PDF page 34: FD-M7025-11-H Total capacity 10T (maximum front chainring difference); exact model column",
       "retrieved_on": "2026-11-30"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=43",
+      "title": "Shimano 2017 specification handbook, PDF page 43: exact FD-M7025-11-H model column and Chain line (mm) row",
+      "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=34",
+      "title": "Shimano 2025 specification handbook, PDF page 34: FD-M7025-11-H Top gear teeth 34-38T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -39,6 +49,8 @@
     "swing_type": "Down swing",
     "clamp_diameter_mm": 34.9,
     "clamp_position": "High clamp",
-    "maximum_front_difference_teeth": 10
+    "maximum_front_difference_teeth": 10,
+    "chainline_mm": 48.8,
+    "maximum_chainring_teeth": 38
   }
 }

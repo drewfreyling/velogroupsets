@@ -20,11 +20,46 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=49",
       "title": "Shimano 1994 dealer product manual, PDF / printed page 49: HP-6500 assembly, specifications and group membership",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=131",
+      "title": "Shimano 2005 specification handbook, PDF/printed p. 131: exact HP-6500 threaded cartridge model; both HP-5501-S/L columns share these construction specifications",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1995_Shimano_Dealer_Sales_Support_Manual.pdf#page=73",
+      "title": "Shimano 1995 dealer sales/support manual, PDF/printed p. 73: exact HP-6500 upper/lower heights, thread and race dimensions; English/JIS and French options only where separately listed; bearing unit seals",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "headset_type": "Threaded cartridge",
     "stack_height_mm": 37.6,
-    "steerer_diameter_inches": 1
+    "steerer_diameter_inches": 1,
+    "sealed_cartridge_bearings": true,
+    "available_headset_standards": [
+      "English",
+      "JIS"
+    ],
+    "locknut_material": "Aluminum",
+    "locknut_finish": "Anodized",
+    "cup_material": "Aluminum",
+    "cup_finish": "Anodized",
+    "upper_stem_cone_material": "Aluminum",
+    "upper_stem_cone_finish": "Anodized",
+    "lower_stem_cone_material": "Steel",
+    "lower_stem_cone_finish": "Painted",
+    "thread": "BC 1 inch × 24 TPI",
+    "upper_cone_height_mm": 24.1,
+    "lower_cone_height_mm": 13.5,
+    "english_cup_race_diameter_mm": 30.2,
+    "english_crown_race_diameter_mm": 26.4,
+    "jis_cup_race_diameter_mm": 30,
+    "jis_crown_race_diameter_mm": 27,
+    "available_threads": [
+      "BC 1 inch × 24 TPI (English/JIS)",
+      "M25 × 1.0 mm (French, 1995 table)"
+    ],
+    "bearing_unit_seal": "Rubber"
   }
 }

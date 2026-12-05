@@ -23,13 +23,19 @@
     "total_capacity_teeth": 28,
     "maximum_sprocket_teeth": 28,
     "minimum_sprocket_teeth": 12,
-    "maximum_front_difference_teeth": 13
+    "maximum_front_difference_teeth": 13,
+    "cage": "SS"
   },
   "sources": [
     {
       "url": "https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_32.html",
       "title": "Shimano Dealers’ 1990 Product Manual, page 32: Exage 500EX component specifications and weights (published August 1989; archived by Disraeli Gears)",
       "retrieved_on": "2026-11-07"
+    },
+    {
+      "url": "https://github.com/drewfreyling/velogroupsets/blob/main/docs/catalogue.md#rd-a500-cage-clarification",
+      "title": "Project owner’s RD-A500 SS short-cage clarification, 4 December 2026; the reviewed Shimano documents retain the unsuffixed RD-A500 model name",
+      "retrieved_on": "2026-12-04"
     }
   ]
 }

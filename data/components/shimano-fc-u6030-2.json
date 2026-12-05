@@ -41,12 +41,37 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-U6030-4853/EV-FC-U6030-4853A.pdf#page=1",
       "title": "Shimano FC-U6030-2 exploded view, PDF page 1: explicit chainring bolt circle diameters",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=230",
+      "title": "Shimano 2025 specification archive, PDF p. 230: exact FC-U6030-2 column; chainring choices, available arm lengths, chainline, spider arms, chain reference, front speeds, Q-factor, rear speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "bolt_circle_diameters_mm": [
       110,
       80
+    ],
+    "available_chainring_combinations": [
+      "46/32T",
+      "50/34T"
+    ],
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      172.5,
+      175
+    ],
+    "chainline_mm": 47,
+    "chainring_spider_arms": 4,
+    "compatible_chain": "LINKGLIDE, HG 11-speed",
+    "front_speeds": 2,
+    "q_factor_mm": 152,
+    "rear_speeds": [
+      9,
+      10,
+      11
     ]
   }
 }

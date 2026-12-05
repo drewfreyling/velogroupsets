@@ -2,7 +2,7 @@
 
 The **Compare** page at `/compare/` shows up to four component records side by side. Use **Add to comparison** in catalogue results, groupset lists or component pages, then **Compare selected components**. The comparison page also searches the catalogue by model number, control-side model aliases, manufacturer and groupset, with a component-type filter. The picker shows up to twelve matching unselected records at a time.
 
-The picker opens for an empty comparison and collapses when opening a saved/shared selection, keeping the selected parts near the top. Search or choose a type to see candidates. Adding a part returns focus to search; removing a part or clearing the comparison reopens search and moves focus there.
+The picker opens and focuses its first search input when entering the page, including saved/shared selections, reloads and browser Back/Forward restoration. Focus waits until the catalogue has loaded and the input is usable; recovering a failed initial catalogue request also focuses search. The picker can still be collapsed manually. Search or choose a type to see candidates. Adding a part returns focus to search; removing a part or clearing the comparison reopens search and moves focus there.
 
 Selections use canonical component IDs. They persist in browser local storage under `velogroupsets-comparison`, independently of accounts, and can be removed with **Clear selection** or **Clear comparison**. If storage is blocked or full, selection still works on the current page. The comparison link carries the selected IDs, so it works without the sender's stored selection. Copy the link with the button or select the read-only link field if clipboard access is unavailable. A shared link reveals its selected public component IDs.
 

@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=103",
       "title": "Shimano 2025–2026 specification handbook, PDF page 103: FD-RX815-F table column, front 2 speeds; rear 11 speeds; 47 mm chainline",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=103",
+      "title": "Shimano 2025 specification handbook, PDF page 103: FD-RX815-F Top gear teeth 46-48T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -38,6 +43,7 @@
     "maximum_front_difference_teeth": 17,
     "front_speeds": 2,
     "rear_speeds": 11,
-    "chainline_mm": 47
+    "chainline_mm": 47,
+    "maximum_chainring_teeth": 48
   }
 }

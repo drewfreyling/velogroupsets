@@ -20,9 +20,22 @@
       "url": "https://si.shimano.com/en/pdfs/ev/SL-7800-2281/EV-SL-7800-2281A.pdf",
       "title": "Shimano SL-7800 exploded view and replacement parts",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=108",
+      "title": "Shimano 2008 specification archive, PDF p. 108: exact SL-7800 control columns; control type, front speeds, optical gear display, rear speeds, shift outer casing rear derailleur",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "front_speeds": [
+      2,
+      3
+    ],
+    "rear_speeds": 10,
+    "control_type": "Down tube shifter",
+    "optical_gear_display": false,
+    "shift_outer_casing_rear_derailleur": "SP41 Sealed"
   }
 }

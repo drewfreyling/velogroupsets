@@ -9,8 +9,8 @@
   ],
   "type": "crankset",
   "model_number": "FC15-RE040C",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: a compliant weight for this reference configuration has not been established.",
+  "weight_g": 651,
+  "weight_description": "Manufacturer-listed 2018 reference for the Record eleven-speed Ultra-Torque crankset: 170 mm arms and 50/34T chainrings, with two crank-mounted bearings assembled. Bottom-bracket cups are excluded and listed separately in the same manufacturer table. This weight does not apply to the 52/36T configuration or to a later twelve-speed crankset.",
   "technical_document": {
     "url": "https://media.campagnolo.com/seecommerce/original/C-FD-VELOCE-SILVER-10S-SP1",
     "title": "Campagnolo 2018 spare parts catalogue, part A: cranksets, bottom brackets, derailleurs and Ergopower assemblies",
@@ -31,6 +31,11 @@
       "url": "https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2015_Campagnolo%20product%20catalogue.pdf#page=24",
       "title": "Original Campagnolo 2015 Product Catalogue, printed pp. 58–59 / PDF spread 24: Record four-arm crankset, 145 mm outer and 112 mm inner BCD for all listed ring combinations; manufacturer catalogue preserved by Campagnolo distributor",
       "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2018_Campagnolo%20product%20catalogue.pdf#page=30",
+      "title": "Original Campagnolo 2018 product catalogue, PDF spread 30: Record eleven-speed Ultra-Torque crankset, 651 g; weight reference 170 mm, 34–50T, two bearings assembled; crankset separate from bottom-bracket cups; manufacturer publication preserved by Campagnolo distributor",
+      "retrieved_on": "2026-12-04"
     }
   ],
   "specifications": {
@@ -45,6 +50,9 @@
       145,
       112
     ],
-    "chainring_mount": "Asymmetric four-arm spider"
+    "chainring_mount": "Asymmetric four-arm spider",
+    "includes_bottom_bracket": false,
+    "includes_crank_bearings": true,
+    "weight_reference_edition": "2018 manufacturer product catalogue"
   }
 }

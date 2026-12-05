@@ -36,6 +36,11 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-RX820-5001/EV-FC-RX820-5001B.pdf#page=1",
       "title": "Shimano FC-RX820-2 exploded view, PDF page 1: 110 / 80 mm bolt circle diameters",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=117",
+      "title": "Shimano 2025 specification archive, PDF p. 117: exact FC-RX820-2 column; chainring choices, available arm lengths, HOLLOWTECH II designation, chainline, spider arms, chain reference, Q-factor",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -50,6 +55,21 @@
     "bolt_circle_diameters_mm": [
       110,
       80
-    ]
+    ],
+    "available_chainring_combinations": [
+      "48/31T"
+    ],
+    "available_crank_lengths_mm": [
+      160,
+      165,
+      170,
+      172.5,
+      175
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "chainline_mm": 47,
+    "chainring_spider_arms": 4,
+    "compatible_chain": "HG 12-speed",
+    "q_factor_mm": 151
   }
 }

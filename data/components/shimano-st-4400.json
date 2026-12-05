@@ -30,6 +30,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2000_Shimano_STI.pdf#page=78",
       "title": "Shimano 2000 STI technical manual, PDF/printed page 78: named Tiagra table lists the same ST-4400 model for double and triple configurations; no separate ST-4403 code is invented",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=103",
+      "title": "Shimano 2006 specification archive, PDF p. 103: exact ST-4400 control columns; bracket material, brake lever material, brake system, control type, optical gear display, shift outer casing lever, shift outer casing rear derailleur",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -38,6 +43,13 @@
     "available_front_speeds": [
       2,
       3
-    ]
+    ],
+    "control_type": "Dual control",
+    "bracket_material": "Engineering Plastic",
+    "brake_system": "Super SLR",
+    "brake_lever_material": "Aluminum",
+    "shift_outer_casing_lever": "SP41",
+    "shift_outer_casing_rear_derailleur": "SP41 Sealed",
+    "optical_gear_display": false
   }
 }

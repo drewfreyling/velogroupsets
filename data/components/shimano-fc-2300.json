@@ -25,10 +25,20 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-2300-2942/EV-FC-2300-2942A.pdf#page=1",
       "title": "Shimano FC-2300 exploded view, PDF page 1: 130 mm bolt circle diameter",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=150",
+      "title": "Shimano 2013 specification archive, PDF p. 150: exact FC-2300 column; chainring choices, chain reference, front speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "rear_speeds": 8,
-    "bolt_circle_diameter_mm": 130
+    "bolt_circle_diameter_mm": 130,
+    "available_chainring_combinations": [
+      "52/39T"
+    ],
+    "compatible_chain": "HG",
+    "front_speeds": 2
   }
 }

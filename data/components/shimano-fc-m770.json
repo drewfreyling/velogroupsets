@@ -35,6 +35,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=204",
       "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed page 204: FC-M770, 853 g total including BB, 175 mm, 44/32/22T; matching SM-BB70 93 g including spacers",
       "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=47",
+      "title": "Shimano 2008 specification archive, PDF p. 47: exact FC-M770 column; chainring choices, HOLLOWTECH II designation, chain reference",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -56,6 +61,11 @@
     "bottom_bracket_weight_g": 93,
     "bottom_bracket_model": "SM-BB70",
     "chainline_mm": 50,
-    "includes_chain_guard": false
+    "includes_chain_guard": false,
+    "available_chainring_combinations": [
+      "44/32/22T"
+    ],
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "compatible_chain": "Super Narrow HG for 9-speed"
   }
 }

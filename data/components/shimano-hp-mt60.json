@@ -25,6 +25,11 @@
       "url": "https://drive.google.com/file/d/1DjMjm22K9deQRXb2jHrivPKqs0Y_FAYr/view",
       "title": "Original Shimano 1989 catalogue (copyright August 1988), PDF page 27: HP-MT60 exact group membership, assembly and reference weight",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HP-MT60-0844/EV-HP-MT60-0844A.pdf",
+      "title": "Shimano HP-MT60 manufacturer exploded view: exact model bearing assembly, thread alternatives and separately identified English/JIS race dimensions where listed",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -33,6 +38,16 @@
     "cup_race_diameter_mm": 30.2,
     "crown_race_diameter_mm": 26.4,
     "total_stack_height_mm": 33.5,
-    "lower_stack_height_mm": 11.5
+    "lower_stack_height_mm": 11.5,
+    "bearing_type": "Retained balls",
+    "bearing_ball_size": "5/32 inch",
+    "available_threads": [
+      "BC 1 inch × 24 TPI (English/JIS)",
+      "M25 × 1.0 mm (French)"
+    ],
+    "english_cup_race_diameter_mm": 30.2,
+    "english_crown_race_diameter_mm": 26.4,
+    "jis_cup_race_diameter_mm": 30,
+    "jis_crown_race_diameter_mm": 27
   }
 }

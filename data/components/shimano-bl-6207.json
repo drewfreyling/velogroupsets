@@ -29,10 +29,6 @@
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "includes_rubber_covers": true,
-    "available_clamp_diameters_mm": [
-      23.8,
-      24.2
-    ]
+    "includes_rubber_covers": true
   }
 }

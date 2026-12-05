@@ -20,10 +20,28 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=61",
       "title": "Shimano 2014-2015 line-up chart, PDF page 61: Claris 2400 and listed component options",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=139",
+      "title": "Shimano 2017 specification archive, PDF p. 139: exact ST-2400-L, ST-2400-R control columns; bracket material, brake lever material, brake system, control type, front speeds, handlebar clamp diameter range mm, left model, optical gear display, right model, shift outer casing lever",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "rear_speeds": 8,
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "front_speeds": 2,
+    "control_type": "Dual control",
+    "bracket_material": "GFRP",
+    "brake_system": "New Super SLR",
+    "handlebar_clamp_diameter_range_mm": [
+      23.8,
+      24.2
+    ],
+    "brake_lever_material": "Aluminum",
+    "shift_outer_casing_lever": "OT-SP41",
+    "optical_gear_display": true,
+    "left_model": "ST-2400-L",
+    "right_model": "ST-2400-R"
   }
 }

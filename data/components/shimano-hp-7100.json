@@ -16,7 +16,20 @@
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
       "title": "Shimano Bicycle System Components, 1982, PDF page 64 / printed page 61: HP-7100 identity, configuration and listed specifications",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Original Shimano Bicycle System Components, April 1982, PDF p. 64 / printed p. 61: exact HP-7100 road headset, chromium bearing steel main parts, retainers and named English/French thread alternatives; no numeric thread pitch inferred",
+      "retrieved_on": "2026-12-05"
     }
   ],
-  "specifications": {}
+  "specifications": {
+    "headset_type": "Threaded",
+    "material": "Chromium bearing steel (main parts)",
+    "bearing_type": "Retained balls",
+    "available_thread_standards": [
+      "English",
+      "French"
+    ]
+  }
 }

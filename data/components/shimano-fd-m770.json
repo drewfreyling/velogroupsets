@@ -56,12 +56,6 @@
       44,
       48
     ],
-    "available_clamp_diameters_mm": [
-      28.6,
-      31.8,
-      34.9
-    ],
-    "clamp_adapter_note": "28.6 mm uses the S-size adapter; 31.8 mm uses the M-size adapter. The existing selected band reference remains 34.9 mm.",
     "applicable_top_middle_difference_teeth": 12
   }
 }

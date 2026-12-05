@@ -36,10 +36,6 @@
     "chainring_compatibility": "46/36T, 48/34T, 50/34T, 53/39T",
     "cable_route": "Bottom pull",
     "front_derailleur_technology": "Road-Yaw",
-    "chain_technology": "10 Speed Powerchain",
-    "available_clamp_diameters_mm": [
-      31.8,
-      34.9
-    ]
+    "chain_technology": "10 Speed Powerchain"
   }
 }

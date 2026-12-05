@@ -40,6 +40,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=308",
       "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed p. 308: exact FC-4700 column, gearing, chain reference, chainline, Q-factor and available crank lengths",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=167",
+      "title": "Shimano 2025 specification archive, PDF p. 167: exact FC-4700 column; spider arms",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
@@ -59,6 +64,7 @@
       170,
       172.5,
       175
-    ]
+    ],
+    "chainring_spider_arms": 4
   }
 }

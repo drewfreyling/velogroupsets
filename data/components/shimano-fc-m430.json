@@ -25,12 +25,28 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-M430-3065/EV-FC-M430-3065.pdf#page=1",
       "title": "Shimano FC-M430 exploded view, PDF page 1: 104 / 64 mm bolt circle diameters",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=55",
+      "title": "Shimano 2014 specification archive, PDF p. 55: exact FC-M430 column; chainring choices, available arm lengths, chainline, chain reference, front speeds, rear speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "bolt_circle_diameters_mm": [
       104,
       64
-    ]
+    ],
+    "available_chainring_combinations": [
+      "44/32/22T"
+    ],
+    "available_crank_lengths_mm": [
+      170,
+      175
+    ],
+    "chainline_mm": 50,
+    "compatible_chain": "HG for 9-speed",
+    "front_speeds": 3,
+    "rear_speeds": 9
   }
 }

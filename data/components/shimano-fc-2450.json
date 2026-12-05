@@ -25,10 +25,27 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-2450-3484/EV-FC-2450-3484.pdf#page=1",
       "title": "Shimano FC-2450 exploded view, PDF page 1: 110 mm bolt circle diameter",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=129",
+      "title": "Shimano 2014 specification archive, PDF p. 129: exact FC-2450 column; chainring choices, available arm lengths, chainline, chain reference, front speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "rear_speeds": 8,
-    "bolt_circle_diameter_mm": 110
+    "bolt_circle_diameter_mm": 110,
+    "available_chainring_combinations": [
+      "46/34T",
+      "50/34T"
+    ],
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      175
+    ],
+    "chainline_mm": 43.5,
+    "compatible_chain": "HG 8-speed",
+    "front_speeds": 2
   }
 }

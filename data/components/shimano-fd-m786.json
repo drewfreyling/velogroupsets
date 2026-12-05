@@ -54,16 +54,6 @@
       "Dual pull",
       "Top pull exclusive"
     ],
-    "top_chainring_range_teeth": [
-      38,
-      44
-    ],
-    "chainline_mm": 48.8,
-    "available_clamp_diameters_mm": [
-      28.6,
-      31.8,
-      34.9
-    ],
-    "clamp_adapter_note": "28.6 mm uses the S-size adapter; 31.8 mm uses the M-size adapter. The existing selected band reference remains 34.9 mm."
+    "chainline_mm": 48.8
   }
 }

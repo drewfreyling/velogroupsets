@@ -30,6 +30,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=75",
       "title": "Shimano 2005 Trade Sales Support Manual, PDF page 75: RD-M760 reference weight and configuration",
       "retrieved_on": "2026-11-16"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=3",
+      "title": "Shimano 2006 specification archive, PDF p. 3: RD-M760 rear speeds",
+      "retrieved_on": "2026-12-04"
     }
   ],
   "specifications": {
@@ -38,6 +43,7 @@
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": 22,
     "cage": "SGS",
-    "reference_configuration": "Selected manufacturer cage/table reference; limits are not combined with another cage option."
+    "reference_configuration": "Selected manufacturer cage/table reference; limits are not combined with another cage option.",
+    "rear_speeds": 9
   }
 }

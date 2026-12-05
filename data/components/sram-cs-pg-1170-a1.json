@@ -10,7 +10,7 @@
   "type": "cassette",
   "model_number": "CS-PG-1170-A1",
   "weight_g": 247,
-  "weight_description": "Manufacturer claim reported by publication reference for the 11-speed 11–26T cassette. Lockring inclusion is assumed under the catalogue weight guidelines. Other tooth ranges are not assigned this reference weight.",
+  "weight_description": "Manufacturer-listed 2016 reference for the eleven-speed 11\u201326T PG-1170 cassette. Lockring inclusion is assumed under the catalogue weight guidelines. The other catalogue tooth ranges retain their separate weights.",
   "technical_document": {
     "url": "https://www.sram.com/en/service/models/cs-pg-1170-a1",
     "title": "SRAM CS-PG-1170-A1 manufacturer service specifications and technical documents",
@@ -34,15 +34,20 @@
     },
     {
       "url": "https://cyclingmagazine.ca/sections/gear-reviews/components/sram-force-cx1-takes-companys-single-ring-system-to-cyclocross/",
-      "title": "Canadian Cycling Magazine, Force CX1 launch: PG-1170, 247 g for eleven-speed 11–26T; other ranges separately listed",
+      "title": "Canadian Cycling Magazine, Force CX1 launch: PG-1170, 247 g for eleven-speed 11\u201326T; other ranges separately listed",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=51",
+      "title": "Original SRAM 2016 catalogue, PDF/printed page 51: PG-1170 eleven-speed cassette reference, 247 g for 11\u201326T",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
     "rear_speeds": 11,
     "sprocket_options": "11-25T, 11-26T, 11-28T, 11-32T, 11-36T",
     "freehub_interface": "n/a, Splined 11",
-    "sprocket_range": "11–26T",
-    "weight_source_type": "Manufacturer claim reported by publication"
+    "sprocket_range": "11\u201326T",
+    "weight_source_type": "Manufacturer-listed"
   }
 }

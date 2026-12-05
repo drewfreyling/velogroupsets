@@ -25,9 +25,38 @@
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNinssQHXY2j7F8KRo8NpgA12PbMhyRId3_19YEhs4ijFdD5OXSWsIjFA11zURTuOfJM-d65mpL8OB3exKMVRQjKZOV6EjQPsoAjeMJ4Bys8onAVCv9lDt2Ezuz3Fzdt3z7W_C5baMPDfh/s1600/SHIMANO+CATALOG+1989+%25288%2529.jpg",
       "title": "Exact archived Shimano 1989 scan 8: Dura-Ace road component specifications",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/SP-7400-0747/EV-SP-7400-0747.pdf",
+      "title": "Shimano SP-7400-B exploded view: fixing bolt, upper/lower plates and separate M4 adjusting bolt with spring",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=64",
+      "title": "Shimano 1997 dealer sales/support manual, PDF/printed p. 64: exact SP-7400-B shaft options, 205 mm length, aluminum material and no Easton tubing; earlier weight reference retained",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
-    "seatpost_style": "Semi-oval tube, B-type"
+    "seatpost_style": "Semi-oval tube, B-type",
+    "saddle_clamp": "Single fixing bolt with a separate spring-loaded M4 saddle-angle adjustment screw",
+    "material": "Aluminum",
+    "special_easton_tubing": false,
+    "available_lengths_mm": [
+      205
+    ],
+    "available_shaft_diameters_mm": [
+      25,
+      25.8,
+      26,
+      26.2,
+      26.4,
+      26.6,
+      26.8,
+      27,
+      27.2,
+      27.4
+    ],
+    "specification_reference_note": "Shaft options, 205 mm length and material are from the 1997 table; the existing weight retains its earlier catalogue reference and does not identify a weighed length."
   }
 }

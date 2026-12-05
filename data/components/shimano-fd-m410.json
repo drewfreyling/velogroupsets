@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=12",
       "title": "Shimano 2006 specification handbook, PDF page 12: FD-M410-3 table column, front 3 speeds; rear 7/8 speeds; 50 mm chainline",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=12",
+      "title": "Shimano 2006 specification handbook, PDF page 12: FD-M410-3, FD-M410-6; maximum chainring teeth: 42T; exact column reference",
+      "retrieved_on": "2026-12-04"
     }
   ],
   "specifications": {
@@ -39,6 +44,7 @@
       7,
       8
     ],
-    "chainline_mm": 50
+    "chainline_mm": 50,
+    "maximum_chainring_teeth": 42
   }
 }

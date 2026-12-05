@@ -8,8 +8,8 @@
   ],
   "type": "crankset",
   "model_number": "FC23-SR12",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: a compliant weight for this reference configuration has not been established.",
+  "weight_g": 585,
+  "weight_description": "Manufacturer-listed 585 g for the original Super Record Wireless twelve-speed crankset: 172.5 mm arms and 45/29T chainrings, with crank-mounted bearings assembled. Bottom-bracket cups are excluded; this is the crankset assembly reference.",
   "technical_document": {
     "url": "https://media.campagnolo.com/seecommerce/original/C-CL-SUPER-RECORD-S-WRL-DB-12S-CT2EN",
     "title": "Campagnolo Super Record S / Super Record Wireless compatibility and component markings, December 2024",
@@ -20,11 +20,29 @@
       "url": "https://media.campagnolo.com/seecommerce/original/C-CL-SUPER-RECORD-S-WRL-DB-12S-CT2EN",
       "title": "Campagnolo Super Record S / Super Record Wireless compatibility and component markings, December 2024",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://www.campagnolo.com/hu-en/super-record-wireless-crankset/CFCSUPERRECORDWRLDB12S.html",
+      "title": "Campagnolo Super Record Wireless crankset manufacturer product page: 585 g, 172.5 mm, 45/29T, bearings assembled; original twelve-speed model",
+      "retrieved_on": "2026-12-04"
+    },
+    {
+      "url": "https://www.campagnolo-sirer.cz/img/cms/Katalogy_nahradnich_dilu/Katalog%20nahradnich%20dilu%20Campagnolo%202024.pdf#page=2",
+      "title": "Original Campagnolo 2024 spare-parts catalogue, PDF spread 2 / printed page 3: Super Record 12s Wireless carbon Ultra-Torque crank assembly and separate crank-mounted bearings; manufacturer publication preserved by distributor",
+      "retrieved_on": "2026-12-04"
     }
   ],
   "specifications": {
     "rear_speeds": 12,
     "chainring_options": "45/29T, 48/32T, 50/34T in the reviewed reference",
-    "identity_note": "Original Super Record Wireless reference only; matching compatibility markings do not establish that Super Record S uses an identical complete assembly"
+    "identity_note": "Original Super Record Wireless reference only; matching compatibility markings do not establish that Super Record S uses an identical complete assembly",
+    "crank_length_mm": 172.5,
+    "chainrings_teeth": [
+      45,
+      29
+    ],
+    "front_speeds": 2,
+    "includes_bottom_bracket": false,
+    "includes_crank_bearings": true
   }
 }

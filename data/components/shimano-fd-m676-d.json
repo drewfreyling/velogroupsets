@@ -25,6 +25,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=35",
       "title": "Shimano 2014–2015 specifications v2.0, PDF page 35 / printed page 32: FD-M676-D, 148 g, 2×10-speed, down-swing, direct-mount front derailleur",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=35",
+      "title": "Shimano 2014 specification handbook, PDF page 35: exact FD-M676-D model column and Chain line (mm) row",
+      "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=35",
+      "title": "Shimano 2014 specification handbook, PDF page 35: FD-M676-D Top gear teeth 38-44T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -33,6 +43,8 @@
     "rear_speeds": 10,
     "swing_type": "Down swing",
     "total_capacity_teeth": 14,
-    "maximum_front_difference_teeth": 14
+    "maximum_front_difference_teeth": 14,
+    "chainline_mm": 48.8,
+    "maximum_chainring_teeth": 44
   }
 }

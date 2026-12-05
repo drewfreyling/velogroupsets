@@ -8,8 +8,8 @@
   ],
   "type": "crankset",
   "model_number": "FC-FRC-2X11-A1",
-  "weight_g": null,
-  "weight_description": "Weight not yet sourced: The model’s “BB30, without BB” weight-basis label has no numerical weight and no complete weighed arm/ring reference in the checked service table.",
+  "weight_g": 697,
+  "weight_description": "2016 manufacturer-listed complete non-power crankset reference: 172.5 mm arms, 53/39T chainrings and BB30 spindle, without the bottom bracket.",
   "technical_document": {
     "url": "https://www.sram.com/en/service/models/fc-frc-2x11-a1",
     "title": "SRAM FC-FRC-2X11-A1 manufacturer service specifications and technical documents",
@@ -20,9 +20,30 @@
       "url": "https://www.sram.com/en/service/models/fc-frc-2x11-a1",
       "title": "SRAM FC-FRC-2X11-A1 manufacturer service specifications and technical documents",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=51",
+      "title": "Original SRAM 2016 catalogue, PDF/printed page 51: FC-FRC-2X11-A1 family, actual weighed length/rings/spindle and explicit BB exclusion",
+      "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://www.cykelportalen.dk/wp-content/uploads/SRAM-22-Booklet-April-2014-Web-version.pdf#page=20",
+      "title": "Original SRAM 22 booklet, page 20: earlier Force 22 reference, 755.5 g BB30 / 820.8 g GXP, both 172.5 mm / 53\u201339T without BB; retained separately from the selected 2016 claim",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
-    "front_speeds": 2
+    "front_speeds": 2,
+    "crank_length_mm": 172.5,
+    "chainrings_teeth": [
+      53,
+      39
+    ],
+    "includes_bottom_bracket": false,
+    "includes_power_meter": false,
+    "weight_reference_spindle_interface": "BB30",
+    "weight_source_type": "Manufacturer-listed",
+    "rear_speeds": 11,
+    "weight_reference_note": "Selected claim is from the 2016 catalogue (697 g BB30; separately 715 g GXP). The earlier SRAM 22 booklet prints 755.5 g BB30 and 820.8 g GXP for the same stated arm/ring reference. The editions are retained, not averaged; no hardware deduction or undocumented model revision is inferred."
   }
 }

@@ -38,10 +38,6 @@
     }
   ],
   "specifications": {
-    "lever_style": "Aero",
-    "handlebar_clamp_diameter_options_mm": [
-      23.8,
-      24.2
-    ]
+    "lever_style": "Aero"
   }
 }

@@ -30,11 +30,26 @@
       "url": "https://drive.google.com/file/d/1DjMjm22K9deQRXb2jHrivPKqs0Y_FAYr/view",
       "title": "Original Shimano Bicycle System Components brochure, copyright August 1988, PDF page 15: HP-5000 complete headset weight and stack dimensions",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HP-5000-0820/EV-HP-5000-0820D.pdf",
+      "title": "Shimano HP-5000 manufacturer exploded view: exact model bearing assembly, thread alternatives and separately identified English/JIS race dimensions where listed",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "headset_type": "Threaded",
     "total_stack_height_mm": 32.5,
-    "lower_stack_height_mm": 10.5
+    "lower_stack_height_mm": 10.5,
+    "bearing_type": "Retained balls",
+    "bearing_ball_size": "5/32 inch",
+    "available_threads": [
+      "BC 1 inch × 24 TPI (English/JIS)",
+      "M25 × 1.0 mm (French)"
+    ],
+    "english_cup_race_diameter_mm": 30.2,
+    "english_crown_race_diameter_mm": 26.4,
+    "jis_cup_race_diameter_mm": 30,
+    "jis_crown_race_diameter_mm": 27
   }
 }

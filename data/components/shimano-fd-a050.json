@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=169",
       "title": "Shimano 2017–2018 specification handbook, PDF page 169: FD-A050 table column, 43.5 mm chainline; front 2 speeds; friction front shifting",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=169",
+      "title": "Shimano 2017 specification handbook, PDF page 169: FD-A050 Top gear teeth 53T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -37,6 +42,7 @@
     "maximum_front_difference_teeth": 16,
     "chainline_mm": 43.5,
     "front_speeds": 2,
-    "front_shifting": "Friction"
+    "front_shifting": "Friction",
+    "maximum_chainring_teeth": 53
   }
 }

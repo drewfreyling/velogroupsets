@@ -20,9 +20,39 @@
       "url": "https://si.shimano.com/en/pdfs/ev/SL-M590-2904/EV-SL-M590-2904A.pdf",
       "title": "SL-M590 Shimano manufacturer exploded view: model, series and complete assembly",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=23",
+      "title": "Shimano 2025 specification archive, PDF p. 23: exact SL-M590-L, SL-M590-R control columns; bracket material, clamp bolt material, compatible rear derailleur type, control type, front mode converter, front speeds, left model, maximum multiple rear shifts, mounting system, optical gear display, rear instant release, rear multi release, rear speeds, rear two way release, right model, shift cable adjustable, shift main lever material, shift outer casing lever, shift release lever material",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=7",
+      "title": "Shimano 2014 specification archive, PDF p. 7: exact SL-M590-L, SL-M590-R control columns; shift inner cable material",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "control_type": "RAPIDFIRE PLUS",
+    "mounting_system": "Band clamp",
+    "bracket_material": "Aluminum",
+    "shift_outer_casing_lever": "OT-SP41",
+    "shift_main_lever_material": "Steel+GFRP",
+    "shift_release_lever_material": "Steel+GFRP",
+    "optical_gear_display": true,
+    "shift_cable_adjustable": true,
+    "clamp_bolt_material": "Stainless steel",
+    "compatible_rear_derailleur_type": "MTB 9-speed",
+    "maximum_multiple_rear_shifts": 3,
+    "rear_multi_release": false,
+    "rear_instant_release": false,
+    "rear_two_way_release": true,
+    "front_mode_converter": false,
+    "left_model": "SL-M590-L",
+    "right_model": "SL-M590-R",
+    "shift_inner_cable_material": "Stainless steel"
   }
 }

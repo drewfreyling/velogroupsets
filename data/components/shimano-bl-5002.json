@@ -29,10 +29,6 @@
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "lever_reach_mm": 87.5,
-    "available_clamp_diameters_mm": [
-      23.8,
-      24.2
-    ]
+    "lever_reach_mm": 87.5
   }
 }

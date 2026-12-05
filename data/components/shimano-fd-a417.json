@@ -34,10 +34,6 @@
     "available_mount_types": [
       "Clamp",
       "Braze-on"
-    ],
-    "available_clamp_diameters_mm": [
-      28.6,
-      31.8
     ]
   }
 }

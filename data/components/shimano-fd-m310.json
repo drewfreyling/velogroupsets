@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=224",
       "title": "Shimano 2025–2026 specification handbook, PDF page 224: FD-M310-6 table column, front 3 speeds; rear 7/8 speeds; 47.5/50 mm chainline options",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=224",
+      "title": "Shimano 2025 specification handbook, PDF page 224: FD-M310-3, FD-M310-6; maximum chainring teeth: 42T, 48T; mount: Clamp; exact column reference",
+      "retrieved_on": "2026-12-04"
     }
   ],
   "specifications": {
@@ -42,6 +47,12 @@
     "available_chainlines_mm": [
       47.5,
       50
-    ]
+    ],
+    "maximum_chainring_teeth": 48,
+    "largest_chainring_options_teeth": [
+      42,
+      48
+    ],
+    "mount": "Clamp"
   }
 }

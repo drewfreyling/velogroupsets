@@ -25,10 +25,21 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=121",
       "title": "Shimano 2008 specification handbook, PDF page 121: FC-A050 exact PCD table column",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=121",
+      "title": "Shimano 2008 specification archive, PDF p. 121: exact FC-A050 column; chainring choices, chain reference, front speeds",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "rear_speeds": 7,
-    "bolt_circle_diameter_mm": 130
+    "bolt_circle_diameter_mm": 130,
+    "available_chainring_combinations": [
+      "52/39T",
+      "50/39T"
+    ],
+    "compatible_chain": "HG",
+    "front_speeds": 2
   }
 }

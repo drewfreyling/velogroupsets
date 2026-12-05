@@ -39,11 +39,6 @@
     "total_capacity_teeth": 18,
     "maximum_chainring_teeth": 42,
     "minimum_top_middle_difference_teeth": 8,
-    "available_clamp_diameters_mm": [
-      28.6,
-      31.8,
-      34.9
-    ],
     "small_band_range_mm": [
       28.0,
       28.6

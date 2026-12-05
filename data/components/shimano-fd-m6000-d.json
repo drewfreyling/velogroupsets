@@ -45,10 +45,6 @@
     ],
     "maximum_chainring_teeth": 42,
     "cable_route": "Front pull",
-    "top_chainring_range_teeth": [
-      40,
-      42
-    ],
     "chainline_mm": 50,
     "applicable_top_middle_difference_teeth": 10,
     "mount": "Direct mount"

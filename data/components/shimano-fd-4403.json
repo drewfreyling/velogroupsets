@@ -20,6 +20,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2000_Shimano_STI.pdf#page=86",
       "title": "Shimano 2000 STI technical manual, PDF/printed page 86: exact FD-4403 triple model, 22T capacity, 10T top/middle minimum, 45 mm chainline, braze-on/band options and 28.6/31.8 mm bands",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=99",
+      "title": "Shimano 2009 specification handbook, PDF page 99: FD-4403-B, FD-4403-F; maximum chainring teeth: 52T; exact column reference",
+      "retrieved_on": "2026-12-04"
     }
   ],
   "specifications": {
@@ -32,10 +37,7 @@
       "Clamp",
       "Braze-on"
     ],
-    "available_clamp_diameters_mm": [
-      28.6,
-      31.8
-    ],
-    "maximum_front_difference_teeth": 22
+    "maximum_front_difference_teeth": 22,
+    "maximum_chainring_teeth": 52
   }
 }

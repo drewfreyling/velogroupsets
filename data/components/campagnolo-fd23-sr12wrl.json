@@ -8,8 +8,8 @@
   ],
   "type": "front-derailleur",
   "model_number": "FD23-SR12WRL",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: a compliant weight for this reference configuration has not been established.",
+  "weight_g": 160,
+  "weight_description": "Manufacturer-listed 160 g for the original Super Record Wireless twelve-speed double front derailleur, braze-on mount, FD23-SR12WRL. Battery inclusion is unspecified in this manufacturer weight reference.",
   "technical_document": {
     "url": "https://media.campagnolo.com/seecommerce/original/C-CL-SUPER-RECORD-S-WRL-DB-12S-CT2EN",
     "title": "Campagnolo Super Record S / Super Record Wireless compatibility and component markings, December 2024",
@@ -20,6 +20,16 @@
       "url": "https://media.campagnolo.com/seecommerce/original/C-CL-SUPER-RECORD-S-WRL-DB-12S-CT2EN",
       "title": "Campagnolo Super Record S / Super Record Wireless compatibility and component markings, December 2024",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://www.campagnolo.com/gb-en/super-record-wireless-front-derailleur/CFDSUPERRECORDWRLDB12S.html",
+      "title": "Campagnolo original Super Record Wireless front derailleur product specifications: 160 g; battery inclusion not specified",
+      "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://media.campagnolo.com/seecommerce/original/C-CL-SUPER-RECORD-WRL-DB-12S-GC1#page=1",
+      "title": "Campagnolo original Super Record Wireless twelve-speed groupset configuration: FD23-SR12WRL complete front derailleur identity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -28,6 +38,7 @@
     "mount": "Braze-on",
     "mounting_reference": "Original single mounting-hole version; later FD01 dual-position version is distinct",
     "identity_note": "Original Super Record Wireless reference only; matching compatibility markings do not establish that Super Record S uses an identical complete assembly",
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": null,
+    "weight_source_type": "Manufacturer-listed"
   }
 }

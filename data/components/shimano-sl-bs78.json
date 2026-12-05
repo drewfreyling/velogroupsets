@@ -20,9 +20,23 @@
       "url": "https://si.shimano.com/en/pdfs/ev/SL-BS78-2282/EV-SL-BS78-2282.pdf",
       "title": "Shimano SL-BS78 exploded view and replacement parts",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=108",
+      "title": "Shimano 2008 specification archive, PDF p. 108: exact SL-BS78 control columns; control type, front speeds, optical gear display, rear speeds, shift outer casing lever, shift outer casing rear derailleur",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "front_speeds": [
+      2,
+      3
+    ],
+    "rear_speeds": 10,
+    "control_type": "Bar end shifter",
+    "optical_gear_display": false,
+    "shift_outer_casing_rear_derailleur": "SP41 Sealed",
+    "shift_outer_casing_lever": "SP41"
   }
 }

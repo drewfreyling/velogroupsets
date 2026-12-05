@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=124",
       "title": "Shimano 2012–2013 specification handbook, PDF page 124: FD-6703-F table column, rear 10 speeds; 45 mm chainline",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=163",
+      "title": "Shimano 2017 specification handbook, PDF page 163: FD-6703-F Top gear teeth 52T; largest supported front chainring, separate from total capacity",
+      "retrieved_on": "2026-12-03"
     }
   ],
   "specifications": {
@@ -38,6 +43,7 @@
     "front_difference_reference_note": "Selected 2012–2013 triple reference: 22T. Later 2014–2015 and 2017–2018 tables print a conflicting 16T; neither a double limit nor a chainring subtraction is substituted.",
     "maximum_front_difference_teeth": 22,
     "rear_speeds": 10,
-    "chainline_mm": 45
+    "chainline_mm": 45,
+    "maximum_chainring_teeth": 52
   }
 }
