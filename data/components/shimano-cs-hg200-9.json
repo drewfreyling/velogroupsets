@@ -31,6 +31,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=33",
       "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 33: Manufacturer altus-m2000 lineup lists CS-HG200-9",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=32",
+      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 32 / printed page 60: CS-HG200-9 exact full tooth sequences, with no published mass",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -40,6 +45,11 @@
       "11–32T",
       "11–34T",
       "11–36T"
+    ],
+    "available_sprocket_combinations": [
+      "11–32T: 11-13-15-17-19-21-24-28-32T",
+      "11–34T: 11-13-15-17-20-23-26-30-34T",
+      "11–36T: 11-13-15-17-20-23-26-30-36T"
     ]
   }
 }

@@ -1,0 +1,42 @@
+{
+  "id": "shimano-cs-m770-11-32",
+  "slug": "cs-m770-11-32",
+  "name": "CS-M770 9-speed 11–32T cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m770"
+  ],
+  "type": "cassette",
+  "model_number": "CS-M770",
+  "weight_g": 264,
+  "weight_description": "Manufacturer-listed 264 g for the complete CS-M770 9-speed 11–32T cassette, selected from the 2021 Original Parts catalogue. The full sprocket sequence identifies this configuration; other tooth ranges do not inherit its weight. Lockring inclusion is assumed under the catalogue guidelines.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=32",
+    "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 32 / printed page 60: CS-M770 11–32T complete cassette, full teeth sequence and product code ICSM7709132, 264 g",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=32",
+      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 32 / printed page 60: CS-M770 11–32T complete cassette, full teeth sequence and product code ICSM7709132, 264 g",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "sprocket_range": "11–32T",
+    "sprockets_teeth": [
+      11,
+      12,
+      14,
+      16,
+      18,
+      21,
+      24,
+      28,
+      32
+    ],
+    "cassette_system": "HG",
+    "manufacturer_product_code": "ICSM7709132"
+  }
+}

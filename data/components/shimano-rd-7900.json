@@ -23,13 +23,18 @@
     },
     {
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=92",
-      "title": "Shimano 2008\u20132009 specifications, PDF page 92",
+      "title": "Shimano 2008–2009 specifications, PDF page 92",
       "retrieved_on": "2026-11-08"
     },
     {
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=121",
       "title": "Shimano 2012 Trade-Sales Manual, PDF/printed page 121: RD-7900 ten-speed rear derailleur, 166 g",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=33",
+      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 33 / printed page 62: RD-7900: explicitly listed guide-and-tension replacement pulley pair Y5X098140; original-equipment pulleys must be checked against the EV",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -38,6 +43,7 @@
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": 16,
     "rear_speeds": 10,
-    "cage": "SS"
+    "cage": "SS",
+    "replacement_pulley_set_code": "Y5X098140"
   }
 }

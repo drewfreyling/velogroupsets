@@ -74,7 +74,7 @@ These links are indexed for later source review; they were not audited as part o
 
 These links are indexed for later source review; they were not audited as part of the weight additions below.
 
-- [2021 ORIGINAL PARTS Catalog](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf)
+- [2021 ORIGINAL PARTS Catalog](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf) — [cassette and service-reference review](shimano-2021-original-parts.md): 11 weighed configurations, one dated weight correction and 50 specification fields.
 - [2020 ORIGINAL PARTS Catalog](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2020_ORIGINAL_PARTS_Catalog.pdf)
 - [2019 ORIGINAL PARTS Catalog](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2019_ORIGINAL_PARTS_Catalog.pdf)
 - [2018 ORIGINAL PARTS Catalog](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_ORIGINAL_PARTS_Catalog.pdf)

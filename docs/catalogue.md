@@ -44,6 +44,8 @@ The [period Shimano control-weight follow-up](shimano-period-control-weights.md)
 
 The [2021 entry-level/MTB catalogue review](shimano-2021-entry-catalogue.md) adds 30 components and 27 missing fields, expanding Alivio, Acera and Altus inventories with exact gearing, mount variants and dated manufacturer lineups.
 
+The [2021 Original Parts review](shimano-2021-original-parts.md) adds 11 weighed cassette configurations, corrects CS-M8000 11–42T to 434 g using the newest dated manufacturer figure, and fills cassette, bottom-bracket and replacement-pulley references. Older weight differences and ambiguous manufacturer labels remain documented.
+
 ## Hierarchy and storage
 
 ```mermaid

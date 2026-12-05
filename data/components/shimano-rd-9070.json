@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=193",
       "title": "Shimano 2014–2015 specifications, PDF page 193",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=33",
+      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 33 / printed page 62: RD-9070: explicitly listed guide-and-tension replacement pulley pair Y5Y898060; original-equipment pulleys must be checked against the EV",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -33,6 +38,7 @@
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": 16,
     "rear_speeds": 11,
-    "cage": "SS"
+    "cage": "SS",
+    "replacement_pulley_set_code": "Y5Y898060"
   }
 }

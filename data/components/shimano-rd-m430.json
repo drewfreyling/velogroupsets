@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=4",
       "title": "Shimano 2011 specification handbook, PDF/printed page 4: RD-M430-S silver SGS version has the same nine-speed 45T/34T/11T/22T gearing limits as the black L version",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=33",
+      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 33 / printed page 62: RD-M430: explicitly listed guide-and-tension replacement pulley pair Y5XH98120; original-equipment pulleys must be checked against the EV",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -40,6 +45,7 @@
     "cage": "SGS",
     "rear_speeds": 9,
     "minimum_largest_sprocket_teeth": 28,
-    "reference_configuration": "Nine-speed SGS reference. RD-M430-L (black) and RD-M430-S (silver) have identical gearing limits in the 2011 handbook."
+    "reference_configuration": "Nine-speed SGS reference. RD-M430-L (black) and RD-M430-S (silver) have identical gearing limits in the 2011 handbook.",
+    "replacement_pulley_set_code": "Y5XH98120"
   }
 }

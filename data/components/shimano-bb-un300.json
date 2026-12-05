@@ -49,6 +49,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=37",
       "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 37: Manufacturer altus-m310 lineup lists BB-UN300",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=28",
+      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 28 / printed page 52: BB-UN300 spindle/shell matrix, preserving distinct LL123, D-NL and chain-case/E-type product codes",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -59,6 +64,25 @@
       "Standard",
       "E-type",
       "Chain case"
-    ]
+    ],
+    "available_shell_widths_mm": [
+      68,
+      73
+    ],
+    "available_spindle_lengths_mm": [
+      107,
+      110,
+      113,
+      115,
+      117.5,
+      118,
+      122.5,
+      127.5
+    ],
+    "available_spindle_shell_configurations": [
+      "68 mm shell: 107, 110, 113, 115, 117.5, 118, 122.5 or 127.5 mm spindle; standard/E-type/chain-case options differ",
+      "73 mm shell: 113, 118 or 122.5 mm spindle; 122.5 mm D-NL and LL123 references have distinct product codes"
+    ],
+    "spindle_configuration_note": "The manufacturer lists LL123 as a 122.5 mm reference, separately from D-NL; these labels do not establish an interchangeable assembly. No weighed spindle configuration is selected."
   }
 }

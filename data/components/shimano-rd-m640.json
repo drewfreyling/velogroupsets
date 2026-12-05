@@ -35,6 +35,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=24",
       "title": "Shimano 2014–2015 specification handbook, PDF page 24 / printed 21: RD-M640-SS ten-speed single-chainring reference; 36T freeride versus 28T downhill largest sprocket",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=33",
+      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 33 / printed page 62: RD-M640: explicitly listed guide-and-tension replacement pulley pair Y5XH98120; original-equipment pulleys must be checked against the EV",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -48,6 +53,7 @@
     "front_speeds": 1,
     "freeride_maximum_sprocket_teeth": 36,
     "downhill_maximum_sprocket_teeth": 28,
-    "sprocket_reference_note": "The 2014–2015 handbook gives 36T for the freeride specification and 28T for the downhill specification. The selected mode is not identified, so the unconditional largest sprocket remains unknown. Shimano specifies a single front chainring, without a numeric front-difference value in this table."
+    "sprocket_reference_note": "The 2014–2015 handbook gives 36T for the freeride specification and 28T for the downhill specification. The selected mode is not identified, so the unconditional largest sprocket remains unknown. Shimano specifies a single front chainring, without a numeric front-difference value in this table.",
+    "replacement_pulley_set_code": "Y5XH98120"
   }
 }

@@ -9,7 +9,7 @@
   "type": "cassette",
   "model_number": "CS-M7100-12",
   "weight_g": 513,
-  "weight_description": "Manufacturer-listed 513 g for the exact CS-M7100-12 12-speed 10–45T reference. Full tooth sequence is printed in the source table; other ranges do not inherit this mass. Lockring inclusion follows the contribution convention.",
+  "weight_description": "Manufacturer-listed 513 g for the exact CS-M7100-12 12-speed 10–45T reference. Full tooth sequence is printed in the source table; other ranges do not inherit this mass. Lockring inclusion follows the contribution convention. The 2021 Original Parts catalogue (copyright August 2020), PDF spread 31 / printed page 59, lists the older 520 g figure for the identical 10–45T configuration. The selected 513 g figure is confirmed by the newer Shimano 2025–2026 specification handbook v3.5 dated 15 April 2026, PDF page 63 / printed page 60; the older figure does not override it.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=266",
     "title": "Shimano 2021 TSS manual, PDF/printed page 266: XTR / XT / SLX cassette ranges, complete tooth sequences and range-specific average weights; Deore masses blank",
@@ -25,6 +25,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=63",
       "title": "Shimano 2025–2026 specifications v3.5, PDF page 63 (printed page 60): exact cassette gearing, chain, spline and construction columns",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=31",
+      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 31 / printed page 59: CS-M7100-12 10–45T: older 520 g reference",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=63",
+      "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 63 / printed page 60: CS-M7100-12 10–45T: selected 513 g reference",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

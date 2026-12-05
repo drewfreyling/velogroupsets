@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=2",
       "title": "Shimano 2012 specification archive, PDF p. 2: RD-M980 rear speeds",
       "retrieved_on": "2026-12-04"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=33",
+      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 33 / printed page 62: RD-M980: explicitly listed guide-and-tension replacement pulley pair Y5XC98140; original-equipment pulleys must be checked against the EV",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -39,6 +44,7 @@
     "maximum_front_difference_teeth": 18,
     "cage": "SGS",
     "reference_configuration": "Selected manufacturer cage/table reference; limits are not combined with another cage option.",
-    "rear_speeds": 10
+    "rear_speeds": 10,
+    "replacement_pulley_set_code": "Y5XC98140"
   }
 }

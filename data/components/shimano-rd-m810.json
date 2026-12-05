@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=2",
       "title": "Shimano 2011 specification archive, PDF p. 2: RD-M810 minimum sprocket teeth, available cage codes, cage reference note",
       "retrieved_on": "2026-12-04"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=33",
+      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 33 / printed page 62: RD-M810: explicitly listed guide-and-tension replacement pulley pair Y5X998150; original-equipment pulleys must be checked against the EV",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -42,6 +47,7 @@
       "SS",
       "GS"
     ],
-    "cage_reference_note": "The 2011 manufacturer table lists SS and GS separately. Both use nine rear speeds and an 11T minimum smallest sprocket. Total capacity depends on cage and mode converter setting (SS: 17/23T; GS: 31/37T); largest sprocket is 28/36T by mode. SS is for a single front chainring; GS has a 14T maximum front difference. No cage or mode is selected for this family record, so the corresponding unconditional limits remain unknown."
+    "cage_reference_note": "The 2011 manufacturer table lists SS and GS separately. Both use nine rear speeds and an 11T minimum smallest sprocket. Total capacity depends on cage and mode converter setting (SS: 17/23T; GS: 31/37T); largest sprocket is 28/36T by mode. SS is for a single front chainring; GS has a 14T maximum front difference. No cage or mode is selected for this family record, so the corresponding unconditional limits remain unknown.",
+    "replacement_pulley_set_code": "Y5X998150"
   }
 }

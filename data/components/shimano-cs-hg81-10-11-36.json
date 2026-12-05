@@ -1,0 +1,48 @@
+{
+  "id": "shimano-cs-hg81-10-11-36",
+  "slug": "cs-hg81-10-11-36",
+  "name": "CS-HG81-10 10-speed 11–36T cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-slx-m670"
+  ],
+  "type": "cassette",
+  "model_number": "CS-HG81-10",
+  "weight_g": 369,
+  "weight_description": "Manufacturer-listed 369 g for the complete CS-HG81-10 10-speed 11–36T cassette, selected from the 2021 Original Parts catalogue. The full sprocket sequence identifies this configuration; other tooth ranges do not inherit its weight. Lockring inclusion is assumed under the catalogue guidelines.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=31",
+    "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 31 / printed page 59: CS-HG81-10 11–36T complete cassette, full teeth sequence and product code ICSHG8110136, 369 g",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=31",
+      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 31 / printed page 59: CS-HG81-10 11–36T complete cassette, full teeth sequence and product code ICSHG8110136, 369 g",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2015_TSS_MANUAL.pdf#page=36",
+      "title": "Shimano 2015 TSS manual, PDF/printed page 36: SLX M670-series offering includes CS-HG81-10",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "sprocket_range": "11–36T",
+    "sprockets_teeth": [
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      24,
+      28,
+      32,
+      36
+    ],
+    "cassette_system": "HG",
+    "manufacturer_product_code": "ICSHG8110136"
+  }
+}

@@ -35,6 +35,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=36",
       "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 36: RD-M370-SGS Double Servo-panta construction and Wide Link",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=33",
+      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 33 / printed page 62: RD-M370: explicitly listed guide-and-tension replacement pulley pair Y5XH98120; original-equipment pulleys must be checked against the EV",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -46,6 +51,7 @@
     "reference_configuration": "Manufacturer specification-table reference for the SGS cage.",
     "rear_speeds": 9,
     "construction": "Double Servo-panta",
-    "wide_link": true
+    "wide_link": true,
+    "replacement_pulley_set_code": "Y5XH98120"
   }
 }
