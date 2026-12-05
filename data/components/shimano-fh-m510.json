@@ -8,8 +8,8 @@
   ],
   "type": "rear-hub",
   "model_number": "FH-M510",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: selected 135 mm over-locknut reference. The manufacturer table does not establish a weight explicitly excluding the quick-release skewer; its printed weight, if present, is not used.",
+  "weight_g": 396,
+  "weight_description": "Manufacturer-listed 2005 average for the complete FH-M510-L/S rear freehub, 135 mm over-locknut width, without the quick-release skewer. The four-star hub-weight legend defines the 396 g hub figure separately from the 64 g QR figure; no skewer mass is deducted. The source does not select one weighed spoke-hole or finish variant. Existing geometry and nine-speed application from the earlier service table remain separate source references.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2001_Shimano_STI.pdf#page=84",
     "title": "Shimano 2001 STI technical manual, PDF page 84 / printed page 90: FH-M510 exact hub row, named series column and 135 mm over-locknut geometry; weight does not establish skewer exclusion",
@@ -25,6 +25,16 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2001_Shimano_STI.pdf#page=138",
       "title": "Shimano 2001 STI technical manual, PDF page 138 / printed page 144: named Deore rear-drive system: FH-M510 exact nine-speed model with 32/36-hole options",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=171",
+      "title": "Shimano 2005 TSS manual, PDF p. 171 / printed 183: FH-M510-L/S rear freehub, 135 mm O.L.D., 396 g plus separate 64 g QR reference under the four-star hub-weight legend",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=170",
+      "title": "Shimano 2005 TSS manual, PDF p. 170 / printed 182: four-star hub-weight legend explicitly defines FH/HB weights as without QR, with the separate QR weight in parentheses",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {

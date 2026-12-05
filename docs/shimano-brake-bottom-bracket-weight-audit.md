@@ -4,6 +4,10 @@ Inventory reviewed on **5 December 2026**, at catalogue revision `d8c03d8`. The 
 
 **153 records have no usable weight reference.** A usable reference means a positive parent weight or a positive nested front/rear weight; it does not mean that every variant has been weighed. This targeted manufacturer-source follow-up did not establish any additional weights that meet the [weight guidelines](weights-guidelines.md). No component data, identities, source history or existing weights were changed.
 
+## Subsequent source findings
+
+The [2005 hub-weight source review](shimano-2005-hub-weight-references.md#follow-up-to-the-brakebb-audit) subsequently resolves **BB-7703 (217 g)** and **BR-R600 (380 g, front/rear pair)** from an additional manufacturer table. The baseline counts below remain attributed to revision `d8c03d8`; the current missing counts are therefore **33 bottom brackets** and **64 rim-brake records**, or **151 records** across the six types.
+
 ## Coverage
 
 | Component type | Records | With a usable weight | Without a usable weight |

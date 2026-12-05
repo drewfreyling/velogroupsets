@@ -8,8 +8,8 @@
   ],
   "type": "bottom-bracket",
   "model_number": "BB-7703",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the manufacturer service table identifies BB-7703 but does not publish a configuration-specific bottom-bracket mass or spindle-length reference.",
+  "weight_g": 217,
+  "weight_description": "Manufacturer-listed 2005 average for the complete BB-7703 Octalink triple bottom bracket with a 118.5 mm spindle, separate from the FC-7703 crankset. The table lists 68/70 mm shell options but does not select one weighed shell/thread variant.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2002_Shimano_STI.pdf#page=122",
     "title": "Shimano 2002 STI technical manual, PDF page 122 / printed page 120: named Dura-Ace triple front-drive table: exact BB-7703 model, separate from FC-7703",
@@ -25,7 +25,24 @@
       "url": "https://bike.shimano.com/en-AU/products/discontinued.html",
       "title": "Shimano discontinued-products index: BB-7703 explicitly classified as DURA-ACE",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=176",
+      "title": "Shimano 2005 TSS manual, PDF p. 176 / printed 188: separate BB-7703 column, 118.5 mm spindle, 68/70 mm shell options and 217 g complete bottom-bracket average",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=119",
+      "title": "Shimano 2005 TSS manual, PDF p. 119 / printed 131: Dura-Ace FC-7703 / BB-7703 triple assembly and OCTALINK identification",
+      "retrieved_on": "2026-12-05"
     }
   ],
-  "specifications": {}
+  "specifications": {
+    "interface": "Octalink",
+    "spindle_length_mm": 118.5,
+    "available_shell_widths_mm": [
+      68,
+      70
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   ],
   "type": "brake-calipers",
   "model_number": "BR-R600",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: complete front/rear BR-R600 brake-pair mass including pads and mounting bolts is not established by the service instructions.",
+  "weight_g": 380,
+  "weight_description": "Manufacturer-listed 2005 average for the complete front/rear BR-R600 57 mm-type Super SLR dual-pivot brake pair, including its standard R55C +1 pads and factory mounting bolts. The table explicitly labels 380 g as F&R. The weighed pivot-nut length is not selected; no individual caliper mass is inferred.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2002_Shimano_STI.pdf#page=82",
     "title": "Shimano 2002 STI technical manual, PDF page 82 / printed page 80: BR-R600 exact caliper model, CS-57 type, 47–57 mm reach and specified brake shoes",
@@ -25,12 +25,19 @@
       "url": "https://bike.shimano.com/en-AU/products/discontinued.html",
       "title": "Shimano discontinued-products index: BR-R600 explicitly classified as ULTEGRA",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=176",
+      "title": "Shimano 2005 TSS manual, PDF p. 176 / printed 188: complete BR-R600 factory-caliper column, 57 mm type, standard R55C+1 shoes and explicitly 380 g F&R",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
     "reach_min_mm": 47,
     "reach_max_mm": 57,
-    "brake_shoe_model": "R55C +1"
+    "brake_shoe_model": "R55C +1",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true
   }
 }

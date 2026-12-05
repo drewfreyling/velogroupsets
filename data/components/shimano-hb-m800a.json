@@ -1,0 +1,40 @@
+{
+  "id": "shimano-hb-m800a",
+  "slug": "hb-m800a",
+  "name": "Saint 20 mm through-axle front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-saint-m800"
+  ],
+  "type": "front-hub",
+  "model_number": "HB-M800A",
+  "weight_g": 295,
+  "weight_description": "Manufacturer-listed 2005 average for the complete HB-M800A Saint front hub, 20 mm through-axle design with 110 mm over-locknut width, without a quick-release skewer. The specification table gives 295 g under its without-QR hub-weight legend, independently corroborated by the exact-model product page. No axle or skewer mass is deducted. The weighed 32H/36H variant is not identified.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=73",
+    "title": "Shimano 2005 TSS manual, PDF p. 73 / printed 85: exact HB-M800A Saint front hub, 20 mm through-axle fork, 110 mm O.L.D., oversized Center Lock, 32/36-hole options and 295 g",
+    "retrieved_on": "2026-12-05"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=73",
+      "title": "Shimano 2005 TSS manual, PDF p. 73 / printed 85: exact HB-M800A Saint front hub, 20 mm through-axle fork, 110 mm O.L.D., oversized Center Lock, 32/36-hole options and 295 g",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=170",
+      "title": "Shimano 2005 TSS manual, PDF p. 170 / printed 182: exact HB-M800A front-hub column, 110 mm O.L.D., 32/36-hole options and 295 g with the explicit without-QR weight legend",
+      "retrieved_on": "2026-12-05"
+    }
+  ],
+  "specifications": {
+    "axle_type": "20 mm through axle",
+    "rotor_mount": "Large-size Center Lock",
+    "over_locknut_dimension_mm": 110,
+    "available_spoke_holes": [
+      32,
+      36
+    ]
+  },
+  "weight_excludes_skewers": true
+}
