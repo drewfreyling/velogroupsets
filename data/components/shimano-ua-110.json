@@ -16,7 +16,20 @@
       "url": "https://vintagecannondale.com/cannondale/shimano/shimano78.pdf",
       "title": "Shimano Bicycle System Components, June 1978, PDF page 9 / printed page 8",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://vintagecannondale.com/cannondale/shimano/shimano78.pdf#page=9",
+      "title": "Original Shimano Bicycle System Components, June 1978, PDF p. 9 / printed p. 8: exact UA-110 assembly, body/race materials, finishes and labyrinth seal; not an assumed HP-7200 identity",
+      "retrieved_on": "2026-12-05"
     }
   ],
-  "specifications": {}
+  "specifications": {
+    "headset_type": "Threaded",
+    "bearing_type": "Retained balls",
+    "body_material": "Light alloy",
+    "body_finish": "Anodized",
+    "ball_race_material": "Bearing steel",
+    "ball_race_finish": "Polished",
+    "seal_type": "Labyrinth"
+  }
 }

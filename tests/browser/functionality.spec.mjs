@@ -15,8 +15,9 @@ test('catalogue controls wait for filtering to load before accepting input', asy
     await expect(page.getByRole('link', {name:'RD-R7000-GS',exact:true})).toBeVisible();
     release();
     await expect(query).toBeEnabled();
+    await expect(query).toBeFocused();
     await expect(page.getByRole('combobox', {name:'Component type',exact:true})).toHaveValue('rear-derailleur');
-    await query.fill('RD-R7000-GS');
+    await page.keyboard.type('RD-R7000-GS');
     await expect(page.locator('#result-count')).toHaveText('1 component');
     await expect(query).toHaveValue('RD-R7000-GS');
     expect(new URL(page.url()).searchParams.get('q')).toBe('RD-R7000-GS');
@@ -28,6 +29,7 @@ test('combine description search, type and groupset filters and restore them on 
   const query = page.getByLabel('Search components');
   const type = page.getByRole('combobox', {name:'Component type',exact:true});
   const group = page.getByRole('combobox', {name:'Groupset',exact:true});
+  await expect(query).toBeFocused();
   await group.selectOption('shimano-ultegra-6500');
   await type.selectOption('crankset');
   await query.fill('  SHIMANO   TrIpLe  ');
@@ -37,6 +39,7 @@ test('combine description search, type and groupset filters and restore them on 
   await expect(page.getByRole('link', {name:'FC-6500',exact:true})).not.toBeVisible();
 
   await page.reload();
+  await expect(query).toBeFocused();
   await expect(query).toHaveValue('  SHIMANO   TrIpLe  ');
   await expect(type).toHaveValue('crankset');
   await expect(group).toHaveValue('shimano-ultegra-6500');
@@ -67,6 +70,7 @@ test('groupset category navigation finds a hub by model and browser Back restore
   await expect(page.getByText('Excludes skewers.', {exact:true})).toBeVisible();
 
   await page.goBack();
+  await expect(page.getByLabel('Search components')).toBeFocused();
   await expect(page.getByRole('combobox', {name:'Component type',exact:true})).toHaveValue('front-hub');
   await expect(page.getByRole('combobox', {name:'Groupset',exact:true})).toHaveValue('shimano-ultegra-6500');
   await expect(page.locator('#result-count')).toHaveText('1 component');

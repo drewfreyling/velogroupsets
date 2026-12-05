@@ -171,11 +171,11 @@ function restoreSelection() {
   const requested = params.has('ids') ? (params.get('ids') || '').slice(0, 20000).split(',') : readSelection();
   const valid = requested.filter(id => metadata.has(id));
   const ids = normaliseSelection(valid);
-  picker.open = ids.length === 0;
   element('comparison-notice').textContent = requested.some(id => id && !metadata.has(id))
     ? 'Some components in the link are unavailable and were omitted.'
     : new Set(valid).size > comparisonLimit ? `Only the first ${comparisonLimit} components are shown.` : '';
   saveSelection(ids);
+  focusSearch();
 }
 async function initialise() {
   element('comparison-fallback').hidden = true;
@@ -207,6 +207,7 @@ element('comparison-copy').addEventListener('click', async () => {
 element('comparison-retry').addEventListener('click', initialise);
 window.addEventListener('comparisonchange', () => { if (ready) void renderSelection(); });
 window.addEventListener('popstate', () => { if (ready) restoreSelection(); });
+window.addEventListener('pageshow', event => { if (event.persisted && ready) focusSearch(); });
 window.addEventListener('storage', event => {
   if (ready && (event.key === comparisonStorageKey || event.key === null)) void renderSelection();
 });

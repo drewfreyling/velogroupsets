@@ -20,6 +20,31 @@
       "url": "https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_24.html",
       "title": "Shimano Dealers’ 1990 Product Manual, page 24; published August 1989 (archived by Disraeli Gears)",
       "retrieved_on": "2026-11-07"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HP-1055-1040/EV-HP-1055-1040.pdf",
+      "title": "Shimano HP-1055 manufacturer exploded view: exact model bearing assembly, thread alternatives and separately identified English/JIS race dimensions where listed",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_24.html",
+      "title": "Shimano Dealers’ 1990 Product Manual, p. 24 (published August 1989): 21.2 mm upper and 15 mm lower heights already identified in the existing weight reference",
+      "retrieved_on": "2026-12-05"
     }
-  ]
+  ],
+  "specifications": {
+    "headset_type": "Threaded",
+    "bearing_type": "Retained balls",
+    "bearing_ball_size": "5/32 inch",
+    "available_threads": [
+      "BC 1 inch × 24 TPI (English/JIS)",
+      "M25 × 1.0 mm (French)"
+    ],
+    "english_cup_race_diameter_mm": 30.2,
+    "english_crown_race_diameter_mm": 26.4,
+    "jis_cup_race_diameter_mm": 30,
+    "jis_crown_race_diameter_mm": 27,
+    "upper_cone_height_mm": 21.2,
+    "lower_cone_height_mm": 15
+  }
 }

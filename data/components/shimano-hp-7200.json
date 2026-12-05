@@ -25,7 +25,34 @@
       "url": "https://www.goatsurfer.com/assets/Shimano_1981.pdf#page=25",
       "title": "Original Shimano catalogue archived as 1981, printed page 24 (PDF page 25): HP-7200 road headset, 106 g",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HP-7200_6200-0466/EV-HP-7200_6200-0466.pdf",
+      "title": "Shimano HP-7200 manufacturer exploded view: exact model bearing assembly, thread alternatives and separately identified English/JIS race dimensions where listed",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Original Shimano Bicycle System Components, April 1982, PDF p. 52 / printed p. 49: exact HP-7200 body/race materials and finishes, road assembly and labyrinth seal",
+      "retrieved_on": "2026-12-05"
     }
   ],
-  "specifications": {}
+  "specifications": {
+    "headset_type": "Threaded",
+    "bearing_type": "Retained balls",
+    "bearing_ball_size": "3/16 inch",
+    "available_threads": [
+      "BC 1 inch × 24 TPI (English/JIS)",
+      "M25 × 1.0 mm (French)"
+    ],
+    "english_cup_race_diameter_mm": 30.2,
+    "english_crown_race_diameter_mm": 26.36,
+    "jis_cup_race_diameter_mm": 30,
+    "jis_crown_race_diameter_mm": 27,
+    "body_material": "Light alloy",
+    "body_finish": "Anodized",
+    "ball_race_material": "Bearing steel",
+    "ball_race_finish": "Polished",
+    "seal_type": "Labyrinth"
+  }
 }

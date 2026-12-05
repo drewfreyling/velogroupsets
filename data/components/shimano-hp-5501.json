@@ -20,11 +20,30 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=220",
       "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed page 220: HP-5501 105 headset, 106 g and configuration",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=131",
+      "title": "Shimano 2005 specification handbook, PDF/printed p. 131: exact HP-5501 threaded cartridge model; both HP-5501-S/L columns share these construction specifications",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "headset_type": "Threaded cartridge",
     "stack_height_mm": 37.6,
-    "steerer_diameter_inches": 1
+    "steerer_diameter_inches": 1,
+    "sealed_cartridge_bearings": true,
+    "available_headset_standards": [
+      "English",
+      "JIS"
+    ],
+    "locknut_material": "Aluminum",
+    "locknut_finish": "Anodized",
+    "cup_material": "Aluminum",
+    "cup_finish": "Anodized",
+    "upper_stem_cone_material": "Aluminum",
+    "upper_stem_cone_finish": "Anodized",
+    "lower_stem_cone_material": "Steel",
+    "lower_stem_cone_finish": "Painted",
+    "thread": "BC 1 inch × 24 TPI"
   }
 }

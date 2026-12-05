@@ -25,9 +25,27 @@
       "url": "https://drive.google.com/file/d/1nhlBEB76WGQO9qj5PtkOyTIPzvBFie6V/view",
       "title": "Original Shimano Bicycle System Components 1981, PDF page 29: HP-7500 group membership and published reference configuration",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Original Shimano Bicycle System Components, April 1982, PDF p. 27 / printed p. 24: exact HP-7500 track headset, main-part material and polished ball race; no weight given",
+      "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HP-7500-DURA-ACE%20TRACK-0102/EV-HP-7500-DURA-ACE%20TRACK-0102B.pdf",
+      "title": "Shimano HP-7500 manufacturer exploded view: exact model bearing assembly, thread alternatives and separately identified English/JIS race dimensions where listed",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
-    "headset_type": "Threaded"
+    "headset_type": "Threaded",
+    "material": "Chromium bearing steel (main parts)",
+    "ball_race_finish": "Polished",
+    "bearing_type": "Loose balls",
+    "bearing_ball_size": "5/32 inch",
+    "available_thread_standards": [
+      "English",
+      "French"
+    ]
   }
 }

@@ -16,7 +16,22 @@
       "url": "https://vintagecannondale.com/cannondale/shimano/shimano78.pdf",
       "title": "Shimano Bicycle System Components, June 1978, PDF page 11 / printed page 10",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://vintagecannondale.com/cannondale/shimano/shimano78.pdf#page=11",
+      "title": "Original Shimano Bicycle System Components, June 1978, PDF p. 11 / printed p. 10: exact UB-100 assembly, cup/nut and cone materials/finishes and labyrinth seal; not an assumed HP-6200 identity",
+      "retrieved_on": "2026-12-05"
     }
   ],
-  "specifications": {}
+  "specifications": {
+    "headset_type": "Threaded",
+    "bearing_type": "Retained balls",
+    "cup_material": "Light alloy",
+    "locknut_material": "Light alloy",
+    "cup_finish": "Anodized",
+    "locknut_finish": "Anodized",
+    "cone_material": "Steel",
+    "cone_finish": "Chromium plated",
+    "seal_type": "Labyrinth"
+  }
 }

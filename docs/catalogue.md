@@ -30,11 +30,13 @@ The [Shimano shifter information audit](shimano-shifter-information-audit.md) fi
 
 The [Shimano seatpost information audit](shimano-seatpost-information-audit.md) fills 77 specification fields across all 14 existing models, distinguishing shaft options from weighed dimensions and retaining source editions for older weight references.
 
+The [Shimano headset information audit](shimano-headset-information-audit.md) fills 311 specification fields across all 30 existing models and adds HP-M564/HP-MC31 weight references, retaining source-edition discrepancies and separate English/JIS race dimensions.
+
 Tailwind CSS is the chosen UI styling system. Astro generates the frontend and compiles pinned Tailwind into static CSS served by Cloudflare; npm dependencies are locked. Use semantic HTML, keyboard-visible focus, responsive layouts, and accessible labels. Keep Tailwind class names in source code or explicit mappings so the build can discover them; do not construct utility class names from arbitrary catalogue values. No runtime CSS CDN is required.
 
 See the [colour and theme guide](design.md) for semantic colour tokens, the dark-mode toggle and contrast requirements.
 
-The catalogue search field, filter selects and buttons remain disabled until the filtering script has restored URL filters and attached its event handlers. This prevents input during page loading from being cleared by initialization. All component links and records remain readable while filters load and without JavaScript; the no-JavaScript notice explains that filtering requires JavaScript. Browser regression tests delay the catalogue module to check initialization and immediate search after navigation.
+The catalogue search field, filter selects and buttons remain disabled until the filtering script has restored URL filters and attached its event handlers. This prevents input during page loading from being cleared by initialization. Once ready, the first search input receives focus, including on reload and browser Back/Forward restoration, so typing can start immediately without a click. All component links and records remain readable while filters load and without JavaScript; the no-JavaScript notice explains that filtering requires JavaScript. Browser regression tests delay the catalogue module to check initialization, focus and immediate search after navigation.
 
 ## Hierarchy and storage
 

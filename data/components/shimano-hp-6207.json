@@ -25,11 +25,26 @@
       "url": "https://drive.google.com/file/d/1sLOMGjcPBzkKLw70IicwaOOS7qI4zAAn/view",
       "title": "Original Shimano technical catalogue, June 1984, PDF page 148 / printed page 147: HP-6207 complete headset weight, material and thread options",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HP-6207-0598/EV-HP-6207-0598A.pdf",
+      "title": "Shimano HP-6207 manufacturer exploded view: exact model bearing assembly, thread alternatives and separately identified English/JIS race dimensions where listed",
+      "retrieved_on": "2026-12-05"
     }
   ],
   "specifications": {
     "headset_type": "Threaded",
     "cup_material": "Light alloy",
-    "cone_material": "Chromed steel"
+    "cone_material": "Chromed steel",
+    "bearing_type": "Retained balls",
+    "bearing_ball_size": "3/16 inch",
+    "available_threads": [
+      "BC 1 inch × 24 TPI (English/JIS)",
+      "M25 × 1.0 mm (French)"
+    ],
+    "english_cup_race_diameter_mm": 30.2,
+    "english_crown_race_diameter_mm": 26.36,
+    "jis_cup_race_diameter_mm": 30,
+    "jis_crown_race_diameter_mm": 27
   }
 }
