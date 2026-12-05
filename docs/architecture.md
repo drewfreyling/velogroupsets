@@ -204,7 +204,7 @@ Every live plan/apply first probes actual lock contention and release using an i
 
 ### Review and releases
 
-1. Credential-free CI validates Conventional Commits and PR titles, docs, workflows, automation, OpenTofu configuration, mocked resource policies, and a real local locking/encryption probe.
+1. Credential-free CI validates ESLint, docs, workflows, automation, OpenTofu configuration, mocked resource policies, and a real local locking/encryption probe.
 2. A manual infrastructure workflow runs from `main`. Its plan job uses `<environment>-plan` credentials to verify R2 locking, snapshot existing state, generate an encrypted plan and save it privately in R2.
 3. The public job summary exposes only source commit, checksum and resource addresses/actions. Review detailed values privately using the encrypted plan and the secured decryption key.
 4. A plan-and-apply run waits for the `staging` or `production` environment approval. The apply script fails closed if required reviewers are absent or the policy cannot be read.

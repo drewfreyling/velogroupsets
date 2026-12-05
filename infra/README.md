@@ -38,7 +38,6 @@ From the repository root, in a Python virtual environment:
 
 ```sh
 python3 -m pip install -r scripts/requirements-infra.txt -r scripts/requirements-catalogue.txt
-python3 scripts/check_commits.py
 python3 scripts/check_docs.py
 python3 scripts/check_catalogue.py
 python3 -m unittest discover -s scripts/tests -v
@@ -46,9 +45,11 @@ python3 scripts/infra.py validate
 actionlint
 ```
 
+For fast feedback after AI edits, run `npm run check:changed` (see [the local AI checks guide](../docs/local-ai-checks.md)). Terraform changes receive formatting and backend-free validation in an isolated copy, using the locked provider and a public test-only encryption key. The full checks below still run in CI; the hook does not run plans, applies, mocked tests or the lock probe. Conventional Commits remain a contributor instruction and have no CI check.
+
 Validation runs formatting, backend-free initialization, schema validation, mocked resource checks, and a real local CLI lock/encryption probe. It uses a public test-only encryption key and never touches Cloudflare/R2. Live operations refuse a missing passphrase or one shorter than OpenTofu's 16-character minimum.
 
-The application job in [CI](../.github/workflows/ci.yml) runs inside the official Playwright Noble image, pinned by version and registry digest. It uses the project's pinned Node version and skips browser/system-package installation. Keep the image and `@playwright/test` versions aligned when updating dependencies. Node tests validate every generated rear-derailleur page; Playwright retains representative desktop/mobile rendering and interaction coverage, and the separate production suite. The application job name and required deployment gate are unchanged.
+The application job in [CI](../.github/workflows/ci.yml) runs inside the official Playwright Noble image, pinned by version and registry digest. It runs `npm run lint` before building, uses the project's pinned Node version and skips browser/system-package installation. Keep the image and `@playwright/test` versions aligned when updating dependencies. Node tests validate every generated rear-derailleur page; Playwright retains representative desktop/mobile rendering and interaction coverage, and the separate production suite. The application job name and required deployment gate are unchanged.
 
 Application CI and the protected website deployment build fetch full Git history (`fetch-depth: 0`) to derive catalogue `last_modified` dates and sitemap `lastmod`. Shallow or dirty catalogue/page checkouts fail the CI build instead of publishing guessed dates. Metadata is generated into the static assets; no Git executable or history is needed at Cloudflare request time. The manual trigger, exact-revision CI gate and environment approvals remain in place.
 
@@ -103,7 +104,7 @@ No secrets belong in Git, environment `.tfvars`, public artifacts, or chat. GitH
 
 ## Plan and apply
 
-[CI](../.github/workflows/ci.yml) checks PRs, PR titles and incoming commits, documentation, automation tests, OpenTofu, and workflow syntax. All non-merge commits and PR titles use Conventional Commits. Merge commits with two or more parents are exempt; squash merges remain subject to validation.
+[CI](../.github/workflows/ci.yml) checks ESLint, documentation, automation tests, OpenTofu, and workflow syntax on code changes. All non-merge commits and PR titles still follow Conventional Commits by contributor instruction; CI does not check their format. Merge commits with two or more parents are exempt from the convention.
 
 [OpenTofu infrastructure](../.github/workflows/opentofu.yml) is manual-only and runs live operations only from `main`. It runs credential-free CI and a separate read-only state-bucket access check in parallel. The access check uses only the plan environment’s S3 credentials, lists a fresh disposable prefix, and reports allowlisted S3 error codes without reading state or logging provider messages. Planning requires both checks to pass; the actual OpenTofu contention/release probe still runs before every live plan/apply.
 

@@ -15,7 +15,10 @@
     "worker:check": "wrangler deploy --dry-run --config wrangler.jsonc --outdir /tmp/velogroupsets-worker",
     "db:migrate:local": "wrangler d1 migrations apply COMMUNITY_DB --local --config wrangler.jsonc",
     "api:spec": "node scripts/build-openapi.mjs",
-    "api:spec:check": "node scripts/build-openapi.mjs --check"
+    "api:spec:check": "node scripts/build-openapi.mjs --check",
+    "lint": "eslint . --max-warnings 0 --cache --cache-strategy content --cache-location .cache/eslint/",
+    "lint:changed": "node scripts/check-changed.mjs --lint-only",
+    "check:changed": "node scripts/check-changed.mjs"
   },
   "dependencies": {
     "@fontsource-variable/source-sans-3": "~5.3.1",
@@ -26,12 +29,17 @@
   },
   "devDependencies": {
     "@apidevtools/swagger-parser": "~13.1.0",
+    "@eslint/js": "~10.0.1",
     "@playwright/test": "~1.65.2",
     "ajv": "~8.20.0",
     "ajv-formats": "~3.0.1",
+    "eslint": "~10.16.0",
+    "eslint-plugin-astro": "~3.2.3",
+    "globals": "~17.15.0",
     "miniflare": "~5.20261104.0-beta",
     "parse5": "~8.1.1",
     "sharp": "~0.35.6",
+    "typescript-eslint": "~8.74.0",
     "wrangler": "~4.171.0"
   },
   "allowScripts": {

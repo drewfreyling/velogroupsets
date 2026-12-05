@@ -31,7 +31,13 @@ ci: validate catalogue records on pull requests
 feat(api)!: change photo comment response format
 ```
 
-Merge commits with two or more parents are exempt from commit-subject validation. Ordinary commits, including squash merges, and all PR titles still require Conventional Commits. A subject beginning with “Merge” does not exempt a single-parent commit.
+Merge commits with two or more parents are exempt from the Conventional Commits requirement. Ordinary commits, including squash merges, and all PR titles still follow the convention. A subject beginning with “Merge” does not exempt a single-parent commit. This is a contributor and AI instruction; CI does not validate commit subjects or PR titles.
+
+## Local checks after AI edits
+
+After each code or infrastructure edit, run `npm run check:changed` from the repository root and fix reported errors before continuing. The trusted-project Codex `PostToolUse` hook in [`.codex/hooks.json`](.codex/hooks.json) runs the same check after patches and shell commands, including shell-based edits. If the AI client does not support or load project hooks, run the command explicitly; do not wait for CI feedback.
+
+The check lints changed Astro/JavaScript/TypeScript files with the shared ESLint configuration and a content cache. Dependency or ESLint configuration edits trigger a full lint. Changes to `.tf`/`.tf.json` files, the OpenTofu version or provider lock trigger backend-free `tofu fmt -check`, initialization with the committed lock and `tofu validate` in a disposable copy. No plans or applies run. Install the locked npm dependencies and the pinned OpenTofu CLI/provider first. Do not weaken rules or suppress a failed hook to finish a task. Run `npm run lint` before committing code/tooling changes, plus the existing checks relevant to the change. See [local AI checks](docs/local-ai-checks.md) for setup and limitations.
 
 ## Project context
 
