@@ -252,6 +252,32 @@ class CatalogueTests(unittest.TestCase):
         part['specifications'].update(weight_basis='Single', control_side='Right', front_speeds=1, rear_speeds=12)
         self.assertTrue(validate_catalogue(data), 'A single control cannot carry a calculated pair total')
 
+    def test_explicit_manufacturer_per_lever_weights_can_be_doubled_for_shifter_pairs(self):
+        data = fixture()
+        part = data['components'][0]
+        spec = {'weight_basis':'Pair', 'weight_method':'Twice manufacturer per-lever weight',
+                'per_lever_weight_g':103.35}
+        part.update(type='shifters', weight_g=206.7, specifications=deepcopy(spec))
+        self.assertEqual(validate_catalogue(data), [])
+        for total in (103.35, 207, 413.4):
+            part['weight_g'] = total
+            self.assertTrue(validate_catalogue(data), total)
+        part['weight_g'] = 206.7
+        for field in spec:
+            del part['specifications'][field]
+            self.assertTrue(validate_catalogue(data), field)
+            part['specifications'][field] = spec[field]
+        for value in (0, -1, True, '103.35', float('inf'), float('nan')):
+            part['specifications']['per_lever_weight_g'] = value
+            self.assertTrue(validate_catalogue(data), value)
+        part['specifications'] = deepcopy(spec)
+        for kind in ('brake-levers', 'pedals'):
+            part['type'] = kind
+            self.assertTrue(validate_catalogue(data), kind)
+        part.update(type='shifters', specifications={**spec, 'weight_basis':'Single',
+                    'control_side':'Right', 'front_speeds':1, 'rear_speeds':12})
+        self.assertTrue(validate_catalogue(data), 'A single control is not doubled into a pair')
+
     def test_single_right_hand_one_by_controls_have_an_explicit_configuration(self):
         valid = {'weight_basis':'Single', 'control_side':'Right', 'front_speeds':1, 'rear_speeds':12}
         for weight in (None, 119):

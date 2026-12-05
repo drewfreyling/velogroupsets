@@ -1,5 +1,7 @@
 # microSHIFT ADVENT, Super Short and earlier XLE references
 
+The [6 December 2026 weight follow-up](catalogue-weights-2026-12-06.md) applies the updated catalogue-set and newest-dated-publication rules. It supersedes the historical unknown-weight decisions below for the explicitly listed resolved records, while retaining configuration limits and source citations.
+
 Reviewed on 22 November 2026. This batch adds **36 components and 29 sourced weights**, plus the previously missing **ADVENT 9-speed** range. The catalogue now contains **1,738 components across 264 groupsets**. Seven new weights remain unknown because of conflicting figures or an unidentified clamp/reducer configuration.
 
 ## Manufacturer publications

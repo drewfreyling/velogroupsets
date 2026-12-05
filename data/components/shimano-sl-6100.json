@@ -8,14 +8,19 @@
   ],
   "type": "shifters",
   "model_number": "SL-6100",
-  "weight_g": null,
-  "weight_description": "Complete left/right pair. The source gives 88 g without explicitly stating a complete-pair basis; no side is doubled.",
+  "weight_g": 88,
+  "weight_description": "Manufacturer-listed complete left/right SL-6100 friction downtube set with 1 1/8-inch band, 88 g, from the April 1982 catalogue, PDF p. 65 / printed p. 62. The catalogue per-model figure is used as the pair weight for its documented two-lever set.",
   "technical_document": null,
   "sources": [
     {
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
       "title": "Shimano Bicycle System Components, April 1982, PDF page 65 / printed page 62: SL-6100 friction downtube pair and 1⅛-inch band; attachment position distinguished from mount",
       "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Original Shimano April 1982 catalogue, PDF p. 65 / printed p. 62: exact SL-6100 two-lever model/mount reference, 88 g; catalogue set figure accepted as pair weight",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

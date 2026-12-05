@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "SL-6208-6FCAI",
-  "weight_g": null,
-  "weight_description": "Weight not yet sourced for the complete left/right SL-6208-6FCAI six-speed SIS/friction pair. The catalogue abbreviates it as SL-6208-FCAI; its 69 g FCAI figure does not explicitly identify a pair basis and is not doubled or assigned to another mount.",
+  "weight_g": 69,
+  "weight_description": "Manufacturer-listed complete left/right SL-6208-6FCAI 600 EX six-speed SIS/friction FCAI braze-on A set, 5 mm fixing bolts, 69 g, from the 1986 catalogue, PDF p. 8, copyright August 1986. The catalogue per-model figure is used as the pair weight for its documented two-lever set.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/SL-6208-0735/EV-SL-6208-0735G.pdf",
     "title": "Shimano SL-6208-6FCAI original manufacturer assembly drawing: exact model and replacement parts",
@@ -25,6 +25,11 @@
       "url": "https://drive.google.com/file/d/1xB-btuu8aJkkBD1JzsDKX5ki0wtZ1U9_/view",
       "title": "Original Shimano 1986 catalogue (copyright August 1986), PDF page 8: SL-6208-6FCAI component identity, membership and published reference configuration",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1xB-btuu8aJkkBD1JzsDKX5ki0wtZ1U9_/view",
+      "title": "Original Shimano 1986 catalogue, PDF p. 8, copyright August 1986: exact SL-6208-6FCAI two-lever model/mount reference, 69 g; catalogue set figure accepted as pair weight",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

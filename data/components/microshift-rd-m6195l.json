@@ -8,8 +8,8 @@
   ],
   "type": "rear-derailleur",
   "model_number": "RD-M6195L",
-  "weight_g": null,
-  "weight_description": "Weight unresolved: the 2021 catalogue lists 384 g and the 2025 catalogue lists 388 g for RD-M6195L, without an identified hardware revision. The figures are not selected or averaged.",
+  "weight_g": 388,
+  "weight_description": "Manufacturer-listed 2026 catalogue reference: RD-M6195L nine-speed ADVENT long-cage clutch rear derailleur, 388 g. The 2025 catalogue also lists 388 g; the older 2021 catalogue lists 384 g for the same model and configuration.",
   "technical_document": {
     "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=7",
     "title": "microSHIFT 2025 Drivetrain manufacturer catalogue, PDF spread 7, printed pp. 9–10: RD-M6195L exact identity, configuration and published specifications",
@@ -25,6 +25,11 @@
       "url": "https://www.microshift.com/wp-content/uploads/2021/04/microSHIFT_Catalog_2021-20210401.pdf#page=7",
       "title": "microSHIFT 2021 Drivetrain manufacturer catalogue, PDF spread 7, printed pp. 9–10: RD-M6195L earlier mass and 42–46T largest-sprocket range",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=10",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 10: exact RD-M6195L configuration and 388 g; newest dated manufacturer weight reference",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

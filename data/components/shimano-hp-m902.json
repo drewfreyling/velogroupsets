@@ -1,0 +1,42 @@
+{
+  "id": "shimano-hp-m902",
+  "slug": "hp-m902",
+  "name": "XTR threaded headset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m950"
+  ],
+  "type": "headset",
+  "model_number": "HP-M902",
+  "weight_g": 167,
+  "weight_description": "Manufacturer-listed 1997 complete HP-M902 XTR threaded headset, 1.25-inch steerer reference, 40.3 mm stack height, 167 g. No specific thread or crown-race variant is selected for the weighed reference.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=34",
+    "title": "Shimano 1997 dealer sales/support manual, PDF/printed p. 34: exact XTR/Deore XT headset and seatpost model columns, dimensions, materials and complete assembly weights",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=34",
+      "title": "Shimano 1997 dealer sales/support manual, PDF/printed p. 34: exact XTR/Deore XT headset and seatpost model columns, dimensions, materials and complete assembly weights",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=32",
+      "title": "Shimano 1997 dealer sales/support manual, PDF/printed p. 32: XTR M950 and Deore XT M739 range columns continued in the headset/seatpost specification table on p. 34",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "headset_type": "Threaded",
+    "steerer_diameter_inches": 1.25,
+    "stack_height_mm": 40.3,
+    "sealed_cartridge_bearings": false,
+    "locknut_material": "Aluminum",
+    "locknut_seal": "O-ring",
+    "lockwasher_material": "Stainless steel",
+    "upper_stem_cone_material": "Aluminum",
+    "upper_head_tube_cup_material": "Aluminum",
+    "lower_stem_cone_material": "Aluminum"
+  }
+}

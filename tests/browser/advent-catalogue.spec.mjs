@@ -24,12 +24,19 @@ test('direct-mount front derailleurs render their actual interface without a fic
   expect(xle.start_year).toBe(2021);
 });
 
-test('Super Short variants keep their own sprocket limits and unresolved source conflicts stay null',async({request})=>{
+test('Super Short variants retain their limits and dated weights take precedence without inventing configurations',async({request})=>{
   for(const [id,grams,speeds] of [['rd-m6195s',361,9],['rd-m5185s',335,8],['rd-m5180s',284,8]]){
     const data=(await (await request.get(`/api/v1/components/microshift-${id}.json`)).json()).data;
     expect(data).toMatchObject({weight_g:grams,specifications:{rear_speeds:speeds,total_capacity_teeth:27,maximum_sprocket_teeth:38,minimum_sprocket_teeth:null}});
   }
-  for(const id of ['sl-m9195-r','rd-m6195l','rd-m619l','cs-h093a-11-42','fd-t492b','fd-m622-b','fd-m622g-b']){
+  for(const [id,grams] of [['sl-m9195-r',120],['rd-m6195l',388],['rd-m619l',318],['cs-h093a-11-42',440]]){
+    const data=(await (await request.get(`/api/v1/components/microshift-${id}.json`)).json()).data;
+    expect(data.weight_g).toBe(grams);
+    expect(data.weight_description).toContain('2026');
+    expect(data.weight_description).toContain('2021');
+    expect(data.sources.some(source=>source.url.includes('2026_-Microshift_Catalog_261105.pdf'))).toBe(true);
+  }
+  for(const id of ['fd-t492b','fd-m622-b','fd-m622g-b','rd-m665m','rd-m66m']){
     const data=(await (await request.get(`/api/v1/components/microshift-${id}.json`)).json()).data;
     expect(data.weight_g).toBeNull();
     expect(data.sources.length).toBeGreaterThan(0);

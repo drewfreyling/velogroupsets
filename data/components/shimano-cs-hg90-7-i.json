@@ -8,8 +8,8 @@
   ],
   "type": "cassette",
   "model_number": "CS-HG90",
-  "weight_g": null,
-  "weight_description": "Weight withheld because manufacturer references conflict for the same seven-speed I-group 13–23T sprockets and spacers: the 1990 600 Ultegra table gives 286 g, while the 1991 Deore XT table gives 325 g. No distinguishing weighed variant is identified; neither value is used as the canonical weight.",
+  "weight_g": 325,
+  "weight_description": "Manufacturer-listed 1991 dealer-manual reference: CS-HG90 seven-speed I-group 13–23T sprockets and spacers, 325 g. The older 1990 dealer manual, published August 1989, lists 286 g for the same model and configuration; the newer dated manufacturer publication takes precedence.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/CS-HG90_HG70_HG50-7I-1132/EV-CS-HG90_HG70_HG50-7I-1132.pdf",
     "title": "Shimano CS-HG90/HG70/HG50 seven-speed I-group exploded view",
@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1991_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=55",
       "title": "Shimano 1991 dealer product manual, PDF page 55 (printed 52): CS-HG90 I-group 13–23T sprockets and spacers, conflicting 325 g reference",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1991_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=55",
+      "title": "Shimano 1991 dealer product manual, PDF p. 55 / printed p. 52: CS-HG90 I-group 13–23T sprockets and spacers, 325 g; newer than the 1990 dealer reference (published August 1989)",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

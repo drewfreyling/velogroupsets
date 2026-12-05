@@ -1,0 +1,48 @@
+{
+  "id": "shimano-sp-m900",
+  "slug": "sp-m900",
+  "name": "XTR chromoly seatpost",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m950"
+  ],
+  "type": "seatpost",
+  "model_number": "SP-M900",
+  "weight_g": 270,
+  "weight_description": "Manufacturer-listed 1997 complete SP-M900 XTR chromoly-steel seatpost, 330 mm long, 270 g. Other listed lengths are not assigned this weight. The weighed shaft diameter is not specified.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=34",
+    "title": "Shimano 1997 dealer sales/support manual, PDF/printed p. 34: exact XTR/Deore XT headset and seatpost model columns, dimensions, materials and complete assembly weights",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=34",
+      "title": "Shimano 1997 dealer sales/support manual, PDF/printed p. 34: exact XTR/Deore XT headset and seatpost model columns, dimensions, materials and complete assembly weights",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=32",
+      "title": "Shimano 1997 dealer sales/support manual, PDF/printed p. 32: XTR M950 and Deore XT M739 range columns continued in the headset/seatpost specification table on p. 34",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "length_mm": 330,
+    "material": "Chrome-molybdenum steel",
+    "one_bolt_clamp": true,
+    "easy_adjust": true,
+    "special_easton_tubing": true,
+    "available_shaft_diameters_mm": [
+      26.6,
+      26.8,
+      27,
+      27.2
+    ],
+    "available_lengths_mm": [
+      280,
+      330,
+      360
+    ]
+  }
+}

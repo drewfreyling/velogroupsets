@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "SL-M730",
-  "weight_g": null,
-  "weight_description": "Complete left/right SL-M730 thumb-shifter pair with 22.2 mm handlebar clamps and SIS/friction switching. Weight not yet sourced: the 1987 catalogue gives 191 g without explicitly identifying its pair basis; the figure is not doubled or assigned as a pair total.",
+  "weight_g": 191,
+  "weight_description": "Manufacturer-listed complete left/right SL-M730 Deore XT SIS/friction thumb-shifter set with 22.2 mm handlebar clamps, 191 g, from the 1987 catalogue, PDF p. 22, copyright December 1986. The catalogue per-model figure is used as the pair weight for its documented two-lever set.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/SL-M730-0775/EV-SL-M730-0775B.pdf",
     "title": "Shimano SL-M730 manufacturer exploded view: exact complete control assembly and parts",
@@ -25,6 +25,11 @@
       "url": "https://vintagecannondale.com/cannondale/shimano/1987%20Shimano.pdf#page=22",
       "title": "Original Shimano 1987 complete-line catalogue (copyright December 1986), PDF page 22: SL-M730 complete control reference and weight-basis scope",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://vintagecannondale.com/cannondale/shimano/1987%20Shimano.pdf#page=22",
+      "title": "Original Shimano 1987 catalogue, PDF p. 22, copyright December 1986: exact SL-M730 two-lever model/mount reference, 191 g; catalogue set figure accepted as pair weight",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
