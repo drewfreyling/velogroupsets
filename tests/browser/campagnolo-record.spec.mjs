@@ -37,6 +37,10 @@ test('Record filtering distinguishes speed-specific parts and preserves shared c
   }
   const index=await (await request.get('/search-index.json')).json();
   const record=index.find(c=>c.id==='campagnolo-fc-21re');
-  expect(record.weight_g).toBeNull();
+  expect(record.weight_g).toBe(632);
+  await expect(page.getByText('632 g',{exact:true})).toBeVisible();
+  const detail=await (await request.get('/api/v1/components/campagnolo-fc-21re.json')).json();
+  expect(detail.data.specifications).toMatchObject({crank_length_mm:170,chainrings_teeth:[52,39],includes_bottom_bracket:false});
+  expect(detail.data.weight_description).toContain('1999 catalogue weight-reference footnote');
   expect(record.url).toBe('/components/campagnolo/fc-21re/');
 });
