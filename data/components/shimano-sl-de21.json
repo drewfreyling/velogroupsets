@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "SL-DE21",
-  "weight_g": null,
-  "weight_description": "Weight not yet sourced for the complete left/right SL-DE21 braze-on friction downtube pair: the catalogue’s mount-specific figure does not explicitly identify a pair basis and is not doubled.",
+  "weight_g": 39,
+  "weight_description": "Complete left/right SL-DE21 friction shifter set, braze-on mount: 39 g in the June 1984 Shimano catalogue, PDF page 60 / printed page 59. The model-specific figure is used as the pair weight because the same catalogue assembly identifies front and rear levers; it is not doubled. The April 1982 catalogue gives the same 39 g figure.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/SL-DE21-0413/EV-SL-DE21-0413.pdf",
     "title": "Shimano SL-DE21 original manufacturer assembly document: complete model and replacement parts",
@@ -30,6 +30,11 @@
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
       "title": "Shimano Bicycle System Components, April 1982, PDF page 73 / printed page 70: SL-DE21 braze-on friction controls: down-tube position and Centeron rear-derailleur requirement",
       "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1sLOMGjcPBzkKLw70IicwaOOS7qI4zAAn/view",
+      "title": "Original Shimano Bicycle System Components, June 1984, PDF page 60 / printed page 59: SL-DE21 exact mounting reference, 39 g per-model weight and complete front/rear lever assembly",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
