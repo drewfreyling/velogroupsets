@@ -25,12 +25,21 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=43",
       "title": "Shimano 2025 specifications handbook, PDF p. 43: BR-M9120 caliper and separately labelled complete-kit weights",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf#page=21",
+      "title": "Shimano 2021 MTB Product Guide USA, PDF spread 21 / printed pages 39–40: BR-M9120: piston material, mineral oil, bleeding system, recommended BL-M9120 and explicit mono-body reference where listed",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
     "weight_basis": "Single",
     "actuation": "Hydraulic",
     "mount": "Post mount",
-    "piston_count": 4
+    "piston_count": 4,
+    "piston_material": "Ceramic",
+    "fluid_type": "SHIMANO mineral oil",
+    "bleeding_system": "ONE WAY BLEEDING",
+    "recommended_lever_model": "BL-M9120"
   }
 }

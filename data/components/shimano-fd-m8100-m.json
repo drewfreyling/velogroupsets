@@ -35,6 +35,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=33",
       "title": "Shimano 2025–2026 v3.5 specifications, PDF page 33 (printed page 30): exact FD-M8100-M chainline, chainstay angle, chainring range, cable route and mounting qualifications",
       "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf#page=29",
+      "title": "Shimano 2021 MTB Product Guide USA, PDF spread 29 / printed pages 55–56: FD-M8100-M named front-derailleur family: explicitly listed complete chainring combinations",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -60,6 +65,10 @@
     "chainline_configurations": [
       "48.8 mm with 142 mm O.L.D.",
       "51.8 mm with 148 mm O.L.D."
+    ],
+    "compatible_chainring_combinations": [
+      "38/28T",
+      "36/26T"
     ]
   }
 }

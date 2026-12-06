@@ -1,0 +1,56 @@
+{
+  "id": "shimano-pd-m8140-sm",
+  "slug": "pd-m8140-sm",
+  "name": "Deore XT SM flat pedal pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m8100"
+  ],
+  "type": "pedals",
+  "model_number": "PD-M8140",
+  "weight_g": 461,
+  "weight_description": "Manufacturer-listed average 461 g for the complete left/right PD-M8140 SM platform pair (100 × 105 mm). The 15 April 2026 handbook explicitly labels this weight /pair and distinguishes the SM size. The model has ten pins per side; the weight row does not specify pin length or loose-accessory inclusion.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=305",
+    "title": "Shimano 2025–2026 specifications v3.5 dated 15 April 2026, PDF page 305 / printed page 302: PD-M8140 explicit /pair averages: SM 461 g, ML 505 g; construction and platform notes",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=305",
+      "title": "Shimano 2025–2026 specifications v3.5 dated 15 April 2026, PDF page 305 / printed page 302: PD-M8140 explicit /pair averages: SM 461 g, ML 505 g; construction and platform notes",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf#page=39",
+      "title": "Shimano 2021 MTB Product Guide USA, PDF spread 39 / printed pages 75–76: PD-M8140 exact platform dimensions, pins and SM/ML masses",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=16",
+      "title": "Shimano 2021 TSS manual, PDF/printed page 16: Deore XT M8100 lineup lists PD-M8140",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "pedal_system": "Flat pedal",
+    "platform_size": "SM",
+    "platform_dimensions_mm": [
+      100,
+      105
+    ],
+    "platform_shape": "Concave",
+    "pins_per_side": 10,
+    "pin_length_options": [
+      "Long",
+      "Short"
+    ],
+    "axle_material": "Chromoly steel",
+    "body_material": "Aluminum",
+    "body_finish": "Painted",
+    "sealed_mechanism": true,
+    "cartridge_axle": true,
+    "stack_height_mm": 9.1
+  }
+}

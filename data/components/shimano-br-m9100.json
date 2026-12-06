@@ -25,12 +25,22 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=42",
       "title": "Shimano 2025 specifications handbook, PDF p. 42: BR-M9100 caliper and separately labelled complete-kit weights",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf#page=22",
+      "title": "Shimano 2021 MTB Product Guide USA, PDF spread 22 / printed pages 41–42: BR-M9100: piston material, mineral oil, bleeding system, recommended BL-M9100 and explicit mono-body reference where listed",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
     "weight_basis": "Single",
     "actuation": "Hydraulic",
     "mount": "Post mount",
-    "piston_count": 2
+    "piston_count": 2,
+    "piston_material": "Ceramic",
+    "fluid_type": "SHIMANO mineral oil",
+    "bleeding_system": "ONE WAY BLEEDING",
+    "recommended_lever_model": "BL-M9100",
+    "mono_body_construction": true
   }
 }

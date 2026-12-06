@@ -46,6 +46,8 @@ The [2021 entry-level/MTB catalogue review](shimano-2021-entry-catalogue.md) add
 
 The [2021 Original Parts review](shimano-2021-original-parts.md) adds 11 weighed cassette configurations, corrects CS-M8000 11–42T to 434 g using the newest dated manufacturer figure, and fills cassette, bottom-bracket and replacement-pulley references. Older weight differences and ambiguous manufacturer labels remain documented.
 
+The [2021 MTB Product Guide review](shimano-2021-mtb-product-guide.md) adds eight weighed front hubs, three weighed pedal configurations and six brake records, plus 85 specification fields. It corrects three XTR control weights using the newest dated manufacturer table and documents older conflicting figures.
+
 ## Hierarchy and storage
 
 ```mermaid

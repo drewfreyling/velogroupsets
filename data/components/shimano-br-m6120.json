@@ -1,0 +1,49 @@
+{
+  "id": "shimano-br-m6120",
+  "slug": "br-m6120",
+  "name": "Deore four-piston hydraulic disc caliper",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-m6100"
+  ],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-M6120",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: one unpositioned BR-M6120 hydraulic caliper. A front/rear reference including pads and mounting bolts has no published qualifying weight in the selected sources.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=45",
+    "title": "Shimano 2025–2026 specifications v3.5 dated 15 April 2026, PDF page 45 / printed page 42: BR-M6120 exact column: post mount, four ceramic pistons, hose, mineral oil and recommended BL-M6100; mass blank",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=45",
+      "title": "Shimano 2025–2026 specifications v3.5 dated 15 April 2026, PDF page 45 / printed page 42: BR-M6120 exact column: post mount, four ceramic pistons, hose, mineral oil and recommended BL-M6100; mass blank",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf#page=21",
+      "title": "Shimano 2021 MTB Product Guide USA, PDF spread 21 / printed pages 39–40: BR-M6120 four-piston caliper and BL-M6100 association",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=34",
+      "title": "Shimano 2021 TSS manual, PDF/printed page 34: Deore M6100 lineup explicitly lists BR-M6120",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "actuation": "Hydraulic",
+    "mount": "Post mount",
+    "piston_count": 4,
+    "piston_material": "Ceramic",
+    "fluid_type": "SHIMANO mineral oil",
+    "bleeding_system": "ONE WAY BLEEDING",
+    "recommended_lever_model": "BL-M6100",
+    "caliper_material": "Aluminum",
+    "caliper_finish": "Painted",
+    "hose_model": "SM-BH90-SS",
+    "hose_joint": "Straight"
+  }
+}

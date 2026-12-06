@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=33",
       "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 33 / printed page 62: RD-M8100-SGS: explicitly listed guide-and-tension replacement pulley pair Y3FW98010; original-equipment pulleys must be checked against the EV",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf#page=16",
+      "title": "Shimano 2021 MTB Product Guide USA, PDF spread 16 / printed pages 29–30: RD-M8100-SGS named family: thirteen-tooth pulleys, adjustable chain stabilizer and SHADOW RD+; no weights copied from mislabeled rows",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -34,6 +39,11 @@
     "maximum_sprocket_teeth": 51,
     "minimum_sprocket_teeth": 10,
     "maximum_front_difference_teeth": 0,
-    "replacement_pulley_set_code": "Y3FW98010"
+    "replacement_pulley_set_code": "Y3FW98010",
+    "guide_pulley_teeth": 13,
+    "tension_pulley_teeth": 13,
+    "chain_stabilizer_adjustable": true,
+    "derailleur_technology": "SHIMANO SHADOW RD+",
+    "pulley_bearing_type": "Sealed bearings"
   }
 }

@@ -1,0 +1,54 @@
+{
+  "id": "shimano-bl-m8100",
+  "slug": "bl-m8100",
+  "name": "MTB hydraulic brake-lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m8100"
+  ],
+  "type": "brake-levers",
+  "model_number": "BL-M8100",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete left/right BL-M8100 brake-lever pair. The guide and specification table describe standalone levers; their single-lever figures are not doubled into a brake-lever pair weight.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=26",
+    "title": "Shimano 2025–2026 specifications v3.5 dated 15 April 2026, PDF page 26 / printed page 23: BL-M8100 exact lever column; materials, adjustment, mineral oil, I-SPEC EV and recommended calipers",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=26",
+      "title": "Shimano 2025–2026 specifications v3.5 dated 15 April 2026, PDF page 26 / printed page 23: BL-M8100 exact lever column; materials, adjustment, mineral oil, I-SPEC EV and recommended calipers",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf#page=20",
+      "title": "Shimano 2021 MTB Product Guide USA, PDF spread 20 / printed pages 37–38: Brake-lever context; model/feature errors are checked against the exact newer manufacturer columns",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=16",
+      "title": "Shimano 2021 TSS manual, PDF/printed page 16: deore-xt-m8100 explicitly lists BL-M8100",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "brake_type": "Hydraulic disc brake",
+    "lever_length_fingers": 2,
+    "blade_material": "Aluminum",
+    "master_cylinder_material": "Aluminum",
+    "servo_wave": true,
+    "free_stroke_adjustable": true,
+    "reach_adjust": "Toolless",
+    "shifter_mount_compatibility": "I-SPEC EV",
+    "shifter_rotation_adjustment_degrees": 20,
+    "fluid_type": "SHIMANO mineral oil",
+    "funnel_bleeding": true,
+    "recommended_caliper_models": [
+      "BR-M8100",
+      "BR-M8110-R",
+      "BR-M8120"
+    ]
+  }
+}
