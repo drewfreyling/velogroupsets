@@ -1,0 +1,18 @@
+{
+  "id": "ltwoo",
+  "slug": "ltwoo",
+  "name": "L-TWOO",
+  "website_url": "https://www.ltwoo.com/",
+  "sources": [
+    {
+      "url": "https://www.ltwoo.com/",
+      "title": "L-TWOO official manufacturer website: road, gravel and MTB component ranges",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://www.ltwoo.com/cn/about",
+      "title": "L-TWOO official company profile and manufacturer identity",
+      "retrieved_on": "2026-12-06"
+    }
+  ]
+}

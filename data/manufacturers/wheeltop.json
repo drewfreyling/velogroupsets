@@ -1,0 +1,18 @@
+{
+  "id": "wheeltop",
+  "slug": "wheeltop",
+  "name": "WHEELTOP",
+  "website_url": "https://wheeltop.com/",
+  "sources": [
+    {
+      "url": "https://wheeltop.com/",
+      "title": "WHEELTOP official manufacturer website: bicycle shifting systems and components",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://www.wheeltopgroup.com/download",
+      "title": "WHEELTOP manufacturer download centre: product catalogues and EDS manuals",
+      "retrieved_on": "2026-12-06"
+    }
+  ]
+}
