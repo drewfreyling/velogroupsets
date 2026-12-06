@@ -50,6 +50,8 @@ The [2021 MTB Product Guide review](shimano-2021-mtb-product-guide.md) adds eigh
 
 The [1993 service follow-up](shimano-1993-service-follow-up.md) adds 21 XTR, Deore LX, A10-X and 105 SC components, fills five weight references and 136 existing specification fields, and retains dated cassette/pedal discrepancies.
 
+The [STX-RC crankset weight follow-up](shimano-stx-rc-crank-weights.md) fills FC-MC33, FC-MC36 and FC-MC36-S at the exact published 170 mm / 42/32/22T references, keeping the separate bottom-bracket and optional chain-guard boundaries explicit.
+
 ## Hierarchy and storage
 
 ```mermaid

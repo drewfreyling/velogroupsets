@@ -22,3 +22,5 @@ Both original drawings were downloaded from Shimano and visually inspected. Each
 [SI-F110B, May 1993, page 1](https://si.shimano.com/en/pdfs/si/F110B/SI-F110B-000-00-ENG.pdf#page=1) explicitly labels the [FC-MC10](../data/components/shimano-fc-mc10.json) mounting **Integrated** in its front-chainwheel table. The record therefore uses `chainring_mount: "Integrated"`, without a guessed numerical BCD or a more specific fastening claim. Its existing 843 g crankset-only reference is unchanged.
 
 The scanned table was visually checked: the numerical dimension cell belongs to the neighbouring FC-MC31, FC-MC30 and FC-MC11 columns, not FC-MC10. The FC-MC10 column must not inherit those dimensions.
+
+The [6 December STX-RC weight follow-up](shimano-stx-rc-crank-weights.md) subsequently qualifies the 170 mm 42/32/22T FC-MC36-S reference at 759 g by reviewing its complete dealer-table and separate bottom-bracket sections alongside this exact assembly drawing.
