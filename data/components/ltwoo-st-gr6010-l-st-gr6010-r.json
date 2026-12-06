@@ -1,0 +1,36 @@
+{
+  "id": "ltwoo-st-gr6010-l-st-gr6010-r",
+  "slug": "st-gr6010-l-st-gr6010-r",
+  "name": "ST-GR6010-L / ST-GR6010-R shift controls",
+  "manufacturer_id": "ltwoo",
+  "groupset_ids": [
+    "ltwoo-gr9"
+  ],
+  "type": "shifters",
+  "model_number": "ST-GR6010-L / ST-GR6010-R",
+  "weight_g": 475,
+  "weight_description": "Calculated complete left/right control pair: ST-GR6010-L 200 g + ST-GR6010-R 275 g = 475 g, using the separately labelled manufacturer side weights in the 2024–2025 catalogue. Hydraulic brake/shift levers only; calipers, hoses and rotors are not part of this control weight.",
+  "technical_document": {
+    "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=31",
+    "title": "L-TWOO 2024–2025 catalogue, PDF spread 31 / printed pages 57–58: ST-GR6010-L / ST-GR6010-R model identity, range membership, specifications and published weight configuration",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=31",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 31 / printed pages 57–58: ST-GR6010-L / ST-GR6010-R model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "weight_method": "Sum of manufacturer side weights",
+    "left_model": "ST-GR6010-L",
+    "right_model": "ST-GR6010-R",
+    "left_weight_g": 200,
+    "right_weight_g": 275,
+    "front_speeds": 1,
+    "rear_speeds": 11,
+    "braking_mode": "Hydraulic"
+  }
+}

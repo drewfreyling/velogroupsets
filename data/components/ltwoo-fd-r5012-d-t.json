@@ -1,0 +1,33 @@
+{
+  "id": "ltwoo-fd-r5012-d-t",
+  "slug": "fd-r5012-d-t",
+  "name": "FD-R5012-D-T front derailleur",
+  "manufacturer_id": "ltwoo",
+  "groupset_ids": [
+    "ltwoo-rx"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-R5012-D-T",
+  "weight_g": 94,
+  "weight_description": "Manufacturer-listed 94 g for the direct-mount FD-R5012-D-T double front derailleur in the 2024–2025 catalogue; clamp-band versions are separate models.",
+  "technical_document": {
+    "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=21",
+    "title": "L-TWOO 2024–2025 catalogue, PDF spread 21 / printed pages 37–38: FD-R5012-D-T model identity, range membership, specifications and published weight configuration",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=21",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 21 / printed pages 37–38: FD-R5012-D-T model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "rear_speeds": 12,
+    "mount": "Direct mount",
+    "maximum_front_difference_teeth": 16,
+    "maximum_chainring_teeth": 56,
+    "chainline_mm": 43.5
+  }
+}

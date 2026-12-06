@@ -1,0 +1,17 @@
+{
+  "id": "ltwoo-r5",
+  "slug": "r5",
+  "name": "R5",
+  "manufacturer_id": "ltwoo",
+  "model_number": "R5",
+  "start_year": 2024,
+  "category": "road",
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=25",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 25 / printed pages 45–46: R5 named range and component inventory",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "generation": "Documented 2024 catalogue availability, not a claim of first introduction. Component records retain the exact model revision and published configuration."
+}

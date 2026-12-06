@@ -1,0 +1,39 @@
+{
+  "id": "ltwoo-rd-r8001",
+  "slug": "rd-r8001",
+  "name": "RD-R8001 rear derailleur",
+  "manufacturer_id": "ltwoo",
+  "groupset_ids": [
+    "ltwoo-er9"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-R8001",
+  "weight_g": 285,
+  "weight_description": "Manufacturer-listed weight for the RD-R8001 long-cage rear derailleur in the 2024–2025 catalogue.",
+  "technical_document": {
+    "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=20",
+    "title": "L-TWOO 2024–2025 catalogue, PDF spread 20 / printed pages 35–36: RD-R8001 model identity, range membership, specifications and published weight configuration",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=20",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 20 / printed pages 35–36: RD-R8001 model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "rear_speeds": [
+      10,
+      11,
+      12
+    ],
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 32,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": null,
+    "pulley_centre_distance_mm": 93,
+    "cage": "Long"
+  }
+}

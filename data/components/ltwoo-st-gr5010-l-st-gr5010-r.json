@@ -1,0 +1,36 @@
+{
+  "id": "ltwoo-st-gr5010-l-st-gr5010-r",
+  "slug": "st-gr5010-l-st-gr5010-r",
+  "name": "ST-GR5010-L / ST-GR5010-R shift controls",
+  "manufacturer_id": "ltwoo",
+  "groupset_ids": [
+    "ltwoo-gr7"
+  ],
+  "type": "shifters",
+  "model_number": "ST-GR5010-L / ST-GR5010-R",
+  "weight_g": 475,
+  "weight_description": "Calculated complete left/right control pair: ST-GR5010-L 200 g + ST-GR5010-R 275 g = 475 g, using the separately labelled manufacturer side weights in the 2024–2025 catalogue. Hydraulic brake/shift levers only; calipers, hoses and rotors are not part of this control weight.",
+  "technical_document": {
+    "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=32",
+    "title": "L-TWOO 2024–2025 catalogue, PDF spread 32 / printed pages 59–60: ST-GR5010-L / ST-GR5010-R model identity, range membership, specifications and published weight configuration",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=32",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 32 / printed pages 59–60: ST-GR5010-L / ST-GR5010-R model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "weight_method": "Sum of manufacturer side weights",
+    "left_model": "ST-GR5010-L",
+    "right_model": "ST-GR5010-R",
+    "left_weight_g": 200,
+    "right_weight_g": 275,
+    "front_speeds": 1,
+    "rear_speeds": 10,
+    "braking_mode": "Hydraulic"
+  }
+}

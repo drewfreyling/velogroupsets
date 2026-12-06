@@ -1,0 +1,40 @@
+{
+  "id": "wheeltop-rd-rx6702-ss",
+  "slug": "rd-rx6702-ss",
+  "name": "RD-RX6702-SS rear derailleur",
+  "manufacturer_id": "wheeltop",
+  "groupset_ids": [
+    "wheeltop-eds-gex"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-RX6702-SS",
+  "weight_g": 397,
+  "weight_description": "Manufacturer-listed average 397 ±5 g for the RD-RX6702-SS electronic rear derailleur with integrated 800 mAh battery in the 2025 EDS catalogue.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.wheeltopgroup.com/Content/upload/pdf/2022689233/WHEELTOP-EDS-Electronic-Wireless-Shifting-System-Catalogue.pdf#page=39",
+      "title": "WHEELTOP 2025 EDS catalogue v1.2.2, PDF spread 39: RD-RX6702-SS model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "total_capacity_teeth": 18,
+    "maximum_sprocket_teeth": 28,
+    "minimum_sprocket_teeth": 10,
+    "maximum_front_difference_teeth": null,
+    "cage": "SS",
+    "front_speeds": 1,
+    "rear_speeds": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "actuation": "Wireless electronic"
+  }
+}

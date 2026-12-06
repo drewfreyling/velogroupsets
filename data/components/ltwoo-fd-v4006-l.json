@@ -1,0 +1,33 @@
+{
+  "id": "ltwoo-fd-v4006-l",
+  "slug": "fd-v4006-l",
+  "name": "FD-V4006-L front derailleur",
+  "manufacturer_id": "ltwoo",
+  "groupset_ids": [
+    "ltwoo-a1"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-V4006-L",
+  "weight_g": null,
+  "weight_description": "Clamp-mount triple front derailleur. The catalogue lists several spacer diameters without identifying the weighed configuration; its 135 g figure is not used as the canonical weight.",
+  "technical_document": {
+    "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=17",
+    "title": "L-TWOO 2024–2025 catalogue, PDF spread 17 / printed pages 29–30: FD-V4006-L model identity, range membership, specifications and published weight configuration",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=17",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 17 / printed pages 29–30: FD-V4006-L model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 6,
+    "mount": "Clamp",
+    "chainline_mm": 47.5,
+    "maximum_front_difference_teeth": 18,
+    "maximum_chainring_teeth": 42
+  }
+}

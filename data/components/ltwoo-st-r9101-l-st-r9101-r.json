@@ -1,0 +1,40 @@
+{
+  "id": "ltwoo-st-r9101-l-st-r9101-r",
+  "slug": "st-r9101-l-st-r9101-r",
+  "name": "ST-R9101-L / ST-R9101-R shift controls",
+  "manufacturer_id": "ltwoo",
+  "groupset_ids": [
+    "ltwoo-erx"
+  ],
+  "type": "shifters",
+  "model_number": "ST-R9101-L / ST-R9101-R",
+  "weight_g": 450,
+  "weight_description": "Calculated complete left/right control pair: ST-R9101-L 225 g + ST-R9101-R 225 g = 450 g, using the separately labelled manufacturer side weights in the 2024–2025 catalogue. Hydraulic brake/shift levers only; calipers, hoses and rotors are not part of this control weight.",
+  "technical_document": {
+    "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=19",
+    "title": "L-TWOO 2024–2025 catalogue, PDF spread 19 / printed pages 33–34: ST-R9101-L / ST-R9101-R model identity, range membership, specifications and published weight configuration",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=19",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 19 / printed pages 33–34: ST-R9101-L / ST-R9101-R model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "weight_method": "Sum of manufacturer side weights",
+    "left_model": "ST-R9101-L",
+    "right_model": "ST-R9101-R",
+    "left_weight_g": 225,
+    "right_weight_g": 225,
+    "front_speeds": 2,
+    "rear_speeds": [
+      10,
+      11,
+      12
+    ],
+    "braking_mode": "Hydraulic"
+  }
+}

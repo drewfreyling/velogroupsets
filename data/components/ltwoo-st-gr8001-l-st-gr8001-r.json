@@ -1,0 +1,40 @@
+{
+  "id": "ltwoo-st-gr8001-l-st-gr8001-r",
+  "slug": "st-gr8001-l-st-gr8001-r",
+  "name": "ST-GR8001-L / ST-GR8001-R shift controls",
+  "manufacturer_id": "ltwoo",
+  "groupset_ids": [
+    "ltwoo-egr"
+  ],
+  "type": "shifters",
+  "model_number": "ST-GR8001-L / ST-GR8001-R",
+  "weight_g": 450,
+  "weight_description": "Calculated complete left/right control pair: ST-GR8001-L 225 g + ST-GR8001-R 225 g = 450 g, using the separately labelled manufacturer side weights in the 2024–2025 catalogue. Hydraulic brake/shift levers only; calipers, hoses and rotors are not part of this control weight.",
+  "technical_document": {
+    "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=29",
+    "title": "L-TWOO 2024–2025 catalogue, PDF spread 29 / printed pages 53–54: ST-GR8001-L / ST-GR8001-R model identity, range membership, specifications and published weight configuration",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=29",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 29 / printed pages 53–54: ST-GR8001-L / ST-GR8001-R model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "weight_method": "Sum of manufacturer side weights",
+    "left_model": "ST-GR8001-L",
+    "right_model": "ST-GR8001-R",
+    "left_weight_g": 225,
+    "right_weight_g": 225,
+    "front_speeds": 1,
+    "rear_speeds": [
+      10,
+      11,
+      12
+    ],
+    "braking_mode": "Hydraulic"
+  }
+}

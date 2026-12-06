@@ -1,0 +1,35 @@
+{
+  "id": "ltwoo-rd-r5012-m-c",
+  "slug": "rd-r5012-m-c",
+  "name": "RD-R5012-M-C rear derailleur",
+  "manufacturer_id": "ltwoo",
+  "groupset_ids": [
+    "ltwoo-rx"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-R5012-M-C",
+  "weight_g": 225,
+  "weight_description": "Manufacturer-listed weight for the RD-R5012-M-C medium-cage rear derailleur in the 2024–2025 catalogue.",
+  "technical_document": {
+    "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=21",
+    "title": "L-TWOO 2024–2025 catalogue, PDF spread 21 / printed pages 37–38: RD-R5012-M-C model identity, range membership, specifications and published weight configuration",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=21",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 21 / printed pages 37–38: RD-R5012-M-C model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "rear_speeds": 12,
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 32,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": null,
+    "pulley_centre_distance_mm": 90,
+    "cage": "Medium"
+  }
+}

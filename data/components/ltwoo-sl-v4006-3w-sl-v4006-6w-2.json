@@ -1,0 +1,36 @@
+{
+  "id": "ltwoo-sl-v4006-3w-sl-v4006-6w-2",
+  "slug": "sl-v4006-3w-sl-v4006-6w-2",
+  "name": "SL-V4006-3W / SL-V4006-6W-2 shift controls",
+  "manufacturer_id": "ltwoo",
+  "groupset_ids": [
+    "ltwoo-a1"
+  ],
+  "type": "shifters",
+  "model_number": "SL-V4006-3W / SL-V4006-6W-2",
+  "weight_g": 268,
+  "weight_description": "Calculated complete left/right control pair: SL-V4006-3W 134 g + SL-V4006-6W-2 134 g = 268 g, using the separately labelled manufacturer side weights in the 2024–2025 catalogue. Controls only; not a brake-system weight.",
+  "technical_document": {
+    "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=17",
+    "title": "L-TWOO 2024–2025 catalogue, PDF spread 17 / printed pages 29–30: SL-V4006-3W / SL-V4006-6W-2 model identity, range membership, specifications and published weight configuration",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=17",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 17 / printed pages 29–30: SL-V4006-3W / SL-V4006-6W-2 model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "weight_method": "Sum of manufacturer side weights",
+    "left_model": "SL-V4006-3W",
+    "right_model": "SL-V4006-6W-2",
+    "left_weight_g": 134,
+    "right_weight_g": 134,
+    "front_speeds": 3,
+    "rear_speeds": 6,
+    "braking_mode": "Separate brake levers"
+  }
+}

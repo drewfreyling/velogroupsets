@@ -1,0 +1,38 @@
+{
+  "id": "ltwoo-rd-gr8001",
+  "slug": "rd-gr8001",
+  "name": "RD-GR8001 rear derailleur",
+  "manufacturer_id": "ltwoo",
+  "groupset_ids": [
+    "ltwoo-egr"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-GR8001",
+  "weight_g": 333,
+  "weight_description": "Manufacturer-listed weight for the RD-GR8001 rear derailleur (cage length not specified) in the 2024–2025 catalogue.",
+  "technical_document": {
+    "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=29",
+    "title": "L-TWOO 2024–2025 catalogue, PDF spread 29 / printed pages 53–54: RD-GR8001 model identity, range membership, specifications and published weight configuration",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=29",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 29 / printed pages 53–54: RD-GR8001 model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "rear_speeds": [
+      10,
+      11,
+      12
+    ],
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 46,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": null,
+    "cage": null
+  }
+}

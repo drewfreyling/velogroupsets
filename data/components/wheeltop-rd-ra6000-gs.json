@@ -1,0 +1,40 @@
+{
+  "id": "wheeltop-rd-ra6000-gs",
+  "slug": "rd-ra6000-gs",
+  "name": "RD-RA6000-GS rear derailleur",
+  "manufacturer_id": "wheeltop",
+  "groupset_ids": [
+    "wheeltop-eds-tx"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-RA6000-GS",
+  "weight_g": 336.6,
+  "weight_description": "Manufacturer-listed average 336.6 ±5 g for the RD-RA6000-GS electronic rear derailleur with integrated 800 mAh battery in the 2025 EDS catalogue.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.wheeltopgroup.com/Content/upload/pdf/2022689233/WHEELTOP-EDS-Electronic-Wireless-Shifting-System-Catalogue.pdf#page=31",
+      "title": "WHEELTOP 2025 EDS catalogue v1.2.2, PDF spread 31: RD-RA6000-GS model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "total_capacity_teeth": 36,
+    "maximum_sprocket_teeth": 36,
+    "minimum_sprocket_teeth": 10,
+    "maximum_front_difference_teeth": null,
+    "cage": "GS",
+    "front_speeds": 2,
+    "rear_speeds": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "actuation": "Wireless electronic"
+  }
+}

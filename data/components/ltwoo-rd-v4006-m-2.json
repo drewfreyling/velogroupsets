@@ -1,0 +1,35 @@
+{
+  "id": "ltwoo-rd-v4006-m-2",
+  "slug": "rd-v4006-m-2",
+  "name": "RD-V4006-M-2 rear derailleur",
+  "manufacturer_id": "ltwoo",
+  "groupset_ids": [
+    "ltwoo-a1"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-V4006-M-2",
+  "weight_g": 247,
+  "weight_description": "Manufacturer-listed weight for the RD-V4006-M-2 medium-cage rear derailleur in the 2024–2025 catalogue.",
+  "technical_document": {
+    "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=17",
+    "title": "L-TWOO 2024–2025 catalogue, PDF spread 17 / printed pages 29–30: RD-V4006-M-2 model identity, range membership, specifications and published weight configuration",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=17",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 17 / printed pages 29–30: RD-V4006-M-2 model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 6,
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 32,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": null,
+    "pulley_centre_distance_mm": 75,
+    "cage": "Medium"
+  }
+}

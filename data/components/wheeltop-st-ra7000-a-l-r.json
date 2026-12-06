@@ -1,0 +1,45 @@
+{
+  "id": "wheeltop-st-ra7000-a-l-r",
+  "slug": "st-ra7000-a-l-r",
+  "name": "EDS carbon fibre hydraulic dual-control lever pair",
+  "manufacturer_id": "wheeltop",
+  "groupset_ids": [
+    "wheeltop-eds-tx",
+    "wheeltop-eds-gex"
+  ],
+  "type": "shifters",
+  "model_number": "ST-RA7000-A-L&R",
+  "weight_g": 438,
+  "weight_description": "Complete left/right dual-control lever set; manufacturer-listed average 438 ±5 g for the L&R model in the 2025 EDS catalogue. Hydraulic controls only, not complete brake systems.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.wheeltopgroup.com/Content/upload/pdf/2022689233/WHEELTOP-EDS-Electronic-Wireless-Shifting-System-Catalogue.pdf#page=40",
+      "title": "WHEELTOP 2025 EDS catalogue v1.2.2, PDF spread 40: ST-RA7000-A-L&R model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://www.wheeltopgroup.com/Content/upload/pdf/2022689233/WHEELTOP-EDS-Electronic-Wireless-Shifting-System-Catalogue.pdf#page=33",
+      "title": "WHEELTOP 2025 EDS catalogue v1.2.2, PDF spread 33: ST-RA7000-A-L&R exact control set in the other documented road/gravel kit",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": [
+      1,
+      2
+    ],
+    "rear_speeds": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "braking_mode": "Hydraulic"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ltwoo-rd-t1220",
+  "slug": "rd-t1220",
+  "name": "RD-T1220 rear derailleur",
+  "manufacturer_id": "ltwoo",
+  "groupset_ids": [
+    "ltwoo-tx"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-T1220",
+  "weight_g": 265,
+  "weight_description": "Manufacturer-listed weight for the RD-T1220 long-cage rear derailleur in the 2024–2025 catalogue.",
+  "technical_document": {
+    "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=4",
+    "title": "L-TWOO 2024–2025 catalogue, PDF spread 4 / printed pages 3–4: RD-T1220 model identity, range membership, specifications and published weight configuration",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=4",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 4 / printed pages 3–4: RD-T1220 model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "rear_speeds": 12,
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 52,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": null,
+    "pulley_centre_distance_mm": 83,
+    "cage": "Long"
+  }
+}
