@@ -2,6 +2,8 @@
 
 The interface uses a teal brand palette with cool, teal-tinted neutrals. Keep colour values in [global.css](../apps/web/src/styles/global.css) and use semantic Tailwind utilities in templates. The favicon is a standalone SVG and uses the same brand values.
 
+The top navigation labels the catalogue search link **Search**, matching the home page’s **Search the catalogue** action. Both lead to `/catalogue/`; the current-page indicator remains on that route.
+
 ## Typography
 
 **Source Sans 3** is the main typeface for body copy, headings, navigation and form controls in both themes. The variable font supports weights 200–900. Model identifiers retain the existing monospace font.

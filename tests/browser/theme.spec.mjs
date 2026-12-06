@@ -18,7 +18,7 @@ test('system theme is followed until a keyboard toggle is saved across pages and
   await page.reload();
   await expect(toggle).toHaveAttribute('aria-pressed', 'false');
   await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(243, 248, 247)');
-  await page.getByRole('navigation', {name:'Main navigation'}).getByRole('link', {name:'Catalogue',exact:true}).click();
+  await page.getByRole('navigation', {name:'Main navigation'}).getByRole('link', {name:'Search',exact:true}).click();
   await expect(toggle).toHaveAttribute('aria-pressed', 'false');
   await page.emulateMedia({colorScheme:'light'});
   await page.emulateMedia({colorScheme:'dark'});
@@ -40,7 +40,7 @@ test('brand buttons, links and form surfaces use the specified light and dark co
     await expect(primary).toHaveCSS('color', 'rgb(230, 242, 240)');
     await page.mouse.move(0,0);
   }
-  await page.getByRole('navigation', {name:'Main navigation'}).getByRole('link', {name:'Catalogue',exact:true}).click();
+  await page.getByRole('navigation', {name:'Main navigation'}).getByRole('link', {name:'Search',exact:true}).click();
   await expect(page.getByLabel('Search components')).toHaveCSS('background-color', 'rgb(18, 33, 31)');
   await expect(page.getByLabel('Component type')).toHaveCSS('color', 'rgb(230, 242, 240)');
   await page.getByLabel('Search components').fill('FC-R7000');

@@ -33,7 +33,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
         <nav aria-label="Main navigation" class="flex items-center gap-2 text-sm sm:gap-4">
           <a href="/manufacturers/" class="nav-link" aria-current={Astro.url.pathname === '/manufacturers/' ? 'page' : undefined}>Manufacturers</a>
           {communityEnabled && <a href="/account/" class="nav-link" aria-current={Astro.url.pathname === '/account/' ? 'page' : undefined}>Account</a>}
-          <a href="/catalogue/" class="nav-link" aria-current={Astro.url.pathname === '/catalogue/' ? 'page' : undefined}>Catalogue</a>
+          <a href="/catalogue/" class="nav-link" aria-current={Astro.url.pathname === '/catalogue/' ? 'page' : undefined}>Search</a>
           <a href="/compare/" class="nav-link" aria-current={Astro.url.pathname === '/compare/' ? 'page' : undefined}>Compare</a>
           <ExternalLink href="https://github.com/drewfreyling/velogroupsets/blob/main/docs/catalogue.md" class="hidden items-center gap-2 font-semibold sm:flex">Add a missing part</ExternalLink>
         </nav>

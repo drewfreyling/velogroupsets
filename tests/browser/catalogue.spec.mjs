@@ -118,7 +118,7 @@ test('external links announce and open a new tab; internal navigation stays in t
   await expect(popup).toHaveTitle('GitHub contribution guide');
   await expect(page).toHaveURL(/\/components\/shimano\/rd-r7000-gs\/$/);
   await popup.close();
-  await page.getByRole('navigation', {name:'Main navigation'}).getByRole('link', {name:'Catalogue',exact:true}).click();
+  await page.getByRole('navigation', {name:'Main navigation'}).getByRole('link', {name:'Search',exact:true}).click();
   await expect(page).toHaveURL(/\/catalogue\/$/);
   expect(context.pages()).toHaveLength(1);
 });
