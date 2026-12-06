@@ -25,12 +25,19 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=33",
       "title": "Shimano 1993 dealer product manual, PDF page 33 / printed 33: Exage LT exact inventory: RD-M320-SGS 300 g, GS/SGS limits including 20T front difference, ST-M320 complete controls, SL-M201 154 g per pair, FC-M320 170 mm 46/36/26T 877 g and CS-HG50 M 13–28T configuration; its scanned mass is unclear",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=15",
+      "title": "Shimano 1993 STI manual, PDF page 15 / printed page 14: Exact Exage ES/LT matching lever / cantilever models in the M-System brake combinations",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
     "brake_type": "Cantilever",
     "arm_size": "M",
-    "link_type": "Unit link (dynamic type)"
+    "link_type": "Unit link (dynamic type)",
+    "recommended_lever_model": "ST-M320",
+    "brake_system": "M-System"
   }
 }

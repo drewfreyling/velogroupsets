@@ -1,0 +1,51 @@
+{
+  "id": "shimano-fc-at10-x",
+  "slug": "fc-at10-x",
+  "name": "Altus A10-X crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-altus-a10"
+  ],
+  "type": "crankset",
+  "model_number": "FC-AT10-X",
+  "weight_g": null,
+  "weight_description": "Weight not yet sourced for the exact FC-AT10-X steel crank, arm length and E50/40/30T configuration. The unsuffixed FC-AT10 46/36/26T weight is not transferred.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=19",
+    "title": "Shimano 1993 STI manual, PDF page 19 / printed page 18: Altus A10 exact ST-AT10-X / FD-AT10-X / FD-AT11-X / FC-AT10-X combination: E50/40/30T, steel crank, 110/74 mm BCD, 165/170/175 mm arms, separate BBs, triple front, normal/top-route front and 63–66 degree frame angle; no weight or rear indexing count given for X controls",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=19",
+      "title": "Shimano 1993 STI manual, PDF page 19 / printed page 18: Altus A10 exact ST-AT10-X / FD-AT10-X / FD-AT11-X / FC-AT10-X combination: E50/40/30T, steel crank, 110/74 mm BCD, 165/170/175 mm arms, separate BBs, triple front, normal/top-route front and 63–66 degree frame angle; no weight or rear indexing count given for X controls",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "chainrings_teeth": [
+      50,
+      40,
+      30
+    ],
+    "chainring_set_marking": "E",
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      175
+    ],
+    "bolt_circle_diameters_mm": [
+      110,
+      74
+    ],
+    "material": "Steel",
+    "pedal_thread": "BC 9/16 × 20 TPI",
+    "compatible_bottom_brackets": [
+      "BB-UN51",
+      "BB-LP30",
+      "BB-LP20"
+    ],
+    "includes_bottom_bracket": false
+  }
+}

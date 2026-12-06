@@ -48,6 +48,8 @@ The [2021 Original Parts review](shimano-2021-original-parts.md) adds 11 weighed
 
 The [2021 MTB Product Guide review](shimano-2021-mtb-product-guide.md) adds eight weighed front hubs, three weighed pedal configurations and six brake records, plus 85 specification fields. It corrects three XTR control weights using the newest dated manufacturer table and documents older conflicting figures.
 
+The [1993 service follow-up](shimano-1993-service-follow-up.md) adds 21 XTR, Deore LX, A10-X and 105 SC components, fills five weight references and 136 existing specification fields, and retains dated cassette/pedal discrepancies.
+
 ## Hierarchy and storage
 
 ```mermaid

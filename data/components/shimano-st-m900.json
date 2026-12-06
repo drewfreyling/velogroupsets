@@ -20,11 +20,27 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=10",
       "title": "Shimano 1994 dealer manual, page 10: model specifications and manufacturer-listed reference weights",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=8",
+      "title": "Shimano 1993 dealer product manual, PDF/printed page 8: XTR ST-M900 and exact FD-M900 / FD-M901 model identities; 118 g band figure does not identify the weighed band diameter",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=10",
+      "title": "Shimano 1994 dealer manual, PDF/printed page 10: ST-M900 exact Servo Wave / two-finger pair, clamp and casing specifications",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
     "front_speeds": 3,
-    "rear_speeds": 8
+    "rear_speeds": 8,
+    "lever_length_fingers": 2,
+    "clamp_diameter_mm": 22.2,
+    "brake_system": "SLR Plus",
+    "control_type": "RAPIDFIRE PLUS",
+    "servo_wave": true,
+    "shift_outer_casing_lever": "SIS-SP"
   }
 }

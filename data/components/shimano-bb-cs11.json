@@ -32,11 +32,17 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=25",
       "title": "Shimano 1993 STI manual, PDF page 25 / printed 24: Altus C20 ST/SL-CT20 six-speed controls, FD/FC-CT20, 170 mm 48/38/28T crank and separate BB-CS11",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=59",
+      "title": "Shimano 1993 STI manual, PDF page 59 / printed page 57: Named cartridge bottom brackets with cotterless crank installation and TL-UN72 installation tool",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
     "interface": "Square taper",
     "spindle_length_mm": 122.5,
-    "chainline_mm": 47.5
+    "chainline_mm": 47.5,
+    "installation_tool": "TL-UN72"
   }
 }

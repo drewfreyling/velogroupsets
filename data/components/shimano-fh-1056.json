@@ -25,12 +25,18 @@
       "url": "https://www.charlie-taylor.net/bikes/library/shimano/1993/39-40.htm",
       "title": "Shimano 1993 catalogue, pages 39–40: 105 SC eight-speed update (archived by Charlie Taylor)",
       "retrieved_on": "2026-11-07"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=55",
+      "title": "Shimano 1993 STI manual, PDF page 55 / printed page 53: FH-1056 / FH-6402-HG eight-speed system explicitly uses 130 mm frame O.L.D.; no contributor weight change",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
     "rear_speeds": 8,
     "spoke_holes": 36,
-    "axle_type": "Quick release"
+    "axle_type": "Quick release",
+    "over_locknut_dimension_mm": 130
   },
   "weight_excludes_skewers": true
 }

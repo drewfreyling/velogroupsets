@@ -1,0 +1,38 @@
+{
+  "id": "shimano-br-m561",
+  "slug": "br-m561",
+  "name": "Deore LX L-arm cantilever brake pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-lx-m560"
+  ],
+  "type": "brake-calipers",
+  "model_number": "BR-M561",
+  "weight_g": null,
+  "weight_description": "Complete front/rear BR-M561 cantilever-pair weight not yet sourced with pads and mounting bolts explicitly included. The BR-M560 F&R reference is not copied to BR-M561.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=15",
+    "title": "Shimano 1993 STI manual, PDF page 15 / printed page 14: Deore LX BR-M560 M-arm / BR-M561 L-arm, link-wire type and matching ST-M560 lever",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=15",
+      "title": "Shimano 1993 STI manual, PDF page 15 / printed page 14: Deore LX BR-M560 M-arm / BR-M561 L-arm, link-wire type and matching ST-M560 lever",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=28",
+      "title": "Shimano 1993 dealer product manual, PDF/printed page 28: Exact BR-M560 / BR-M561 model and arm references; 360 g explicitly BR-M560 F&R; FH-M560 dimensions and 431 g with QR",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "brake_type": "Cantilever",
+    "arm_size": "L",
+    "link_type": "Link wire type",
+    "brake_system": "M-System",
+    "recommended_lever_model": "ST-M560"
+  }
+}

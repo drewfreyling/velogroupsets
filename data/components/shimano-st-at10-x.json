@@ -1,0 +1,31 @@
+{
+  "id": "shimano-st-at10-x",
+  "slug": "st-at10-x",
+  "name": "Altus A10-X shifter pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-altus-a10"
+  ],
+  "type": "shifters",
+  "model_number": "ST-AT10-X",
+  "weight_g": null,
+  "weight_description": "Complete left/right ST-AT10-X reference with an unknown pair weight. The front-drive sheet identifies triple front control; it does not separately establish this X-model right-hand indexing count. Unsuffixed ST-AT10 weights or rear specifications are not transferred.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=19",
+    "title": "Shimano 1993 STI manual, PDF page 19 / printed page 18: Altus A10 exact ST-AT10-X / FD-AT10-X / FD-AT11-X / FC-AT10-X combination: E50/40/30T, steel crank, 110/74 mm BCD, 165/170/175 mm arms, separate BBs, triple front, normal/top-route front and 63–66 degree frame angle; no weight or rear indexing count given for X controls",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=19",
+      "title": "Shimano 1993 STI manual, PDF page 19 / printed page 18: Altus A10 exact ST-AT10-X / FD-AT10-X / FD-AT11-X / FC-AT10-X combination: E50/40/30T, steel crank, 110/74 mm BCD, 165/170/175 mm arms, separate BBs, triple front, normal/top-route front and 63–66 degree frame angle; no weight or rear indexing count given for X controls",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "control_type": "RAPIDFIRE PLUS",
+    "shift_outer_casing_lever": "SIS-SP"
+  }
+}

@@ -4,12 +4,13 @@
   "name": "Deore XT pedal pair",
   "manufacturer_id": "shimano",
   "groupset_ids": [
-    "shimano-deore-xt-m735"
+    "shimano-deore-xt-m735",
+    "shimano-xtr-m900"
   ],
   "type": "pedals",
   "model_number": "PD-M737",
-  "weight_g": 450,
-  "weight_description": "Manufacturer-listed left/right SPD pedal pair, cartridge-type Cro-Mo axles, double-sided binding and BC 9/16 × 20 TPI threads. The 1991 table gives 450 g for the pair; cleat inclusion is not specified.",
+  "weight_g": 510,
+  "weight_description": "Manufacturer-listed complete left/right PD-M737 SPD pedal pair, 510 g in the 1995 dealer manual, with double-sided binding, aluminum body, chrome-plated steel plate and BC 9/16 × 20 TPI threads. Older 1991, 1993 and 1994 dealer tables give 450 g per pair; those figures and citations are retained. Cleat inclusion is not specified, and no cleat mass is added or deducted.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1991_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=56",
     "title": "Shimano 1991 dealer product manual, PDF page 56 (printed 53): PD-M737 pedal pair weight and reference assembly",
@@ -20,12 +21,32 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1991_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=56",
       "title": "Shimano 1991 dealer product manual, PDF page 56 (printed 53): PD-M737 pedal pair weight and reference assembly",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1995_Shimano_Dealer_Sales_Support_Manual.pdf#page=17",
+      "title": "Shimano 1995 dealer manual, PDF/printed page 17: CS-M900-8 eight-speed P 12–32T and Q 12–28T; 316 g explicitly P group with spacers; exact sprocket sequences in availability table; PD-M737 510 g/pair and PD-M525 478 g/pair",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=9",
+      "title": "Shimano 1993 dealer product manual, PDF/printed page 9: FC-M900 exact original model: 680 g at 175 mm and 46/36/26T, separately listed BB-UN91/UN90; 48/36/26T option, arm lengths and materials; BB-UN91 separate, PD-M737 450 g/pair, and BR-M900-F/R 340 g without explicit pad/bolt weight qualification",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=11",
+      "title": "Shimano 1994 dealer manual, PDF/printed page 11: PD-M737 450 g pair, the older figure retained alongside the later 1995 510 g/pair reference",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
     "pedal_thread": "BC 9/16 × 20 TPI",
     "pedal_system": "SPD",
-    "axle_material": "Cro-Mo steel"
+    "axle_material": "Cro-Mo steel",
+    "binding_surfaces": 2,
+    "body_material": "Aluminum",
+    "plate_material": "Chrome-plated steel",
+    "cartridge_axle": true,
+    "cleat_retention_adjustable": true
   }
 }

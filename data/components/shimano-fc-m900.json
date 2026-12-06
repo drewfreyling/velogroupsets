@@ -1,0 +1,60 @@
+{
+  "id": "shimano-fc-m900",
+  "slug": "fc-m900",
+  "name": "XTR crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m900"
+  ],
+  "type": "crankset",
+  "model_number": "FC-M900",
+  "weight_g": 680,
+  "weight_description": "Manufacturer-listed original FC-M900 crankset: 175 mm arms and 46/36/26T round SG chainrings, 680 g in the 1993 dealer manual. Excludes the separately listed bottom bracket. Later FC-M900-A and FC-M900-ti codes are not treated as identical models or used to replace this reference.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=9",
+    "title": "Shimano 1993 dealer product manual, PDF/printed page 9: FC-M900 exact original model: 680 g at 175 mm and 46/36/26T, separately listed BB-UN91/UN90; 48/36/26T option, arm lengths and materials; BB-UN91 separate, PD-M737 450 g/pair, and BR-M900-F/R 340 g without explicit pad/bolt weight qualification",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=9",
+      "title": "Shimano 1993 dealer product manual, PDF/printed page 9: FC-M900 exact original model: 680 g at 175 mm and 46/36/26T, separately listed BB-UN91/UN90; 48/36/26T option, arm lengths and materials; BB-UN91 separate, PD-M737 450 g/pair, and BR-M900-F/R 340 g without explicit pad/bolt weight qualification",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=61",
+      "title": "Shimano 1993 STI manual, PDF page 61 / printed page 59: FD-M900 / FD-M901: triple-only, round-chainring 8–26T difference, 35–55 mm stroke, 66–69 degree frame angle, cable routes, adjustable return spring and named ST-M900 / FC-M900 / BB-UN91 combination",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "crank_length_mm": 175,
+    "chainrings_teeth": [
+      46,
+      36,
+      26
+    ],
+    "front_speeds": 3,
+    "rear_speeds": 8,
+    "includes_bottom_bracket": false,
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      172.5,
+      175,
+      177.5,
+      180
+    ],
+    "available_chainring_combinations": [
+      "46/36/26T",
+      "48/36/26T"
+    ],
+    "crank_arm_material": "Cold-forged aluminum",
+    "chainring_material": "Aluminum",
+    "pedal_thread": "BC 9/16 × 20 TPI",
+    "compatible_bottom_brackets": [
+      "BB-UN91",
+      "BB-UN90"
+    ]
+  }
+}

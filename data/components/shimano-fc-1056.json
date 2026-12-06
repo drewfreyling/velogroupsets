@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=61",
       "title": "Shimano 1993 dealer manual, PDF/printed page 61: 105SC FC-1056 and FD-1056-F braze-on variant, BB-UN71 explicitly 272 g / 107 mm",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=52",
+      "title": "Shimano 1993 STI manual, PDF page 52 / printed page 50: Exact FC-1056 material, 43.5 mm chainline with 107 mm BB spindle and 68/70 mm shell, thread and HG/UG chain reference",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -43,6 +48,19 @@
       "53/42T",
       "53/39T"
     ],
-    "includes_bottom_bracket": false
+    "includes_bottom_bracket": false,
+    "chainline_mm": 43.5,
+    "recommended_spindle_length_mm": 107,
+    "compatible_bottom_brackets": [
+      "BB-UN71",
+      "BB-UN51"
+    ],
+    "pedal_thread": "BC 9/16 × 20 TPI",
+    "material": "Light alloy and steel",
+    "compatible_chain": "Shimano HG or UG narrow chain",
+    "available_shell_widths_mm": [
+      68,
+      70
+    ]
   }
 }

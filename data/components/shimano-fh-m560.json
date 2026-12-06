@@ -1,0 +1,56 @@
+{
+  "id": "shimano-fh-m560",
+  "slug": "fh-m560",
+  "name": "Deore LX rear hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-lx-m560"
+  ],
+  "type": "rear-hub",
+  "model_number": "FH-M560",
+  "weight_g": null,
+  "weight_description": "Hub-only weight not yet sourced. The 431 g manufacturer reference explicitly includes quick release, so no mass is assigned or reduced by an estimated skewer weight.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=13",
+    "title": "Shimano 1993 STI manual, PDF page 13 / printed page 12: Deore LX FH-M560 exact seven-speed model and 32/36-hole options",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=13",
+      "title": "Shimano 1993 STI manual, PDF page 13 / printed page 12: Deore LX FH-M560 exact seven-speed model and 32/36-hole options",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=28",
+      "title": "Shimano 1993 dealer product manual, PDF/printed page 28: FH-M560 exact dimensions and 431 g explicitly with QR",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=23",
+      "title": "Shimano 1994 dealer manual, PDF/printed page 23: FD-M560 bottom-route 31.8 mm band explicitly 121 g; FD-M561 top-route weight not specified; BB-UN51 113 mm 316 g; FH-M560 / HB-M560-F QR-inclusive dimensions and references",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 7,
+    "available_over_locknut_dimensions_mm": [
+      130,
+      135
+    ],
+    "available_axle_lengths_mm": [
+      141,
+      146
+    ],
+    "axle_diameter_mm": 10,
+    "available_spoke_holes": [
+      32,
+      36
+    ],
+    "flange_pitch_circle_diameter_mm": 45,
+    "axle_type": "Quick release",
+    "hub_shell_material": "Aluminum",
+    "hub_seal_type": "Contact"
+  },
+  "weight_excludes_skewers": true
+}

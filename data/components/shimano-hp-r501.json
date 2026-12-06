@@ -8,7 +8,8 @@
     "shimano-exage-lt-m320",
     "shimano-exage-500lx-m500",
     "shimano-exage-400lx-m400",
-    "shimano-exage-300lx-m300"
+    "shimano-exage-300lx-m300",
+    "shimano-deore-lx-m560"
   ],
   "type": "headset",
   "model_number": "HP-R501",
@@ -49,6 +50,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=31",
       "title": "Shimano 1993 dealer product manual, PDF/printed p. 31: exact HP-R501 thread/race geometry, shared upper/lower heights, sealed mechanism and material/finish row; only HP-R500 has a listed weight",
       "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=23",
+      "title": "Shimano 1994 dealer manual, PDF/printed page 23: FD-M560 bottom-route 31.8 mm band explicitly 121 g; FD-M561 top-route weight not specified; BB-UN51 113 mm 316 g; FH-M560 / HB-M560-F QR-inclusive dimensions and references",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

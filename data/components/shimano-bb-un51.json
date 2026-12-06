@@ -8,12 +8,13 @@
     "shimano-stx-mc30",
     "shimano-exage-es-m520",
     "shimano-altus-a10",
-    "shimano-altus-a20"
+    "shimano-altus-a20",
+    "shimano-deore-lx-m560"
   ],
   "type": "bottom-bracket",
   "model_number": "BB-UN51",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: no manufacturer weight for an identified spindle-length reference is given in this table. Offered spindle options are not treated as a weighed assembly.",
+  "weight_g": 316,
+  "weight_description": "Manufacturer-listed BB-UN51 square-taper bottom bracket with a 113 mm LL113 spindle, 316 g in the 1995 dealer manual. The 1994 dealer table independently prints 316 g (113 mm). Other available spindle lengths do not inherit this weight; shell/thread alternatives do not identify a unique weighed shell.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1995_Shimano_Dealer_Sales_Support_Manual.pdf#page=32",
     "title": "Shimano 1995 manufacturer dealer manual, PDF/printed page 32: BB-UN51 exact bottom-bracket model, axle-length options and named range membership",
@@ -49,6 +50,26 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=10",
       "title": "Shimano 1993 STI manual, PDF page 10 / printed 9: Altus A10/A20/C10 front combinations, exact crank and front codes, 110/74 mm or Integrated chainring mounting, separate bottom brackets",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=59",
+      "title": "Shimano 1993 STI manual, PDF page 59 / printed page 57: Named cartridge bottom brackets with cotterless crank installation and TL-UN72 installation tool",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=23",
+      "title": "Shimano 1994 dealer manual, PDF/printed page 23: FD-M560 bottom-route 31.8 mm band explicitly 121 g; FD-M561 top-route weight not specified; BB-UN51 113 mm 316 g; FH-M560 / HB-M560-F QR-inclusive dimensions and references",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1995_Shimano_Dealer_Sales_Support_Manual.pdf#page=16",
+      "title": "Shimano 1995 dealer manual, PDF/printed page 16: FD-M900 / FD-M901 exact columns: 26T top-low, 10T top-middle, 48/46T top gear, triple front / eight-speed XTR system; band weight unqualified; BB-UN51 exact spindle-specific masses",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=10",
+      "title": "Shimano 1993 STI manual, PDF page 10 / printed page 9: FD-M560 / FD-M561 exact Deore LX triple front-drive models, cable routes, 38–58 mm stroke, 66–69 degree frame angle; distinct FC-M560 and BB-UN51/LP30/LP20 combinations",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -57,6 +78,10 @@
       110,
       113,
       118
-    ]
+    ],
+    "installation_tool": "TL-UN72",
+    "spindle_length_mm": 113,
+    "spindle_marking": "LL113",
+    "chainline_mm": 47.5
   }
 }

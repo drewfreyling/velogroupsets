@@ -1,0 +1,60 @@
+{
+  "id": "shimano-fd-m901",
+  "slug": "fd-m901",
+  "name": "XTR front derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m900"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-M901",
+  "weight_g": null,
+  "weight_description": "Weight not yet sourced for an identified band diameter and exact FD-M901 assembly. The 118 g family/band figure is not assigned without its weighed mount configuration.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=61",
+    "title": "Shimano 1993 STI manual, PDF page 61 / printed page 59: FD-M900 / FD-M901: triple-only, round-chainring 8–26T difference, 35–55 mm stroke, 66–69 degree frame angle, cable routes, adjustable return spring and named ST-M900 / FC-M900 / BB-UN91 combination",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=61",
+      "title": "Shimano 1993 STI manual, PDF page 61 / printed page 59: FD-M900 / FD-M901: triple-only, round-chainring 8–26T difference, 35–55 mm stroke, 66–69 degree frame angle, cable routes, adjustable return spring and named ST-M900 / FC-M900 / BB-UN91 combination",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=8",
+      "title": "Shimano 1993 dealer product manual, PDF/printed page 8: XTR ST-M900 and exact FD-M900 / FD-M901 model identities; 118 g band figure does not identify the weighed band diameter",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1995_Shimano_Dealer_Sales_Support_Manual.pdf#page=16",
+      "title": "Shimano 1995 dealer manual, PDF/printed page 16: FD-M900 / FD-M901 exact columns: 26T top-low, 10T top-middle, 48/46T top gear, triple front / eight-speed XTR system; band weight unqualified; BB-UN51 exact spindle-specific masses",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "mount": "Clamp",
+    "front_speeds": 3,
+    "rear_speeds": 8,
+    "cable_route": "Top pull",
+    "maximum_front_difference_teeth": 26,
+    "minimum_front_difference_teeth": 8,
+    "capacity_notes": "The 8–26T front difference is explicitly for round chainrings.",
+    "maximum_chainring_teeth": 48,
+    "largest_chainring_options_teeth": [
+      46,
+      48
+    ],
+    "applicable_top_middle_difference_teeth": 10,
+    "stroke_range_mm": [
+      35,
+      55
+    ],
+    "chainstay_angle_range_degrees": [
+      66,
+      69
+    ],
+    "return_spring_tension_adjustable": true,
+    "compatible_chain": "Shimano narrow type"
+  }
+}
