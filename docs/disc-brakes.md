@@ -31,3 +31,5 @@ PDF p. 279 explicitly lists Center Lock rotor weights **without lockring**. RT-M
 Manufacturer exploded views establish complete model identity, rotor/hose associations and service parts. They are not themselves weight measurements. Standalone calipers stay null until pad/bolt-inclusive weights are sourced, even if a bare average is printed elsewhere. Additional road/gravel disc systems, mechanical brakes, alternative pads, rear hoses and rotor mounts remain future source work.
 
 The [period Shimano brake-weight review](shimano-period-brake-weights.md) adds four front/rear adapter-inclusive caliper references and one bolt-inclusive rotor from the 2006–2008 manufacturer publications.
+
+The [Shimano caliper piston-count review](shimano-caliper-piston-counts-2026-12-07.md) fills the existing `piston_count` values for BR-M966, BR-M555, BR-M555-M and BR-M525 from their exact specification columns. Their mounts, positional references and unknown weights are preserved.
