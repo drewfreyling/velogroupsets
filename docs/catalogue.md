@@ -4,6 +4,8 @@ The browsing hierarchy is **manufacturer → groupset → component**. Catalogue
 
 Before contributing weights, read the [component weight guidelines](weights-guidelines.md) for the required configurations, inclusions and exclusions. Existing source notes below describe historical records, including entries awaiting correction to meet those standards.
 
+The [7 December existing-field review](catalogue-existing-fields-2026-12-07.md) fills four manufacturer-listed control-pair weights and four Daytona derailleur limits across five existing records. Every record and specification key set is preserved; no fields, entities or schema changes are introduced.
+
 The [6 December 2026 weight follow-up](catalogue-weights-2026-12-06.md) fills 21 existing unknowns and adds six weighted Shimano headsets/seatposts. It applies catalogue-set shifter weights and newest-dated-manufacturer precedence, preserving older figures and unresolved configuration limits.
 
 The [front derailleur chainline review](front-derailleur-chainlines.md) fills 45 existing chainline references and Apex's 16T front capacity, and adds three weighted configurations. At the owner's request, available clamp-diameter inventories and availability-only adapter notes have been removed from all records, including the static v1 API. Actual weighed clamp sizes and adjustable handlebar clamp ranges remain; the schema rejects the retired option-list fields.

@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "ST-9000",
-  "weight_g": null,
-  "weight_description": "Left/right pair: A configuration-specific weight has not yet been sourced.",
+  "weight_g": 365,
+  "weight_description": "Manufacturer-listed 365 g for the complete left/right ST-9000 Dura-Ace Dual Control Lever pair, two front and eleven rear speeds. The 2013 Trade Sales Support Manual gives the per-model figure on PDF page 104 / printed 106; the matching September 2012 exploded view identifies both right and left assemblies. This is ST-9000, not the later ST-9001. Cable/accessory inclusion is not stated in the weight row, and the set figure is not doubled.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/ST-9000-3331/EV-ST-9000-3331.pdf",
     "title": "Shimano ST-9000 exploded view and replacement parts",
@@ -20,6 +20,11 @@
       "url": "https://si.shimano.com/en/pdfs/ev/ST-9000-3331/EV-ST-9000-3331.pdf",
       "title": "Shimano ST-9000 exploded view and replacement parts",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2013_Trade_Sales_Support_Manual.pdf#page=104",
+      "title": "Shimano 2013 Trade Sales Support Manual, PDF page 104: exact ST-9000 complete control-set reference, 365 g",
+      "retrieved_on": "2026-12-07"
     }
   ],
   "specifications": {
