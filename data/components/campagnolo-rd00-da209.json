@@ -8,8 +8,8 @@
   ],
   "type": "rear-derailleur",
   "model_number": "RD00-DA209",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: no compliant weight for this complete assembly and reference configuration has been established.",
+  "weight_g": 237,
+  "weight_description": "Manufacturer-listed 237 g for the standard nine-speed RD00-DA209 Daytona rear derailleur in the original 2000 product catalogue. The matching 2000 spare-parts plate distinguishes this assembly from the triple version.",
   "technical_document": {
     "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202000%20-%20Part%20B.pdf#page=5",
     "title": "Original Campagnolo 2000 - Part B spare-parts catalogue, PDF page 5; archived manufacturer publication",
@@ -20,12 +20,17 @@
       "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202000%20-%20Part%20B.pdf#page=5",
       "title": "Original Campagnolo 2000 - Part B spare-parts catalogue, PDF page 5; archived manufacturer publication",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2353#page=28",
+      "title": "Original Campagnolo 2000 product catalogue, PDF spread 28, Daytona table: standard nine-speed rear derailleur, 237 g, 27T total capacity and 26T maximum sprocket; identity matched to RD00-DA209 in the 2000 spare-parts book",
+      "retrieved_on": "2026-12-07"
     }
   ],
   "specifications": {
     "rear_speeds": 9,
-    "total_capacity_teeth": null,
-    "maximum_sprocket_teeth": null,
+    "total_capacity_teeth": 27,
+    "maximum_sprocket_teeth": 26,
     "minimum_sprocket_teeth": null,
     "maximum_front_difference_teeth": null
   }

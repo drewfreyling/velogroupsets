@@ -10,6 +10,8 @@ Reviewed on **15 November 2026**. This update fills all **30 previously empty Ca
 
 These are starter inventories. A populated group is not a complete build kit: Further caliper and hub variants still need review; the later [gap review](catalogue-gaps.md) adds the first Campagnolo caliper records. Weights remain unknown for 48 of the new identities; no crank or hub weight is inferred from a generic family figure.
 
+The later [2000–2002 gap fill](campagnolo-2000-2002-gap-fill.md) adds five existing-record weights and two Daytona rear-derailleur limits without adding record fields or changing the schema.
+
 ## Previously empty ranges
 
 | Groupset | Sourced component models now listed |
