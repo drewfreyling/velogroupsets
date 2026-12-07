@@ -34,6 +34,6 @@ The two new CS-H083 references do not replace the existing **12–46T / 576 g** 
 
 The Acolyte group’s existing 2021 documented-availability year is unchanged. Inclusion of Ver.2 parts in the 2025 edition does not claim they existed at the group’s first recorded availability.
 
-CS-MT62 is now imported under the optional technical-link policy. The old document-link blocker is resolved with explicit `technical_document: null`; the FH-MT62 service instruction is not substituted as a cassette document. All nine new microSHIFT records also use null technical links with actual manufacturer-publication citations. No manufacturer URLs are invented from model-number patterns.
+CS-MT62 is now imported under the optional technical-link policy. The old document-link blocker is resolved with explicit `technical_document: null`; the FH-MT62 service instruction is not substituted as a cassette document. The nine microSHIFT records were initially imported with null technical links and actual manufacturer-publication citations. The [7 December document-link follow-up](acolyte-technical-document-links-2026-12-07.md) fills those existing fields using the official catalogue URL already cited on each record; their component facts and the archive references are preserved. No manufacturer URLs are invented from model-number patterns.
 
 The 1989 BL-MT60/PD-MT60 weight conflicts and QR hub exclusions documented in the prior review remain unresolved and unchanged. Cantilever “pair” figures are not automatically treated as complete front/rear brake sets.
