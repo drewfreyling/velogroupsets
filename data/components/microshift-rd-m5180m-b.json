@@ -10,7 +10,11 @@
   "model_number": "RD-M5180M-B",
   "weight_g": 311,
   "weight_description": "Manufacturer-listed 311 g for RD-M5180M-B, Acolyte Ver.2 medium-cage eight-speed non-clutch derailleur. This is the separately named 2025 revision, not the original RD-M5185M SpringLock assembly.",
-  "technical_document": null,
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf",
+    "title": "microSHIFT official 2025 catalogue download listed by the manufacturer; specifications in this review read from the archived original publication",
+    "retrieved_on": "2026-11-22"
+  },
   "sources": [
     {
       "url": "https://www.bikecatalogs.com/download/5815#page=8",

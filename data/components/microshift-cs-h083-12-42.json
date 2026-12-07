@@ -10,7 +10,11 @@
   "model_number": "CS-H083",
   "weight_g": 505,
   "weight_description": "Manufacturer-listed 505 g for the CS-H083 eight-speed 12–42T ED Black steel cassette, 12/15/18/21/24/28/34/42T. Lockring inclusion is assumed under the catalogue guidelines. This is not the existing 576 g 12–46T configuration.",
-  "technical_document": null,
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf",
+    "title": "microSHIFT official 2025 catalogue download listed by the manufacturer; specifications in this review read from the archived original publication",
+    "retrieved_on": "2026-11-22"
+  },
   "sources": [
     {
       "url": "https://www.bikecatalogs.com/download/5815#page=8",

@@ -10,7 +10,11 @@
   "model_number": "SL-M6180-R",
   "weight_g": 122,
   "weight_description": "Manufacturer-listed 122 g for the single right-hand SL-M6180-R 1×8-speed Quick Trigger without indicator control. Acolyte-only compatibility.",
-  "technical_document": null,
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf",
+    "title": "microSHIFT official 2025 catalogue download listed by the manufacturer; specifications in this review read from the archived original publication",
+    "retrieved_on": "2026-11-22"
+  },
   "sources": [
     {
       "url": "https://www.bikecatalogs.com/download/5815#page=8",
