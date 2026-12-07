@@ -2268,6 +2268,71 @@
                 "specifications"
               ]
             }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "chain"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "specifications": {
+                  "properties": {
+                    "link_count": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ],
+                      "minimum": 1
+                    },
+                    "rear_speeds": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ],
+                      "minimum": 1
+                    }
+                  }
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "weight_g": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "specifications"
+                    ],
+                    "properties": {
+                      "specifications": {
+                        "required": [
+                          "link_count",
+                          "rear_speeds"
+                        ],
+                        "properties": {
+                          "link_count": {
+                            "type": "integer",
+                            "minimum": 1
+                          },
+                          "rear_speeds": {
+                            "type": "integer",
+                            "minimum": 1
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
           }
         ]
       },
@@ -2398,6 +2463,7 @@
           "disc-brake-rotor",
           "disc-brake-system",
           "cassette",
+          "chain",
           "headset",
           "seatpost",
           "pedals",

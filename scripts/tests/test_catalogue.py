@@ -370,6 +370,28 @@ class CatalogueTests(unittest.TestCase):
         part['specifications'] = {'rear_speeds':7, 'sprocket_group':'I'}
         self.assertTrue(validate_catalogue(data), 'A group name alone does not identify the tooth range')
 
+    def test_chain_weights_identify_the_weighed_link_count_and_speed(self):
+        data = fixture()
+        part = data['components'][0]
+        part.update(type='chain', specifications={'link_count':114, 'rear_speeds':12},
+                    weight_description='Manufacturer reference for a 114-link, 12-speed chain.')
+        self.assertEqual(validate_catalogue(data), [])
+        for field in ('link_count', 'rear_speeds'):
+            for value in (None, 0, -1, True, 114.5, '114'):
+                original = deepcopy(part['specifications'])
+                part['specifications'][field] = value
+                with self.subTest(field=field, value=value):
+                    self.assertTrue(validate_catalogue(data))
+                part['specifications'] = original
+            original = part['specifications'].pop(field)
+            self.assertTrue(validate_catalogue(data), field)
+            part['specifications'][field] = original
+        part['weight_g'] = None
+        part['specifications'] = {}
+        self.assertEqual(validate_catalogue(data), [])
+        part['specifications']['link_count'] = -1
+        self.assertTrue(validate_catalogue(data))
+
     def rear_derailleur_fixture(self):
         data = fixture()
         data['components'][0].update(type='rear-derailleur', specifications={

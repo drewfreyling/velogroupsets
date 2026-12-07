@@ -91,6 +91,8 @@ Front derailleurs require `specifications.maximum_front_difference_teeth`: a sou
 
 Keep component comparisons browser-side over the existing static search index and canonical JSON detail assets. Preserve the four-component limit, canonical-ID shared URLs, explicit unknowns, units, weight configurations and source links. Do not infer compatibility or rank unlike weight bases. See [comparison behaviour and checks](docs/comparison.md); keep the no-JavaScript catalogue fallback, accessible table scrolling and storage/clipboard failure handling usable.
 
+Chains use `type: "chain"`; known weights require positive integer `specifications.link_count` and `rear_speeds`. The link count identifies the weighed reference, not necessarily the retail chain length. Retain the source's reference length, distinguish connector inclusion when stated, and never scale a weight to another length or assume connector weight. Unknown weights remain null. Source groupset membership independently from compatibility; share one canonical chain across documented groupsets. See [chain sources and modelling](docs/chains.md) and the [chain weight guidelines](docs/weights-guidelines.md#chains).
+
 ## UI copy
 
 Write as a knowledgeable bicycle component reference: state what a page contains, cite sources and describe limitations precisely. Avoid slogans, lifestyle claims and promises of complete coverage. Link and button labels should name the action or destination, such as “Search the catalogue”, “See Shimano groupsets” and “Add a missing part”. Distinguish working features from planned ones; contribution links should explain the GitHub workflow.

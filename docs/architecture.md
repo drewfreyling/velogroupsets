@@ -88,7 +88,7 @@ Curated records are JSON files in `data/manufacturers/`, `data/groupsets/`, and 
 
 Groupsets carry a required primary riding category (`road`, `mtb`, `gravel` or `track`); components inherit categories from group memberships. Browsing filters run in the browser over generated assets.
 
-The initial taxonomy is Crankset, Bottom Bracket, Front Derailleur, Rear Derailleur, Shifters, Brake Levers, Brake Calipers, Disc Brake Calipers, Disc Brake Rotors, Disc Brake Systems, Cassettes, Headset, Seatpost, Pedals, Front Hub, and Rear Hub. A groupset need not contain every category; absence of a record means not yet catalogued. Membership and specifications need sources.
+The taxonomy is Crankset, Bottom Bracket, Front Derailleur, Rear Derailleur, Shifters, Brake Levers, Brake Calipers, Disc Brake Calipers, Disc Brake Rotors, Disc Brake Systems, Cassettes, Chains, Headset, Seatpost, Pedals, Front Hub, and Rear Hub. A groupset need not contain every category; absence of a record means not yet catalogued. Membership and specifications need sources. [Chain weights](chains.md) identify the reference link count rather than assuming the supplied chain length was weighed.
 
 See [the catalogue and UI guide](catalogue.md) for schemas, stable type IDs, examples, and validation rules. CI now validates record structure, source formatting, IDs, slugs, filenames, and references offline; the starter Shimano 105 R7000 records and static build now exercise the hierarchy end to end.
 

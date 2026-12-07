@@ -1,0 +1,40 @@
+{
+  "id": "shimano-cn-hg701-11",
+  "slug": "cn-hg701-11",
+  "name": "Ultegra and Deore XT chain",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-ultegra-r8000",
+    "shimano-deore-xt-m8000"
+  ],
+  "type": "chain",
+  "model_number": "CN-HG701-11",
+  "weight_g": 257,
+  "weight_description": "Manufacturer average: 257 g for a 114-link, 11-speed CN-HG701-11 chain in the 2025–2026 specifications v3.5 (15 April 2026). Joining-link inclusion is not specified in the weight row.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: chain types and average weights explicitly based on 114 links",
+    "retrieved_on": "2026-12-07"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: chain types and average weights explicitly based on 114 links",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=138",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF page 138: Ultegra R8000 CN-HG701-11, 257 g at 114 links",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=29",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF page 29: Deore XT M8000-series Di2 lineup lists CN-HG701-11",
+      "retrieved_on": "2026-12-07"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "link_count": 114
+  }
+}

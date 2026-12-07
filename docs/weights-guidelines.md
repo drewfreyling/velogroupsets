@@ -58,6 +58,12 @@ The [19 November 2026 pair-weight review](shifter-pair-weight-review.md) records
 
 **Standalone brake levers are recorded as a left/right pair**, separately from brake calipers and integrated shift/brake controls. Use a published or measured pair weight, identify the model and lever style, and describe included cables or other hardware where the source establishes it. Do not double an individual lever weight. Known weights require `specifications.weight_basis: "Pair"`; use null when a compliant pair weight is unavailable.
 
+## Chains
+
+**Chain weights must identify the reference link count and speed rating.** Use positive integer `specifications.link_count` and `rear_speeds` for a known weight, and state both in `weight_description`. The link count describes the weighed chain, not every retail length offered for the model. For example, a manufacturer can sell a 126-link chain while publishing its weight at 114 links; retain the 114-link reference without scaling it.
+
+Describe joining-link or connecting-pin inclusion when the manufacturer establishes it; otherwise leave it unspecified. Do not assume that supplied connectors are included in a published weight, infer a missing chain length, or add/subtract an undocumented connector weight. Use `weight_g: null` when a qualified reference is unavailable. See [chain sources and coverage](chains.md).
+
 ## Cassettes
 
 **Cassette weights must state the tooth-count configuration.** Give the smallest-to-largest sprocket range, such as 11–28T, and the number of sprockets. Include the full sequence of tooth counts when the source provides it. A model number or a list of available ranges does not identify which cassette was weighed.

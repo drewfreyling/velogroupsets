@@ -1,0 +1,40 @@
+{
+  "id": "shimano-cn-hg601-11",
+  "slug": "cn-hg601-11",
+  "name": "105 and Deore chain",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-r7000",
+    "shimano-deore-m5100"
+  ],
+  "type": "chain",
+  "model_number": "CN-HG601-11",
+  "weight_g": 257,
+  "weight_description": "Manufacturer average: 257 g for a 114-link, 11-speed CN-HG601-11 chain in the 2025–2026 specifications v3.5 (15 April 2026). Joining-link inclusion is not specified in the weight row.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: chain types and average weights explicitly based on 114 links",
+    "retrieved_on": "2026-12-07"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: chain types and average weights explicitly based on 114 links",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=142",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF page 142: 105 R7000 lineup lists CN-HG601-11",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=34",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF page 34: Deore M5100 eleven-speed lineup lists CN-HG601-11",
+      "retrieved_on": "2026-12-07"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "link_count": 114
+  }
+}

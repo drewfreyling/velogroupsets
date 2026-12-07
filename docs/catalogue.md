@@ -131,6 +131,7 @@ The ordered [component-type schema](../data/schemas/component-type.schema.json) 
 | `disc-brake-rotor` | Disc Brake Rotors |
 | `disc-brake-system` | Disc Brake Systems |
 | `cassette` | Cassettes |
+| `chain` | Chains |
 | `headset` | Headset |
 | `seatpost` | Seatpost |
 | `pedals` | Pedals |
@@ -138,6 +139,8 @@ The ordered [component-type schema](../data/schemas/component-type.schema.json) 
 | `rear-hub` | Rear Hub |
 
 These are the supported categories. A groupset need not contain every category, and membership must be sourced rather than inferred. In the UI, a missing category means **not yet catalogued**, not proof that the manufacturer never offered it. Additional categories can be added through a schema/documentation change without renaming existing IDs.
+
+[Chains](chains.md) use `type: "chain"`. Known weights require positive integer `specifications.link_count` and `rear_speeds`: the link count identifies the weighed reference, which can differ from the supplied chain length. Unknown weights remain null. Shared chains use multiple sourced groupset memberships, and compatibility alone does not establish membership. The ordered type schema supplies the Chains label to groupset navigation, search and comparison filters, and the generated API/OpenAPI specification.
 
 Standalone brake levers use `brake-levers` and a left/right pair weight with `specifications.weight_basis: "Pair"`. Integrated shift/brake controls remain `shifters`. Brake calipers use `brake-calipers`; see the [caliper contract and source review](brake-calipers.md). Each record identifies `specifications.weight_basis` as `Pair`, `Front` or `Rear`, including unknown weights. A model has one canonical record; separately sourced front/rear weights live in `position_weights.front` and `.rear`, each with its own weight, configuration description and sources. Such records use `weight_basis: "Pair"`; the top-level `weight_g` contains a genuinely sourced complete pair total or null. Never calculate a pair total from these references. Distinct manufacturer model codes and reach variants remain separate. Known weights require `includes_brake_pads: true` and `includes_mounting_bolts: true`. Do not divide pair totals or double individual weights. See the [standalone brake-lever source notes](brake-levers.md) for documented group membership, variants and remaining gaps. BL-A500’s source specifies pairing with BR-A500 brakes and Shimano outer cable.
 
