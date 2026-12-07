@@ -5,7 +5,7 @@ test('groupset chain links filter the catalogue and open the sourced reference',
   const chains=page.getByRole('link',{name:'Chains',exact:true});
   await expect(chains).toHaveAttribute('href','/catalogue/?groupset=shimano-105-r7000&type=chain');
   await chains.click();
-  await expect(page.getByLabel('Component type',{exact:true})).toHaveValue('chain');
+  await expect(page.getByRole('combobox',{name:'Component type',exact:true})).toHaveValue('chain');
   await expect(page.locator('#result-count')).toHaveText('1 component');
   await page.getByRole('link',{name:'CN-HG601-11',exact:true}).click();
   await expect(page.getByRole('heading',{level:1,name:'CN-HG601-11',exact:true})).toBeVisible();
