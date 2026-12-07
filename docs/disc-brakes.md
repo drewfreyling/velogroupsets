@@ -33,3 +33,5 @@ Manufacturer exploded views establish complete model identity, rotor/hose associ
 The [period Shimano brake-weight review](shimano-period-brake-weights.md) adds four front/rear adapter-inclusive caliper references and one bolt-inclusive rotor from the 2006–2008 manufacturer publications.
 
 The [Shimano caliper piston-count review](shimano-caliper-piston-counts-2026-12-07.md) fills the existing `piston_count` values for BR-M966, BR-M555, BR-M555-M and BR-M525 from their exact specification columns. Their mounts, positional references and unknown weights are preserved.
+
+The [8 December follow-up](shimano-caliper-piston-followup-2026-12-08.md) establishes four opposed pistons for the original BR-M755 from its own 2001 manufacturer panel. All 26 current Shimano hydraulic-caliper records now have known piston counts. BR-M515's mechanical piston count remains unresolved.

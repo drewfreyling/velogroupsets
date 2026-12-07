@@ -4,6 +4,8 @@ The browsing hierarchy is **manufacturer → groupset → component**. Catalogue
 
 Before contributing weights, read the [component weight guidelines](weights-guidelines.md) for the required configurations, inclusions and exclusions. Existing source notes below describe historical records, including entries awaiting correction to meet those standards.
 
+The [8 December Shimano caliper follow-up](shimano-caliper-piston-followup-2026-12-08.md) fills BR-M755's existing piston-count field from its exact 2001 manufacturer panel. All 26 currently catalogued Shimano hydraulic-caliper records now have a piston count. Record/specification key sets, weights, identities and schemas are preserved.
+
 The [7 December Shimano caliper review](shimano-caliper-piston-counts-2026-12-07.md) fills four existing piston-count fields from exact manufacturer specification columns. Record/specification keys, weights, identities and schemas are unchanged.
 
 The [7 December Acolyte document-link follow-up](acolyte-technical-document-links-2026-12-07.md) fills nine existing `technical_document` values using the manufacturer publication already cited by those records. Weights, specifications, field sets and schemas are unchanged.

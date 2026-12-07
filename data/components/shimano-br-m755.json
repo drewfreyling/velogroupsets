@@ -20,13 +20,18 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2003_Shimano_STI.pdf#page=56",
       "title": "Shimano 2003 STI technical manual, PDF page 56 / printed page 55: named XTR / XT / Deore hydraulic-disc combination chart: exact caliper codes and mounting/position conditions",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2001_Trade_Sales_Support_Manual.pdf#page=101",
+      "title": "Shimano 2001 Trade Sales Support Manual, PDF page 101 / printed page 99: exact BR-M755 hydraulic-caliper panel explicitly identifies Opposed Four-Piston Design",
+      "retrieved_on": "2026-12-08"
     }
   ],
   "specifications": {
     "weight_basis": "Single",
     "actuation": "Hydraulic",
     "mount": "International Standard",
-    "piston_count": null,
+    "piston_count": 4,
     "mounting_note": "Selected International Standard reference. The table also lists front post-mount adapter support; see the manufacturer instructions."
   }
 }
