@@ -60,6 +60,8 @@ The [1993 service follow-up](shimano-1993-service-follow-up.md) adds 21 XTR, Deo
 
 The [STX-RC crankset weight follow-up](shimano-stx-rc-crank-weights.md) fills FC-MC33, FC-MC36 and FC-MC36-S at the exact published 170 mm / 42/32/22T references, keeping the separate bottom-bracket and optional chain-guard boundaries explicit.
 
+The [9 December microSHIFT review](microshift-existing-data-2026-12-09.md) fills 28 manufacturer-hosted technical-document links and two front-derailleur capacities, and updates FD-M30 to its newest dated weight reference without adding fields.
+
 ## Hierarchy and storage
 
 ```mermaid

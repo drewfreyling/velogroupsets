@@ -10,12 +10,21 @@
   "model_number": "SL-M851-2",
   "weight_g": 225,
   "weight_description": "Manufacturer-listed 225 g for the complete left/right SL-M851-2 2×11 Xpress Plus shifter set. This is the directly published set figure.",
-  "technical_document": null,
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=11",
+    "title": "microSHIFT 2025 Drivetrain catalogue, manufacturer-hosted PDF spread 11: SL-M851-2 exact model and configuration specification table",
+    "retrieved_on": "2026-12-09"
+  },
   "sources": [
     {
       "url": "https://www.bikecatalogs.com/download/5815#page=11",
       "title": "Original microSHIFT 2025 Drivetrain catalogue, archived manufacturer publication, PDF spread 11 / printed page 17: SL-M851-2 exact configuration and manufacturer-listed specifications",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=11",
+      "title": "microSHIFT 2025 Drivetrain catalogue, manufacturer-hosted PDF spread 11: SL-M851-2 exact model and configuration specification table",
+      "retrieved_on": "2026-12-09"
     }
   ],
   "specifications": {

@@ -10,12 +10,21 @@
   "model_number": "CS-EH104",
   "weight_g": 662,
   "weight_description": "Manufacturer-listed 662 g for CS-EH104, 10-speed 11–48T e-bike, 11/13/15/18/21/24/28/34/40/48T. Lockring inclusion is assumed under the weight guidelines.",
-  "technical_document": null,
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=6",
+    "title": "microSHIFT 2025 Drivetrain catalogue, manufacturer-hosted PDF spread 6: CS-EH104 exact model and configuration specification table",
+    "retrieved_on": "2026-12-09"
+  },
   "sources": [
     {
       "url": "https://www.bikecatalogs.com/download/5815#page=6",
       "title": "Original microSHIFT 2025 Drivetrain catalogue, archived manufacturer publication, PDF spread 6 / printed page 8: CS-EH104 exact configuration and manufacturer-listed specifications",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=6",
+      "title": "microSHIFT 2025 Drivetrain catalogue, manufacturer-hosted PDF spread 6: CS-EH104 exact model and configuration specification table",
+      "retrieved_on": "2026-12-09"
     }
   ],
   "specifications": {
