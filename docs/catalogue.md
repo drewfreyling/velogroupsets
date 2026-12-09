@@ -62,6 +62,8 @@ The [STX-RC crankset weight follow-up](shimano-stx-rc-crank-weights.md) fills FC
 
 The [9 December microSHIFT review](microshift-existing-data-2026-12-09.md) fills 28 manufacturer-hosted technical-document links and two front-derailleur capacities, and updates FD-M30 to its newest dated weight reference without adding fields.
 
+The [10 December Shimano document review](shimano-period-document-followup-2026-12-10.md) fills 14 manufacturer-hosted technical-document links and four original Altus AX derailleur limits, preserving all existing fields and weights.
+
 ## Hierarchy and storage
 
 ```mermaid

@@ -20,10 +20,15 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FD-AT20-0494/EV-FD-AT20-0494A.pdf",
       "title": "Shimano FD-AT20 original manufacturer exploded drawing: complete assembly and replacement parts",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/M-73/SI-M-73-000-00-ENG.pdf#page=1",
+      "title": "Shimano Altus AX service instruction M-73, November 1981, PDF page 1: exact original Altus AX FD-AT20 model and explicit 14T maximum front chainwheel difference; not the later Altus A20 revision",
+      "retrieved_on": "2026-12-10"
     }
   ],
   "specifications": {
     "reference_edition": "Original Altus AX drawing 0494A; not the later Altus A20 drawing 1255",
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": 14
   }
 }

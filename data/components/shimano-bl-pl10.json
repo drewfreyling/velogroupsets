@@ -10,7 +10,11 @@
   "model_number": "BL-PL10",
   "weight_g": 92,
   "weight_description": "Manufacturer-listed 92 g pair weight. Complete left/right Popular Lever pair with 22.2 mm handlebar clamps. Cable/housing inclusion is unspecified.",
-  "technical_document": null,
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/BL-PL10-POPULAR%20LEVER-0222/EV-BL-PL10-POPULAR%20LEVER-0222D.pdf",
+    "title": "Shimano BL-PL10 Popular Lever exploded view 0222D: exact model, clamp band and fixing hardware",
+    "retrieved_on": "2026-12-10"
+  },
   "sources": [
     {
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
@@ -21,6 +25,11 @@
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
       "title": "Shimano Bicycle System Components, April 1982, PDF page 143 / printed page 140: Standard Components system-chart continuation: exact Tourney caliper and general brake-lever model options; grouping heading on PDF page 142 / printed page 139",
       "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BL-PL10-POPULAR%20LEVER-0222/EV-BL-PL10-POPULAR%20LEVER-0222D.pdf",
+      "title": "Shimano BL-PL10 Popular Lever exploded view 0222D: exact model, clamp band and fixing hardware",
+      "retrieved_on": "2026-12-10"
     }
   ],
   "specifications": {
