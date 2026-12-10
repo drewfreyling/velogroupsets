@@ -25,12 +25,22 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2000_Shimano_Trade_Sales_Support_Manual.pdf#page=56",
       "title": "Shimano 2000 trade manual, PDF p. 56: Acera M330-series components in the pre-M340 catalogue offering.",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/R610B/SI-R610B-000-00-ENG.pdf#page=1",
+      "title": "Shimano service instruction SI-R610B, PDF page 1: RD-M330 seven-speed rear derailleur, 39T total capacity, 30T largest / 11T smallest sprocket and 20T front chainwheel difference",
+      "retrieved_on": "2026-12-10"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/R710B/SI-R710B-000-00-ENG.pdf#page=1",
+      "title": "Shimano service instruction SI-R710B, PDF page 1: separately named RD-M330-8 eight-speed revision corroborates the same 39T / 30T / 11T / 20T limits; no speed or revision equivalence inferred",
+      "retrieved_on": "2026-12-10"
     }
   ],
   "specifications": {
-    "total_capacity_teeth": null,
-    "maximum_sprocket_teeth": null,
-    "minimum_sprocket_teeth": null,
-    "maximum_front_difference_teeth": null
+    "total_capacity_teeth": 39,
+    "maximum_sprocket_teeth": 30,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 20
   }
 }

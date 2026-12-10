@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [10 December Shimano service-sheet review](shimano-service-limits-2026-12-10.md) fills seven existing derailleur limits across four records, preserving all field sets, weights and model identities.
+
 The browsing hierarchy is **manufacturer → groupset → component**. Catalogue records live in Git and feed generated static pages and search. User photos/comments remain in R2/D1 and reference stable component IDs.
 
 Before contributing weights, read the [component weight guidelines](weights-guidelines.md) for the required configurations, inclusions and exclusions. Existing source notes below describe historical records, including entries awaiting correction to meet those standards.
