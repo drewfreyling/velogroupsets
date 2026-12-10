@@ -64,6 +64,8 @@ The [9 December microSHIFT review](microshift-existing-data-2026-12-09.md) fills
 
 The [10 December Shimano document review](shimano-period-document-followup-2026-12-10.md) fills 14 manufacturer-hosted technical-document links and four original Altus AX derailleur limits, preserving all existing fields and weights.
 
+The [10 December cage review](derailleur-cage-followup-2026-12-10.md) fills 35 existing rear-derailleur cage gaps using Shimano codes and Campagnolo/microSHIFT manufacturer descriptions, while preserving unselected family variants.
+
 ## Hierarchy and storage
 
 ```mermaid

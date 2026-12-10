@@ -38,6 +38,7 @@
     "minimum_sprocket_teeth": null,
     "maximum_front_difference_teeth": null,
     "cage_description": "Short cage",
-    "capacity_notes": "The service instructions specify 28T total capacity and a 28T largest sprocket. Smallest sprocket and an independent maximum front difference are not stated; the older 1984 combined-capacity table is not used as an unconditional front limit."
+    "capacity_notes": "The service instructions specify 28T total capacity and a 28T largest sprocket. Smallest sprocket and an independent maximum front difference are not stated; the older 1984 combined-capacity table is not used as an unconditional front limit.",
+    "cage": "SS"
   }
 }

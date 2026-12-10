@@ -20,6 +20,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=30",
       "title": "Shimano 1997 dealer sales/support manual, PDF/printed page 30: RD-MC36 speed, all four limits and exact weight-cell reference",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/RD-MC36-SGS-1538/EV-RD-MC36-SGS-1538.pdf",
+      "title": "Shimano RD-MC36 original exploded view: exact manufacturer SGS cage designation in the model heading",
+      "retrieved_on": "2026-12-10"
     }
   ],
   "specifications": {
@@ -27,6 +32,7 @@
     "total_capacity_teeth": 39,
     "maximum_sprocket_teeth": 30,
     "minimum_sprocket_teeth": 11,
-    "maximum_front_difference_teeth": 20
+    "maximum_front_difference_teeth": 20,
+    "cage": "SGS"
   }
 }

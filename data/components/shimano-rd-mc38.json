@@ -20,6 +20,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=30",
       "title": "Shimano 1997 dealer sales/support manual, PDF/printed page 30: RD-MC38 speed, all four limits and exact weight-cell reference",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/RD-MC38-SGS-1630/EV-RD-MC38-SGS-1630.pdf",
+      "title": "Shimano RD-MC38 original exploded view: exact manufacturer SGS cage designation in the model heading",
+      "retrieved_on": "2026-12-10"
     }
   ],
   "specifications": {
@@ -27,6 +32,7 @@
     "total_capacity_teeth": 39,
     "maximum_sprocket_teeth": 32,
     "minimum_sprocket_teeth": 11,
-    "maximum_front_difference_teeth": 20
+    "maximum_front_difference_teeth": 20,
+    "cage": "SGS"
   }
 }

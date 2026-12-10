@@ -23,13 +23,24 @@
     "total_capacity_teeth": 28,
     "maximum_sprocket_teeth": 28,
     "minimum_sprocket_teeth": 12,
-    "maximum_front_difference_teeth": 13
+    "maximum_front_difference_teeth": 13,
+    "cage": "SS"
   },
   "sources": [
     {
       "url": "https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_28.html",
       "title": "Shimano Dealers’ 1990 Product Manual, page 28: RX100 component specifications and weights (published August 1989; archived by Disraeli Gears)",
       "retrieved_on": "2026-11-07"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/T-6B/SI-T-6B-000-00-ENG.pdf",
+      "title": "Shimano service instruction T-6B, February 1992: base RD-A550 explicitly identified as short cage, separately from long-cage RD-A550-GS",
+      "retrieved_on": "2026-12-10"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/RD-A550-1025/EV-RD-A550-1025D.pdf",
+      "title": "Shimano RD-A550 exploded view 1025D: explicit SS/Short Cage and GS/Long Cage headings and separate assemblies",
+      "retrieved_on": "2026-12-10"
     }
   ]
 }
