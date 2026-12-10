@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [10 December rear-derailleur follow-up](rear-derailleur-limits-followup-2026-12-10.md) fills three existing Shimano/Campagnolo limits without adding fields or changing weights.
+
 The [10 December Shimano service-sheet review](shimano-service-limits-2026-12-10.md) fills seven existing derailleur limits across four records, preserving all field sets, weights and model identities.
 
 The browsing hierarchy is **manufacturer → groupset → component**. Catalogue records live in Git and feed generated static pages and search. User photos/comments remain in R2/D1 and reference stable component IDs.
