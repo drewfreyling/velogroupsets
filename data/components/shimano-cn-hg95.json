@@ -1,0 +1,40 @@
+{
+  "id": "shimano-cn-hg95",
+  "slug": "cn-hg95",
+  "name": "Saint and Zee ten-speed chain",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-saint-m820",
+    "shimano-zee-m640"
+  ],
+  "type": "chain",
+  "model_number": "CN-HG95",
+  "weight_g": 273,
+  "weight_description": "Manufacturer average: 273 g for a 114-link, 10-speed CN-HG95 chain in the 2025–2026 specifications v3.5 (15 April 2026). HG-X ten-speed reference with SIL-TEC pin-link and roller-link plates. The 2021 manufacturer lineups explicitly list this model with Saint M820 and Zee M640. Joining-link inclusion is not specified in the weight row.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: exact chain models, speed types, plate finishes and average weights explicitly based on 114 links",
+    "retrieved_on": "2026-12-11"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: exact chain models, speed types, plate finishes and average weights explicitly based on 114 links",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=45",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed page 45: Saint M820 ten-speed lineup explicitly lists CN-HG95",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=49",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed page 49: Zee M640 ten-speed lineup explicitly lists CN-HG95",
+      "retrieved_on": "2026-12-11"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "link_count": 114
+  }
+}

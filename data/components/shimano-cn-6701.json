@@ -1,0 +1,34 @@
+{
+  "id": "shimano-cn-6701",
+  "slug": "cn-6701",
+  "name": "Ultegra double ten-speed chain",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-ultegra-6700"
+  ],
+  "type": "chain",
+  "model_number": "CN-6701",
+  "weight_g": 267,
+  "weight_description": "Manufacturer average: 267 g for a 114-link, 10-speed CN-6701 chain in the 2025–2026 specifications v3.5 (15 April 2026). HG ten-speed double reference; zinc-alloy-plated pin-link plates and gray roller-link plates. The 2012 trade manual independently lists the same 267 g at 114 links and identifies FC-6700/6750 double use. Joining-link inclusion is not specified in the weight row.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: exact chain models, speed types, plate finishes and average weights explicitly based on 114 links",
+    "retrieved_on": "2026-12-11"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: exact chain models, speed types, plate finishes and average weights explicitly based on 114 links",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=135",
+      "title": "Shimano 2012 Trade Sales Support Manual, PDF/printed page 135: CN-6701 for FC-6700/6750 doubles, 267 g at 114 links; CN-6600 is separately listed for FC-6703 triples",
+      "retrieved_on": "2026-12-11"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "link_count": 114
+  }
+}

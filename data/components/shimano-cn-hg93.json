@@ -1,0 +1,40 @@
+{
+  "id": "shimano-cn-hg93",
+  "slug": "cn-hg93",
+  "name": "Deore XT and Saint nine-speed chain",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m770",
+    "shimano-saint-m800"
+  ],
+  "type": "chain",
+  "model_number": "CN-HG93",
+  "weight_g": 299,
+  "weight_description": "Manufacturer average: 299 g for a 114-link, 9-speed CN-HG93 chain in the 2025–2026 specifications v3.5 (15 April 2026). The selected 2025–2026 reference has SIL-TEC pin-link plates and gray roller-link plates. Period 2008 lineups establish membership of the same model number, not this later finish or weight for every historical chain. Joining-link inclusion is not specified in the weight row.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: exact chain models, speed types, plate finishes and average weights explicitly based on 114 links",
+    "retrieved_on": "2026-12-11"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: exact chain models, speed types, plate finishes and average weights explicitly based on 114 links",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=73",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 73: Deore XT M770 lineup explicitly lists CN-HG93",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=69",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 69: Saint M800/M805/M806 component lineup explicitly lists CN-HG93",
+      "retrieved_on": "2026-12-11"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "link_count": 114
+  }
+}

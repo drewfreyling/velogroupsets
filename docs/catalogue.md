@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [11 December chain coverage follow-up](chains.md#11-december-shimano-coverage-follow-up) adds six missing Shimano chain models and their 114-link weights across nine documented groupsets, using the existing record fields and schema.
+
 The [10 December rear-derailleur follow-up](rear-derailleur-limits-followup-2026-12-10.md) fills three existing Shimano/Campagnolo limits without adding fields or changing weights.
 
 The [10 December Shimano service-sheet review](shimano-service-limits-2026-12-10.md) fills seven existing derailleur limits across four records, preserving all field sets, weights and model identities.
