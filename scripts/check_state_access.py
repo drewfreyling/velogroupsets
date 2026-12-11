@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Read-only credential diagnostic; never print provider bodies or state."""
+import os
 import sys
 from infra import check_state_access, s3_client
 
 
 def main():
     try:
-        check_state_access(s3_client())
+        check_state_access(s3_client(), os.environ.get('TARGET_ENVIRONMENT'))
         return 0
     except (RuntimeError, ValueError) as error:
         print(str(error), file=sys.stderr)
