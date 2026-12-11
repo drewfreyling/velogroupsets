@@ -1,0 +1,30 @@
+{
+  "id": "sram-pc-1031",
+  "slug": "pc-1031",
+  "name": "PC-1031 ten-speed chain",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-apex-10-speed"
+  ],
+  "type": "chain",
+  "model_number": "PC-1031",
+  "weight_g": null,
+  "weight_description": "Weight not yet sourced without a same-publication contradiction. The 2016 manufacturer catalogue gives PC-1031 as 277 g at 114 links in the Apex table (page 53), but 272 g at the same 114 links in the ten-speed chain table (page 146). No distinct revision or weight configuration resolves the difference, so canonical weight remains unknown. Both rows establish a ten-speed, 114-link reference. PowerLock inclusion in the figures is not specified.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=53",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed page 53: Apex drivetrain, PC 1031 chain column, 10 speeds, conflicting 277 g at 114 links; archived manufacturer publication",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=146",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed page 146: ten-speed chain table, exact PC-1031 column, conflicting 272 g at 114 links; archived manufacturer publication",
+      "retrieved_on": "2026-12-11"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "link_count": 114
+  }
+}

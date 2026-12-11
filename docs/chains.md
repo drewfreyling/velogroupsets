@@ -85,7 +85,7 @@ Validation checks the unchanged field sets, all known-weight reference lengths, 
 
 ## 11 December Campagnolo chain follow-up
 
-Four missing Campagnolo chain records add ten exact manufacturer-documented memberships across ten existing groupsets. Total chain coverage is now **26 records**: 20 Shimano, two SRAM and four Campagnolo. All four new records reuse the existing chain fields, including just `rear_speeds` and `link_count` in specifications. No schemas, fields, types, application code or existing component records change.
+Four missing Campagnolo chain records add ten exact manufacturer-documented memberships across ten existing groupsets. That batch brought chain coverage to **26 records**: 20 Shimano, two SRAM and four Campagnolo. All four new records reuse the existing chain fields, including just `rear_speeds` and `link_count` in specifications. No schemas, fields, types, application code or existing component records change.
 
 | Exact complete-assembly model | Speed rating | Manufacturer's printed example | Reference links | Documented groupsets |
 | --- | ---: | ---: | ---: | --- |
@@ -122,6 +122,41 @@ Each chain has one canonical identity shared across the documented groupsets. Gr
 Matching primary technical-document links remain explicitly null for these records; the reviewed original catalogue and complete-assembly tables are accessible in their source lists. No unreviewed manufacturer manual or newly approved archive URL is introduced as a primary technical document.
 
 Field audits require the exact existing chain key sets and no modifications to older component records. Catalogue validation/tests, generated JSON/search data, shared group filters, comparisons on desktop/mobile and the production read-only suite cover publication. Component/group dates and sitemap `lastmod` remain Git-derived. Deployment remains manual.
+
+## 11 December SRAM road chain follow-up
+
+Seven chain records add documented memberships to seven existing SRAM road groupsets. Five have manufacturer-listed weights with explicit **114-link references**. Two retain unknown weights because the manufacturer publication contradicts itself. This brings coverage to **33 chain records**: 20 Shimano, nine SRAM and four Campagnolo. Only the existing chain fields are used, with `rear_speeds` and `link_count` in specifications; existing component records and all schemas remain unchanged.
+
+| Model designation | Speeds | Weight at 114 links | Documented groupset |
+| --- | ---: | ---: | --- |
+| [RED 22](../data/components/sram-red-22-chain.json) | 11 | 242 g | RED 22 |
+| [PC-1170](../data/components/sram-pc-1170.json) | 11 | 256 g | Force 22 |
+| [PC-1091R](../data/components/sram-pc-1091r.json) | 10 | 251 g | RED 10-speed |
+| [PC-1071](../data/components/sram-pc-1071.json) | 10 | 260 g | Force 10-speed |
+| [PC-1051](../data/components/sram-pc-1051.json) | 10 | 272 g | Rival 10-speed |
+| [PC-1130](../data/components/sram-pc-1130.json) | 11 | Unknown: conflicting figures | Rival 22 |
+| [PC-1031](../data/components/sram-pc-1031.json) | 10 | Unknown: conflicting figures | Apex 10-speed |
+
+### Exact sources and edition choices
+
+The original [2016 SRAM catalogue archived by Propartes](https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf) supplies the selected weights and explicit reference lengths:
+
+- [PDF/printed page 50](https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=50): the RED 22 drivetrain has an eleven-speed **RED 22 chain**, **242 g at 114 links**. The literal manufacturer designation is retained; no unverified modern CN revision code is invented.
+- [Page 51](https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=51): the Force 22 table identifies **PC-1170**, eleven speeds, **256 g at 114 links**.
+- [Page 146](https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=146): the distinct ten-speed chain columns give **PC-1091R 251 g**, **PC-1071 260 g** and **PC-1051 272 g**, each explicitly based on **114 links**. Adjacent model columns are not interchanged.
+
+The original **2011 SRAM Road catalogue**, preserved by Monza Imports, establishes the three legacy groupset memberships. Its [RED chapter, viewer page 17](https://issuu.com/monzaimports/docs/sram_road_11/17), lists PC-1091R at **257 g / 114 links**. Its [Rival chapter, viewer page 25](https://issuu.com/monzaimports/docs/sram_road_11/25), lists PC-1051 at **277 g / 114 links**. Both older values and editions are retained in the descriptions; the newer dated 2016 figures are selected. Viewer numbers are not asserted to be printed page numbers.
+
+The [2011 Force chapter, viewer page 21](https://issuu.com/monzaimports/docs/sram_road_11/21), identifies **PC-1071** by heading and model row but prints **“264g (1070 / 114 links)”** in its weight row. This establishes the chain entry in the Force chapter, while the old weight's model identity remains ambiguous. The exact 2016 PC-1071 column supplies its canonical mass. The 2011 citations retain the original cached retrieval date of 14 November; the 2016 PDF was retrieved again on 11 December and matched the reviewed copy byte for byte.
+
+### Contradictions retained as unknowns
+
+- **PC-1130:** [2016 Rival 22, page 52](https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=52), prints **270 g / 114 links**; [GX 2x11, page 143](https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=143), prints **259 g / 114 links**. Both identify eleven speeds. [Page 144](https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=144) adds **272 g / 114 links** while labelling it ten-speed. No documented revision/configuration explains these contradictions. The eleven-speed identity, Rival 22 membership and 114-link reference are retained; `weight_g` remains null.
+- **PC-1031:** [2016 Apex, page 53](https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=53), gives **277 g / 114 links**; [page 146](https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=146) gives **272 g / 114 links** for the same ten-speed model. The common reference length is retained and `weight_g` remains null. Neither figure wins by page order.
+
+Group chapters and explicit lineup tables establish membership; compatibility lists do not add further memberships. These road chains are not assigned to modern Eagle twelve-speed groups. The 2016 numerical model columns and weight-reference rows were visually checked; the 2011 evidence uses cached original publication text. No chain weight is scaled, no connector mass is assumed and PowerLock inclusion remains unspecified. Primary technical-document fields stay null; the original manufacturer publications remain in the source lists.
+
+Field audits check the exact existing chain key sets and preservation of older component records. Catalogue validation/tests, generated API/search assets, desktop/mobile detail/filter/comparison checks and production read-only checks verify delivery. Dates and sitemap `lastmod` remain Git-derived; deployment remains manual.
 
 ## Validation
 

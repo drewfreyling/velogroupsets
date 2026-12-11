@@ -1,0 +1,35 @@
+{
+  "id": "sram-pc-1130",
+  "slug": "pc-1130",
+  "name": "PC-1130 eleven-speed chain",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-rival-22"
+  ],
+  "type": "chain",
+  "model_number": "PC-1130",
+  "weight_g": null,
+  "weight_description": "Weight not yet sourced without a same-publication contradiction. The 2016 manufacturer catalogue gives PC-1130 as 270 g at 114 links in the Rival 22 table (page 52), but 259 g at 114 links in the GX 2x11 table (page 143). Page 144 adds 272 g at 114 links while labelling PC-1130 ten-speed, contrary to the explicit eleven-speed rows. No distinct revision or weight configuration resolves these differences; canonical weight remains unknown. The 114-link reference and eleven-speed rating follow the explicit Rival 22 and GX 2x11 entries. PowerLock inclusion in the figures is not specified.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=52",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed page 52: Rival 22 chain column, PC 1130, 11 speeds, conflicting 270 g at 114 links; archived manufacturer publication",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=143",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed page 143: GX 2x11 chain column, PC-1130, 11 speeds, conflicting 259 g at 114 links; archived manufacturer publication",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=144",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed page 144: GX 2x10 table labels PC-1130 ten-speed and 272 g at 114 links; unresolved contradictory model entry; archived manufacturer publication",
+      "retrieved_on": "2026-12-11"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "link_count": 114
+  }
+}

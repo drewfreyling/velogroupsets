@@ -1,0 +1,25 @@
+{
+  "id": "sram-red-22-chain",
+  "slug": "red-22-chain",
+  "name": "RED 22 eleven-speed chain",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-red-22"
+  ],
+  "type": "chain",
+  "model_number": "RED 22",
+  "weight_g": 242,
+  "weight_description": "Manufacturer-listed 242 g for the RED 22 eleven-speed chain at 114 links in the original 2016 catalogue. RED 22 is the chain designation printed in the catalogue; no modern CN revision code is inferred. PowerLock inclusion in the weight is not specified.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=50",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed page 50: RED 22 drivetrain chain column, 11 speeds, 242 g explicitly based on 114 links; archived manufacturer publication",
+      "retrieved_on": "2026-12-11"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "link_count": 114
+  }
+}
