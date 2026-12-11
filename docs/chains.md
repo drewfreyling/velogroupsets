@@ -30,7 +30,7 @@ The official SRAM [XX1 Eagle](https://www.sram.com/en/sram/models/cn-eagl-xx1-a1
 
 ## 11 December Shimano coverage follow-up
 
-Six missing Shimano chain models are added using the existing chain record format. There are now **15 chain records**, including **13 Shimano models**. No field, type, schema, application or API contract is introduced or changed. All six references use **114 links**; all previous component records are unchanged.
+Six missing Shimano chain models are added using the existing chain record format. That batch brought the catalogue to **15 chain records**, including **13 Shimano models**. No field, type, schema, application or API contract is introduced or changed. All six references use **114 links**; all previous component records are unchanged.
 
 | Model | Speeds | Manufacturer reference weight | Documented groupsets |
 | --- | ---: | ---: | --- |
@@ -55,6 +55,33 @@ These are ten manufacturer-documented memberships across nine existing groupsets
 The weight descriptions distinguish the selected modern reference from historical cataloguing. CN-HG93's 2025–2026 reference has SIL-TEC pin-link plates; its 2008 membership does not establish that every period version had that finish or mass. The 2008 CN-6600 figure is **280 g at 116 links**, while the selected newer reference is **273 g at 114 links**. These are different length references, not a conflict for an identical configuration; no proportional conversion is performed. The 2012 CN-6701 figure is explicitly **267 g at 114 links**, corroborating the selected reference.
 
 A field audit checks that every new record uses exactly the same top-level keys and two specification keys as the existing CN-HG601-11 record. Existing records and all schemas remain unchanged. Catalogue validation, the catalogue/API tests, generated pages, source-qualified comparisons, desktop/mobile chain browsing and the production read-only suite verify delivery. Modification dates and sitemap entries remain Git-derived; deployment remains manual.
+
+## 11 December legacy and entry-level chain follow-up
+
+Seven more missing Shimano chains bring coverage to **22 chain records**, including **20 Shimano models**. They supply twelve manufacturer-documented memberships across nine existing groupsets. All new records reuse exactly the existing chain keys and the existing `rear_speeds` / `link_count` specification keys; previous records, schemas, types, application code and API contracts are unchanged.
+
+| Model | Published speed rating | Weight | Reference links | Documented groupsets |
+| --- | --- | ---: | ---: | --- |
+| [CN-7701](../data/components/shimano-cn-7701.json) | 9 | 304 g | 116 | XTR M970 |
+| [CN-7801](../data/components/shimano-cn-7801.json) | 10 | 280 g | 116 | Dura-Ace 7800 |
+| [CN-5600](../data/components/shimano-cn-5600.json) | 10 | 280 g | 116 | 105 5600; 105 5700 triple |
+| [CN-7901](../data/components/shimano-cn-7901.json) | 10 | 252 g | 114 | Dura-Ace 7900 |
+| [CN-5701](../data/components/shimano-cn-5701.json) | 10 | 267 g | 114 | 105 5700 double |
+| [CN-HG71](../data/components/shimano-cn-hg71.json) | 8 / 7 / 6 | 324 g | 114 | Claris R2000; Altus M310; Acera M360 |
+| [CN-HG40](../data/components/shimano-cn-hg40.json) | 8 / 7 / 6 | 324 g | 114 | Tourney A070; Altus M310; Acera M360 |
+
+### Exact sources and edition choices
+
+- The [2008 trade manual, PDF/printed p. 194](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=194) identifies CN-7701, zinc-alloy-plated pin/roller-link plates and **304 g at 116 links**. Its [XTR M970/M971/M975 lineup, p. 63](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=63) separately establishes membership.
+- The same [2008 manual, p. 204](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=204) gives **280 g at 116 links** in the exact CN-7801 and CN-5600 columns. [Dura-Ace p. 123](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=123) and [105 p. 137](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=137) identify their respective 7800 and 5600 series lineups.
+- The [2012 Dura-Ace page, PDF/printed p. 125](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=125) explicitly gives **CN-7901: 252 g at 114 links**, with hollow pins and perforated plates.
+- The [2014 Bicycle Components USA catalogue, PDF p. 130](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2014_Bicycle_Components_usa.pdf#page=130) identifies **CN-5701: 267 g at 114 links** for FC-5700/5750 doubles and **CN-5600: 280 g at 116 links** for FC-5703 triples. The [2013 manual, PDF p. 119 / printed p. 121](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2013_Trade_Sales_Support_Manual.pdf#page=119) corroborates both. The older [2012 manual, p. 145](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=145) lists CN-5600 at **277.2 g with the same 116 links**; the newer dated **2014 280 g** figure is selected. The record retains the 2008, 2012, 2013 and 2014 figures/editions and citations. CN-5701's 267 g / 114-link figure agrees across the reviewed 2012–2014 editions.
+- The [2025–2026 specifications v3.5, 15 April 2026, PDF p. 277 / printed p. 274](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277) separately give **CN-HG71 and CN-HG40: 324 g at 114 links**, both rated **HG 8/7/6-speed**. Their existing integer `rear_speeds` field records the explicit eight-speed rating; descriptions retain the full 8/7/6 rating and do not present eight as an exclusive compatibility limit. Silver/gray plates belong to HG71; gray/brown plates belong to HG40.
+- The [2021 Claris R2000 lineup, p. 153](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=153) names CN-HG71; the [Tourney A070 lineup, p. 156](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=156) names CN-HG40. The [Acera/Altus M360/M310 lineups, p. 73](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=73), explicitly list both chains for eight-speed equipment and HG40 for seven-speed equipment. These are actual model listings, not compatibility-only inferred memberships.
+
+All numerical model columns, weight-reference lengths and membership headings were visually reviewed. No 116-link figure is scaled to 114 links. The mass rows do not specify joining-pin/link inclusion, so that inclusion remains unspecified; no connector mass is assumed. Shared models retain one canonical identity across their documented memberships.
+
+Validation checks the unchanged field sets, all known-weight reference lengths, generated API/search records, source-qualified comparisons on desktop/mobile, the relevant browser suites and production read-only behaviour. The sitemap and all public entity dates continue to come from Git history. Deployment stays manual.
 
 ## Validation
 

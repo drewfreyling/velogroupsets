@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [11 December legacy/entry-level chain follow-up](chains.md#11-december-legacy-and-entry-level-chain-follow-up) adds seven missing Shimano chains with explicit 114- or 116-link weights, preserving existing fields and recording manufacturer edition differences.
+
 The [11 December chain coverage follow-up](chains.md#11-december-shimano-coverage-follow-up) adds six missing Shimano chain models and their 114-link weights across nine documented groupsets, using the existing record fields and schema.
 
 The [10 December rear-derailleur follow-up](rear-derailleur-limits-followup-2026-12-10.md) fills three existing Shimano/Campagnolo limits without adding fields or changing weights.

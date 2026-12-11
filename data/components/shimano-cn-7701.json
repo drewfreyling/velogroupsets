@@ -1,0 +1,34 @@
+{
+  "id": "shimano-cn-7701",
+  "slug": "cn-7701",
+  "name": "XTR nine-speed chain",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m970"
+  ],
+  "type": "chain",
+  "model_number": "CN-7701",
+  "weight_g": 304,
+  "weight_description": "Manufacturer-listed average: 304 g for the 116-link, nine-speed CN-7701 chain in the 2008 trade manual. Pin-link and roller-link plates are zinc-alloy plated. The same catalogue explicitly lists this model with XTR M970. Joining-pin inclusion is not specified by the weight table; no pin mass or chain-length conversion is assumed.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=194",
+    "title": "Shimano 2008 Trade Support Manual, PDF/printed page 194: CN-7701 nine-speed chain, zinc-alloy-plated plates and 304 g at 116 links",
+    "retrieved_on": "2026-12-11"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=194",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 194: CN-7701 nine-speed chain, zinc-alloy-plated plates and 304 g at 116 links",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=63",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 63: XTR M970/M971/M975 component lineups explicitly list CN-7701",
+      "retrieved_on": "2026-12-11"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "link_count": 116
+  }
+}

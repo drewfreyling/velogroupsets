@@ -1,0 +1,41 @@
+{
+  "id": "shimano-cn-hg71",
+  "slug": "cn-hg71",
+  "name": "HG 6/7/8-speed chain",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-claris-r2000",
+    "shimano-altus-m310",
+    "shimano-acera-m360"
+  ],
+  "type": "chain",
+  "model_number": "CN-HG71",
+  "weight_g": 324,
+  "weight_description": "Manufacturer average: 324 g for a 114-link CN-HG71 chain in the 2025–2026 specifications v3.5 (15 April 2026). Shimano rates this same chain HG 8/7/6-speed; rear_speeds records the published eight-speed rating, not an exclusive compatibility limit. The selected reference has silver pin-link plates and gray roller-link plates. Claris R2000 and Acera/Altus eight-speed lineups document membership. Joining-link inclusion is unspecified; no connector mass or length conversion is assumed.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: CN-HG71 and CN-HG40, HG 8/7/6-speed type, 324 g average weight explicitly at 114 links",
+    "retrieved_on": "2026-12-11"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: CN-HG71 and CN-HG40, HG 8/7/6-speed type, 324 g average weight explicitly at 114 links",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=153",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed page 153: Claris R2000 two- and three-chainring eight-speed lineups explicitly list CN-HG71",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=73",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed page 73: Acera/Altus RD-M360/RD-M310 eight-speed lineups list CN-HG71 and CN-HG40; seven-speed lineup lists CN-HG40",
+      "retrieved_on": "2026-12-11"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 8,
+    "link_count": 114
+  }
+}
