@@ -1,0 +1,41 @@
+{
+  "id": "campagnolo-cn17-1114",
+  "slug": "cn17-1114",
+  "name": "Campagnolo 11 eleven-speed chain",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-potenza-11-speed",
+    "campagnolo-athena-triple-11-speed"
+  ],
+  "type": "chain",
+  "model_number": "CN17-1114",
+  "weight_g": 240,
+  "weight_description": "Manufacturer-published illustrative weight: 240 g at 108 links. The original 2017 catalogue prints the exact Campagnolo 11 example “2.22 × 108 links = 240 g” in the left-hand Potenza table footnote. This is the manufacturer’s rounded example, not a contributor measurement or our own calculation. The 114 links in CN17-1114’s assembly description identify the offered chain, not this 108-link weight reference. Ni-PTFE finish, 5.45 mm width. Ultra-Link for eleven-speed chain is required; connector inclusion in the example is not specified.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2017_Campagnolo%20product%20catalogue.pdf#page=38",
+      "title": "Original Campagnolo 2017 product catalogue, PDF page 38 / printed 120–121: left-hand Campagnolo 11s chain row, 2.22 g/link, and matching left-hand footnote example 240 g at 108 links; distinct from the Veloce example on the right; archived manufacturer publication",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202017%20-%20Part%20D.pdf#page=17",
+      "title": "Original Campagnolo 2017 spare-parts catalogue, part D, PDF page 17: CN17-1114 expressly identified as CAMPAGNOLO 11s chain, 114-link retail version, in the Potenza black complete-group table; archived manufacturer publication",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202017%20-%20Part%20D.pdf#page=19",
+      "title": "Original Campagnolo 2017 spare-parts catalogue, part D, PDF page 19: CN17-1114 expressly identified as CAMPAGNOLO 11s chain, 114-link retail version, in the Potenza silver complete-group table; archived manufacturer publication",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202017%20-%20Part%20D.pdf#page=25",
+      "title": "Original Campagnolo 2017 spare-parts catalogue, part D, PDF page 25: CN17-1114 expressly identified as CAMPAGNOLO 11s chain, 114-link retail version, in the Athena triple complete-group table; archived manufacturer publication",
+      "retrieved_on": "2026-12-11"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "link_count": 108
+  }
+}

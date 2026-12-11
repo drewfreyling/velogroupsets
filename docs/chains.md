@@ -58,7 +58,7 @@ A field audit checks that every new record uses exactly the same top-level keys 
 
 ## 11 December legacy and entry-level chain follow-up
 
-Seven more missing Shimano chains bring coverage to **22 chain records**, including **20 Shimano models**. They supply twelve manufacturer-documented memberships across nine existing groupsets. All new records reuse exactly the existing chain keys and the existing `rear_speeds` / `link_count` specification keys; previous records, schemas, types, application code and API contracts are unchanged.
+Seven more missing Shimano chains brought coverage to **22 chain records**, including **20 Shimano models**. They supply twelve manufacturer-documented memberships across nine existing groupsets. All new records reuse exactly the existing chain keys and the existing `rear_speeds` / `link_count` specification keys; previous records, schemas, types, application code and API contracts are unchanged.
 
 | Model | Published speed rating | Weight | Reference links | Documented groupsets |
 | --- | --- | ---: | ---: | --- |
@@ -82,6 +82,46 @@ Seven more missing Shimano chains bring coverage to **22 chain records**, includ
 All numerical model columns, weight-reference lengths and membership headings were visually reviewed. No 116-link figure is scaled to 114 links. The mass rows do not specify joining-pin/link inclusion, so that inclusion remains unspecified; no connector mass is assumed. Shared models retain one canonical identity across their documented memberships.
 
 Validation checks the unchanged field sets, all known-weight reference lengths, generated API/search records, source-qualified comparisons on desktop/mobile, the relevant browser suites and production read-only behaviour. The sitemap and all public entity dates continue to come from Git history. Deployment stays manual.
+
+## 11 December Campagnolo chain follow-up
+
+Four missing Campagnolo chain records add ten exact manufacturer-documented memberships across ten existing groupsets. Total chain coverage is now **26 records**: 20 Shimano, two SRAM and four Campagnolo. All four new records reuse the existing chain fields, including just `rear_speeds` and `link_count` in specifications. No schemas, fields, types, application code or existing component records change.
+
+| Exact complete-assembly model | Speed rating | Manufacturer's printed example | Reference links | Documented groupsets |
+| --- | ---: | ---: | ---: | --- |
+| [CN11-RE1](../data/components/campagnolo-cn11-re1.json) | 11 | 227 g | 108 | Super Record 11; Super Record EPS 11; Record 11; Record EPS 11 |
+| [CN9-CH1](../data/components/campagnolo-cn9-ch1.json) | 11 | 242 g | 108 | Chorus 11; Chorus EPS 11 |
+| [CN11-VLX](../data/components/campagnolo-cn11-vlx.json) | 10 | 258 g | 108 | Veloce 10; Xenon 10 |
+| [CN17-1114](../data/components/campagnolo-cn17-1114.json) | 11 | 240 g | 108 | Potenza 11; Athena triple 11 |
+
+### Published examples, not calculated retail-length weights
+
+The original **2017 manufacturer product catalogue** gives a per-link rate and also prints an explicit rounded **108-link weight example** for each of these four chains:
+
+- [Record, PDF spread 35 / printed pp. 114–115](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2017_Campagnolo%20product%20catalogue.pdf#page=35): **“2,10 × 108 links = 227 g”**. [Spread 36](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2017_Campagnolo%20product%20catalogue.pdf#page=36) repeats the reference in the Record table. The chain row identifies 5.5 mm width, Ni-PTFE finish, lightened links and hollow pins.
+- [Chorus, spread 37 / printed pp. 118–119](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2017_Campagnolo%20product%20catalogue.pdf#page=37): **“2,24 × 108 links = 242 g”**, with 5.5 mm width and Ni-PTFE finish.
+- [Spread 38 / printed pp. 120–121](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2017_Campagnolo%20product%20catalogue.pdf#page=38) has two distinct footnotes. The **left-hand Potenza/Campagnolo 11 table** prints **“2,22 × 108 links = 240 g”**; the **right-hand Veloce table** prints **“2,39 × 108 links = 258 g”**. Their chain widths are respectively 5.45 and 5.9 mm. The examples are not exchanged between the two chains.
+
+These are quoted manufacturer nominal examples, not contributor measurements or calculations made by this project. The actual manufacturer-published integer totals and their 108-link basis are retained. Although the catalogue and assembly-code table also describe offered **114-link** chains, that retail length is not used as the weight reference. No per-link rate is multiplied into a new 114-link total, and no published example is scaled to another length. Connector inclusion in these example masses is unspecified.
+
+The separately reviewed 2022 catalogue gives a Campagnolo 11 reference at **114 links** and Ekar figures at **117/118 links**. Those are different references and do not replace or rebase the four explicitly sourced 2017 108-link examples here. No Super Record twelve-speed weight is assigned to a Record eleven-speed model.
+
+### Exact identities and memberships
+
+The [original 2017 spare-parts catalogue, part D](https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202017%20-%20Part%20D.pdf), identifies complete assemblies and their actual group membership:
+
+| Code | Checked PDF pages and rows |
+| --- | --- |
+| CN11-RE1 | 2: Super Record; 5: Super Record EPS; 8: Record; 11: Record EPS; each calls it **RECORD 11s chain** |
+| CN9-CH1 | 13: Chorus; 15: Chorus EPS; each explicitly calls this code **CHORUS 11s chain**, so the digit in its code is not used to infer a nine-speed rating |
+| CN11-VLX | 21/23: Veloce black/silver; 25: Xenon; each identifies **VELOCE 10s chain**; the separately listed CN99-RE09 nine-speed chain is not merged into it |
+| CN17-1114 | 17/19: Potenza black/silver; 25: Athena triple; each identifies **CAMPAGNOLO 11s chain – 114 links** |
+
+Each chain has one canonical identity shared across the documented groupsets. Group membership is not inferred from compatibility. The source copies are original English/Italian Campagnolo publications archived by a distributor and an assembly-diagram archive; they are not retailer-authored specifications. Model rows, speed labels, four chain specification rows and all four example footnotes were visually reviewed.
+
+Matching primary technical-document links remain explicitly null for these records; the reviewed original catalogue and complete-assembly tables are accessible in their source lists. No unreviewed manufacturer manual or newly approved archive URL is introduced as a primary technical document.
+
+Field audits require the exact existing chain key sets and no modifications to older component records. Catalogue validation/tests, generated JSON/search data, shared group filters, comparisons on desktop/mobile and the production read-only suite cover publication. Component/group dates and sitemap `lastmod` remain Git-derived. Deployment remains manual.
 
 ## Validation
 

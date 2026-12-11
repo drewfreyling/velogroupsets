@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [11 December Campagnolo chain follow-up](chains.md#11-december-campagnolo-chain-follow-up) adds four missing chains across ten existing groupsets, retaining the manufacturer’s printed 108-link weight examples and the existing fields/schema.
+
 The [11 December legacy/entry-level chain follow-up](chains.md#11-december-legacy-and-entry-level-chain-follow-up) adds seven missing Shimano chains with explicit 114- or 116-link weights, preserving existing fields and recording manufacturer edition differences.
 
 The [11 December chain coverage follow-up](chains.md#11-december-shimano-coverage-follow-up) adds six missing Shimano chain models and their 114-link weights across nine documented groupsets, using the existing record fields and schema.
