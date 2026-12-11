@@ -10,7 +10,7 @@
   "type": "chain",
   "model_number": "CN-HG53",
   "weight_g": 299,
-  "weight_description": "Manufacturer average: 299 g for a 114-link, 9-speed CN-HG53 chain in the 2025–2026 specifications v3.5 (15 April 2026). HG nine-speed reference with gray pin-link plates and brown roller-link plates. Period lineups establish the documented memberships; the selected mass is the 2025–2026 114-link reference, not an inferred weight for every period retail length. Joining-link inclusion is not specified in the weight row.",
+  "weight_description": "Manufacturer average: 299 g for a 114-link, 9-speed CN-HG53 chain in the 2025–2026 specifications v3.5 (15 April 2026). HG nine-speed reference with gray pin-link plates and brown roller-link plates. Period lineups establish the documented memberships; the selected mass is the 2025–2026 114-link reference, not an inferred weight for every period retail length. Joining-link inclusion is not specified in the weight row. The older 2014–2015 specifications v2.0 (5 December 2014), MTB chain table, give 304 g at the same 114 links and with the same gray/brown plate reference. The newer dated 2025–2026 299 g figure is selected; no link-length conversion is performed.",
   "technical_document": {
     "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
     "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: exact chain models, speed types, plate finishes and average weights explicitly based on 114 links",
@@ -30,6 +30,11 @@
     {
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=87",
       "title": "Shimano 2008 Trade Support Manual, PDF/printed page 87: Deore M530 component page lists CN-HG53 alongside CN-HG73 as separate nine-speed chains",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=66",
+      "title": "Shimano 2014–2015 specifications v2.0, 5 December 2014, PDF page 66 / printed 63: MTB chain table, exact CN-HG53 column, older average 304 g at 114 links with gray/brown plates",
       "retrieved_on": "2026-12-11"
     }
   ],

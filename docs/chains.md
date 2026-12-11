@@ -125,7 +125,7 @@ Field audits require the exact existing chain key sets and no modifications to o
 
 ## 11 December SRAM road chain follow-up
 
-Seven chain records add documented memberships to seven existing SRAM road groupsets. Five have manufacturer-listed weights with explicit **114-link references**. Two retain unknown weights because the manufacturer publication contradicts itself. This brings coverage to **33 chain records**: 20 Shimano, nine SRAM and four Campagnolo. Only the existing chain fields are used, with `rear_speeds` and `link_count` in specifications; existing component records and all schemas remain unchanged.
+Seven chain records add documented memberships to seven existing SRAM road groupsets. Five have manufacturer-listed weights with explicit **114-link references**. Two retain unknown weights because the manufacturer publication contradicts itself. That batch brought coverage to **33 chain records**: 20 Shimano, nine SRAM and four Campagnolo. Only the existing chain fields are used, with `rear_speeds` and `link_count` in specifications; existing component records and all schemas remain unchanged.
 
 | Model designation | Speeds | Weight at 114 links | Documented groupset |
 | --- | ---: | ---: | --- |
@@ -157,6 +157,41 @@ The [2011 Force chapter, viewer page 21](https://issuu.com/monzaimports/docs/sra
 Group chapters and explicit lineup tables establish membership; compatibility lists do not add further memberships. These road chains are not assigned to modern Eagle twelve-speed groups. The 2016 numerical model columns and weight-reference rows were visually checked; the 2011 evidence uses cached original publication text. No chain weight is scaled, no connector mass is assumed and PowerLock inclusion remains unspecified. Primary technical-document fields stay null; the original manufacturer publications remain in the source lists.
 
 Field audits check the exact existing chain key sets and preservation of older component records. Catalogue validation/tests, generated API/search assets, desktop/mobile detail/filter/comparison checks and production read-only checks verify delivery. Dates and sitemap `lastmod` remain Git-derived; deployment remains manual.
+
+## 11 December Shimano eleven-speed follow-up
+
+Five omitted Shimano chains add **ten documented memberships across six existing groupsets**, bringing coverage to **38 chains**: 25 Shimano, nine SRAM and four Campagnolo. Each uses the existing chain record format and only `rear_speeds` / `link_count` in specifications. One existing CN-HG53 description gains an older manufacturer reference; its selected weight and all specifications remain unchanged. No fields, schemas or application code are added.
+
+| Model | Manufacturer average at 114 links | Documented groupsets |
+| --- | ---: | --- |
+| [CN-9000](../data/components/shimano-cn-9000.json) | 243 g | Dura-Ace 9000; Di2 9070 |
+| [CN-6800](../data/components/shimano-cn-6800.json) | 253 g | Ultegra 6800; Di2 6870 |
+| [CN-HG900-11](../data/components/shimano-cn-hg900-11.json) | 247 g | XTR M9000; Dura-Ace 9000; Di2 9070 |
+| [CN-HG700-11](../data/components/shimano-cn-hg700-11.json) | 257 g | Ultegra 6800; Di2 6870 |
+| [CN-HG600-11](../data/components/shimano-cn-hg600-11.json) | 257 g | 105 5800 |
+
+### Weights and model distinctions
+
+The [2014–2015 specifications v2.0, dated 5 December 2014, PDF p. 137 / printed p. 134](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=137) print all five exact model columns and explicitly base every weight on **114 links**. CN-9000 and CN-6800 are HG-EV eleven-speed models; HG900/700/600 are HG-X11 models. Their suffixes and differing figures are preserved: **CN-6800 is 253 g; CN-HG700-11 is 257 g**. They are not merged with each other or the later HG901/701/601 models.
+
+The newer [2015–2016 specifications v2.4, updated 15 September 2015, PDF p. 217 / printed p. 211](https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=217) retain **HG900-11 at 247 g** and **HG600-11 at 257 g**, both at **114 links**; those newer references are selected for these two records. The other three old models are absent from this weight table and the reviewed 2016–2017/2017–2018 specifications. A replacement chain's mass does not override the distinct older model.
+
+The rows identify hollow pins for CN-9000 and HG900-11, SIL-TEC on both plates for CN-9000/CN-6800/HG700-11, and SIL-TEC on the rollers as well for HG900-11. HG600-11 has SIL-TEC roller-link plates while the pin-link plate finish is unspecified. Joining-link inclusion is unspecified; no connector weight or proportional length conversion is assumed.
+
+### Membership sources
+
+These are explicit series lineups, separate from compatibility-only charts:
+
+- [2013–2014 line-up v1.9, 13 December 2013](https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Line-up_chart_all_v019_en.pdf): PDF pp. **40–41**, CN-9000 in Dura-Ace 9000 / Di2 9070; pp. **43–44**, CN-6800 in Ultegra 6800 / Di2 6870.
+- [2014–2015 line-up v1.6, 5 September 2014](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf): PDF p. **4**, HG900-11 with the XTR M9000/M9020 lineup, and pp. **47–48**, Dura-Ace 9000 / Di2 9070; pp. **50–51**, HG700-11 with Ultegra 6800 / Di2 6870; p. **55**, HG600-11 with 105 5800.
+
+Every new chain has one canonical record shared by its documented groupsets. Old and later catalogue offerings may both appear in a series inventory; this does not claim that every chain was offered simultaneously or with every launch configuration. Matching primary technical-document links point directly to the manufacturer's reviewed specification tables.
+
+### CN-HG53 edition difference
+
+The [2014–2015 MTB chain table, PDF p. 66 / printed p. 63](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=66), lists **CN-HG53 at 304 g / 114 links**, with gray pin-link and brown roller-link plates. The selected [2025–2026 specifications v3.5, 15 April 2026, PDF p. 277 / printed p. 274](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277) give **299 g for the same 114-link reference**. The existing 299 g value remains selected under the newest-dated-publication rule; the older 304 g figure, date and citation are added to its existing description/source list. The 2014 road chain table's blank HG53 weight is not substituted for its numerical MTB entry.
+
+Field audits compare the new records with the existing chain template and confirm that CN-HG53 changes only its existing description/source list. Build/API checks, desktop/mobile chain and comparison checks, Git-derived dates/sitemap entries and production read-only checks cover delivery. Deployment remains manual.
 
 ## Validation
 

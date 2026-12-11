@@ -1,0 +1,40 @@
+{
+  "id": "shimano-cn-hg700-11",
+  "slug": "cn-hg700-11",
+  "name": "Ultegra HG-X11 chain",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-ultegra-6800",
+    "shimano-ultegra-di2-6870"
+  ],
+  "type": "chain",
+  "model_number": "CN-HG700-11",
+  "weight_g": 257,
+  "weight_description": "Manufacturer average: 257 g for a 114-link, eleven-speed CN-HG700-11 chain in the 2014–2015 specifications v2.0 (5 December 2014). HG-X11 reference with SIL-TEC pin-link and roller-link plates and non-hollow pins. The 2014–2015 lineups explicitly list this model for Ultegra 6800 and Di2 6870. The 253 g CN-6800 column is a distinct chain and is not substituted for this 257 g model. Joining-link inclusion is not specified in the weight row.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=137",
+    "title": "Shimano 2014–2015 specifications v2.0, 5 December 2014, PDF page 137 / printed 134: exact eleven-speed chain model columns, plate finishes and average weights explicitly at 114 links",
+    "retrieved_on": "2026-12-11"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=137",
+      "title": "Shimano 2014–2015 specifications v2.0, 5 December 2014, PDF page 137 / printed 134: exact eleven-speed chain model columns, plate finishes and average weights explicitly at 114 links",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=50",
+      "title": "Shimano 2014–2015 line-up v1.6, 5 September 2014, PDF page 50: Ultegra 6800 lineup explicitly names CN-HG700-11",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=51",
+      "title": "Shimano 2014–2015 line-up v1.6, 5 September 2014, PDF page 51: Ultegra Di2 6870 lineup explicitly names CN-HG700-11",
+      "retrieved_on": "2026-12-11"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "link_count": 114
+  }
+}

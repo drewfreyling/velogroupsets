@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [11 December Shimano eleven-speed follow-up](chains.md#11-december-shimano-eleven-speed-follow-up) adds five omitted chains with explicit 114-link weights and documents CN-HG53’s older weight reference, using the existing fields and schema.
+
 The [11 December SRAM road chain follow-up](chains.md#11-december-sram-road-chain-follow-up) adds seven documented chains using the existing fields, with five 114-link weights and two unresolved manufacturer weight conflicts retained as unknowns.
 
 The [11 December Campagnolo chain follow-up](chains.md#11-december-campagnolo-chain-follow-up) adds four missing chains across ten existing groupsets, retaining the manufacturer’s printed 108-link weight examples and the existing fields/schema.
