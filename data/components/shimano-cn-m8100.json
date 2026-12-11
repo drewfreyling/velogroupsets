@@ -1,0 +1,34 @@
+{
+  "id": "shimano-cn-m8100",
+  "slug": "cn-m8100",
+  "name": "Deore XT M8100 chain",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m8100"
+  ],
+  "type": "chain",
+  "model_number": "CN-M8100",
+  "weight_g": 252,
+  "weight_description": "Manufacturer average: 252 g for a 114-link, 12-speed CN-M8100 chain in the 2025–2026 specifications v3.5 (15 April 2026). Joining-link inclusion is not specified in the weight row.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: chain types and average weights explicitly based on 114 links",
+    "retrieved_on": "2026-12-07"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: chain types and average weights explicitly based on 114 links",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=4",
+      "title": "Shimano 2021 Original Parts catalogue, PDF page 4: CN-M8100 explicitly listed for Deore XT M8100 series",
+      "retrieved_on": "2026-12-07"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 12,
+    "link_count": 114
+  }
+}

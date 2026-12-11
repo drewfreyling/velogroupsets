@@ -1,0 +1,48 @@
+{
+  "id": "shimano-cs-5700-11-28",
+  "slug": "cs-5700-11-28",
+  "name": "CS-5700 10-speed 11–28T cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-5700"
+  ],
+  "type": "cassette",
+  "model_number": "CS-5700",
+  "weight_g": 255,
+  "weight_description": "Manufacturer-listed 255 g for the complete CS-5700 10-speed 11–28T cassette, selected from the 16 December 2022 Shimano specification handbook. The full sprocket sequence identifies this configuration; other tooth ranges do not inherit its weight. Lockring inclusion is assumed under the catalogue guidelines.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2022-2023_Specifications_v035_en.pdf#page=184",
+    "title": "Shimano 2022–2023 specifications v3.5, 16 December 2022, PDF page 184 / printed page 181: CS-5700 11–28T 255 g reference and exact sprocket sequence",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=31",
+      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 31 / printed page 58: CS-5700 11–28T complete cassette, full teeth sequence and product code ICS570010128, 255 g",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2022-2023_Specifications_v035_en.pdf#page=184",
+      "title": "Shimano 2022–2023 specifications v3.5, 16 December 2022, PDF page 184 / printed page 181: CS-5700 11–28T 255 g reference and exact sprocket sequence",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "sprocket_range": "11–28T",
+    "sprockets_teeth": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      19,
+      21,
+      24,
+      28
+    ],
+    "cassette_system": "HG",
+    "manufacturer_product_code": "ICS570010128"
+  }
+}

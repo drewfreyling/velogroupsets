@@ -30,13 +30,18 @@
       "url": "https://drive.google.com/file/d/1DjMjm22K9deQRXb2jHrivPKqs0Y_FAYr/view",
       "title": "Original Shimano 1989 catalogue (copyright August 1988), PDF page 25: RD-M730 GS/SGS listing, explicitly 265 g for SGS",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/P-30/SI-P-30-000-00-ENG.pdf#page=1",
+      "title": "Shimano service instruction SI-P-30, PDF page 1: RD-M730 maximum front difference 20T; stated capacities require the B-tension adjustment bolt completely tightened",
+      "retrieved_on": "2026-12-10"
     }
   ],
   "specifications": {
     "total_capacity_teeth": 38,
     "maximum_sprocket_teeth": 32,
     "minimum_sprocket_teeth": 12,
-    "maximum_front_difference_teeth": null,
+    "maximum_front_difference_teeth": 20,
     "maximum_sprocket_condition": "The documented 28–32T largest-sprocket range depends on Shimano SFR/SF fork ends.",
     "reference_model": "RD-M730-SGS",
     "cage": "SGS"

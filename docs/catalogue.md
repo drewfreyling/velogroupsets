@@ -1,8 +1,26 @@
 # Catalogue and UI foundation
 
+The [11 December legacy/entry-level chain follow-up](chains.md#11-december-legacy-and-entry-level-chain-follow-up) adds seven missing Shimano chains with explicit 114- or 116-link weights, preserving existing fields and recording manufacturer edition differences.
+
+The [11 December chain coverage follow-up](chains.md#11-december-shimano-coverage-follow-up) adds six missing Shimano chain models and their 114-link weights across nine documented groupsets, using the existing record fields and schema.
+
+The [10 December rear-derailleur follow-up](rear-derailleur-limits-followup-2026-12-10.md) fills three existing Shimano/Campagnolo limits without adding fields or changing weights.
+
+The [10 December Shimano service-sheet review](shimano-service-limits-2026-12-10.md) fills seven existing derailleur limits across four records, preserving all field sets, weights and model identities.
+
 The browsing hierarchy is **manufacturer → groupset → component**. Catalogue records live in Git and feed generated static pages and search. User photos/comments remain in R2/D1 and reference stable component IDs.
 
 Before contributing weights, read the [component weight guidelines](weights-guidelines.md) for the required configurations, inclusions and exclusions. Existing source notes below describe historical records, including entries awaiting correction to meet those standards.
+
+The [8 December Shimano caliper follow-up](shimano-caliper-piston-followup-2026-12-08.md) fills BR-M755's existing piston-count field from its exact 2001 manufacturer panel. All 26 currently catalogued Shimano hydraulic-caliper records now have a piston count. Record/specification key sets, weights, identities and schemas are preserved.
+
+The [7 December Shimano caliper review](shimano-caliper-piston-counts-2026-12-07.md) fills four existing piston-count fields from exact manufacturer specification columns. Record/specification keys, weights, identities and schemas are unchanged.
+
+The [7 December Acolyte document-link follow-up](acolyte-technical-document-links-2026-12-07.md) fills nine existing `technical_document` values using the manufacturer publication already cited by those records. Weights, specifications, field sets and schemas are unchanged.
+
+The [7 December existing-field review](catalogue-existing-fields-2026-12-07.md) fills four manufacturer-listed control-pair weights and four Daytona derailleur limits across five existing records. Every record and specification key set is preserved; no fields, entities or schema changes are introduced.
+
+The [6 December 2026 weight follow-up](catalogue-weights-2026-12-06.md) fills 21 existing unknowns and adds six weighted Shimano headsets/seatposts. It applies catalogue-set shifter weights and newest-dated-manufacturer precedence, preserving older figures and unresolved configuration limits.
 
 The [front derailleur chainline review](front-derailleur-chainlines.md) fills 45 existing chainline references and Apex's 16T front capacity, and adds three weighted configurations. At the owner's request, available clamp-diameter inventories and availability-only adapter notes have been removed from all records, including the static v1 API. Actual weighed clamp sizes and adjustable handlebar clamp ranges remain; the schema rejects the retired option-list fields.
 
@@ -37,6 +55,24 @@ Tailwind CSS is the chosen UI styling system. Astro generates the frontend and c
 See the [colour and theme guide](design.md) for semantic colour tokens, the dark-mode toggle and contrast requirements.
 
 The catalogue search field, filter selects and buttons remain disabled until the filtering script has restored URL filters and attached its event handlers. This prevents input during page loading from being cleared by initialization. Once ready, the first search input receives focus, including on reload and browser Back/Forward restoration, so typing can start immediately without a click. All component links and records remain readable while filters load and without JavaScript; the no-JavaScript notice explains that filtering requires JavaScript. Browser regression tests delay the catalogue module to check initialization, focus and immediate search after navigation.
+
+The [period Shimano control-weight follow-up](shimano-period-control-weights.md) fills another 15 existing shifter-set weights, retaining exact mounts, dated references and the older SL-AT21 figure.
+
+The [2021 entry-level/MTB catalogue review](shimano-2021-entry-catalogue.md) adds 30 components and 27 missing fields, expanding Alivio, Acera and Altus inventories with exact gearing, mount variants and dated manufacturer lineups.
+
+The [2021 Original Parts review](shimano-2021-original-parts.md) adds 11 weighed cassette configurations, corrects CS-M8000 11–42T to 434 g using the newest dated manufacturer figure, and fills cassette, bottom-bracket and replacement-pulley references. Older weight differences and ambiguous manufacturer labels remain documented.
+
+The [2021 MTB Product Guide review](shimano-2021-mtb-product-guide.md) adds eight weighed front hubs, three weighed pedal configurations and six brake records, plus 85 specification fields. It corrects three XTR control weights using the newest dated manufacturer table and documents older conflicting figures.
+
+The [1993 service follow-up](shimano-1993-service-follow-up.md) adds 21 XTR, Deore LX, A10-X and 105 SC components, fills five weight references and 136 existing specification fields, and retains dated cassette/pedal discrepancies.
+
+The [STX-RC crankset weight follow-up](shimano-stx-rc-crank-weights.md) fills FC-MC33, FC-MC36 and FC-MC36-S at the exact published 170 mm / 42/32/22T references, keeping the separate bottom-bracket and optional chain-guard boundaries explicit.
+
+The [9 December microSHIFT review](microshift-existing-data-2026-12-09.md) fills 28 manufacturer-hosted technical-document links and two front-derailleur capacities, and updates FD-M30 to its newest dated weight reference without adding fields.
+
+The [10 December Shimano document review](shimano-period-document-followup-2026-12-10.md) fills 14 manufacturer-hosted technical-document links and four original Altus AX derailleur limits, preserving all existing fields and weights.
+
+The [10 December cage review](derailleur-cage-followup-2026-12-10.md) fills 35 existing rear-derailleur cage gaps using Shimano codes and Campagnolo/microSHIFT manufacturer descriptions, while preserving unselected family variants.
 
 ## Hierarchy and storage
 
@@ -117,6 +153,7 @@ The ordered [component-type schema](../data/schemas/component-type.schema.json) 
 | `disc-brake-rotor` | Disc Brake Rotors |
 | `disc-brake-system` | Disc Brake Systems |
 | `cassette` | Cassettes |
+| `chain` | Chains |
 | `headset` | Headset |
 | `seatpost` | Seatpost |
 | `pedals` | Pedals |
@@ -124,6 +161,8 @@ The ordered [component-type schema](../data/schemas/component-type.schema.json) 
 | `rear-hub` | Rear Hub |
 
 These are the supported categories. A groupset need not contain every category, and membership must be sourced rather than inferred. In the UI, a missing category means **not yet catalogued**, not proof that the manufacturer never offered it. Additional categories can be added through a schema/documentation change without renaming existing IDs.
+
+[Chains](chains.md) use `type: "chain"`. Known weights require positive integer `specifications.link_count` and `rear_speeds`: the link count identifies the weighed reference, which can differ from the supplied chain length. Unknown weights remain null. Shared chains use multiple sourced groupset memberships, and compatibility alone does not establish membership. The ordered type schema supplies the Chains label to groupset navigation, search and comparison filters, and the generated API/OpenAPI specification.
 
 Standalone brake levers use `brake-levers` and a left/right pair weight with `specifications.weight_basis: "Pair"`. Integrated shift/brake controls remain `shifters`. Brake calipers use `brake-calipers`; see the [caliper contract and source review](brake-calipers.md). Each record identifies `specifications.weight_basis` as `Pair`, `Front` or `Rear`, including unknown weights. A model has one canonical record; separately sourced front/rear weights live in `position_weights.front` and `.rear`, each with its own weight, configuration description and sources. Such records use `weight_basis: "Pair"`; the top-level `weight_g` contains a genuinely sourced complete pair total or null. Never calculate a pair total from these references. Distinct manufacturer model codes and reach variants remain separate. Known weights require `includes_brake_pads: true` and `includes_mounting_bolts: true`. Do not divide pair totals or double individual weights. See the [standalone brake-lever source notes](brake-levers.md) for documented group membership, variants and remaining gaps. BL-A500’s source specifies pairing with BR-A500 brakes and Shimano outer cable.
 
@@ -195,7 +234,7 @@ python3 -m pip install -r scripts/requirements-catalogue.txt
 python3 scripts/check_catalogue.py
 ```
 
-CI validates JSON Schema 2020-12 contracts, known component types, required fields/sources, duplicate JSON keys, globally unique IDs, filename/ID agreement, scoped slugs, and manufacturer/groupset references. Record directories are flat JSON directories; other formats and nested record directories are rejected. Empty directories are valid during initial setup. The catalogue contains 238 groupsets from Shimano, Campagnolo, SRAM and microSHIFT and 1,247 unique components. Alongside [all nine Shimano 105 generations](shimano-105.md), [five Exage road groupsets](exage.md) and RX100 A550, it includes [all five Ultegra series offered in 1990–2009](ultegra.md): 600 Ultegra 6400, 6500, 6600, Ultegra SL and 6700, plus mechanical 6800 and R8000. Shared parts have multiple memberships and one identity. Series coverage does not imply every component variant is catalogued; the Ultegra guide documents dates, weights and remaining gaps.
+CI validates JSON Schema 2020-12 contracts, known component types, required fields/sources, duplicate JSON keys, globally unique IDs, filename/ID agreement, scoped slugs, and manufacturer/groupset references. Record directories are flat JSON directories; other formats and nested record directories are rejected. Empty directories are valid during initial setup. The manufacturer directory contains Shimano, Campagnolo, SRAM, microSHIFT, WHEELTOP and L-TWOO. The catalogue contains 310 groupsets and 2,669 unique components across all six manufacturers; [WHEELTOP and L-TWOO](wheeltop-ltwoo.md) contribute 28 road, gravel and MTB groupsets with 82 components and 79 qualified weights from reviewed manufacturer catalogues. Alongside [all nine Shimano 105 generations](shimano-105.md), [five Exage road groupsets](exage.md) and RX100 A550, it includes [all five Ultegra series offered in 1990–2009](ultegra.md): 600 Ultegra 6400, 6500, 6600, Ultegra SL and 6700, plus mechanical 6800 and R8000. Shared parts have multiple memberships and one identity. Series coverage does not imply every component variant is catalogued; the Ultegra guide documents dates, weights and remaining gaps.
 
 The [catalogue schema](../data/schemas/catalogue.schema.json) validates an aggregate containing `manufacturers`, `groupsets`, and `components` arrays. The loader assembles it from individual files. The Astro static build consumes these records and the same taxonomy. It generates detail pages, a static search index, and a catalogue page with browser-side search/type/riding-category/groupset filters. Search uses the generated page records without database calls. Unknown specifications remain omitted/null; community features are visibly marked as planned.
 
@@ -381,7 +420,7 @@ The [microSHIFT catalogue review](microshift.md) adds the fourth manufacturer, 1
 
 The [Shimano component coverage audit](shimano-component-coverage.md) fills all 57 previously empty Shimano ranges with 141 manufacturer-documented components, three compliant weights and 54 sourced derailleur limits. Every Shimano groupset now has at least one verified component; full inventories remain incomplete.
 
-The [Campagnolo component coverage audit](campagnolo-component-coverage.md) fills all 30 previously empty Campagnolo ranges with 61 additional identities and 13 compliant manufacturer-listed weights. Its [2001 follow-up](campagnolo-component-coverage.md#2001-reference-weight-follow-up) adds another 14 weighted seatpost, headset, bottom-bracket and rear-derailleur references, with exact assembly codes and weighed configurations. Every groupset across all four manufacturers now has at least one sourced component. Complete inventories, brake coverage and many weights still need review.
+The [Campagnolo component coverage audit](campagnolo-component-coverage.md) fills all 30 previously empty Campagnolo ranges with 61 additional identities and 13 compliant manufacturer-listed weights. Its [2001 follow-up](campagnolo-component-coverage.md#2001-reference-weight-follow-up) adds another 14 weighted seatpost, headset, bottom-bracket and rear-derailleur references, with exact assembly codes and weighed configurations. Every catalogued groupset has at least one sourced component. Complete inventories, brake coverage and many weights still need review.
 
 The [inventory and specification gap review](catalogue-gaps.md) expands all 31 one-component groupsets, adds 15 Campagnolo and six SRAM caliper records plus two shared SRAM DUB bottom brackets, and supplies 201 numeric rear-derailleur limit fields. Every existing group now has at least two sourced components. The dated audit lists the 143 rear derailleurs still awaiting one or more limits.
 

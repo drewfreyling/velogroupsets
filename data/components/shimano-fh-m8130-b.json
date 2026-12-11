@@ -26,6 +26,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=13",
       "title": "Shimano 2025–2026 line-up v3.3, PDF page 13: Deore XT M8100 explicitly lists FH-M8130-B",
       "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf#page=35",
+      "title": "Shimano 2021 MTB Product Guide USA, PDF spread 35 / printed pages 67–68: FH-M8130-B rear-hub family: cup-and-cone angular-contact bearings; malformed FH-M8110-BS-BS weight label is not a new model",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -58,6 +63,7 @@
     "through_axle_diameter_mm": 12,
     "rear_speeds": 12,
     "ten_tooth_cog_compatible": true,
-    "maximum_engagement_angle_degrees": 7
+    "maximum_engagement_angle_degrees": 7,
+    "bearing_system": "Cup and cone angular contact"
   }
 }

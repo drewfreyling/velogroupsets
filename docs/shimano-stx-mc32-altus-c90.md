@@ -33,7 +33,7 @@ The tables contain no mass for these exact references. Later CT91/CT92 or other 
 
 ## Complete shifter-set references
 
-The [2006 manual, page 184](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=184) and [page 185](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=185) identify a **Shift Lever Set**. Each exact model column specifies **both triple front and nine-speed rear controls** and distinguishes standalone SL sets from combined ST shift/brake sets. The published assembly figure is therefore used for the complete left/right set. An individual-side figure is never doubled and an ST total is never transferred to SL.
+The [2006 manual, page 184](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=184) and [page 185](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=185) identify a **Shift Lever Set**. Each exact model column specifies **both triple front and nine-speed rear controls** and distinguishes standalone SL sets from combined ST shift/brake sets. The published assembly figure is therefore used for the complete left/right set. An individual-side figure is doubled only when the source explicitly labels it “each” or “per lever”, under the [current weight rules](weights-guidelines.md#shifters); an ST total is not transferred to SL.
 
 | Model | Complete reference | Weight | Source page | Outcome |
 | --- | --- | --- | --- | --- |

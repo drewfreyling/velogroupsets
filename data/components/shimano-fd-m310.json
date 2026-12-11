@@ -35,6 +35,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=224",
       "title": "Shimano 2025 specification handbook, PDF page 224: FD-M310-3, FD-M310-6; maximum chainring teeth: 42T, 48T; mount: Clamp; exact column reference",
       "retrieved_on": "2026-12-04"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=40",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 40: FD-M310-3/6 top-swing reference; existing separate 47.5/50 mm chainline alternatives are retained",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -53,6 +58,7 @@
       42,
       48
     ],
-    "mount": "Clamp"
+    "mount": "Clamp",
+    "swing_type": "Top swing"
   }
 }

@@ -1,0 +1,42 @@
+{
+  "id": "shimano-fc-m371",
+  "slug": "fc-m371",
+  "name": "MTB crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-altus-m2000"
+  ],
+  "type": "crankset",
+  "model_number": "FC-M371",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: Crankset-only FC-M371 weight excluding the bottom bracket, for an identified crank length and chainring combination, remains unknown. The reviewed 2021 entry catalogue identifies this model/configuration but does not publish its weight.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=36",
+    "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 36: FC-M371 manufacturer specifications",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=36",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 36: FC-M371 manufacturer specifications",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=33",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 33: Manufacturer altus-m2000 component lineup lists FC-M371 or its explicitly expanded B2 variant",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "available_chainring_combinations": [
+      "44/32/22T",
+      "48/36/26T"
+    ],
+    "chain_guard_options": [
+      "With",
+      "Without"
+    ]
+  }
+}

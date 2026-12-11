@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "SL-M9100-I",
-  "weight_g": 191,
-  "weight_description": "Calculated pair weight: 74 g (SL-M9100-IL) + 117 g (SL-M9100-IR) = 191 g, using the exact manufacturer side columns in the 2019 edition. Selected double-front, twelve-speed reference; no side is doubled or borrowed from another mount or edition.",
+  "weight_g": 186,
+  "weight_description": "Calculated complete left/right pair: 74 g (SL-M9100-IL) + 112 g (SL-M9100-IR) = 186 g, using both exact side/mount columns in the Shimano 2025–2026 specification handbook v3.5 dated 15 April 2026, PDF page 14 / printed page 11. Selected two-by-twelve configuration. The older 2019 TSS reference was 74 g + 117 g = 191 g; its older figure and citations are retained. No side is doubled or borrowed from another mount or edition.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2019_TRADE_SALES_SUPPORT_MANUAL.pdf#page=328",
     "title": "Shimano 2019 TSS manual, PDF/printed page 328: XTR SL-M9100 band-clamp right 121 g / left 79 g and I-spec EV right 117 g / left 74 g; exact side codes and mounts",
@@ -30,6 +30,21 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=14",
       "title": "Shimano 2025 specification archive, PDF p. 14: exact SL-M9100-IL, SL-M9100-IR control columns; bracket material, clamp bolt material, compatible rear derailleur type, front mode converter, maximum multiple rear shifts, optical gear display, rear instant release, rear multi release, rear two way release, shift cable adjustable, shift main lever material, shift outer casing lever",
       "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=14",
+      "title": "Shimano 2025–2026 specifications v3.5 dated 15 April 2026, PDF page 14 / printed page 11: Exact SL-M9100-R 117 g, SL-M9100-IR 112 g, SL-M9100-L 79 g and SL-M9100-IL 74 g /pc columns",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf#page=14",
+      "title": "Shimano 2021 MTB Product Guide USA, PDF spread 14 / printed pages 25–26: SL-M9100-IR right-control reference 112 g",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf#page=28",
+      "title": "Shimano 2021 MTB Product Guide USA, PDF spread 28 / printed pages 53–54: SL-M9100 left reference: I-SPEC EV 74 g, clamp band 79 g",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -38,7 +53,7 @@
     "left_model": "SL-M9100-IL",
     "right_model": "SL-M9100-IR",
     "left_weight_g": 74,
-    "right_weight_g": 117,
+    "right_weight_g": 112,
     "front_speeds": 2,
     "rear_speeds": 12,
     "mounting_system": "I-spec EV",

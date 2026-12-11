@@ -1,0 +1,48 @@
+{
+  "id": "shimano-fd-m313",
+  "slug": "fd-m313",
+  "name": "Acera/Altus front derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-acera-m360",
+    "shimano-altus-m310"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-M313",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: Complete FD-M313 clamp-mounted front derailleur; the actual weighed clamp size and weight are unknown. The reviewed 2021 entry catalogue identifies this model/configuration but does not publish its weight.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=40",
+    "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 40: FD-M313 manufacturer specifications",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=40",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 40: FD-M313 manufacturer specifications",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=37",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 37: Acera/Altus eight/seven-speed lineup: FD-M313 triple, FD-M315 and FD-TY710 double alternatives",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "available_rear_speeds": [
+      7,
+      8
+    ],
+    "maximum_front_difference_teeth": null,
+    "chainline_mm": 50,
+    "maximum_chainring_teeth": 48,
+    "largest_chainring_options_teeth": [
+      42,
+      48
+    ],
+    "swing_type": "Down swing",
+    "mount": "Clamp",
+    "cable_pull": "Dual pull"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "shimano-fh-m900",
+  "slug": "fh-m900",
+  "name": "XTR rear hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m900"
+  ],
+  "type": "rear-hub",
+  "model_number": "FH-M900",
+  "weight_g": null,
+  "weight_description": "Hub-only weight not yet sourced. The 1993 table explicitly includes quick release in its 454 g figure; no estimated skewer deduction is made.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=10",
+    "title": "Shimano 1993 dealer product manual, PDF/printed page 10: Exact FH-M900 / HB-M900-F dimensions, spoke holes, stainless steel balls and contact sealing; 454 g / 214 g explicitly with quick release; CS-M900-8 P/Q gearing and 332 g P-group reference",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=10",
+      "title": "Shimano 1993 dealer product manual, PDF/printed page 10: Exact FH-M900 / HB-M900-F dimensions, spoke holes, stainless steel balls and contact sealing; 454 g / 214 g explicitly with quick release; CS-M900-8 P/Q gearing and 332 g P-group reference",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 8,
+    "over_locknut_dimension_mm": 135,
+    "axle_length_mm": 146,
+    "axle_diameter_mm": 10,
+    "available_spoke_holes": [
+      28,
+      32,
+      36
+    ],
+    "flange_pitch_circle_diameter_mm": 45,
+    "rim_offset_mm": 6.55,
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Titanium color anodized",
+    "stainless_steel_bearing_balls": true,
+    "hub_seal_type": "Contact",
+    "axle_type": "Quick release"
+  },
+  "weight_excludes_skewers": true
+}

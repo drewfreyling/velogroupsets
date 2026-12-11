@@ -1,0 +1,48 @@
+{
+  "id": "shimano-pd-m828",
+  "slug": "pd-m828",
+  "name": "Saint flat pedal pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-saint-m820"
+  ],
+  "type": "pedals",
+  "model_number": "PD-M828",
+  "weight_g": 553,
+  "weight_description": "Manufacturer-listed average 553 g for the complete left/right PD-M828 flat pedal pair, from the explicit /pair row in the 15 April 2026 handbook. The pedal has twelve pins per side; the mass row does not enumerate pin-length settings or loose accessories.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=305",
+    "title": "Shimano 2025–2026 specifications v3.5 dated 15 April 2026, PDF page 305 / printed page 302: PD-M828: explicit 553 g /pair average, twelve pins per platform and material columns",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=305",
+      "title": "Shimano 2025–2026 specifications v3.5 dated 15 April 2026, PDF page 305 / printed page 302: PD-M828: explicit 553 g /pair average, twelve pins per platform and material columns",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf#page=39",
+      "title": "Shimano 2021 MTB Product Guide USA, PDF spread 39 / printed pages 75–76: PD-M828 platform/pin reference and 553 g mass",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=45",
+      "title": "Shimano 2021 TSS manual, PDF/printed page 45: Saint M820 lineup explicitly lists PD-M828",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "pedal_system": "Flat pedal",
+    "platform_shape": "Concave",
+    "pins_per_side": 12,
+    "pins_adjustable": true,
+    "axle_material": "Chromoly steel",
+    "body_material": "Aluminum",
+    "body_finish": "Anodized",
+    "sealed_mechanism": true,
+    "cartridge_axle": false,
+    "stack_height_mm": 8.2
+  }
+}

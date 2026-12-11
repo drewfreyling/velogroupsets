@@ -11,7 +11,11 @@
   "model_number": "RD-M665M",
   "weight_g": null,
   "weight_description": "Weight unresolved: the same 2025 publication lists 373 g in the XLE 10 table and 379 g in the XLE 11 table for RD-M665M. Both rows describe 10/11-speed medium-cage models without distinguishing the weighed assembly. No figure is selected or averaged.",
-  "technical_document": null,
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=11",
+    "title": "microSHIFT 2025 Drivetrain catalogue, manufacturer-hosted PDF spread 11: RD-M665M exact model and configuration specification table",
+    "retrieved_on": "2026-12-09"
+  },
   "sources": [
     {
       "url": "https://www.bikecatalogs.com/download/5815#page=11",
@@ -22,6 +26,11 @@
       "url": "https://www.bikecatalogs.com/download/5815#page=11",
       "title": "Original microSHIFT 2025 Drivetrain catalogue, archived manufacturer publication, PDF spread 11 / printed page 18: RD-M665M differing XLE 10 mass; shared limits",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=11",
+      "title": "microSHIFT 2025 Drivetrain catalogue, manufacturer-hosted PDF spread 11: RD-M665M exact model and configuration specification table",
+      "retrieved_on": "2026-12-09"
     }
   ],
   "specifications": {

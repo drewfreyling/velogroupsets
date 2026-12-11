@@ -1,0 +1,31 @@
+{
+  "id": "ltwoo-sl-a1100",
+  "slug": "sl-a1100",
+  "name": "SL-A1100 shift controls",
+  "manufacturer_id": "ltwoo",
+  "groupset_ids": [
+    "ltwoo-a9"
+  ],
+  "type": "shifters",
+  "model_number": "SL-A1100",
+  "weight_g": 140,
+  "weight_description": "Single right-hand 1×11 trigger shifter; manufacturer-listed weight in the 2024–2025 catalogue. No left control is included.",
+  "technical_document": {
+    "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=10",
+    "title": "L-TWOO 2024–2025 catalogue, PDF spread 10 / printed pages 15–16: SL-A1100 model identity, range membership, specifications and published weight configuration",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=10",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 10 / printed pages 15–16: SL-A1100 model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 11
+  }
+}

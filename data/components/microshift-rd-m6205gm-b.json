@@ -10,12 +10,21 @@
   "model_number": "RD-M6205GM-B",
   "weight_g": 377,
   "weight_description": "Manufacturer-listed 377 g for the ADVENT X RD-M6205GM-B 1×10 clutch derailleur with steel cage. The aluminum-cage RD-M6205AM-B is a different 302 g reference.",
-  "technical_document": null,
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=6",
+    "title": "microSHIFT 2025 Drivetrain catalogue, manufacturer-hosted PDF spread 6: RD-M6205GM-B exact model and configuration specification table",
+    "retrieved_on": "2026-12-09"
+  },
   "sources": [
     {
       "url": "https://www.bikecatalogs.com/download/5815#page=6",
       "title": "Original microSHIFT 2025 Drivetrain catalogue, archived manufacturer publication, PDF spread 6 / printed page 8: RD-M6205GM-B exact configuration and manufacturer-listed specifications",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=6",
+      "title": "microSHIFT 2025 Drivetrain catalogue, manufacturer-hosted PDF spread 6: RD-M6205GM-B exact model and configuration specification table",
+      "retrieved_on": "2026-12-09"
     }
   ],
   "specifications": {

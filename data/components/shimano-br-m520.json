@@ -25,12 +25,19 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=31",
       "title": "Shimano 1993 dealer product manual, PDF page 31 / printed 31: Exage ES exact inventory: RD-M520-SGS 301 g, GS/SGS limits including 20T front difference, ST-M520 complete 3x7 controls 395 g, FC-M520 170 mm 46/36/26T 706 g, CS-HG70-7 E 12–28T 309 g",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=15",
+      "title": "Shimano 1993 STI manual, PDF page 15 / printed page 14: Exact Exage ES/LT matching lever / cantilever models in the M-System brake combinations",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
     "brake_type": "Cantilever",
     "arm_size": "M",
-    "link_type": "Unit link (dynamic type)"
+    "link_type": "Unit link (dynamic type)",
+    "recommended_lever_model": "ST-M520",
+    "brake_system": "M-System"
   }
 }

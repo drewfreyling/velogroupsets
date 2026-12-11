@@ -10,7 +10,11 @@
   "model_number": "BL-D805",
   "weight_g": 484,
   "weight_description": "Manufacturer-listed 484 g pair weight. Complete left/right DEL-80 pair including bracket covers; 22.2 mm and 23.8 mm clamp options are listed, but the weighed clamp option is not identified. Cable/housing inclusion is unspecified.",
-  "technical_document": null,
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/BL-D805-0421/EV-BL-D805-0421B.pdf",
+    "title": "Shimano BL-D805 DEL-80 exploded view 0421B: exact assembly with separate right and left bracket covers",
+    "retrieved_on": "2026-12-10"
+  },
   "sources": [
     {
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
@@ -21,6 +25,11 @@
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
       "title": "Shimano Bicycle System Components, April 1982, PDF page 143 / printed page 140: Standard Components system-chart continuation: exact Tourney caliper and general brake-lever model options; grouping heading on PDF page 142 / printed page 139",
       "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BL-D805-0421/EV-BL-D805-0421B.pdf",
+      "title": "Shimano BL-D805 DEL-80 exploded view 0421B: exact assembly with separate right and left bracket covers",
+      "retrieved_on": "2026-12-10"
     }
   ],
   "specifications": {

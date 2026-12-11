@@ -1,0 +1,29 @@
+{
+  "id": "shimano-cn-7901",
+  "slug": "cn-7901",
+  "name": "Dura-Ace ten-speed chain",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-dura-ace-7900"
+  ],
+  "type": "chain",
+  "model_number": "CN-7901",
+  "weight_g": 252,
+  "weight_description": "Manufacturer-listed: 252 g for the 114-link, ten-speed CN-7901 chain in the 2012 trade manual. The Dura-Ace 7900 component page describes hollow pins, perforated plates and reshaped inner/outer plates. Joining-pin inclusion is not specified in the weight entry. This reference is not converted to a 116-link or retail-length weight.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=125",
+    "title": "Shimano 2012 Trade Sales Support Manual, PDF/printed page 125: Dura-Ace 7900 component page, CN-7901 ten-speed chain with hollow pins and explicit 252 g at 114 links",
+    "retrieved_on": "2026-12-11"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=125",
+      "title": "Shimano 2012 Trade Sales Support Manual, PDF/printed page 125: Dura-Ace 7900 component page, CN-7901 ten-speed chain with hollow pins and explicit 252 g at 114 links",
+      "retrieved_on": "2026-12-11"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "link_count": 114
+  }
+}

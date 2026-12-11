@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "SL-M9195-R",
-  "weight_g": null,
-  "weight_description": "Weight unresolved: the 2021 manufacturer catalogue lists 119 g and the 2025 catalogue lists 120 g for SL-M9195-R, without identifying a changed weighed assembly. The canonical weight remains unknown.",
+  "weight_g": 120,
+  "weight_description": "Manufacturer-listed 2026 catalogue reference: one complete right-hand SL-M9195-R ADVENT nine-speed trigger shifter without indicator, 120 g. The 2025 catalogue also lists 120 g; the older 2021 catalogue lists 119 g. This is the single right-hand 1× control reference.",
   "technical_document": {
     "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=7",
     "title": "microSHIFT 2025 Drivetrain manufacturer catalogue, PDF spread 7, printed pp. 9–10: SL-M9195-R exact identity, configuration and published specifications",
@@ -25,6 +25,11 @@
       "url": "https://www.microshift.com/wp-content/uploads/2021/04/microSHIFT_Catalog_2021-20210401.pdf#page=6",
       "title": "microSHIFT 2021 Drivetrain manufacturer catalogue, PDF spread 6, printed pp. 7–8: SL-M9195-R 119 g single-right reference",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=10",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 10: exact SL-M9195-R configuration and 120 g; newest dated manufacturer weight reference",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

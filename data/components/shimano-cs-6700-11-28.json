@@ -1,0 +1,54 @@
+{
+  "id": "shimano-cs-6700-11-28",
+  "slug": "cs-6700-11-28",
+  "name": "CS-6700 10-speed 11–28T cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-ultegra-6700",
+    "shimano-ultegra-di2-6770"
+  ],
+  "type": "cassette",
+  "model_number": "CS-6700",
+  "weight_g": 242,
+  "weight_description": "Manufacturer-listed 242 g for the complete CS-6700 10-speed 11–28T cassette, selected from the 15 April 2026 Shimano specification handbook. The full sprocket sequence identifies this configuration; other tooth ranges do not inherit its weight. Lockring inclusion is assumed under the catalogue guidelines.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=174",
+    "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 174 / printed page 171: CS-6700 11–28T 242 g reference and exact sprocket sequence",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=31",
+      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 31 / printed page 58: CS-6700 11–28T complete cassette, full teeth sequence and product code ICS670010128, 242 g",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=174",
+      "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 174 / printed page 171: CS-6700 11–28T 242 g reference and exact sprocket sequence",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=46",
+      "title": "Shimano 2012-2013 line-up chart, PDF page 46: Ultegra Di2 6770 and listed component options",
+      "retrieved_on": "2026-11-09"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "sprocket_range": "11–28T",
+    "sprockets_teeth": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      19,
+      21,
+      24,
+      28
+    ],
+    "cassette_system": "HG",
+    "manufacturer_product_code": "ICS670010128"
+  }
+}

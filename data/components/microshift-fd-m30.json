@@ -8,8 +8,8 @@
   ],
   "type": "front-derailleur",
   "model_number": "FD-M30",
-  "weight_g": 145,
-  "weight_description": "Manufacturer-listed 145 g reference for the 3x8 band-mounted front derailleur, with the documented 34.9 mm clamp. Smaller mounting diameters use optional reducers; no weight is transferred to a direct-mount variant.",
+  "weight_g": 146,
+  "weight_description": "Manufacturer-listed 146 g reference in the 2025 Drivetrain catalogue for the 3×8 FD-M30, 34.9 mm band clamp and dual-pull routing. This newest dated manufacturer reference replaces the 145 g figure in the 2016–2017 catalogue for the same configuration; both source editions are retained.",
   "technical_document": {
     "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=21",
     "title": "microSHIFT 2016–2017 catalogue, printed p. 20 (PDF p. 21): FD-M30: manufacturer specifications",
@@ -25,6 +25,11 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=21",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 20 (PDF p. 21): 34.9 mm clamp, range membership and illustrated assembly",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=13",
+      "title": "microSHIFT 2025 Drivetrain catalogue, manufacturer-hosted PDF spread 13 / printed page 22: FD-M30 34.9 mm band mount, explicit 20T capacity and manufacturer-listed weight",
+      "retrieved_on": "2026-12-09"
     }
   ],
   "specifications": {
@@ -38,6 +43,6 @@
       32,
       22
     ],
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": 20
   }
 }

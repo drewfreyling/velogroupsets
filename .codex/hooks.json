@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "^(apply_patch|Bash)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$(git rev-parse --show-toplevel)/scripts/check-changed.mjs\" --hook",
+            "timeout": 120,
+            "statusMessage": "Checking edited code and OpenTofu"
+          }
+        ]
+      }
+    ]
+  }
+}

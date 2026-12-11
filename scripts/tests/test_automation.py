@@ -8,7 +8,6 @@ import unittest
 from unittest.mock import Mock, patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from check_commits import valid_header
 from infra import CommandFailure, encryption_env, encrypted, failure_summary, inspect_state, plan_key, require_reviewers, review_actions, snapshot, verify_plan
 
 
@@ -126,16 +125,6 @@ class PlanSafetyTests(unittest.TestCase):
         client.get_object.side_effect = ClientError({'Error': {'Code': 'AccessDenied'}}, 'GetObject')
         with self.assertRaises(ClientError):
             snapshot(client, 'staging', '42', '1', 'before-plan')
-
-
-class CommitTests(unittest.TestCase):
-    def test_valid_and_invalid_headers(self):
-        for subject in ('feat(api)!: change response format', 'data(components): add model', 'ci: validate infrastructure'):
-            with self.subTest(subject=subject):
-                self.assertTrue(valid_header(subject))
-        for subject in ('update readme', 'feat:no space', 'fix: ', 'docs(): missing scope', 'feat: first\nsecond'):
-            with self.subTest(subject=subject):
-                self.assertFalse(valid_header(subject))
 
 
 if __name__ == '__main__':

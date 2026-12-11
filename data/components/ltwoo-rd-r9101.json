@@ -1,0 +1,39 @@
+{
+  "id": "ltwoo-rd-r9101",
+  "slug": "rd-r9101",
+  "name": "RD-R9101 rear derailleur",
+  "manufacturer_id": "ltwoo",
+  "groupset_ids": [
+    "ltwoo-erx"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-R9101",
+  "weight_g": 270,
+  "weight_description": "Manufacturer-listed weight for the RD-R9101 long-cage rear derailleur in the 2024–2025 catalogue.",
+  "technical_document": {
+    "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=19",
+    "title": "L-TWOO 2024–2025 catalogue, PDF spread 19 / printed pages 33–34: RD-R9101 model identity, range membership, specifications and published weight configuration",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=19",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 19 / printed pages 33–34: RD-R9101 model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "rear_speeds": [
+      10,
+      11,
+      12
+    ],
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 32,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": null,
+    "pulley_centre_distance_mm": 93,
+    "cage": "Long"
+  }
+}

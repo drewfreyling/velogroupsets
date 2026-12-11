@@ -1,5 +1,7 @@
 # Shimano ’73 Bicycle Parts: original Dura-Ace and catalogue gaps
 
+The [6 December 2026 weight follow-up](catalogue-weights-2026-12-06.md) applies the updated catalogue-set and newest-dated-publication rules. It supersedes the historical unknown-weight decisions below for the explicitly listed resolved records, while retaining configuration limits and source citations.
+
 **Policy follow-up:** the owner approved components without matching technical-document links on 21 November 2026. The [early Shimano import](shimano-early-catalogue-import.md) now adds 34 components from the reviewed 1973/1978 road spreads. The missing-document blocker described in this historical review no longer applies; source identity, membership and weight-configuration requirements still do.
 
 

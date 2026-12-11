@@ -30,15 +30,20 @@
       "url": "https://si.shimano.com/en/pdfs/si/5V50E/SI-5V50E-000-ENG.pdf",
       "title": "Shimano rear derailleur service instructions SI-5V50E",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=97",
+      "title": "Shimano 2008 specification handbook, PDF/printed page 97, table dated 12 February 2007: exact RD-7800 SS column, 16T maximum front difference; adjacent GS and RD-6600 variants remain distinct",
+      "retrieved_on": "2026-12-09"
     }
   ],
   "specifications": {
     "total_capacity_teeth": 29,
     "maximum_sprocket_teeth": 27,
     "minimum_sprocket_teeth": 11,
-    "maximum_front_difference_teeth": 14,
+    "maximum_front_difference_teeth": 16,
     "rear_speeds": 10,
     "cage": "SS",
-    "capacity_notes": "SI-5V50E specifies a 14T maximum front difference for SS; the 2008 consumer catalogue instead lists 16T. This record follows the service instruction."
+    "capacity_notes": "The selected 2008 specification handbook, PDF page 97 (table dated 12 February 2007), explicitly lists a 16T maximum front difference for RD-7800 SS alongside RD-6600 SS. The 2008 consumer catalogue also lists 16T. SI-5V50E instead lists 14T; that differing service-sheet reference is retained rather than silently discarded."
   }
 }

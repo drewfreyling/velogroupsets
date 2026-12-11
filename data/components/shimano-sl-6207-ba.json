@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "SL-6207-BA",
-  "weight_g": null,
-  "weight_description": "Complete left/right SL-6207-BA band A-type friction shifters with 28.6 mm downtube clamp. The June 1984 source lists 63 g for this model without explicitly establishing its complete pair weight basis; no single figure is doubled.",
+  "weight_g": 63,
+  "weight_description": "Manufacturer-listed complete left/right SL-6207-BA 600 EX Band A friction downtube set with 28.6 mm band, 63 g, from the June 1984 catalogue, PDF p. 54 / printed p. 53. The catalogue per-model figure is used as the pair weight for its documented two-lever set.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/SL-6207-0596/EV-SL-6207-0596.pdf",
     "title": "Shimano SL-6207 manufacturer exploded view: exact assembly and replacement parts",
@@ -25,6 +25,11 @@
       "url": "https://drive.google.com/file/d/1sLOMGjcPBzkKLw70IicwaOOS7qI4zAAn/view",
       "title": "Original Shimano technical catalogue, June 1984, PDF page 54 / printed page 53: SL-6207-BA band A model, mount, clamp diameter and unresolved pair weight basis",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1sLOMGjcPBzkKLw70IicwaOOS7qI4zAAn/view",
+      "title": "Original Shimano June 1984 catalogue, PDF p. 54 / printed p. 53: exact SL-6207-BA two-lever model/mount reference, 63 g; catalogue set figure accepted as pair weight",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

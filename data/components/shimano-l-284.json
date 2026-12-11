@@ -8,14 +8,19 @@
   ],
   "type": "shifters",
   "model_number": "L-284",
-  "weight_g": null,
-  "weight_description": "Left/right control pair. The catalogue lists 75 g without an explicit complete-pair weight basis; no side is doubled.",
+  "weight_g": 75,
+  "weight_description": "Manufacturer-listed complete left/right L-284 complete Dura-Ace downtube friction control set, 75 g, from the 1973 catalogue, PDF p. 5 / printed p. 3. The catalogue per-model figure is used as the pair weight for its documented two-lever set.",
   "technical_document": null,
   "sources": [
     {
       "url": "https://drive.google.com/file/d/12pM10q10Sb3kbiDgQqn5LryPQ9ZRhqu2/view",
       "title": "Shimano Bicycle Parts, 1973, PDF page 5",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://drive.google.com/file/d/12pM10q10Sb3kbiDgQqn5LryPQ9ZRhqu2/view",
+      "title": "Original Shimano 1973 catalogue, PDF p. 5 / printed p. 3: exact L-284 two-lever model/mount reference, 75 g; catalogue set figure accepted as pair weight",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

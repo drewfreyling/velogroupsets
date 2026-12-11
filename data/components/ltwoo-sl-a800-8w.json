@@ -1,0 +1,31 @@
+{
+  "id": "ltwoo-sl-a800-8w",
+  "slug": "sl-a800-8w",
+  "name": "SL-A800-8W shift controls",
+  "manufacturer_id": "ltwoo",
+  "groupset_ids": [
+    "ltwoo-a3"
+  ],
+  "type": "shifters",
+  "model_number": "SL-A800-8W",
+  "weight_g": 126,
+  "weight_description": "Single right-hand 1×8 trigger shifter; manufacturer-listed weight in the 2024–2025 catalogue. No left control is included.",
+  "technical_document": {
+    "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=14",
+    "title": "L-TWOO 2024–2025 catalogue, PDF spread 14 / printed pages 23–24: SL-A800-8W model identity, range membership, specifications and published weight configuration",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=14",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 14 / printed pages 23–24: SL-A800-8W model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 8
+  }
+}

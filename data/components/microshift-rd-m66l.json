@@ -11,7 +11,11 @@
   "model_number": "RD-M66L",
   "weight_g": 310,
   "weight_description": "Manufacturer-listed 310 g for RD-M66L, 10/11-speed long cage, no clutch. The XLE 11 and XLE 10 tables agree on this figure; the 40–46T largest-sprocket range is retained separately.",
-  "technical_document": null,
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=11",
+    "title": "microSHIFT 2025 Drivetrain catalogue, manufacturer-hosted PDF spread 11: RD-M66L exact model and configuration specification table",
+    "retrieved_on": "2026-12-09"
+  },
   "sources": [
     {
       "url": "https://www.bikecatalogs.com/download/5815#page=11",
@@ -22,6 +26,11 @@
       "url": "https://www.bikecatalogs.com/download/5815#page=11",
       "title": "Original microSHIFT 2025 Drivetrain catalogue, archived manufacturer publication, PDF spread 11 / printed page 18: RD-M66L XLE 10 reference with the same weight and limits",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=11",
+      "title": "microSHIFT 2025 Drivetrain catalogue, manufacturer-hosted PDF spread 11: RD-M66L exact model and configuration specification table",
+      "retrieved_on": "2026-12-09"
     }
   ],
   "specifications": {

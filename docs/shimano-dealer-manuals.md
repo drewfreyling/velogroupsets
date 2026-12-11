@@ -68,13 +68,13 @@ These links are indexed for later source review; they were not audited as part o
 - [1997 Shimano STI](https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1997_Shimano_STI.pdf) — [Alivio/LX inventory and source-conflict review](shimano-1997-sti.md); seven-speed controls, cassette references and explicit unresolved MC16/MC34 limits
 - [1995 Shimano STI ENG-Spanish Manual](https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1995_Shimano_STI_ENG-Spanish_Manual.pdf) — [Alivio/Acera-X/STX RC inventory review](shimano-1995-sti.md); exact controls, hubs, cantilevers, crank configurations and eight rear-derailleur limits
 - [1994 Shimano STI ENG Spanishl](https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1994_Shimano_STI_ENG_Spanishl.pdf) — [early Alivio/STX/Altus inventory and six-weight review](shimano-1994-sti.md)
-- [1993 Shimano STI](https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf) — [Exage ES/LT inventory and seven-weight review](shimano-1993-sti.md)
+- [1993 Shimano STI](https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf) — [Exage ES/LT inventory and seven-weight review](shimano-1993-sti.md); [XTR/LX/A10-X follow-up](shimano-1993-service-follow-up.md) adds 21 components and 136 specification fields.
 
 ## Original-parts catalogues
 
 These links are indexed for later source review; they were not audited as part of the weight additions below.
 
-- [2021 ORIGINAL PARTS Catalog](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf)
+- [2021 ORIGINAL PARTS Catalog](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf) — [cassette and service-reference review](shimano-2021-original-parts.md): 11 weighed configurations, one dated weight correction and 50 specification fields.
 - [2020 ORIGINAL PARTS Catalog](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2020_ORIGINAL_PARTS_Catalog.pdf)
 - [2019 ORIGINAL PARTS Catalog](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2019_ORIGINAL_PARTS_Catalog.pdf)
 - [2018 ORIGINAL PARTS Catalog](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_ORIGINAL_PARTS_Catalog.pdf)
@@ -111,8 +111,8 @@ These links are indexed for later source review; they were not audited as part o
 
 - [1987 Shimano](https://vintagecannondale.com/cannondale/shimano/1987%20Shimano.pdf)
 - [shimano78](https://vintagecannondale.com/cannondale/shimano/shimano78.pdf)
-- [2021 SHIMANO MTB PRODUCT GUIDE USA](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf)
-- [2021 Entry Catalog ENG v01](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf)
+- [2021 SHIMANO MTB PRODUCT GUIDE USA](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf) — [MTB source review](shimano-2021-mtb-product-guide.md): 17 new components, 85 specification fields and dated XTR control-weight corrections.
+- [2021 Entry Catalog ENG v01](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf) — [entry-level/MTB review](shimano-2021-entry-catalogue.md): 30 new components, 27 specification fields and documented weight limitations.
 - [2021 DC Ebike US 0820h](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_DC_Ebike_US_0820h.pdf)
 - [2020 PRO Catalog](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2020_PRO_Catalog.pdf)
 
@@ -160,7 +160,7 @@ The RD-7800-GS reference does not overwrite the existing RD-7800-SS service-inst
 
 ## Figures withheld and remaining work
 
-ST-R8000, ST-R8070 and ST-R9170 specification rows give individual-side figures in the reviewed tables. That review kept the individual figures separate; the [revised shifter rules](weights-guidelines.md#shifters) now allow labelled totals of separately manufacturer-published matching left/right figures. One side is never doubled. The later [manufacturer source review](manufacturer-source-review.md) establishes ST-R9170’s **320 g pair** directly from the 2020 product entry on p. 132, plus ST-R9120’s **505 g pair** from the 2017 table on p. 335. The [Claris and mechanical control review](claris-and-mechanical-controls.md) subsequently establishes ST-R8000's **438 g pair** from the explicitly labelled pair-weight table in the original Japanese 2020 catalogue. The [pair-weight review](shifter-pair-weight-review.md) now establishes ST-R8070 at **360 g calculated per pair** from separately published 180 g left/right figures. The ST-R9160 marketing line has confusing side/pair wording, but the detailed table on p. 347 explicitly states **127 g/pair**. Its repeated pair value under both side columns is one pair reference, not two weights to add. ST-6870 is likewise explicitly **303.2 g/pair** on that page. Older crank totals that include a bottom bracket remain excluded.
+ST-R8000, ST-R8070 and ST-R9170 specification rows give individual-side figures in the reviewed tables. That review kept the individual figures separate; the [revised shifter rules](weights-guidelines.md#shifters) now allow labelled totals of separately manufacturer-published matching left/right figures. An explicitly labelled “each” or “per lever” shifter figure may now be doubled under the [current weight rules](weights-guidelines.md#shifters); an unlabelled side figure is not doubled. The later [manufacturer source review](manufacturer-source-review.md) establishes ST-R9170’s **320 g pair** directly from the 2020 product entry on p. 132, plus ST-R9120’s **505 g pair** from the 2017 table on p. 335. The [Claris and mechanical control review](claris-and-mechanical-controls.md) subsequently establishes ST-R8000's **438 g pair** from the explicitly labelled pair-weight table in the original Japanese 2020 catalogue. The [pair-weight review](shifter-pair-weight-review.md) now establishes ST-R8070 at **360 g calculated per pair** from separately published 180 g left/right figures. The ST-R9160 marketing line has confusing side/pair wording, but the detailed table on p. 347 explicitly states **127 g/pair**. Its repeated pair value under both side columns is one pair reference, not two weights to add. ST-6870 is likewise explicitly **303.2 g/pair** on that page. Older crank totals that include a bottom bracket remain excluded.
 
 Blank weight cells in the entry-level road tables remain unknown. A model appearing in a newer handbook does not establish that another revision’s weight, gearing or clamp configuration applies. Hub weights still require explicit skewer exclusion. The unreviewed indexed editions and alternative component configurations remain source work; see the [weight guidelines](weights-guidelines.md).
 

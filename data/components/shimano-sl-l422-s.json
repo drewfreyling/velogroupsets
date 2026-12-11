@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "SL-L422-S",
-  "weight_g": null,
-  "weight_description": "Weight not yet sourced for the complete left/right SL-L422-S stem clamp control pair. Mount-specific 95/145 g figures do not explicitly establish a pair basis; neither is doubled or transferred to another mount.",
+  "weight_g": 145,
+  "weight_description": "Complete left/right SL-L422-S friction shifter set, stem-clamp mount: 145 g in the August 1986 Shimano catalogue, PDF page 17. The catalogue depicts the complete two-lever control assemblies and separately identifies 95 g for band A and 145 g for stem mounting. The exact-mount per-model figure is used as the pair weight without doubling; neither figure is transferred to the unweighed braze-on SL-L422-FA.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/SL-L422-0721/EV-SL-L422-0721B.pdf",
     "title": "Shimano SL-L422-S original manufacturer assembly drawing: exact model and replacement parts",
@@ -25,6 +25,11 @@
       "url": "https://drive.google.com/file/d/1xB-btuu8aJkkBD1JzsDKX5ki0wtZ1U9_/view",
       "title": "Original Shimano 1986 catalogue (copyright August 1986), PDF page 17: SL-L422-S component identity, membership and published reference configuration",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1xB-btuu8aJkkBD1JzsDKX5ki0wtZ1U9_/view",
+      "title": "Original Shimano catalogue, August 1986, PDF page 17: SL-L422-S exact-mount 145 g figure and complete shifter set",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

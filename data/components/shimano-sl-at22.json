@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "SL-AT22",
-  "weight_g": null,
-  "weight_description": "Weight not yet sourced for the complete left/right SL-AT22 band friction shifter pair: the catalogue’s figure does not explicitly identify a pair basis; single-lever availability is listed separately. No figure is doubled.",
+  "weight_g": 85,
+  "weight_description": "Manufacturer-listed complete left/right SL-AT22 Altus LT Centeron friction Band-type downtube set with 1 1/8-inch band, 85 g, from the April 1982 catalogue, PDF p. 89 / printed p. 86. The catalogue per-model figure is used as the pair weight for its documented two-lever set.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/SL-AT21_AT22-0371/EV-SL-AT21_AT22-0371A.pdf",
     "title": "Shimano SL-AT22 original manufacturer assembly document: complete model and replacement parts",
@@ -25,6 +25,11 @@
       "url": "https://drive.google.com/file/d/1nhlBEB76WGQO9qj5PtkOyTIPzvBFie6V/view",
       "title": "Original Shimano Bicycle System Components 1981, PDF page 55: SL-AT22 group membership and published reference configuration",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/SL-AT21_AT22-0371/EV-SL-AT21_AT22-0371A.pdf",
+      "title": "Original Shimano April 1982 catalogue, PDF p. 89 / printed p. 86: exact SL-AT22 two-lever model/mount reference, 85 g; catalogue set figure accepted as pair weight",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

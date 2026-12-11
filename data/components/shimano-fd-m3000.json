@@ -30,11 +30,19 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=222",
       "title": "Shimano 2025–2026 specification handbook, PDF page 222: FD-M3000-TS6 table column, front 3 speeds; rear 9 speeds",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=32",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 32: FD-M3000-TS6 construction and stainless-steel adjustment bolts",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
     "maximum_front_difference_teeth": 18,
     "front_speeds": 3,
-    "rear_speeds": 9
+    "rear_speeds": 9,
+    "swing_type": "Top swing",
+    "catalogue_model": "FD-M3000-TS6",
+    "adjustment_bolt_material": "Stainless steel"
   }
 }

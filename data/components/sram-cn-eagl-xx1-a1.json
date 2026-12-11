@@ -1,0 +1,29 @@
+{
+  "id": "sram-cn-eagl-xx1-a1",
+  "slug": "cn-eagl-xx1-a1",
+  "name": "XX1 Eagle chain",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-xx1-eagle"
+  ],
+  "type": "chain",
+  "model_number": "CN-EAGL-XX1-A1",
+  "weight_g": 239,
+  "weight_description": "Manufacturer-listed 239 g for a 114-link, 12-speed XX1 Eagle chain. The product page lists a supplied length of 126 links separately; that is not the length of this weight reference. PowerLock inclusion in the weight is not specified.",
+  "technical_document": {
+    "url": "https://www.sram.com/en/sram/models/cn-eagl-xx1-a1",
+    "title": "SRAM CN-EAGL-XX1-A1 manufacturer product specification: XX1 Eagle chain, 12 speeds, 239 g explicitly based on 114 links; supplied chain length listed separately as 126 links",
+    "retrieved_on": "2026-12-07"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/en/sram/models/cn-eagl-xx1-a1",
+      "title": "SRAM CN-EAGL-XX1-A1 manufacturer product specification: XX1 Eagle chain, 12 speeds, 239 g explicitly based on 114 links; supplied chain length listed separately as 126 links",
+      "retrieved_on": "2026-12-07"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 12,
+    "link_count": 114
+  }
+}

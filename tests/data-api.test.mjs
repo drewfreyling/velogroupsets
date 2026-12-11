@@ -177,6 +177,26 @@ test('OpenAPI supports explicit single right-hand one-by controls while preservi
   assert.equal(pod.model_number,'EC-AXS-POD-D1');assert.match(pod.specifications.reference_configuration,/Hardware supports left or right/);
 });
 
+test('chains are an additive static API type with qualified reference lengths',()=>{
+  assert.ok(read('component-types').data.some(t=>t.id==='chain'&&t.name==='Chains'));
+  const chain=validate('Component',read('components/sram-cn-eagl-gx-a1').data);
+  assert.equal(chain.type,'chain');
+  assert.equal(chain.weight_g,244);
+  assert.deepEqual(chain.specifications,{rear_speeds:12,link_count:114});
+  assert.match(chain.weight_description,/126 links separately/);
+  const check=ajv.compile({$ref:'urn:velogroupsets:api-contract#/components/schemas/Component'});
+  for(const field of ['link_count','rear_speeds']){
+    const invalid=structuredClone(chain);
+    delete invalid.specifications[field];
+    assert.equal(check(invalid),false,field);
+    invalid.specifications[field]=null;
+    assert.equal(check(invalid),false,field);
+  }
+  const unknown=structuredClone(chain);
+  unknown.weight_g=null;unknown.specifications={};
+  assert.equal(check(unknown),true);
+});
+
 test('disc assemblies have additive API types and preserve actual rotor and controller identities',()=>{
   const types=read('component-types').data.map(t=>t.id);
   for(const type of ['disc-brake-caliper','disc-brake-rotor','disc-brake-system'])assert.ok(types.includes(type));

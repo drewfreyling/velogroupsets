@@ -10,7 +10,7 @@
   "type": "pedals",
   "model_number": "PD-M9100",
   "weight_g": 318,
-  "weight_description": "Manufacturer-listed average 318 g for the left/right PD-M9100 SPD pedal pair, from the explicit /pair weight row in the 2025–2026 specification handbook. Selected normal-axle reference; the separately listed 316 g short-axle pair is not used. The handbook notes a supplied 1.0 mm cleat spacer; the weight row does not enumerate cleats or loose accessories.",
+  "weight_description": "Manufacturer-listed average 318 g for the left/right PD-M9100 SPD pedal pair, from the explicit /pair weight row in the 2025–2026 specification handbook. Selected normal-axle reference; the separately listed 316 g short-axle pair is not used. The handbook notes a supplied 1.0 mm cleat spacer; the weight row does not enumerate cleats or loose accessories. The older 2021 MTB Product Guide, PDF spread 37 / printed pages 71–72, lists 314 g per pair for this axle configuration. The selected 318 g is confirmed by the newer 15 April 2026 specification handbook, PDF page 300 / printed page 297; the older figure does not override it.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/PD-M9100-4385/EV-PD-M9100-4385.pdf",
     "title": "Shimano PD-M9100 exploded view: exact pedal model and left/right assemblies",
@@ -41,6 +41,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=300",
       "title": "Shimano 2025–2026 v3.5 specifications, PDF page 300 (printed page 297): exact pedal model, binding, construction, cleat and dimension rows",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf#page=37",
+      "title": "Shimano 2021 MTB Product Guide USA, PDF spread 37 / printed pages 71–72: PD-M9100 older pair-weight references: normal axle 314 g, three-millimetre shorter axle 310 g",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=300",
+      "title": "Shimano 2025–2026 specifications v3.5 dated 15 April 2026, PDF page 300 / printed page 297: PD-M9100 explicit pair weights: normal axle 318 g, short axle 316 g",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

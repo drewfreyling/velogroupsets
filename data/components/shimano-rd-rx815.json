@@ -35,6 +35,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=102",
       "title": "Shimano 2025–2026 specification handbook v3.5 (15 April 2026), PDF page 102 / printed 99: RD-RX815 eleven-speed column, 34T maximum/30T minimum largest sprocket, separate from RX817 and newer RX825",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=33",
+      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 33 / printed page 62: RD-RX815: explicitly listed guide-and-tension replacement pulley pair Y3GE98010; original-equipment pulleys must be checked against the EV",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -44,6 +49,7 @@
     "maximum_front_difference_teeth": 17,
     "reference_configuration": "Manufacturer specification-table reference.",
     "minimum_largest_sprocket_teeth": 30,
-    "rear_speeds": 11
+    "rear_speeds": 11,
+    "replacement_pulley_set_code": "Y3GE98010"
   }
 }

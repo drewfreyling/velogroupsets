@@ -1,0 +1,55 @@
+{
+  "id": "shimano-cs-hg41-8",
+  "slug": "cs-hg41-8",
+  "name": "HG cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-acera-m360",
+    "shimano-altus-m310"
+  ],
+  "type": "cassette",
+  "model_number": "CS-HG41-8",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: Complete 8-speed CS-HG41-8 cassette; the weight for a selected tooth range is unknown. The reviewed 2021 entry catalogue identifies this model/configuration but does not publish its weight.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=42",
+    "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 42: CS-HG41-8 manufacturer specifications",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=42",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 42: CS-HG41-8 manufacturer specifications",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=37",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 37: Manufacturer acera-m360 lineup lists CS-HG41-8",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=37",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 37: Manufacturer altus-m310 lineup lists CS-HG41-8",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=32",
+      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 32 / printed page 60: CS-HG41-8 exact full tooth sequences, with no published mass",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 8,
+    "cassette_system": "HG",
+    "available_sprocket_ranges": [
+      "11–30T",
+      "11–32T",
+      "11–34T"
+    ],
+    "available_sprocket_combinations": [
+      "11–30T: 11-13-15-17-20-23-26-30T",
+      "11–32T: 11-13-15-18-21-24-28-32T",
+      "11–34T: 11-13-15-17-20-23-26-34T"
+    ]
+  }
+}

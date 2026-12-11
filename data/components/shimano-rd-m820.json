@@ -40,6 +40,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=31",
       "title": "Shimano 2025 specification archive, PDF p. 31: RD-M820 front speeds, maximum sprocket options teeth, sprocket reference note",
       "retrieved_on": "2026-12-04"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=33",
+      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 33 / printed page 62: RD-M820: explicitly listed guide-and-tension replacement pulley pair Y5XC98140; original-equipment pulleys must be checked against the EV",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -55,6 +60,7 @@
       28,
       36
     ],
-    "sprocket_reference_note": "The 2025–2026 manufacturer table lists 28T and 36T largest-sprocket references with a mode converter. No mode is selected for this record, so the unconditional largest sprocket remains unknown. Shimano specifies a single front chainring without a numeric front-difference value."
+    "sprocket_reference_note": "The 2025–2026 manufacturer table lists 28T and 36T largest-sprocket references with a mode converter. No mode is selected for this record, so the unconditional largest sprocket remains unknown. Shimano specifies a single front chainring without a numeric front-difference value.",
+    "replacement_pulley_set_code": "Y5XC98140"
   }
 }

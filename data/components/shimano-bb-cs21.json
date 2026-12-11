@@ -25,12 +25,19 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=10",
       "title": "Shimano 1993 STI manual, PDF page 10 / printed 9: Altus A10/A20/C10 front combinations, exact crank and front codes, 110/74 mm or Integrated chainring mounting, separate bottom brackets",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=59",
+      "title": "Shimano 1993 STI manual, PDF page 59 / printed page 57: Named cartridge bottom brackets with cotterless crank installation and TL-UN72 installation tool",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
     "available_spindle_lengths_mm": [
       122.5,
       127.5
-    ]
+    ],
+    "installation_tool": "TL-UN72",
+    "interface": "Square taper"
   }
 }

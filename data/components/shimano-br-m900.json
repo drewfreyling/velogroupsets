@@ -1,0 +1,34 @@
+{
+  "id": "shimano-br-m900",
+  "slug": "br-m900",
+  "name": "XTR cantilever brake pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m900"
+  ],
+  "type": "brake-calipers",
+  "model_number": "BR-M900",
+  "weight_g": null,
+  "weight_description": "Complete front/rear BR-M900 model reference, printed BR-M900-F/R in the 1993 dealer manual. Weight remains unknown pending explicit qualification that pads and mounting bolts are included; the printed 340 g F&R figure is not published as a qualified mass.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=9",
+    "title": "Shimano 1993 dealer product manual, PDF/printed page 9: FC-M900 exact original model: 680 g at 175 mm and 46/36/26T, separately listed BB-UN91/UN90; 48/36/26T option, arm lengths and materials; BB-UN91 separate, PD-M737 450 g/pair, and BR-M900-F/R 340 g without explicit pad/bolt weight qualification",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=9",
+      "title": "Shimano 1993 dealer product manual, PDF/printed page 9: FC-M900 exact original model: 680 g at 175 mm and 46/36/26T, separately listed BB-UN91/UN90; 48/36/26T option, arm lengths and materials; BB-UN91 separate, PD-M737 450 g/pair, and BR-M900-F/R 340 g without explicit pad/bolt weight qualification",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "brake_type": "Cantilever",
+    "profile": "Super low profile",
+    "brake_system": "SLR Plus",
+    "recommended_lever_model": "ST-M900",
+    "material": "Cold-forged aluminum",
+    "spring_tension_adjustable": true
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "shimano-hb-m560-f",
+  "slug": "hb-m560-f",
+  "name": "Deore LX front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-lx-m560"
+  ],
+  "type": "front-hub",
+  "model_number": "HB-M560-F",
+  "weight_g": null,
+  "weight_description": "Hub-only weight not yet sourced. The 221 g manufacturer reference includes quick release. Separate 108 mm quick-release and 142 mm nut-type axle options are not given separate qualified masses.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=23",
+    "title": "Shimano 1994 dealer manual, PDF/printed page 23: FD-M560 bottom-route 31.8 mm band explicitly 121 g; FD-M561 top-route weight not specified; BB-UN51 113 mm 316 g; FH-M560 / HB-M560-F QR-inclusive dimensions and references",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=23",
+      "title": "Shimano 1994 dealer manual, PDF/printed page 23: FD-M560 bottom-route 31.8 mm band explicitly 121 g; FD-M561 top-route weight not specified; BB-UN51 113 mm 316 g; FH-M560 / HB-M560-F QR-inclusive dimensions and references",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "over_locknut_dimension_mm": 100,
+    "axle_diameter_mm": 9,
+    "available_spoke_holes": [
+      32,
+      36
+    ],
+    "flange_pitch_circle_diameter_mm": 38,
+    "axle_configurations": [
+      "Quick release: 108 mm axle",
+      "Nut type: 142 mm axle"
+    ]
+  },
+  "weight_excludes_skewers": true
+}

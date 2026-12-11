@@ -26,11 +26,21 @@
       "url": "https://www.disraeligears.co.uk/site/campagnolo_-_athena_scan_9.html",
       "title": "Campagnolo Athena, April 1989, scan 9 (original manufacturer brochure archived by Disraeli Gears)",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_croce_daune_november_1987_version_scan_5.html",
+      "title": "Original Campagnolo Croce d’Aune brochure, November 1987, scan 5: explicit 18T front-changer capacity, defined as the difference between the two chainrings; C022/C023 mount identities in scan 11",
+      "retrieved_on": "2026-12-09"
+    },
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_athena_scan_5.html",
+      "title": "Original Campagnolo Athena brochure, April 1989, scan 5: explicit 18T front-changer capacity; fixed and adjustable clamp assemblies identified as C022/C023 in scan 9",
+      "retrieved_on": "2026-12-09"
     }
   ],
   "specifications": {
     "mount": "Clamp",
     "clamp_diameter_mm": 28.5,
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": 18
   }
 }

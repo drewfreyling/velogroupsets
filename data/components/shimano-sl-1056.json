@@ -1,0 +1,56 @@
+{
+  "id": "shimano-sl-1056",
+  "slug": "sl-1056",
+  "name": "105 SC eight-speed shifter pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-sc-1055"
+  ],
+  "type": "shifters",
+  "model_number": "SL-1056",
+  "weight_g": 70,
+  "weight_description": "Complete left/right eight-speed SL-1056 shifter set, catalogued as SL-1056-8 with braze-on down-tube mounting: manufacturer-listed 70 g in the Shimano ’97 catalogue (copyright September 1996), PDF/printed page 60. Page 56 explicitly pictures both controls under that model. The per-model set figure is not doubled or transferred from seven-speed SL-1055.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=56",
+    "title": "Shimano 1993 STI manual, PDF page 56 / printed page 54: SL-1056 eight-speed SIS with friction selection; SL-1055 / SL-A550 seven-speed; separate frame installation details",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=56",
+      "title": "Shimano 1993 STI manual, PDF page 56 / printed page 54: SL-1056 eight-speed SIS with friction selection; SL-1055 / SL-A550 seven-speed; separate frame installation details",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=53",
+      "title": "Shimano 1993 STI manual, PDF page 53 / printed page 51: RD-6401 / RD-1056 eight-speed system names SL-1056 among the compatible controls",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4279#page=60",
+      "title": "Original Shimano ’97 manufacturer catalogue (copyright September 1996), PDF/printed page 60: SL-1056-8 eight-speed braze-on down-tube shift lever column, light-action front control and 70 g set reference",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4279#page=56",
+      "title": "Original Shimano ’97 manufacturer catalogue (copyright September 1996), PDF/printed page 56: two separate front/rear controls pictured together and labelled SL-1056-8 in the 105 SC component inventory",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4279#page=94",
+      "title": "Original Shimano ’97 catalogue, PDF page 94 colophon: © September 1996 Shimano Inc., printing code 0996; publication date, not archive or model-year date",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "rear_speeds": 8,
+    "shifting_modes": [
+      "SIS",
+      "Friction"
+    ],
+    "catalogue_model": "SL-1056-8",
+    "mount": "Braze-on",
+    "attachment_position": "Down tube"
+  }
+}

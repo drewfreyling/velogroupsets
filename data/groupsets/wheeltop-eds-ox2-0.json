@@ -1,0 +1,17 @@
+{
+  "id": "wheeltop-eds-ox2-0",
+  "slug": "eds-ox2-0",
+  "name": "EDS OX2.0",
+  "manufacturer_id": "wheeltop",
+  "model_number": "EDS OX2.0",
+  "start_year": 2025,
+  "category": "mtb",
+  "sources": [
+    {
+      "url": "https://www.wheeltopgroup.com/Content/upload/pdf/2022689233/WHEELTOP-EDS-Electronic-Wireless-Shifting-System-Catalogue.pdf#page=47",
+      "title": "WHEELTOP 2025 EDS catalogue v1.2.2, PDF spread 47: EDS OX2.0 named range and component inventory",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "generation": "Documented 2025 catalogue availability, not a claim of first introduction. Component records retain the exact model revision and published configuration."
+}

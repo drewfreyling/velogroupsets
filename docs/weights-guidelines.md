@@ -10,6 +10,8 @@ Use these rules when adding or correcting catalogue weights. Each weight must de
 - For your own measurement, weigh clean, dry components and describe the scale's resolution. Do not report more precision than the evidence supports.
 - Do not guess missing weights, divide a combined weight between parts or estimate deductions for excluded hardware. A source must establish the required configuration. Use explicit `weight_g: null` with an explanation whenever a compliant weight is not sourced; keep the component record and its stable identity.
 
+**When the same manufacturer lists different weights for an identical model and configuration in dated publications, use the figure from the newest dated publication.** Name the older figures and their publication dates or editions in `weight_description`, and keep their source citations. Undated manufacturer web pages, retailer pages and reviews never override a dated manufacturer publication. A retrieval date or webpage crawl date is not a publication date. Do not apply this precedence across different model revisions, mounts, dimensions, inclusions or configurations. If conflicting figures are in the same dated publication and their configurations cannot be distinguished, keep the weight unknown.
+
 ## Cranksets
 
 **Crankset weights must exclude the bottom bracket and state the crank length in millimetres and the size of every chainring in teeth.** For example, specify 170 mm and 50/34T for a double or 50/39/30T for a triple. Record bottom brackets separately and describe any other included hardware that affects the weight.
@@ -42,15 +44,25 @@ Catalogue shifter sets represent complete left/right pairs, including records wi
 
 **Exception: a genuine single right-hand control for a 1× drivetrain is one shifter, not an incomplete pair.** Use `weight_basis: "Single"`, `control_side: "Right"`, `front_speeds: 1` and an integer `rear_speeds` (at least 2), even when its weight is unknown. Identify the exact model, hand, speeds and included clamp/hardware in the description, supported by the manufacturer. This covers single MTB rear-shift controls; it does not turn one side of a two-lever set into a pair or apply to standalone brake levers. Ambidextrous electronic controllers need a sourced right-hand configuration before using this exception.
 
-Use a measured or manufacturer-published pair weight when available. **You may also add separately manufacturer-published left and right weights for the exact matching controls and configuration.** Cite both figures, state the addition in `weight_description`, and clearly label the pair total as calculated from manufacturer side weights. For example: “Calculated pair weight: 249 g left + 251 g right = 500 g.” Do not double one side's figure, substitute a different model or variant, mix incompatible accessory configurations, or infer a missing side.
+**Accept a catalogue's per-model figure as the pair weight when that model is catalogued as a left/right set.** The weight row does not also need to say “pair”. Cite the evidence identifying the set and its exact model/mount; do not transfer a figure between neighbouring models or mounts. Keep `weight_basis: "Pair"` and explain the catalogue set reference in `weight_description`.
 
-For a calculated pair, retain `weight_basis: "Pair"`, use `weight_method: "Sum of manufacturer side weights"`, and record both `left_model` / `right_model` and positive `left_weight_g` / `right_weight_g` in `specifications`. The validator requires distinct side model references and checks that `weight_g` equals their sum. Each source must establish its side's actual configuration; validation cannot verify the publication itself. Directly published or measured pair totals do not need calculation fields. Genuine single right-hand 1× controls keep their existing single-control basis.
+**When the manufacturer explicitly labels a shifter figure “each” or “per lever”, it may be doubled for the left/right pair.** Label the result as calculated, retain the original figure and the multiplication in `weight_description`, and record `weight_method: "Twice manufacturer per-lever weight"` and positive `per_lever_weight_g` with `weight_basis: "Pair"`. The validator checks that the pair total is twice that input. Do not double an already published set/pair total, an unlabeled individual-side figure, a hydraulic brake-system assembly or a genuine single right-hand 1× control. This permission applies to shifters; standalone brake-lever and caliper rules below are unchanged.
+
+**You may also add separately manufacturer-published left and right weights for the exact matching controls and configuration.** Cite both figures, state the addition in `weight_description`, and clearly label the pair total as calculated from manufacturer side weights. For example: “Calculated pair weight: 249 g left + 251 g right = 500 g.” Do not substitute a different model or variant, mix incompatible accessory configurations, or infer a missing side from an unlabelled figure.
+
+For a pair calculated from separate side weights, retain `weight_basis: "Pair"`, use `weight_method: "Sum of manufacturer side weights"`, and record both `left_model` / `right_model` and positive `left_weight_g` / `right_weight_g` in `specifications`. The validator requires distinct side model references and checks that `weight_g` equals their sum. Each source must establish its side's actual configuration; validation cannot verify the publication itself. Directly published, catalogue-set or measured pair totals do not need calculation fields. Genuine single right-hand 1× controls keep their existing single-control basis.
 
 The [19 November 2026 pair-weight review](shifter-pair-weight-review.md) records the existing pairs filled under this rule and the remaining source/configuration gaps.
 
 ## Standalone brake levers
 
 **Standalone brake levers are recorded as a left/right pair**, separately from brake calipers and integrated shift/brake controls. Use a published or measured pair weight, identify the model and lever style, and describe included cables or other hardware where the source establishes it. Do not double an individual lever weight. Known weights require `specifications.weight_basis: "Pair"`; use null when a compliant pair weight is unavailable.
+
+## Chains
+
+**Chain weights must identify the reference link count and speed rating.** Use positive integer `specifications.link_count` and `rear_speeds` for a known weight, and state both in `weight_description`. The link count describes the weighed chain, not every retail length offered for the model. For example, a manufacturer can sell a 126-link chain while publishing its weight at 114 links; retain the 114-link reference without scaling it.
+
+Describe joining-link or connecting-pin inclusion when the manufacturer establishes it; otherwise leave it unspecified. Do not assume that supplied connectors are included in a published weight, infer a missing chain length, or add/subtract an undocumented connector weight. Use `weight_g: null` when a qualified reference is unavailable. See [chain sources and coverage](chains.md).
 
 ## Cassettes
 
@@ -96,6 +108,7 @@ For a known `weight_g`, the following `specifications` fields identify the actua
 | Bottom bracket | `interface`; square-taper assemblies also require positive `spindle_length_mm` |
 | Shifter sets / standalone brake levers | `weight_basis: "Pair"` |
 | Calculated shifter pairs | `weight_basis: "Pair"`, `weight_method: "Sum of manufacturer side weights"`, distinct non-empty `left_model` / `right_model`, positive `left_weight_g` / `right_weight_g`; `weight_g` equals their sum |
+| Calculated pairs from an explicit each/per-lever figure | `weight_basis: "Pair"`, `weight_method: "Twice manufacturer per-lever weight"`, positive `per_lever_weight_g`; `weight_g` equals twice that input |
 | Single right-hand 1× shifters | `weight_basis: "Single"`, `control_side: "Right"`, `front_speeds: 1`, integer `rear_speeds` ≥ 2 |
 | Rim-brake calipers | `weight_basis: "Pair"`, `"Front"` or `"Rear"`; `includes_brake_pads: true` and `includes_mounting_bolts: true` |
 | Front derailleur | `mount: "Braze-on"`, `"Clamp"` or `"Direct mount"`; clamp weights require positive `clamp_diameter_mm` or a two-value increasing `clamp_diameter_range_mm` for one documented band |

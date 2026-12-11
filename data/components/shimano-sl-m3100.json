@@ -1,0 +1,47 @@
+{
+  "id": "shimano-sl-m3100",
+  "slug": "sl-m3100",
+  "name": "Alivio shifter pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-alivio-m3100"
+  ],
+  "type": "shifters",
+  "model_number": "SL-M3100",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: Complete left/right SL-M3100 control pair; select the double or triple left control and the nine-speed right control. The reviewed 2021 entry catalogue identifies this model/configuration but does not publish its weight.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=30",
+    "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 30: SL-M3100 manufacturer specifications",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=30",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 30: SL-M3100 manufacturer specifications",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=29",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 29: Alivio M3100 double and triple lineups list SL-M3100",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": [
+      2,
+      3
+    ],
+    "rear_speeds": 9,
+    "control_type": "RAPIDFIRE PLUS",
+    "right_model": "SL-M3100-R",
+    "left_models": [
+      "SL-M3100-L",
+      "SL-M3100-2L"
+    ],
+    "front_control_variants": "SL-M3100-L: triple with optical gear display; SL-M3100-2L: double. Select the matching left control.",
+    "maximum_multiple_rear_shifts": 3,
+    "rear_optical_gear_display": true
+  }
+}

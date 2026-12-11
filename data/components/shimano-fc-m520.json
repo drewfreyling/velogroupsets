@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=10",
       "title": "Shimano 1993 STI technical manual, PDF page 10 / printed 9: named Exage ES/LT front drive: exact M520/M320 cranks, normal/top-route front models, triple controls, bands, 46/36/26T and separate bottom brackets",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=10",
+      "title": "Shimano 1993 STI manual, PDF page 10 / printed page 9: FD-M560 / FD-M561 exact Deore LX triple front-drive models, cable routes, 38–58 mm stroke, 66–69 degree frame angle; distinct FC-M560 and BB-UN51/LP30/LP20 combinations",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -44,6 +49,18 @@
       110,
       74
     ],
-    "includes_bottom_bracket": false
+    "includes_bottom_bracket": false,
+    "rear_speeds": 7,
+    "material": "Light alloy",
+    "pedal_thread": "BC 9/16 × 20 TPI",
+    "compatible_bottom_brackets": [
+      "BB-UN51",
+      "BB-LP30",
+      "BB-LP20"
+    ],
+    "chainline_options_mm": [
+      47.5,
+      50
+    ]
   }
 }

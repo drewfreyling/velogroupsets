@@ -1,6 +1,6 @@
 # Campagnolo front-derailleur limits and Shimano specification follow-up
 
-The original **1 December 2026** review added **68 specification values across 28 existing records**, including **23 Campagnolo maximum front chainring differences** and the requested **FD-7900 front/rear speed counts** plus **FD-3400 gearing and mounting options**. The [3 December follow-up](#3-december-technical-manual-and-weight-follow-up) resolves four more capacities and fills four existing weight gaps. Campagnolo front-derailleur coverage is now **27 sourced canonical limits and 13 unresolved records**, out of 40.
+The original **1 December 2026** review added **68 specification values across 28 existing records**, including **23 Campagnolo maximum front chainring differences** and the requested **FD-7900 front/rear speed counts** plus **FD-3400 gearing and mounting options**. The [3 December follow-up](#3-december-technical-manual-and-weight-follow-up) resolves four more capacities and fills four existing weight gaps. Subsequent reviews, including the [9 December brochure follow-up](#9-december-original-brochure-follow-up), bring Campagnolo front-derailleur coverage to **31 sourced canonical limits and nine unresolved records**, out of 40.
 
 Original manufacturer specification pages were checked by group, mount, STD/S2/EPS variant and publication edition. Existing IDs, memberships, primary technical documents, weights and weight configurations are preserved. Existing capacity fields remain in the public API alongside the canonical maximum; no field is renamed or removed. No capacity is calculated from supplied crankset rings.
 
@@ -86,8 +86,23 @@ The Wireless front-derailleur weight page does **not** state battery inclusion. 
 
 Source review on 3 December 2026 used live manufacturer product pages and the downloaded original 2022 catalogue, including visual checks of its weight-reference and model-code tables. The capacity manuals' complete first-page specification and compatibility tables were reviewed in indexed manufacturer PDF content; direct downloads from those media endpoints returned HTTP 503 here. The citations retain the original manufacturer URLs. No facts from unseen manual pages are adopted.
 
+## 9 December original-brochure follow-up
+
+The original [November 1987 Croce d’Aune brochure, scan 5](https://www.disraeligears.co.uk/site/campagnolo_-_croce_daune_november_1987_version_scan_5.html) explicitly states **“Front changer capacity = (D − C) = 18”**, with D and C identifying the two front chainrings. The [April 1989 Athena brochure, scan 5](https://www.disraeligears.co.uk/site/campagnolo_-_athena_scan_5.html) gives the same explicit **18T** front-changer capacity alongside its front-derailleur description.
+
+The model mapping comes from the existing parts references: [Croce d’Aune scan 11](https://www.disraeligears.co.uk/site/campagnolo_-_croce_daune_november_1987_version_scan_11.html) and [Athena scan 9](https://www.disraeligears.co.uk/site/campagnolo_-_athena_scan_9.html) list **C022** as the fixed 28.5 mm clamp and **C023** as the adjustable 28–33 mm clamp. Both are already shared between those two groupsets in the catalogue.
+
+| Existing record | Existing field filled |
+| --- | --- |
+| [C022](../data/components/campagnolo-c022.json) | `maximum_front_difference_teeth`: **18** |
+| [C023](../data/components/campagnolo-c023.json) | `maximum_front_difference_teeth`: **18** |
+
+The capacity is read directly from the manufacturer’s front-changer row, not calculated from chainring options. It is not copied into the independent rear-derailleur front-difference field. The brochures’ original scans were visually reviewed and their archive pages retrieved on 9 December 2026; both editions are retained as citations. Existing weights, mounts, clamp dimensions, memberships and technical-document links remain unchanged, with no fields or schema changes.
+
+The 1982 Olympic catalogue’s printed page 9 gives different recommended adjacent-chainring differentials for touring, road racing and criterium racing. It does not establish a single unconditional limit for the older Nuovo Record and Nuovo Gran Sport records, so those maxima remain unknown.
+
 ## Remaining Campagnolo limits
 
-The 13 unresolved models retain null canonical maxima:
+The nine unresolved models retain null canonical maxima:
 
-`0104007`, `1005/2`, `3600/NT`, `C022`, `C023`, `FD-11SMI`, `FD-41SVL`, `FD02-SR13WRL`, `FD03-RE13WRL`, `FD19-SR12BEPS`, `FD23-SR12WRL`, `FDI01SAV`, `FDSRS-2WL`.
+`0104007`, `1005/2`, `3600/NT`, `FD02-SR13WRL`, `FD03-RE13WRL`, `FD19-SR12BEPS`, `FD23-SR12WRL`, `FDI01SAV`, `FDSRS-2WL`.

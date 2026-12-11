@@ -1,0 +1,39 @@
+{
+  "id": "shimano-cn-5701",
+  "slug": "cn-5701",
+  "name": "105 double ten-speed chain",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-5700"
+  ],
+  "type": "chain",
+  "model_number": "CN-5701",
+  "weight_g": 267,
+  "weight_description": "Manufacturer-listed: 267 g for the 114-link, ten-speed CN-5701 chain in the 2014 Bicycle Components USA catalogue, explicitly used with FC-5700/5750 doubles. The 2013 and 2012 trade manuals give the same 267 g at 114 links. The triple uses the separately identified CN-5600. Joining-pin inclusion is not specified; no link-count conversion is performed.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2014_Bicycle_Components_usa.pdf#page=130",
+    "title": "Shimano 2014 Bicycle Components USA catalogue, PDF page 130: CN-5701 for FC-5700/5750 doubles, explicitly 267 g at 114 links",
+    "retrieved_on": "2026-12-11"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2014_Bicycle_Components_usa.pdf#page=130",
+      "title": "Shimano 2014 Bicycle Components USA catalogue, PDF page 130: CN-5701 for FC-5700/5750 doubles, explicitly 267 g at 114 links",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2013_Trade_Sales_Support_Manual.pdf#page=119",
+      "title": "Shimano 2013 Trade Sales Support Manual, PDF page 119 / printed 121: CN-5701 for FC-5700/5750 doubles, 267 g at 114 links",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=145",
+      "title": "Shimano 2012 Trade Sales Support Manual, PDF/printed page 145: CN-5701 for FC-5700/5750 doubles, 267 g at 114 links",
+      "retrieved_on": "2026-12-11"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "link_count": 114
+  }
+}

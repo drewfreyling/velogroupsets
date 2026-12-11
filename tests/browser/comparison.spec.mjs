@@ -4,6 +4,28 @@ const ids = ['shimano-rd-r7000-gs', 'shimano-rd-r8000-gs'];
 const address = selected => '/compare/?' + new URLSearchParams({ ids: selected.join(',') });
 const row = (page, label) => page.locator('#comparison-table tbody tr').filter({ has: page.getByRole('rowheader', { name: label, exact: true }) });
 
+test('sharing is a compact action beside clear and copies the selected URL without showing a URL field', async ({page}) => {
+  await page.addInitScript(() => Object.defineProperty(navigator, 'clipboard', {
+    value: {writeText: async value => { window.__comparisonCopied = value; }},
+  }));
+  await page.goto(address(ids));
+  const actions = page.getByRole('group', {name:'Comparison actions',exact:true});
+  const copy = actions.getByRole('button', {name:'Copy comparison link',exact:true});
+  const clear = actions.getByRole('button', {name:'Clear comparison',exact:true});
+  await expect(copy).toBeVisible();
+  await expect(clear).toBeVisible();
+  await expect(page.getByLabel('Comparison link', {exact:true})).toBeHidden();
+  await copy.click();
+  await expect.poll(() => page.evaluate(() => window.__comparisonCopied)).toBe(page.url());
+  await expect(page.locator('#comparison-copy-status')).toHaveText('Comparison link copied.');
+  await expect(page.getByLabel('Comparison link', {exact:true})).toBeHidden();
+  await clear.click();
+  await expect(copy).toBeHidden();
+  await expect(clear).toBeHidden();
+  await expect(page.locator('#comparison-copy-status')).toBeHidden();
+  await expect(page.getByLabel('Comparison link', {exact:true})).toBeHidden();
+});
+
 test('saved comparisons focus search after the catalogue arrives and allow typing without a click', async ({page}) => {
   await page.addInitScript(selected => localStorage.setItem('velogroupsets-comparison', JSON.stringify(selected)), ids);
   let release;
@@ -136,6 +158,7 @@ test('comparison works with blocked storage and clipboard and keeps table scroll
   await page.getByLabel('Find components to compare').fill('RD-R8000-GS');
   await page.getByRole('button', { name: 'Add RD-R8000-GS to comparison', exact: true }).click();
   await expect(page.locator('#comparison-status')).toHaveText('2 of 4 components selected. 2 loaded.');
+  await expect(page.getByLabel('Comparison link', { exact: true })).toBeHidden();
   await page.getByRole('button', { name: 'Copy comparison link', exact: true }).click();
   await expect(page.getByLabel('Comparison link', { exact: true })).toBeFocused();
   await expect(page.locator('#comparison-copy-status')).toContainText('Select and copy');

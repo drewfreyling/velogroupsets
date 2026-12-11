@@ -8,8 +8,8 @@
   ],
   "type": "cassette",
   "model_number": "CS-EG106",
-  "weight_g": null,
-  "weight_description": "Weight unresolved: 2026 catalogue 417 g versus manufacturer product page 436 g. The manufacturer sources do not identify a different weighed configuration; neither figure is selected.",
+  "weight_g": 417,
+  "weight_description": "Manufacturer-listed 2026 catalogue reference: CS-EG106 ten-speed 11–48T cassette, 417 g. The undated manufacturer product page lists 436 g; it does not override the dated 2026 publication.",
   "technical_document": {
     "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=8",
     "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 8: CS-EG106 11–48T exact gearing, range and weight reference",
@@ -25,6 +25,11 @@
       "url": "https://www.microshift.com/models/cs-eg106-11-48t/",
       "title": "microSHIFT CS-EG106 manufacturer conflicting weight reference: 2026 catalogue 417 g versus manufacturer product page 436 g",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=8",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 8: exact CS-EG106 configuration and 417 g; newest dated manufacturer weight reference",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

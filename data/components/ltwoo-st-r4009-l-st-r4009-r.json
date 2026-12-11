@@ -1,0 +1,36 @@
+{
+  "id": "ltwoo-st-r4009-l-st-r4009-r",
+  "slug": "st-r4009-l-st-r4009-r",
+  "name": "ST-R4009-L / ST-R4009-R shifter pair",
+  "manufacturer_id": "ltwoo",
+  "groupset_ids": [
+    "ltwoo-r5"
+  ],
+  "type": "shifters",
+  "model_number": "ST-R4009-L / ST-R4009-R",
+  "weight_g": 550,
+  "weight_description": "Calculated complete left/right control pair: ST-R4009-L 275 g + ST-R4009-R 275 g = 550 g, using the separately labelled manufacturer side weights in the 2024–2025 catalogue. Hydraulic brake/shift levers only; calipers, hoses and rotors are not part of this control weight.",
+  "technical_document": {
+    "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=25",
+    "title": "L-TWOO 2024–2025 catalogue, PDF spread 25 / printed pages 45–46: ST-R4009-L / ST-R4009-R model identity, range membership, specifications and published weight configuration",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=25",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 25 / printed pages 45–46: ST-R4009-L / ST-R4009-R model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "weight_method": "Sum of manufacturer side weights",
+    "left_model": "ST-R4009-L",
+    "right_model": "ST-R4009-R",
+    "left_weight_g": 275,
+    "right_weight_g": 275,
+    "front_speeds": 2,
+    "rear_speeds": 9,
+    "braking_mode": "Hydraulic"
+  }
+}

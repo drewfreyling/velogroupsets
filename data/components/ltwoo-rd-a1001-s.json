@@ -1,0 +1,35 @@
+{
+  "id": "ltwoo-rd-a1001-s",
+  "slug": "rd-a1001-s",
+  "name": "RD-A1001-S rear derailleur",
+  "manufacturer_id": "ltwoo",
+  "groupset_ids": [
+    "ltwoo-a7"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-A1001-S",
+  "weight_g": 313,
+  "weight_description": "Manufacturer-listed weight for the RD-A1001-S short-cage rear derailleur in the 2024–2025 catalogue.",
+  "technical_document": {
+    "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=11",
+    "title": "L-TWOO 2024–2025 catalogue, PDF spread 11 / printed pages 17–18: RD-A1001-S model identity, range membership, specifications and published weight configuration",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=11",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 11 / printed pages 17–18: RD-A1001-S model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "rear_speeds": 10,
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 38,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": null,
+    "pulley_centre_distance_mm": 63,
+    "cage": "Short"
+  }
+}

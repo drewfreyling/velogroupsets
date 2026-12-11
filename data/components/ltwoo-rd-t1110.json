@@ -1,0 +1,35 @@
+{
+  "id": "ltwoo-rd-t1110",
+  "slug": "rd-t1110",
+  "name": "RD-T1110 rear derailleur",
+  "manufacturer_id": "ltwoo",
+  "groupset_ids": [
+    "ltwoo-t9"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-T1110",
+  "weight_g": 282,
+  "weight_description": "Manufacturer-listed weight for the RD-T1110 long-cage rear derailleur in the 2024–2025 catalogue.",
+  "technical_document": {
+    "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=5",
+    "title": "L-TWOO 2024–2025 catalogue, PDF spread 5 / printed pages 5–6: RD-T1110 model identity, range membership, specifications and published weight configuration",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=5",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 5 / printed pages 5–6: RD-T1110 model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "rear_speeds": 11,
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 50,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": null,
+    "pulley_centre_distance_mm": 83,
+    "cage": "Long"
+  }
+}

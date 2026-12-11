@@ -1,0 +1,17 @@
+{
+  "id": "ltwoo-t3",
+  "slug": "t3",
+  "name": "T3",
+  "manufacturer_id": "ltwoo",
+  "model_number": "T3",
+  "start_year": 2024,
+  "category": "mtb",
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=7",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 7 / printed pages 9–10: T3 named range and component inventory",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "generation": "Documented 2024 catalogue availability, not a claim of first introduction. Component records retain the exact model revision and published configuration."
+}

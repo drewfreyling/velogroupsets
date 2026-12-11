@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "EP00-DA09CG",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: no compliant weight for this complete assembly and reference configuration has been established.",
+  "weight_g": 399,
+  "weight_description": "Complete left/right nine-speed EP00-DA09CG Daytona Ergopower pair: manufacturer-listed 399 g in the original 2000 catalogue, including cables and pre-lubricated casings and excluding brake-housing ferrules. The matching parts drawing identifies the complete left/right set; the figure is not doubled.",
   "technical_document": {
     "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202000%20-%20Part%20B.pdf#page=15",
     "title": "Original Campagnolo 2000 - Part B spare-parts catalogue, PDF page 15; archived manufacturer publication",
@@ -20,6 +20,11 @@
       "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202000%20-%20Part%20B.pdf#page=15",
       "title": "Original Campagnolo 2000 - Part B spare-parts catalogue, PDF page 15; archived manufacturer publication",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2353#page=28",
+      "title": "Original Campagnolo 2000 product catalogue, PDF spread 28: Daytona Ergopower 399 g with cables and pre-lubricated casings, without brake-housing ferrules; exact paired identity EP00-DA09CG from the matching 2000 spare-parts plate",
+      "retrieved_on": "2026-12-07"
     }
   ],
   "specifications": {

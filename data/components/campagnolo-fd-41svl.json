@@ -8,8 +8,8 @@
   ],
   "type": "front-derailleur",
   "model_number": "FD-41SVL",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: no compliant weight for this complete assembly and reference configuration has been established.",
+  "weight_g": 93,
+  "weight_description": "Manufacturer-listed 93 g for the braze-on FD-41SVL double front derailleur in the 1999 Veloce nine-speed range; no clamp adapter is included.",
   "technical_document": {
     "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=40",
     "title": "Original Campagnolo 1998 - Part A spare-parts catalogue, PDF page 40; archived manufacturer publication",
@@ -20,11 +20,18 @@
       "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=40",
       "title": "Original Campagnolo 1998 - Part A spare-parts catalogue, PDF page 40; archived manufacturer publication",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=31",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 31: Veloce FD-41SVL braze-on double model, 93 g, 15T front difference and 54T maximum chainring; clamp variants have separate codes",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
     "mount": "Braze-on",
     "rear_speeds": 9,
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": 15,
+    "front_speeds": 2,
+    "maximum_chainring_teeth": 54
   }
 }

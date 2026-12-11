@@ -1,0 +1,57 @@
+{
+  "id": "shimano-bb-un91",
+  "slug": "bb-un91",
+  "name": "XTR sealed square-taper bottom bracket",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m900"
+  ],
+  "type": "bottom-bracket",
+  "model_number": "BB-UN91",
+  "weight_g": null,
+  "weight_description": "Weight not yet sourced for an identified spindle-length assembly. The 255 g family figure spans the 107 mm and 113 mm options without identifying a weighed spindle, so neither length inherits it.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=9",
+    "title": "Shimano 1993 dealer product manual, PDF/printed page 9: FC-M900 exact original model: 680 g at 175 mm and 46/36/26T, separately listed BB-UN91/UN90; 48/36/26T option, arm lengths and materials; BB-UN91 separate, PD-M737 450 g/pair, and BR-M900-F/R 340 g without explicit pad/bolt weight qualification",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=9",
+      "title": "Shimano 1993 dealer product manual, PDF/printed page 9: FC-M900 exact original model: 680 g at 175 mm and 46/36/26T, separately listed BB-UN91/UN90; 48/36/26T option, arm lengths and materials; BB-UN91 separate, PD-M737 450 g/pair, and BR-M900-F/R 340 g without explicit pad/bolt weight qualification",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=61",
+      "title": "Shimano 1993 STI manual, PDF page 61 / printed page 59: FD-M900 / FD-M901: triple-only, round-chainring 8–26T difference, 35–55 mm stroke, 66–69 degree frame angle, cable routes, adjustable return spring and named ST-M900 / FC-M900 / BB-UN91 combination",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=59",
+      "title": "Shimano 1993 STI manual, PDF page 59 / printed page 57: Exact BB-UN91 cartridge model and TL-UN72 installation tool",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=60",
+      "title": "Shimano 1993 STI manual, PDF page 60 / printed page 58: BB-UN91 exact spindle/chainline/shell/thread configurations; not weights",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "interface": "Square taper",
+    "available_spindle_lengths_mm": [
+      107,
+      113
+    ],
+    "available_shell_widths_mm": [
+      68,
+      70,
+      73
+    ],
+    "spindle_chainline_configurations": [
+      "107 mm MM107 spindle: 47.5 mm chainline",
+      "113 mm LL113 spindle: 50 mm chainline"
+    ],
+    "sealed_mechanism": true
+  }
+}

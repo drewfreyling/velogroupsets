@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   pull_request:
-    types: [opened, synchronize, reopened, edited, ready_for_review]
+    types: [opened, synchronize, reopened, ready_for_review]
   workflow_dispatch:
   workflow_call:
 
@@ -23,13 +23,10 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.13'
-      - name: Conventional Commits and PR title
-        run: python3 scripts/check_commits.py
       - name: Documentation links and diagrams
         run: python3 scripts/check_docs.py
       - name: Install pinned validation dependencies
@@ -101,6 +98,8 @@ jobs:
           node-version-file: .node-version
           cache: npm
       - run: npm ci --no-audit --no-fund
+      - name: ESLint (Astro, JavaScript and TypeScript)
+        run: npm run lint
       - run: npm run build
       - run: npm test
       - run: npm run worker:check

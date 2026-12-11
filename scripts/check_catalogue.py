@@ -99,6 +99,18 @@ def weight_configuration_errors(component):
     def teeth(values):
         return isinstance(values, list) and bool(values) and all(type(v) is int and v > 0 for v in values)
 
+    per_lever_method = 'Twice manufacturer per-lever weight'
+    if specs.get('weight_method') == per_lever_method or 'per_lever_weight_g' in specs:
+        if kind != 'shifters' or specs.get('weight_basis') != 'Pair':
+            errors.append('a doubled each/per-lever weight requires a shifter Pair')
+        if specs.get('weight_method') != per_lever_method:
+            errors.append('a doubled shifter weight must identify weight_method: Twice manufacturer per-lever weight')
+        per_lever = specs.get('per_lever_weight_g')
+        if not positive(per_lever) or not math.isfinite(per_lever):
+            errors.append('a doubled shifter pair requires a positive finite per_lever_weight_g')
+        elif not math.isclose(component['weight_g'], 2 * per_lever, rel_tol=0, abs_tol=1e-9):
+            errors.append('the shifter pair weight must equal twice its explicit each/per-lever reference')
+
     side_weights = ('left_weight_g', 'right_weight_g')
     pair_sum = 'Sum of manufacturer side weights'
     if specs.get('weight_method') == pair_sum or any(field in specs for field in side_weights):
@@ -111,7 +123,7 @@ def weight_configuration_errors(component):
             if not isinstance(model, str) or not model.strip():
                 errors.append(f'a calculated shifter pair requires its {side}_model')
         if specs.get('left_model') == specs.get('right_model'):
-            errors.append('a calculated shifter pair requires distinct left and right model references, not one side doubled')
+            errors.append('a sum of separate side weights requires distinct left and right model references')
         if not all(positive(specs.get(field)) and math.isfinite(specs[field]) for field in side_weights):
             errors.append('a calculated shifter pair requires positive left_weight_g and right_weight_g')
         elif not math.isclose(component['weight_g'], sum(specs[field] for field in side_weights), rel_tol=0, abs_tol=1e-9):

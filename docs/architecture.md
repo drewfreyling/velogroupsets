@@ -88,7 +88,7 @@ Curated records are JSON files in `data/manufacturers/`, `data/groupsets/`, and 
 
 Groupsets carry a required primary riding category (`road`, `mtb`, `gravel` or `track`); components inherit categories from group memberships. Browsing filters run in the browser over generated assets.
 
-The initial taxonomy is Crankset, Bottom Bracket, Front Derailleur, Rear Derailleur, Shifters, Brake Levers, Brake Calipers, Disc Brake Calipers, Disc Brake Rotors, Disc Brake Systems, Cassettes, Headset, Seatpost, Pedals, Front Hub, and Rear Hub. A groupset need not contain every category; absence of a record means not yet catalogued. Membership and specifications need sources.
+The taxonomy is Crankset, Bottom Bracket, Front Derailleur, Rear Derailleur, Shifters, Brake Levers, Brake Calipers, Disc Brake Calipers, Disc Brake Rotors, Disc Brake Systems, Cassettes, Chains, Headset, Seatpost, Pedals, Front Hub, and Rear Hub. A groupset need not contain every category; absence of a record means not yet catalogued. Membership and specifications need sources. [Chain weights](chains.md) identify the reference link count rather than assuming the supplied chain length was weighed.
 
 See [the catalogue and UI guide](catalogue.md) for schemas, stable type IDs, examples, and validation rules. CI now validates record structure, source formatting, IDs, slugs, filenames, and references offline; the starter Shimano 105 R7000 records and static build now exercise the hierarchy end to end.
 
@@ -204,7 +204,7 @@ Every live plan/apply first probes actual lock contention and release using an i
 
 ### Review and releases
 
-1. Credential-free CI validates Conventional Commits and PR titles, docs, workflows, automation, OpenTofu configuration, mocked resource policies, and a real local locking/encryption probe.
+1. Credential-free CI validates ESLint, docs, workflows, automation, OpenTofu configuration, mocked resource policies, and a real local locking/encryption probe.
 2. A manual infrastructure workflow runs from `main`. Its plan job uses `<environment>-plan` credentials to verify R2 locking, snapshot existing state, generate an encrypted plan and save it privately in R2.
 3. The public job summary exposes only source commit, checksum and resource addresses/actions. Review detailed values privately using the encrypted plan and the secured decryption key.
 4. A plan-and-apply run waits for the `staging` or `production` environment approval. The apply script fails closed if required reviewers are absent or the policy cannot be read.

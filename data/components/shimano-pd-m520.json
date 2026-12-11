@@ -4,7 +4,12 @@
   "name": "SPD pedal pair",
   "manufacturer_id": "shimano",
   "groupset_ids": [
-    "shimano-deore-m6000"
+    "shimano-deore-m6000",
+    "shimano-alivio-m3100",
+    "shimano-acera-m3000",
+    "shimano-altus-m2000",
+    "shimano-acera-m360",
+    "shimano-altus-m310"
   ],
   "type": "pedals",
   "model_number": "PD-M520",
@@ -40,6 +45,26 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=301",
       "title": "Shimano 2025–2026 v3.5 specifications, PDF page 301 (printed page 298): exact pedal model, binding, construction, cleat and dimension rows",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=29",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 29: Alivio M3100 pedal lineup: PD-M520 and PD-M324",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=31",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 31: Acera nine-speed pedal lineup: PD-ME700, PD-M520, PD-M505 and PD-M324",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=33",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 33: Altus M2000 pedal lineup: PD-ME700, PD-M520, PD-M505 and PD-M324",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=37",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 37: Acera/Altus eight/seven-speed pedal lineup: PD-ME700, PD-M520, PD-M505 and PD-M324",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

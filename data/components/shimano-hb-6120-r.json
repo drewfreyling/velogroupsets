@@ -10,12 +10,21 @@
   "model_number": "HB-6120",
   "weight_g": null,
   "weight_description": "The source publishes quick-release hub assembly weights without explicitly excluding the skewer. No skewer deduction is made; the canonical weight remains unknown.",
-  "technical_document": null,
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/HB-6110_6120%20R-0667/EV-HB-6110_6120%20R-0667.pdf",
+    "title": "Shimano HB-6110/HB-6120 rear-hub exploded view 0667: separately named small/large flange models, 5-speed 120 mm and 6-speed 126 mm over-locknut references",
+    "retrieved_on": "2026-12-10"
+  },
   "sources": [
     {
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
       "title": "Shimano Bicycle System Components, April 1982, PDF page 66 / printed page 63: HB-6110 / HB-6120 rear models: 36 holes, quick release; 5-speed 120 mm OLD / 131 mm axle and 6-speed 126 mm OLD / 137 mm axle; skewer-free weight not established",
       "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HB-6110_6120%20R-0667/EV-HB-6110_6120%20R-0667.pdf",
+      "title": "Shimano HB-6110/HB-6120 rear-hub exploded view 0667: separately named small/large flange models, 5-speed 120 mm and 6-speed 126 mm over-locknut references",
+      "retrieved_on": "2026-12-10"
     }
   ],
   "specifications": {

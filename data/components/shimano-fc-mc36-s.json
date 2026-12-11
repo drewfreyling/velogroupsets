@@ -8,8 +8,8 @@
   ],
   "type": "crankset",
   "model_number": "FC-MC36-S",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the table lists a 759 g reference with 170 mm arms and 42/32/22T chainrings, but does not explicitly establish bottom-bracket exclusion. No bottom-bracket weight is deducted.",
+  "weight_g": 759,
+  "weight_description": "Manufacturer-listed FC-MC36-S crankset, 170 mm arms and 42/32/22T chainrings: 759 g in the 1997 dealer manual. This is the named crankset reference in the crankset section; the square-taper bottom-bracket assemblies have separate model, spindle and weight rows. Excludes bottom bracket; no bottom-bracket mass is deducted. The weight entry does not identify whether the available chain guard is fitted.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=32",
     "title": "Shimano 1997 dealer sales/support manual, PDF/printed page 32: FC-MC36-S exact model, STX-RC membership and 170 mm 42/32/22T reference",
@@ -25,6 +25,16 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-MC36-S-1615/EV-FC-MC36-S-1615.pdf#page=1",
       "title": "Shimano manufacturer exploded view STX-RC FC-MC36-S, June 1996: exact chain-guard model and explicit 94 / 58 mm mounting circles",
       "retrieved_on": "2026-11-30"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=32",
+      "title": "Shimano 1997 dealer manual, PDF/printed page 32: exact FC-MC36-S column, 170 mm 42/32/22T crankset 759 g; separate bottom-bracket section, no combined-assembly weight or deduction",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-MC36-S-1615/EV-FC-MC36-S-1615.pdf#page=1",
+      "title": "Shimano FC-MC36-S exploded assembly, June 1996: exact crankset consists of both crank arms, 42/32/22T chainrings and fixing hardware; chain guard is a separate option; bottom bracket is a separate unit",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -38,6 +48,7 @@
     "bolt_circle_diameters_mm": [
       94,
       58
-    ]
+    ],
+    "includes_bottom_bracket": false
   }
 }

@@ -32,6 +32,7 @@
     "maximum_sprocket_teeth": 32,
     "minimum_sprocket_teeth": null,
     "maximum_front_difference_teeth": null,
-    "rear_speeds": 11
+    "rear_speeds": 11,
+    "cage": "Medium"
   }
 }

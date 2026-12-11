@@ -9,7 +9,7 @@
   "type": "cassette",
   "model_number": "CS-M7100-12",
   "weight_g": 534,
-  "weight_description": "Manufacturer average for the complete 12-speed 10–51T cassette; lockring inclusion assumed under catalogue guidelines.",
+  "weight_description": "Manufacturer average for the complete 12-speed 10–51T cassette; lockring inclusion assumed under catalogue guidelines. The 2021 Original Parts catalogue (copyright August 2020), PDF spread 31 / printed page 59, lists the older 540 g figure for the identical 10–51T configuration. The selected 534 g figure is confirmed by the newer Shimano 2025–2026 specification handbook v3.5 dated 15 April 2026, PDF page 63 / printed page 60; the older figure does not override it.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/CS-M7100-4598/EV-CS-M7100-4598B.pdf",
     "title": "CS-M7100 Shimano manufacturer exploded view: complete assembly and family",
@@ -30,6 +30,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=63",
       "title": "Shimano 2025–2026 specifications v3.5, PDF page 63 (printed page 60): exact cassette gearing, chain, spline and construction columns",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=31",
+      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 31 / printed page 59: CS-M7100-12 10–51T: older 540 g reference",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=63",
+      "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 63 / printed page 60: CS-M7100-12 10–51T: selected 534 g reference",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

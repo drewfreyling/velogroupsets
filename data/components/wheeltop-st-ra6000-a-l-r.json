@@ -1,0 +1,45 @@
+{
+  "id": "wheeltop-st-ra6000-a-l-r",
+  "slug": "st-ra6000-a-l-r",
+  "name": "EDS cable brake dual-control lever pair",
+  "manufacturer_id": "wheeltop",
+  "groupset_ids": [
+    "wheeltop-eds-tx",
+    "wheeltop-eds-gex"
+  ],
+  "type": "shifters",
+  "model_number": "ST-RA6000-A-L&R",
+  "weight_g": 349,
+  "weight_description": "Complete left/right dual-control lever set; manufacturer-listed average 349 ±5 g for the L&R model in the 2025 EDS catalogue. Cable-actuated brake controls.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.wheeltopgroup.com/Content/upload/pdf/2022689233/WHEELTOP-EDS-Electronic-Wireless-Shifting-System-Catalogue.pdf#page=31",
+      "title": "WHEELTOP 2025 EDS catalogue v1.2.2, PDF spread 31: ST-RA6000-A-L&R model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://www.wheeltopgroup.com/Content/upload/pdf/2022689233/WHEELTOP-EDS-Electronic-Wireless-Shifting-System-Catalogue.pdf#page=41",
+      "title": "WHEELTOP 2025 EDS catalogue v1.2.2, PDF spread 41: ST-RA6000-A-L&R exact control set in the other documented road/gravel kit",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": [
+      1,
+      2
+    ],
+    "rear_speeds": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "braking_mode": "Cable"
+  }
+}

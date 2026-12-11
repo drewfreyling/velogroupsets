@@ -1,0 +1,43 @@
+{
+  "id": "shimano-pd-m525",
+  "slug": "pd-m525",
+  "name": "Deore LX SPD pedal pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-lx-m560"
+  ],
+  "type": "pedals",
+  "model_number": "PD-M525",
+  "weight_g": 478,
+  "weight_description": "Manufacturer-listed complete left/right PD-M525 SPD pedal pair, 478 g in the 1995 dealer table; the 1993 dealer manual also prints 478 g/pair. Cleat inclusion is not specified.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1995_Shimano_Dealer_Sales_Support_Manual.pdf#page=17",
+    "title": "Shimano 1995 dealer manual, PDF/printed page 17: CS-M900-8 eight-speed P 12–32T and Q 12–28T; 316 g explicitly P group with spacers; exact sprocket sequences in availability table; PD-M737 510 g/pair and PD-M525 478 g/pair",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1995_Shimano_Dealer_Sales_Support_Manual.pdf#page=17",
+      "title": "Shimano 1995 dealer manual, PDF/printed page 17: CS-M900-8 eight-speed P 12–32T and Q 12–28T; 316 g explicitly P group with spacers; exact sprocket sequences in availability table; PD-M737 510 g/pair and PD-M525 478 g/pair",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=27",
+      "title": "Shimano 1993 dealer product manual, PDF/printed page 27: Deore LX PD-M525 exact 478 g pair, cartridge axle, double-sided SPD binding, 31 degree ground clearance and materials",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "pedal_system": "SPD",
+    "binding_surfaces": 2,
+    "pedal_thread": "BC 9/16 × 20 TPI",
+    "body_material": "Aluminum",
+    "body_finish": "Black anodized",
+    "axle_material": "Cro-Mo steel",
+    "cartridge_axle": true,
+    "sealed_mechanism": true,
+    "cleat_retention_adjustable": true,
+    "ground_clearance_angle_degrees": 31
+  }
+}

@@ -27,7 +27,9 @@ Published catalogue records include a Git-derived `last_modified` date, also use
 
 Each component requires a model number, a weight field with an identifying description, and source citations. A matching technical-document link is optional: use `technical_document: null` when unavailable. Linked documents use manufacturer hosts or [explicitly approved archived manufacturer documents](docs/campagnolo-record.md#approved-archived-manufacturer-documents); reviewed original catalogue scans can support records without those links. Known weights are positive grams for a configuration that meets the [weight guidelines](docs/weights-guidelines.md); any component awaiting a compliant sourced weight uses explicit null, displayed as “Not yet sourced”. Hub weights exclude skewers. Groupsets require a model number and a documented start year. Manufacturer pages list groupsets oldest first.
 
-The initial component types are Crankset, Bottom Bracket, Front Derailleur, Rear Derailleur, Shifters, Brake Levers, Brake Calipers, Disc Brake Calipers, Disc Brake Rotors, Disc Brake Systems, Cassettes, Headset, Seatpost, Pedals, Front Hub, and Rear Hub.
+The component types are Crankset, Bottom Bracket, Front Derailleur, Rear Derailleur, Shifters, Brake Levers, Brake Calipers, Disc Brake Calipers, Disc Brake Rotors, Disc Brake Systems, Cassettes, Chains, Headset, Seatpost, Pedals, Front Hub, and Rear Hub.
+
+[Chains](docs/chains.md) have sourced groupset memberships, speed ratings and weights qualified by their reference link count. Shared chains have one canonical record across groupsets.
 
 [Brake calipers](docs/brake-calipers.md) support sourced front/rear pair weights or separate front and rear weights in one model record, including pads and mounting bolts. Unknown weights remain explicit.
 
@@ -39,7 +41,9 @@ The [component comparison tool](docs/comparison.md) selects up to four parts fro
 
 The [design guide](docs/design.md) documents the teal palette, self-hosted Source Sans 3 typography, contrast rules and dark-mode behaviour.
 
-The [Shimano component coverage audit](docs/shimano-component-coverage.md) fills 57 previously empty ranges with 141 sourced components. The [Campagnolo coverage audit](docs/campagnolo-component-coverage.md) adds 61 identities and fills the remaining 30 empty Campagnolo groupsets. The [inventory and specification review](docs/catalogue-gaps.md) adds another 68 identities and 201 derailleur limit fields, including Campagnolo/SRAM calipers and SRAM bottom brackets. Every groupset across all four manufacturers now has at least two sourced components; individual inventories and weights remain incomplete.
+The [Shimano component coverage audit](docs/shimano-component-coverage.md) fills 57 previously empty ranges with 141 sourced components. The [Campagnolo coverage audit](docs/campagnolo-component-coverage.md) adds 61 identities and fills the remaining 30 empty Campagnolo groupsets. The [inventory and specification review](docs/catalogue-gaps.md) adds another 68 identities and 201 derailleur limit fields, including Campagnolo/SRAM calipers and SRAM bottom brackets. Every catalogued groupset has at least two sourced components; individual inventories and weights remain incomplete.
+
+**WHEELTOP** and **L-TWOO** coverage includes 28 road, gravel and MTB groupsets, 82 component records and 79 qualified weights from their official 2025 and 2024–2025 catalogues. See the [source and coverage notes](docs/wheeltop-ltwoo.md) for exact ranges, revisions and remaining gaps.
 
 The [microSHIFT catalogue review](docs/microshift.md) adds 11 road/MTB offerings and 87 components from the manufacturer’s 2016–2017 catalogue, with mount-specific weights, complete shifter pairs and configuration-specific cassettes.
 
@@ -190,6 +194,7 @@ npm run dev
 The Astro development server runs at `http://localhost:4321`. To exercise the production-style Worker routing and asset headers locally:
 
 ```sh
+npm run lint
 npm run build
 npm test
 npm run worker:check
@@ -200,7 +205,9 @@ Wrangler serves the built site at `http://localhost:8787`; `GET /api/health` rep
 
 Set `SITE_URL` during builds to generate environment-specific canonical URLs and `/sitemap.xml`. The sitemap includes the home page, manufacturer index, catalogue and every canonical manufacturer/groupset/component page, with shared components listed once. Production `robots.txt` advertises the sitemap; other builds disallow crawling, and staging/localhost pages retain `noindex`. Normal assets bypass Worker execution. `/api` and `/api/*` run the Worker, with `/api/v1/*` explicitly excluded for the static JSON catalogue. See the [CAA policy](infra/README.md#dns-caa-policy) for certificate-authority DNS records owned by the shared-zone state.
 
-Infrastructure uses OpenTofu 1.13.9 and Cloudflare provider 5.28.1. CI checks Conventional Commits/PR titles, documentation, catalogue schemas/relationships, automation tests, OpenTofu formatting/validation/mocked tests, and workflow syntax. See [the infrastructure guide](infra/README.md) for local check commands, private R2 backend setup, environment configuration, and the manual plan/approval/apply workflow. CI also builds the static site, tests generated links and Worker routing, checks the Wrangler bundle, and runs Playwright in desktop and mobile Chromium configurations.
+Infrastructure uses OpenTofu 1.13.9 and Cloudflare provider 5.28.1. CI checks ESLint, documentation, catalogue schemas/relationships, automation tests, OpenTofu formatting/validation/mocked tests, and workflow syntax. See [the infrastructure guide](infra/README.md) for local check commands, private R2 backend setup, environment configuration, and the manual plan/approval/apply workflow. CI also builds the static site, tests generated links and Worker routing, checks the Wrangler bundle, and runs Playwright in desktop and mobile Chromium configurations.
+
+The [local AI checks guide](docs/local-ai-checks.md) describes the Codex post-edit hook: changed code is linted locally, and Terraform edits receive isolated, backend-free OpenTofu validation. Run `npm run check:changed` manually in other AI clients. Conventional Commits remain required for contributors and AI agents; commit subjects and PR titles are not checked in CI.
 
 ### Browser functionality checks
 

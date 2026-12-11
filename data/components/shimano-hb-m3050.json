@@ -1,0 +1,43 @@
+{
+  "id": "shimano-hb-m3050",
+  "slug": "hb-m3050",
+  "name": "Acera disc-brake front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-acera-m3000",
+    "shimano-acera-m360",
+    "shimano-altus-m310"
+  ],
+  "type": "front-hub",
+  "model_number": "HB-M3050",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: Complete HB-M3050 hub excluding the skewer; no weight for a documented spoke-hole configuration is provided. The reviewed 2021 entry catalogue identifies this model/configuration but does not publish its weight.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=32",
+    "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 32: HB-M3050 manufacturer specifications",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=32",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 32: HB-M3050 manufacturer specifications",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=31",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 31: Acera nine-speed hydraulic-disc lineup lists HB-M3050/FH-M3050",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=37",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 37: Acera/Altus eight/seven-speed hydraulic-disc lineup lists HB-M3050/FH-M3050",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "brake_mount": "Center Lock",
+    "bearing_system": "Adjustable cup and cone",
+    "sealing": "High-quality seals"
+  },
+  "weight_excludes_skewers": true
+}

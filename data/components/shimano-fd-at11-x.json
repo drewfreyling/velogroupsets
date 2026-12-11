@@ -1,0 +1,37 @@
+{
+  "id": "shimano-fd-at11-x",
+  "slug": "fd-at11-x",
+  "name": "Altus A10-X front derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-altus-a10"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-AT11-X",
+  "weight_g": null,
+  "weight_description": "Weight not yet sourced for the exact FD-AT11-X assembly and identified clamp diameter; unsuffixed FD-AT10/FD-AT11 figures are not transferred.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=19",
+    "title": "Shimano 1993 STI manual, PDF page 19 / printed page 18: Altus A10 exact ST-AT10-X / FD-AT10-X / FD-AT11-X / FC-AT10-X combination: E50/40/30T, steel crank, 110/74 mm BCD, 165/170/175 mm arms, separate BBs, triple front, normal/top-route front and 63–66 degree frame angle; no weight or rear indexing count given for X controls",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=19",
+      "title": "Shimano 1993 STI manual, PDF page 19 / printed page 18: Altus A10 exact ST-AT10-X / FD-AT10-X / FD-AT11-X / FC-AT10-X combination: E50/40/30T, steel crank, 110/74 mm BCD, 165/170/175 mm arms, separate BBs, triple front, normal/top-route front and 63–66 degree frame angle; no weight or rear indexing count given for X controls",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "mount": "Clamp",
+    "front_speeds": 3,
+    "cable_route": "Top pull",
+    "maximum_front_difference_teeth": null,
+    "chainstay_angle_range_degrees": [
+      63,
+      66
+    ],
+    "compatible_chain": "Shimano narrow HG",
+    "stroke_reference": "38–54 mm or 38–58 mm; the shared X-model row does not assign these ranges to individual bands."
+  }
+}

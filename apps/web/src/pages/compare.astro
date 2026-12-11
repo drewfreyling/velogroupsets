@@ -23,14 +23,20 @@ import { types } from '../lib/catalogue.mjs';
         </details>
       </section>
       <section class="mt-8" aria-labelledby="comparison-selection-heading">
-        <div class="flex flex-wrap items-center justify-between gap-3"><h2 id="comparison-selection-heading" class="text-2xl">Selected components</h2><button id="comparison-clear-all" class="text-link text-sm" type="button" hidden>Clear comparison</button></div>
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h2 id="comparison-selection-heading" class="text-2xl">Selected components</h2>
+          <div class="flex flex-wrap items-center gap-4" role="group" aria-label="Comparison actions">
+            <button id="comparison-copy" class="text-link text-sm" type="button" hidden>Copy comparison link</button>
+            <button id="comparison-clear-all" class="text-link text-sm" type="button" hidden>Clear comparison</button>
+          </div>
+        </div>
+        <p id="comparison-copy-status" class="mt-2 text-sm text-muted" role="status" hidden></p>
         <p id="comparison-status" role="status" aria-live="polite" class="mt-3 text-muted"></p>
         <p id="comparison-notice" role="status" class="mt-2 text-sm text-muted"></p>
         <ul id="comparison-chosen" class="mt-4 flex flex-wrap gap-3"></ul>
-        <div id="comparison-sharing" class="panel mt-5 p-5" hidden>
+        <div id="comparison-sharing" class="mt-3" hidden>
           <label for="comparison-link" class="text-sm font-semibold">Comparison link</label>
-          <div class="mt-2 flex flex-wrap gap-3"><input id="comparison-link" class="field min-w-0 flex-1 basis-48" type="url" readonly /><button id="comparison-copy" class="button" type="button">Copy comparison link</button></div>
-          <p id="comparison-copy-status" class="mt-2 text-sm text-muted" role="status"></p>
+          <input id="comparison-link" class="field mt-2" type="url" readonly />
         </div>
         <p id="comparison-mixed-types" class="mt-5 rounded-xl bg-selected p-4 text-sm" hidden>These are different component types. Compare the weight bases and configurations as well as the numbers. A comparison does not establish compatibility.</p>
         <label class="mt-6 inline-flex items-center gap-3"><input id="comparison-differences" type="checkbox" class="size-5" />Show only differences</label>

@@ -1,0 +1,40 @@
+{
+  "id": "shimano-cn-6600",
+  "slug": "cn-6600",
+  "name": "Ultegra ten-speed chain",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-ultegra-6600",
+    "shimano-ultegra-6700"
+  ],
+  "type": "chain",
+  "model_number": "CN-6600",
+  "weight_g": 273,
+  "weight_description": "Manufacturer average: 273 g for a 114-link, 10-speed CN-6600 chain in the 2025–2026 specifications v3.5 (15 April 2026). The selected 2025–2026 table identifies this as the HG ten-speed triple reference, with zinc-alloy-plated pin-link plates and gray roller-link plates. The 2012 Ultegra page assigns it to FC-6703 triples. The older 2008 manual lists 280 g at 116 links; that is a different reference length, not an alternative 114-link weight, and no scaling is performed. Joining-link inclusion is not specified in the weight row.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: exact chain models, speed types, plate finishes and average weights explicitly based on 114 links",
+    "retrieved_on": "2026-12-11"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: exact chain models, speed types, plate finishes and average weights explicitly based on 114 links",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=135",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 135: CN-6600 in the Ultegra 6600/6603 component pages; older 280 g figure explicitly refers to 116 links",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=135",
+      "title": "Shimano 2012 Trade Sales Support Manual, PDF/printed page 135: CN-6600 explicitly listed with FC-6703 triple crankset, separately from CN-6701 for doubles",
+      "retrieved_on": "2026-12-11"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "link_count": 114
+  }
+}

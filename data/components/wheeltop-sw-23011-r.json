@@ -1,0 +1,37 @@
+{
+  "id": "wheeltop-sw-23011-r",
+  "slug": "sw-23011-r",
+  "name": "SW-23011-R shift controls",
+  "manufacturer_id": "wheeltop",
+  "groupset_ids": [
+    "wheeltop-eds-ox2-0"
+  ],
+  "type": "shifters",
+  "model_number": "SW-23011-R",
+  "weight_g": 67.3,
+  "weight_description": "Single right-hand 1× EDS OX2.0 wireless controller; manufacturer-listed average 67.3 ±5 g, CR2032-powered, in the 2025 EDS catalogue. Reference 1×14 configuration; manufacturer permits 7–14 speeds.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.wheeltopgroup.com/Content/upload/pdf/2022689233/WHEELTOP-EDS-Electronic-Wireless-Shifting-System-Catalogue.pdf#page=47",
+      "title": "WHEELTOP 2025 EDS catalogue v1.2.2, PDF spread 47: SW-23011-R model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 14,
+    "available_rear_speeds": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ]
+  }
+}

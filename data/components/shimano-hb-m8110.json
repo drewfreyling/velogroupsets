@@ -1,0 +1,63 @@
+{
+  "id": "shimano-hb-m8110",
+  "slug": "hb-m8110",
+  "name": "MTB disc-brake front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m8100"
+  ],
+  "type": "front-hub",
+  "model_number": "HB-M8110",
+  "weight_g": 142,
+  "weight_description": "Manufacturer average 142 g for the complete HB-M8110 front hub, 15 mm E-THRU and 100 mm O.L.D., selected from the 15 April 2026 handbook. This exact column has no quick-release hardware and specifies the without-rotor-lockring configuration, so no skewer is included and no mass is deducted. The weighed spoke-hole count is not identified; listed hole options are not separate weight measurements.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=67",
+    "title": "Shimano 2025–2026 specifications v3.5 dated 15 April 2026, PDF page 67 / printed page 64: HB-M8110: exact geometry, hole options, E-THRU/no-QR configuration, without lock ring and 142 g average",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=67",
+      "title": "Shimano 2025–2026 specifications v3.5 dated 15 April 2026, PDF page 67 / printed page 64: HB-M8110: exact geometry, hole options, E-THRU/no-QR configuration, without lock ring and 142 g average",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf#page=36",
+      "title": "Shimano 2021 MTB Product Guide USA, PDF spread 36 / printed pages 69–70: HB-M8110 front-hub family, axle configuration and reference mass",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=16",
+      "title": "Shimano 2021 TSS manual, PDF/printed page 16: deore-xt-m8100 explicitly lists the HB-M8110 front-hub family and suffix options",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "axle_type": "15 mm E-THRU",
+    "through_axle_diameter_mm": 15,
+    "over_locknut_dimension_mm": 100,
+    "rotor_mount": "Center Lock",
+    "available_spoke_holes": [
+      28,
+      32,
+      36
+    ],
+    "flange_distance_mm": 60.2,
+    "flange_offset_mm": 5.7,
+    "flange_pitch_circle_diameter_left_mm": 44,
+    "flange_pitch_circle_diameter_right_mm": 44,
+    "flange_outer_diameter_left_mm": 52.8,
+    "flange_outer_diameter_right_mm": 52.8,
+    "bearing_system": "Cup and cone angular contact",
+    "stainless_steel_bearing_balls": true,
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "axle_material": "Aluminum",
+    "quick_release_included": false,
+    "weight_exclusions": [
+      "Quick release",
+      "Disc brake rotor lock ring"
+    ]
+  },
+  "weight_excludes_skewers": true
+}

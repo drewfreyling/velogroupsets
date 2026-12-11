@@ -1,0 +1,40 @@
+{
+  "id": "shimano-cn-hg53",
+  "slug": "cn-hg53",
+  "name": "Sora and Deore nine-speed chain",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-sora-3400",
+    "shimano-deore-m530"
+  ],
+  "type": "chain",
+  "model_number": "CN-HG53",
+  "weight_g": 299,
+  "weight_description": "Manufacturer average: 299 g for a 114-link, 9-speed CN-HG53 chain in the 2025–2026 specifications v3.5 (15 April 2026). HG nine-speed reference with gray pin-link plates and brown roller-link plates. Period lineups establish the documented memberships; the selected mass is the 2025–2026 114-link reference, not an inferred weight for every period retail length. Joining-link inclusion is not specified in the weight row.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: exact chain models, speed types, plate finishes and average weights explicitly based on 114 links",
+    "retrieved_on": "2026-12-11"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: exact chain models, speed types, plate finishes and average weights explicitly based on 114 links",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=143",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 143: Sora ST/RD-3400 and FD/FC-3403 lineup explicitly lists CN-HG53",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=87",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 87: Deore M530 component page lists CN-HG53 alongside CN-HG73 as separate nine-speed chains",
+      "retrieved_on": "2026-12-11"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "link_count": 114
+  }
+}

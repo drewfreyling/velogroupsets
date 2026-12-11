@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=34",
       "title": "Shimano 2017 specification archive, PDF p. 34: RD-M360 rear speeds",
       "retrieved_on": "2026-12-04"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=42",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 42: RD-M360-SGS: 13/13T pulleys and top-normal action",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -42,6 +47,9 @@
     "rear_speeds": [
       7,
       8
-    ]
+    ],
+    "guide_pulley_teeth": 13,
+    "tension_pulley_teeth": 13,
+    "spring_type": "Top normal"
   }
 }

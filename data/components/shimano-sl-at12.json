@@ -8,14 +8,19 @@
   ],
   "type": "shifters",
   "model_number": "SL-AT12",
-  "weight_g": null,
-  "weight_description": "Complete left/right stem control pair. The 94 g source figure does not explicitly state pair basis; single-lever availability is also listed. No side figure is doubled.",
+  "weight_g": 94,
+  "weight_description": "Manufacturer-listed complete left/right SL-AT12 Altus LT Centeron friction stem-clamp set with 7/8-inch band, 94 g, from the April 1982 catalogue, PDF p. 89 / printed p. 86. The catalogue per-model figure is used as the pair weight for its documented two-lever set.",
   "technical_document": null,
   "sources": [
     {
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
       "title": "Shimano Bicycle System Components, 1982, PDF page 89 / printed page 86: SL-AT12 identity, configuration and listed specifications",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Original Shimano April 1982 catalogue, PDF p. 89 / printed p. 86: exact SL-AT12 two-lever model/mount reference, 94 g; catalogue set figure accepted as pair weight",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

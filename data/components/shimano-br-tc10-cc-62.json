@@ -10,7 +10,11 @@
   "model_number": "BR-TC10",
   "weight_g": 360,
   "weight_description": "Manufacturer-listed complete front/rear BR-TC10 caliper pair, CC-62 type with 47–62 mm reach and center-pull configuration: 360 g. Includes the standard brake pads and mounting bolts shown in the catalogue assembly. The weight table explicitly states pair; it is not applied to another reach variant. Cable/hanger inclusion is not separately specified.",
-  "technical_document": null,
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/BR-TC10-0051/EV-BR-TC10-0051G.pdf",
+    "title": "Shimano BR-TC10 exploded view 0051G, PDF page 1: front/rear center-pull assemblies; explicit CC-62 47–62 mm and CC-75 57–75 mm reach table",
+    "retrieved_on": "2026-12-10"
+  },
   "sources": [
     {
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
@@ -21,6 +25,11 @@
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
       "title": "Shimano Bicycle System Components, April 1982, PDF page 143 / printed page 140: Standard Components system-chart continuation: exact Tourney caliper and general brake-lever model options; grouping heading on PDF page 142 / printed page 139",
       "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BR-TC10-0051/EV-BR-TC10-0051G.pdf",
+      "title": "Shimano BR-TC10 exploded view 0051G, PDF page 1: front/rear center-pull assemblies; explicit CC-62 47–62 mm and CC-75 57–75 mm reach table",
+      "retrieved_on": "2026-12-10"
     }
   ],
   "specifications": {

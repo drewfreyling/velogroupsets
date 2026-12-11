@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "SL-M9100-IR",
-  "weight_g": 117,
-  "weight_description": "Manufacturer-listed 117 g for the exact SL-M9100-IR I-spec EV right-hand control, selected for a 1x12 reference. The manufacturer also documents an 11/12-speed converter; no left control is presumed for the single-chainring assembly.",
+  "weight_g": 112,
+  "weight_description": "Manufacturer-listed 112 g for one complete SL-M9100-IR I-SPEC EV right control, selected in a 1×12 drivetrain, from the exact /pc column in the 15 April 2026 Shimano specification handbook (PDF page 14 / printed page 11). The 2021 MTB Product Guide also lists 112 g for this mount. The older 2019 TSS manual listed 117 g for SL-M9100-IR; that earlier figure and source are retained rather than selected. This is not a band-clamp or pair weight.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2019_TRADE_SALES_SUPPORT_MANUAL.pdf#page=328",
     "title": "Shimano 2019 TSS manual, PDF/printed page 328: XTR SL-M9100 band-clamp right 121 g / left 79 g and I-spec EV right 117 g / left 74 g; exact side codes and mounts",
@@ -30,6 +30,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=14",
       "title": "Shimano 2025 specification archive, PDF p. 14: exact SL-M9100-IR control columns; bracket material, clamp bolt material, compatible rear derailleur type, control type, maximum multiple rear shifts, optical gear display, rear instant release, rear multi release, rear two way release, shift cable adjustable, shift main lever material, shift outer casing lever, shift release lever material",
       "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=14",
+      "title": "Shimano 2025–2026 specifications v3.5 dated 15 April 2026, PDF page 14 / printed page 11: SL-M9100-IR I-SPEC EV right-control column: 112 g /pc",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf#page=14",
+      "title": "Shimano 2021 MTB Product Guide USA, PDF spread 14 / printed pages 25–26: SL-M9100-IR 112 g reference",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

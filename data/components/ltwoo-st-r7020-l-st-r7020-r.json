@@ -1,0 +1,36 @@
+{
+  "id": "ltwoo-st-r7020-l-st-r7020-r",
+  "slug": "st-r7020-l-st-r7020-r",
+  "name": "ST-R7020-L / ST-R7020-R shifter pair",
+  "manufacturer_id": "ltwoo",
+  "groupset_ids": [
+    "ltwoo-rx"
+  ],
+  "type": "shifters",
+  "model_number": "ST-R7020-L / ST-R7020-R",
+  "weight_g": 500,
+  "weight_description": "Calculated complete left/right control pair: ST-R7020-L 250 g + ST-R7020-R 250 g = 500 g, using the separately labelled manufacturer side weights in the 2024–2025 catalogue. Hydraulic brake/shift levers only; calipers, hoses and rotors are not part of this control weight.",
+  "technical_document": {
+    "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=21",
+    "title": "L-TWOO 2024–2025 catalogue, PDF spread 21 / printed pages 37–38: ST-R7020-L / ST-R7020-R model identity, range membership, specifications and published weight configuration",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=21",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 21 / printed pages 37–38: ST-R7020-L / ST-R7020-R model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "weight_method": "Sum of manufacturer side weights",
+    "left_model": "ST-R7020-L",
+    "right_model": "ST-R7020-R",
+    "left_weight_g": 250,
+    "right_weight_g": 250,
+    "front_speeds": 2,
+    "rear_speeds": 12,
+    "braking_mode": "Hydraulic"
+  }
+}

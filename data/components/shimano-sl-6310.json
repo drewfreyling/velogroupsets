@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "SL-6310",
-  "weight_g": null,
-  "weight_description": "Weight not yet sourced for the complete left/right SL-6310 braze-on a friction shifter pair. The catalogue’s individual mount-specific figures do not explicitly identify a pair basis; no single-side figure is doubled.",
+  "weight_g": 50,
+  "weight_description": "Complete left/right SL-6310 friction shifter set, braze-on A mount: 50 g in the June 1984 Shimano catalogue, PDF page 55 / printed page 54. The model-specific figure is used as the pair weight because the catalogue assembly lists front and rear levers; it is not doubled.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/SL-6300_6310_6311_6321_6322-0455/EV-SL-6300_6310_6311_6321_6322-0455E.pdf",
     "title": "Shimano SL-6310 original manufacturer exploded view: exact assembly and replacement parts",
@@ -25,6 +25,11 @@
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
       "title": "Original Shimano Bicycle System Components, April 1982, PDF page 38 / printed page 35: SL-6310 group membership and reference specifications",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1sLOMGjcPBzkKLw70IicwaOOS7qI4zAAn/view",
+      "title": "Original Shimano Bicycle System Components, June 1984, PDF page 55 / printed page 54: SL-6310 mount-specific mass and front/rear lever assembly",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {

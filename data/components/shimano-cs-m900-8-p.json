@@ -1,0 +1,51 @@
+{
+  "id": "shimano-cs-m900-8-p",
+  "slug": "cs-m900-8-p",
+  "name": "XTR P-group cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m900"
+  ],
+  "type": "cassette",
+  "model_number": "CS-M900-8",
+  "weight_g": 316,
+  "weight_description": "Manufacturer-listed eight-speed CS-M900-8 P-group cassette, 12–32T, including spacers: 316 g in the 1995 dealer manual. Older 1993 and 1994 dealer editions list 332 g for the same P-group configuration; those figures and sources are retained. Lockring inclusion follows the catalogue convention.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1995_Shimano_Dealer_Sales_Support_Manual.pdf#page=17",
+    "title": "Shimano 1995 dealer manual, PDF/printed page 17: CS-M900-8 eight-speed P 12–32T and Q 12–28T; 316 g explicitly P group with spacers; exact sprocket sequences in availability table; PD-M737 510 g/pair and PD-M525 478 g/pair",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1995_Shimano_Dealer_Sales_Support_Manual.pdf#page=17",
+      "title": "Shimano 1995 dealer manual, PDF/printed page 17: CS-M900-8 eight-speed P 12–32T and Q 12–28T; 316 g explicitly P group with spacers; exact sprocket sequences in availability table; PD-M737 510 g/pair and PD-M525 478 g/pair",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=10",
+      "title": "Shimano 1993 dealer product manual, PDF/printed page 10: Exact FH-M900 / HB-M900-F dimensions, spoke holes, stainless steel balls and contact sealing; 454 g / 214 g explicitly with quick release; CS-M900-8 P/Q gearing and 332 g P-group reference",
+      "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=12",
+      "title": "Shimano 1994 dealer manual, PDF/printed page 12: CS-M900-8 P-group 332 g including spacers; distinct P/Q gearing; exact FH-M900 and HB-M900-F QR-inclusive reference masses",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 8,
+    "sprocket_group": "P",
+    "sprocket_range": "12–32T",
+    "sprockets_teeth": [
+      12,
+      14,
+      16,
+      18,
+      21,
+      24,
+      28,
+      32
+    ],
+    "chain_compatibility": "HG"
+  }
+}

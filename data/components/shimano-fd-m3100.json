@@ -30,11 +30,22 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=221",
       "title": "Shimano 2025–2026 specification handbook, PDF page 221: FD-M3100-M table column, front 3 speeds; rear 9 speeds",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=30",
+      "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 30: FD-M3100-M triple reference: 50 mm chainline, side swing and 40/30/22T combination; no unsupported maximum-chainring limit inferred",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
     "maximum_front_difference_teeth": 18,
     "front_speeds": 3,
-    "rear_speeds": 9
+    "rear_speeds": 9,
+    "chainline_mm": 50,
+    "swing_type": "Side swing",
+    "catalogue_model": "FD-M3100-M",
+    "compatible_chainring_combinations": [
+      "40/30/22T"
+    ]
   }
 }

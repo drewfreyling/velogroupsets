@@ -1,0 +1,31 @@
+{
+  "id": "ltwoo-sl-a1000-10w",
+  "slug": "sl-a1000-10w",
+  "name": "SL-A1000-10W shift controls",
+  "manufacturer_id": "ltwoo",
+  "groupset_ids": [
+    "ltwoo-a7"
+  ],
+  "type": "shifters",
+  "model_number": "SL-A1000-10W",
+  "weight_g": 126,
+  "weight_description": "Single right-hand 1×10 trigger shifter; manufacturer-listed weight in the 2024–2025 catalogue. No left control is included.",
+  "technical_document": {
+    "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=11",
+    "title": "L-TWOO 2024–2025 catalogue, PDF spread 11 / printed pages 17–18: SL-A1000-10W model identity, range membership, specifications and published weight configuration",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://oss.ltwoo.com/pdf/V1.3_2024-L-TWOO%20-PRODUCT_CATALOG.pdf#page=11",
+      "title": "L-TWOO 2024–2025 catalogue, PDF spread 11 / printed pages 17–18: SL-A1000-10W model identity, range membership, specifications and published weight configuration",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 10
+  }
+}

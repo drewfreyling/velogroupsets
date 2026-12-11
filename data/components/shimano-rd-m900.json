@@ -20,6 +20,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=10",
       "title": "Shimano 1994 dealer manual, page 10: model specifications and manufacturer-listed reference weights",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=8",
+      "title": "Shimano 1993 dealer product manual, PDF/printed page 8: XTR ST-M900 and exact FD-M900 / FD-M901 model identities; 118 g band figure does not identify the weighed band diameter",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -28,6 +33,10 @@
     "total_capacity_teeth": 33,
     "maximum_sprocket_teeth": 32,
     "minimum_sprocket_teeth": 12,
-    "maximum_front_difference_teeth": 22
+    "maximum_front_difference_teeth": 22,
+    "guide_pulley_bearing_type": "Ceramic bushing",
+    "tension_pulley_bearing_type": "Cartridge bearing",
+    "return_spring_tension_adjustable": true,
+    "sealed_link_pins": true
   }
 }

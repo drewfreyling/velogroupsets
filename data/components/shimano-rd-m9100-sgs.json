@@ -20,6 +20,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=239",
       "title": "Shimano 2021 dealer manual, page 239: model specifications and manufacturer-listed reference weights",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf#page=16",
+      "title": "Shimano 2021 MTB Product Guide USA, PDF spread 16 / printed pages 29–30: RD-M9100-SGS named family: thirteen-tooth pulleys, adjustable chain stabilizer and SHADOW RD+; no weights copied from mislabeled rows",
+      "retrieved_on": "2026-12-06"
     }
   ],
   "specifications": {
@@ -28,6 +33,11 @@
     "total_capacity_teeth": 41,
     "maximum_sprocket_teeth": 51,
     "minimum_sprocket_teeth": 10,
-    "maximum_front_difference_teeth": 0
+    "maximum_front_difference_teeth": 0,
+    "guide_pulley_teeth": 13,
+    "tension_pulley_teeth": 13,
+    "chain_stabilizer_adjustable": true,
+    "derailleur_technology": "SHIMANO SHADOW RD+",
+    "pulley_bearing_type": "Sealed bearings"
   }
 }

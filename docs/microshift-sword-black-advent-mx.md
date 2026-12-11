@@ -1,5 +1,7 @@
 # Sword Black and ADVENT MX catalogue expansion
 
+The [6 December 2026 weight follow-up](catalogue-weights-2026-12-06.md) applies the updated catalogue-set and newest-dated-publication rules. It supersedes the historical unknown-weight decisions below for the explicitly listed resolved records, while retaining configuration limits and source citations.
+
 Reviewed on **22 November 2026** using original manufacturer publications and manufacturer product/store specifications. The [2025 catalogue](https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf) and newly downloaded [2026 catalogue](https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf) were checked visually against their exact model, configuration and weight columns. The 2026 PDF has 47 spreads; its content and model-specific tables take precedence over the text extraction's repeated decorative headers.
 
 This batch adds **three groupsets, 21 components and 13 sourced weights**, and links four existing cassette identities to their explicitly documented Sword Black range. No existing component weight, identity or primary technical-document URL changes. The catalogue now contains four manufacturers, 267 groupsets and 1,817 components.

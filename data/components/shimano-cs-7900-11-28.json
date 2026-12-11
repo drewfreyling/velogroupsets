@@ -1,0 +1,43 @@
+{
+  "id": "shimano-cs-7900-11-28",
+  "slug": "cs-7900-11-28",
+  "name": "CS-7900 10-speed 11–28T cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-dura-ace-7900"
+  ],
+  "type": "cassette",
+  "model_number": "CS-7900",
+  "weight_g": 187,
+  "weight_description": "Manufacturer-listed 187 g for the complete CS-7900 10-speed 11–28T cassette, selected from the 2021 Original Parts catalogue. The full sprocket sequence identifies this configuration; other tooth ranges do not inherit its weight. Lockring inclusion is assumed under the catalogue guidelines.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=31",
+    "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 31 / printed page 58: CS-7900 11–28T complete cassette, full teeth sequence and product code ICS790010128, 187 g",
+    "retrieved_on": "2026-12-06"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=31",
+      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 31 / printed page 58: CS-7900 11–28T complete cassette, full teeth sequence and product code ICS790010128, 187 g",
+      "retrieved_on": "2026-12-06"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "sprocket_range": "11–28T",
+    "sprockets_teeth": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      19,
+      21,
+      24,
+      28
+    ],
+    "cassette_system": "HG",
+    "manufacturer_product_code": "ICS790010128"
+  }
+}

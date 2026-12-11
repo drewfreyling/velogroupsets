@@ -1,0 +1,40 @@
+{
+  "id": "shimano-cn-hg901-11",
+  "slug": "cn-hg901-11",
+  "name": "Dura-Ace and XTR chain",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-dura-ace-r9100",
+    "shimano-xtr-m9000"
+  ],
+  "type": "chain",
+  "model_number": "CN-HG901-11",
+  "weight_g": 247,
+  "weight_description": "Manufacturer average: 247 g for a 114-link, 11-speed CN-HG901-11 chain in the 2025–2026 specifications v3.5 (15 April 2026). Joining-link inclusion is not specified in the weight row.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: chain types and average weights explicitly based on 114 links",
+    "retrieved_on": "2026-12-07"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274: chain types and average weights explicitly based on 114 links",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=129",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF page 129: CN-HG901-11 in the Dura-Ace R9100 range",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=29",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF page 29: XTR M9000-series Di2 lineup lists CN-HG901-11",
+      "retrieved_on": "2026-12-07"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "link_count": 114
+  }
+}

@@ -252,6 +252,32 @@ class CatalogueTests(unittest.TestCase):
         part['specifications'].update(weight_basis='Single', control_side='Right', front_speeds=1, rear_speeds=12)
         self.assertTrue(validate_catalogue(data), 'A single control cannot carry a calculated pair total')
 
+    def test_explicit_manufacturer_per_lever_weights_can_be_doubled_for_shifter_pairs(self):
+        data = fixture()
+        part = data['components'][0]
+        spec = {'weight_basis':'Pair', 'weight_method':'Twice manufacturer per-lever weight',
+                'per_lever_weight_g':103.35}
+        part.update(type='shifters', weight_g=206.7, specifications=deepcopy(spec))
+        self.assertEqual(validate_catalogue(data), [])
+        for total in (103.35, 207, 413.4):
+            part['weight_g'] = total
+            self.assertTrue(validate_catalogue(data), total)
+        part['weight_g'] = 206.7
+        for field in spec:
+            del part['specifications'][field]
+            self.assertTrue(validate_catalogue(data), field)
+            part['specifications'][field] = spec[field]
+        for value in (0, -1, True, '103.35', float('inf'), float('nan')):
+            part['specifications']['per_lever_weight_g'] = value
+            self.assertTrue(validate_catalogue(data), value)
+        part['specifications'] = deepcopy(spec)
+        for kind in ('brake-levers', 'pedals'):
+            part['type'] = kind
+            self.assertTrue(validate_catalogue(data), kind)
+        part.update(type='shifters', specifications={**spec, 'weight_basis':'Single',
+                    'control_side':'Right', 'front_speeds':1, 'rear_speeds':12})
+        self.assertTrue(validate_catalogue(data), 'A single control is not doubled into a pair')
+
     def test_single_right_hand_one_by_controls_have_an_explicit_configuration(self):
         valid = {'weight_basis':'Single', 'control_side':'Right', 'front_speeds':1, 'rear_speeds':12}
         for weight in (None, 119):
@@ -343,6 +369,28 @@ class CatalogueTests(unittest.TestCase):
             part['specifications'] = original
         part['specifications'] = {'rear_speeds':7, 'sprocket_group':'I'}
         self.assertTrue(validate_catalogue(data), 'A group name alone does not identify the tooth range')
+
+    def test_chain_weights_identify_the_weighed_link_count_and_speed(self):
+        data = fixture()
+        part = data['components'][0]
+        part.update(type='chain', specifications={'link_count':114, 'rear_speeds':12},
+                    weight_description='Manufacturer reference for a 114-link, 12-speed chain.')
+        self.assertEqual(validate_catalogue(data), [])
+        for field in ('link_count', 'rear_speeds'):
+            for value in (None, 0, -1, True, 114.5, '114'):
+                original = deepcopy(part['specifications'])
+                part['specifications'][field] = value
+                with self.subTest(field=field, value=value):
+                    self.assertTrue(validate_catalogue(data))
+                part['specifications'] = original
+            original = part['specifications'].pop(field)
+            self.assertTrue(validate_catalogue(data), field)
+            part['specifications'][field] = original
+        part['weight_g'] = None
+        part['specifications'] = {}
+        self.assertEqual(validate_catalogue(data), [])
+        part['specifications']['link_count'] = -1
+        self.assertTrue(validate_catalogue(data))
 
     def rear_derailleur_fixture(self):
         data = fixture()
