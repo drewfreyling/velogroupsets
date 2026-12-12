@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [12 December Campagnolo clamp-on front-derailleur review](campagnolo-1998-clamp-front-derailleurs.md) adds ten weighted models with individual clamp references, 15T front capacities and 54T chainring limits. It retains three older edition differences and uses only existing fields.
+
 The [12 December Campagnolo 1998 control-pair review](campagnolo-1998-control-pairs.md) adds four omitted Record, Chorus, Mirage and Avanti assemblies with explicit manufacturer pair weights, preserving the existing fields and older model identities.
 
 The [12 December SRAM road/Eagle 70 follow-up](sram-road-chain-followup.md) adds five missing chains with two qualified weight references and fills Apex XPLR mechanical's existing 10T smallest-sprocket limit, using only the existing fields and schema.
