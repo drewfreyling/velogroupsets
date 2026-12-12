@@ -1,0 +1,29 @@
+{
+  "id": "sram-cn-eagl-nx-a1",
+  "slug": "cn-eagl-nx-a1",
+  "name": "NX Eagle chain",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-nx-eagle"
+  ],
+  "type": "chain",
+  "model_number": "CN-EAGL-NX-A1",
+  "weight_g": 252,
+  "weight_description": "Manufacturer-listed 252 g for a 114-link, 12-speed NX Eagle chain. The product page lists a supplied length of 126 links separately; that is not the length of this weight reference. PowerLock inclusion in the weight is not specified.",
+  "technical_document": {
+    "url": "https://www.sram.com/en/sram/models/cn-eagl-nx-a1",
+    "title": "SRAM CN-EAGL-NX-A1 official manufacturer specifications: NX Eagle chain, twelve speeds, 252 g explicitly based on 114 links; retail chain lengths listed separately",
+    "retrieved_on": "2026-12-12"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/en/sram/models/cn-eagl-nx-a1",
+      "title": "SRAM CN-EAGL-NX-A1 official manufacturer specifications: NX Eagle chain, twelve speeds, 252 g explicitly based on 114 links; retail chain lengths listed separately",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 12,
+    "link_count": 114
+  }
+}

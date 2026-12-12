@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [12 December SRAM Eagle and Transmission chain review](chains.md#12-december-sram-eagle-and-transmission-follow-up) adds six missing chains and their explicit reference weights across six existing groupsets, preserving the existing schema and distinguishing manufacturer engineering estimates from the GX 126-link total including PowerLock.
+
 The [12 December Campagnolo mechanical derailleur review](campagnolo-mechanical-limits-2026-12-12.md) fills 22 existing limits across six Super Record, Record, Chorus, Potenza and Centaur assemblies from original generation-labelled technical manuals, preserving all field sets and weights.
 
 The [12 December SENSAH source review](sensah.md) adds six manufacturer-documented road/gravel ranges with seventeen component references and seven qualified rear-derailleur weights, using the existing fields and schema. Further MTB/control findings are documented separately pending qualified inventories.

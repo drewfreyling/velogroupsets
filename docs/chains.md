@@ -193,6 +193,29 @@ The [2014–2015 MTB chain table, PDF p. 66 / printed p. 63](https://productinfo
 
 Field audits compare the new records with the existing chain template and confirm that CN-HG53 changes only its existing description/source list. Build/API checks, desktop/mobile chain and comparison checks, Git-derived dates/sitemap entries and production read-only checks cover delivery. Deployment remains manual.
 
+## 12 December SRAM Eagle and Transmission follow-up
+
+Six missing twelve-speed chains add one documented component to each of six existing groupsets, bringing chain coverage to **47 records**. The records use exactly the existing CN-EAGL-GX-A1 template, including only `rear_speeds` and `link_count` in specifications. No fields, types, schemas, application code or older component records change.
+
+| Manufacturer model and source | Existing groupset | Weight | Published reference |
+| --- | --- | ---: | --- |
+| [CN-EAGL-X01-A1](https://www.sram.com/en/sram/models/cn-eagl-x01-a1) | X01 Eagle | 239 g | 114 links; PowerLock inclusion unspecified |
+| [CN-EAGL-NX-A1](https://www.sram.com/en/sram/models/cn-eagl-nx-a1) | NX Eagle | 252 g | 114 links; PowerLock inclusion unspecified |
+| [CN-TTYP-XXSL-A1](https://www.sram.com/en/sram/models/cn-ttyp-xxsl-a1) | XX SL Eagle Transmission | 240 g | Manufacturer engineering estimate at 114 links; PowerLock inclusion unspecified |
+| [CN-TTYP-XX-A1](https://www.sram.com/en/sram/models/cn-ttyp-xx-a1) | XX Eagle Transmission | 247 g | Manufacturer engineering estimate at 114 links; PowerLock inclusion unspecified |
+| [CN-TTYP-X0-A1](https://www.sram.com/en/sram/models/cn-ttyp-x0-a1) | X0 Eagle Transmission | 256 g | Manufacturer engineering estimate at 114 links; PowerLock inclusion unspecified |
+| [CN-TTYP-GX-A1](https://www.sram.com/en/sram/models/cn-ttyp-gx-a1) | GX Eagle Transmission | 285 g | **126 links including PowerLock** |
+
+Each original manufacturer page explicitly identifies its model ID, named Eagle or Eagle Transmission range, twelve-speed compatibility and numerical weight basis. The model name establishes the corresponding range membership; general compatibility does not add memberships to other groupsets or AXS variants. The matching manufacturer specification pages also fill the new records' existing technical-document field.
+
+The X01/NX pages list a supplied length of **126 links**, separately from the **114-link** weight reference. The Transmission pages list **126/128-link** supply options. XX SL, XX and X0 explicitly describe their 114-link figures as **engineering estimates**; those words are retained in each weight description. They are manufacturer-published reference claims, not contributor measurements or calculations performed for this catalogue. The GX reference expressly includes its PowerLock and uses 126 links; it is not scaled to 114 links or presented as an equal-length comparison with the other five chains.
+
+Conventional Eagle chains and Transmission T-Type Flattop chains keep separate identities. Their similarly named groups do not establish interchangeability, and no existing conventional GX/XX1 reference or dated weight is replaced. No connector mass or undocumented supply-length weight is inferred. XX SL's page also excludes E-MTB use, but no new compatibility field is introduced in this pass.
+
+Other SRAM derailleur, shifter and cassette pages reviewed in this pass omitted weights; those records remain unchanged. Scanned Shimano road-control entries likewise did not establish additional qualified pair weights. Unknowns are not replaced with retailer figures. Sources were reviewed on 12 December 2026; that retrieval date is not asserted to be their publication date.
+
+Field audits require exact template keys and unchanged older records. Generated pages/API/search, desktop/mobile group filtering and comparisons, Git-derived dates/sitemap entries and the production read-only build cover delivery. Deployment remains manual.
+
 ## Validation
 
 The [12 December Campagnolo ten-speed follow-up](campagnolo-2008-chain-follow-up.md) adds CN6-REX, CN6-CHX and CN6-VL across six existing groupsets, retaining publisher-printed 108-link nominal examples. Chain coverage after that batch is **41 records**; all existing chain field sets and schemas are preserved.

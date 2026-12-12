@@ -1,0 +1,29 @@
+{
+  "id": "sram-cn-ttyp-x0-a1",
+  "slug": "cn-ttyp-x0-a1",
+  "name": "X0 Eagle Transmission Flattop chain",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x0-eagle-transmission"
+  ],
+  "type": "chain",
+  "model_number": "CN-TTYP-X0-A1",
+  "weight_g": 256,
+  "weight_description": "Manufacturer-listed engineering estimate of 256 g for a 114-link, 12-speed X0 Eagle Transmission Flattop chain. SRAM explicitly labels the basis “Engineering Estimate of 114links”; this is not a measured sample or our calculation. The separately listed retail lengths of 126 and 128 links are not the weight reference. PowerLock inclusion in the estimate is not specified. T-Type chain for Eagle Transmission; not the similarly named conventional Eagle chain.",
+  "technical_document": {
+    "url": "https://www.sram.com/en/sram/models/cn-ttyp-x0-a1",
+    "title": "SRAM CN-TTYP-X0-A1 official manufacturer specifications: X0 Eagle Transmission Flattop chain, twelve speeds, 256 g explicit engineering estimate at 114 links; retail chain lengths listed separately",
+    "retrieved_on": "2026-12-12"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/en/sram/models/cn-ttyp-x0-a1",
+      "title": "SRAM CN-TTYP-X0-A1 official manufacturer specifications: X0 Eagle Transmission Flattop chain, twelve speeds, 256 g explicit engineering estimate at 114 links; retail chain lengths listed separately",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 12,
+    "link_count": 114
+  }
+}
