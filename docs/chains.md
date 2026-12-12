@@ -195,4 +195,6 @@ Field audits compare the new records with the existing chain template and confir
 
 ## Validation
 
+The [12 December Campagnolo ten-speed follow-up](campagnolo-2008-chain-follow-up.md) adds CN6-REX, CN6-CHX and CN6-VL across six existing groupsets, retaining publisher-printed 108-link nominal examples. Chain coverage after that batch is **41 records**; all existing chain field sets and schemas are preserved.
+
 Catalogue schema and API tests reject known chain weights with missing, null, non-integer or non-positive reference counts/speeds. Browser checks cover groupset navigation, shared identities, filtering, source-qualified comparisons and reading chain pages without JavaScript on desktop and mobile. Chain pages inherit the existing Git-derived modification dates and sitemap entries, and curated API reads remain static assets. Deployment remains manual.

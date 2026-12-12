@@ -1,0 +1,25 @@
+{
+  "id": "campagnolo-cn6-rex",
+  "slug": "cn6-rex",
+  "name": "Record Ultra Narrow ten-speed chain",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-record-10-speed"
+  ],
+  "type": "chain",
+  "model_number": "CN6-REX",
+  "weight_g": 242,
+  "weight_description": "Manufacturer-published illustrative weight: 242 g at 108 links. The original 2008 trade catalogue prints the exact nominal example “2.24 × 108 links = 242 g”. This is the manufacturer’s rounded example, not our own calculation or a contributor measurement. The chain row separately lists a supplied length of 114 links; that is not the weight reference. Ultra Narrow ten-speed chain, 5.9 mm width and Ni-PTFE finish; HD-Link for Ultra Narrow chain is required, but connector inclusion in the example is unspecified. The original 2008 complete-component list identifies this assembly as CN6-REX; later differently coded chains are not merged into it.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://mail.prestacycle.co.uk/campybike/downloads/Campagnolo_2008.zip",
+      "title": "Original Campagnolo 2008 archive: English 2008CampagnoloTradeCatalogue.pdf, PDF spread 10 / printed pp. 18–19, exact chain row and publisher’s explicit nominal example 242 g at 108 links; row separately lists 114-link supply length. 2008SuggestedPricesGroupIT.pdf, PDF pages 1, exact complete chain code CN6-REX and documented group entries; 2008 list effective 1 June 2007. Archived original manufacturer publications.",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "link_count": 108
+  }
+}
