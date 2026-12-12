@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [12 December SENSAH source review](sensah.md) adds six manufacturer-documented road/gravel ranges with seventeen component references and seven qualified rear-derailleur weights, using the existing fields and schema. Further MTB/control findings are documented separately pending qualified inventories.
+
 The [12 December Campagnolo chain and Avanti review](campagnolo-2008-chain-follow-up.md) adds three ten-speed chains with publisher-printed 108-link weight examples and fills Avanti's existing 15T front capacity, without adding fields or changing schemas.
 
 The [12 December earlier Campagnolo eleven-speed review](campagnolo-earlier-eleven-speed-derailleurs.md) adds RD11-SR1, RD11-RE1 and RD11-CH1 with manufacturer weights and all four derailleur limits, using the existing fields and schema.

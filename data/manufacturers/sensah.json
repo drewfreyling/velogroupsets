@@ -1,0 +1,18 @@
+{
+  "id": "sensah",
+  "slug": "sensah",
+  "name": "SENSAH",
+  "website_url": "https://www.sensahsmart.com/",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20260519010437/https://www.sensahsmart.com/",
+      "title": "Original SENSAH corporate website: Sensah Smart Sports Equipment Co., Ltd., SENSAH/SENTYEH brands, Guangdong company identity and official sensahsmart.com website",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://web.archive.org/web/20260414174007/https://www.sensahsmart.com/cpjs",
+      "title": "Original SENSAH product index, archived 14 April 2026: named road/MTB/gravel families, component designations and manufacturer listing dates; source dates are distinct from the archive capture date",
+      "retrieved_on": "2026-12-12"
+    }
+  ]
+}

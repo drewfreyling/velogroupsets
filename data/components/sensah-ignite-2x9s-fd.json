@@ -1,0 +1,27 @@
+{
+  "id": "sensah-ignite-2x9s-fd",
+  "slug": "ignite-2x9s-fd",
+  "name": "IGNITE double front derailleur",
+  "manufacturer_id": "sensah",
+  "groupset_ids": [
+    "sensah-ignite-9s"
+  ],
+  "type": "front-derailleur",
+  "model_number": "IGNITE 2X9S FD",
+  "weight_g": null,
+  "weight_description": "Weight not yet sourced: the reviewed original manufacturer material establishes this double front derailleur but does not give a qualified mount-specific mass. No figure from another SENSAH/SENTYEH model is substituted.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20240612151255/https://www.sensahsmart.com/productinfo/56988.html",
+      "title": "Archived original SENSAH manufacturer product page: IGNITE 2X9S FD; mounting configuration and mount-specific weight not established from available material",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "rear_speeds": 9,
+    "mount": null,
+    "maximum_front_difference_teeth": null
+  }
+}

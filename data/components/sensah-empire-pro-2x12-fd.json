@@ -1,0 +1,32 @@
+{
+  "id": "sensah-empire-pro-2x12-fd",
+  "slug": "empire-pro-2x12-fd",
+  "name": "EMPIRE PRO double front derailleur",
+  "manufacturer_id": "sensah",
+  "groupset_ids": [
+    "sensah-empire-pro-12s"
+  ],
+  "type": "front-derailleur",
+  "model_number": "EMPIRE PRO 2X12 FD",
+  "weight_g": null,
+  "weight_description": "Weight not yet sourced: the reviewed original manufacturer material establishes this double front derailleur but does not give a qualified mount-specific mass. No figure from another SENSAH/SENTYEH model is substituted.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20260414174007/https://www.sensahsmart.com/cpjs",
+      "title": "Original SENSAH product index, archived 14 April 2026: named road/MTB/gravel families, component designations and manufacturer listing dates; source dates are distinct from the archive capture date",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://img.wanwang.xin/contents/sitefiles2027/10138146/images/174159048.png",
+      "title": "Manufacturer-hosted product photograph referenced by the SENSAH page: EMPIRE PRO double front derailleur, pictured braze-on mounting bolt",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "rear_speeds": 12,
+    "mount": "Braze-on",
+    "maximum_front_difference_teeth": null
+  }
+}

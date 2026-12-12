@@ -1,0 +1,36 @@
+{
+  "id": "sensah-srx-pro-11s-sl",
+  "slug": "srx-pro-11s-sl",
+  "name": "SRX PRO 1x11 shift/brake control pair",
+  "manufacturer_id": "sensah",
+  "groupset_ids": [
+    "sensah-srx-pro-11s"
+  ],
+  "type": "shifters",
+  "model_number": "SRX PRO 11S SL",
+  "weight_g": null,
+  "weight_description": "Complete left/right control-pair reference. The manufacturer presents the model with paired controls, but the undated product page gives an unqualified 230 g figure without identifying whether it weighs one control or the complete pair. The weight remains unknown; the figure is neither doubled nor treated as a verified pair mass. No per-lever or each statement, paired complete-assembly catalogue weight row or matching side weights was established.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20260414174007/https://www.sensahsmart.com/cpjs",
+      "title": "Original SENSAH product index, archived 14 April 2026: named road/MTB/gravel families, component designations and manufacturer listing dates; source dates are distinct from the archive capture date",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://web.archive.org/web/20250624130933/https://www.sensahsmart.com/productinfo/3159328.html",
+      "title": "Archived original SENSAH manufacturer product page: SRX PRO 11S SL / SRX PRO G11 SL forged-lever 1x11 controls; unqualified 230 g figure",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://img.wanwang.xin/contents/sitefiles2027/10138146/images/53672997.png",
+      "title": "Manufacturer-hosted product photograph referenced by the SENSAH page: SRX PRO paired drop-bar controls, including the left brake-only unit and right shift/brake unit",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "rear_speeds": 11,
+    "front_speeds": 1
+  }
+}

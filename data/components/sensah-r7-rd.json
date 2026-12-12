@@ -1,0 +1,30 @@
+{
+  "id": "sensah-r7-rd",
+  "slug": "r7-rd",
+  "name": "R7 seven-speed medium-cage rear derailleur",
+  "manufacturer_id": "sensah",
+  "groupset_ids": [
+    "sensah-r7"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "SENSAH R7 RD",
+  "weight_g": 230,
+  "weight_description": "Manufacturer-listed 230 g reference for SENSAH R7 seven-speed rear derailleur with medium steel guide plates. The source explicitly rates a 32T maximum sprocket; total capacity, minimum sprocket and front difference remain unpublished.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20250624122417/https://www.sensahsmart.com/productinfo/3162551.html",
+      "title": "Archived original SENSAH manufacturer product page: SENSAH R7 RD, seven speeds, medium steel guide plates, 230 g and 32T maximum sprocket",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 7,
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 32,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null,
+    "cage": "Medium",
+    "cage_material": "Steel"
+  }
+}

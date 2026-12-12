@@ -1,0 +1,27 @@
+{
+  "id": "sensah-reflex-sl",
+  "slug": "reflex-sl",
+  "name": "REFLEX 2x8 shift/brake control pair",
+  "manufacturer_id": "sensah",
+  "groupset_ids": [
+    "sensah-reflex-8s"
+  ],
+  "type": "shifters",
+  "model_number": "REFLEX 1X8/2X8S SL",
+  "weight_g": null,
+  "weight_description": "Complete left/right control-pair reference. The manufacturer presents the model with paired controls, but the undated product page gives an unqualified 230 g figure without identifying whether it weighs one control or the complete pair. The weight remains unknown; the figure is neither doubled nor treated as a verified pair mass. No per-lever or each statement, paired complete-assembly catalogue weight row or matching side weights was established.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20250624131126/https://www.sensahsmart.com/productinfo/3149349.html",
+      "title": "Archived original SENSAH manufacturer product page: REFLEX 1X8/2X8S SL; body specifies 2x8 controls, unqualified 230 g and 2:1 cable pull",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "rear_speeds": 8,
+    "front_speeds": 2,
+    "cable_pull_ratio": "2:1"
+  }
+}

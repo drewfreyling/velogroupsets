@@ -1,0 +1,32 @@
+{
+  "id": "sensah-reflex-2x8-fd",
+  "slug": "reflex-2x8-fd",
+  "name": "REFLEX double front derailleur",
+  "manufacturer_id": "sensah",
+  "groupset_ids": [
+    "sensah-reflex-8s"
+  ],
+  "type": "front-derailleur",
+  "model_number": "REFLEX 2X8 FD",
+  "weight_g": null,
+  "weight_description": "Weight not yet sourced: the reviewed original manufacturer material establishes this double front derailleur but does not give a qualified mount-specific mass. No figure from another SENSAH/SENTYEH model is substituted.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20240612142635/https://www.sensahsmart.com/productinfo/57081.html",
+      "title": "Archived original SENSAH manufacturer product page: REFLEX 2X8 FD manufacturer identity; placeholder prose is not treated as specifications",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://img.wanwang.xin/contents/sitefiles2027/10138146/images/14221726.png",
+      "title": "Manufacturer-hosted product photograph referenced by the SENSAH page: REFLEX front derailleur with pictured braze-on mounting bolt",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "rear_speeds": 8,
+    "mount": "Braze-on",
+    "maximum_front_difference_teeth": null
+  }
+}

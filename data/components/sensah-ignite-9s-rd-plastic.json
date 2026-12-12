@@ -1,0 +1,29 @@
+{
+  "id": "sensah-ignite-9s-rd-plastic",
+  "slug": "ignite-9s-rd-plastic",
+  "name": "IGNITE 9S RD plastic-body rear derailleur",
+  "manufacturer_id": "sensah",
+  "groupset_ids": [
+    "sensah-ignite-9s"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "IGNITE 9S RD",
+  "weight_g": 230,
+  "weight_description": "Manufacturer-listed 230 g for the plastic-body IGNITE 9S RD configuration. The same page separately gives 260 g for aluminium; these body configurations have separate catalogue identities rather than an averaged or universal weight. The source does not provide an independent manufacturer SKU for each body material.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20250624140317/https://www.sensahsmart.com/productinfo/3149110.html",
+      "title": "Archived original SENSAH manufacturer product page: IGNITE 9S RD, material-specific references: plastic 230 g / aluminium 260 g, 32T maximum sprocket",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 32,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null,
+    "body_material": "Plastic"
+  }
+}

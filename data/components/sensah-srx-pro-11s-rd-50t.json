@@ -1,0 +1,32 @@
+{
+  "id": "sensah-srx-pro-11s-rd-50t",
+  "slug": "srx-pro-11s-rd-50t",
+  "name": "SRX PRO eleven-speed rear derailleur, 50T reference",
+  "manufacturer_id": "sensah",
+  "groupset_ids": [
+    "sensah-srx-pro-11s"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "SRX PRO 11S RD",
+  "weight_g": 355,
+  "weight_description": "Manufacturer-listed 355 g for the SRX PRO 11S RD entry with aluminium long guide plates and an explicit 50T maximum sprocket. The separate older 318 g / 46T reference is not overwritten or treated as the same configuration.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20250624140346/https://www.sensahsmart.com/productinfo/3149390.html",
+      "title": "Archived original SENSAH manufacturer product page: SRX PRO 11S RD: 50T maximum sprocket, aluminium long guide plates, 355 g and 1:1 shifting technology",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 50,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null,
+    "cage": "Long",
+    "cage_material": "Aluminum",
+    "cable_pull_ratio": "1:1",
+    "chain_retention": "Adjustable stabilizer"
+  }
+}

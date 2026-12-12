@@ -43,6 +43,8 @@ The [design guide](docs/design.md) documents the teal palette, self-hosted Sourc
 
 The [Shimano component coverage audit](docs/shimano-component-coverage.md) fills 57 previously empty ranges with 141 sourced components. The [Campagnolo coverage audit](docs/campagnolo-component-coverage.md) adds 61 identities and fills the remaining 30 empty Campagnolo groupsets. The [inventory and specification review](docs/catalogue-gaps.md) adds another 68 identities and 201 derailleur limit fields, including Campagnolo/SRAM calipers and SRAM bottom brackets. Every catalogued groupset has at least two sourced components; individual inventories and weights remain incomplete.
 
+**SENSAH** coverage starts with six road/gravel ranges, seventeen component references and seven qualified rear-derailleur weights from archived original manufacturer pages. See the [source review](docs/sensah.md) for material variants, separate SRX PRO configurations, further MTB/control findings, unresolved control-pair weights and date provenance.
+
 **WHEELTOP** and **L-TWOO** coverage includes 28 road, gravel and MTB groupsets, 82 component records and 79 qualified weights from their official 2025 and 2024–2025 catalogues. See the [source and coverage notes](docs/wheeltop-ltwoo.md) for exact ranges, revisions and remaining gaps.
 
 The [microSHIFT catalogue review](docs/microshift.md) adds 11 road/MTB offerings and 87 components from the manufacturer’s 2016–2017 catalogue, with mount-specific weights, complete shifter pairs and configuration-specific cassettes.

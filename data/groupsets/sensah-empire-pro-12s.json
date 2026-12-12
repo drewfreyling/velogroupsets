@@ -1,0 +1,17 @@
+{
+  "id": "sensah-empire-pro-12s",
+  "slug": "empire-pro-12s",
+  "name": "EMPIRE PRO 12S",
+  "manufacturer_id": "sensah",
+  "model_number": "EMPIRE PRO 12S",
+  "start_year": 2019,
+  "category": "road",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20260414174007/https://www.sensahsmart.com/cpjs",
+      "title": "Original SENSAH product index, archived 14 April 2026: named road/MTB/gravel families, component designations and manufacturer listing dates; source dates are distinct from the archive capture date",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "generation": "Start year records the manufacturer’s dated listing, not a verified first commercial release. Component references retain their reviewed configuration; inventories are incomplete."
+}
