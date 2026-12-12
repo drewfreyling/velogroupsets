@@ -1,0 +1,34 @@
+{
+  "id": "campagnolo-rd11-re1",
+  "slug": "rd11-re1",
+  "name": "Record eleven-speed short-cage rear derailleur",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-record-11-speed"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD11-RE1",
+  "weight_g": 172,
+  "weight_description": "Manufacturer-listed 2013 nominal weight: 172 g for the mechanical Record eleven-speed rear derailleur with 55 mm pulley-centre distance. The catalogue reference uses the lightest available specification; it is not an EPS assembly. The original 2012 catalogue agrees at 172 g for the same 55 mm reference. The 2012 technical manual explicitly identifies the complete assembly as RD11-RE1. This earlier model is distinct from the later RD15 series.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2013_Campagnolo%20product%20catalogue.pdf#page=129",
+      "title": "Original Campagnolo 2013 product catalogue, PDF page 129 / printed page 204: mechanical Record 11s rear derailleur, 55 mm pulley-axis reference, 172 g nominal weight; archived manufacturer publication",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://mail.prestacycle.co.uk/campybike/downloads/Campagnolo_2012.zip",
+      "title": "Original Campagnolo 2012 archive: English 2012CampagnoloTechnicalManualEN.pdf, PDF page 84 / printed page 83, explicitly identifies RECORD 11s complete assembly RD11-RE1; PDF page 76 / printed page 75, section 1.2, gives 11-speed short-cage limits 33T total, 29T largest / 11T smallest sprocket and 16T chainring difference. English 2012CampagnoloEN.pdf, PDF page 193 / printed page 188, corroborates 172 g at 55 mm. Archived original manufacturer publications.",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "total_capacity_teeth": 33,
+    "maximum_sprocket_teeth": 29,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 16,
+    "cage": "Short"
+  }
+}

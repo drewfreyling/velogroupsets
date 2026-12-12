@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [12 December earlier Campagnolo eleven-speed review](campagnolo-earlier-eleven-speed-derailleurs.md) adds RD11-SR1, RD11-RE1 and RD11-CH1 with manufacturer weights and all four derailleur limits, using the existing fields and schema.
+
 The [11 December Campagnolo Comp Triple review](campagnolo-comp-triple-limits.md) fills all four existing RD7-COXL limits from the original 2012 technical manual, preserving fields, identity and weight.
 
 The [11 December Shimano eleven-speed follow-up](chains.md#11-december-shimano-eleven-speed-follow-up) adds five omitted chains with explicit 114-link weights and documents CN-HG53’s older weight reference, using the existing fields and schema.
