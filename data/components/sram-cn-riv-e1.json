@@ -1,0 +1,34 @@
+{
+  "id": "sram-cn-riv-e1",
+  "slug": "cn-riv-e1",
+  "name": "Rival Flattop chain, twelve-speed reference",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-rival-axs-e1"
+  ],
+  "type": "chain",
+  "model_number": "CN-RIV-E1",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: SRAM identifies the CN-RIV-E1 Rival Road Flattop chain but publishes no weight or weight-reference length. This record uses the twelve-speed Rival AXS road reference; the manufacturer also approves this exact model for thirteen-speed XPLR. Listed retail lengths do not establish a weighed length, and no mass is copied from an older Rival chain. The supplied chain includes a Flattop PowerLock; no connector mass is assumed.",
+  "technical_document": {
+    "url": "https://www.sram.com/en/sram/models/cn-riv-e1",
+    "title": "SRAM CN-RIV-E1 official manufacturer product specification: Rival Flattop chain, twelve-speed reference; weight and weight-reference length not published",
+    "retrieved_on": "2026-12-12"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/en/sram/models/cn-riv-e1",
+      "title": "SRAM CN-RIV-E1 official manufacturer product specification: Rival Flattop chain, twelve-speed reference; weight and weight-reference length not published",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://support.sram.com/hc/en-us/articles/36350045647515-What-parts-are-available-with-the-Rival-AXS-product-line-When-will-they-be-available",
+      "title": "SRAM official 2025 Rival AXS product-line FAQ: named chain included in the 17 June 2025 range",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 12,
+    "link_count": null
+  }
+}

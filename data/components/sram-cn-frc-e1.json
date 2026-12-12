@@ -1,0 +1,34 @@
+{
+  "id": "sram-cn-frc-e1",
+  "slug": "cn-frc-e1",
+  "name": "Force Flattop chain, twelve-speed reference",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-force-axs-e1"
+  ],
+  "type": "chain",
+  "model_number": "CN-FRC-E1",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: SRAM identifies the CN-FRC-E1 Force Road Flattop chain but publishes no weight or weight-reference length. This record uses the twelve-speed Force AXS road reference; the manufacturer also approves this exact model for thirteen-speed XPLR. Listed retail lengths do not establish a weighed length, and no mass is copied from an older Force chain. The supplied chain includes a Flattop PowerLock; no connector mass is assumed.",
+  "technical_document": {
+    "url": "https://www.sram.com/en/sram/models/cn-frc-e1",
+    "title": "SRAM CN-FRC-E1 official manufacturer product specification: Force Flattop chain, twelve-speed reference; weight and weight-reference length not published",
+    "retrieved_on": "2026-12-12"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/en/sram/models/cn-frc-e1",
+      "title": "SRAM CN-FRC-E1 official manufacturer product specification: Force Flattop chain, twelve-speed reference; weight and weight-reference length not published",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://support.sram.com/hc/en-us/articles/36351108594331-What-parts-are-available-with-the-Force-AXS-product-line-When-will-they-be-available",
+      "title": "SRAM official 2025 Force AXS product-line FAQ: named chain included in the 17 June 2025 range",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 12,
+    "link_count": null
+  }
+}

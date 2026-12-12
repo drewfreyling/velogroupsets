@@ -1,0 +1,29 @@
+{
+  "id": "sram-cn-ttyp-70-a1",
+  "slug": "cn-ttyp-70-a1",
+  "name": "Eagle 70 Transmission Flattop chain",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-eagle-70-transmission"
+  ],
+  "type": "chain",
+  "model_number": "CN-TTYP-70-A1",
+  "weight_g": 270,
+  "weight_description": "Manufacturer-listed engineering estimate of 270 g for a 114-link, 12-speed Eagle 70 Transmission Flattop chain. SRAM explicitly labels the basis “Engineering Estimate 114 Links”; this is not a measured sample or our calculation. The separately listed 126/128-link supply options are not the weight reference. The supplied chain includes a PowerLock, but its inclusion in the 114-link estimate is not specified. T-Type chain for Eagle Transmission, separate from Road Flattop and conventional Eagle chains.",
+  "technical_document": {
+    "url": "https://www.sram.com/en/sram/models/cn-ttyp-70-a1",
+    "title": "SRAM CN-TTYP-70-A1 official manufacturer product specification: Eagle 70 Transmission Flattop chain; 270 g explicitly based on 114 links as an engineering estimate",
+    "retrieved_on": "2026-12-12"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/en/sram/models/cn-ttyp-70-a1",
+      "title": "SRAM CN-TTYP-70-A1 official manufacturer product specification: Eagle 70 Transmission Flattop chain; 270 g explicitly based on 114 links as an engineering estimate",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 12,
+    "link_count": 114
+  }
+}
