@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [12 December Campagnolo 1998 control-pair review](campagnolo-1998-control-pairs.md) adds four omitted Record, Chorus, Mirage and Avanti assemblies with explicit manufacturer pair weights, preserving the existing fields and older model identities.
+
 The [12 December SRAM road/Eagle 70 follow-up](sram-road-chain-followup.md) adds five missing chains with two qualified weight references and fills Apex XPLR mechanical's existing 10T smallest-sprocket limit, using only the existing fields and schema.
 
 The [12 December SRAM Eagle and Transmission chain review](chains.md#12-december-sram-eagle-and-transmission-follow-up) adds six missing chains and their explicit reference weights across six existing groupsets, preserving the existing schema and distinguishing manufacturer engineering estimates from the GX 126-link total including PowerLock.
