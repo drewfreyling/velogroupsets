@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [12 December Campagnolo mechanical derailleur review](campagnolo-mechanical-limits-2026-12-12.md) fills 22 existing limits across six Super Record, Record, Chorus, Potenza and Centaur assemblies from original generation-labelled technical manuals, preserving all field sets and weights.
+
 The [12 December SENSAH source review](sensah.md) adds six manufacturer-documented road/gravel ranges with seventeen component references and seven qualified rear-derailleur weights, using the existing fields and schema. Further MTB/control findings are documented separately pending qualified inventories.
 
 The [12 December Campagnolo chain and Avanti review](campagnolo-2008-chain-follow-up.md) adds three ten-speed chains with publisher-printed 108-link weight examples and fills Avanti's existing 15T front capacity, without adding fields or changing schemas.
