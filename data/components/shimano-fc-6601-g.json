@@ -46,6 +46,7 @@
       "52/39T",
       "53/39T"
     ],
+    "includes_bottom_bracket": false,
     "bottom_bracket_interface": "HOLLOWTECH II",
     "compatible_chain": "Super Narrow HG for 10-speed"
   }
