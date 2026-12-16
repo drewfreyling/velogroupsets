@@ -8,8 +8,8 @@
   ],
   "type": "crankset",
   "model_number": "FC-6601-G",
-  "weight_g": null,
-  "weight_description": "Weight withheld: the cited figure includes a bottom bracket. A crankset-only weight for an identified crank length and chainring combination has not been sourced.",
+  "weight_g": 695,
+  "weight_description": "The cited figure includes a bottom bracket. A crankset-only weight for an identified crank length and chainring combination has not been sourced so subtracting the weight of SM-FC6601 bottom bracket.",
   "technical_document": {
     "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=114",
     "title": "Shimano 2008–2009 specifications: FC-6601-G (PDF page 114)",
