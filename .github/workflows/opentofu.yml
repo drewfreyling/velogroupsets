@@ -50,6 +50,7 @@ jobs:
       - run: python3 -m pip install -r scripts/requirements-infra.txt
       - name: Verify bucket listing without reading or writing state
         env:
+          TARGET_ENVIRONMENT: ${{ inputs.environment }}
           AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
         run: python3 scripts/check_state_access.py

@@ -8,7 +8,7 @@ import sys
 import tempfile
 from urllib.error import HTTPError
 
-from infra import ROOT, BUCKET, CommandFailure, encryption_env, encrypted, failure_summary, s3_client, tofu, require_reviewers
+from infra import ROOT, CommandFailure, encryption_env, encrypted, failure_summary, s3_client, tofu, require_reviewers, state_backend, state_location
 
 
 def make_config(environment, sha, bindings, settings=None):
@@ -155,7 +155,8 @@ def main():
         env = encryption_env(os.environ.get('TOFU_ENCRYPTION_PASSPHRASE'))
         stage = 'encrypted state download'
         # Read the encrypted state object directly: no backend writes or snapshots.
-        state = s3_client().get_object(Bucket=BUCKET, Key=f'state/{environment}/terraform.tfstate')['Body'].read()
+        bucket, key = state_location(state_backend(environment))
+        state = s3_client().get_object(Bucket=bucket, Key=key)['Body'].read()
         stage = 'encrypted output decoding'
         outputs = read_state_outputs(state, env)
         stage = 'binding and public-setting validation'
