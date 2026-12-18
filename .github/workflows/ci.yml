@@ -98,6 +98,8 @@ jobs:
           node-version-file: .node-version
           cache: npm
       - run: npm ci --no-audit --no-fund
+      - name: Audit dependencies for critical vulnerabilities
+        run: npm audit --audit-level=critical --include=dev
       - name: ESLint (Astro, JavaScript and TypeScript)
         run: npm run lint
       - run: npm run build
