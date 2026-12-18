@@ -4,7 +4,8 @@
   "name": "Racing Triple rear derailleur",
   "manufacturer_id": "campagnolo",
   "groupset_ids": [
-    "campagnolo-racing-triple-9-speed"
+    "campagnolo-racing-triple-9-speed",
+    "campagnolo-athena-9-speed"
   ],
   "type": "rear-derailleur",
   "model_number": "RD-09RA3",
@@ -25,6 +26,11 @@
       "url": "https://www.campyonly.com/images/catalogs/1998/1998_tech_specs.pdf",
       "title": "Original Campagnolo 1998 technical specifications: PDF pages 17–18 rear derailleurs and page 25 control-pair weights",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://mail.prestacycle.co.uk/campybike/downloads/Campagnolo_1994_1999s.zip",
+      "title": "Original Campagnolo 1998 product catalogue, 1998CampagnoloCatalogue.pdf, PDF spread 30: Athena 9 Speed range explicitly lists FD-21SCH as standard, FD-11FCH / FD-12FCH / FD-03FCH as optional double front derailleurs, and RD-09RA3 as the optional triple rear derailleur; original manufacturer scan reviewed from cache, previously matched to the archive member size and CRC",
+      "retrieved_on": "2026-12-18"
     }
   ],
   "specifications": {

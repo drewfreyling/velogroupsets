@@ -6,7 +6,8 @@
   "groupset_ids": [
     "campagnolo-chorus-8-speed",
     "campagnolo-chorus-9-speed",
-    "campagnolo-athena-8-speed"
+    "campagnolo-athena-8-speed",
+    "campagnolo-athena-9-speed"
   ],
   "type": "front-derailleur",
   "model_number": "FD-03FCH",
@@ -32,6 +33,11 @@
       "url": "https://mail.prestacycle.co.uk/campybike/downloads/Campagnolo_1994_1999s.zip",
       "title": "Original Campagnolo 1997 Technical Specifications V2, 1997CampagnoloTechnicalSpecificationsV2.pdf, PDF page 16 / printed page 14: FD-03FCH, 35 mm clamp, 101 g; explicit Record 8/9-speed or Chorus 8/9-speed and Athena membership footnotes. Previously retrieved manufacturer scan reviewed from cache.",
       "retrieved_on": "2026-11-10"
+    },
+    {
+      "url": "https://mail.prestacycle.co.uk/campybike/downloads/Campagnolo_1994_1999s.zip",
+      "title": "Original Campagnolo 1998 product catalogue, 1998CampagnoloCatalogue.pdf, PDF spread 30: Athena 9 Speed range explicitly lists FD-21SCH as standard, FD-11FCH / FD-12FCH / FD-03FCH as optional double front derailleurs, and RD-09RA3 as the optional triple rear derailleur; original manufacturer scan reviewed from cache, previously matched to the archive member size and CRC",
+      "retrieved_on": "2026-12-18"
     }
   ],
   "specifications": {

@@ -5,7 +5,8 @@
   "manufacturer_id": "campagnolo",
   "groupset_ids": [
     "campagnolo-chorus-8-speed",
-    "campagnolo-chorus-9-speed"
+    "campagnolo-chorus-9-speed",
+    "campagnolo-athena-9-speed"
   ],
   "type": "front-derailleur",
   "model_number": "FD-21SCH",
@@ -31,6 +32,11 @@
       "url": "https://mail.prestacycle.co.uk/campybike/downloads/Campagnolo_1994_1999s.zip",
       "title": "Original Campagnolo 1997 Technical Specifications V2, PDF page 15 / printed 13, braze-on double table: exact model code, 15T front capacity and 54T maximum chainring; double reference only",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://mail.prestacycle.co.uk/campybike/downloads/Campagnolo_1994_1999s.zip",
+      "title": "Original Campagnolo 1998 product catalogue, 1998CampagnoloCatalogue.pdf, PDF spread 30: Athena 9 Speed range explicitly lists FD-21SCH as standard, FD-11FCH / FD-12FCH / FD-03FCH as optional double front derailleurs, and RD-09RA3 as the optional triple rear derailleur; original manufacturer scan reviewed from cache, previously matched to the archive member size and CRC",
+      "retrieved_on": "2026-12-18"
     }
   ],
   "specifications": {

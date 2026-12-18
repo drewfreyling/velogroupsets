@@ -1,0 +1,43 @@
+{
+  "id": "campagnolo-hs-21at",
+  "slug": "hs-21at",
+  "name": "Athena threaded headset",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-athena-9-speed"
+  ],
+  "type": "headset",
+  "model_number": "HS-21AT",
+  "weight_g": null,
+  "weight_description": "Complete 1998 Athena HS-21AT threaded headset, BC 1 inch × 24 tpi, 36.5 mm stack height, 30.2 mm frame cups and a 26.4 mm crown-race seat. The reviewed exact-model tables supply no weight; the older HS-11CH / HS-11AT figures are not transferred to this assembly.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=9",
+    "title": "Original Campagnolo 1998 spare-parts catalogue part A, PDF page 9 / printed page 5: Athena HS-21AT complete threaded headset and exploded parts; approved archived manufacturer publication",
+    "retrieved_on": "2026-12-12"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=9",
+      "title": "Original Campagnolo 1998 spare-parts catalogue part A, PDF page 9 / printed page 5: Athena HS-21AT complete threaded headset and exploded parts; approved archived manufacturer publication",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://www.campyonly.com/images/catalogs/1998/1998_tech_specs.pdf#page=4",
+      "title": "Original Campagnolo 1998 technical specifications, PDF page 4 / printed page 2: exact HS-21CH and HS-21AT threaded assemblies, BC 1-inch x 24 tpi, 30.2 mm cups, 26.4 mm crown-race seat, 36.5 mm stack and 5/32-inch upper / 3/16-inch lower bearing balls; no weights supplied",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://mail.prestacycle.co.uk/campybike/downloads/Campagnolo_1994_1999s.zip",
+      "title": "Original Campagnolo 1998 product catalogue, 1998CampagnoloCatalogue.pdf, PDF spread 30: Athena 9 Speed range lists HS-21AT as its standard threaded headset with a 36.5 mm stack; original manufacturer scan reviewed from cache, previously matched to the archive member size and CRC",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "headset_type": "Threaded",
+    "thread": "BC 1 inch × 24 tpi",
+    "stack_height_mm": 36.5,
+    "cup_diameter_mm": 30.2,
+    "crown_race_seat_mm": 26.4,
+    "bearing_ball_size": "Upper: 5/32 inch; lower: 3/16 inch"
+  }
+}
