@@ -1,6 +1,8 @@
 # Catalogue and UI foundation
 
-The [18 December Racing Triple follow-up](campagnolo-racing-triple-followup.md) adds three weighted clamp-on models with 22T front capacity and updates FD-11SRA3 to its newer 100 g manufacturer reference. Annotated clamp chainring limits remain unresolved; existing fields and schemas are preserved.
+The [18 December threadless-headset and Athena review](campagnolo-threadless-headsets.md) adds three headset models, one with a 117 g manufacturer reference, fills three 52T triple front-derailleur limits and adds four documented Athena options. It preserves existing fields and schemas.
+
+The [18 December Racing Triple follow-up](campagnolo-racing-triple-followup.md) adds three weighted clamp-on models with 22T front capacity and updates FD-11SRA3 to its newer 100 g manufacturer reference. Those initially unresolved annotated chainring limits are addressed by the additional unannotated product catalogue reviewed above; existing fields and schemas are preserved.
 
 The [12 December Campagnolo clamp-on front-derailleur review](campagnolo-1998-clamp-front-derailleurs.md) adds ten weighted models with individual clamp references, 15T front capacities and 54T chainring limits. It retains three older edition differences and uses only existing fields.
 

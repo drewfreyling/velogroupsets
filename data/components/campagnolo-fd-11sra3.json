@@ -5,7 +5,8 @@
   "manufacturer_id": "campagnolo",
   "groupset_ids": [
     "campagnolo-racing-triple-8-speed",
-    "campagnolo-racing-triple-9-speed"
+    "campagnolo-racing-triple-9-speed",
+    "campagnolo-athena-9-speed"
   ],
   "type": "front-derailleur",
   "model_number": "FD-11SRA3",
@@ -41,6 +42,11 @@
       "url": "https://www.campyonly.com/images/catalogs/1998/1998_tech_specs.pdf#page=15",
       "title": "Original Campagnolo 1998 technical specifications, PDF page 15 / printed page 13: exact FD-11SRA3 braze-on triple, 100 g, 22T capacity and unannotated 52T maximum chainring; newer than the existing 1997 98 g reference",
       "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://mail.prestacycle.co.uk/campybike/downloads/Campagnolo_1994_1999s.zip",
+      "title": "Original Campagnolo 1998 product catalogue, 1998CampagnoloCatalogue.pdf, PDF spread 30: optional Record and Chorus threadless headsets; Athena 9-speed optional FD-11SRA3 and FD-11/12/13FRA3 triple derailleurs, 22T capacity and unannotated printed 52T maximum chainring; cached member matched archive size and CRC on review",
+      "retrieved_on": "2026-12-18"
     }
   ],
   "specifications": {

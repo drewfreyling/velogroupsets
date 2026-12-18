@@ -1,0 +1,43 @@
+{
+  "id": "campagnolo-hs-01chhd",
+  "slug": "hs-01chhd",
+  "name": "Chorus 1-inch threadless headset",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-chorus-9-speed"
+  ],
+  "type": "headset",
+  "model_number": "HS-01CHHD",
+  "weight_g": null,
+  "weight_description": "Complete 1998 Chorus HS-01CHHD threadless headset for a 1-inch (25.4 mm) steerer, 24.5 mm stack height, 30.2 mm frame cups and a 26.4 mm crown-race seat. The reviewed technical, parts and product tables identify this assembly but supply no weight. The 117 g HS-01HD and later HS00 models are distinct references.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=8",
+    "title": "Original Campagnolo 1998 spare-parts catalogue part A, PDF page 8 / printed page 4: Chorus threadless HS-01CHHD complete assembly and exploded parts; approved archived manufacturer publication",
+    "retrieved_on": "2026-12-12"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=8",
+      "title": "Original Campagnolo 1998 spare-parts catalogue part A, PDF page 8 / printed page 4: Chorus threadless HS-01CHHD complete assembly and exploded parts; approved archived manufacturer publication",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://www.campyonly.com/images/catalogs/1998/1998_tech_specs.pdf#page=5",
+      "title": "Original Campagnolo 1998 technical specifications, PDF page 5 / printed page 3: Record HS-01REHD and Chorus HS-01CHHD threadless headsets, dimensions, 24.5 mm stack and upper/lower bearing-ball sizes; no weights supplied",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://mail.prestacycle.co.uk/campybike/downloads/Campagnolo_1994_1999s.zip",
+      "title": "Original Campagnolo 1998 product catalogue, 1998CampagnoloCatalogue.pdf, PDF spread 30: optional Record and Chorus threadless headsets; Athena 9-speed optional FD-11SRA3 and FD-11/12/13FRA3 triple derailleurs, 22T capacity and unannotated printed 52T maximum chainring; cached member matched archive size and CRC on review",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "headset_type": "Threadless",
+    "steerer_diameter_inches": 1,
+    "stack_height_mm": 24.5,
+    "cup_diameter_mm": 30.2,
+    "crown_race_seat_mm": 26.4,
+    "bearing_ball_size": "Upper: 5/32 inch; lower: 3/16 inch"
+  }
+}

@@ -1,5 +1,7 @@
 # Racing Triple front-derailleur follow-up — 18 December 2026
 
+**Subsequent source review:** the [1998 product catalogue follow-up](campagnolo-threadless-headsets.md#athena-options-and-triple-chainring-limits) supplies an unannotated 52T maximum for the three clamp models and lists all four assemblies as Athena nine-speed options. Those values and memberships are now recorded. The review below retains the evidence and uncertainty at the time of the initial additions.
+
 Three missing clamp-on models extend the existing Racing Triple eight- and nine-speed inventories. The existing braze-on model receives the newer manufacturer weight reference. All record/specification keys follow existing records; schemas and application code remain unchanged.
 
 | Complete model | Actual mount reference | Selected manufacturer weight | Front capacity | Maximum chainring |
