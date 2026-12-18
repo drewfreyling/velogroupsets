@@ -1,0 +1,40 @@
+{
+  "id": "microshift-cs-h081-11-28",
+  "slug": "cs-h081-11-28",
+  "name": "8-speed 11–28T cassette",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-r8"
+  ],
+  "type": "cassette",
+  "model_number": "CS-H081",
+  "weight_g": 270,
+  "weight_description": "Manufacturer-listed 2026 weight for the complete CS-H081 eight-speed 11–28T cassette with black plated finish: 270 g. Sprockets 11/13/15/17/19/21/24/28T. Lockring inclusion is assumed under the catalogue guidelines.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=28",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 28 / printed page 52: R8 CS-H081 11–28T eight-speed cassette, black plated finish, complete eight-sprocket sequence and 270 g reference",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=28",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 28 / printed page 52: R8 CS-H081 11–28T eight-speed cassette, black plated finish, complete eight-sprocket sequence and 270 g reference",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 8,
+    "sprocket_range": "11–28T",
+    "sprockets_teeth": [
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      24,
+      28
+    ],
+    "finish": "Black plated"
+  }
+}

@@ -25,6 +25,11 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=11",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 10 (PDF p. 11): range membership and cage configuration",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=28",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 28 / printed page 52: R8 exact RD-R32S short-cage model, 33T capacity and permitted largest-sprocket range 25–28T; lower endpoint describes the largest sprocket, not the smallest sprocket",
+      "retrieved_on": "2026-12-18"
     }
   ],
   "specifications": {
@@ -38,6 +43,7 @@
     "compatible_rear_speeds": [
       8,
       9
-    ]
+    ],
+    "minimum_largest_sprocket_teeth": 25
   }
 }

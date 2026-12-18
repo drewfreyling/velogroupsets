@@ -1,0 +1,36 @@
+{
+  "id": "microshift-bs-t08",
+  "slug": "bs-t08",
+  "name": "Bar end shifter pair",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-r8"
+  ],
+  "type": "shifters",
+  "model_number": "BS-T08",
+  "weight_g": 163,
+  "weight_description": "Manufacturer-listed 2026 weight for the complete BS-T08 left/right eight-speed bar end shifter pair: 163 g. The catalogue describes this model as a 2/3×8 set with left friction for double or triple chainrings and right index / friction shifting. The per-model set figure is used directly without doubling; cable and housing inclusion is unspecified.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=28",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 28 / printed page 51: R8 BS-T08 left/right 2/3×8 shifter set, right index / friction, left friction and 163 g complete per-model reference",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=28",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 28 / printed page 51: R8 BS-T08 left/right 2/3×8 shifter set, right index / friction, left friction and 163 g complete per-model reference",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "rear_speeds": 8,
+    "handlebar_type": "Bar end",
+    "front_shifting": "Friction for double or triple chainrings",
+    "right_shifter_mode": "Index / Friction",
+    "available_front_speeds": [
+      2,
+      3
+    ]
+  }
+}
