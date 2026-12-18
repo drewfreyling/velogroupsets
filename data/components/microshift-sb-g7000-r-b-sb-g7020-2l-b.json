@@ -1,0 +1,36 @@
+{
+  "id": "microshift-sb-g7000-r-b-sb-g7020-2l-b",
+  "slug": "sb-g7000-r-b-sb-g7020-2l-b",
+  "name": "Sword 2×10 integrated controls pair",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-sword"
+  ],
+  "type": "shifters",
+  "model_number": "SB-G7000-R-B / SB-G7020-2L-B",
+  "weight_g": 508,
+  "weight_description": "Calculated pair weight from the 2026 manufacturer catalogue: 252 g (SB-G7020-2L-B, left) + 256 g (SB-G7000-R-B, right ten-speed shift/brake control) = 508 g. The left unit shifts a double crankset. These are the exact catalogue side codes; the earlier generic SB-G7000 / SB-G7020 references remain separate. Cable and housing inclusion is not specified.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=19",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 19 / printed page 34: Sword SB-G7000-R-B 256 g, SB-G7000-L 176 g and SB-G7020-2L-B 252 g; exact side codes, control functions and ten-speed configuration",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=19",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 19 / printed page 34: Sword SB-G7000-R-B 256 g, SB-G7000-L 176 g and SB-G7020-2L-B 252 g; exact side codes, control functions and ten-speed configuration",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 2,
+    "rear_speeds": 10,
+    "left_control": "Shift/brake",
+    "weight_method": "Sum of manufacturer side weights",
+    "left_model": "SB-G7020-2L-B",
+    "right_model": "SB-G7000-R-B",
+    "left_weight_g": 252,
+    "right_weight_g": 256
+  }
+}

@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [18 December microSHIFT Sword follow-up](microshift-sword-2026-followup.md) adds two weighted 11–38T cassettes and two precisely identified control pairs, updates RD-G7005M to 308 g from the newest dated catalogue, and documents RD-G7025L’s conflicting capacity as unknown. Existing fields and schemas are preserved.
+
 The [18 December threaded-headset and Athena inventory review](campagnolo-1998-threaded-headsets.md) adds three exact 1998 headset models with sourced dimensions and fills five Athena nine-speed memberships. It retains unknown weights and the distinction between conflicting Mirage model codes, using existing fields and schemas.
 
 The [18 December threadless-headset and Athena review](campagnolo-threadless-headsets.md) adds three headset models, one with a 117 g manufacturer reference, fills three 52T triple front-derailleur limits and adds four documented Athena options. It preserves existing fields and schemas.

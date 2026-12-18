@@ -1,0 +1,41 @@
+{
+  "id": "microshift-cs-h105-11-38",
+  "slug": "cs-h105-11-38",
+  "name": "Sword CS-H105 11–38T cassette",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-sword"
+  ],
+  "type": "cassette",
+  "model_number": "CS-H105",
+  "weight_g": 453,
+  "weight_description": "Manufacturer-listed 2026 weight for the complete CS-H105 ten-speed 11–38T cassette, sprockets 11/13/15/17/19/21/24/28/32/38T. Lockring inclusion is assumed under the catalogue guidelines.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=20",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 20 / printed page 35: Sword CS-H105 11–38T cassette, complete ten-sprocket sequence and 453 g reference",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=20",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 20 / printed page 35: Sword CS-H105 11–38T cassette, complete ten-sprocket sequence and 453 g reference",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "sprocket_range": "11–38T",
+    "sprockets_teeth": [
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      24,
+      28,
+      32,
+      38
+    ]
+  }
+}

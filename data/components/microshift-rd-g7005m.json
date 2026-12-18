@@ -8,8 +8,8 @@
   ],
   "type": "rear-derailleur",
   "model_number": "RD-G7005M",
-  "weight_g": 305,
-  "weight_description": "Manufacturer-listed weight for the complete medium-cage Sword 1× rear derailleur.",
+  "weight_g": 308,
+  "weight_description": "Manufacturer-listed 2026 reference: 308 g for the complete RD-G7005M medium-cage, clutch-equipped Sword 1×10 rear derailleur, 37T capacity and 42–48T largest-sprocket range. The earlier undated manufacturer product page listed 305 g for this model; that figure and citation are retained, but the dated 2026 publication takes precedence.",
   "technical_document": {
     "url": "https://www.microshift.com/models/rd-g7005m/",
     "title": "microSHIFT RD-G7005M manufacturer specifications: group, exact configuration and published figures",
@@ -20,6 +20,11 @@
       "url": "https://www.microshift.com/models/rd-g7005m/",
       "title": "microSHIFT RD-G7005M manufacturer specifications: group, exact configuration and published figures",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=19",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 19 / printed page 34: exact RD-G7005M 1×10 medium-cage clutch assembly, 308 g, 37T capacity and 42–48T largest-sprocket range",
+      "retrieved_on": "2026-12-18"
     }
   ],
   "specifications": {
