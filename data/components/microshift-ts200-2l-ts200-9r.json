@@ -1,0 +1,40 @@
+{
+  "id": "microshift-ts200-2l-ts200-9r",
+  "slug": "ts200-2l-ts200-9r",
+  "name": "Estes 2×9 Thumb Tap shifter pair",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-estes"
+  ],
+  "type": "shifters",
+  "model_number": "TS200-2L / TS200-9R",
+  "weight_g": 249,
+  "weight_description": "Calculated pair weight from the 2026 manufacturer catalogue: 126 g (TS200-2L, double-chainring left control) + 123 g (TS200-9R, 9-speed right control) = 249 g. Complete left/right Thumb Tap shifter pair with indicators for the documented Estes 2×9 configuration. Cable and housing inclusion is not specified.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=13",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 13 / printed page 22: Estes TS200-2L double left shifter 126 g and TS200-7R / TS200-8R / TS200-9R right shifters 123 g each; exact models and speeds",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=13",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 13 / printed page 22: Estes TS200-2L double left shifter 126 g and TS200-7R / TS200-8R / TS200-9R right shifters 123 g each; exact models and speeds",
+      "retrieved_on": "2026-12-18"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=4",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 4 / printed pages 3–4: named Estes range, one-by and two-by configurations, seven-, eight- and nine-speed options",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 2,
+    "rear_speeds": 9,
+    "weight_method": "Sum of manufacturer side weights",
+    "left_model": "TS200-2L",
+    "right_model": "TS200-9R",
+    "left_weight_g": 126,
+    "right_weight_g": 123
+  }
+}

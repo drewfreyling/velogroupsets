@@ -1,0 +1,32 @@
+{
+  "id": "microshift-estes",
+  "slug": "estes",
+  "name": "Estes",
+  "manufacturer_id": "microshift",
+  "model_number": "7/8/9-speed",
+  "start_year": 2026,
+  "category": "mtb",
+  "generation": "Documented 2026 manufacturer catalogue availability; not a claim of first introduction. The manufacturer lists the combined seven-, eight- and nine-speed family under Mountain.",
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=2",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 2: Estes explicitly indexed within the Mountain range at printed page 22",
+      "retrieved_on": "2026-12-18"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=4",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 4 / printed pages 3–4: named Estes range, one-by and two-by configurations, seven-, eight- and nine-speed options",
+      "retrieved_on": "2026-12-18"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=13",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 13 / printed page 22: Estes TS200-2L double left shifter 126 g and TS200-7R / TS200-8R / TS200-9R right shifters 123 g each; exact models and speeds",
+      "retrieved_on": "2026-12-18"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=14",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 14 / printed page 23: Estes RD-M220M 265 g, RD-M200SS 265 g, RD-M200L blank weight and RD-M220L 310 g; named cages, 7/8/9-speed models and long-cage largest-sprocket ranges",
+      "retrieved_on": "2026-12-18"
+    }
+  ]
+}

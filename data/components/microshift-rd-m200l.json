@@ -1,0 +1,38 @@
+{
+  "id": "microshift-rd-m200l",
+  "slug": "rd-m200l",
+  "name": "Estes long-cage rear derailleur",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-estes"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-M200L",
+  "weight_g": null,
+  "weight_description": "Weight not yet sourced: the 2026 Estes table identifies the complete RD-M200L long-cage 7/8/9-speed assembly but leaves its weight cell blank. The adjacent 310 g reference identifies RD-M220L and is not transferred. The printed 28–32T range describes the largest sprocket, not the smallest sprocket.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=14",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 14 / printed page 23: Estes RD-M220M 265 g, RD-M200SS 265 g, RD-M200L blank weight and RD-M220L 310 g; named cages, 7/8/9-speed models and long-cage largest-sprocket ranges",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=14",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 14 / printed page 23: Estes RD-M220M 265 g, RD-M200SS 265 g, RD-M200L blank weight and RD-M220L 310 g; named cages, 7/8/9-speed models and long-cage largest-sprocket ranges",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "cage": "Long",
+    "rear_speed_options": [
+      7,
+      8,
+      9
+    ],
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 32,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null,
+    "minimum_largest_sprocket_teeth": 28
+  }
+}
