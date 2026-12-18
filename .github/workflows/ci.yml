@@ -103,11 +103,25 @@ jobs:
       - name: ESLint (Astro, JavaScript and TypeScript)
         run: npm run lint
       - run: npm run build
-      - run: npm test
-      - run: npm run worker:check
-      - name: Playwright functionality (desktop and mobile)
+      - name: Node, Worker and Playwright checks (parallel)
         id: browser-tests
-        run: npm run test:browser
+        run: |
+          # All three read the completed staging build; wait for every result
+          # before the production step replaces those generated assets.
+          npm test &
+          tests_pid=$!
+          npm run worker:check &
+          worker_pid=$!
+          npm run test:browser &
+          browser_pid=$!
+          failed=0
+          wait "$tests_pid" || failed=1
+          wait "$worker_pid" || failed=1
+          wait "$browser_pid" || {
+            echo "browser-failed=true" >> "$GITHUB_OUTPUT"
+            failed=1
+          }
+          exit "$failed"
       - name: Production catalogue-only build and browser checks
         id: production-tests
         env:
@@ -120,7 +134,7 @@ jobs:
           npm run build
           npx --no-install playwright test --config playwright.production.config.mjs
       - name: Upload Playwright failure report and traces
-        if: ${{ failure() && (steps.browser-tests.outcome == 'failure' || steps.production-tests.outcome == 'failure') }}
+        if: ${{ failure() && (steps.browser-tests.outputs.browser-failed == 'true' || steps.production-tests.outcome == 'failure') }}
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: playwright-failures-${{ github.run_id }}-${{ github.run_attempt }}

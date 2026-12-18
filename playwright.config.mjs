@@ -4,7 +4,8 @@ export default defineConfig({
   testIgnore: '**/production-launch.spec.mjs',
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
-  workers: process.env.CI ? 2 : undefined,
+  // Hosted Ubuntu runners have four CPUs; keep local runs auto-sized.
+  workers: process.env.CI ? 4 : undefined,
   retries: 0,
   reporter: [['list'], ['html', { open: 'never' }]],
   projects: [
