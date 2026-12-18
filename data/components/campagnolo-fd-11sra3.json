@@ -9,8 +9,8 @@
   ],
   "type": "front-derailleur",
   "model_number": "FD-11SRA3",
-  "weight_g": 98,
-  "weight_description": "Manufacturer-listed weight for the 1997 FD-11SRA3, braze-on triple-chainring version, without a clamp adapter.",
+  "weight_g": 100,
+  "weight_description": "Manufacturer-listed 1998 reference: 100 g for the complete FD-11SRA3 braze-on triple front derailleur, without a clamp adapter. The original 1997 Technical Specifications V2 listed 98 g for the identical braze-on reference; the newer dated 1998 figure is selected. The 1998 braze-on row also explicitly confirms the existing 22T capacity and 52T maximum chainring.",
   "technical_document": {
     "url": "https://www.disraeligears.co.uk/site/campagnolo_spare_parts_catalogue_-_1997_page_33.html",
     "title": "Campagnolo 1997 Spare Parts Catalogue, page 33 (original manufacturer document archived by Disraeli Gears)",
@@ -36,6 +36,11 @@
       "url": "https://mail.prestacycle.co.uk/campybike/downloads/Campagnolo_1994_1999s.zip",
       "title": "Original Campagnolo 1997 Technical Specifications V2, PDF page 17 / printed 15, exact FD-11SRA3 braze-on triple row: 22T capacity and 52T maximum chainring",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://www.campyonly.com/images/catalogs/1998/1998_tech_specs.pdf#page=15",
+      "title": "Original Campagnolo 1998 technical specifications, PDF page 15 / printed page 13: exact FD-11SRA3 braze-on triple, 100 g, 22T capacity and unannotated 52T maximum chainring; newer than the existing 1997 98 g reference",
+      "retrieved_on": "2026-12-12"
     }
   ],
   "specifications": {
