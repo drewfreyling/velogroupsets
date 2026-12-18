@@ -8,7 +8,7 @@
   ],
   "type": "front-derailleur",
   "model_number": "FD-M980",
-  "weight_g": null,
+  "weight_g": 125,
   "weight_description": "Not yet sourced: the reviewed manufacturer service drawing identifies this assembly but does not give a compliant configuration-specific weight.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/FD-M980-3079/EV-FD-M980-3079.pdf",
@@ -16,6 +16,11 @@
     "retrieved_on": "2026-11-15"
   },
   "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=12",
+      "title": "PDF page 12 (printed page 11): FD-M980 Average Weight 125 g; mount and adapter rows",
+      "retrieved_on": "2026-12-16"
+    },
     {
       "url": "https://si.shimano.com/en/pdfs/ev/FD-M980-3079/EV-FD-M980-3079.pdf",
       "title": "Shimano FD-M980 manufacturer exploded view: model identification, series and replacement parts",
@@ -42,6 +47,8 @@
     "front_speeds": 3,
     "rear_speeds": 10,
     "chainline_mm": 50,
-    "maximum_chainring_teeth": 42
+    "maximum_chainring_teeth": 42,
+    "mount": "Clamp",
+    "clamp_diameter_mm": 34.9
   }
 }

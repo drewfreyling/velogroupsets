@@ -1,0 +1,25 @@
+{
+  "id": "sram-pc-1170",
+  "slug": "pc-1170",
+  "name": "PC-1170 eleven-speed chain",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-force-22"
+  ],
+  "type": "chain",
+  "model_number": "PC-1170",
+  "weight_g": 256,
+  "weight_description": "Manufacturer-listed 256 g for the PC-1170 eleven-speed chain at 114 links in the original 2016 Force 22 table. PowerLock inclusion in the weight is not specified.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=51",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed page 51: Force 22 drivetrain, PC 1170 chain column, 11 speeds, 256 g explicitly based on 114 links; archived manufacturer publication",
+      "retrieved_on": "2026-12-11"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "link_count": 114
+  }
+}

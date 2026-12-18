@@ -58,6 +58,8 @@ Printed page 1 (PDF page 3) gives the threaded headset weights: **HS-21RE 106 g*
 | FD-31SVL | Braze-on, double | 93 g | 15T | 54T | 13 |
 | FD-11SRA3 | Braze-on, triple | 98 g | 22T | 52T | 15 |
 
+The table retains the 1997 edition's figures. The [18 December Racing Triple follow-up](campagnolo-racing-triple-followup.md) selects FD-11SRA3's newer **1998 100 g** reference for the live catalogue and preserves this older 98 g figure in its source notes.
+
 These are braze-on-only weights without a clamp adapter. Clamp variants have separate rows and weights; their figures are not applied to these records.
 
 ## Figures left out

@@ -8,4 +8,13 @@ updates:
   - package-ecosystem: "npm" # See documentation for possible values
     directory: "/" # Location of package manifests
     schedule:
+      interval: "daily"
+# GitHub Actions and reusable workflow dependencies
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
       interval: "weekly"
+    groups:
+      github-actions:
+        patterns:
+          - "*"

@@ -1,0 +1,50 @@
+{
+  "id": "campagnolo-fd-13fra3",
+  "slug": "fd-13fra3",
+  "name": "Racing Triple front derailleur, 35 mm clamp",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-racing-triple-8-speed",
+    "campagnolo-racing-triple-9-speed",
+    "campagnolo-athena-9-speed"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-13FRA3",
+  "weight_g": 115,
+  "weight_description": "Manufacturer-listed 1998 reference: 115 g for the complete FD-13FRA3 triple front derailleur with its 35 mm clamp. The original 1997 Technical Specifications V2 agrees at 115 g for this exact model and clamp. The unannotated 1998 product catalogue, PDF spread 30, lists this exact model with a 52T maximum chainring, agreeing with the 1997 technical row. The separate scanned 1998 technical row prints 54 with an unattributed handwritten correction toward 52; that annotation is not treated as an official erratum.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=39",
+    "title": "Original Campagnolo 1998 spare-parts catalogue part A, PDF page 39 / printed page 35: Racing Triple FD-11SRA3 and FD-11/12/13FRA3 complete assemblies and clamp components; approved archived manufacturer publication",
+    "retrieved_on": "2026-12-12"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=39",
+      "title": "Original Campagnolo 1998 spare-parts catalogue part A, PDF page 39 / printed page 35: Racing Triple FD-11SRA3 and FD-11/12/13FRA3 complete assemblies and clamp components; approved archived manufacturer publication",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://www.campyonly.com/images/catalogs/1998/1998_tech_specs.pdf#page=16",
+      "title": "Original Campagnolo 1998 technical specifications, PDF page 16 / printed page 14: FD-13FRA3, 35 mm clamp, 115 g, triple chainrings and 22T capacity; largest-chainring cells carry unattributed handwritten corrections",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://mail.prestacycle.co.uk/campybike/downloads/Campagnolo_1994_1999s.zip",
+      "title": "Original Campagnolo 1997 Technical Specifications V2, 1997CampagnoloTechnicalSpecificationsV2.pdf, PDF page 18 / printed page 16: Racing T FD-13FRA3, 35 mm clamp, 115 g, 22T capacity and printed 52T chainring limit; previously retrieved manufacturer scan reviewed from cache",
+      "retrieved_on": "2026-11-10"
+    },
+    {
+      "url": "https://mail.prestacycle.co.uk/campybike/downloads/Campagnolo_1994_1999s.zip",
+      "title": "Original Campagnolo 1998 product catalogue, 1998CampagnoloCatalogue.pdf, PDF spread 30: optional Record and Chorus threadless headsets; Athena 9-speed optional FD-11SRA3 and FD-11/12/13FRA3 triple derailleurs, 22T capacity and unannotated printed 52T maximum chainring; cached member matched archive size and CRC on review",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "mount": "Clamp",
+    "clamp_diameter_mm": 35,
+    "front_speeds": 3,
+    "capacity_teeth": 22,
+    "maximum_front_difference_teeth": 22,
+    "maximum_chainring_teeth": 52
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "sensah-ignite-9s",
+  "slug": "ignite-9s",
+  "name": "IGNITE 9S",
+  "manufacturer_id": "sensah",
+  "model_number": "IGNITE 9S",
+  "start_year": 2020,
+  "category": "road",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20220819065200/https://www.sensahsmart.com/cpjs",
+      "title": "Original SENSAH product index, archived 19 August 2022: QUANTUM, R7, IGNITE, REFLEX and CRX-PRO entries dated 9 April 2020",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://web.archive.org/web/20250624140317/https://www.sensahsmart.com/productinfo/3149110.html",
+      "title": "Archived original SENSAH manufacturer product page: IGNITE 9S RD: 230 g plastic and 260 g aluminium body references, 32T maximum sprocket",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "generation": "Start year records the manufacturer’s dated listing, not a verified first commercial release. Component references retain their reviewed configuration; inventories are incomplete."
+}

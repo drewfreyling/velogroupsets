@@ -1,0 +1,28 @@
+{
+  "id": "sensah-empire-pro-12s-rd",
+  "slug": "empire-pro-12s-rd",
+  "name": "EMPIRE PRO twelve-speed rear derailleur",
+  "manufacturer_id": "sensah",
+  "groupset_ids": [
+    "sensah-empire-pro-12s"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "EMPIRE PRO 12S RD",
+  "weight_g": null,
+  "weight_description": "Weight not yet sourced: the manufacturer’s dated index identifies EMPIRE PRO 12S RD but its detailed page was unavailable. No EMPIRE eleven-speed or retailer figure is transferred.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20260414174007/https://www.sensahsmart.com/cpjs",
+      "title": "Original SENSAH product index, archived 14 April 2026: named road/MTB/gravel families, component designations and manufacturer listing dates; source dates are distinct from the archive capture date",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 12,
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": null,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null
+  }
+}

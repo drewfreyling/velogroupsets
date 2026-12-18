@@ -1,0 +1,40 @@
+{
+  "id": "shimano-cn-9000",
+  "slug": "cn-9000",
+  "name": "Dura-Ace eleven-speed chain",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-dura-ace-9000",
+    "shimano-dura-ace-di2-9070"
+  ],
+  "type": "chain",
+  "model_number": "CN-9000",
+  "weight_g": 243,
+  "weight_description": "Manufacturer average: 243 g for a 114-link, eleven-speed CN-9000 chain in the 2014–2015 specifications v2.0 (5 December 2014). HG-EV eleven-speed reference with SIL-TEC pin-link and roller-link plates and hollow pins. The 2013–2014 lineups separately establish Dura-Ace 9000 and 9070 membership; this is not CN-HG900-11 or CN-HG901-11. Joining-link inclusion is not specified in the weight row.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=137",
+    "title": "Shimano 2014–2015 specifications v2.0, 5 December 2014, PDF page 137 / printed 134: exact eleven-speed chain model columns, plate finishes and average weights explicitly at 114 links",
+    "retrieved_on": "2026-12-11"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=137",
+      "title": "Shimano 2014–2015 specifications v2.0, 5 December 2014, PDF page 137 / printed 134: exact eleven-speed chain model columns, plate finishes and average weights explicitly at 114 links",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Line-up_chart_all_v019_en.pdf#page=40",
+      "title": "Shimano 2013–2014 line-up v1.9, 13 December 2013, PDF page 40: Dura-Ace 9000 lineup explicitly names CN-9000",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Line-up_chart_all_v019_en.pdf#page=41",
+      "title": "Shimano 2013–2014 line-up v1.9, 13 December 2013, PDF page 41: Dura-Ace Di2 9070 lineup explicitly names CN-9000",
+      "retrieved_on": "2026-12-11"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "link_count": 114
+  }
+}

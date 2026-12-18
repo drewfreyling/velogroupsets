@@ -1,0 +1,29 @@
+{
+  "id": "sram-cn-ttyp-gx-a1",
+  "slug": "cn-ttyp-gx-a1",
+  "name": "GX Eagle Transmission Flattop chain",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-gx-eagle-transmission"
+  ],
+  "type": "chain",
+  "model_number": "CN-TTYP-GX-A1",
+  "weight_g": 285,
+  "weight_description": "Manufacturer-listed 285 g for the 126-link, 12-speed GX Eagle Transmission Flattop chain including its PowerLock; the exact published basis is “126 LINK, PowerLock”. The available 128-link supply option does not share this weight reference. T-Type chain for Eagle Transmission; not the conventional GX Eagle chain. No weight has been scaled to 114 links.",
+  "technical_document": {
+    "url": "https://www.sram.com/en/sram/models/cn-ttyp-gx-a1",
+    "title": "SRAM CN-TTYP-GX-A1 official manufacturer specifications: GX Eagle Transmission Flattop chain, twelve speeds, 285 g explicitly based on 126 links; PowerLock included",
+    "retrieved_on": "2026-12-12"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/en/sram/models/cn-ttyp-gx-a1",
+      "title": "SRAM CN-TTYP-GX-A1 official manufacturer specifications: GX Eagle Transmission Flattop chain, twelve speeds, 285 g explicitly based on 126 links; PowerLock included",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 12,
+    "link_count": 126
+  }
+}

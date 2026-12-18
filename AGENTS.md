@@ -59,6 +59,8 @@ Production currently launches as a read-only catalogue. Preserve the build-time 
 
 Run Playwright functionality tests in credential-free CI for both desktop and mobile Chromium; manual website deployment reuses that CI result. Browser failures must fail CI and block deployment. Keep failure artifacts limited to generated Playwright reports/screenshots/traces from the local test server, never infrastructure state, plans or credentials.
 
+Keep Playwright focused on user interactions and delivery behaviour: navigation, search/filtering, comparison controls, focus, accessibility, themes, cache/security headers and community flows. Do not add per-model weight/specification assertions, publication/inventory snapshots or browser loops over catalogue ranges. Keep catalogue/schema/API data validation in Python and Node checks. Use explicit synthetic API fixtures when an interaction needs known weights, unknown values or equal/different comparison cells; model names used to navigate a representative flow are selectors, not catalogue fact assertions.
+
 Run the credential-free checks listed in [infra/README.md](infra/README.md#toolchain-and-checks). Mocked OpenTofu tests do not prove live API access or provisioning. Keep production credentials out of PR checks and use Conventional Commits for all changes.
 
 ## Catalogue and UI

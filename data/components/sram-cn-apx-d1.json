@@ -1,0 +1,34 @@
+{
+  "id": "sram-cn-apx-d1",
+  "slug": "cn-apx-d1",
+  "name": "Apex Flattop chain",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-apex-xplr-d1"
+  ],
+  "type": "chain",
+  "model_number": "CN-APX-D1",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: SRAM identifies the twelve-speed CN-APX-D1 Apex Road Flattop chain and its supplied 120-link length, but publishes no weight or reference length for a weight. The supplied chain includes a Flattop PowerLock; its mass is not inferred. The chain is not an Eagle or T-Type Transmission assembly.",
+  "technical_document": {
+    "url": "https://www.sram.com/en/sram/models/cn-apx-d1",
+    "title": "SRAM CN-APX-D1 official manufacturer product specification: Apex Flattop chain; weight and weight-reference length not published",
+    "retrieved_on": "2026-12-12"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/en/sram/models/cn-apx-d1",
+      "title": "SRAM CN-APX-D1 official manufacturer product specification: Apex Flattop chain; weight and weight-reference length not published",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://support.sram.com/hc/en-us/articles/16420585268507-Will-an-Apex-Flattop-road-chain-work-on-a-SRAM-Eagle-drivetrain",
+      "title": "SRAM official Apex Flattop road-chain FAQ: named Apex chain is distinct from the Eagle drivetrain chain",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 12,
+    "link_count": null
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "campagnolo-fd-11fav",
+  "slug": "fd-11fav",
+  "name": "Avanti double front derailleur, 28.6 mm clamp",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-avanti-8-speed"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-11FAV",
+  "weight_g": 116,
+  "weight_description": "Manufacturer-listed 1998 reference: 116 g for the complete FD-11FAV double front derailleur with its 28.6 mm clamp. The source prints this nominal clamp diameter for the exact weighted model; no adapter or different-diameter mount is substituted.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=42",
+    "title": "Original Campagnolo 1998 spare-parts catalogue part A, PDF page 42 / printed page 38: Avanti complete front-derailleur assembly codes including FD-11FAV and clamp parts; approved archived manufacturer publication",
+    "retrieved_on": "2026-12-12"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=42",
+      "title": "Original Campagnolo 1998 spare-parts catalogue part A, PDF page 42 / printed page 38: Avanti complete front-derailleur assembly codes including FD-11FAV and clamp parts; approved archived manufacturer publication",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://www.campyonly.com/images/catalogs/1998/1998_tech_specs.pdf#page=14",
+      "title": "Original Campagnolo 1998 technical specifications, PDF page 14 / printed page 12: exact FD-11FAV clamp-on double front derailleur, 28.6 mm clamp, 116 g, 15T capacity and 54T maximum chainring",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://www.campyonly.com/images/catalogs/1998/1998_tech_specs.pdf#page=25",
+      "title": "Original Campagnolo 1998 technical specifications, PDF page 25 / printed page 23: the same edition identifies the named Veloce range as nine-speed and Avanti as eight-speed; reference groupset identity, not an inferred front-derailleur compatibility rating",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "mount": "Clamp",
+    "clamp_diameter_mm": 28.6,
+    "front_speeds": 2,
+    "capacity_teeth": 15,
+    "maximum_front_difference_teeth": 15,
+    "maximum_chainring_teeth": 54
+  }
+}

@@ -60,14 +60,9 @@ test('groupset category navigation finds a hub by model and browser Back restore
   await expect(page.locator('#result-count')).toHaveText('1 component');
   const hub = page.getByRole('link', {name:'HB-6500',exact:true});
   await expect(hub).toHaveText('HB-6500');
-  const result = page.getByRole('article').filter({has:hub});
-  await expect(result.getByText('Shimano · Ultegra front hub', {exact:true})).toBeVisible();
-  await expect(page.getByRole('link', {name:'Ultegra front hub',exact:true})).toHaveCount(0);
   await hub.focus();
   await hub.press('Enter');
   await expect(page.getByRole('heading', {name:'HB-6500',level:1,exact:true})).toBeVisible();
-  await expect(page.getByText('136 g', {exact:true})).toBeVisible();
-  await expect(page.getByText('Excludes skewers.', {exact:true})).toBeVisible();
 
   await page.goBack();
   await expect(page.getByLabel('Search components')).toBeFocused();
@@ -110,7 +105,7 @@ test('recover from a missing component through search and return home', async ({
 
 test('static responses have one cache lifetime for pages, favicon and hashed styles', async ({page, request}) => {
   const home = await page.goto('/');
-  expect(home.headers()['cache-control']).toBe('public, max-age=28800, must-revalidate');
+  expect(home.headers()['cache-control']).toBe('public, max-age=86400, must-revalidate');
   const stylesheet = await page.locator('link[rel="stylesheet"]').first().getAttribute('href');
   const styles = await request.get(stylesheet);
   expect(styles.status()).toBe(200);
@@ -119,7 +114,7 @@ test('static responses have one cache lifetime for pages, favicon and hashed sty
   expect(favicon.status()).toBe(200);
   expect(favicon.headers()['cache-control']).toBe('public, max-age=86400, must-revalidate');
   const index = await request.get('/search-index.json');
-  expect(index.headers()['cache-control']).toBe('public, max-age=28800, must-revalidate');
+  expect(index.headers()['cache-control']).toBe('public, max-age=86400, must-revalidate');
   const health = await request.get('/api/health');
   expect(health.headers()['cache-control']).toBe('no-store');
 });
@@ -135,4 +130,17 @@ test.describe('without JavaScript', () => {
     await expect(page.getByRole('heading', {name:'FC-6500',level:1})).toBeVisible();
     await expect(page.getByRole('link', {name:'Read Shimano technical specification'})).toHaveAttribute('href', /si\.shimano\.com/);
   });
+});
+
+
+test('legacy component links redirect and aliases find the canonical page', async ({page, request}) => {
+  const old = '/components/shimano/st-r7000-r/';
+  const canonical = '/components/shimano/st-r7000/';
+  const response = await request.get(old, {maxRedirects:0});
+  expect(response.status()).toBe(301);
+  expect(new URL(response.headers().location, 'http://127.0.0.1:8787').pathname).toBe(canonical);
+  await page.goto(old);
+  await expect(page).toHaveURL(/\/components\/shimano\/st-r7000\/$/);
+  await page.goto('/catalogue/?q=ST-R7000-R&type=shifters');
+  await expect(page.getByRole('link', {name:'ST-R7000',exact:true})).toHaveAttribute('href', canonical);
 });

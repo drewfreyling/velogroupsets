@@ -72,9 +72,13 @@ jobs:
           cache: false
       - run: go run github.com/rhysd/actionlint/cmd/actionlint@v1.7.12 -color
 
-  application:
-    name: Application build and tests
+  application_checks:
+    name: Application checks (${{ matrix.target }})
     runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        target: [staging, production]
     # Keep this version aligned with @playwright/test in package.json.
     container:
       image: mcr.microsoft.com/playwright:v1.65.1-noble@sha256:1507cbfc550a63a6b7396791ca4f00df17beb56342d2447b3f106c306f525579
@@ -93,20 +97,40 @@ jobs:
       # container steps, where the mounted workspace can have a different owner.
       - name: Trust the checked-out repository for build-time Git history
         run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .node-version
           cache: npm
       - run: npm ci --no-audit --no-fund
+      - name: Audit dependencies for critical vulnerabilities
+        run: npm audit --audit-level=critical --include=dev
       - name: ESLint (Astro, JavaScript and TypeScript)
         run: npm run lint
-      - run: npm run build
-      - run: npm test
-      - run: npm run worker:check
-      - name: Playwright functionality (desktop and mobile)
+      - name: Build staging catalogue
+        if: matrix.target == 'staging'
+        run: npm run build
+      - name: Node, Worker and Playwright checks (parallel)
+        if: matrix.target == 'staging'
         id: browser-tests
-        run: npm run test:browser
+        run: |
+          # All three read the completed staging build. Wait for every result
+          # so a failure in any check fails this matrix target.
+          npm test &
+          tests_pid=$!
+          npm run worker:check &
+          worker_pid=$!
+          npm run test:browser &
+          browser_pid=$!
+          failed=0
+          wait "$tests_pid" || failed=1
+          wait "$worker_pid" || failed=1
+          wait "$browser_pid" || {
+            echo "browser-failed=true" >> "$GITHUB_OUTPUT"
+            failed=1
+          }
+          exit "$failed"
       - name: Production catalogue-only build and browser checks
+        if: matrix.target == 'production'
         id: production-tests
         env:
           SITE_URL: https://velogroupsets.com
@@ -118,12 +142,25 @@ jobs:
           npm run build
           npx --no-install playwright test --config playwright.production.config.mjs
       - name: Upload Playwright failure report and traces
-        if: ${{ failure() && (steps.browser-tests.outcome == 'failure' || steps.production-tests.outcome == 'failure') }}
+        if: ${{ failure() && (steps.browser-tests.outputs.browser-failed == 'true' || steps.production-tests.outcome == 'failure') }}
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: playwright-failures-${{ github.run_id }}-${{ github.run_attempt }}
+          name: playwright-failures-${{ matrix.target }}-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
             playwright-report/
             test-results/
           retention-days: 7
           if-no-files-found: error
+
+  application:
+    # Preserve the required status-check name used by branch protection.
+    name: Application build and tests
+    if: ${{ always() }}
+    needs: application_checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Require both application targets to pass
+        env:
+          APPLICATION_RESULT: ${{ needs.application_checks.result }}
+        run: test "$APPLICATION_RESULT" = success

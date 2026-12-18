@@ -1,0 +1,53 @@
+{
+  "id": "campagnolo-cn11-re1",
+  "slug": "cn11-re1",
+  "name": "Record eleven-speed chain",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-super-record-11-speed",
+    "campagnolo-super-record-eps-11-speed",
+    "campagnolo-record-11-speed",
+    "campagnolo-record-eps-11-speed"
+  ],
+  "type": "chain",
+  "model_number": "CN11-RE1",
+  "weight_g": 227,
+  "weight_description": "Manufacturer-published illustrative weight: 227 g at 108 links. The original 2017 catalogue prints the exact example “2.10 × 108 links = 227 g” for the Record eleven-speed chain. This is the manufacturer’s rounded example, not a contributor measurement or our own calculation. The table separately lists the offered chain as 114 links; that retail count is not the weight reference. Ni-PTFE finish, 5.5 mm width, lightened links and hollow pins. Ultra-Link is required; connector inclusion in the example is not specified.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2017_Campagnolo%20product%20catalogue.pdf#page=35",
+      "title": "Original Campagnolo 2017 product catalogue, PDF page 35 / printed 114–115: Record 11s chain, 2.10 g/link, 114-link retail entry and explicit footnote example 227 g at 108 links; archived manufacturer publication",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2017_Campagnolo%20product%20catalogue.pdf#page=36",
+      "title": "Original Campagnolo 2017 product catalogue, PDF page 36 / printed 116–117: Record 11s chain and the same explicit 227 g / 108-link example; archived manufacturer publication",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202017%20-%20Part%20D.pdf#page=2",
+      "title": "Original Campagnolo 2017 spare-parts catalogue, part D, PDF page 2: CN11-RE1 explicitly identified as RECORD 11s chain in the Super Record complete-group table; archived manufacturer publication",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202017%20-%20Part%20D.pdf#page=5",
+      "title": "Original Campagnolo 2017 spare-parts catalogue, part D, PDF page 5: CN11-RE1 explicitly identified as RECORD 11s chain in the Super Record EPS complete-group table; archived manufacturer publication",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202017%20-%20Part%20D.pdf#page=8",
+      "title": "Original Campagnolo 2017 spare-parts catalogue, part D, PDF page 8: CN11-RE1 explicitly identified as RECORD 11s chain in the Record complete-group table; archived manufacturer publication",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202017%20-%20Part%20D.pdf#page=11",
+      "title": "Original Campagnolo 2017 spare-parts catalogue, part D, PDF page 11: CN11-RE1 explicitly identified as RECORD 11s chain in the Record EPS complete-group table; archived manufacturer publication",
+      "retrieved_on": "2026-12-11"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "link_count": 108
+  }
+}

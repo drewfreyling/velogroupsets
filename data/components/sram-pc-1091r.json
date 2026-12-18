@@ -1,0 +1,30 @@
+{
+  "id": "sram-pc-1091r",
+  "slug": "pc-1091r",
+  "name": "PC-1091R ten-speed chain",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-red-10-speed"
+  ],
+  "type": "chain",
+  "model_number": "PC-1091R",
+  "weight_g": 251,
+  "weight_description": "Manufacturer-listed 251 g for the PC-1091R ten-speed chain at 114 links in the 2016 catalogue. The older 2011 Road catalogue gives 257 g at the same 114 links; the newer dated 2016 figure is selected. PowerLock inclusion in either weight is not specified.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=146",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed page 146: ten-speed chain table, exact PC-1091R column, 251 g at 114 links; archived manufacturer publication",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://issuu.com/monzaimports/docs/sram_road_11/17",
+      "title": "Original SRAM 2011 Road catalogue, Monza Imports dealer archive, viewer page 17: RED chapter, PC 1091R PowerChain, ten speeds, older 257 g at 114 links",
+      "retrieved_on": "2026-11-14"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "link_count": 114
+  }
+}

@@ -4,6 +4,19 @@ const ids = ['shimano-rd-r7000-gs', 'shimano-rd-r8000-gs'];
 const address = selected => '/compare/?' + new URLSearchParams({ ids: selected.join(',') });
 const row = (page, label) => page.locator('#comparison-table tbody tr').filter({ has: page.getByRole('rowheader', { name: label, exact: true }) });
 
+// Synthetic API payloads exercise formatting and difference controls without
+// asserting manufacturer facts or making unknown catalogue weights permanent.
+async function mockComparisonComponents(page, patches) {
+  for (const [id, patch] of Object.entries(patches)) {
+    await page.route(`**/api/v1/components/${id}.json`, async route => {
+      const response = await route.fetch();
+      const body = await response.json();
+      patch(body.data);
+      await route.fulfill({response, json:body});
+    });
+  }
+}
+
 test('sharing is a compact action beside clear and copies the selected URL without showing a URL field', async ({page}) => {
   await page.addInitScript(() => Object.defineProperty(navigator, 'clipboard', {
     value: {writeText: async value => { window.__comparisonCopied = value; }},
@@ -57,8 +70,6 @@ test('select from catalogue, component and groupset pages, then compare and reta
   await page.getByRole('link', { name: 'Compare selected components', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Compare components', exact: true })).toBeVisible();
   await expect(page.getByLabel('Find components to compare')).toBeFocused();
-  await expect(row(page, 'Weight')).toContainText('210 g');
-  await expect(row(page, 'Largest sprocket')).toContainText('34T');
   await expect(page.locator('#comparison-table thead').getByRole('link', { name: 'RD-R7000-GS', exact: true })).toHaveAttribute('href', '/components/shimano/rd-r7000-gs/');
   await page.reload();
   await expect(page.getByLabel('Find components to compare')).toBeFocused();
@@ -102,21 +113,43 @@ test('differences retain weight configurations, unknowns, source links and units
   await expect(link).toHaveAccessibleName(/\(opens in new tab\)$/);
   await row(page, 'Source references').locator('summary').first().click();
   await expect(row(page, 'Source references').locator('a').first()).toBeVisible();
+  await mockComparisonComponents(page, {
+    'shimano-fc-r7000': data => {
+      data.weight_g = 650;
+      data.specifications.crank_length_mm = 171;
+      data.specifications.bolt_circle_diameter_mm = 111;
+      delete data.specifications.bolt_circle_diameters_mm;
+      delete data.specifications.chainring_mount;
+    },
+    'shimano-fc-m950': data => { data.weight_g = null; },
+  });
   await page.goto(address(['shimano-fc-r7000', 'shimano-fc-m950']));
   await expect(row(page, 'Weight')).toContainText('Not yet sourced');
-  await expect(row(page, 'Crank length')).toContainText('170 mm');
-  await expect(row(page, 'BCD / chainring mount')).toContainText('110 mm');
+  await expect(row(page, 'Crank length')).toContainText('171 mm');
+  await expect(row(page, 'BCD / chainring mount')).toContainText('111 mm');
 });
 
 test('caliper comparison uses one slot per model and keeps separate position references', async ({page}) => {
+  const positioned = rear => data => {
+    data.weight_g = null;
+    data.position_weights = {
+      front:{weight_g:101,weight_description:'Synthetic front reference',sources:[]},
+      rear:{weight_g:rear,weight_description:'Synthetic rear reference',sources:[]},
+    };
+  };
+  await mockComparisonComponents(page, {
+    'shimano-br-r8000': positioned(102),
+    'shimano-br-r8100': positioned(103),
+    'shimano-br-r7000': data => { data.weight_g = 250; delete data.position_weights; },
+  });
   await page.goto('/catalogue/?q=BR-R8000');
   await expect(page.getByRole('button', {name:'Add BR-R8000 to comparison', exact:true})).toHaveCount(1);
   await page.getByRole('button', {name:'Add BR-R8000 to comparison', exact:true}).click();
   await expect(page.getByRole('complementary', {name:'Comparison selection'})).toContainText('1 of 4');
   await page.goto(address(['shimano-br-r8000','shimano-br-r8100']));
   await expect(page.locator('#comparison-status')).toHaveText('2 of 4 components selected. 2 loaded.');
-  await expect(row(page, 'Front caliper weight').locator('td')).toHaveText(['182 g','182 g']);
-  await expect(row(page, 'Rear caliper weight').locator('td')).toHaveText(['178 g','180 g']);
+  await expect(row(page, 'Front caliper weight').locator('td')).toHaveText(['101 g','101 g']);
+  await expect(row(page, 'Rear caliper weight').locator('td')).toHaveText(['102 g','103 g']);
   await expect(row(page, 'Weight').locator('td')).toHaveText(['Front and rear listed separately','Front and rear listed separately']);
   await page.getByLabel('Show only differences').check();
   await expect(row(page, 'Front caliper weight')).toBeHidden();
@@ -126,9 +159,9 @@ test('caliper comparison uses one slot per model and keeps separate position ref
   await row(page, 'Source references').locator('summary').first().click();
   await expect(row(page, 'Source references').locator('a').first()).toHaveAccessibleName(/opens in new tab/);
   await page.goto(address(['shimano-br-r8000','shimano-br-r7000']));
-  await expect(row(page, 'Weight').locator('td')).toHaveText(['Front and rear listed separately','379 g']);
-  await expect(row(page, 'Front caliper weight').locator('td')).toHaveText(['182 g','Not yet sourced']);
-  await expect(row(page, 'Rear caliper weight').locator('td')).toHaveText(['178 g','Not yet sourced']);
+  await expect(row(page, 'Weight').locator('td')).toHaveText(['Front and rear listed separately','250 g']);
+  await expect(row(page, 'Front caliper weight').locator('td')).toHaveText(['101 g','Not yet sourced']);
+  await expect(row(page, 'Rear caliper weight').locator('td')).toHaveText(['102 g','Not yet sourced']);
 });
 
 test('shared URLs discard unavailable IDs, deduplicate and limit the comparison to four', async ({page}) => {

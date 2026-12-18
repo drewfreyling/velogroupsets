@@ -1,0 +1,51 @@
+{
+  "id": "shimano-cn-hg900-11",
+  "slug": "cn-hg900-11",
+  "name": "XTR and Dura-Ace eleven-speed chain",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m9000",
+    "shimano-dura-ace-9000",
+    "shimano-dura-ace-di2-9070"
+  ],
+  "type": "chain",
+  "model_number": "CN-HG900-11",
+  "weight_g": 247,
+  "weight_description": "Manufacturer average: 247 g for a 114-link, eleven-speed CN-HG900-11 chain in the 2015–2016 specifications v2.4 (15 September 2015). The 2014–2015 v2.0 table (5 December 2014) agrees at 247 g / 114 links. HG-X11 reference with SIL-TEC pin-link plates, roller-link plates and rollers, and hollow pins. Period lineups explicitly list this model for XTR M9000, Dura-Ace 9000 and Di2 9070. CN-9000 and CN-HG901-11 are distinct models. Joining-link inclusion is not specified in the weight row.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=217",
+    "title": "Shimano 2015–2016 specifications v2.4, 15 September 2015, PDF page 217 / printed 211: CN-HG900-11 247 g and CN-HG600-11 257 g, each explicitly at 114 links",
+    "retrieved_on": "2026-12-11"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=217",
+      "title": "Shimano 2015–2016 specifications v2.4, 15 September 2015, PDF page 217 / printed 211: CN-HG900-11 247 g and CN-HG600-11 257 g, each explicitly at 114 links",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=137",
+      "title": "Shimano 2014–2015 specifications v2.0, 5 December 2014, PDF page 137 / printed 134: exact eleven-speed chain model columns, plate finishes and average weights explicitly at 114 links",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=4",
+      "title": "Shimano 2014–2015 line-up v1.6, 5 September 2014, PDF page 4: XTR M9000 / M9020 lineup explicitly names CN-HG900-11",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=47",
+      "title": "Shimano 2014–2015 line-up v1.6, 5 September 2014, PDF page 47: Dura-Ace 9000 lineup explicitly names CN-HG900-11",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=48",
+      "title": "Shimano 2014–2015 line-up v1.6, 5 September 2014, PDF page 48: Dura-Ace Di2 9070 lineup explicitly names CN-HG900-11",
+      "retrieved_on": "2026-12-11"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "link_count": 114
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "sensah-srx-pro-11s",
+  "slug": "srx-pro-11s",
+  "name": "SRX PRO 11S",
+  "manufacturer_id": "sensah",
+  "model_number": "SRX PRO 11S",
+  "start_year": 2023,
+  "category": "gravel",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20230806162444/https://www.sensahsmart.com/productinfo/1260812.html",
+      "title": "Archived original SENSAH manufacturer product page: SRX PRO 11S RD, compatible with 46T cassette, 318 g; this older 46T reference is separate from the 355 g / 50T entry",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://web.archive.org/web/20230806171031/https://nwzimg.wezhan.cn/pubsf/10138/10138146/cdn-static-pages/productinfo/pc/1260812_zh-cn.html.Body.js?version=20230610093448",
+      "title": "Original manufacturer-hosted static page body loaded by the archived SRX PRO 11S RD page: 318 g, 46T cassette support and 1:1 shifting technology; reviewed decoded HTML without executing code",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://web.archive.org/web/20250624140346/https://www.sensahsmart.com/productinfo/3149390.html",
+      "title": "Archived original SENSAH manufacturer product page: SRX PRO 11S RD, manufacturer Gravel Series: 355 g, aluminium long cage and 50T maximum sprocket",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "generation": "Documented manufacturer availability by the August 2023 archived product page; the first commercial release date is not established. The capture date is evidence of availability, not a claimed publication date. Earlier 318 g / 46T and later-listed 355 g / 50T configurations remain separate."
+}

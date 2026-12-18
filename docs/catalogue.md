@@ -1,5 +1,33 @@
 # Catalogue and UI foundation
 
+The [18 December threadless-headset and Athena review](campagnolo-threadless-headsets.md) adds three headset models, one with a 117 g manufacturer reference, fills three 52T triple front-derailleur limits and adds four documented Athena options. It preserves existing fields and schemas.
+
+The [18 December Racing Triple follow-up](campagnolo-racing-triple-followup.md) adds three weighted clamp-on models with 22T front capacity and updates FD-11SRA3 to its newer 100 g manufacturer reference. Those initially unresolved annotated chainring limits are addressed by the additional unannotated product catalogue reviewed above; existing fields and schemas are preserved.
+
+The [12 December Campagnolo clamp-on front-derailleur review](campagnolo-1998-clamp-front-derailleurs.md) adds ten weighted models with individual clamp references, 15T front capacities and 54T chainring limits. It retains three older edition differences and uses only existing fields.
+
+The [12 December Campagnolo 1998 control-pair review](campagnolo-1998-control-pairs.md) adds four omitted Record, Chorus, Mirage and Avanti assemblies with explicit manufacturer pair weights, preserving the existing fields and older model identities.
+
+The [12 December SRAM road/Eagle 70 follow-up](sram-road-chain-followup.md) adds five missing chains with two qualified weight references and fills Apex XPLR mechanical's existing 10T smallest-sprocket limit, using only the existing fields and schema.
+
+The [12 December SRAM Eagle and Transmission chain review](chains.md#12-december-sram-eagle-and-transmission-follow-up) adds six missing chains and their explicit reference weights across six existing groupsets, preserving the existing schema and distinguishing manufacturer engineering estimates from the GX 126-link total including PowerLock.
+
+The [12 December Campagnolo mechanical derailleur review](campagnolo-mechanical-limits-2026-12-12.md) fills 22 existing limits across six Super Record, Record, Chorus, Potenza and Centaur assemblies from original generation-labelled technical manuals, preserving all field sets and weights.
+
+The [12 December SENSAH source review](sensah.md) adds six manufacturer-documented road/gravel ranges with seventeen component references and seven qualified rear-derailleur weights, using the existing fields and schema. Further MTB/control findings are documented separately pending qualified inventories.
+
+The [12 December Campagnolo chain and Avanti review](campagnolo-2008-chain-follow-up.md) adds three ten-speed chains with publisher-printed 108-link weight examples and fills Avanti's existing 15T front capacity, without adding fields or changing schemas.
+
+The [12 December earlier Campagnolo eleven-speed review](campagnolo-earlier-eleven-speed-derailleurs.md) adds RD11-SR1, RD11-RE1 and RD11-CH1 with manufacturer weights and all four derailleur limits, using the existing fields and schema.
+
+The [11 December Campagnolo Comp Triple review](campagnolo-comp-triple-limits.md) fills all four existing RD7-COXL limits from the original 2012 technical manual, preserving fields, identity and weight.
+
+The [11 December Shimano eleven-speed follow-up](chains.md#11-december-shimano-eleven-speed-follow-up) adds five omitted chains with explicit 114-link weights and documents CN-HG53’s older weight reference, using the existing fields and schema.
+
+The [11 December SRAM road chain follow-up](chains.md#11-december-sram-road-chain-follow-up) adds seven documented chains using the existing fields, with five 114-link weights and two unresolved manufacturer weight conflicts retained as unknowns.
+
+The [11 December Campagnolo chain follow-up](chains.md#11-december-campagnolo-chain-follow-up) adds four missing chains across ten existing groupsets, retaining the manufacturer’s printed 108-link weight examples and the existing fields/schema.
+
 The [11 December legacy/entry-level chain follow-up](chains.md#11-december-legacy-and-entry-level-chain-follow-up) adds seven missing Shimano chains with explicit 114- or 116-link weights, preserving existing fields and recording manufacturer edition differences.
 
 The [11 December chain coverage follow-up](chains.md#11-december-shimano-coverage-follow-up) adds six missing Shimano chain models and their 114-link weights across nine documented groupsets, using the existing record fields and schema.

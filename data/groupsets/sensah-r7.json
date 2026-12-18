@@ -1,0 +1,22 @@
+{
+  "id": "sensah-r7",
+  "slug": "r7",
+  "name": "SENSAH R7",
+  "manufacturer_id": "sensah",
+  "model_number": "SENSAH R7",
+  "start_year": 2020,
+  "category": "road",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20220819065200/https://www.sensahsmart.com/cpjs",
+      "title": "Original SENSAH product index, archived 19 August 2022: QUANTUM, R7, IGNITE, REFLEX and CRX-PRO entries dated 9 April 2020",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://web.archive.org/web/20250624131058/https://www.sensahsmart.com/productinfo/3162606.html",
+      "title": "Archived original SENSAH manufacturer product page: SENSAH R7 SL, 2x7 road controls",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "generation": "Start year records the manufacturer’s dated listing, not a verified first commercial release. Component references retain their reviewed configuration; inventories are incomplete."
+}

@@ -1,0 +1,44 @@
+{
+  "id": "campagnolo-fd-12fre",
+  "slug": "fd-12fre",
+  "name": "Record double front derailleur, 32 mm clamp",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-record-8-speed",
+    "campagnolo-record-9-speed"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-12FRE",
+  "weight_g": 103,
+  "weight_description": "Manufacturer-listed 1998 reference: 103 g for the complete FD-12FRE double front derailleur with its 32 mm clamp. The source prints this nominal clamp diameter for the exact weighted model; no adapter or different-diameter mount is substituted. The original 1997 Technical Specifications V2 agrees at 103 g for the same model and clamp reference.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=37",
+    "title": "Original Campagnolo 1998 spare-parts catalogue part A, PDF page 37 / printed page 33: Record complete front-derailleur assembly codes including FD-12FRE and clamp parts; approved archived manufacturer publication",
+    "retrieved_on": "2026-12-12"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=37",
+      "title": "Original Campagnolo 1998 spare-parts catalogue part A, PDF page 37 / printed page 33: Record complete front-derailleur assembly codes including FD-12FRE and clamp parts; approved archived manufacturer publication",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://www.campyonly.com/images/catalogs/1998/1998_tech_specs.pdf#page=14",
+      "title": "Original Campagnolo 1998 technical specifications, PDF page 14 / printed page 12: exact FD-12FRE clamp-on double front derailleur, 32 mm clamp, 103 g, 15T capacity and 54T maximum chainring",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://mail.prestacycle.co.uk/campybike/downloads/Campagnolo_1994_1999s.zip",
+      "title": "Original Campagnolo 1997 Technical Specifications V2, 1997CampagnoloTechnicalSpecificationsV2.pdf, PDF page 16 / printed page 14: FD-12FRE, 32 mm clamp, 103 g; explicit Record 8/9-speed or Chorus 8/9-speed and Athena membership footnotes. Previously retrieved manufacturer scan reviewed from cache.",
+      "retrieved_on": "2026-11-10"
+    }
+  ],
+  "specifications": {
+    "mount": "Clamp",
+    "clamp_diameter_mm": 32,
+    "front_speeds": 2,
+    "capacity_teeth": 15,
+    "maximum_front_difference_teeth": 15,
+    "maximum_chainring_teeth": 54
+  }
+}

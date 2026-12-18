@@ -1,0 +1,29 @@
+{
+  "id": "sram-cn-red-e1",
+  "slug": "cn-red-e1",
+  "name": "RED Flattop chain, twelve-speed reference",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-red-axs-e1"
+  ],
+  "type": "chain",
+  "model_number": "CN-RED-E1",
+  "weight_g": 249,
+  "weight_description": "Manufacturer-listed 249 g explicitly based on 114 links for the CN-RED-E1 Road Flattop chain. This catalogue reference uses twelve speeds for the documented RED AXS road range; SRAM also approves the same model for thirteen-speed XPLR. The separately listed 126-link supply option does not share this weight reference. PowerLock inclusion in the weight and the particular Silver/Rainbow finish used for the numerical reference are not specified. No mass is transferred from a different RED chain generation.",
+  "technical_document": {
+    "url": "https://www.sram.com/en/sram/models/cn-red-e1",
+    "title": "SRAM CN-RED-E1 official manufacturer product specification: RED Flattop chain, twelve-speed reference; 249 g explicitly based on 114 links",
+    "retrieved_on": "2026-12-12"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/en/sram/models/cn-red-e1",
+      "title": "SRAM CN-RED-E1 official manufacturer product specification: RED Flattop chain, twelve-speed reference; 249 g explicitly based on 114 links",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 12,
+    "link_count": 114
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "sram-pc-1071",
+  "slug": "pc-1071",
+  "name": "PC-1071 ten-speed chain",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-force-10-speed"
+  ],
+  "type": "chain",
+  "model_number": "PC-1071",
+  "weight_g": 260,
+  "weight_description": "Manufacturer-listed 260 g for the PC-1071 ten-speed chain at 114 links in the 2016 catalogue. The 2011 Road catalogue establishes the Force entry, but its 264 g at 114 links row is parenthetically labelled 1070 under the PC-1071 heading; that ambiguous older figure is not treated as a verified PC-1071 weight. PowerLock inclusion in the selected weight is not specified.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=146",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed page 146: ten-speed chain table, exact PC-1071 column, 260 g at 114 links; archived manufacturer publication",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://issuu.com/monzaimports/docs/sram_road_11/21",
+      "title": "Original SRAM 2011 Road catalogue, Monza Imports dealer archive, viewer page 21: Force chapter, PC 1071 heading and model row; older 264 g weight row parenthetically labels model 1070",
+      "retrieved_on": "2026-11-14"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "link_count": 114
+  }
+}

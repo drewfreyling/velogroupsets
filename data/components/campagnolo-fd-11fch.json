@@ -1,0 +1,45 @@
+{
+  "id": "campagnolo-fd-11fch",
+  "slug": "fd-11fch",
+  "name": "Chorus double front derailleur, 28.6 mm clamp",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-chorus-8-speed",
+    "campagnolo-chorus-9-speed",
+    "campagnolo-athena-8-speed"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-11FCH",
+  "weight_g": 98,
+  "weight_description": "Manufacturer-listed 1998 reference: 98 g for the complete FD-11FCH double front derailleur with its 28.6 mm clamp. The source prints this nominal clamp diameter for the exact weighted model; no adapter or different-diameter mount is substituted. The original 1997 Technical Specifications V2 listed 100 g for the identical FD-11FCH / 28.6 mm reference; the newer dated 1998 figure is selected.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=38",
+    "title": "Original Campagnolo 1998 spare-parts catalogue part A, PDF page 38 / printed page 34: Chorus complete front-derailleur assembly codes including FD-11FCH and clamp parts; approved archived manufacturer publication",
+    "retrieved_on": "2026-12-12"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=38",
+      "title": "Original Campagnolo 1998 spare-parts catalogue part A, PDF page 38 / printed page 34: Chorus complete front-derailleur assembly codes including FD-11FCH and clamp parts; approved archived manufacturer publication",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://www.campyonly.com/images/catalogs/1998/1998_tech_specs.pdf#page=14",
+      "title": "Original Campagnolo 1998 technical specifications, PDF page 14 / printed page 12: exact FD-11FCH clamp-on double front derailleur, 28.6 mm clamp, 98 g, 15T capacity and 54T maximum chainring",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://mail.prestacycle.co.uk/campybike/downloads/Campagnolo_1994_1999s.zip",
+      "title": "Original Campagnolo 1997 Technical Specifications V2, 1997CampagnoloTechnicalSpecificationsV2.pdf, PDF page 16 / printed page 14: FD-11FCH, 28.6 mm clamp, 100 g; explicit Record 8/9-speed or Chorus 8/9-speed and Athena membership footnotes. Previously retrieved manufacturer scan reviewed from cache.",
+      "retrieved_on": "2026-11-10"
+    }
+  ],
+  "specifications": {
+    "mount": "Clamp",
+    "clamp_diameter_mm": 28.6,
+    "front_speeds": 2,
+    "capacity_teeth": 15,
+    "maximum_front_difference_teeth": 15,
+    "maximum_chainring_teeth": 54
+  }
+}

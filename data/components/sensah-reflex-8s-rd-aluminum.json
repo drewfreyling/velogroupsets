@@ -1,0 +1,30 @@
+{
+  "id": "sensah-reflex-8s-rd-aluminum",
+  "slug": "reflex-8s-rd-aluminum",
+  "name": "REFLEX 8S RD aluminum-body rear derailleur",
+  "manufacturer_id": "sensah",
+  "groupset_ids": [
+    "sensah-reflex-8s"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "REFLEX 8S RD",
+  "weight_g": 260,
+  "weight_description": "Manufacturer-listed 260 g for the aluminum-body REFLEX 8S RD configuration. The same page separately gives 230 g for plastic; these body configurations have separate catalogue identities rather than an averaged or universal weight. The source does not provide an independent manufacturer SKU for each body material.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20250624141658/https://www.sensahsmart.com/productinfo/3149346.html",
+      "title": "Archived original SENSAH manufacturer product page: REFLEX 8S RD, material-specific references: plastic 230 g / aluminium 260 g, 32T maximum sprocket",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 8,
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 32,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null,
+    "body_material": "Aluminum",
+    "cage": "Medium"
+  }
+}
