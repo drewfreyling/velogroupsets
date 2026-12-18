@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [18 December microSHIFT Centos/front-derailleur follow-up](microshift-centos-2026-followup.md) adds five weighted configurations, updates the SB-R502B pair to its newer calculated 494 g reference and fills five existing front-derailleur dimensions. It preserves prior citations and reuses existing fields and schemas.
+
 The [18 December microSHIFT R9/R10 review](microshift-road-2026-followup.md) adds six weighted control pairs and five cassette configurations, plus four documented memberships for existing cassettes. It reuses existing fields and schemas, preserving all previous component details.
 
 The [18 December microSHIFT Estes review](microshift-estes.md) adds the manufacturer-documented MTB range and eight components, including seven qualified weights. Its blank RD-M200L weight and undocumented limits remain unknown; existing fields and schemas are reused.
