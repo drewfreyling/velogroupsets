@@ -1,0 +1,33 @@
+{
+  "id": "microshift-sl-a11",
+  "slug": "sl-a11",
+  "name": "Flat bar thumb shifter pair",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-centos-11"
+  ],
+  "type": "shifters",
+  "model_number": "SL-A11",
+  "weight_g": 112,
+  "weight_description": "Manufacturer-listed 2026 weight for the complete SL-A11 left/right 2×11 flat bar thumb shifter pair: 112 g. The catalogue identifies this model as a complete set with left friction for double chainrings and right indexed eleven-speed shifting. The per-model set figure is used directly without doubling; cable and housing inclusion is unspecified.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=24",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 24 / printed page 43: Centos 11 SL-A11 complete left/right 2×11 control set, left friction for double chainrings and right indexed eleven-speed shifting, 112 g reference",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=24",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 24 / printed page 43: Centos 11 SL-A11 complete left/right 2×11 control set, left friction for double chainrings and right indexed eleven-speed shifting, 112 g reference",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 2,
+    "rear_speeds": 11,
+    "handlebar_type": "Flat bar thumb",
+    "front_shifting": "Friction for double chainrings",
+    "right_shifter_mode": "Index"
+  }
+}

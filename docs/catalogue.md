@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [18 December microSHIFT Centos 11/Mezzo review](microshift-centos11-2026-followup.md) adds nine weighted configurations, updates SB-R512B to its newer calculated 494 g pair reference and fills two FD-M30 dimensions. It preserves older citations and reuses existing fields and schemas.
+
 The [18 December microSHIFT R8 review](microshift-r8-2026-followup.md) adds four weighted control pairs and seven cassette configurations, and fills RD-R32S's 25T minimum permitted largest sprocket. It reuses existing fields and schemas, preserving previous weights and identities.
 
 The [18 December microSHIFT Centos/front-derailleur follow-up](microshift-centos-2026-followup.md) adds five weighted configurations, updates the SB-R502B pair to its newer calculated 494 g reference and fills five existing front-derailleur dimensions. It preserves prior citations and reuses existing fields and schemas.
