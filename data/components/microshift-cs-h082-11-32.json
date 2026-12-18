@@ -4,7 +4,8 @@
   "name": "8-speed 11–32T cassette",
   "manufacturer_id": "microshift",
   "groupset_ids": [
-    "microshift-r8"
+    "microshift-r8",
+    "microshift-mezzo-8"
   ],
   "type": "cassette",
   "model_number": "CS-H082",
@@ -19,6 +20,11 @@
     {
       "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=28",
       "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 28 / printed page 52: R8 CS-H082 11–32T eight-speed cassette, nickel plated finish, complete eight-sprocket sequence and 318 g reference",
+      "retrieved_on": "2026-12-18"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=15",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 15 / printed page 26: Mezzo explicitly lists CS-H082 11–32T nickel-plated eight-speed cassette; confirms existing 318 g weight and tooth sequence",
       "retrieved_on": "2026-12-18"
     }
   ],

@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [18 December microSHIFT Mezzo review](microshift-mezzo-2026-followup.md) adds eight weighted components and three documented memberships for existing cassettes, while retaining the eight-speed groupset identity. All fields and schemas are reused; missing derailleur limits remain explicit unknowns.
+
 The [18 December microSHIFT Centos 11/Mezzo review](microshift-centos11-2026-followup.md) adds nine weighted configurations, updates SB-R512B to its newer calculated 494 g pair reference and fills two FD-M30 dimensions. It preserves older citations and reuses existing fields and schemas.
 
 The [18 December microSHIFT R8 review](microshift-r8-2026-followup.md) adds four weighted control pairs and seven cassette configurations, and fills RD-R32S's 25T minimum permitted largest sprocket. It reuses existing fields and schemas, preserving previous weights and identities.

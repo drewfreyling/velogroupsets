@@ -1,0 +1,37 @@
+{
+  "id": "microshift-rd-m36l",
+  "slug": "rd-m36l",
+  "name": "Mezzo long-cage rear derailleur",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-mezzo-8"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-M36L",
+  "weight_g": 306,
+  "weight_description": "Manufacturer-listed 2026 weight for the complete RD-M36L long-cage rear derailleur: 306 g. The Mezzo table explicitly identifies eight- and nine-speed use. Its 28–36T range describes the permitted largest sprocket, not the smallest sprocket.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=15",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 15 / printed page 25: Mezzo exact RD-M36L long-cage model, eight/nine-speed, 45T total capacity, 28–36T largest sprocket and 306 g reference",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=15",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 15 / printed page 25: Mezzo exact RD-M36L long-cage model, eight/nine-speed, 45T total capacity, 28–36T largest sprocket and 306 g reference",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "cage": "Long",
+    "rear_speed_options": [
+      8,
+      9
+    ],
+    "total_capacity_teeth": 45,
+    "maximum_sprocket_teeth": 36,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null,
+    "minimum_largest_sprocket_teeth": 28
+  }
+}

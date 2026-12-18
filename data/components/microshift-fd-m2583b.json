@@ -1,0 +1,42 @@
+{
+  "id": "microshift-fd-m2583b",
+  "slug": "fd-m2583b",
+  "name": "Mezzo triple clamp front derailleur",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-mezzo-8"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-M2583B",
+  "weight_g": 116,
+  "weight_description": "Manufacturer-listed 2026 weight for the complete FD-M2583B triple front derailleur with 34.9 mm band clamp and dual-pull routing: 116 g. The manufacturer identifies this exact clamp model for three front chainrings and seven/eight rear speeds; no direct-mount or reducer configuration is substituted.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=15",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 15 / printed page 26: Mezzo exact FD-M2583B triple seven/eight-speed front derailleur, 34.9 mm band clamp, dual pull, 18T capacity, 42T maximum chainring, 66–69° chainstay angle and 116 g reference",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=15",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 15 / printed page 26: Mezzo exact FD-M2583B triple seven/eight-speed front derailleur, 34.9 mm band clamp, dual pull, 18T capacity, 42T maximum chainring, 66–69° chainstay angle and 116 g reference",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speed_options": [
+      7,
+      8
+    ],
+    "mount": "Clamp",
+    "clamp_diameter_mm": 34.9,
+    "cable_route": "Dual pull",
+    "chainring_capacity_teeth": 18,
+    "maximum_front_difference_teeth": 18,
+    "maximum_chainring_teeth": 42,
+    "chainstay_angle_range_degrees": [
+      66,
+      69
+    ]
+  }
+}
