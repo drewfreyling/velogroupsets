@@ -1,0 +1,36 @@
+{
+  "id": "microshift-sl-t09",
+  "slug": "sl-t09",
+  "name": "Flat bar thumb shifter pair",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-r9"
+  ],
+  "type": "shifters",
+  "model_number": "SL-T09",
+  "weight_g": 141,
+  "weight_description": "Manufacturer-listed 2026 weight for the complete SL-T09 left/right 9-speed flat bar thumb shifter pair: 141 g. The catalogue lists this model as a 2/3×9 set with left friction shifting for double or triple chainrings and right index / friction shifting. Its per-model set figure is used directly, without doubling; cable and housing inclusion is unspecified.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=27",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 27 / printed page 49: R9 SL-T09 left/right shifter set, 2/3×9 configuration, left friction, right index / friction and 141 g per-model reference",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=27",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 27 / printed page 49: R9 SL-T09 left/right shifter set, 2/3×9 configuration, left friction, right index / friction and 141 g per-model reference",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "rear_speeds": 9,
+    "handlebar_type": "Flat bar thumb",
+    "front_shifting": "Friction for double or triple chainrings",
+    "right_shifter_mode": "Index / Friction",
+    "available_front_speeds": [
+      2,
+      3
+    ]
+  }
+}

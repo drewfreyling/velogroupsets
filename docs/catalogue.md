@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [18 December microSHIFT R9/R10 review](microshift-road-2026-followup.md) adds six weighted control pairs and five cassette configurations, plus four documented memberships for existing cassettes. It reuses existing fields and schemas, preserving all previous component details.
+
 The [18 December microSHIFT Estes review](microshift-estes.md) adds the manufacturer-documented MTB range and eight components, including seven qualified weights. Its blank RD-M200L weight and undocumented limits remain unknown; existing fields and schemas are reused.
 
 The [18 December microSHIFT Sword follow-up](microshift-sword-2026-followup.md) adds two weighted 11–38T cassettes and two precisely identified control pairs, updates RD-G7005M to 308 g from the newest dated catalogue, and documents RD-G7025L’s conflicting capacity as unknown. Existing fields and schemas are preserved.

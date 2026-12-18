@@ -4,7 +4,8 @@
   "name": "11–32T cassette",
   "manufacturer_id": "microshift",
   "groupset_ids": [
-    "microshift-marvo-lt"
+    "microshift-marvo-lt",
+    "microshift-r9"
   ],
   "type": "cassette",
   "model_number": "CS-H092",
@@ -25,6 +26,11 @@
       "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=12",
       "title": "microSHIFT 2025 Drivetrain catalogue, manufacturer-hosted PDF spread 12: CS-H092 exact model and configuration specification table",
       "retrieved_on": "2026-12-09"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=27",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 27 / printed page 50: R9 range explicitly lists CS-H092 11–32T cassette; existing weight and tooth sequence also confirmed",
+      "retrieved_on": "2026-12-18"
     }
   ],
   "specifications": {
