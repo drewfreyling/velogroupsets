@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [19 December Estes triple-pair weight review](microshift-estes-triple-pair-weights.md) adds three missing 3×7/8/9 control-pair references at a calculated 249 g each from explicit manufacturer side weights. Existing weights, identities and schemas are preserved.
+
 The [19 December Shimano/SENSAH front-mount follow-up](shimano-sensah-front-mount-followup.md) fills thirteen geometry, chain, action, routing, mount and control-function values across four existing records. It preserves weights, capacities and existing fields/schemas.
 
 The [19 December Shimano/SENSAH review](shimano-sensah-specifications-2026-12-19.md) fills fourteen chain-compatibility, sprocket-limit, construction, control, material and profile values across eight existing records. It preserves weights, conditional limits and existing fields/schemas.

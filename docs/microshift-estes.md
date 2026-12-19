@@ -1,5 +1,7 @@
 # microSHIFT Estes catalogue review — 18 December 2026
 
+The [19 December weight follow-up](microshift-estes-triple-pair-weights.md) adds three triple-chainring control-pair references from the exact TS200-3L and seven/eight/nine-speed right-control rows. The initial inventory below remains a historical snapshot.
+
 The original [2026 manufacturer catalogue](https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf) identifies **Estes** as a combined seven-, eight- and nine-speed range. This batch adds one groupset and eight components, with seven qualified weights, using existing record and specification fields. No existing catalogue record or schema changes.
 
 ## Range, category and date
