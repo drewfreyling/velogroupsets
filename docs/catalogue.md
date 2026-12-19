@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [19 December Mezzo seven/nine-speed review](microshift-mezzo-seven-nine-weights.md) adds seven qualified weights across four complete control pairs, two cassettes and one clamp front derailleur. Two documented range entries preserve the historical eight-speed identity; existing fields and schemas are reused.
+
 The [19 December Estes triple-pair weight review](microshift-estes-triple-pair-weights.md) adds three missing 3×7/8/9 control-pair references at a calculated 249 g each from explicit manufacturer side weights. Existing weights, identities and schemas are preserved.
 
 The [19 December Shimano/SENSAH front-mount follow-up](shimano-sensah-front-mount-followup.md) fills thirteen geometry, chain, action, routing, mount and control-function values across four existing records. It preserves weights, capacities and existing fields/schemas.

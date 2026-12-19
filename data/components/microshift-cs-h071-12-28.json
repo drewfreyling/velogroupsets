@@ -1,0 +1,39 @@
+{
+  "id": "microshift-cs-h071-12-28",
+  "slug": "cs-h071-12-28",
+  "name": "7-speed 12–28T cassette",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-mezzo-7"
+  ],
+  "type": "cassette",
+  "model_number": "CS-H071",
+  "weight_g": 261,
+  "weight_description": "Manufacturer-listed 2026 weight for the complete CS-H071 seven-speed 12–28T cassette with black plated finish: 261 g. Sprockets 12/13/15/18/21/24/28T. Lockring inclusion is assumed under the catalogue guidelines.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=15",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 15 / printed page 26: Mezzo CS-H071 12–28T black plated seven-speed cassette, complete sprocket sequence and 261 g reference",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=15",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 15 / printed page 26: Mezzo CS-H071 12–28T black plated seven-speed cassette, complete sprocket sequence and 261 g reference",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 7,
+    "sprocket_range": "12–28T",
+    "sprockets_teeth": [
+      12,
+      13,
+      15,
+      18,
+      21,
+      24,
+      28
+    ],
+    "finish": "Black plated"
+  }
+}

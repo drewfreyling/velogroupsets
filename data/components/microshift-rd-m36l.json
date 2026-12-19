@@ -4,7 +4,8 @@
   "name": "Mezzo long-cage rear derailleur",
   "manufacturer_id": "microshift",
   "groupset_ids": [
-    "microshift-mezzo-8"
+    "microshift-mezzo-8",
+    "microshift-mezzo-9"
   ],
   "type": "rear-derailleur",
   "model_number": "RD-M36L",
@@ -30,6 +31,11 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf#page=38",
       "title": "microSHIFT 2018 original manufacturer catalogue, PDF page 38 / printed page 37: MTB technical table exact RD-M36L model column; Min. Sprocket row explicitly specifies 11T",
       "retrieved_on": "2026-12-19"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=15",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 15 / printed page 25: exact RD-M36L eight/nine-speed rear derailleur listed within the Mezzo 2/3×7/8/9-speed range, documenting membership in the nine-speed configuration",
+      "retrieved_on": "2026-12-18"
     }
   ],
   "specifications": {

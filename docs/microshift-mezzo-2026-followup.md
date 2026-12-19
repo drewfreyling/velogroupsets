@@ -1,5 +1,7 @@
 # microSHIFT Mezzo eight-speed follow-up — 18 December 2026
 
+The [19 December seven/nine-speed follow-up](microshift-mezzo-seven-nine-weights.md) separately catalogues those exact configurations with seven additional qualified weights. This eight-speed review remains a record of the earlier batch.
+
 The original [2026 manufacturer catalogue](https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf), retrieved on 18 December, lists Mezzo on **PDF spread 15 / printed pages 25–26**. This review adds eight weighted components and three existing-cassette memberships, using existing fields and schemas.
 
 ## Range scope

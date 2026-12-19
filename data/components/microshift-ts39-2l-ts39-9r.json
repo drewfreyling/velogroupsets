@@ -1,0 +1,36 @@
+{
+  "id": "microshift-ts39-2l-ts39-9r",
+  "slug": "ts39-2l-ts39-9r",
+  "name": "Mezzo 2×9 Thumb-Tap shifter pair",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-mezzo-9"
+  ],
+  "type": "shifters",
+  "model_number": "TS39-2L / TS39-9R",
+  "weight_g": 285,
+  "weight_description": "Calculated complete 2×9 Thumb-Tap shifter-pair weight from the 2026 manufacturer catalogue: TS39-2L left control 140 g + TS39-9R right 9-speed control 145 g = 285 g. Both exact sides are listed in the Mezzo range. Cable and housing inclusion is unspecified.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=15",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 15 / printed page 25: Mezzo TS39-2L left 2-speed control 140 g and TS39-9R right 9-speed control 145 g; exact Thumb-Tap models and configuration",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=15",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 15 / printed page 25: Mezzo TS39-2L left 2-speed control 140 g and TS39-9R right 9-speed control 145 g; exact Thumb-Tap models and configuration",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 2,
+    "rear_speeds": 9,
+    "handlebar_type": "Flat bar",
+    "weight_method": "Sum of manufacturer side weights",
+    "left_model": "TS39-2L",
+    "right_model": "TS39-9R",
+    "left_weight_g": 140,
+    "right_weight_g": 145
+  }
+}
