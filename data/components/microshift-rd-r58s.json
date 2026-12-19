@@ -46,6 +46,7 @@
     "maximum_front_difference_teeth": null,
     "compatibility": "Shimano road; compatibility does not imply Shimano groupset membership",
     "minimum_largest_sprocket_teeth": 25,
-    "maximum_sprocket_reference_note": "The 2026 manufacturer model table and exact-model directory both specify a 25–30T largest-sprocket range. The selected 30T upper limit replaces the 32T figure from the 2016–2017 catalogue; the older publication remains cited."
+    "maximum_sprocket_reference_note": "The 2026 manufacturer model table and exact-model directory both specify a 25–30T largest-sprocket range. The selected 30T upper limit replaces the 32T figure from the 2016–2017 catalogue; the older publication remains cited.",
+    "front_speeds": 2
   }
 }

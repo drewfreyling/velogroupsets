@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [19 December microSHIFT road front-speed review](microshift-road-front-speeds-2026-followup.md) fills eleven explicitly documented double/triple counts and updates the standard SB-R402K/SB-R403K pairs to their newer calculated 456 g references. It preserves older figures, reach variants and existing fields/schemas.
+
 The [19 December microSHIFT rear-derailleur review](microshift-rear-limits-2026-followup.md) fills five missing lower largest-sprocket limits, refreshes dated Marvo/Centos limits and selects RD-R55S's newer 194 g reference. It retains historical figures, unresolved range endpoints and model-code distinctions, using existing fields and schemas.
 
 The [19 December microSHIFT Mezzo front-derailleur review](microshift-mezzo-fronts-2026-followup.md) adds four weighted double models with geometry and chainlines, and fills two existing triples' published chainline options. Conditional/conflicting capacities remain documented unknowns; existing fields and schemas are reused.

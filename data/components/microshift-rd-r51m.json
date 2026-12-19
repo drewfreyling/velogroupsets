@@ -44,6 +44,7 @@
       9,
       10
     ],
-    "minimum_largest_sprocket_teeth": 30
+    "minimum_largest_sprocket_teeth": 30,
+    "front_speeds": 2
   }
 }

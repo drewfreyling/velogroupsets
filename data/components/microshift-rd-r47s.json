@@ -50,6 +50,7 @@
       10
     ],
     "minimum_largest_sprocket_teeth": 25,
-    "capacity_reference_note": "The exact RD-R47S directory row in the 2026 catalogue specifies 33T capacity (printed page 81), agreeing with its 2016–2017 reference. The detailed R10 table instead names RD-R47S-BK and prints 35T (printed page 48). Equivalence between those model codes is not established here; the 35T figure is not transferred to RD-R47S. Its exact-model directory row supplies the selected 33T capacity and 25–28T largest-sprocket range."
+    "capacity_reference_note": "The exact RD-R47S directory row in the 2026 catalogue specifies 33T capacity (printed page 81), agreeing with its 2016–2017 reference. The detailed R10 table instead names RD-R47S-BK and prints 35T (printed page 48). Equivalence between those model codes is not established here; the 35T figure is not transferred to RD-R47S. Its exact-model directory row supplies the selected 33T capacity and 25–28T largest-sprocket range.",
+    "front_speeds": 2
   }
 }
