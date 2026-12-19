@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [19 December microSHIFT MTB thumb/bar-end review](microshift-mtb-thumb-bar-end-pairs.md) adds four missing weighted control pairs with explicit double/triple front options and right index/friction modes. It distinguishes historical range membership from later non-group classification and reuses existing fields/schemas.
+
 The [19 December microSHIFT front-chainring review](microshift-front-chainring-limits-2018-followup.md) fills eight missing lower largest-chainring limits and records two band-model routing conflicts as unknown. It preserves weights, capacities and existing fields/schemas.
 
 The [19 December microSHIFT MTB control-mechanism review](microshift-mtb-control-mechanisms-followup.md) fills 42 bearing, cable-adjuster, cable-material, clamp and front-indexing values across nine existing controls. It preserves weights, configurations and existing fields/schemas.
