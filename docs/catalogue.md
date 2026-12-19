@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [19 December microSHIFT rear-derailleur review](microshift-rear-limits-2026-followup.md) fills five missing lower largest-sprocket limits, refreshes dated Marvo/Centos limits and selects RD-R55S's newer 194 g reference. It retains historical figures, unresolved range endpoints and model-code distinctions, using existing fields and schemas.
+
 The [19 December microSHIFT Mezzo front-derailleur review](microshift-mezzo-fronts-2026-followup.md) adds four weighted double models with geometry and chainlines, and fills two existing triples' published chainline options. Conditional/conflicting capacities remain documented unknowns; existing fields and schemas are reused.
 
 The [18 December microSHIFT Mezzo review](microshift-mezzo-2026-followup.md) adds eight weighted components and three documented memberships for existing cassettes, while retaining the eight-speed groupset identity. All fields and schemas are reused; missing derailleur limits remain explicit unknowns.

@@ -9,7 +9,7 @@
   "type": "rear-derailleur",
   "model_number": "RD-M46S",
   "weight_g": 307,
-  "weight_description": "Manufacturer reference for the Marvo LT 9-speed RD-M46S rear derailleur: 307 g. Printed p. 20 explicitly identifies RD-M46S and 35T capacity; the different RD-M48S option code in the technical table is not substituted.",
+  "weight_description": "Manufacturer-listed 307 g for the complete short-cage, nine-speed Marvo LT RD-M46S in the 2026 catalogue, confirming the older 2016–2017 307 g reference. Capacity and sprocket-limit edition differences are retained separately in the specification notes.",
   "technical_document": {
     "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=21",
     "title": "microSHIFT 2016–2017 catalogue, printed p. 20 (PDF p. 21): RD-M46S: manufacturer specifications",
@@ -25,15 +25,27 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=21",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 20 (PDF p. 21): range membership and named variant",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=14",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 14 / printed page 24: Marvo LT exact RD-M46S model, 39T capacity, 28–36T largest sprocket and existing reference weight",
+      "retrieved_on": "2026-12-18"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=43",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 43 / printed page 82: Marvo LT exact RD-M46S directory row, 39T capacity and 32–36T largest sprocket; lower endpoint conflicts with printed page 24",
+      "retrieved_on": "2026-12-18"
     }
   ],
   "specifications": {
     "rear_speeds": 9,
-    "total_capacity_teeth": 35,
-    "maximum_sprocket_teeth": 34,
+    "total_capacity_teeth": 39,
+    "maximum_sprocket_teeth": 36,
     "minimum_sprocket_teeth": null,
     "maximum_front_difference_teeth": null,
     "compatibility": "Shimano MTB / trekking; compatibility is separate from groupset membership",
-    "cage": "Short"
+    "cage": "Short",
+    "maximum_sprocket_reference_note": "The 2026 manufacturer model table lists a 28–36T largest sprocket (printed page 24), while its directory lists 32–36T (printed page 82). Both establish the 36T upper limit, replacing the older 2016–2017 reference of 34T. The conflicting lower endpoint is unresolved; no minimum largest-sprocket value is selected.",
+    "capacity_reference_note": "The exact RD-M46S row in both the 2026 model table (printed page 24) and directory (printed page 82) specifies 39T total capacity. This replaces the 35T RD-M46S figure in the 2016–2017 illustrated range page; the differently coded RD-M48S technical-table option is not substituted."
   }
 }

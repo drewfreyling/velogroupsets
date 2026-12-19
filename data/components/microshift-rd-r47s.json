@@ -25,6 +25,16 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=9",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 8 (PDF p. 9): range membership and cage configuration",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=43",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 43 / printed page 81: Exact RD-R47S directory row: 25–28T permitted largest sprocket; lower endpoint is not the smallest cassette sprocket",
+      "retrieved_on": "2026-12-18"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=26",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 26 / printed page 48: R10 detailed RD-R47S-BK row, 35T capacity and 25–28T largest sprocket; capacity differs from RD-R47S directory row at 33T on printed page 81",
+      "retrieved_on": "2026-12-18"
     }
   ],
   "specifications": {
@@ -38,6 +48,8 @@
     "compatible_rear_speeds": [
       9,
       10
-    ]
+    ],
+    "minimum_largest_sprocket_teeth": 25,
+    "capacity_reference_note": "The exact RD-R47S directory row in the 2026 catalogue specifies 33T capacity (printed page 81), agreeing with its 2016–2017 reference. The detailed R10 table instead names RD-R47S-BK and prints 35T (printed page 48). Equivalence between those model codes is not established here; the 35T figure is not transferred to RD-R47S. Its exact-model directory row supplies the selected 33T capacity and 25–28T largest-sprocket range."
   }
 }

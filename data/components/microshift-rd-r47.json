@@ -25,6 +25,11 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=9",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 8 (PDF p. 9): range membership and cage configuration",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=43",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 43 / printed page 81: Exact RD-R47 directory row: 25–28T permitted largest sprocket; lower endpoint is not the smallest cassette sprocket",
+      "retrieved_on": "2026-12-18"
     }
   ],
   "specifications": {
@@ -38,6 +43,7 @@
     "compatible_rear_speeds": [
       9,
       10
-    ]
+    ],
+    "minimum_largest_sprocket_teeth": 25
   }
 }
