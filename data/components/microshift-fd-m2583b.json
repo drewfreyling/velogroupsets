@@ -20,6 +20,11 @@
       "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=15",
       "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 15 / printed page 26: Mezzo exact FD-M2583B triple seven/eight-speed front derailleur, 34.9 mm band clamp, dual pull, 18T capacity, 42T maximum chainring, 66–69° chainstay angle and 116 g reference",
       "retrieved_on": "2026-12-18"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=42",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 42 / printed page 79: Mezzo FD-M2583 band-mounted directory row, dual pull and 50/47.5 mm chainline options; detailed table identifies exact FD-M2583B band model on printed page 26",
+      "retrieved_on": "2026-12-18"
     }
   ],
   "specifications": {
@@ -37,6 +42,11 @@
     "chainstay_angle_range_degrees": [
       66,
       69
-    ]
+    ],
+    "available_chainlines_mm": [
+      47.5,
+      50
+    ],
+    "chainline_reference_note": "The 2026 manufacturer directory prints 50/47.5 mm for the FD-M2583 band-mounted model without assigning a chainline to a particular frame or crankset configuration. Both published options are retained; no single chainline is selected."
   }
 }

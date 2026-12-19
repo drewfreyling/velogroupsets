@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [19 December microSHIFT Mezzo front-derailleur review](microshift-mezzo-fronts-2026-followup.md) adds four weighted double models with geometry and chainlines, and fills two existing triples' published chainline options. Conditional/conflicting capacities remain documented unknowns; existing fields and schemas are reused.
+
 The [18 December microSHIFT Mezzo review](microshift-mezzo-2026-followup.md) adds eight weighted components and three documented memberships for existing cassettes, while retaining the eight-speed groupset identity. All fields and schemas are reused; missing derailleur limits remain explicit unknowns.
 
 The [18 December microSHIFT Centos 11/Mezzo review](microshift-centos11-2026-followup.md) adds nine weighted configurations, updates SB-R512B to its newer calculated 494 g pair reference and fills two FD-M30 dimensions. It preserves older citations and reuses existing fields and schemas.
