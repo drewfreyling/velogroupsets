@@ -30,6 +30,11 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=26",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 25 (PDF p. 26): exact FD-M852B column, front capacity and chainstay angle",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf#page=37",
+      "title": "microSHIFT 2018 original manufacturer catalogue, PDF page 37 / printed page 36: exact FD-M852B technical-table column: top gear 44–38T; model-specific largest-chainring limits, with its separately identified mount preserved",
+      "retrieved_on": "2026-12-19"
     }
   ],
   "specifications": {
@@ -45,6 +50,7 @@
     "chainstay_angle_range_degrees": [
       66,
       69
-    ]
+    ],
+    "minimum_large_chainring_teeth": 38
   }
 }

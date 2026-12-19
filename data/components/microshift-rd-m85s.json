@@ -25,6 +25,11 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=19",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 18 (PDF p. 19): range membership and named variant",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf#page=34",
+      "title": "microSHIFT 2018 original manufacturer catalogue, PDF page 34 / printed page 33: exact RD-M85S product heading: 1/2×10 short-cage rear derailleur; front-speed options stated explicitly, rather than inferred from cage length",
+      "retrieved_on": "2026-12-19"
     }
   ],
   "specifications": {
@@ -38,6 +43,11 @@
     "compatible_rear_speeds": [
       10,
       11
-    ]
+    ],
+    "available_front_speeds": [
+      1,
+      2
+    ],
+    "front_speed_reference_note": "The exact RD-M85S product heading in the 2018 catalogue, printed page 33, explicitly identifies 1/2×10. These are documented ten-speed front configurations, not a claim for every separately recorded rear-speed option. No single front-speed count or front-chainring tooth difference is inferred."
   }
 }

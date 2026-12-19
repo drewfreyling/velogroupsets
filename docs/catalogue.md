@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [19 December microSHIFT MTB geometry review](microshift-mtb-geometry-2018-followup.md) fills FD-M462D's model-specific limits and geometry, six missing largest-chainring lower limits and two RD-M85 front-speed option sets. It preserves all nine weight references, mount distinctions and existing fields/schemas.
+
 The [19 December microSHIFT control-detail review](microshift-control-details-2026-followup.md) fills 22 indicator, trimming and indexed-shifting specifications across twelve existing pairs and selects TS71-8's newer 282 g manufacturer pair reference. It retains older figures and reuses existing fields and schemas.
 
 The [19 December microSHIFT road front-speed review](microshift-road-front-speeds-2026-followup.md) fills eleven explicitly documented double/triple counts and updates the standard SB-R402K/SB-R403K pairs to their newer calculated 456 g references. It preserves older figures, reach variants and existing fields/schemas.

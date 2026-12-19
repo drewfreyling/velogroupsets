@@ -20,13 +20,26 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=21",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 20 (PDF p. 21): exact FD-M462D direct-mount assembly and 140 g reference",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf#page=37",
+      "title": "microSHIFT 2018 original manufacturer catalogue, PDF page 37 / printed page 36: exact FD-M462D column: direct mount, double/nine-speed, 14T capacity, 34–42T largest chainring, 48.8 mm chainline, 66–69° chainstay angle and down-pull route; ambiguous 140 g (B) weight cell not selected",
+      "retrieved_on": "2026-12-19"
     }
   ],
   "specifications": {
     "mount": "Direct mount",
     "front_speeds": 2,
     "rear_speeds": 9,
-    "cable_route": "Dual pull",
-    "maximum_front_difference_teeth": null
+    "cable_route": "Down pull",
+    "maximum_front_difference_teeth": 14,
+    "maximum_chainring_teeth": 42,
+    "minimum_large_chainring_teeth": 34,
+    "chainline_mm": 48.8,
+    "chainstay_angle_range_degrees": [
+      66,
+      69
+    ],
+    "specification_reference_note": "Geometry and down-pull routing follow the exact FD-M462D direct-mount column in the 2018 catalogue, printed page 36. The older 2016–2017 illustrated family paragraph describes dual pull for FD-M462B before naming the direct-mount option; that band-model wording is not used for this route. The 2018 weight cell is marked 140 g (B), so it does not replace the existing 140 g reference explicitly identifying the direct-mount assembly in the 2016–2017 catalogue."
   }
 }
