@@ -35,6 +35,11 @@
       "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=43",
       "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 43 / printed page 82: Marvo LT exact RD-M46L directory row, 45T capacity and 32–36T largest sprocket; lower endpoint conflicts with printed page 24",
       "retrieved_on": "2026-12-18"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf#page=30",
+      "title": "microSHIFT 2018 original manufacturer catalogue, PDF page 30 / printed page 29: exact RD-M46L product heading explicitly identifies 2/3×9; front-speed configuration stated directly",
+      "retrieved_on": "2026-12-19"
     }
   ],
   "specifications": {
@@ -49,6 +54,11 @@
       8,
       9
     ],
-    "maximum_sprocket_reference_note": "The 2026 manufacturer model table lists a 28–36T largest sprocket (printed page 24), while its directory lists 32–36T (printed page 82). Both establish the 36T upper limit, replacing the older 2016–2017 reference of 34T. The conflicting lower endpoint is unresolved; no minimum largest-sprocket value is selected."
+    "maximum_sprocket_reference_note": "The 2026 manufacturer model table lists a 28–36T largest sprocket (printed page 24), while its directory lists 32–36T (printed page 82). Both establish the 36T upper limit, replacing the older 2016–2017 reference of 34T. The conflicting lower endpoint is unresolved; no minimum largest-sprocket value is selected.",
+    "available_front_speeds": [
+      2,
+      3
+    ],
+    "front_speed_reference_note": "The exact RD-M46L product heading in the 2018 catalogue, printed page 29, explicitly identifies 2/3×9. These front-speed configurations apply to that published rear-speed configuration, not every separately recorded rear-speed option or chainring/cassette combination. No front-chainring tooth difference is inferred."
   }
 }

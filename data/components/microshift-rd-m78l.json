@@ -25,6 +25,11 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=18",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 17 (PDF p. 18): range membership and named variant",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf#page=26",
+      "title": "microSHIFT 2018 original manufacturer catalogue, PDF page 26 / printed page 25: exact RD-M78L product heading explicitly identifies 1×11; front-speed configuration stated directly",
+      "retrieved_on": "2026-12-19"
     }
   ],
   "specifications": {
@@ -39,6 +44,8 @@
     "compatible_rear_speeds": [
       10,
       11
-    ]
+    ],
+    "front_speeds": 1,
+    "front_speed_reference_note": "The exact RD-M78L product heading in the 2018 catalogue, printed page 25, explicitly identifies 1×11. These front-speed configurations apply to that published rear-speed configuration, not every separately recorded rear-speed option or chainring/cassette combination. No front-chainring tooth difference is inferred."
   }
 }
