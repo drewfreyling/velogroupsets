@@ -16,12 +16,18 @@
       "url": "https://web.archive.org/web/20250624131126/https://www.sensahsmart.com/productinfo/3149349.html",
       "title": "Archived original SENSAH manufacturer product page: REFLEX 1X8/2X8S SL; body specifies 2x8 controls, unqualified 230 g and 2:1 cable pull",
       "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://web.archive.org/web/20250624131126/https://www.sensahsmart.com/productinfo/3149349.html",
+      "title": "SENSAH original manufacturer REFLEX SL product page, archived June 2025: explicit integrated shifting/braking design and Three-in-one technology; existing 2×8 pair reference, unqualified 230 g figure remains unresolved",
+      "retrieved_on": "2026-12-12"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
     "rear_speeds": 8,
     "front_speeds": 2,
-    "cable_pull_ratio": "2:1"
+    "cable_pull_ratio": "2:1",
+    "control_type": "Integrated shift/brake"
   }
 }

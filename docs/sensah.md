@@ -1,5 +1,7 @@
 # SENSAH source review — 12 December 2026
 
+The [19 December follow-up](shimano-sensah-specifications-2026-12-19.md#sensah-controls-and-derailleur-profiles) fills six control-design, brake-lever material and rear-derailleur profile values from the existing original manufacturer captures. It preserves weights, model references and unresolved limits. The initial inventory review below remains a historical snapshot.
+
 The initial SENSAH inventory adds **six ranges and seventeen component references**, including **seven configuration-specific rear-derailleur weights**. It uses the existing manufacturer, groupset and component formats; no fields, component types, category values or schemas are introduced.
 
 | Manufacturer range | Category | Documented reference year | Components |
