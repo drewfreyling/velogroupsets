@@ -8,12 +8,12 @@
   ],
   "type": "shifters",
   "model_number": "TS71-8",
-  "weight_g": 285,
-  "weight_description": "Manufacturer-listed weight for the complete left/right flat bar shifter pair for 3x8: 285 g. This is the catalogue’s complete two-control reference, not an added or doubled individual-side weight.",
+  "weight_g": 282,
+  "weight_description": "Manufacturer-listed 282 g for the complete TS71-8 left/right 3×8 Thumb-Tap shifter pair in the 2018 catalogue, printed page 31. The shared TS71-9 / TS71-8 model block explicitly labels the weight as Pair, identifies indexed left and right controls and an optical gear indicator. This newer dated reference replaces the 285 g figure in the 2016–2017 catalogue for the same 3×8 pair; the older figure and citations are retained. The published pair total is used directly without doubling; cable and housing inclusion is unspecified.",
   "technical_document": {
-    "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=21",
-    "title": "microSHIFT 2016–2017 catalogue, printed p. 20 (PDF p. 21): TS71-8: manufacturer specifications",
-    "retrieved_on": "2026-11-14"
+    "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf#page=32",
+    "title": "microSHIFT 2018 original manufacturer catalogue, PDF page 32 / printed page 31: TS71-8 3×8 Thumb-Tap model, optical indicator, indexed left/right operation and explicit 282 g Pair weight in the shared TS71-9 / TS71-8 block",
+    "retrieved_on": "2026-12-19"
   },
   "sources": [
     {
@@ -25,12 +25,20 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=21",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 20 (PDF p. 21): illustrated left/right pair and range membership",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf#page=32",
+      "title": "microSHIFT 2018 original manufacturer catalogue, PDF page 32 / printed page 31: TS71-8 3×8 Thumb-Tap model, optical indicator, indexed left/right operation and explicit 282 g Pair weight in the shared TS71-9 / TS71-8 block",
+      "retrieved_on": "2026-12-19"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
     "front_speeds": 3,
     "rear_speeds": 8,
-    "handlebar_type": "Flat bar"
+    "handlebar_type": "Flat bar",
+    "gear_indicator": true,
+    "front_shifting": "Indexed for triple chainrings",
+    "right_shifter_mode": "Index"
   }
 }

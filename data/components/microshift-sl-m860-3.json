@@ -42,6 +42,7 @@
     "front_speeds": 3,
     "rear_speeds": 10,
     "handlebar_type": "Flat bar",
-    "control_type": "Xpress+ trigger"
+    "control_type": "Xpress+ trigger",
+    "gear_indicator": false
   }
 }
