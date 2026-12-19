@@ -25,6 +25,16 @@
       "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=12",
       "title": "microSHIFT 2025 Drivetrain catalogue, manufacturer-hosted PDF spread 12: SL-M859 exact model and configuration specification table",
       "retrieved_on": "2026-12-09"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf#page=36",
+      "title": "microSHIFT 2018 original manufacturer catalogue, PDF page 36 / printed page 35: SL-M859 MTB shifter technical-table reference; mechanism bearings absent, cable adjuster present, 22.2 mm clamp and stainless slick cable; indexed front shifting",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=27",
+      "title": "microSHIFT 2016–2017 original manufacturer catalogue, PDF page 27 / printed page 26: SL-M859 MTB shifter technical-table reference; mechanism bearings absent, cable adjuster present, 22.2 mm clamp and stainless slick cable; indexed front shifting",
+      "retrieved_on": "2026-12-19"
     }
   ],
   "specifications": {
@@ -33,6 +43,11 @@
     "supported_front_speeds": [
       2,
       3
-    ]
+    ],
+    "bearings": false,
+    "cable_adjuster": true,
+    "shift_inner_cable_material": "Stainless slick",
+    "clamp_diameter_mm": 22.2,
+    "front_shifting": "Indexed for double or triple chainrings"
   }
 }

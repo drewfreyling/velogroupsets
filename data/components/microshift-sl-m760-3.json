@@ -30,6 +30,16 @@
       "url": "https://www.bikecatalogs.com/download/5815#page=11",
       "title": "Original microSHIFT 2025 Drivetrain catalogue, archived copy, PDF spread 11 / printed page 18: explicit SL-M760-3 and SL-M850-3 triple-shifter weights",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf#page=36",
+      "title": "microSHIFT 2018 original manufacturer catalogue, PDF page 36 / printed page 35: SL-M760-3 MTB shifter technical-table reference; mechanism bearings absent, cable adjuster present, 22.2 mm clamp and stainless slick cable; indexed front shifting; explicitly named triple option",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=27",
+      "title": "microSHIFT 2016–2017 original manufacturer catalogue, PDF page 27 / printed page 26: SL-M760-3 MTB shifter technical-table reference; mechanism bearings absent, cable adjuster present, 22.2 mm clamp and stainless slick cable; indexed front shifting; explicitly named triple option",
+      "retrieved_on": "2026-12-19"
     }
   ],
   "specifications": {
@@ -37,6 +47,11 @@
     "front_speeds": 3,
     "rear_speeds": 10,
     "handlebar_type": "Flat bar",
-    "gear_indicator": true
+    "gear_indicator": true,
+    "bearings": false,
+    "cable_adjuster": true,
+    "shift_inner_cable_material": "Stainless slick",
+    "clamp_diameter_mm": 22.2,
+    "front_shifting": "Indexed for triple chainrings"
   }
 }
