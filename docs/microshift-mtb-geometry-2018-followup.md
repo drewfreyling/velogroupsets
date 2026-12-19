@@ -4,7 +4,7 @@ This review uses the original [2018 manufacturer-hosted catalogue](https://micro
 
 ## FD-M462D direct-mount reference
 
-**PDF page 37 / printed page 36** has an explicit **FD-M462D** column, separate from the FD-M462B band model. The column identifies a double-chainring, nine-speed, direct-mount assembly and supplies these values for the [existing FD-M462D record](../data/components/microshift-fd-m462d.json):
+**PDF page 37 / printed page 36** has an explicit **FD-M462D** column, separate from the FD-M462B band model. Its capacity and geometry agree with the **FD-M462-B/D** product block on **PDF page 30 / printed page 29**, which explicitly identifies the D direct-mount option. These supply the following values for the [existing FD-M462D record](../data/components/microshift-fd-m462d.json):
 
 | Specification | Selected value |
 | --- | --- |
@@ -12,13 +12,13 @@ This review uses the original [2018 manufacturer-hosted catalogue](https://micro
 | Largest-chainring limits | 34–42T |
 | Chainline | 48.8 mm |
 | Chainstay angle | 66–69° |
-| Cable route | Down pull |
+| Cable route | Unresolved: dual pull / down pull |
 
 The 34–42T range fills the existing `minimum_large_chainring_teeth` and `maximum_chainring_teeth` properties. Its 14T front difference comes directly from the capacity row, rather than from subtracting the endpoints of that range.
 
-The older 2016–2017 illustrated family paragraph describes dual pull for **FD-M462B** before naming a direct-mount option. This review selects the exact model-specific **2018 FD-M462D** down-pull column and records that source distinction in the existing `specification_reference_note`. Band-model wording is not transferred to the direct-mount route.
+The **2018 product block explicitly covering B/D models says dual pull**, while the **D-specific technical-table column says down pull**. The publication identifies no configuration difference that resolves those statements. The record therefore uses `cable_route: null` and retains both exact references in `specification_reference_note`, preserving the discrepancy without selecting either route.
 
-The existing **140 g** direct-mount weight and its primary 2016–2017 technical document remain unchanged. The newer table's weight cell is marked **140 g (B)** under the D-model column; that ambiguous mount qualifier is not used to replace or requalify the older, explicitly identified direct-mount weight reference. No clamp diameter is invented for the direct-mount assembly.
+The existing **140 g** direct-mount weight and its primary 2016–2017 technical document remain unchanged. The **2018 product block explicitly lists 140 g (D)**, confirming that reference. Its technical table instead marks the weight cell **140 g (B)** under the D-model column; that ambiguous mount qualifier is not used to select a direct-mount weight. No clamp diameter is invented for the direct-mount assembly.
 
 ## Six missing lower largest-chainring limits
 
