@@ -31,6 +31,11 @@
       "url": "https://web.archive.org/web/20250624130933/https://www.sensahsmart.com/productinfo/3159328.html",
       "title": "SENSAH original manufacturer SRX PRO G11 SL product page, archived June 2025: explicit integrated shifting/braking design; Chinese product-parameter text 铝刹把变把 identifies the aluminum brake/shift lever; English wording Forged Lever; unqualified 230 g figure remains unresolved",
       "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://img.wanwang.xin/contents/sitefiles2027/10138146/images/53672997.png",
+      "title": "Original SENSAH manufacturer photograph of the existing SRX PRO 1×11 left/right control-pair reference: drop-bar controls, with the left brake-only unit and right shift/brake unit; the unit count of the separate 230 g figure is not established",
+      "retrieved_on": "2026-12-12"
     }
   ],
   "specifications": {
@@ -38,6 +43,8 @@
     "rear_speeds": 11,
     "front_speeds": 1,
     "control_type": "Integrated shift/brake",
-    "brake_lever_material": "Aluminum"
+    "brake_lever_material": "Aluminum",
+    "left_control": "Brake only",
+    "handlebar_type": "Drop bar"
   }
 }

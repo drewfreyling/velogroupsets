@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [19 December Shimano/SENSAH front-mount follow-up](shimano-sensah-front-mount-followup.md) fills thirteen geometry, chain, action, routing, mount and control-function values across four existing records. It preserves weights, capacities and existing fields/schemas.
+
 The [19 December Shimano/SENSAH review](shimano-sensah-specifications-2026-12-19.md) fills fourteen chain-compatibility, sprocket-limit, construction, control, material and profile values across eight existing records. It preserves weights, conditional limits and existing fields/schemas.
 
 The [19 December microSHIFT MTB thumb/bar-end review](microshift-mtb-thumb-bar-end-pairs.md) adds four missing weighted control pairs with explicit double/triple front options and right index/friction modes. It distinguishes historical range membership from later non-group classification and reuses existing fields/schemas.
