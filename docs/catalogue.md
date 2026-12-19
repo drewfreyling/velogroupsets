@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [19 December microSHIFT front-chainring review](microshift-front-chainring-limits-2018-followup.md) fills eight missing lower largest-chainring limits and records two band-model routing conflicts as unknown. It preserves weights, capacities and existing fields/schemas.
+
 The [19 December microSHIFT MTB control-mechanism review](microshift-mtb-control-mechanisms-followup.md) fills 42 bearing, cable-adjuster, cable-material, clamp and front-indexing values across nine existing controls. It preserves weights, configurations and existing fields/schemas.
 
 The [19 December microSHIFT MTB front-speed review](microshift-mtb-front-speeds-2018-followup.md) fills eight explicit front-speed configurations and three smallest-sprocket limits from exact manufacturer model headings and table columns. It preserves weights, newer limits and existing fields/schemas.

@@ -30,6 +30,16 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=26",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 25 (PDF p. 26): exact FD-M612B column, front capacity and chainstay angle",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf#page=37",
+      "title": "microSHIFT 2018 original manufacturer catalogue, PDF page 37 / printed page 36: exact FD-M612B model column, 38–44T largest-chainring range; band-model row says down pull",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf#page=28",
+      "title": "microSHIFT 2018 original manufacturer catalogue, PDF page 28 / printed page 27: FD-M612-B/D product block explicitly includes band and direct mounts and says dual pull; conflicts with the band-model down-pull technical column",
+      "retrieved_on": "2026-12-19"
     }
   ],
   "specifications": {
@@ -37,7 +47,7 @@
     "front_speeds": 2,
     "mount": "Clamp",
     "clamp_diameter_mm": 34.9,
-    "cable_route": "Dual pull",
+    "cable_route": null,
     "chainring_capacity_teeth": 14,
     "maximum_chainring_teeth": 44,
     "chainline_mm": 48.8,
@@ -45,6 +55,8 @@
     "chainstay_angle_range_degrees": [
       66,
       69
-    ]
+    ],
+    "minimum_large_chainring_teeth": 38,
+    "specification_reference_note": "The 2018 catalogue gives conflicting cable routing for FD-M612B: the FD-M612-B/D product block on printed page 27 says dual pull, while the exact FD-M612B band-model technical column on printed page 36 says down pull. No configuration distinction resolves the conflict, so cable routing remains unknown. The separately named fat-tire FD-M612-D-T top-pull option is not assigned to this band-mounted model."
   }
 }
