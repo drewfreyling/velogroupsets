@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [20 December Record control-pair review](campagnolo-record-2002-control-weights.md) adds the 163 g SL00-BE10CG bar-end shifter set and 210 g BL01-RECGC standalone brake-lever pair. Manufacturer parts plates identify both controls in each set; existing fields and schemas are reused.
+
 The [20 December Record/Chorus brake follow-up](campagnolo-2002-brake-pair-weights.md#record-and-chorus-follow-up) adds four complete caliper-pair references: BR02-RED 308 g, BR00-RE 348 g, BR02-CHD 340 g and BR01-CH 380 g. Differentiated rear assemblies remain distinct from conventional dual-pivot sets, using existing fields and schemas.
 
 The [20 December Campagnolo 2002 brake review](campagnolo-2002-brake-pair-weights.md) fills Xenon’s existing 380 g pair reference and adds Centaur, Veloce and Mirage caliper sets at 376 g, 368 g and 380 g. Matching manufacturer parts drawings identify the factory pads and mounting hardware; existing fields and schemas are reused.
