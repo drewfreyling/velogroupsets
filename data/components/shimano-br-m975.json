@@ -1,0 +1,47 @@
+{
+  "id": "shimano-br-m975",
+  "slug": "br-m975",
+  "name": "XTR hydraulic disc brake caliper pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m970"
+  ],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-M975",
+  "weight_g": 217,
+  "weight_description": "Manufacturer-listed 217 g for the complete front/rear BR-M975 XTR International Standard A-type hydraulic caliper pair with factory brake pads and fixing bolts. The 2009 Trade Sales Support Manual labels the exact BR-M975 column '217g (F&R)' under the caliper heading 'w/fixing bolts'; the 2008 manual agrees. Adapter inclusion and weighed pad compound are not separately specified. Levers, hoses and rotors are separate assemblies.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=35",
+    "title": "Shimano 2008 specification handbook, revision 12 February 2007, PDF/printed page 35: exact XTR BR-M975 International Standard A-type hydraulic caliper, two opposed pistons and standard/optional factory pad assemblies; BR-M975P is a distinct model",
+    "retrieved_on": "2026-12-20"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=35",
+      "title": "Shimano 2008 specification handbook, revision 12 February 2007, PDF/printed page 35: exact XTR BR-M975 International Standard A-type hydraulic caliper, two opposed pistons and standard/optional factory pad assemblies; BR-M975P is a distinct model",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=206",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed page 206: exact BR-M975 column: 217 g F&R, with fixing bolts, International Standard A-type model; separate BR-M975P and hydraulic-system constituent rows",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=192",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 192: exact BR-M975 International Standard caliper column repeats 217 g F&R with fixing bolts; separate BR-M975P column is 221 g",
+      "retrieved_on": "2026-12-20"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Hydraulic",
+    "mount": "International Standard",
+    "piston_count": 2,
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "includes_lever": false,
+    "includes_hose": false,
+    "includes_rotor": false,
+    "pad_reference": "Complete factory pad assemblies; weighed compound not identified by the weight row"
+  }
+}

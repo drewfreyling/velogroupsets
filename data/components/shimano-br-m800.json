@@ -1,0 +1,54 @@
+{
+  "id": "shimano-br-m800",
+  "slug": "br-m800",
+  "name": "Saint hydraulic disc brake caliper pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-saint-m800"
+  ],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-M800",
+  "weight_g": 380,
+  "weight_description": "Manufacturer-listed 380 g for the complete front/rear BR-M800 Saint hydraulic caliper pair with factory brake pads, fixing bolts and International Standard adapters. The 2008 Trade Support Manual explicitly labels the caliper figure 'F&R, w/adaptor'; adapter size and weighed pad compound are unspecified. Levers, hoses and rotors have separate table entries and are excluded from this caliper-pair reference.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=35",
+    "title": "Shimano 2008 specification handbook, revision 12 February 2007, PDF/printed page 35: exact Saint BR-M800 hydraulic caliper, two opposed pistons, factory pad assembly and mounting alternatives",
+    "retrieved_on": "2026-12-20"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=35",
+      "title": "Shimano 2008 specification handbook, revision 12 February 2007, PDF/printed page 35: exact Saint BR-M800 hydraulic caliper, two opposed pistons, factory pad assembly and mounting alternatives",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=192",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 192: exact BR-M800 column: 380 g F&R with adapter; caliper heading explicitly 'w/fixing bolts', with International Standard weight-reference footnote",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=71",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 71: Saint BR-M800 product panel repeats 380 g F&R with adapter, independently of its rotor, hose and lever entries",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=184",
+      "title": "Shimano 2006 Trade Sales Support Manual, PDF/printed page 184: earlier exact BR-M800 caliper reference agrees at 380 g F&R with adapter and fixing bolts",
+      "retrieved_on": "2026-12-20"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Hydraulic",
+    "mount": "International Standard",
+    "piston_count": 2,
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "includes_lever": false,
+    "includes_hose": false,
+    "includes_rotor": false,
+    "includes_adapter": true,
+    "adapter_reference": "Manufacturer International Standard adapter-inclusive reference; adapter size unspecified",
+    "pad_reference": "Complete factory pad assemblies; weighed compound not identified by the weight row"
+  }
+}
