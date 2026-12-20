@@ -8,8 +8,8 @@
   ],
   "type": "rear-hub",
   "model_number": "FH-R7000",
-  "weight_g": null,
-  "weight_description": "Weight not yet sourced for a complete FH-R7000 hub without skewers. The 2021 table’s weight heading excludes axle and lockring; the complete-hub configuration needs clarification. Spoke-hole options do not identify a weighed variant.",
+  "weight_g": 368,
+  "weight_description": "Manufacturer-listed average for the FH-R7000 rim-brake rear freehub, 130 mm O.L.D.; without skewer. Shimano's 2025–2026 specifications, revised 15 April 2026, label the weight row 'w/o axle, quick release nor lock ring'. The source's axle and lockring exclusions are retained under the catalogue's complete hub without skewer convention. The weighed spoke-hole variant is not specified; the published figure is used without hardware adjustments.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=314",
     "title": "Shimano 2021 manufacturer specifications, PDF/printed p. 314: exact FH-R7000 column, spoke-hole options, axle/spacing and flange dimensions; 10-speed spacer qualification",
@@ -20,6 +20,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=314",
       "title": "Shimano 2021 manufacturer specifications, PDF/printed p. 314: exact FH-R7000 column, spoke-hole options, axle/spacing and flange dimensions; 10-speed spacer qualification",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=178",
+      "title": "Shimano 2025–2026 specifications, revision 3.5 dated 15 April 2026, PDF page 178 / printed page 175: exact FH-R7000 column, 368 g rear reference; weight heading 'w/o axle, quick release nor lock ring'",
+      "retrieved_on": "2026-11-14"
     }
   ],
   "specifications": {
@@ -44,7 +49,12 @@
       10,
       11
     ],
-    "rear_speed_note": "The 2021 manufacturer table permits 10-speed use with an additional spacer; no spacer thickness is inferred."
+    "rear_speed_note": "The 2021 manufacturer table permits 10-speed use with an additional spacer; no spacer thickness is inferred.",
+    "weight_exclusions": [
+      "Axle",
+      "Quick release",
+      "Lock ring"
+    ]
   },
   "weight_excludes_skewers": true
 }

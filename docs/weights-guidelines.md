@@ -94,6 +94,12 @@ A braze-on derailleur weighed with a clamp adapter must be described as a clamp-
 
 **Front and rear hubs are weighed without skewers.** State that exclusion, identify the spoke-hole count and other dimensions when known, and retain `weight_excludes_skewers: true`. Do not estimate the skewer's mass to derive a hub-only weight.
 
+**Accept a manufacturer figure labelled “excludes axle, quick release and lockring” as a “complete hub without skewer” reference for this catalogue.** Equivalent table headings such as “w/o axle, quick release nor lock ring” and the front/track-hub shorthand “w/o axle and lock ring” also qualify. An axle-excluded figure with an applicable footnote excluding quick release qualifies too. This is the catalogue's acceptance convention; retain the manufacturer's actual wording rather than claiming its axle exclusion means only a skewer was removed.
+
+Use the published figure unchanged, preserve its exclusions in `weight_description` and the existing `specifications.weight_exclusions` field, and cite the exact model column, weight row and any applicable footnote. A model-specific inclusion overrides a general heading: for example, HB-7710's rear weight explicitly includes its lockring. Manufacturer model-average weights may leave the weighed spoke-hole count unspecified; do not select one from a list of available drillings. Skewer-inclusive figures and figures without an established skewer exclusion remain ineligible. Do not estimate, add or subtract an axle, skewer or lockring mass to make a figure qualify.
+
+The [20 December hub review](shimano-hub-weight-exclusion-followup.md) records eleven weights accepted under this clarification.
+
 ## Pedals
 
 Identify whether a pedal reference describes **one pedal** or a **left/right pair**, using `specifications.weight_basis: "Single"` or `"Pair"`, and state included toe clips, straps, cleats or other hardware. A confirmed single-pedal reference is valid without calculating a pair total. Distinguish a manufacturer-published weight from a contributor's clarification of its basis; do not label a source interpretation as a personal measurement or generalise it to other models. See the [PD-7300 clarification](contributor-weights.md#pd-7300-weight-basis-clarified-on-29-november-2026).

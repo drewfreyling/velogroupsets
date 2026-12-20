@@ -8,8 +8,8 @@
   ],
   "type": "front-hub",
   "model_number": "HB-R7000",
-  "weight_g": null,
-  "weight_description": "Weight not yet sourced for a complete HB-R7000 hub without skewers. The 2021 table’s weight heading excludes axle and lockring; the complete-hub configuration needs clarification. Spoke-hole options do not identify a weighed variant.",
+  "weight_g": 155,
+  "weight_description": "Manufacturer-listed average for the HB-R7000 rim-brake front hub, 100 mm O.L.D.; without skewer. Shimano's 2025–2026 specifications, revised 15 April 2026, label the weight row 'w/o axle and lock ring'. The source's axle and lockring exclusions are retained under the catalogue's complete hub without skewer convention. The weighed spoke-hole variant is not specified; the published figure is used without hardware adjustments.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=312",
     "title": "Shimano 2021 manufacturer specifications, PDF/printed p. 312: exact HB-R7000 column, spoke-hole options, axle/spacing and flange dimensions",
@@ -20,6 +20,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=312",
       "title": "Shimano 2021 manufacturer specifications, PDF/printed p. 312: exact HB-R7000 column, spoke-hole options, axle/spacing and flange dimensions",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=176",
+      "title": "Shimano 2025–2026 specifications, revision 3.5 dated 15 April 2026, PDF page 176 / printed page 173: exact HB-R7000 column, 155 g front reference; weight heading 'w/o axle and lock ring'",
+      "retrieved_on": "2026-11-14"
     }
   ],
   "specifications": {
@@ -34,7 +39,11 @@
     "flange_offset_mm": 0,
     "flange_pitch_circle_diameter_mm": 38,
     "flange_outer_diameter_mm": 48.4,
-    "quick_release_skewer_length_mm": 133
+    "quick_release_skewer_length_mm": 133,
+    "weight_exclusions": [
+      "Axle",
+      "Lock ring"
+    ]
   },
   "weight_excludes_skewers": true
 }

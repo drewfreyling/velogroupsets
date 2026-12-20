@@ -9,8 +9,8 @@
   ],
   "type": "rear-hub",
   "model_number": "FH-9000",
-  "weight_g": null,
-  "weight_description": "Weight withheld: the 2025–2026 specification table lists 247 g with an axle exclusion and explicit quick-release/lockring exclusions. The axle wording has not been resolved to a complete hub without its skewer; no excluded hardware mass is estimated or added.",
+  "weight_g": 247,
+  "weight_description": "Manufacturer-listed average for the FH-9000 rim-brake rear freehub, 130 mm O.L.D.; without skewer. Shimano's 2025–2026 specifications, revised 15 April 2026, label the weight row 'w/o axle, quick release nor lock ring'. The source's axle and lockring exclusions are retained under the catalogue's complete hub without skewer convention. The weighed spoke-hole variant is not specified; the published figure is used without hardware adjustments.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/FH-9000-3327/EV-FH-9000-3327.pdf",
     "title": "Shimano FH-9000 exploded view and replacement parts",
@@ -65,6 +65,11 @@
       9.75,
       9.95
     ],
-    "flange_geometry_note": "The main table lists 56.9 mm flange distance and 9.75 mm offset. Its 28H footnote lists 56.5 mm flange distance and 9.95 mm dish. These are paired conditional references, not arbitrary combinations or one model-wide dimension."
+    "flange_geometry_note": "The main table lists 56.9 mm flange distance and 9.75 mm offset. Its 28H footnote lists 56.5 mm flange distance and 9.95 mm dish. These are paired conditional references, not arbitrary combinations or one model-wide dimension.",
+    "weight_exclusions": [
+      "Axle",
+      "Quick release",
+      "Lock ring"
+    ]
   }
 }

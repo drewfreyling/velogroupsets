@@ -1,5 +1,7 @@
 # Shimano component weight review
 
+**20 December follow-up:** the owner's [hub-weight clarification](shimano-hub-weight-exclusion-followup.md) resolves the six axle-exclusion gaps from this review: HB-9000 120 g, FH-9000 247 g, HB-6800 158 g, FH-6800 330 g, HB-7710-F 203 g and HB-7710-R 298 g including its lockring. Their old gap rows are removed below. The original review counts remain a historical snapshot.
+
 On 14 November 2026, the requested **146 model/variant records** were checked against selected period dealer/consumer catalogues and Shimano specification handbooks. **19 previously null weights** now have usable references; **127 remain null**. This is a record of the selected evidence and remaining gaps, not a claim that every page of every linked catalogue has been exhausted.
 
 All additions are manufacturer-listed figures, not contributor measurements. Existing model IDs, memberships and contributor measurements are preserved. See the [weight guidelines](weights-guidelines.md), [rear-derailleur review](shimano-rear-derailleur-weights.md) and [front-derailleur review](shimano-front-derailleur-weights.md).
@@ -52,13 +54,13 @@ The configuration below is the selected reference, not a claim that all sizes or
 - **BB-RS500:** the 2025–2026 specification book gives 92 g threaded and 71 g press-fit BB-RS500-PB. The 2017 TSS p. 347 repeats 71 g under both. The selected numeric weight uses the unambiguous later specification-book column; the thread variant within the threaded model remains unspecified.
 - **Cassettes:** CS-HG50-8 is 278 g for U-group eight-speed 12–23T in the 2007 TSS, with both mass and tooth sequence on p. 223. Later blank cells do not invalidate that earlier, identified reference. CS-4600 is 310 g for 12–28T, not the separately listed 329 g 12–30T. CS-R8100-12 and CS-R8101-12 each have their own 291 g 11–30T entry; neither is inferred from the other. Their 11–34T entries are 345 g. The requested CS-HG70 seven-speed I-group remains unresolved because the earlier 1991 review found conflicting 286 g / 325 g figures for the selected gearing.
 - **Hubs:** the 2009 road catalogue separately lists HB-7900 125 g / front QR 59 g and FH-7900 254 g / rear QR 64 g. The hub values are used directly. No skewer mass is subtracted. HB-RS770 and FH-RS770 are factory 12 mm through-axle hubs, at 100 mm and 142 mm O.L.D. respectively. The 2021 marketing page is PDF p. 139 but actually numbered **186**; the citation preserves both numbers.
-- **Axle exclusions:** later tables list HB-9000 120 g, HB-6800 158 g, FH-9000 247 g and FH-6800 330 g under headings which also exclude an axle. Likewise HB-7710’s front/rear figures appear under an axle/lockring exclusion heading, despite an explicit rear-lockring inclusion. Those unresolved assembly bases remain null; the marketing repetitions without explicit skewer exclusions do not settle the wording.
+- **Axle exclusions:** the [20 December clarification](weights-guidelines.md#hubs) accepts these manufacturer headings as complete hub without skewer references. The six figures listed in the follow-up above are now populated from the 2025–2026 specifications, preserving the exact exclusions and HB-7710 rear's explicit lockring inclusion. No hardware mass is estimated, added or subtracted.
 - **Pedals and seatposts:** PD-7900 is explicitly a 248 g pair in the 2010–2011 specification table; the 2012 TSS separately lists 70 g cleats. SP-7200 identifies the 27.2 mm diameter. SP-7410 identifies 270 mm length but not which offered diameter supplied its 195 g average, and the description keeps that limitation.
 - **Calipers:** no new complete-pair or position-specific figure with a qualified basis was established in this pass. BR-6700’s 2012 marketing weight does not explicitly establish the pair basis, and BR-5700’s checked tables do not resolve it. Short-reach weights are not copied to the requested 57-type variants.
 
 ## Remaining records
 
-Each row below retains an explicit null. The linked record contains the original manufacturer technical document and source citations; a technical drawing establishes identity and hardware, not necessarily a weight. “Not established” means this review did not find a qualifying reference, not that no such reference exists.
+The table records gaps from the original review; later resolutions are noted where revisited. The linked records contain manufacturer documents and source citations; a technical drawing establishes identity and hardware, not necessarily a compliant weight. “Not established” means this review did not find a qualifying reference, not that no such reference exists.
 
 ### Cranksets
 
@@ -150,10 +152,8 @@ Each row below retains an explicit null. The linked record contains the original
 | [FH-4600](../data/components/shimano-fh-4600.json) | Not yet sourced: a compliant configuration-specific weight for FH-4600 has not been established. Any measurement must exclude skewers. |
 | [FH-5500](../data/components/shimano-fh-5500.json) | Nine-speed quick-release freehub. The 2001 catalogue’s 411 g does not establish skewer exclusion; a hub-only weight remains unsourced. |
 | [FH-6401](../data/components/shimano-fh-6401.json) | Seven-speed quick-release hub, 126 mm over locknuts and 137 mm axle; weight without skewer not yet sourced. |
-| [FH-6800](../data/components/shimano-fh-6800.json) | Weight withheld: the 2025–2026 specification table lists 330 g with an axle exclusion and explicit quick-release/lockring exclusions. The axle wording has not been resolved to a complete hub without its skewer; no excluded hardware mass is estimated or added. |
 | [FH-7400-6](../data/components/shimano-fh-7400-6.json) | A hub-only weight without skewers has not yet been sourced. |
 | [FH-7402](../data/components/shimano-fh-7402.json) | Weight without skewer not yet sourced: the 1991 catalogue identifies the eight-speed FH-7402-8 at 460 g with quick release. The earlier “without sprockets” figure does not establish skewer exclusion. |
-| [FH-9000](../data/components/shimano-fh-9000.json) | Weight withheld: the 2025–2026 specification table lists 247 g with an axle exclusion and explicit quick-release/lockring exclusions. The axle wording has not been resolved to a complete hub without its skewer; no excluded hardware mass is estimated or added. |
 | [FH-A410](../data/components/shimano-fh-a410.json) | A hub-only weight without skewers has not yet been sourced. |
 | [FH-A416](../data/components/shimano-fh-a416.json) | A hub-only weight without skewers has not yet been sourced. |
 | [FH-A450-6](../data/components/shimano-fh-a450-6.json) | A hub-only weight without skewers has not yet been sourced. |
@@ -162,7 +162,6 @@ Each row below retains an explicit null. The linked record contains the original
 | [FH-RM50](../data/components/shimano-fh-rm50.json) | A hub-only weight without skewers has not yet been sourced. |
 | [FH-RS300](../data/components/shimano-fh-rs300.json) | Not yet sourced: a compliant configuration-specific weight for FH-RS300 has not been established. Any measurement must exclude skewers. |
 | [FH-RS400](../data/components/shimano-fh-rs400.json) | Not yet sourced: a compliant configuration-specific weight for FH-RS400 has not been established. Any measurement must exclude skewers. |
-| [HB-7710-R](../data/components/shimano-hb-7710-r.json) | Weight not yet sourced for the complete track hub without skewers. The 2017–2018 table lists 298 g including rear lockring under a weight heading excluding axle and lockring. These nut-fastened hubs do not use quick-release skewers, but the axle wording needs clarification before adopting the figure as a complete hub weight. |
 
 ### Front hubs
 
@@ -172,10 +171,7 @@ Each row below retains an explicit null. The linked record contains the original
 | [HB-3500](../data/components/shimano-hb-3500.json) | Not yet sourced: a compliant configuration-specific weight for HB-3500 has not been established. Any measurement must exclude skewers. |
 | [HB-4500](../data/components/shimano-hb-4500.json) | Not yet sourced: a compliant configuration-specific weight for HB-4500 has not been established. Any measurement must exclude skewers. |
 | [HB-4600](../data/components/shimano-hb-4600.json) | Not yet sourced: a compliant configuration-specific weight for HB-4600 has not been established. Any measurement must exclude skewers. |
-| [HB-6800](../data/components/shimano-hb-6800.json) | Weight withheld: the 2025–2026 specification table lists 158 g with an axle exclusion and lockring exclusion. The axle wording has not been resolved to a complete hub without its skewer; no excluded hardware mass is estimated or added. |
 | [HB-7400](../data/components/shimano-hb-7400.json) | A hub-only weight without skewers has not yet been sourced. |
-| [HB-7710-F](../data/components/shimano-hb-7710-f.json) | Weight not yet sourced for the complete track hub without skewers. The 2017–2018 table lists 203 g under a weight heading excluding axle and lockring. These nut-fastened hubs do not use quick-release skewers, but the axle wording needs clarification before adopting the figure as a complete hub weight. |
-| [HB-9000](../data/components/shimano-hb-9000.json) | Weight withheld: the 2025–2026 specification table lists 120 g with an axle exclusion and lockring exclusion. The axle wording has not been resolved to a complete hub without its skewer; no excluded hardware mass is estimated or added. |
 | [HB-A410](../data/components/shimano-hb-a410.json) | A hub-only weight without skewers has not yet been sourced. |
 | [HB-A416](../data/components/shimano-hb-a416.json) | A hub-only weight without skewers has not yet been sourced. |
 | [HB-A450-F](../data/components/shimano-hb-a450-f.json) | A hub-only weight without skewers has not yet been sourced. |
