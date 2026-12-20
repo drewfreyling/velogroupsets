@@ -4,7 +4,7 @@ Reviewed on **20 December 2026** after the owner clarified that manufacturer wei
 
 ## Accepted weights
 
-The 2025–2026 specification handbook is revision **3.5, dated 15 April 2026**. PDF pages 176 and 178 are printed pages 173 and 175. The values below are manufacturer averages, not contributor measurements. None selects a weighed spoke-hole count from the available drillings.
+The 2025–2026 specification handbook is revision **3.5, dated 15 April 2026**. PDF pages 176 and 178 are printed pages 173 and 175. The values below are manufacturer averages, not contributor measurements. The initial review did not select weighed drillings from the available options. The later [Saint follow-up](shimano-saint-m800-followup-weights.md#fh-m800-weighed-drilling) identifies an explicit **32H / 482 g FH-M800** reference on 2006 product page 87; other unspecified weighed drillings remain unknown.
 
 | Model | Weight | Reference and retained exclusions | Manufacturer source |
 | --- | ---: | --- | --- |

@@ -1,0 +1,60 @@
+{
+  "id": "shimano-fh-m801",
+  "slug": "fh-m801",
+  "name": "Saint rear hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-saint-m800"
+  ],
+  "type": "rear-hub",
+  "model_number": "FH-M801",
+  "weight_g": 465,
+  "weight_description": "Manufacturer-listed average of 465 g for the FH-M801 Saint rear freehub, 135 mm O.L.D., 10 mm axle mounting and eight/nine-speed reference; without skewer. The 2008 product page and table agree at 465 g 'w/o axle', with the table's hub-weight footnote 'without QR (QR weight)'. These source exclusions qualify under the hub guidelines. The weighed drilling and lockring inclusion are unspecified; the separately listed axle mass is not added.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=63",
+    "title": "Shimano 2008 specification handbook, revision 12 February 2007, PDF/printed page 63: exact FH-M801 column, 135 mm O.L.D., 10 mm axle reference, 32/36-hole options and oversized Center Lock mount, eight/nine speeds",
+    "retrieved_on": "2026-12-20"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=63",
+      "title": "Shimano 2008 specification handbook, revision 12 February 2007, PDF/printed page 63: exact FH-M801 column, 135 mm O.L.D., 10 mm axle reference, 32/36-hole options and oversized Center Lock mount, eight/nine speeds",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=194",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 194: exact FH-M801 column, 465 g without axle, with the three-star hub footnote 'without QR (QR weight)'",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=71",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 71: exact FH-M801 rear freehub, 135 mm O.L.D., 465 g without axle, 32/36-hole options",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=69",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 69: Saint M800/M805-generation component range explicitly names RD-M801/RD-M806, FH-M801/FH-M806 and HB-M801",
+      "retrieved_on": "2026-12-20"
+    }
+  ],
+  "specifications": {
+    "over_locknut_dimension_mm": 135,
+    "available_spoke_holes": [
+      32,
+      36
+    ],
+    "axle_diameter_mm": 10,
+    "axle_type": "10 mm axle (nut type)",
+    "rotor_mount_reference": "Oversized Center Lock",
+    "weight_exclusions": [
+      "Axle",
+      "Quick release"
+    ],
+    "rear_speeds": 9,
+    "available_rear_speeds": [
+      8,
+      9
+    ]
+  },
+  "weight_excludes_skewers": true
+}

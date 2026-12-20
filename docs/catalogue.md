@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [20 December Saint M800-generation follow-up](shimano-saint-m800-followup-weights.md) adds nine sourced weights across existing and newly catalogued rear derailleurs and hubs. It records two unresolved same-publication weight conflicts, fills FH-M800's explicit 32-hole reference and corrects the SS/GS front-chainring limits using existing fields and schemas.
+
 The [20 December Shimano control and Saint follow-up](shimano-dura-ace-control-saint-weights.md) fills four Dura-Ace shifter-pair weights and adds the documented 526 g FH-M805 rear hub. SL-M700 retains its newer 212 g pair reference with the older 214 g figure recorded. Existing fields and schemas are reused.
 
 The [20 December hub-weight clarification](shimano-hub-weight-exclusion-followup.md) accepts the documented axle/quick-release/lockring exclusion headings as complete hub without skewer references and fills eleven existing Shimano weights. Manufacturer exclusions, the HB-7710 rear lockring inclusion and unspecified weighed drillings remain explicit; existing fields and schemas are reused.
