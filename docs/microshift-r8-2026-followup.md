@@ -1,5 +1,7 @@
 # microSHIFT R8 inventory and sprocket-limit review — 18 December 2026
 
+The [20 December short-reach follow-up](microshift-road-short-reach-pair-weights.md) adds the missing R8/R9 double and triple short-reach pairs and SL-R859. Existing standard-reach weights remain unchanged.
+
 The [20 December 1× control-pair follow-up](microshift-road-one-by-pair-weights.md) adds standard- and short-reach brake-only-left combinations from the same R8/R9 tables. The existing double/triple identities and weights remain unchanged.
 
 The original [2026 manufacturer catalogue](https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf), retrieved on 18 December, lists the R8 range on **PDF spread 28 / printed pages 51–52**. This review adds eleven weighted components and fills one existing rear-derailleur limit, using existing property names and schemas.

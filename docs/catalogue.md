@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [20 December short-reach R8/R9 and SL-R859 review](microshift-road-short-reach-pair-weights.md) adds four calculated 456 g double/triple control pairs and a directly published 225 g flat-bar pair. Existing catalogue data and schemas are preserved.
+
 The [20 December microSHIFT 1× road-control review](microshift-road-one-by-pair-weights.md) adds four complete R8/R9 pairs at a calculated 390 g each, with separate standard/short-reach references and brake-only left controls. All prior catalogue data and schemas are preserved.
 
 The [20 December Shimano Deore control-pair review](shimano-deore-pair-weight-followup.md) fills BL-MT60 at 310 g after correcting a source transcription and adds SL-M732's 182 g manufacturer set reference. Existing fields, schemas and component identities are preserved.
