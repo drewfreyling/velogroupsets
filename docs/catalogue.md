@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [20 December period Campagnolo derailleur/caliper review](campagnolo-1999-derailleur-brake-weights.md) adds ten weighted rear/front derailleur and complete caliper-pair models, with exact mount references and sourced limits. It also corrects RD-09VL’s largest sprocket to the later published 28T, using existing fields and schemas.
+
 The [20 December additional 1999 Campagnolo review](campagnolo-1999-additional-weights.md) adds eleven qualified weights: four existing threaded/threadless headsets, three cranksets with explicit 170 mm/ring references and four complete Ergopower pairs with published cable/casing inclusions. Exact manufacturer codes, existing fields and schemas are preserved.
 
 The [20 December Record control-pair review](campagnolo-record-2002-control-weights.md) adds the 163 g SL00-BE10CG bar-end shifter set and 210 g BL01-RECGC standalone brake-lever pair. Manufacturer parts plates identify both controls in each set; existing fields and schemas are reused.

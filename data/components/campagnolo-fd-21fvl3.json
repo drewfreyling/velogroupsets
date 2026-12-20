@@ -1,0 +1,43 @@
+{
+  "id": "campagnolo-fd-21fvl3",
+  "slug": "fd-21fvl3",
+  "name": "Veloce Triple 28.6 mm clamp front derailleur",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-veloce-9-speed"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-21FVL3",
+  "weight_g": 114,
+  "weight_description": "Manufacturer-listed 1998 model-specific reference: 114 g for the complete FD-21FVL3 Veloce Triple front derailleur with its 28.6 mm clamp. The 1999 product table gives a shared 114 g clamp reference without identifying the weighed band, so it does not replace this explicit mount-specific figure. Triple chainrings, 22T front difference and a 52T largest chainring from the unannotated 1999 group row.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201999%20-%20Part%20B.pdf#page=12",
+    "title": "Original Campagnolo 1999 spare-parts catalogue part B, PDF page 12 / printed page 35: FD-21FVL3 Veloce Triple complete 28.6 mm clamp front-derailleur assembly",
+    "retrieved_on": "2026-12-20"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201999%20-%20Part%20B.pdf#page=12",
+      "title": "Original Campagnolo 1999 spare-parts catalogue part B, PDF page 12 / printed page 35: FD-21FVL3 Veloce Triple complete 28.6 mm clamp front-derailleur assembly",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.campyonly.com/images/catalogs/1998/1998_tech_specs.pdf#page=16",
+      "title": "Original Campagnolo 1998 technical specifications, PDF page 16 / printed page 14: exact FD-21FVL3, 28.6 mm clamp, 114 g and 22T front capacity; chainring maximum sourced separately from the unannotated 1999 catalogue",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=31",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 31: Veloce Triple 22T front capacity and unannotated 52T largest chainring; shared 114 g clamp reference without an identified weighed band",
+      "retrieved_on": "2026-12-20"
+    }
+  ],
+  "specifications": {
+    "mount": "Clamp",
+    "front_speeds": 3,
+    "capacity_teeth": 22,
+    "maximum_front_difference_teeth": 22,
+    "maximum_chainring_teeth": 52,
+    "clamp_diameter_mm": 28.6
+  }
+}

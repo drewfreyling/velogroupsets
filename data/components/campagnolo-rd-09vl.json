@@ -9,7 +9,7 @@
   "type": "rear-derailleur",
   "model_number": "RD-09VL",
   "weight_g": 251,
-  "weight_description": "Manufacturer-listed 1998 weight for the complete RD-09VL short-cage nine-speed rear derailleur.",
+  "weight_description": "Manufacturer-listed 1998 weight for the complete RD-09VL short-cage nine-speed rear derailleur. The 1999 product table agrees at 251 g and lists a 28T largest sprocket, superseding the 1998 table’s 26T limit for this exact model.",
   "technical_document": {
     "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=34",
     "title": "Original Campagnolo 1998 - Part A spare-parts catalogue, PDF page 34; archived manufacturer publication",
@@ -25,12 +25,17 @@
       "url": "https://www.campyonly.com/images/catalogs/1998/1998_tech_specs.pdf",
       "title": "Original Campagnolo 1998 technical specifications: PDF pages 17–18 rear derailleurs and page 25 control-pair weights",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=31",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 31: Exact RD-09VL standard rear derailleur: 251 g, 27T total capacity and revised 28T largest sprocket; distinct from RD-09VL3 triple",
+      "retrieved_on": "2026-12-20"
     }
   ],
   "specifications": {
     "rear_speeds": 9,
     "total_capacity_teeth": 27,
-    "maximum_sprocket_teeth": 26,
+    "maximum_sprocket_teeth": 28,
     "minimum_sprocket_teeth": null,
     "maximum_front_difference_teeth": null,
     "cage": "Short"
