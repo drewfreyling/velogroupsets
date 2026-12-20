@@ -1,5 +1,7 @@
 # microSHIFT R9 and R10 review — 18 December 2026
 
+The [20 December 1× control-pair follow-up](microshift-road-one-by-pair-weights.md) adds standard- and short-reach brake-only-left combinations from the same R8/R9 tables. The existing double/triple identities and weights remain unchanged.
+
 The original [2026 manufacturer catalogue](https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf), retrieved on 18 December, documents these additions in its R10 and R9 road sections. This review adds eleven weighted components and four existing-cassette memberships using existing fields and schemas.
 
 ## Complete shifter pairs

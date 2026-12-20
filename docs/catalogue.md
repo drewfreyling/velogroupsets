@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [20 December microSHIFT 1× road-control review](microshift-road-one-by-pair-weights.md) adds four complete R8/R9 pairs at a calculated 390 g each, with separate standard/short-reach references and brake-only left controls. All prior catalogue data and schemas are preserved.
+
 The [20 December Shimano Deore control-pair review](shimano-deore-pair-weight-followup.md) fills BL-MT60 at 310 g after correcting a source transcription and adds SL-M732's 182 g manufacturer set reference. Existing fields, schemas and component identities are preserved.
 
 The [19 December Mezzo seven/nine-speed review](microshift-mezzo-seven-nine-weights.md) adds seven qualified weights across four complete control pairs, two cassettes and one clamp front derailleur. Two documented range entries preserve the historical eight-speed identity; existing fields and schemas are reused.
