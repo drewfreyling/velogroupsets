@@ -6,6 +6,8 @@ Inventory reviewed on **5 December 2026**, at catalogue revision `d8c03d8`. The 
 
 ## Subsequent source findings
 
+The [20 December Deore control-pair review](shimano-deore-pair-weight-followup.md) resolves BL-MT60 at 310 g per pair: the 1987 scan was previously misread as 300 g, while both original editions print 310 g. The audit counts and missing-record lists below remain historical snapshots; BL-MT60 is no longer a current gap.
+
 The [2005 hub-weight source review](shimano-2005-hub-weight-references.md#follow-up-to-the-brakebb-audit) subsequently resolves **BB-7703 (217 g)** and **BR-R600 (380 g, front/rear pair)** from an additional manufacturer table. The baseline counts below remain attributed to revision `d8c03d8`; the current missing counts are therefore **33 bottom brackets** and **64 rim-brake records**, or **151 records** across the six types.
 
 ## Coverage
@@ -56,7 +58,7 @@ The following original manufacturer tables and brochures were revisited. These a
 - **Square-taper BBs:** a manufacturer figure tied to the actual weighed spindle length. Listings of optional spindle lengths do not qualify an otherwise unconfigured weight. Keep shell width separate from spindle length.
 - **External-cup and Octalink BBs:** a standalone assembly weight for the exact model. Do not reuse an integrated crank/BB total, equate different cup codes or deduct an assumed BB mass.
 - **Rim brakes and cantilevers:** an explicitly identified complete front/rear pair, or a source that identifies an actual front/rear reference, with pads and mounting bolts. A cantilever arm pair can mean one wheel; do not double it into a front/rear set. Preserve distinct reach suffixes and rear-only BR-M352.
-- **Brake levers:** an actual left/right pair figure. Do not double a single lever. The BL-MT60 source-edition conflict remains unresolved.
+- **Brake levers:** an actual left/right pair figure. Do not double a single lever. The BL-MT60 conflict recorded in this audit was subsequently resolved as a transcription error; see the follow-up above.
 - **Disc calipers and systems:** identify the weighed position and complete assembly boundary. Lever/hose/system weights do not establish bare-caliper masses; do not choose a position from an unqualified single-caliper figure.
 - **Rotors:** establish the diameter and mounting-hardware inclusion/exclusion for the actual weighed reference. A weight excluding a Center Lock lockring does not resolve six-bolt hardware inclusion.
 

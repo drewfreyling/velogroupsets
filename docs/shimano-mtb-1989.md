@@ -1,5 +1,7 @@
 # Deore XT II and Deore II: the 1989 catalogue
 
+**20 December follow-up:** the [control-pair review](shimano-deore-pair-weight-followup.md) resolves BL-MT60 at 310 g after visually correcting the 1987 transcription, and adds SL-M732 at 182 g under the current manufacturer-set rule. The historical findings below retain their original review scope; PD-MT60 remains unresolved.
+
 **22 November follow-up:** [CS-MT62 is now included at 325 g](mtb-catalogue-followup-2026-11-22.md) for the documented seven-speed 13–30T configuration. Its missing matching technical link no longer blocks addition; the original review below records the earlier batch.
 
 
@@ -39,15 +41,15 @@ The legacy RD-M730 entry on page 25 explicitly labels its existing 265 g referen
 
 | Model | Earlier citation | This catalogue | Current treatment |
 | --- | --- | --- | --- |
-| BL-MT60 | 1987 catalogue: 300 g pair | Page 27: 310 g pair | Weight unknown; retain both citations |
+| BL-MT60 | 1987 catalogue: 310 g pair, originally misread as 300 g | Page 27: 310 g pair | Resolved on 20 December: 310 g pair; retain both citations |
 | PD-MT60 | 1990 dealer manual: 412 g pair | Page 27: 495 g pair | Weight unknown; retain both citations |
 
-The reviewed publications do not sufficiently distinguish the weighed configurations. No figure is selected, averaged or reconciled with an invented hardware deduction. More exact variant or inclusion evidence is needed.
+For PD-MT60, the reviewed publications do not sufficiently distinguish the weighed configurations. No pedal figure is selected, averaged or reconciled with an invented hardware deduction. More exact variant or inclusion evidence is needed. BL-MT60's original figures agree after correcting the transcription.
 
 ## Further leads and limits
 
 - Page 27 gives CS-MT62 as 325 g for seven-speed 13/15/17/20/23/26/30T. It remains a documented lead: an exact manufacturer-hosted CS-MT62 technical document was not found. The FH-MT62 service instruction covers freehub/cassette installation but does not identify the CS-MT62 assembly by model, so it is not substituted as an exact primary document.
 - Page 24’s FC-M730 weight is for the earlier high-performance Biopace triple. It is not transferred to the existing later Round Gear SG-X or separate SG reference.
-- The SL-M732 figure does not explicitly establish a pair basis; it is not doubled or imported as a pair weight.
+- SL-M732 was withheld in the original review because its figure did not explicitly say pair. The 20 December follow-up accepts its 182 g per-model reference for the catalogued left/right set under the current shifter rule; it is not doubled.
 - Hub figures say rear without sprockets or give front figures without establishing skewer exclusion. They remain unsuitable for canonical hub weights.
 - Page 24’s front-derailleur capacity table names FD-MT62 guide variants, so its capacities are not copied to FD-M732.
