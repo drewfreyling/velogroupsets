@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [20 December Campagnolo 2002 brake review](campagnolo-2002-brake-pair-weights.md) fills Xenon’s existing 380 g pair reference and adds Centaur, Veloce and Mirage caliper sets at 376 g, 368 g and 380 g. Matching manufacturer parts drawings identify the factory pads and mounting hardware; existing fields and schemas are reused.
+
 The [20 December period-caliper review](shimano-period-caliper-pair-weights.md) fills BR-M966's 104 g front reference and adds BR-M975, BR-M800 and BR-M810 complete front/rear caliper-pair weights. It preserves the published fixing-bolt, pad and adapter conditions using existing fields and schemas.
 
 The [20 December Saint M800-generation follow-up](shimano-saint-m800-followup-weights.md) adds nine sourced weights across existing and newly catalogued rear derailleurs and hubs. It records two unresolved same-publication weight conflicts, fills FH-M800's explicit 32-hole reference and corrects the SS/GS front-chainring limits using existing fields and schemas.
