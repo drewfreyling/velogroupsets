@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [20 December additional 1999 Campagnolo review](campagnolo-1999-additional-weights.md) adds eleven qualified weights: four existing threaded/threadless headsets, three cranksets with explicit 170 mm/ring references and four complete Ergopower pairs with published cable/casing inclusions. Exact manufacturer codes, existing fields and schemas are preserved.
+
 The [20 December Record control-pair review](campagnolo-record-2002-control-weights.md) adds the 163 g SL00-BE10CG bar-end shifter set and 210 g BL01-RECGC standalone brake-lever pair. Manufacturer parts plates identify both controls in each set; existing fields and schemas are reused.
 
 The [20 December Record/Chorus brake follow-up](campagnolo-2002-brake-pair-weights.md#record-and-chorus-follow-up) adds four complete caliper-pair references: BR02-RED 308 g, BR00-RE 348 g, BR02-CHD 340 g and BR01-CH 380 g. Differentiated rear assemblies remain distinct from conventional dual-pivot sets, using existing fields and schemas.

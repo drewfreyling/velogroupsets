@@ -1,0 +1,34 @@
+{
+  "id": "campagnolo-ec-19atcg",
+  "slug": "ec-19atcg",
+  "name": "Athena nine-speed Ergopower control pair",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-athena-9-speed"
+  ],
+  "type": "shifters",
+  "model_number": "EC-19ATCG",
+  "weight_g": 378,
+  "weight_description": "Manufacturer-listed 1999 reference: 378 g for the complete left/right EC-19ATCG nine-speed Ergopower pair, including the listed cables and pre-lubricated casings and excluding brake-housing ferrules. The matching factory plate identifies both control assemblies under this exact code. The catalogue set figure is used directly as the pair weight.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201999%20-%20Part%20B.pdf#page=17",
+    "title": "Original Campagnolo 1999 spare-parts catalogue part B, PDF page 17 / printed page 40: EC-19ATCG complete nine-speed Ergopower set, with distinct right/left assemblies",
+    "retrieved_on": "2026-12-20"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201999%20-%20Part%20B.pdf#page=17",
+      "title": "Original Campagnolo 1999 spare-parts catalogue part B, PDF page 17 / printed page 40: EC-19ATCG complete nine-speed Ergopower set, with distinct right/left assemblies",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=31",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 31: Athena exact EC-19ATCG Ergopower row, 378 g, cable/casing inclusion and brake-housing ferrule exclusion",
+      "retrieved_on": "2026-12-20"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "weight_basis": "Pair"
+  }
+}

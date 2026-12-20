@@ -8,8 +8,8 @@
   ],
   "type": "headset",
   "model_number": "HS-21AT",
-  "weight_g": null,
-  "weight_description": "Complete 1998 Athena HS-21AT threaded headset, BC 1 inch × 24 tpi, 36.5 mm stack height, 30.2 mm frame cups and a 26.4 mm crown-race seat. The reviewed exact-model tables supply no weight; the older HS-11CH / HS-11AT figures are not transferred to this assembly.",
+  "weight_g": 109,
+  "weight_description": "Manufacturer-listed 1999 reference: 109 g for the complete HS-21AT Athena threaded headset, BC 1 inch × 24 tpi and 36.5 mm stack height. Its existing 30.2 mm cups, 26.4 mm crown-race seat and bearing dimensions remain attributed to the 1998 technical specification. The exact model code is printed beside this weight; older HS-11 assemblies are separate identities.",
   "technical_document": {
     "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=9",
     "title": "Original Campagnolo 1998 spare-parts catalogue part A, PDF page 9 / printed page 5: Athena HS-21AT complete threaded headset and exploded parts; approved archived manufacturer publication",
@@ -30,6 +30,11 @@
       "url": "https://mail.prestacycle.co.uk/campybike/downloads/Campagnolo_1994_1999s.zip",
       "title": "Original Campagnolo 1998 product catalogue, 1998CampagnoloCatalogue.pdf, PDF spread 30: Athena 9 Speed range lists HS-21AT as its standard threaded headset with a 36.5 mm stack; original manufacturer scan reviewed from cache, previously matched to the archive member size and CRC",
       "retrieved_on": "2026-12-18"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=31",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 31: exact HS-21AT threaded headset, 109 g, BC 1-inch x 24 tpi and 36.5 mm stack",
+      "retrieved_on": "2026-12-20"
     }
   ],
   "specifications": {

@@ -1,5 +1,7 @@
 # Campagnolo 1998 threaded headsets and Athena options
 
+**20 December follow-up:** the [additional 1999 review](campagnolo-1999-additional-weights.md) fills HS-21CH at **106 g** and HS-21AT at **109 g**, using the exact codes, BC 1-inch × 24 tpi threads and matching 36.5 mm stacks. The original review below retains its dated scope.
+
 Reviewed on 18 December 2026. Three missing complete headset models and five missing Athena nine-speed component memberships are added using existing fields and schemas. No existing weights, model identities, technical documents or specification values change.
 
 | Added headset | Documented range | Thread | Stack | Bearing-ball reference |
@@ -20,7 +22,7 @@ The original **1998 product catalogue**, member **`1998CampagnoloCatalogue.pdf`*
 
 The product catalogue and matching parts plate both identify **HS-11MI**. The separate 1998 technical table instead identifies **HS-21MI**, with a **41.5 mm** stack. These codes are not equated. HS-11MI receives only the dimensions explicitly printed beside its exact code in the product catalogue. The other table's cup/crown dimensions and 41.5 mm stack are not transferred. Neither code receives an older Mirage headset's weight.
 
-All three added weights remain explicit nulls because the reviewed exact-model sources do not establish them. They display “Not yet sourced”, retain null in the static API/search data and remain available for comparisons.
+The original 1998-source review left all three weights unknown. The subsequent [1999 review](campagnolo-1999-additional-weights.md) supplies the exact HS-21CH and HS-21AT references. HS-11MI remains unknown, displays “Not yet sourced” and retains null in the static API/search data.
 
 ## Missing Athena nine-speed memberships
 
