@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "SL-7200",
-  "weight_g": null,
-  "weight_description": "Left/right pair: A configuration-specific weight has not yet been sourced.",
+  "weight_g": 57,
+  "weight_description": "Manufacturer-listed 57 g for the complete left/right SL-7200 band-type friction downtube shifter pair, with its 1⅛-inch (28.575 mm) clamp. The June 1984 catalogue shows the two-lever band assembly and lists both front and rear levers; its per-model figure is accepted as the pair weight. The April 1982 catalogue gives the same 57 g reference. Braze-on SL-7210/SL-7220 mounts do not inherit this band weight. Cable and housing inclusion is not specified.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/SL-7200-0338/EV-SL-7200-0338D.pdf",
     "title": "Shimano SL-7200 exploded view and replacement parts",
@@ -25,6 +25,11 @@
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
       "title": "Shimano Bicycle System Components, April 1982, PDF page 45 / printed page 42: SL-7200 band mounting, 1⅛-inch clamp, friction shifting and down-tube position",
       "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1sLOMGjcPBzkKLw70IicwaOOS7qI4zAAn/view",
+      "title": "Original Shimano Bicycle System Components, June 1984, PDF page 53 / printed page 52: SL-7200 two-lever band assembly, separate front/rear lever parts, 57 g reference and 1⅛-inch clamp",
+      "retrieved_on": "2026-12-20"
     }
   ],
   "specifications": {

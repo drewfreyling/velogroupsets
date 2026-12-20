@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "SL-7700",
-  "weight_g": null,
-  "weight_description": "Left/right pair: A configuration-specific weight has not yet been sourced.",
+  "weight_g": 76,
+  "weight_description": "Manufacturer-listed average of 76 g for the complete left/right SL-7700 braze-on downtube shifter pair, 9-speed rear with double/triple front control. The 2009 Trade Sales Support Manual gives this exact model's set reference; the Shimano exploded view identifies both front and rear lever assemblies. The figure is used directly as the pair weight, not doubled. Cable and housing inclusion is not specified.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/SL-7700-1663/EV-SL-7700-1663.pdf",
     "title": "Shimano SL-7700 exploded view and replacement parts",
@@ -35,6 +35,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=108",
       "title": "Shimano 2008 specification archive, PDF p. 108: exact SL-7700 control columns; shift outer casing rear derailleur",
       "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=217",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed page 217: exact SL-7700 column, 76 g average, 9-speed rear, double/triple front and braze-on downtube mount",
+      "retrieved_on": "2026-12-20"
     }
   ],
   "specifications": {

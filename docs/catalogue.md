@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [20 December Shimano control and Saint follow-up](shimano-dura-ace-control-saint-weights.md) fills four Dura-Ace shifter-pair weights and adds the documented 526 g FH-M805 rear hub. SL-M700 retains its newer 212 g pair reference with the older 214 g figure recorded. Existing fields and schemas are reused.
+
 The [20 December hub-weight clarification](shimano-hub-weight-exclusion-followup.md) accepts the documented axle/quick-release/lockring exclusion headings as complete hub without skewer references and fills eleven existing Shimano weights. Manufacturer exclusions, the HB-7710 rear lockring inclusion and unspecified weighed drillings remain explicit; existing fields and schemas are reused.
 
 The [20 December Sword additional-control review](microshift-sword-extra-control-weights.md) adds a calculated 496 g brake/dropper pair and BS-G10-R's manufacturer-listed 75 g single right-hand reference. Existing catalogue data and schemas are preserved.

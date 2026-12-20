@@ -41,7 +41,7 @@ The manual also corroborates existing ST-6600 **490 g/pair**, HB-6600 **140 g wi
 ## Figures not used
 
 - FC-7800, FC-6600 and FC-6603 totals explicitly include the integrated bottom bracket. They do not qualify as crankset-only weights; no bearing mass is estimated or subtracted.
-- ST-7703 and ST-6603 have front-lever-only figures in the selected table. These are not doubled into pair weights. The SL-7800 / SL-BS78 rows do not explicitly establish a pair basis, so their weights remain unknown.
+- ST-7703 and ST-6603 have front-lever-only figures in the selected table. These are not doubled into pair weights. The [20 December control follow-up](shimano-dura-ace-control-saint-weights.md) resolves SL-7800 at 76 g and SL-BS78 at 178 g using later exact-model tables and their manufacturer-documented front/rear assemblies under the catalogue-set rule. Neither figure is doubled.
 - FD-7703 lists distinct band and braze-on references. The [front-derailleur review](shimano-front-derailleur-weights.md) now explicitly selects the **103 g FD-7703-F braze-on** reference on the existing model record. The separate 113 g band figure is not applied to that configuration.
 - The 2005 BR-7700 reference is 318 g with R55C+1 pads. The existing 317.5 g reference is from the 2001 table with R55C pads. The source/configuration difference is preserved; the figures are not averaged.
 
