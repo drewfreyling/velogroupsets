@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [20 December Record/Chorus brake follow-up](campagnolo-2002-brake-pair-weights.md#record-and-chorus-follow-up) adds four complete caliper-pair references: BR02-RED 308 g, BR00-RE 348 g, BR02-CHD 340 g and BR01-CH 380 g. Differentiated rear assemblies remain distinct from conventional dual-pivot sets, using existing fields and schemas.
+
 The [20 December Campagnolo 2002 brake review](campagnolo-2002-brake-pair-weights.md) fills Xenon’s existing 380 g pair reference and adds Centaur, Veloce and Mirage caliper sets at 376 g, 368 g and 380 g. Matching manufacturer parts drawings identify the factory pads and mounting hardware; existing fields and schemas are reused.
 
 The [20 December period-caliper review](shimano-period-caliper-pair-weights.md) fills BR-M966's 104 g front reference and adds BR-M975, BR-M800 and BR-M810 complete front/rear caliper-pair weights. It preserves the published fixing-bolt, pad and adapter conditions using existing fields and schemas.
