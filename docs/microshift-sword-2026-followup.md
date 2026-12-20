@@ -1,5 +1,7 @@
 # microSHIFT Sword catalogue follow-up — 18 December 2026
 
+The [20 December additional-control review](microshift-sword-extra-control-weights.md) adds the missing brake/dropper control pair and single right-hand BS-G10-R from the same manufacturer product table. The existing control weights remain unchanged.
+
 The original [2026 manufacturer catalogue](https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf) supplies four missing component references, a newer rear-derailleur weight and a conflicting capacity that must remain unresolved. Existing record and specification field names are reused; no schemas or application code change.
 
 ## Added cassettes

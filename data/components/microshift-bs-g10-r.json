@@ -1,0 +1,38 @@
+{
+  "id": "microshift-bs-g10-r",
+  "slug": "bs-g10-r",
+  "name": "Sword 1×10 right-hand bar-end shifter",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-sword"
+  ],
+  "type": "shifters",
+  "model_number": "BS-G10-R",
+  "weight_g": 75,
+  "weight_description": "Manufacturer-listed 2026 weight for one complete right-hand BS-G10-R Sword ten-speed bar-end shifter: 75 g. The exact model is listed as a single right control, and the directory explicitly shows no left shifter and an index/friction switch. This is the genuine single-control 1×10 reference, not a pair total or half of a pair weight. Cable and housing inclusion is unspecified.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=19",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 19 / printed page 34: Sword exact BS-G10-R bar-end shifter, explicitly right-hand and ten-speed, complete single-unit manufacturer reference 75 g",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=19",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 19 / printed page 34: Sword exact BS-G10-R bar-end shifter, explicitly right-hand and ten-speed, complete single-unit manufacturer reference 75 g",
+      "retrieved_on": "2026-12-18"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=36",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 36 / printed page 68: Bar End Shifters directory, exact BS-G10-R under SWORD ten-speed, no left shifter and index/friction switch present; direct range membership",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 10,
+    "mount": "Bar-end",
+    "right_shifter_mode": "Index / Friction"
+  }
+}
