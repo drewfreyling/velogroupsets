@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [21 December Mirage/Avanti weight review](campagnolo-mirage-avanti-1999-weights.md) adds nine exact crankset, derailleur and complete caliper-pair models, sharing the manufacturer-listed triple models across both groupsets. It also clarifies the existing 466 g Ergopower pair’s cable/casing inclusions, using existing fields and schemas.
+
 The [20 December period Campagnolo derailleur/caliper review](campagnolo-1999-derailleur-brake-weights.md) adds ten weighted rear/front derailleur and complete caliper-pair models, with exact mount references and sourced limits. It also corrects RD-09VL’s largest sprocket to the later published 28T, using existing fields and schemas.
 
 The [20 December additional 1999 Campagnolo review](campagnolo-1999-additional-weights.md) adds eleven qualified weights: four existing threaded/threadless headsets, three cranksets with explicit 170 mm/ring references and four complete Ergopower pairs with published cable/casing inclusions. Exact manufacturer codes, existing fields and schemas are preserved.

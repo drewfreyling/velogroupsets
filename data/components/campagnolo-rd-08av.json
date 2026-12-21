@@ -1,0 +1,37 @@
+{
+  "id": "campagnolo-rd-08av",
+  "slug": "rd-08av",
+  "name": "Avanti eight-speed rear derailleur",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-avanti-8-speed"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-08AV",
+  "weight_g": 278,
+  "weight_description": "Manufacturer-listed 1999 reference: 278 g for the complete RD-08AV 8-speed rear derailleur. The exact product row specifies 26T total capacity and a 28T largest sprocket. Cage class, independent smallest-sprocket and front-chainring-difference limits are not established by this reference.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201999%20-%20Part%20B.pdf#page=7",
+    "title": "Original Campagnolo 1999 spare-parts catalogue part B, PDF page 7 / printed page 30: RD-08AV complete rear derailleur; exact standard/triple assembly identity",
+    "retrieved_on": "2026-12-21"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201999%20-%20Part%20B.pdf#page=7",
+      "title": "Original Campagnolo 1999 spare-parts catalogue part B, PDF page 7 / printed page 30: RD-08AV complete rear derailleur; exact standard/triple assembly identity",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=32",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 32: exact RD-08AV row, 278 g, 8 speeds, 26T total capacity and 28T largest sprocket",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 8,
+    "total_capacity_teeth": 26,
+    "maximum_sprocket_teeth": 28,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null
+  }
+}

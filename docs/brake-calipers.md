@@ -1,5 +1,7 @@
 # Brake calipers
 
+The [21 December Mirage/Avanti review](campagnolo-mirage-avanti-1999-weights.md#derailleur-and-brake-assemblies) adds BR-22MI at 390 g and BR-32AV at 375 g as complete front/rear pairs with factory pads and mounting hardware.
+
 The [20 December Campagnolo period review](campagnolo-1999-derailleur-brake-weights.md#caliper-assemblies) adds BR-44RE, BR-52CH, BR-42AT and BR-32VL as complete front/rear pairs with their factory pads and mounting hardware, preserving their 1999 codes and 39–50 mm reach references.
 
 The [BR-5700 follow-up](shimano-5700-stx-weight-bcd.md) adds Shimano's explicitly listed 358 g complete-pair reference from the 2013–2014 handbook.
