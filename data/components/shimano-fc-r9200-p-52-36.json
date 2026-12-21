@@ -1,0 +1,47 @@
+{
+  "id": "shimano-fc-r9200-p-52-36",
+  "slug": "fc-r9200-p-52-36",
+  "name": "Dura-Ace power-meter crankset, 170 mm, 52/36T",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-dura-ace-di2-r9200"
+  ],
+  "type": "crankset",
+  "model_number": "FC-R9200-P",
+  "weight_g": 752,
+  "weight_description": "Manufacturer-listed average 752 g for FC-R9200-P with 170 mm crank arms and 52/36T chainrings, explicitly excluding the bottom bracket. Includes the integrated power meter. The 2025–2026 handbook gives a separate weight for this exact gearing under its “170 mm, w/o bottom bracket” heading. The published total is used directly, without subtracting a bottom bracket or estimating chainring-weight differences.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/FC-R9200-P-4810/EV-FC-R9200-P-4810B.pdf",
+    "title": "Shimano FC-R9200-P manufacturer exploded view, PDF page 1: complete power-meter crank assembly, 170 mm arms, 52/36T chainrings and 110 mm BCD",
+    "retrieved_on": "2026-12-21"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-R9200-P-4810/EV-FC-R9200-P-4810B.pdf",
+      "title": "Shimano FC-R9200-P manufacturer exploded view, PDF page 1: complete power-meter crank assembly, 170 mm arms, 52/36T chainrings and 110 mm BCD",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=170",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 170 / printed page 167: exact FC-R9200-P weight column, 752 g for 170 mm and 52/36T, explicitly without bottom bracket",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=49",
+      "title": "Shimano 2025–2026 line-up v3.3, PDF page 49: R9200/R9250 Di2 range explicitly lists FC-R9200-P with 52/36T and 54/40T",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "crank_length_mm": 170,
+    "chainrings_teeth": [
+      52,
+      36
+    ],
+    "includes_bottom_bracket": false,
+    "front_speeds": 2,
+    "includes_power_meter": true,
+    "bolt_circle_diameter_mm": 110,
+    "rear_speeds": 12
+  }
+}
