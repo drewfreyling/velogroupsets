@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [21 December Shimano Di2 front-weight review](shimano-di2-front-weight-references.md) fills FD-M9050 at 125 g and FD-M8070 at 134 g, and adds the distinct 112 g FD-M9070 double model. Exact direct-type references with fixing bolts/screws use existing fields and schemas.
+
 The [21 December Campagnolo cassette/chain review](campagnolo-1999-cassette-chain-weights.md) adds seven exact cassette models with footnote-defined tooth ranges and three chains with explicit 114-link weights. Shared memberships and the manufacturer’s lockring inclusions/exclusions use existing fields and schemas.
 
 The [21 December Mirage/Avanti weight review](campagnolo-mirage-avanti-1999-weights.md) adds nine exact crankset, derailleur and complete caliper-pair models, sharing the manufacturer-listed triple models across both groupsets. It also clarifies the existing 466 g Ergopower pair’s cable/casing inclusions, using existing fields and schemas.
