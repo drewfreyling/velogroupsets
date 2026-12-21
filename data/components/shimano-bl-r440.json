@@ -1,0 +1,34 @@
+{
+  "id": "shimano-bl-r440",
+  "slug": "bl-r440",
+  "name": "Tiagra flat-bar brake lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-tiagra-4400"
+  ],
+  "type": "brake-levers",
+  "model_number": "BL-R440",
+  "weight_g": 175,
+  "weight_description": "Manufacturer-listed 2005 reference: 175 g for the complete left/right BL-R440 flat-handlebar brake-lever pair, with 22.2 mm clamps. The exact Tiagra column explicitly labels this figure “pair”; it is not a doubled single-lever weight. The manufacturer drawing identifies the 2.5-finger lever and factory clamp/adjuster hardware. Cable and casing inclusion in the published pair weight is unspecified.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/BL-R440-2000/EV-BL-R440-2000.pdf",
+    "title": "Shimano BL-R440 2.5-finger flat-bar brake lever, clamp bolt, reach-adjusting screw and cable adjuster; original manufacturer exploded view, PDF page 1",
+    "retrieved_on": "2026-12-21"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BL-R440-2000/EV-BL-R440-2000.pdf",
+      "title": "Shimano BL-R440 2.5-finger flat-bar brake lever, clamp bolt, reach-adjusting screw and cable adjuster; original manufacturer exploded view, PDF page 1",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=177",
+      "title": "Shimano 2005 Trade Sales Support Manual, PDF page 177 / printed page 189: Tiagra BL-R440 (Flat Handlebar) exact column: explicit 175 g pair weight and 22.2 mm bar diameter",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "clamp_diameter_mm": 22.2
+  }
+}

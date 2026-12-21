@@ -1,0 +1,50 @@
+{
+  "id": "shimano-fc-5505",
+  "slug": "fc-5505",
+  "name": "105 triple crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-5500"
+  ],
+  "type": "crankset",
+  "model_number": "FC-5505",
+  "weight_g": 745,
+  "weight_description": "Manufacturer-listed 2005 average 745 g for the FC-5505 crankset with 170 mm arms and 52/42/30T chainrings. The exact L/S column gives this reference; the manufacturer groups the silver and black versions without selecting a weighed finish. Complete crankset with factory fixing hardware, excluding the separately listed BB-5500 bottom bracket. No bottom-bracket mass is subtracted.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/FC-5505-2168/EV-FC-5505-2168.pdf",
+    "title": "Shimano FC-5505 complete left/right crankset and factory fixing hardware; 130/74 mm outer/middle/inner BCDs; original manufacturer exploded view, PDF page 1",
+    "retrieved_on": "2026-12-21"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-5505-2168/EV-FC-5505-2168.pdf",
+      "title": "Shimano FC-5505 complete left/right crankset and factory fixing hardware; 130/74 mm outer/middle/inner BCDs; original manufacturer exploded view, PDF page 1",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=177",
+      "title": "Shimano 2005 Trade Sales Support Manual, PDF page 177 / printed page 189: exact FC-5505-L/S column, 745 g, 170 mm arms, 52/42/30T reference and separate BB-5500 row",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/1DG0C/SI-1DG0C-000-ENG.pdf",
+      "title": "Shimano service instructions SI-1DG0C, PDF page 1: FC-5502/5505 exact chainrings and BCDs, separate BB-5500 installation, double 109.5 mm and triple 118.5 mm spindles",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "crank_length_mm": 170,
+    "chainrings_teeth": [
+      52,
+      42,
+      30
+    ],
+    "includes_bottom_bracket": false,
+    "bottom_bracket_interface": "Octalink V1",
+    "bolt_circle_diameters_mm": [
+      130,
+      74
+    ]
+  }
+}

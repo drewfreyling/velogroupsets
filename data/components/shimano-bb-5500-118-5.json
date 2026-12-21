@@ -1,0 +1,41 @@
+{
+  "id": "shimano-bb-5500-118-5",
+  "slug": "bb-5500-118-5",
+  "name": "105 triple bottom bracket, 118.5 mm spindle",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-5500"
+  ],
+  "type": "bottom-bracket",
+  "model_number": "BB-5500",
+  "weight_g": 259,
+  "weight_description": "Manufacturer-listed 2005 average 259 g for the complete BB-5500 Octalink triple-chainset bottom bracket with a 118.5 mm spindle. The weight appears in the separate bottom-bracket row beneath FC-5505; it is not a crankset total or calculated deduction. The table offers 68/70 mm shells without selecting the weighed shell or thread. This triple reference remains separate from the existing 250 g double-chainset record.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/BB-5500-1735/EV-BB-5500-1735.pdf",
+    "title": "Shimano BB-5500 complete Octalink bottom-bracket assembly and spindle variants; original manufacturer exploded view, PDF page 1",
+    "retrieved_on": "2026-12-21"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BB-5500-1735/EV-BB-5500-1735.pdf",
+      "title": "Shimano BB-5500 complete Octalink bottom-bracket assembly and spindle variants; original manufacturer exploded view, PDF page 1",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=177",
+      "title": "Shimano 2005 Trade Sales Support Manual, PDF page 177 / printed page 189: BB-5500 triple column beneath FC-5505: complete 259 g assembly and actual 118.5 mm spindle; double 109.5 mm / 250 g column separate",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/1DG0C/SI-1DG0C-000-ENG.pdf",
+      "title": "Shimano service instructions SI-1DG0C, PDF page 1: FC-5502/5505 exact chainrings and BCDs, separate BB-5500 installation, double 109.5 mm and triple 118.5 mm spindles",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "interface": "Octalink V1",
+    "spindle_length_mm": 118.5,
+    "front_speeds": 3,
+    "chainline_mm": 45
+  }
+}
