@@ -1,0 +1,38 @@
+{
+  "id": "shimano-rd-5501-ss",
+  "slug": "rd-5501-ss",
+  "name": "105 nine-speed short-cage rear derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-5500"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-5501-SS",
+  "weight_g": 228,
+  "weight_description": "Manufacturer-listed 2005 average 228 g for the complete RD-5501-SS nine-speed rear derailleur. The exact SS L/S column specifies 29T total capacity, a 27T largest sprocket, an 11T smallest sprocket and 14T maximum front-chainring difference. The manufacturer groups black and silver finishes without selecting a weighed finish. The separate cage variant and earlier RD-5500 revision do not inherit this figure.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/RD-5501-2173/EV-RD-5501-2173A.pdf",
+    "title": "Shimano RD-5501 EV-2173A complete nine-speed rear derailleur; separate SS short-cage and GS long-cage assemblies, each with silver and black versions; original manufacturer exploded view, PDF page 1",
+    "retrieved_on": "2026-12-21"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/RD-5501-2173/EV-RD-5501-2173A.pdf",
+      "title": "Shimano RD-5501 EV-2173A complete nine-speed rear derailleur; separate SS short-cage and GS long-cage assemblies, each with silver and black versions; original manufacturer exploded view, PDF page 1",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=175",
+      "title": "Shimano 2005 Trade Sales Support Manual, PDF page 175 / printed page 187: exact RD-5501-SS L/S column: 228 g, nine speeds, 29T total capacity, 27T largest / 11T smallest sprocket and 14T front difference",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "cage": "SS",
+    "total_capacity_teeth": 29,
+    "maximum_sprocket_teeth": 27,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 14
+  }
+}

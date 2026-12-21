@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [21 December 105 derailleur/brake review](shimano-105-2005-derailleur-brake-weights.md) adds separate RD-5501 SS/GS weights and limits, exact FD-5501-F/FD-5504-F braze-on references, and a complete BR-R550 cantilever brake pair. Existing fields and schemas are reused.
+
 The [21 December 105/Tiagra 2005 weight review](shimano-105-tiagra-2005-weights.md) adds six sourced crankset, hub, triple-bottom-bracket and brake-lever-pair references. Exact model revisions, 170 mm crank/ring configurations, BCDs and explicit skewer exclusions use existing fields and schemas.
 
 The [21 December Shimano Di2 front-weight review](shimano-di2-front-weight-references.md) fills FD-M9050 at 125 g and FD-M8070 at 134 g, and adds the distinct 112 g FD-M9070 double model. Exact direct-type references with fixing bolts/screws use existing fields and schemas.
