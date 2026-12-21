@@ -1,0 +1,25 @@
+{
+  "id": "campagnolo-cn-11av",
+  "slug": "cn-11av",
+  "name": "Avanti eight-speed chain",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-avanti-8-speed"
+  ],
+  "type": "chain",
+  "model_number": "CN-11AV",
+  "weight_g": 330,
+  "weight_description": "Manufacturer-listed 1999 reference: 330 g for the CN-11AV eight-speed chain at 114 links, as named in the Avanti group table. The row describes a riveted pentagonal pin; separate joining-pin or connector inclusion in the weight is unspecified. No length scaling or hardware adjustment is made.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=32",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 32: Avanti exact CN-11AV chain row, 330 g, eight-speed, 114 links and riveted pentagonal pin",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 8,
+    "link_count": 114
+  }
+}

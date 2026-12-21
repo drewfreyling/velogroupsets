@@ -1,0 +1,25 @@
+{
+  "id": "campagnolo-cs-08sp",
+  "slug": "cs-08sp",
+  "name": "Avanti eight-speed steel cassette",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-avanti-8-speed"
+  ],
+  "type": "cassette",
+  "model_number": "CS-08SP",
+  "weight_g": 237,
+  "weight_description": "Manufacturer-listed nominal 237 g for the CS-08SP 8-speed cassette in 12–23T, selected by the 1999 group-table weight-reference footnote. Lockring inclusion is assumed under the catalogue guidelines; the source does not state an exclusion for this row. Other offered ranges are not the weighed reference.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=32",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 32: exact CS-08SP model and group row, 237 g; footnoted 12–23T reference, 8 speeds",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 8,
+    "sprocket_range": "12–23T"
+  }
+}

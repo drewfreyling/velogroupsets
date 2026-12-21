@@ -1,5 +1,7 @@
 # Chains
 
+The [21 December Campagnolo 1999 review](campagnolo-1999-cassette-chain-weights.md#chains) adds CN-19RE and CN-09VL at 300 g and CN-11AV at 330 g, each at the manufacturer’s explicit 114-link reference length. Memberships follow the exact group tables.
+
 Reviewed on **7 December 2026**. `chain` is an additive component type with the UI label **Chains**, ordered after cassettes in the [type schema](../data/schemas/component-type.schema.json). Groupset navigation, catalogue and comparison filters, static pages, search and the generated v1 API/OpenAPI specification use that shared taxonomy. Existing component IDs, types and API paths are preserved.
 
 ## Weight reference

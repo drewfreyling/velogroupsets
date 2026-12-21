@@ -1,0 +1,26 @@
+{
+  "id": "campagnolo-cs-29reti",
+  "slug": "cs-29reti",
+  "name": "Record nine-speed MK2 titanium cassette",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-record-9-speed",
+    "campagnolo-chorus-9-speed"
+  ],
+  "type": "cassette",
+  "model_number": "CS-29RETI",
+  "weight_g": 132,
+  "weight_description": "Manufacturer-listed nominal 132 g for the CS-29RETI 9-speed cassette in 12–21T, selected by the 1999 group-table weight-reference footnote. The nominal 132 g figure carries the asterisk footnote explicitly including the oversize lockring and the separate nominal-reference marker; both group rows separately describe the sprocket set as without lockring. This record retains the footnoted weight configuration without adding or subtracting hardware. Other offered ranges are not the weighed reference.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=30",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 30: exact CS-29RETI model and group row, 132 g; footnoted 12–21T reference, 9 speeds; asterisk weight footnote explicitly includes oversize lockring, while row describes sprocket set without lockring",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "sprocket_range": "12–21T"
+  }
+}

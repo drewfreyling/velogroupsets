@@ -1,0 +1,25 @@
+{
+  "id": "campagnolo-cs-09at",
+  "slug": "cs-09at",
+  "name": "Athena nine-speed MK2 steel cassette",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-athena-9-speed"
+  ],
+  "type": "cassette",
+  "model_number": "CS-09AT",
+  "weight_g": 197,
+  "weight_description": "Manufacturer-listed nominal 197 g for the CS-09AT 9-speed cassette in 12–21T, selected by the 1999 group-table weight-reference footnote. Lockring inclusion is assumed under the catalogue guidelines; the source does not state an exclusion for this row. Other offered ranges are not the weighed reference.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=31",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 31: exact CS-09AT model and group row, 197 g; footnoted 12–21T reference, 9 speeds",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "sprocket_range": "12–21T"
+  }
+}
