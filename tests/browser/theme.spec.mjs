@@ -19,6 +19,8 @@ test('system theme is followed until a keyboard toggle is saved across pages and
   await expect(toggle).toHaveAttribute('aria-pressed', 'false');
   await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(243, 248, 247)');
   await page.getByRole('navigation', {name:'Main navigation'}).getByRole('link', {name:'Search',exact:true}).click();
+  // The toggle initializes on DOMContentLoaded, after the navigation commits.
+  await page.waitForURL('**/catalogue/', {waitUntil:'domcontentloaded'});
   await expect(toggle).toHaveAttribute('aria-pressed', 'false');
   await page.emulateMedia({colorScheme:'light'});
   await page.emulateMedia({colorScheme:'dark'});
