@@ -1,0 +1,50 @@
+{
+  "id": "shimano-sl-m780-i",
+  "slug": "sl-m780-i",
+  "name": "SL-M780-I control pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m780"
+  ],
+  "type": "shifters",
+  "model_number": "SL-M780-I",
+  "weight_g": 227,
+  "weight_description": "Manufacturer-listed 227 g for the complete original SL-M780-I I-spec left/right RAPIDFIRE Plus shifter set, with selectable 2/3-speed front and 10-speed rear shifting. The 2012–2013 handbook explicitly labels the figure Average Weight (pair); the 2012 Trade-Sales Manual agrees at 227 g. Cable/housing inclusion is unspecified. The later SL-M780-B-I uses a separate weight reference.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/SL-M780-I-3184/EV-SL-M780-I-3184.pdf",
+    "title": "Shimano EV-SL-M780-I-3184: original Deore XT SL-M780-I I-spec complete right/left lever units and mounting hardware",
+    "retrieved_on": "2026-12-22"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/SL-M780-I-3184/EV-SL-M780-I-3184.pdf",
+      "title": "Shimano EV-SL-M780-I-3184: original Deore XT SL-M780-I I-spec complete right/left lever units and mounting hardware",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=45",
+      "title": "Shimano 2012 Trade-Sales Manual, PDF/printed page 45: original SL-M780-I 227 g and SL-M780 255 g complete control-set references, selectable 2/3-speed front and 10-speed rear",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=15",
+      "title": "Shimano 2012 specification handbook, PDF page 15 / printed page 14: exact SL-M780-I complete front/rear control-set column, 2/3-speed front, 10-speed rear and I-spec mount",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=28",
+      "title": "Shimano 2012–2013 specification handbook v1.8, PDF page 28 / printed page 27: exact original SL-M780-I column, explicitly 227 g Average Weight (pair)",
+      "retrieved_on": "2026-12-22"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": [
+      2,
+      3
+    ],
+    "rear_speeds": 10,
+    "mounting_system": "I-spec",
+    "control_type": "RAPIDFIRE PLUS"
+  }
+}

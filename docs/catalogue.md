@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [22 December crank/control/front-mount follow-up](shimano-2012-crank-control-front-weights.md) adds four qualified weights: a calculated 767 g FC-M780 crankset-only reference, the original 227 g SL-M780-I pair, 148 g FD-M781-D and 125 g FD-M985-E2. Matched bottom-bracket inputs, mount and model revisions use existing fields and schemas.
+
 The [22 December original XTR/XT review](shimano-original-xtr-xt-2012-weights.md) adds eight exact weights: three on existing original RD-M980, RD-M780 and SL-M980 references, plus five distinct GS/SGS or original I-spec configurations. Later model revisions, existing identities, fields and schemas are preserved.
 
 The [21 December power-meter crank gearing review](shimano-power-crank-gearing-weights.md) adds six 170 mm 52/36T and larger-ring weight configurations for FC-R9100-P, FC-R9200-P, FC-R9200-PX and FC-R8100-P, with explicit bottom-bracket exclusions and 110 mm BCDs. Existing 50/34T records, real model numbers, fields and schemas are preserved.

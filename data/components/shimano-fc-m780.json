@@ -8,8 +8,8 @@
   ],
   "type": "crankset",
   "model_number": "FC-M780",
-  "weight_g": null,
-  "weight_description": "Weight not yet sourced: The reviewed handbook figure does not establish a qualified crankset-only reference. A weight identifying crank length, all chainring teeth and bottom-bracket exclusion is needed.",
+  "weight_g": 767,
+  "weight_description": "Calculated crankset-only reference: 860 g manufacturer assembly including its standard SM-BB70 bottom bracket minus 93 g SM-BB70 including spacers = 767 g. Reference configuration: 175 mm crank arms, 42/32/24T chainrings, excluding the bottom bracket and its spacers. The 2012 manual explicitly labels the 860 g figure as with BB and identifies SM-BB70 as the standard threaded assembly; the 2009 manufacturer table separately gives that bracket’s 93 g complete reference for 68/73 mm shells. The result uses the published rounded inputs and is calculated, not a directly listed crankset-only mass.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/FC-M780-3164/EV-FC-M780-3164A.pdf",
     "title": "Shimano FC-M780 manufacturer exploded view: model identification, series and replacement parts",
@@ -35,6 +35,21 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=50",
       "title": "Shimano 2014 specification archive, PDF p. 50: exact FC-M780 column; chainring choices, available arm lengths, HOLLOWTECH II designation, chainline, chain reference, front speeds, rear speeds",
       "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=43",
+      "title": "Shimano 2012 Trade-Sales Manual, PDF/printed page 43: FC-M780 42/32/24T; explicit 860 g at 175 mm with BB",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=254",
+      "title": "Shimano 2012 Trade-Sales Manual, PDF/printed page 254: exact FC-M780 175 mm 42/32/24T 860 g reference, 104/64 mm BCD and standard SM-BB70; SM-BB71-41A separately identified as the press-fit option",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=204",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed page 204: matching SM-BB70 complete 68/73 mm bottom bracket, 93 g including spacers",
+      "retrieved_on": "2026-12-22"
     }
   ],
   "specifications": {
@@ -55,6 +70,17 @@
     "chainline_mm": 50,
     "compatible_chain": "HG-X 10-speed",
     "front_speeds": 3,
-    "rear_speeds": 10
+    "rear_speeds": 10,
+    "crank_length_mm": 175,
+    "chainrings_teeth": [
+      42,
+      32,
+      24
+    ],
+    "includes_bottom_bracket": false,
+    "weight_method": "Manufacturer assembly minus bottom bracket",
+    "assembly_weight_g": 860,
+    "bottom_bracket_weight_g": 93,
+    "bottom_bracket_model": "SM-BB70"
   }
 }
