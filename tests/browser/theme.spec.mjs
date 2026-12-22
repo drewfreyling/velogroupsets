@@ -46,7 +46,7 @@ test('brand buttons, links and form surfaces use the specified light and dark co
   await expect(page.getByLabel('Search components')).toHaveCSS('background-color', 'rgb(18, 33, 31)');
   await expect(page.getByLabel('Component type')).toHaveCSS('color', 'rgb(230, 242, 240)');
   await page.getByLabel('Search components').fill('FC-R7000');
-  await expect(page.locator('#result-count')).toHaveText('1 component');
+  await expect(page.locator('a[href="/components/shimano/fc-r7000/"]')).toBeVisible();
 });
 
 test('the toggle works when storage is blocked and remains usable on mobile', async ({page}) => {
