@@ -8,8 +8,8 @@
   ],
   "type": "rear-derailleur",
   "model_number": "RD-M780",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the reviewed manufacturer service drawing identifies this assembly but does not give a compliant configuration-specific weight.",
+  "weight_g": 234,
+  "weight_description": "Manufacturer-listed 234 g for the original RD-M780-SGS ten-speed SHIMANO SHADOW rear derailleur. The 2012 Trade-Sales Manual explicitly separates GS 230 g from SGS 234 g; this existing record selects SGS. The later RD-M781 and RD-M786 models remain distinct.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/RD-M780-3180/EV-RD-M780-3180A.pdf",
     "title": "Shimano RD-M780 manufacturer exploded view: model identification, series and replacement parts",
@@ -35,6 +35,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=33",
       "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 33 / printed page 62: RD-M780: explicitly listed guide-and-tension replacement pulley pair Y5XF98130; original-equipment pulleys must be checked against the EV",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=43",
+      "title": "Shimano 2012 Trade-Sales Manual, PDF/printed page 43: original Deore XT RD-M780 GS 230 g and SGS 234 g; neighbouring crank weights explicitly include the bottom bracket",
+      "retrieved_on": "2026-12-22"
     }
   ],
   "specifications": {

@@ -1,0 +1,45 @@
+{
+  "id": "shimano-sl-m980-i",
+  "slug": "sl-m980-i",
+  "name": "SL-M980-I control pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m980"
+  ],
+  "type": "shifters",
+  "model_number": "SL-M980-I",
+  "weight_g": 162,
+  "weight_description": "Manufacturer-listed 162 g for the complete original SL-M980-I I-spec left/right RAPIDFIRE Plus shifter set, selectable 2/3-speed front and 10-speed rear. The 2012 Trade-Sales Manual gives this per-model set figure; the exact factory drawing identifies both lever units. It is accepted as the pair weight, not doubled. Cable/housing inclusion is unspecified. This original I-spec model is distinct from later A-I and B-I revisions and is not relabelled as either.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/SL-M980-I-3084/EV-SL-M980-I-3084.pdf",
+    "title": "Shimano EV-SL-M980-I-3084: original XTR SL-M980-I I-spec complete right/left lever units, fixing hardware and model identity",
+    "retrieved_on": "2026-12-22"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/SL-M980-I-3084/EV-SL-M980-I-3084.pdf",
+      "title": "Shimano EV-SL-M980-I-3084: original XTR SL-M980-I I-spec complete right/left lever units, fixing hardware and model identity",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=31",
+      "title": "Shimano 2012 Trade-Sales Manual, PDF/printed page 31: original SL-M980 and SL-M980-I complete control-set weights; RD-M980 and RD-M985 separate GS/SGS weights and capacities in the XTR range",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=15",
+      "title": "Shimano 2012 specification handbook, PDF page 15 / printed page 14, dated 1 February 2011: exact SL-M980 and SL-M980-I left/right 2-or-3-speed front / 10-speed rear sets and I-spec distinction",
+      "retrieved_on": "2026-12-22"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": [
+      2,
+      3
+    ],
+    "rear_speeds": 10,
+    "mounting_system": "I-spec",
+    "control_type": "RAPIDFIRE PLUS"
+  }
+}

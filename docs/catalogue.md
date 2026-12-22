@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [22 December original XTR/XT review](shimano-original-xtr-xt-2012-weights.md) adds eight exact weights: three on existing original RD-M980, RD-M780 and SL-M980 references, plus five distinct GS/SGS or original I-spec configurations. Later model revisions, existing identities, fields and schemas are preserved.
+
 The [21 December power-meter crank gearing review](shimano-power-crank-gearing-weights.md) adds six 170 mm 52/36T and larger-ring weight configurations for FC-R9100-P, FC-R9200-P, FC-R9200-PX and FC-R8100-P, with explicit bottom-bracket exclusions and 110 mm BCDs. Existing 50/34T records, real model numbers, fields and schemas are preserved.
 
 The [21 December 105 derailleur/brake review](shimano-105-2005-derailleur-brake-weights.md) adds separate RD-5501 SS/GS weights and limits, exact FD-5501-F/FD-5504-F braze-on references, and a complete BR-R550 cantilever brake pair. Existing fields and schemas are reused.
