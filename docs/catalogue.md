@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [22 December FC-08/FC-09 weight review](shimano-fc08-fc09-weights.md) adds five exact 170 mm references for two missing Shimano crank models, with sourced gearing, 110 mm BCD and bottom-bracket exclusions. Existing data records, fields and schemas are preserved.
+
 The [22 December earlier eleven-speed crank review](shimano-earlier-eleven-speed-crank-weights.md) adds ten exact 170 mm gearing/weight references for FC-9000, FC-6800 and FC-5800, each excluding the bottom bracket and identifying its 110 mm BCD. Every pre-existing record, field and schema is preserved.
 
 The [22 December road-crank gearing review](shimano-road-crank-gearing-weights.md) adds nine 170 mm weight configurations across Dura-Ace, Ultegra and 105, selects FC-R9100's newer dated 626 g 53/39T reference, and retains older publication figures for the reviewed R9100 and power-meter configurations. Existing fields and schemas are reused.
