@@ -9,8 +9,8 @@
   ],
   "type": "crankset",
   "model_number": "FC-R9100",
-  "weight_g": 621,
-  "weight_description": "Manufacturer average: 170 mm crank arms, 53/39T chainrings; excludes bottom bracket.",
+  "weight_g": 626,
+  "weight_description": "Manufacturer-listed average 626 g for FC-R9100 with 170 mm crank arms and 53/39T chainrings, excluding the bottom bracket, from the 2025–2026 specification handbook v3.5 dated 15 April 2026. The older 2017–2018 handbook v2.8 dated 6 February 2018 lists 621 g for the identical configuration. The newer dated manufacturer figure is selected; the older figure and its citation are retained.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/FC-R9100-4028/EV-FC-R9100-4028.pdf",
     "title": "Shimano FC-R9100 exploded view and replacement parts",
@@ -41,6 +41,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=165",
       "title": "Shimano 2025 specification archive, PDF p. 165: exact FC-R9100 column; chainring choices, HOLLOWTECH II designation, spider arms",
       "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=165",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 165 / printed page 162: exact FC-R9100 626 g for 170 mm 53/39T, without bottom bracket; supersedes the 2018 621 g reference",
+      "retrieved_on": "2026-12-22"
     }
   ],
   "specifications": {

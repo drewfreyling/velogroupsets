@@ -1,0 +1,49 @@
+{
+  "id": "shimano-fc-r8100-52-36",
+  "slug": "fc-r8100-52-36",
+  "name": "Ultegra crankset (170 mm, 52/36T)",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-ultegra-di2-r8100"
+  ],
+  "type": "crankset",
+  "model_number": "FC-R8100",
+  "weight_g": 711,
+  "weight_description": "Manufacturer-listed average 711 g for FC-R8100 with 170 mm crank arms and 52/36T chainrings, explicitly excluding the bottom bracket. The 2025–2026 specification handbook v3.5, dated 15 April 2026, publishes this exact gearing under its 170 mm, without-bottom-bracket weight heading.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/FC-R8100-4862/EV-FC-R8100-4862A.pdf",
+    "title": "Shimano FC-R8100 factory assembly drawing: exact model, 170 mm arm, matched 52/36T chainrings and 110 mm bolt circle",
+    "retrieved_on": "2026-12-22"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-R8100-4862/EV-FC-R8100-4862A.pdf",
+      "title": "Shimano FC-R8100 factory assembly drawing: exact model, 170 mm arm, matched 52/36T chainrings and 110 mm bolt circle",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=165",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 165 / printed page 162: exact FC-R8100 column, 52/36T 711 g under Average weight (g) (170 mm, w/o bottom bracket), 110 mm PCD, speeds, chainline and Q-factor",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=55",
+      "title": "Shimano manufacturer line-up, PDF page 55: Ultegra Di2 R8100/R8150, including the exact FC-R8100 crank model",
+      "retrieved_on": "2026-12-22"
+    }
+  ],
+  "specifications": {
+    "crank_length_mm": 170,
+    "chainrings_teeth": [
+      52,
+      36
+    ],
+    "includes_bottom_bracket": false,
+    "bolt_circle_diameter_mm": 110,
+    "front_speeds": 2,
+    "rear_speeds": 12,
+    "chainline_mm": 44.5,
+    "q_factor_mm": 148,
+    "chainring_spider_arms": 4
+  }
+}

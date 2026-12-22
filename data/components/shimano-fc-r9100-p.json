@@ -10,7 +10,7 @@
   "type": "crankset",
   "model_number": "FC-R9100-P",
   "weight_g": 685,
-  "weight_description": "Manufacturer-listed average: 170 mm crank arms, 50/34T chainrings; excludes bottom bracket. Includes the integrated power meter. Selected 2025–2026 specification reference; other chainring combinations have separate listed weights.",
+  "weight_description": "Manufacturer-listed average 685 g for FC-R9100-P with 170 mm crank arms and 50/34T chainrings, including the integrated power meter and excluding the bottom bracket. The 2025–2026 specification handbook v3.5, dated 15 April 2026, lists 685 g; the older 2017–2018 handbook v2.8, dated 6 February 2018, lists 679 g for the identical configuration. The newer dated figure is selected.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/FC-R9100-P-4158/EV-FC-R9100-P-4158A.pdf",
     "title": "Shimano FC-R9100-P exploded view and replacement parts",

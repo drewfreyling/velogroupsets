@@ -10,7 +10,7 @@
   "type": "crankset",
   "model_number": "FC-R9100-P",
   "weight_g": 696,
-  "weight_description": "Manufacturer-listed average 696 g for FC-R9100-P with 170 mm crank arms and 53/39T chainrings, explicitly excluding the bottom bracket. Includes the integrated power meter. The 2025–2026 handbook gives a separate weight for this exact gearing under its “170 mm, w/o bottom bracket” heading. The published total is used directly, without subtracting a bottom bracket or estimating chainring-weight differences.",
+  "weight_description": "Manufacturer-listed average 696 g for FC-R9100-P with 170 mm crank arms and 53/39T chainrings, including the integrated power meter and excluding the bottom bracket. The 2025–2026 specification handbook v3.5, dated 15 April 2026, lists 696 g; the older 2017–2018 handbook v2.8, dated 6 February 2018, lists 691 g for the identical configuration. The newer dated figure is selected.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/FC-R9100-P-4158/EV-FC-R9100-P-4158A.pdf",
     "title": "Shimano FC-R9100-P manufacturer exploded view, PDF page 1: complete power-meter crank assembly, 170 mm arms, 53/39T chainrings and 110 mm BCD",
@@ -36,6 +36,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=70",
       "title": "Shimano 2017–2018 line-up v2.4, PDF page 70, continuation of R9150 chart: explicitly listed FC-R9100-P power-meter option and gearing",
       "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=170",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF page 170 / printed page 167: older exact FC-R9100-P 170 mm 53/39T 691 g, with power meter and without BB",
+      "retrieved_on": "2026-12-22"
     }
   ],
   "specifications": {
