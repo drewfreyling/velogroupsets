@@ -1,0 +1,52 @@
+{
+  "id": "shimano-cs-5800-11-32",
+  "slug": "cs-5800-11-32",
+  "name": "105 11-speed cassette (11–32T)",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-5800"
+  ],
+  "type": "cassette",
+  "model_number": "CS-5800",
+  "weight_g": 320,
+  "weight_description": "Manufacturer-listed average 320 g for the complete CS-5800 11-speed 11–32T cassette, including lockring. The exact model and sprocket combination are identified in Shimano’s 2017–2018 specification handbook v2.8, dated 6 February 2018.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/CS-5800-3715/EV-CS-5800-3715A.pdf",
+    "title": "Shimano CS-5800 factory exploded view: exact cassette model, 11–32T assembly and lockring",
+    "retrieved_on": "2026-12-22"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/CS-5800-3715/EV-CS-5800-3715A.pdf",
+      "title": "Shimano CS-5800 factory exploded view: exact cassette model, 11–32T assembly and lockring",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=179",
+      "title": "Shimano 2017–2018 specification handbook v2.8, dated 6 February 2018, PDF page 179 / printed page 176: exact CS-5800 11–32T column, 11 sprockets, complete tooth sequence and 320 g manufacturer average",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=55",
+      "title": "Shimano manufacturer line-up, PDF page 55: 105 5800, exact CS-5800 cassette and 11–32T option",
+      "retrieved_on": "2026-12-22"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "sprocket_range": "11–32T",
+    "sprockets_teeth": [
+      11,
+      12,
+      13,
+      14,
+      16,
+      18,
+      20,
+      22,
+      25,
+      28,
+      32
+    ]
+  }
+}

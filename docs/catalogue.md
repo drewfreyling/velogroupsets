@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [22 December road-cassette gearing review](shimano-road-cassette-gearing-weights.md) adds ten exact weight references across CS-9000, CS-5800, CS-7900 and CS-6700, with full sprocket sequences and documented groupset membership. Existing data, fields and schemas are preserved; conflicting later CS-6700 weight labels remain unresolved.
+
 The [22 December FC-08/FC-09 weight review](shimano-fc08-fc09-weights.md) adds five exact 170 mm references for two missing Shimano crank models, with sourced gearing, 110 mm BCD and bottom-bracket exclusions. Existing data records, fields and schemas are preserved.
 
 The [22 December earlier eleven-speed crank review](shimano-earlier-eleven-speed-crank-weights.md) adds ten exact 170 mm gearing/weight references for FC-9000, FC-6800 and FC-5800, each excluding the bottom bracket and identifying its 110 mm BCD. Every pre-existing record, field and schema is preserved.
