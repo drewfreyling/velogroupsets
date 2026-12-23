@@ -1,0 +1,44 @@
+{
+  "id": "shimano-pd-mx80",
+  "slug": "pd-mx80",
+  "name": "Saint flat pedal pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-saint-m820"
+  ],
+  "type": "pedals",
+  "model_number": "PD-MX80",
+  "weight_g": 500,
+  "weight_description": "Manufacturer-listed average 500 g for the left/right PD-MX80 flat pedal pair in the 2014–2015 specification handbook v2.0, dated 5 December 2014. This is the published model-average pair reference; the weighed pin-length setting and reflector inclusion are not specified.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/PD-MX80-3390/EV-PD-MX80-3390B.pdf",
+    "title": "Shimano PD-MX80 factory exploded view: exact Saint flat pedal model, separate left/right axle assemblies, pins and washers",
+    "retrieved_on": "2026-12-23"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/PD-MX80-3390/EV-PD-MX80-3390B.pdf",
+      "title": "Shimano PD-MX80 factory exploded view: exact Saint flat pedal model, separate left/right axle assemblies, pins and washers",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=90",
+      "title": "Shimano 2014–2015 specifications v2.0, dated 5 December 2014, PDF page 90 / printed page 87: exact PD-MX80 model, 500 g Average weight (pair), flat-pedal construction and material rows",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=10",
+      "title": "Shimano 2014–2015 line-up v1.6, dated 5 September 2014, PDF page 10 / printed page 8: Saint M820 range explicitly lists PD-MX80 as its flat pedal",
+      "retrieved_on": "2026-12-23"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "pedal_system": "Flat pedal",
+    "body_material": "Aluminum",
+    "body_finish": "Painted",
+    "axle_material": "Chromoly steel",
+    "sealed_mechanism": true,
+    "cartridge_axle": true
+  }
+}

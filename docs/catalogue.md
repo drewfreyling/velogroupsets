@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [23 December Saint pedal and E-type BB review](shimano-saint-pedal-e-type-weights.md) adds the missing PD-MX80 and PD-M820 pedal pairs and BB-ES70-E bottom bracket. Published pin/washer exclusions and the shared BB family-average limitations are explicit; existing data, fields and schemas are preserved.
+
 The [crankset gearing consolidation](crankset-gearing-consolidation.md) merges 28 gearing-only entries into 14 existing model records. Cranksets list chainring combinations as options and select a sourced 50/34T weight reference, then 53/39T when unavailable. Prior gearing-review notes below describe historical source work; their separate gearing records have been consolidated. Existing model URLs remain canonical, retired gearing URLs redirect, and no fields or schemas are added.
 
 The [22 December road-cassette gearing review](shimano-road-cassette-gearing-weights.md) adds ten exact weight references across CS-9000, CS-5800, CS-7900 and CS-6700, with full sprocket sequences and documented groupset membership. Existing data, fields and schemas are preserved; conflicting later CS-6700 weight labels remain unresolved.
