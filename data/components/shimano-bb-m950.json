@@ -1,0 +1,47 @@
+{
+  "id": "shimano-bb-m950",
+  "slug": "bb-m950",
+  "name": "XTR eight-spline bottom bracket",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m950"
+  ],
+  "type": "bottom-bracket",
+  "model_number": "BB-M950",
+  "weight_g": 185,
+  "weight_description": "Manufacturer-listed average 185 g for the BB-M950 bottom-bracket assembly in the 2000 Trade Sales Support Manual. The exact model column lists 112.5 mm and 116 mm spindle options and 68/73 mm shell configurations without identifying the weighed spindle, shell or spacer combination. This is the published model-average reference; no particular physical variant is assigned this mass.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/BB-M950-1599/EV-BB-M950-1599B.pdf",
+    "title": "Shimano BB-M950 factory exploded view: exact XTR bottom-bracket assembly, 112.5/116 mm spindle variants, 68/73 mm shell/spacer configurations and TL-UN96 tool",
+    "retrieved_on": "2026-12-23"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BB-M950-1599/EV-BB-M950-1599B.pdf",
+      "title": "Shimano BB-M950 factory exploded view: exact XTR bottom-bracket assembly, 112.5/116 mm spindle variants, 68/73 mm shell/spacer configurations and TL-UN96 tool",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2000_Shimano_Trade_Sales_Support_Manual.pdf#page=22",
+      "title": "Shimano 2000 Trade Sales Support Manual, PDF page 22 / printed page 20: exact XTR BB-M950 bottom-bracket model and 185 g weight cell; 112.5/116 mm spindle and 68/73 mm shell options; separate crankset weights",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2001_Shimano_STI.pdf#page=60",
+      "title": "Shimano 2001 STI technical manual, PDF page 60 / printed page 66: BB-M950 and BB-M952 eight-serration profiles with 5 mm spline engagement, distinguished from the 9 mm BB-ES70/C900 interface",
+      "retrieved_on": "2026-12-23"
+    }
+  ],
+  "specifications": {
+    "interface": "8-spline",
+    "spline_length_mm": 5,
+    "available_spindle_lengths_mm": [
+      112.5,
+      116
+    ],
+    "available_shell_widths_mm": [
+      68,
+      73
+    ]
+  }
+}
