@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=67",
       "title": "Shimano 2008 manufacturer specifications, PDF/printed p. 67: exact HB-M580 column, spoke-hole options, axle/spacing and flange dimensions",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=74",
+      "title": "Shimano 2006_SPECIFICATION archive, PDF/printed page 74, table dated 14 March 2005: exact HB-M580 column, dimensions, spoke-hole options, axle and construction; existing without-QR weight unchanged",
+      "retrieved_on": "2026-12-23"
     }
   ],
   "specifications": {
@@ -37,7 +42,14 @@
     "flange_distance_mm": 71.6,
     "axle_length_mm": 108,
     "flange_pitch_circle_diameter_mm": 38,
-    "quick_release_skewer_length_mm": 133
+    "quick_release_skewer_length_mm": 133,
+    "axle_thread": "M10",
+    "axle_material": "Steel",
+    "sealed_hub": true,
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "cone_finish": "CBN",
+    "quick_release_lever_material": "Aluminum"
   },
   "weight_excludes_skewers": true
 }
