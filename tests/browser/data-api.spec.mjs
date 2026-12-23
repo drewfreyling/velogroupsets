@@ -46,3 +46,23 @@ test('a browser on another origin can read static JSON with a normal GET',async(
     expect(result.body.catalogue_version).toMatch(/^[a-f0-9]{64}$/);
   }finally{await new Promise(resolve=>consumer.close(resolve));}
 });
+
+test('merged component URLs redirect to the canonical page and static JSON',async({page,request})=>{
+  const pagePath='/components/shimano/fc-r8000/';
+  const apiPath='/api/v1/components/shimano-fc-r8000.json';
+  for(const [old,canonical] of [
+    ['/components/shimano/fc-r8000-50-34/',pagePath],
+    ['/api/v1/components/shimano-fc-r8000-50-34.json',apiPath],
+  ]){
+    const response=await request.get(old,{maxRedirects:0});
+    expect(response.status()).toBe(301);
+    expect(new URL(response.headers().location,'http://127.0.0.1:8787').pathname).toBe(canonical);
+  }
+  await page.goto('/components/shimano/fc-r8000-50-34/');
+  await expect(page).toHaveURL(/\/components\/shimano\/fc-r8000\/$/);
+  await expect(page.getByRole('heading',{name:'FC-R8000',level:1,exact:true})).toBeVisible();
+  const response=await request.get('/api/v1/components/shimano-fc-r8000-50-34.json');
+  expect(response.status()).toBe(200);
+  expect(response.headers()['x-catalogue-delivery']).toBe('static-assets');
+  expect((await response.json()).data.id).toBe('shimano-fc-r8000');
+});

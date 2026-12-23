@@ -1,25 +1,27 @@
 # Shimano power-meter crank weights by gearing
 
+> Historical source review. On 23 December 2026 these gearing-specific records were [consolidated into one component per model](crankset-gearing-consolidation.md). The publication figures below remain source history; links now open the canonical model, whose selected weight uses 50/34T. Do not recreate separate components for these tooth combinations.
+
 Reviewed on **21 December 2026** against the original manufacturer specification and line-up handbooks and exact assembly drawings. Six additional weighted configurations fill the missing 52/36T and larger-ring references for four existing Shimano power-meter models. Every existing data record and 50/34T weight remains unchanged. No fields or schemas are added.
 
 ## Added reference configurations
 
 All figures below identify **170 mm arms**, include the **integrated power meter** and both chainrings, and explicitly **exclude the bottom bracket**. BCD is **110 mm**, confirmed separately in each model's assembly drawing.
 
-| Real manufacturer model | Chainrings | Manufacturer average | New configuration record |
+| Real manufacturer model | Chainrings | Manufacturer average | Canonical model (consolidated) |
 | --- | --- | ---: | --- |
-| FC-R9100-P | 52/36T | 695 g | [170 mm, 52/36T](../data/components/shimano-fc-r9100-p-52-36.json) |
-| FC-R9100-P | 53/39T | 696 g | [170 mm, 53/39T](../data/components/shimano-fc-r9100-p-53-39.json) |
-| FC-R9200-P | 52/36T | 752 g | [170 mm, 52/36T](../data/components/shimano-fc-r9200-p-52-36.json) |
-| FC-R9200-P | 54/40T | 774 g | [170 mm, 54/40T](../data/components/shimano-fc-r9200-p-54-40.json) |
-| FC-R9200-PX | 52/36T | 752 g | [170 mm, 52/36T](../data/components/shimano-fc-r9200-px-52-36.json) |
-| FC-R8100-P | 52/36T | 769 g | [170 mm, 52/36T](../data/components/shimano-fc-r8100-p-52-36.json) |
+| FC-R9100-P | 52/36T | 695 g | [170 mm, 52/36T](../data/components/shimano-fc-r9100-p.json) |
+| FC-R9100-P | 53/39T | 696 g | [170 mm, 53/39T](../data/components/shimano-fc-r9100-p.json) |
+| FC-R9200-P | 52/36T | 752 g | [170 mm, 52/36T](../data/components/shimano-fc-r9200-p.json) |
+| FC-R9200-P | 54/40T | 774 g | [170 mm, 54/40T](../data/components/shimano-fc-r9200-p.json) |
+| FC-R9200-PX | 52/36T | 752 g | [170 mm, 52/36T](../data/components/shimano-fc-r9200-px.json) |
+| FC-R8100-P | 52/36T | 769 g | [170 mm, 52/36T](../data/components/shimano-fc-r8100-p.json) |
 
 The source is the [2025–2026 specification handbook v3.5, dated 15 April 2026, PDF page 170 / printed page 167](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=170). Its four exact model columns print separate totals for every listed ring combination under **“Average weight (g) (170 mm, w/o bottom bracket)”**. These are direct manufacturer averages. No bottom-bracket subtraction, chainring-mass estimate, length conversion or transfer from the 50/34T reference is used. The handbook's separate options for crank assemblies without chainrings do not change these explicitly geared references.
 
 ## Identities, assemblies and memberships
 
-The new IDs/slugs carry tooth-count suffixes to identify weight configurations. `model_number` retains the actual manufacturer code, as with the existing gearing-specific cassette records. Descriptive names include the arm length and rings, while component hyperlinks and headings continue to use the model number. Existing URLs and 50/34T records are preserved: FC-R9100-P **685 g**, FC-R9200-P **745 g**, FC-R9200-PX **745 g** and FC-R8100-P **758 g**.
+The historical gearing records now share the existing model ID and slug. Sourced chainring options are listed in `available_chainring_combinations`; `chainrings_teeth` and the single selected weight describe the actual 50/34T reference. Real manufacturer model numbers, source evidence and documented memberships are preserved. Former IDs are aliases and their public page/API URLs redirect to the model.
 
 The exact factory drawings identify both arms, meter assemblies and the matched chainring combinations, and print their **110 mm** BCD:
 

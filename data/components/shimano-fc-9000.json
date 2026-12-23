@@ -9,8 +9,8 @@
   ],
   "type": "crankset",
   "model_number": "FC-9000",
-  "weight_g": 618,
-  "weight_description": "Manufacturer average: 170 mm crank arms, 53/39T chainrings; excludes bottom bracket.",
+  "weight_g": 610,
+  "weight_description": "Manufacturer-listed average 610 g for FC-9000 with 170 mm crank arms and 50/34T chainrings, excluding the bottom bracket. The 2025–2026 specification handbook v3.5, dated 15 April 2026, gives this exact gearing under its 170 mm, without-bottom-bracket heading. The 2017–2018 handbook and 2018 Trade Sales Support Manual agree at 610 g for the same reference.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/FC-9000-3325/EV-FC-9000-3325B.pdf",
     "title": "Shimano FC-9000 exploded view and replacement parts",
@@ -41,13 +41,123 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=166",
       "title": "Shimano 2025 specification archive, PDF p. 166: exact FC-9000 column; chainring choices, HOLLOWTECH II designation, spider arms",
       "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-9000-3325/EV-FC-9000-3325B.pdf",
+      "title": "Shimano FC-9000 factory assembly drawing: exact model, 170 mm arm, matched 50/34T chainrings and 110 mm bolt circle",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=166",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 166 / printed page 163: exact FC-9000 50/34T 610 g reference, 170 mm without bottom bracket",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=170",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF page 170 / printed page 167: exact FC-9000 50/34T 610 g at 170 mm without BB, 110 mm PCD, 11 speeds and model geometry",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=388",
+      "title": "Shimano 2018 Trade Sales Support Manual, PDF/printed page 388: exact FC-9000 50/34T 610 g in the 170 mm, without-BB specification row",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=47",
+      "title": "Shimano 2014–2015 manufacturer line-up, PDF page 47: Dura-Ace 9000, exact FC-9000 model and listed gearing options",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=48",
+      "title": "Shimano 2014–2015 manufacturer line-up, PDF page 48: Dura-Ace Di2 9070, exact FC-9000 model and listed gearing options",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-9000-3325/EV-FC-9000-3325B.pdf",
+      "title": "Shimano FC-9000 factory assembly drawing: exact model, 170 mm arm, matched 54/42T chainrings and 110 mm bolt circle",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=166",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 166 / printed page 163: exact FC-9000 54/42T 632 g reference, 170 mm without bottom bracket",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=170",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF page 170 / printed page 167: exact FC-9000 54/42T 632 g at 170 mm without BB, 110 mm PCD, 11 speeds and model geometry",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=388",
+      "title": "Shimano 2018 Trade Sales Support Manual, PDF/printed page 388: exact FC-9000 54/42T 632 g in the 170 mm, without-BB specification row",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-9000-3325/EV-FC-9000-3325B.pdf",
+      "title": "Shimano FC-9000 factory assembly drawing: exact model, 170 mm arm, matched 52/38T chainrings and 110 mm bolt circle",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=166",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 166 / printed page 163: exact FC-9000 52/38T 622 g reference, 170 mm without bottom bracket",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=170",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF page 170 / printed page 167: exact FC-9000 52/38T 622 g at 170 mm without BB, 110 mm PCD, 11 speeds and model geometry",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=388",
+      "title": "Shimano 2018 Trade Sales Support Manual, PDF/printed page 388: exact FC-9000 52/38T 622 g in the 170 mm, without-BB specification row",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-9000-3325/EV-FC-9000-3325B.pdf",
+      "title": "Shimano FC-9000 factory assembly drawing: exact model, 170 mm arm, matched 52/36T chainrings and 110 mm bolt circle",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=166",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 166 / printed page 163: exact FC-9000 52/36T 618 g reference, 170 mm without bottom bracket",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=170",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF page 170 / printed page 167: exact FC-9000 52/36T 618 g at 170 mm without BB, 110 mm PCD, 11 speeds and model geometry",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=388",
+      "title": "Shimano 2018 Trade Sales Support Manual, PDF/printed page 388: exact FC-9000 52/36T 618 g in the 170 mm, without-BB specification row",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-9000-3325/EV-FC-9000-3325B.pdf",
+      "title": "Shimano FC-9000 factory assembly drawing: exact model, 170 mm arm, matched 55/42T chainrings and 110 mm bolt circle",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=166",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 166 / printed page 163: exact FC-9000 55/42T 639 g reference, 170 mm without bottom bracket",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=170",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF page 170 / printed page 167: exact FC-9000 55/42T 639 g at 170 mm without BB, 110 mm PCD, 11 speeds and model geometry",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=388",
+      "title": "Shimano 2018 Trade Sales Support Manual, PDF/printed page 388: exact FC-9000 55/42T 639 g in the 170 mm, without-BB specification row",
+      "retrieved_on": "2026-12-22"
     }
   ],
   "specifications": {
     "crank_length_mm": 170,
     "chainrings_teeth": [
-      53,
-      39
+      50,
+      34
     ],
     "includes_bottom_bracket": false,
     "bolt_circle_diameter_mm": 110,
@@ -75,5 +185,27 @@
     ],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "chainring_spider_arms": 4
-  }
+  },
+  "aliases": [
+    {
+      "id": "shimano-fc-9000-50-34",
+      "slug": "fc-9000-50-34"
+    },
+    {
+      "id": "shimano-fc-9000-52-36",
+      "slug": "fc-9000-52-36"
+    },
+    {
+      "id": "shimano-fc-9000-52-38",
+      "slug": "fc-9000-52-38"
+    },
+    {
+      "id": "shimano-fc-9000-54-42",
+      "slug": "fc-9000-54-42"
+    },
+    {
+      "id": "shimano-fc-9000-55-42",
+      "slug": "fc-9000-55-42"
+    }
+  ]
 }

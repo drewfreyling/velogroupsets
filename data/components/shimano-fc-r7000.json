@@ -27,6 +27,31 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=166",
       "title": "Shimano 2025 specification archive, PDF p. 166: exact FC-R7000 column; chainring choices, HOLLOWTECH II designation, spider arms",
       "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-R7000-4331/EV-FC-R7000-4331A.pdf",
+      "title": "Shimano FC-R7000 factory assembly drawing: exact model, 170 mm arm, matched 52/36T chainrings and 110 mm bolt circle",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=166",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 166 / printed page 163: exact FC-R7000 column, 52/36T 742.6 g under Average weight (g) (170 mm, w/o bottom bracket), 110 mm PCD, speeds, chainline and Q-factor",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=67",
+      "title": "Shimano manufacturer line-up, PDF page 67: Shimano 105 R7000, including the exact FC-R7000 crank model",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-R7000-4331/EV-FC-R7000-4331A.pdf",
+      "title": "Shimano FC-R7000 factory assembly drawing: exact model, 170 mm arm, matched 53/39T chainrings and 110 mm bolt circle",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=166",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 166 / printed page 163: exact FC-R7000 column, 53/39T 757.8 g under Average weight (g) (170 mm, w/o bottom bracket), 110 mm PCD, speeds, chainline and Q-factor",
+      "retrieved_on": "2026-12-22"
     }
   ],
   "specifications": {
@@ -69,5 +94,15 @@
     "title": "Shimano 2022–2023 specifications: FC-R7000 (PDF page 176)",
     "retrieved_on": "2026-11-07"
   },
-  "weight_description": "Manufacturer average: 50–34T chainrings, 170 mm crank arms; excludes bottom bracket."
+  "weight_description": "Manufacturer average: 50–34T chainrings, 170 mm crank arms; excludes bottom bracket.",
+  "aliases": [
+    {
+      "id": "shimano-fc-r7000-52-36",
+      "slug": "fc-r7000-52-36"
+    },
+    {
+      "id": "shimano-fc-r7000-53-39",
+      "slug": "fc-r7000-53-39"
+    }
+  ]
 }

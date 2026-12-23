@@ -1,22 +1,24 @@
 # Shimano road crank weights by gearing
 
+> Historical source review. On 23 December 2026 these gearing-specific records were [consolidated into one component per model](crankset-gearing-consolidation.md). The publication figures below remain source history; links now open the canonical model, whose selected weight uses 50/34T. Do not recreate separate components for these tooth combinations.
+
 Reviewed on **22 December 2026** against Shimano's dated specification handbooks, exact factory drawings and manufacturer range charts. Nine additional gearing configurations fill missing weight references for five existing road crank models. FC-R9100's existing 53/39T reference is updated to its newer manufacturer figure, and two power-meter references gain their older publication figures and dates. No fields or schemas are introduced.
 
 ## Additional weight configurations
 
 Every figure below identifies **170 mm arms**, includes both chainrings and explicitly **excludes the bottom bracket**. The handbook labels the weight row **“Average weight (g) (170 mm, w/o bottom bracket)”**. These are direct manufacturer averages; no mass is estimated from another gearing or arm length. Each record retains the actual manufacturer model number and has **110 mm BCD**.
 
-| Manufacturer model | Chainrings | Weight | New reference |
+| Manufacturer model | Chainrings | Weight | Canonical model (consolidated) |
 | --- | --- | ---: | --- |
-| FC-R9200 | 52/36T | 692 g | [170 mm, 52/36T](../data/components/shimano-fc-r9200-52-36.json) |
-| FC-R9200 | 54/40T | 714 g | [170 mm, 54/40T](../data/components/shimano-fc-r9200-54-40.json) |
-| FC-R8100 | 52/36T | 711 g | [170 mm, 52/36T](../data/components/shimano-fc-r8100-52-36.json) |
-| FC-R9100 | 50/34T | 614 g | [170 mm, 50/34T](../data/components/shimano-fc-r9100-50-34.json) |
-| FC-R9100 | 52/36T | 624 g | [170 mm, 52/36T](../data/components/shimano-fc-r9100-52-36.json) |
-| FC-R8000 | 50/34T | 674 g | [170 mm, 50/34T](../data/components/shimano-fc-r8000-50-34.json) |
-| FC-R8000 | 53/39T | 690 g | [170 mm, 53/39T](../data/components/shimano-fc-r8000-53-39.json) |
-| FC-R7000 | 52/36T | 742.6 g | [170 mm, 52/36T](../data/components/shimano-fc-r7000-52-36.json) |
-| FC-R7000 | 53/39T | 757.8 g | [170 mm, 53/39T](../data/components/shimano-fc-r7000-53-39.json) |
+| FC-R9200 | 52/36T | 692 g | [170 mm, 52/36T](../data/components/shimano-fc-r9200.json) |
+| FC-R9200 | 54/40T | 714 g | [170 mm, 54/40T](../data/components/shimano-fc-r9200.json) |
+| FC-R8100 | 52/36T | 711 g | [170 mm, 52/36T](../data/components/shimano-fc-r8100.json) |
+| FC-R9100 | 50/34T | 614 g | [170 mm, 50/34T](../data/components/shimano-fc-r9100.json) |
+| FC-R9100 | 52/36T | 624 g | [170 mm, 52/36T](../data/components/shimano-fc-r9100.json) |
+| FC-R8000 | 50/34T | 674 g | [170 mm, 50/34T](../data/components/shimano-fc-r8000.json) |
+| FC-R8000 | 53/39T | 690 g | [170 mm, 53/39T](../data/components/shimano-fc-r8000.json) |
+| FC-R7000 | 52/36T | 742.6 g | [170 mm, 52/36T](../data/components/shimano-fc-r7000.json) |
+| FC-R7000 | 53/39T | 757.8 g | [170 mm, 53/39T](../data/components/shimano-fc-r7000.json) |
 
 The source is **2025–2026 Specifications v3.5, dated 15 April 2026**. [PDF page 165 / printed page 162](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=165) contains the exact FC-R9200, FC-R8100 and FC-R9100 columns. [PDF page 166 / printed page 163](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=166) contains FC-R8000 and FC-R7000. Published decimal precision is retained for the two 105 references.
 

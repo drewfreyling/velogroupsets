@@ -30,6 +30,31 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-R9200-P-4810/EV-FC-R9200-P-4810B.pdf#page=1",
       "title": "Shimano FC-R9200-P exploded view, PDF page 1: 110 mm bolt circle diameter",
       "retrieved_on": "2026-11-27"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-R9200-P-4810/EV-FC-R9200-P-4810B.pdf",
+      "title": "Shimano FC-R9200-P manufacturer exploded view, PDF page 1: complete power-meter crank assembly, 170 mm arms, 52/36T chainrings and 110 mm BCD",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=170",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 170 / printed page 167: exact FC-R9200-P weight column, 752 g for 170 mm and 52/36T, explicitly without bottom bracket",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=49",
+      "title": "Shimano 2025–2026 line-up v3.3, PDF page 49: R9200/R9250 Di2 range explicitly lists FC-R9200-P with 52/36T and 54/40T",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-R9200-P-4810/EV-FC-R9200-P-4810B.pdf",
+      "title": "Shimano FC-R9200-P manufacturer exploded view, PDF page 1: complete power-meter crank assembly, 170 mm arms, 54/40T chainrings and 110 mm BCD",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=170",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 170 / printed page 167: exact FC-R9200-P weight column, 774 g for 170 mm and 54/40T, explicitly without bottom bracket",
+      "retrieved_on": "2026-12-21"
     }
   ],
   "specifications": {
@@ -39,6 +64,24 @@
       34
     ],
     "includes_bottom_bracket": false,
-    "bolt_circle_diameter_mm": 110
-  }
+    "bolt_circle_diameter_mm": 110,
+    "front_speeds": 2,
+    "includes_power_meter": true,
+    "rear_speeds": 12,
+    "available_chainring_combinations": [
+      "50/34T",
+      "52/36T",
+      "54/40T"
+    ]
+  },
+  "aliases": [
+    {
+      "id": "shimano-fc-r9200-p-52-36",
+      "slug": "fc-r9200-p-52-36"
+    },
+    {
+      "id": "shimano-fc-r9200-p-54-40",
+      "slug": "fc-r9200-p-54-40"
+    }
+  ]
 }

@@ -85,6 +85,36 @@ def crank_bcd_errors(component):
     return errors
 
 
+def crankset_identity_errors(components):
+    """Gearing options share a model; distinct physical variants may stay separate."""
+    physical_fields = (
+        'crank_length_mm', 'chainring_shape', 'chainline_mm', 'q_factor_mm',
+        'bolt_circle_diameter_mm', 'bolt_circle_diameters_mm', 'chainring_mount',
+        'bottom_bracket_interface', 'front_speeds', 'includes_power_meter',
+        'includes_chain_guard',
+    )
+    models = {}
+    errors = []
+    for component in components:
+        if component['type'] != 'crankset':
+            continue
+        key = (component['manufacturer_id'], component['model_number'].casefold())
+        specs = component.get('specifications', {})
+        for previous in models.get(key, []):
+            other = previous.get('specifications', {})
+            # Missing metadata, different weights, sources and option inventories
+            # do not establish a physically different component.
+            distinct = any(specs.get(field) is not None and other.get(field) is not None
+                           and specs[field] != other[field] for field in physical_fields)
+            if not distinct:
+                errors.append(f"components/{component['id']}: combine crankset chainring options "
+                              f"with {previous['id']} in one model record using "
+                              "available_chainring_combinations; separate records require "
+                              "a documented physical variant")
+        models.setdefault(key, []).append(component)
+    return errors
+
+
 def weight_configuration_errors(component):
     """Check declared weight configurations; source truth still needs review."""
     if component['weight_g'] is None:
@@ -289,6 +319,7 @@ def validate_catalogue(catalogue):
     for key, records in caliper_models.items():
         if len(records) > 1 and any(c.get('specifications', {}).get('weight_basis') in ('Front', 'Rear') for c in records):
             failures.append(f'brake-calipers/{key[1]}: combine front and rear references in one model record using position_weights')
+    failures.extend(crankset_identity_errors(catalogue['components']))
     for component in catalogue['components']:
         for alias in component.get('aliases', []):
             if alias['id'] in ids:

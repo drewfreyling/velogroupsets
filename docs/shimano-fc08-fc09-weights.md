@@ -1,18 +1,20 @@
 # Shimano FC-08 and FC-09 crank weights
 
+> Historical source review. On 23 December 2026 these gearing-specific records were [consolidated into one component per model](crankset-gearing-consolidation.md). The publication figures below remain source history; links now open the canonical model, whose selected weight uses 50/34T. Do not recreate separate components for these tooth combinations.
+
 Reviewed on **22 December 2026** against Shimano's dated specification handbook, manufacturer line-up and factory assembly drawings. This pass adds five weight references for two previously missing models, using existing fields and schemas. Every pre-existing data record remains unchanged.
 
 ## Added references
 
 All references have **170 mm crank arms**, **110 mm BCD**, two chainrings and eleven rear speeds, and explicitly **exclude the bottom bracket**.
 
-| Model | Chainrings | Weight | Catalogue reference |
+| Model | Chainrings | Weight | Canonical model (consolidated) |
 | --- | --- | ---: | --- |
 | FC-08 | 50/34T | 700 g | [170 mm, 50/34T](../data/components/shimano-fc-08.json) |
-| FC-08 | 46/36T | 702 g | [170 mm, 46/36T](../data/components/shimano-fc-08-46-36.json) |
-| FC-08 | 52/36T | 711 g | [170 mm, 52/36T](../data/components/shimano-fc-08-52-36.json) |
+| FC-08 | 46/36T | 702 g | [170 mm, 46/36T](../data/components/shimano-fc-08.json) |
+| FC-08 | 52/36T | 711 g | [170 mm, 52/36T](../data/components/shimano-fc-08.json) |
 | FC-09 | 50/34T | 685 g | [170 mm, 50/34T](../data/components/shimano-fc-09.json) |
-| FC-09 | 52/36T | 692 g | [170 mm, 52/36T](../data/components/shimano-fc-09-52-36.json) |
+| FC-09 | 52/36T | 692 g | [170 mm, 52/36T](../data/components/shimano-fc-09.json) |
 
 The [2025–2026 specification handbook v3.5, dated 15 April 2026](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=165) lists FC-09 on PDF page 165 / printed page 162 and [FC-08 on PDF page 166 / printed page 163](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=166). Both columns use the explicit **“Average weight (g) (170 mm, w/o bottom bracket)”** heading. These are directly published averages, with no component subtraction or estimate.
 
