@@ -20,10 +20,40 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=186",
       "title": "Shimano 2006 Trade Sales Support Manual, PDF/printed page 186: HB-M760 model, group and 150 g without QR; separate 56 g QR",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=74",
+      "title": "Shimano 2006_SPECIFICATION archive, PDF/printed page 74, table dated 14 March 2005: exact HB-M760-L/S dimensions, 32/36H options, M10 × 108 mm axle, sealing, materials and black/silver variants; existing weight unchanged",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HB-M760-2263/EV-HB-M760-2263.pdf",
+      "title": "Shimano HB-M760 factory exploded view EV-2263: black/silver variants, 100 mm OLD, 108 mm axle, M10 cone threads and 133 mm quick release",
+      "retrieved_on": "2026-12-23"
     }
   ],
   "specifications": {
-    "axle_type": "Quick release"
+    "axle_type": "Quick release",
+    "over_locknut_dimension_mm": 100,
+    "available_spoke_holes": [
+      32,
+      36
+    ],
+    "flange_pitch_circle_diameter_mm": 38,
+    "flange_distance_mm": 71.6,
+    "quick_release_skewer_length_mm": 133,
+    "axle_length_mm": 108,
+    "axle_thread": "M10",
+    "axle_material": "Steel",
+    "sealed_hub": true,
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "cone_finish": "CBN",
+    "quick_release_lever_material": "Aluminum",
+    "available_model_variants": [
+      "HB-M760-L (black)",
+      "HB-M760-S (silver)"
+    ]
   },
   "weight_excludes_skewers": true
 }

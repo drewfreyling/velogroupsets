@@ -1,0 +1,71 @@
+{
+  "id": "shimano-hb-m756",
+  "slug": "hb-m756",
+  "name": "Deore XT six-bolt front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m760",
+    "shimano-deore-xt-m780"
+  ],
+  "type": "front-hub",
+  "model_number": "HB-M756",
+  "weight_g": null,
+  "weight_description": "Not yet sourced with a verified skewer exclusion. The dated 16 December 2022 manufacturer table lists 239 g for HB-M756 under an unqualified “Average weight (g)” heading, without stating that the quick-release skewer is excluded. That figure is not used as the catalogue weight; no skewer mass is estimated or subtracted.",
+  "weight_excludes_skewers": true,
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/HB-M756-2098/EV-HB-M756-2098A.pdf",
+    "title": "Shimano HB-M756 factory exploded view EV-2098A: exact model, black/silver variants, 100 mm OLD, 108 mm axle and 133 mm quick release",
+    "retrieved_on": "2026-12-23"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2022-2023_Specifications_v035_en.pdf#page=84",
+      "title": "Shimano 2022–2023 Specifications v3.5, dated 16 December 2022, PDF page 84 / printed page 81: exact HB-M756 column, dimensions, options and construction; 239 g lacks a skewer-exclusion statement",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HB-M756-2098/EV-HB-M756-2098A.pdf",
+      "title": "Shimano HB-M756 factory exploded view EV-2098A: exact model, black/silver variants, 100 mm OLD, 108 mm axle and 133 mm quick release",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2007_LINE-UP_CHART.pdf#page=5",
+      "title": "Shimano 2007 Deore XT M760-family lineup, PDF page 5: HB-M756 six-bolt front hub alongside the distinct HB-M760 rim-brake hub",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=11",
+      "title": "Shimano 2014–2015 Deore XT 3×10 lineup, PDF page 11 / printed page 9: M780-family six-bolt HB-M756 and FH-M756A hubs; factory drawing identifies the rear model as FH-M756-A",
+      "retrieved_on": "2026-12-23"
+    }
+  ],
+  "specifications": {
+    "axle_type": "Quick release",
+    "over_locknut_dimension_mm": 100,
+    "available_spoke_holes": [
+      24,
+      32,
+      36
+    ],
+    "spoke_hole_variant_note": "The 2022 table marks 32H and 36H in the main rows and separately notes that a 24H specification is available. No actual weighed drilling is selected.",
+    "rotor_mount": "6-bolt",
+    "flange_distance_mm": 59.4,
+    "dish_mm": 5.5,
+    "flange_pitch_circle_diameter_mm": 61,
+    "flange_outer_diameter_mm": 70.6,
+    "quick_release_skewer_length_mm": 133,
+    "axle_length_mm": 108,
+    "axle_material": "Steel",
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "sealed_hub": true,
+    "hub_seal_type": "Labyrinth & Contact",
+    "internal_grease_sleeve": false,
+    "cone_finish": "CBN",
+    "quick_release_lever_material": "Aluminum",
+    "available_model_variants": [
+      "HB-M756-L (black)",
+      "HB-M756-S (silver)"
+    ]
+  }
+}

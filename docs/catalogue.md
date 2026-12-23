@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [23 December XT hub review](shimano-xt-six-bolt-hub-review.md) adds the exact FH-M756-A rear hub at 426 g, HB-M756 with an explicitly unknown skewerless weight, and fourteen missing HB-M760 specifications. Manufacturer exclusions, model revisions and documented memberships use existing fields and schemas.
+
 The [23 December XTR bottom-bracket review](shimano-xtr-splined-bottom-bracket-weights.md) adds BB-M950 at 185 g and BB-M952 at 213 g, with sourced eight-spline interfaces and 5 mm engagement. Weighed spindle/shell/spacer configurations remain unspecified; existing data, fields and schemas are preserved.
 
 The [23 December Saint pedal and E-type BB review](shimano-saint-pedal-e-type-weights.md) adds the missing PD-MX80 and PD-M820 pedal pairs and BB-ES70-E bottom bracket. Published pin/washer exclusions and the shared BB family-average limitations are explicit; existing data, fields and schemas are preserved.
