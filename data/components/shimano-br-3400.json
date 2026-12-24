@@ -1,0 +1,78 @@
+{
+  "id": "shimano-br-3400",
+  "slug": "br-3400",
+  "name": "Sora brake caliper pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-sora-3400"
+  ],
+  "type": "brake-calipers",
+  "model_number": "BR-3400",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete front/rear BR-3400 pair with standard R50T2 shoes and mounting bolts. The reviewed manufacturer references identify the assemblies and specifications without publishing a numeric caliper weight; no weighed finish or fixing-nut length is selected.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/BR-3400-2749/EV-BR-3400-2749.pdf",
+    "title": "Shimano BR-3400 factory exploded view: explicitly named front/rear assemblies, standard R50T2 shoes, front 10.5/12.5/18/27 mm fixing-nut choices and separate rear 10.5 mm fixing nut",
+    "retrieved_on": "2026-12-24"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BR-3400-2749/EV-BR-3400-2749.pdf",
+      "title": "Shimano BR-3400 factory exploded view: explicitly named front/rear assemblies, standard R50T2 shoes, front 10.5/12.5/18/27 mm fixing-nut choices and separate rear 10.5 mm fixing nut",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/8E70A/SI-8E70A-002-ENG.pdf",
+      "title": "Shimano BR-3400 technical service instructions: exact Sora caliper and recommended ST-3400 / BL-R400 levers; shoe-angle/toe-in adjustment and mechanical cable/quick-release installation",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_LINE-UP_CHART.pdf#page=25",
+      "title": "Shimano 2008 manufacturer line-up, PDF page 25 / printed page 24: explicitly lists BR-3400 in Sora 3400, independently establishing groupset membership",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=101",
+      "title": "Shimano 2012 specification table dated 1 February 2011, PDF page 101 / printed page 100: exact BR-3400 Sora column, SUPER SLR compatibility (not New SUPER SLR), R50T2 pads, 49 mm reach, adjustment flags, aluminum arms/gate, resin QR lever and 27 mm nut option",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=116",
+      "title": "Shimano 2008 specification table dated 12 February 2007, PDF/printed page 116: exact BR-4500, BR-3400 and BR-3300 model columns, series, 49 mm reach, pads, materials and control flags; older generic 25 mm assembly-nut entry",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=203",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 203: exact BR-4500 / BR-3400 group columns, R50T2 factory shoes and blank caliper-weight cells; adjacent BR-5600 359 g F&R and BR-R550 392 g F&R figures are separate models",
+      "retrieved_on": "2026-12-24"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "brake_type": "Super SLR dual pivot rim brake",
+    "reach_mm": 49,
+    "standard_brake_pads": "R50T2",
+    "optional_brake_pads": [],
+    "cartridge_shoe_holder": false,
+    "tyre_guide_bumpers": false,
+    "caliper_quick_release_lever": true,
+    "shoe_angle_adjustable": true,
+    "spring_tension_adjustable": false,
+    "c_arm_material": "Aluminum",
+    "y_arm_material": "Aluminum",
+    "gate_material": "Aluminum",
+    "quick_release_lever_material": "Resin",
+    "titanium_cable_fixing_bolt": false,
+    "titanium_pivot_bolt": false,
+    "available_front_pivot_nut_lengths_mm": [
+      10.5,
+      12.5,
+      18,
+      27
+    ],
+    "rear_pivot_nut_length_mm": 10.5,
+    "pivot_nut_note": "The model-specific factory drawing separates front 10.5/12.5/18/27 mm fixing nuts from the rear 10.5 mm nut. The later specification table agrees at 27 mm; the older 2008 generic table instead prints 25 mm. These are separate publication references and do not identify a weighed fixing-nut configuration.",
+    "recommended_lever_model": "ST-3400 / BL-R400",
+    "lever_compatibility": "SUPER SLR"
+  }
+}
