@@ -51,6 +51,14 @@
       24,
       28,
       32
-    ]
+    ],
+    "axle_material": "Aluminum",
+    "sealed_hub": true,
+    "hub_seal_type": "Labyrinth and Contact",
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "cone_finish": "CBN (superfinished)",
+    "quick_release_lever_material": "Aluminum",
+    "cup_finish": "CBN (superfinished)"
   }
 }

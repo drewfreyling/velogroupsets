@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [24 December Shimano road-hub review](shimano-road-hub-construction-specifications.md) fills 99 missing dimension, axle, sealing, freehub, finish and spoke-option entries across nine existing models. Exact manufacturer revisions, previously recorded weights, field names and schemas are preserved.
+
 The [24 December Shimano hub specification follow-up](shimano-2006-hub-specification-followup.md) fills 134 missing dimensions, axle, freehub, mount, sealing, construction and model-option entries across eight existing hubs. Exact manufacturer columns, existing without-QR weights, identities, field names and schemas are preserved.
 
 The [23 December XTR/LX/Deore front-hub review](shimano-m960-m580-m530-hub-specifications.md) fills 34 missing dimensions, axle, sealing, material and model-option values across HB-M960, HB-M580 and HB-M530. Their existing without-QR weights, identities, field names and schemas are preserved.

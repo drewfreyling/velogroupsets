@@ -25,7 +25,49 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=178",
       "title": "Shimano 2005 Trade Sales Support Manual, PDF page 178 / printed page 190: rear hub average weights explicitly without QR; FH-7700 312 g plus separate 64 g QR",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=115",
+      "title": "Shimano 2006_SPECIFICATION archive, PDF/printed page 115, table dated 14 March 2005: exact FH-7700 column, dimensions, options, axle, sealing and construction; existing without-QR weight unchanged",
+      "retrieved_on": "2026-12-24"
     }
   ],
-  "weight_excludes_skewers": true
+  "weight_excludes_skewers": true,
+  "specifications": {
+    "axle_material": "Steel",
+    "sealed_hub": true,
+    "hub_seal_type": "Labyrinth and Contact",
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "cone_finish": "CBN",
+    "quick_release_lever_material": "Aluminum",
+    "axle_type": "Quick release",
+    "over_locknut_dimension_mm": 130,
+    "spoke_hole_options": [
+      20,
+      24,
+      28,
+      32,
+      36
+    ],
+    "aero_spoke_hole_options": [
+      12,
+      16,
+      20,
+      24,
+      28
+    ],
+    "spoke_hole_variant_note": "The main manufacturer spoke-hole rows list 20/24/28/32/36H. The separate aero-spoke row lists 12/16/20/24/28H, including the aero-only 12H and 16H options. These are availability options; the weighed drilling is not identified.",
+    "flange_pitch_circle_diameter_mm": 44,
+    "available_rear_speeds": [
+      8,
+      9
+    ],
+    "flange_distance_mm": 58,
+    "dish_mm": 7.9,
+    "quick_release_skewer_length_mm": 163,
+    "axle_length_mm": 141,
+    "freehub_body_material": "Titanium",
+    "cup_finish": "CBN"
+  }
 }

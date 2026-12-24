@@ -60,6 +60,14 @@
     "dish_mm": 8.8,
     "aero_spoke_hole_options": [
       24
-    ]
+    ],
+    "axle_material": "Steel",
+    "sealed_hub": true,
+    "hub_seal_type": "Labyrinth and Contact",
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "cone_finish": "CBN",
+    "quick_release_lever_material": "Aluminum",
+    "freehub_body_material": "Steel"
   }
 }
