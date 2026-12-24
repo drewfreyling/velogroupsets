@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [24 December Shimano pedal review](shimano-dx-and-pedal-specifications.md) adds PD-MX30 at 492 g per pair, fills 58 missing specifications across five existing pedals and clarifies PD-6700’s newer dated 314 g reference. Exact models, documented Saint/Hone memberships, existing field names and schemas are preserved.
+
 The [24 December Shimano road-hub review](shimano-road-hub-construction-specifications.md) fills 99 missing dimension, axle, sealing, freehub, finish and spoke-option entries across nine existing models. Exact manufacturer revisions, previously recorded weights, field names and schemas are preserved.
 
 The [24 December Shimano hub specification follow-up](shimano-2006-hub-specification-followup.md) fills 134 missing dimensions, axle, freehub, mount, sealing, construction and model-option entries across eight existing hubs. Exact manufacturer columns, existing without-QR weights, identities, field names and schemas are preserved.

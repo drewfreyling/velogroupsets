@@ -20,9 +20,29 @@
       "url": "https://sportresort.ru/pdf/eng2008_Consumer_Road.pdf#page=11",
       "title": "Shimano 2008 Road consumer catalogue, PDF page 11: 105 5600 reference weights, including separate hub/skewer weights",
       "retrieved_on": "2026-11-07"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2010_SPECIFICATION.pdf#page=142",
+      "title": "Shimano 2010 specification table dated 11 January 2009, PDF page 142 / printed page 186: exact PD-5610 column(s), pair reference, binding, axle, body, cleat, reflector and mechanism rows",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
-    "weight_basis": "Pair, without cleats"
+    "weight_basis": "Pair, without cleats",
+    "pedal_system": "SPD-SL",
+    "pedal_binding": "Single sided",
+    "axle_material": "Chromoly steel",
+    "cartridge_axle": true,
+    "sealed_mechanism": true,
+    "cleat_retention_adjustable": true,
+    "supplied_cleat_model": "SM-SH11",
+    "optional_cleat_models": [
+      "SM-SH10"
+    ],
+    "optional_reflector_model": "SM-PD58",
+    "body_material": "Aluminum",
+    "body_finish": "Polished / clear-coated",
+    "body_cover_material": "Stainless steel",
+    "road_clearance_degrees": 34
   }
 }
