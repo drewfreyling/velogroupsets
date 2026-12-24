@@ -37,6 +37,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=176",
       "title": "Shimano 2005 Trade Sales Support Manual, PDF page 176 / printed page 188: BL-R600 brake levers, 23.8–24.2 mm clamp and explicit 260 g/pair reference",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=109",
+      "title": "Shimano 2008 specification handbook, PDF/printed page 109: table dated 12 February 2007, exact standalone BL-R600 column: SUPER SLR, aluminum lever/bracket and no reach adjustment; adjacent ST-R600/ST-R700 spacer adjustment is not a BL-R600 feature",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
@@ -46,6 +51,10 @@
     "handlebar_clamp_diameter_range_mm": [
       23.8,
       24.2
-    ]
+    ],
+    "brake_system": "Super SLR",
+    "reach_adjustable": false,
+    "lever_material": "Aluminum",
+    "bracket_material": "Aluminum"
   }
 }

@@ -21,9 +21,22 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=219",
       "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed page 219: BL-R400 Tiagra/Sora road lever pair, 258 g",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=110",
+      "title": "Shimano 2008 specification handbook, PDF/printed page 110: table dated 12 February 2007, exact standalone BL-R400 column: SUPER SLR, 23.8/24.2 mm handlebar clamp, aluminum lever/bracket and no reach adjustment; adjacent Sora STI adjustment is a different model",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "brake_system": "Super SLR",
+    "reach_adjustable": false,
+    "lever_material": "Aluminum",
+    "bracket_material": "Aluminum",
+    "handlebar_clamp_diameter_range_mm": [
+      23.8,
+      24.2
+    ]
   }
 }

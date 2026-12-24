@@ -25,10 +25,26 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=177",
       "title": "Shimano 2005 Trade Sales Support Manual, PDF page 177 / printed page 189: Tiagra BL-R440 (Flat Handlebar) exact column: explicit 175 g pair weight and 22.2 mm bar diameter",
       "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=111",
+      "title": "Shimano 2005 specification handbook, PDF/printed page 111: table dated 1 March 2004, exact BL-R440 column: aluminum lever/bracket, adjustable reach, 22.2 mm clamp and caliper/cantilever/roller compatibility; the adjacent ST-R220/ST-R224 V-brake entry does not apply",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "clamp_diameter_mm": 22.2
+    "clamp_diameter_mm": 22.2,
+    "lever_material": "Aluminum",
+    "bracket_material": "Aluminum",
+    "reach_adjustable": true,
+    "lever_length_fingers": 2.5,
+    "compatible_brake_types": [
+      "Caliper",
+      "Cantilever",
+      "Roller brake"
+    ],
+    "cable_adjuster": true,
+    "reach_adjustment_type": "Screw"
   }
 }
