@@ -27,5 +27,22 @@
       "title": "Shimano 2011 product line-up, PDF page 23: Dura-Ace 7900 and 7970",
       "retrieved_on": "2026-11-08"
     }
-  ]
+  ],
+  "specifications": {
+    "interface": "HOLLOWTECH II",
+    "bottom_bracket_type": "Threaded external cups",
+    "available_shell_widths_mm": [
+      68,
+      70
+    ],
+    "available_thread_standards": [
+      "BSA",
+      "Italian"
+    ],
+    "assembly_options": [
+      "68 mm shell; BC 1.37 × 24 TPI",
+      "70 mm shell; M36 × 24 TPI"
+    ],
+    "installation_tool": "TL-FC32 / TL-FC36"
+  }
 }

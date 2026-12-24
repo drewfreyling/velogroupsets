@@ -30,12 +30,37 @@
       "url": "https://si.shimano.com/en/pdfs/si/1DG0C/SI-1DG0C-000-ENG.pdf",
       "title": "Shimano service instructions SI-1DG0C, PDF page 1: FC-5502/5505 exact chainrings and BCDs, separate BB-5500 installation, double 109.5 mm and triple 118.5 mm spindles",
       "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/16V0A/SI-16V0A-000-00-ENG.pdf",
+      "title": "Shimano FC-5500/5503 and BB-5500 service instructions SI-16V0A, March 1998: double/triple spindle-chainline references, paired 68/70 mm shell threads and TL-UN74-S installation",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=113",
+      "title": "Shimano 2006 specification table dated 14 March 2005, PDF/printed page 113: exact BB-5500 double/triple columns, cartridge construction, hollow spindles and paired spindle/shell options",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
     "interface": "Octalink V1",
     "spindle_length_mm": 118.5,
     "front_speeds": 3,
-    "chainline_mm": 45
+    "chainline_mm": 45,
+    "hollow_spindle": true,
+    "bottom_bracket_type": "Cartridge",
+    "available_shell_widths_mm": [
+      68,
+      70
+    ],
+    "available_thread_standards": [
+      "BSA",
+      "Italian"
+    ],
+    "installation_tool": "TL-UN74-S",
+    "available_spindle_shell_configurations": [
+      "118.5 mm spindle; 68 mm shell; BC 1.37 × 24 TPI; triple",
+      "118.5 mm spindle; 70 mm shell; M36 × 24 TPI; triple"
+    ]
   }
 }

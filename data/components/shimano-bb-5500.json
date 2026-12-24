@@ -25,6 +25,16 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=310",
       "title": "Shimano 2021 Trade Sales Support Manual, page 310: BB-7700, BB-7710 and BB-5500 hollow Octalink spindles and supported spindle/shell/thread configurations",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/16V0A/SI-16V0A-000-00-ENG.pdf",
+      "title": "Shimano FC-5500/5503 and BB-5500 service instructions SI-16V0A, March 1998: double/triple spindle-chainline references, paired 68/70 mm shell threads and TL-UN74-S installation",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=113",
+      "title": "Shimano 2006 specification table dated 14 March 2005, PDF/printed page 113: exact BB-5500 double/triple columns, cartridge construction, hollow spindles and paired spindle/shell options",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
@@ -45,6 +55,16 @@
       "109.5 mm spindle; 70 mm shell; M36; double",
       "118.5 mm spindle; 68 mm shell; BC1.37; triple",
       "118.5 mm spindle; 70 mm shell; M36; triple"
+    ],
+    "bottom_bracket_type": "Cartridge",
+    "available_thread_standards": [
+      "BSA",
+      "Italian"
+    ],
+    "installation_tool": "TL-UN74-S",
+    "spindle_chainline_configurations": [
+      "109.5 mm spindle: 43.5 mm chainline (double)",
+      "118.5 mm spindle: 45 mm chainline (triple)"
     ]
   }
 }

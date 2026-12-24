@@ -25,9 +25,38 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=195",
       "title": "Shimano 2006 Trade Sales Support Manual, page 195: 105 SM-FC5600 HOLLOWTECH II specification; no separate cup-unit weight",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/1GE0C/SI-1GE0C-002-ENG.pdf",
+      "title": "Shimano FC-5600/5603 service instructions SI-1GE0C-002: Hollowtech II external adapter installation with TL-FC32 and paired 68/70 mm shell/thread specifications",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=122",
+      "title": "Shimano 2008 specification table dated 12 February 2007, PDF/printed page 122: exact SM-FC7800 and SM-FC5600 Hollowtech II rows, applicable crank models, and BB-7703 hollow-spindle/cartridge and shell/spindle options",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
-    "interface": "HOLLOWTECH II external bearing cups"
+    "interface": "HOLLOWTECH II external bearing cups",
+    "bottom_bracket_type": "Threaded external cups",
+    "available_shell_widths_mm": [
+      68,
+      70
+    ],
+    "available_thread_standards": [
+      "BSA",
+      "Italian"
+    ],
+    "assembly_options": [
+      "68 mm shell; BC 1.37 × 24 TPI",
+      "70 mm shell; M36 × 24 TPI"
+    ],
+    "installation_tool": "TL-FC32",
+    "reference_cranksets": [
+      "FC-5600",
+      "FC-5603",
+      "FC-5650"
+    ]
   }
 }
