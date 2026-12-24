@@ -29,6 +29,26 @@
     }
   ],
   "specifications": {
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "pedal_system": "SPD-SL",
+    "pedal_binding": "Single sided",
+    "axle_material": "Nickel-chromoly steel",
+    "cartridge_axle": false,
+    "sealed_mechanism": true,
+    "cleat_retention_adjustable": true,
+    "supplied_cleat_model": "SM-SH12",
+    "optional_cleat_models": [
+      "SM-SH10",
+      "SM-SH11"
+    ],
+    "optional_reflector_model": "SM-PD63",
+    "body_material": "Carbon",
+    "body_finish": "Painted",
+    "body_cover_material": "Polished special stainless steel",
+    "road_clearance_degrees": 35,
+    "available_axle_types": [
+      "Standard axle",
+      "4 mm longer axle"
+    ]
   }
 }

@@ -20,6 +20,35 @@
       "url": "https://www.scribd.com/document/901569279/Shimano-Consumer-2007",
       "title": "Shimano 2007 Road & Sport consumer catalogue, printed page 32: Ultegra 6600 specifications and weights (archived scan)",
       "retrieved_on": "2026-11-07"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=140",
+      "title": "Shimano 2009 specifications, table dated 11 February 2008, PDF/printed page 140: exact PD-6620-G and PD-6620-S columns, 317 g Weight (pair), common SPD-SL construction/cleat/clearance rows and distinct colour notes",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/PD-6620-2663/EV-PD-6620-2663A.pdf",
+      "title": "Shimano Ultegra factory exploded view EV-PD-6620-2663A: manufacturer explicitly identifies PD-6620 and PD-6620-G grey version, shared right/left BC 9/16 × 20 TPI axle assemblies and SM-SH11/SM-SH10 cleat options",
+      "retrieved_on": "2026-12-24"
     }
-  ]
+  ],
+  "specifications": {
+    "pedal_system": "SPD-SL",
+    "pedal_binding": "Single sided",
+    "axle_material": "Chromoly steel",
+    "cartridge_axle": true,
+    "sealed_mechanism": true,
+    "cleat_retention_adjustable": true,
+    "supplied_cleat_model": "SM-SH11",
+    "optional_cleat_models": [
+      "SM-SH10"
+    ],
+    "optional_reflector_model": "SM-PD58",
+    "body_material": "Aluminum",
+    "body_finish": "Polished / clear-coated",
+    "body_cover_material": "Special stainless steel",
+    "road_clearance_degrees": 34,
+    "weight_basis": "Pair",
+    "pedal_thread": "BC 9/16 × 20 TPI"
+  }
 }

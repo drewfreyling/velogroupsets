@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [24 December Shimano road-pedal construction review](shimano-road-pedal-construction.md) fills 70 missing binding, axle, body, cleat, reflector, clearance and thread entries across five existing Dura-Ace and Ultegra records. Manufacturer-defined identities, existing weights, field names and schemas are preserved.
+
 The [24 December Shimano pedal review](shimano-dx-and-pedal-specifications.md) adds PD-MX30 at 492 g per pair, fills 58 missing specifications across five existing pedals and clarifies PD-6700’s newer dated 314 g reference. Exact models, documented Saint/Hone memberships, existing field names and schemas are preserved.
 
 The [24 December Shimano road-hub review](shimano-road-hub-construction-specifications.md) fills 99 missing dimension, axle, sealing, freehub, finish and spoke-option entries across nine existing models. Exact manufacturer revisions, previously recorded weights, field names and schemas are preserved.
