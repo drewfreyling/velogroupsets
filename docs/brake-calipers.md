@@ -1,5 +1,7 @@
 # Brake calipers
 
+The [24 December alternative-caliper review](shimano-road-seatpost-alternative-calipers.md) adds the BR-R560 short-reach and BR-R450 long-reach model pairs, fills seven BR-R650 construction fields and documents four earlier road-range memberships. The reviewed new-model weight cells are blank, so their weights remain unknown.
+
 The [24 December Tiagra/Sora inventory follow-up](shimano-tiagra-sora-caliper-inventory.md) adds the missing BR-4500 and BR-3400 pairs, plus eighteen missing details on BR-3300/4600. Both new weights remain unknown because the reviewed manufacturer weight cells are blank.
 
 The [24 December caliper review](shimano-road-caliper-details-and-weight-bases.md) fills 63 missing specifications, expands pad/nut options and corrects BR-5700’s bumper flag. It also adds BR-7900 at **293 g** and BR-6700 at **317 g**, using published figures with explicitly inferred pair bases under the owner’s clarification.

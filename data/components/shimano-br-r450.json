@@ -1,0 +1,90 @@
+{
+  "id": "shimano-br-r450",
+  "slug": "br-r450",
+  "name": "Long-reach road brake caliper pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-tiagra-4500",
+    "shimano-sora-3400",
+    "shimano-2200"
+  ],
+  "type": "brake-calipers",
+  "model_number": "BR-R450",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete front/rear BR-R450 pair with standard R50T2 shoes and mounting bolts. Its 2008 manufacturer weight cell is blank. This is the 57 mm long-reach BR-R450, distinct from BR-4500 and the later BR-R451; no weighed fixing-nut length is selected.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/BR-R450-2736/EV-BR-R450-2736.pdf",
+    "title": "Shimano BR-R450 factory exploded view: explicitly named front/rear assemblies, R50T2 shoes and fixing hardware; front 10.5/12.5/18/27 mm fixing nuts and separate rear 10.5 mm nut",
+    "retrieved_on": "2026-12-24"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BR-R450-2736/EV-BR-R450-2736.pdf",
+      "title": "Shimano BR-R450 factory exploded view: explicitly named front/rear assemblies, R50T2 shoes and fixing hardware; front 10.5/12.5/18/27 mm fixing nuts and separate rear 10.5 mm nut",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/8EV0A/SI-8EV0A-003-ENG.pdf",
+      "title": "Shimano BR-R451 / BR-R450 technical service instructions: exact caliper family, recommended ST-4500 / ST-3400 / ST-2300 levers and shoe-angle/toe-in adjustment",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_LINE-UP_CHART.pdf#page=24",
+      "title": "Shimano 2008 manufacturer line-up, PDF page 24 / printed page 23: BR-R450 explicitly listed as the long-reach caliper option for Tiagra 4500",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_LINE-UP_CHART.pdf#page=25",
+      "title": "Shimano 2008 manufacturer line-up, PDF page 25 / printed page 24: BR-R450 explicitly listed as the long-reach caliper option for Sora 3400",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_LINE-UP_CHART.pdf#page=26",
+      "title": "Shimano 2008 manufacturer line-up, PDF page 26 / printed page 25: BR-R450 explicitly listed as the caliper option with Shimano 2200",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=101",
+      "title": "Shimano 2012 specification table dated 1 February 2011, PDF page 101 / printed page 100: exact BR-R450 and BR-R650 columns, SUPER SLR compatibility, pads, controls, aluminum arms/gates, resin versus aluminum QR levers and titanium-fastener flags; QR Wider Open belongs only to adjacent BR-R451",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2010_SPECIFICATION.pdf#page=112",
+      "title": "Shimano 2010 specification table dated 11 January 2009, PDF page 112 / printed page 126: exact BR-R450 column, 57 mm reach and earlier generic 25 mm assembly-nut entry, distinct from the later 27 mm reference",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=203",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 203: exact BR-R560 and BR-R450 model columns, standard R55C2 / R50T2 shoes, 49 / 57 mm reach and blank weight cells; BR-5600 359 g F&R and BR-R550 392 g F&R are different models",
+      "retrieved_on": "2026-12-24"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "brake_type": "Super SLR dual pivot rim brake",
+    "reach_mm": 57,
+    "standard_brake_pads": "R50T2",
+    "optional_brake_pads": [],
+    "cartridge_shoe_holder": false,
+    "tyre_guide_bumpers": false,
+    "caliper_quick_release_lever": true,
+    "shoe_angle_adjustable": true,
+    "spring_tension_adjustable": false,
+    "c_arm_material": "Aluminum",
+    "y_arm_material": "Aluminum",
+    "gate_material": "Aluminum",
+    "quick_release_lever_material": "Resin",
+    "titanium_cable_fixing_bolt": false,
+    "titanium_pivot_bolt": false,
+    "available_front_pivot_nut_lengths_mm": [
+      10.5,
+      12.5,
+      18,
+      27
+    ],
+    "rear_pivot_nut_length_mm": 10.5,
+    "pivot_nut_note": "The model-specific factory drawing separates front 10.5/12.5/18/27 mm fixing nuts from the rear 10.5 mm nut. The later 2012 specification table agrees at 27 mm; the older 2010 generic table instead prints 25 mm. These publication references do not identify a weighed fixing-nut configuration.",
+    "recommended_lever_model": "ST-4500 / ST-3400 / ST-2300",
+    "lever_compatibility": "SUPER SLR"
+  }
+}

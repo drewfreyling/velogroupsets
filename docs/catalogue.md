@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [24 December road-seatpost and alternative-caliper review](shimano-road-seatpost-alternative-calipers.md) adds SP-R600 at 250 g and the missing BR-R560 / BR-R450 pairs, with 50 specification entries. It also fills seven BR-R650 construction details and four documented memberships, using existing fields and schemas.
+
 The [24 December Tiagra/Sora caliper inventory review](shimano-tiagra-sora-caliper-inventory.md) adds the missing BR-4500 and BR-3400 model-pair records and fills eighteen absent BR-3300/BR-4600 specifications. Manufacturer line-ups establish membership; exact lever, pad, material and fixing-nut references use existing fields and schemas.
 
 The [24 December road-caliper review](shimano-road-caliper-details-and-weight-bases.md) adds 63 missing specifications, expands pad/nut options and corrects BR-5700’s bumper flag. It also records the published BR-7900 293 g and BR-6700 317 g figures with explicitly inferred pair bases, following the owner’s clarification. Existing model identities, field names and schemas are preserved.
