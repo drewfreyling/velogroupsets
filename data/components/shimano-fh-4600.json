@@ -20,8 +20,41 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=30",
       "title": "Shimano 2012-2013 line-up chart, PDF page 30: Tiagra 4600 and listed component options",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=109",
+      "title": "Shimano 2012 specification table dated 1 February 2011, PDF page 109 / printed page 108: exact FH-4600 column: 32/36H options, 45 mm PCD, 130 mm spacing, 57.9 mm flange distance and 8.4 mm dish, 8/9/10 speeds, explicit 163-or-168 mm QR options, 141 mm steel axle, steel freehub and labyrinth/contact seals; no qualified weight",
+      "retrieved_on": "2026-12-24"
     }
   ],
-  "specifications": {},
+  "specifications": {
+    "axle_type": "Quick release",
+    "over_locknut_dimension_mm": 130,
+    "spoke_hole_options": [
+      32,
+      36
+    ],
+    "flange_pitch_circle_diameter_mm": 45,
+    "available_rear_speeds": [
+      8,
+      9,
+      10
+    ],
+    "flange_distance_mm": 57.9,
+    "dish_mm": 8.4,
+    "quick_release_skewer_length_options_mm": [
+      163,
+      168
+    ],
+    "axle_length_mm": 141,
+    "axle_material": "Steel",
+    "sealed_hub": true,
+    "hub_seal_type": "Labyrinth and Contact",
+    "freehub_body_material": "Steel",
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "quick_release_lever_material": "Aluminum",
+    "cone_finish": "CBN"
+  },
   "weight_excludes_skewers": true
 }

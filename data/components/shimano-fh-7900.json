@@ -31,8 +31,52 @@
       "url": "https://www.madisonb2b.co.uk/netalogue/filedownloads/ShimanoRoadCatalogue2009.pdf#page=7",
       "title": "Shimano 2009 road catalogue, PDF/printed page 7: FH-7900, 254 g; quick-release weights listed separately",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=109",
+      "title": "Shimano 2012 specification table dated 1 February 2011, PDF page 109 / printed page 108: exact FH-7900 column: 24/28/32/36H and aero options, explicitly labelled left/right 44/45 mm PCD, 130 mm spacing, 8/9/10 speeds, QR/axle dimensions, titanium freehub, aluminum axle/shell, seals, CBN races, Easy Adjust and conflicting 28H geometry footnote",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2010_SPECIFICATION.pdf#page=120",
+      "title": "Shimano 2010 specification table dated 11 January 2009, PDF page 120 / printed page 143: separate FH-7900 and FH-6700 columns; earlier FH-7900 flange distance 58.0 mm / dish 7.9 mm and FH-6700 dish 8.8 mm, retained as edition-specific geometry references",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "weight_excludes_skewers": true,
-  "specifications": {}
+  "specifications": {
+    "axle_type": "Quick release",
+    "over_locknut_dimension_mm": 130,
+    "spoke_hole_options": [
+      24,
+      28,
+      32,
+      36
+    ],
+    "aero_spoke_hole_options": [
+      24,
+      28
+    ],
+    "flange_pitch_circle_diameter_left_mm": 44,
+    "flange_pitch_circle_diameter_right_mm": 45,
+    "available_rear_speeds": [
+      8,
+      9,
+      10
+    ],
+    "quick_release_skewer_length_mm": 163,
+    "axle_length_mm": 141,
+    "axle_material": "Aluminum",
+    "sealed_hub": true,
+    "hub_seal_type": "Labyrinth and Contact",
+    "freehub_body_material": "Titanium",
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "quick_release_lever_material": "Aluminum",
+    "cone_finish": "CBN",
+    "cup_finish": "CBN",
+    "easy_adjust": true,
+    "engagement_reference": "Quick engagement (manufacturer wording)",
+    "flange_geometry_note": "The 2010 table dated 11 January 2009 (PDF 120 / printed 143) lists flange distance 58.0 mm and dish 7.9 mm. The 2012 table dated 1 February 2011 (PDF 109 / printed 108) lists 56.9 mm and 7.9 mm with a 28H footnote printed as \"Flange Distance:8.1, Dish:56.5\". That conditional footnote and the edition difference remain unresolved; no unconditional numeric flange distance or dish is selected and the footnote labels are not silently reversed."
+  }
 }

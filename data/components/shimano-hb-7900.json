@@ -31,8 +31,41 @@
       "url": "https://www.madisonb2b.co.uk/netalogue/filedownloads/ShimanoRoadCatalogue2009.pdf#page=7",
       "title": "Shimano 2009 road catalogue, PDF/printed page 7: HB-7900, 125 g; quick-release weights listed separately",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=110",
+      "title": "Shimano 2012 specification table dated 1 February 2011, PDF page 110 / printed page 109: exact HB-7900 column: 24/28/32/36H standard and 18/24/28/32H aero rows, 40 mm PCD, 100 mm spacing, 74 mm flange distance, QR/axle dimensions, aluminum construction, labyrinth/contact seals, Easy Adjust and explicitly footnoted super-finished CBN cones/cups",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "weight_excludes_skewers": true,
-  "specifications": {}
+  "specifications": {
+    "axle_type": "Quick release",
+    "over_locknut_dimension_mm": 100,
+    "spoke_hole_options": [
+      24,
+      28,
+      32,
+      36
+    ],
+    "aero_spoke_hole_options": [
+      18,
+      24,
+      28,
+      32
+    ],
+    "flange_pitch_circle_diameter_mm": 40,
+    "flange_distance_mm": 74,
+    "quick_release_skewer_length_mm": 133,
+    "axle_length_mm": 108,
+    "axle_material": "Aluminum",
+    "sealed_hub": true,
+    "hub_seal_type": "Labyrinth and Contact",
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "quick_release_lever_material": "Aluminum",
+    "cone_finish": "CBN with super finishing",
+    "cup_finish": "CBN with super finishing",
+    "easy_adjust": true
+  }
 }

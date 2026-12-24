@@ -26,7 +26,44 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=46",
       "title": "Shimano 2012-2013 line-up chart, PDF page 46: Ultegra Di2 6770 and listed component options",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=109",
+      "title": "Shimano 2012 specification table dated 1 February 2011, PDF page 109 / printed page 108: exact FH-6700 column: 32/36H options, 45 mm PCD, 130 mm spacing, 59.2 mm flange distance and 8.9 mm dish, 8/9/10 speeds, steel axle/freehub, aluminum shell, QR/axle dimensions, labyrinth/contact seals and CBN cones",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2010_SPECIFICATION.pdf#page=120",
+      "title": "Shimano 2010 specification table dated 11 January 2009, PDF page 120 / printed page 143: separate FH-7900 and FH-6700 columns; earlier FH-7900 flange distance 58.0 mm / dish 7.9 mm and FH-6700 dish 8.8 mm, retained as edition-specific geometry references",
+      "retrieved_on": "2026-12-24"
     }
   ],
-  "weight_excludes_skewers": true
+  "weight_excludes_skewers": true,
+  "specifications": {
+    "axle_type": "Quick release",
+    "over_locknut_dimension_mm": 130,
+    "spoke_hole_options": [
+      32,
+      36
+    ],
+    "flange_pitch_circle_diameter_mm": 45,
+    "available_rear_speeds": [
+      8,
+      9,
+      10
+    ],
+    "flange_distance_mm": 59.2,
+    "dish_mm": 8.9,
+    "quick_release_skewer_length_mm": 163,
+    "axle_length_mm": 141,
+    "axle_material": "Steel",
+    "sealed_hub": true,
+    "hub_seal_type": "Labyrinth and Contact",
+    "freehub_body_material": "Steel",
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "quick_release_lever_material": "Aluminum",
+    "cone_finish": "CBN",
+    "flange_geometry_note": "The selected 8.9 mm dish is the explicit FH-6700 reference in the 2012 table dated 1 February 2011 (PDF 109 / printed 108). The older 2010 table dated 11 January 2009 (PDF 120 / printed 143) lists 8.8 mm; both editions list a 59.2 mm flange distance. No physical revision or weighed drilling is inferred from the publication difference."
+  }
 }
