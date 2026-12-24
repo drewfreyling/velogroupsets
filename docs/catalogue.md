@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [24 December road-caliper review](shimano-road-caliper-details-and-weight-bases.md) adds 63 missing specifications, expands pad/nut options and corrects BR-5700’s bumper flag. It also records the published BR-7900 293 g and BR-6700 317 g figures with explicitly inferred pair bases, following the owner’s clarification. Existing model identities, field names and schemas are preserved.
+
 The [24 December 7900/6700/4600 hub review](shimano-7900-6700-4600-hub-specifications.md) fills 103 missing dimension, axle, spoke-option, material, sealing and bearing entries across six existing road hubs. Edition-specific flange figures remain qualified; existing weights, identities, field names and schemas are preserved.
 
 The [24 December M970/M975 and road-hub review](shimano-m970-m975-hub-specifications.md) fills 77 missing construction, sealing, bearing, freehub and geometry entries across seven existing Shimano hubs. Exact model columns, unlabelled flange dimensions, existing known/null weights, field names and schemas are preserved.

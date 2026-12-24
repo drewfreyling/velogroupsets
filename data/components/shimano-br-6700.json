@@ -9,8 +9,8 @@
   ],
   "type": "brake-calipers",
   "model_number": "BR-6700",
-  "weight_g": null,
-  "weight_description": "Weight not yet sourced for the complete front and rear pair with standard R55C3 brake pads and mounting bolts. The selected manufacturer specification table has no weight row.",
+  "weight_g": 317,
+  "weight_description": "Manufacturer-listed 317 g in the 2012 Trade-Sales Manual, interpreted as the complete front/rear BR-6700 pair with factory R55C3 shoes and mounting bolts. Pair basis is inferred: the brochure does not explicitly label it; adjacent Ultegra manufacturer pair references are 330 g for BR-6600 and 335 g for BR-6800. The brochure also illustrates both calipers. The published number is used unchanged; finish and fixing-nut length are unspecified.",
   "technical_document": {
     "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=90",
     "title": "Shimano 2010–2011 specifications, PDF / printed page 90: BR-6700 and BR-5700-S/L calipers, factory pads and mounting hardware; no weight row",
@@ -31,6 +31,26 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=90",
       "title": "Shimano 2011 specifications, PDF/printed p. 90: exact BR-6700 column, adjustment controls, pad options, fixing-nut choices and materials; original weight reference preserved",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=100",
+      "title": "Shimano 2012 specification table dated 1 February 2011, PDF page 100 / printed page 99: exact BR-7900 and regular BR-6700 columns, New SUPER SLR compatibility, R55C3 carbon-pad option, 32 mm assembly-nut option and complete factory R55C3 shoe/fixing configuration",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=135",
+      "title": "Shimano 2012 Trade-Sales Manual, PDF/printed page 135: BR-6700 factory calipers illustrated together and 317 g brochure figure; pair basis inferred from neighbouring-generation manufacturer pair weights under the owner-approved 24 December 2026 interpretation",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=176",
+      "title": "Shimano 2005 TSS manual, PDF page 176 / printed page 188: explicit BR-7800 314 g F&R and BR-6600 330 g F&R references; previous-generation comparison evidence for interpreting 7900/6700 brochure figures as pairs, not a source of their numeric weights",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=89",
+      "title": "Shimano 2013–2014 handbook v1.8 dated 25 October 2013, PDF page 89 / printed page 86: BR-5700-S/L 358 g/pair, New SUPER SLR, 28 mm maximum tyre, no tyre-guide bumpers, R55C3 carbon-pad option and 32 mm assembly nut; BR-9000 297 g/pair and BR-6800 335 g/pair provide comparison evidence only for inferred 7900/6700 pair bases",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
@@ -45,13 +65,15 @@
     "spring_tension_adjustable": true,
     "optional_brake_pads": [
       "R55C for carbon rim",
-      "R55C for ceramic rim"
+      "R55C for ceramic rim",
+      "R55C3 for carbon rim"
     ],
     "available_pivot_nut_lengths_mm": [
       10.5,
       12.5,
       18,
-      27
+      27,
+      32
     ],
     "cartridge_shoe_holder_material": "Aluminum",
     "c_arm_material": "Aluminum",
@@ -59,6 +81,10 @@
     "gate_material": "Aluminum",
     "quick_release_lever_material": "Aluminum",
     "titanium_cable_fixing_bolt": false,
-    "titanium_pivot_bolt": false
+    "titanium_pivot_bolt": false,
+    "lever_compatibility": "NEW SUPER SLR",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "weight_method": "Manufacturer-listed figure; pair basis inferred"
   }
 }
