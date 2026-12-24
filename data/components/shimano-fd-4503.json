@@ -1,0 +1,54 @@
+{
+  "id": "shimano-fd-4503",
+  "slug": "fd-4503",
+  "name": "Tiagra triple front derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-tiagra-4500"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-4503",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for an identified FD-4503 mounting configuration. Shimano documents clamp and braze-on assemblies but leaves the reviewed dealer-table weight cell blank; no actual weighed mount or clamp size is selected.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=103",
+    "title": "Shimano 2008 specification handbook, PDF/printed page 103, dated 12 February 2007: exact FD-4503-B / FD-4503-F triple columns, nine rear speeds, 20T capacity, 50T maximum chainring, 45 mm chainline, mount types, link geometry and steel guide",
+    "retrieved_on": "2026-12-24"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=103",
+      "title": "Shimano 2008 specification handbook, PDF/printed page 103, dated 12 February 2007: exact FD-4503-B / FD-4503-F triple columns, nine rear speeds, 20T capacity, 50T maximum chainring, 45 mm chainline, mount types, link geometry and steel guide",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_LINE-UP_CHART.pdf#page=24",
+      "title": "Shimano 2008 manufacturer line-up, PDF page 24 / printed page 23: independently lists FD-4503 and FC-4503 in the Tiagra 4500 triple drivetrain with ST-4500, RD-4500-GS and SM-FC4500",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=201",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 201: exact FD-4503-B/4503-F column, nine-speed triple, 20T capacity, 50T maximum chainring, 45 mm chainline and blank weight cell",
+      "retrieved_on": "2026-12-24"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "maximum_front_difference_teeth": 20,
+    "capacity_teeth": 20,
+    "maximum_chainring_teeth": 50,
+    "chainline_mm": 45,
+    "available_mount_types": [
+      "Clamp",
+      "Braze-on"
+    ],
+    "chainstay_angle_range_degrees": [
+      63,
+      66
+    ],
+    "front_sis_compatible": true,
+    "link_type": "Conventional",
+    "cage_material": "Steel"
+  }
+}

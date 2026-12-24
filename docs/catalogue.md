@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [24 December Tiagra triple review](shimano-tiagra-4500-triple-components.md) adds the missing FD-4503 and FC-4503 models with 28 sourced speed, capacity, gearing, BCD, chainline, construction and fitting entries. Both weights remain unknown; existing fields and schemas are preserved.
+
 The [24 December hub, brake-lever and Tiagra-cup review](shimano-road-mtb-brake-levers-tiagra-cups.md) fills 46 construction, geometry, lever-length and control specifications across seven existing Shimano models. It also adds the missing SM-FC4500 cup unit shared by Tiagra 4500 and Sora 3400, using existing fields and schemas.
 
 The [24 December road-seatpost and alternative-caliper review](shimano-road-seatpost-alternative-calipers.md) adds SP-R600 at 250 g and the missing BR-R560 / BR-R450 pairs, with 50 specification entries. It also fills seven BR-R650 construction details and four documented memberships, using existing fields and schemas.
