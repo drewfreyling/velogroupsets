@@ -30,6 +30,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2001_Shimano_STI.pdf#page=60",
       "title": "Shimano 2001 STI technical manual, PDF page 60 / printed page 66: BB-M950 and BB-M952 eight-serration profiles with 5 mm spline engagement, distinguished from the 9 mm BB-ES70/C900 interface",
       "retrieved_on": "2026-12-23"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/1TL0A/SI-1TL0A-000-00-ENG_FRA.pdf",
+      "title": "Shimano BB-M952 service instructions SI-1TL0A, January 1999: six conditional spindle/shell/derailleur spacer configurations, 47.5/50 mm chainlines and FC-M952 reference",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
@@ -42,6 +47,28 @@
     "available_shell_widths_mm": [
       68,
       73
+    ],
+    "hollow_spindle": true,
+    "adapter_material": "Aluminum",
+    "available_thread_standards": [
+      "BSA"
+    ],
+    "installation_tool": "TL-UN74-S",
+    "bottom_bracket_type": "Cartridge",
+    "available_spindle_shell_configurations": [
+      "112.5 mm spindle; 68 mm BSA shell; FD-M952 band type; 2.5 mm spacer each side",
+      "112.5 mm spindle; 73 mm BSA shell; FD-M952 band type; no spacers",
+      "116 mm spindle; 68 mm BSA shell; FD-M952 band type; 3.5 mm spacer each side",
+      "116 mm spindle; 73 mm BSA shell; FD-M952 band type; 1.0 mm spacer each side",
+      "112.5 mm spindle; 68 mm BSA shell; FD-M952-E bracket type; 2.5 mm left spacer and 2.5 mm right derailleur bracket",
+      "116 mm spindle; 73 mm BSA shell; FD-M952-E bracket type; no left spacer and 2.5 mm right derailleur bracket"
+    ],
+    "spindle_chainline_configurations": [
+      "112.5 mm spindle: 47.5 mm chainline",
+      "116 mm spindle: 50 mm chainline"
+    ],
+    "reference_cranksets": [
+      "FC-M952"
     ]
   }
 }

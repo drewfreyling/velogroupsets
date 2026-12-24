@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [24 December Octalink fitting follow-up](shimano-octalink-fitting-followup.md) fills 39 missing construction, chainline, conditional spacer/shell and service-tool entries across five existing XTR, XT/LX and track bottom brackets. It also corrects BB-7710’s shell/thread availability to 68 mm BSA. Existing weights, identities, field names and schemas are preserved.
+
 The [24 December Shimano bottom-bracket fitting review](shimano-bottom-bracket-fitting.md) fills 50 missing fitting, bearing, spindle-option and service-tool entries across nine existing records. Conditional shell/thread combinations, existing known/null weights, field names and schemas are preserved.
 
 The [24 December Shimano road-pedal construction review](shimano-road-pedal-construction.md) fills 70 missing binding, axle, body, cleat, reflector, clearance and thread entries across five existing Dura-Ace and Ultegra records. Manufacturer-defined identities, existing weights, field names and schemas are preserved.
