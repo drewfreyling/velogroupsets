@@ -30,6 +30,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=33",
       "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 33 / printed page 62: RD-RX817: explicitly listed guide-and-tension replacement pulley pair Y3E998010; original-equipment pulleys must be checked against the EV",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=102",
+      "title": "Shimano 2025–2026 specification handbook v3.5 (15 April 2026), PDF p. 102 / printed p. 99: exact RD-RX817 column, construction, bracket/cage materials, pulley teeth, Di2 connectivity, firmware updates and minimum largest sprocket",
+      "retrieved_on": "2026-12-25"
     }
   ],
   "specifications": {
@@ -40,6 +45,17 @@
     "maximum_sprocket_teeth": 42,
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": null,
-    "replacement_pulley_set_code": "Y3E998010"
+    "replacement_pulley_set_code": "Y3E998010",
+    "construction": "SHIMANO SHADOW RD+",
+    "bracket_material": "Aluminum",
+    "cage_material": "GFRP outer plate; aluminum inner plate",
+    "guide_pulley_teeth": 11,
+    "tension_pulley_teeth": 11,
+    "di2_wired_shifting": true,
+    "di2_wireless_shifting": false,
+    "etube_firmware_update": true,
+    "guide_pulley_bearing_type": "Sealed bearing",
+    "tension_pulley_bearing_type": "Sealed bearing",
+    "minimum_largest_sprocket_teeth": 40
   }
 }

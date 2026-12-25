@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [25 December road/GRX Di2 rear-derailleur review](shimano-road-gravel-di2-rear-details.md) fills 86 missing construction, material, pulley, connectivity, firmware and lower-largest-sprocket entries across nine existing models. Exact cage-material and bearing distinctions, weights, identities and schemas are preserved.
+
 The [25 December GRX crank review](shimano-grx-crank-details-and-weight-editions.md) fills 48 construction, material, finish, guard and bottom-bracket entries across eight existing records. It selects the newer dated FC-RX600-1 754 g, FC-RX600-10 821 g and FC-RX600-11 817 g references, retaining older figures and the existing schemas.
 
 The [25 December GRX front-derailleur review](shimano-grx-front-derailleur-details.md) fills 46 missing chain, swing, chainstay-angle, minimum-large-chainring, cage, control and capacity entries across seven existing records. Exact mechanical/Di2 differences, existing weights, source history and schemas are preserved.
