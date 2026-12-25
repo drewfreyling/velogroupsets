@@ -33,6 +33,7 @@
     "adapter_material": "Resin",
     "available_shell_widths_mm": [
       86.5
-    ]
+    ],
+    "bearing_type": "Small ball bearings"
   }
 }

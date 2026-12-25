@@ -16,6 +16,6 @@ SI-1MG0A-001 explicitly names SM-BB4600 and supplies the full paired thread spec
 
 ## Weight and verification
 
-Both SM-BB4600 average-weight cells are blank in the reviewed 2013–2014 handbook. The canonical weight is explicit null, with a complete-unit description and no selected weighed shell/thread option. Adjacent models' weights and generic cup masses are not transferred; no existing crankset weight is changed.
+Both SM-BB4600 average-weight cells are blank in the initially reviewed 2013–2014 handbook. The [later edition review](shimano-bottom-bracket-weight-editions.md) fills the weight at **96 g** from the handbook dated **5 December 2014**, retaining the complete-unit description and unspecified weighed shell/thread option. No generic cup mass or crankset deduction is used.
 
-The baseline audit permits this single new component, seven existing specification fields and five citations, preserving all prior catalogue data and schemas. Run the changed-file hook, catalogue/schema validation, catalogue unit tests and documentation checks. After committing, verify the generated component page, API/search null weight, Tiagra/Sora inventory links, comparison identity and UTC Git-derived sitemap dates. Browser tests remain focused on functionality.
+The initial baseline audit covered this single new component, seven existing specification fields and five citations. The linked follow-up documents its later weight and adapter-material additions. Catalogue/schema validation, catalogue unit tests, the changed-file hook and documentation checks cover edits; generated checks verify the component page, API/search weight, Tiagra/Sora inventory links, comparison identity and UTC Git-derived sitemap dates. Browser tests remain focused on functionality.

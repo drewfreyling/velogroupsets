@@ -29,6 +29,14 @@
     }
   ],
   "specifications": {
-    "interface": "HOLLOWTECH II"
+    "interface": "HOLLOWTECH II",
+    "bottom_bracket_type": "Threaded external cups",
+    "available_shell_widths_mm": [
+      68,
+      70
+    ],
+    "adapter_material": "Aluminum",
+    "adapter_finish": "Anodized",
+    "bearing_type": "Small ball bearings"
   }
 }

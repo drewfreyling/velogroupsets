@@ -11,12 +11,12 @@
   ],
   "type": "bottom-bracket",
   "model_number": "SM-BB72-41B",
-  "weight_g": 63,
-  "weight_description": "Manufacturer-listed 63 g for the exact SM-BB72-41B HOLLOWTECH II press-fit bottom-bracket assembly, independently listed in the Ultegra and 105 spreads. Threaded SM-BBR60 and other press-fit models retain separate references.",
+  "weight_g": 69,
+  "weight_description": "Manufacturer-listed average: 69 g for the SM-BB72-41B HOLLOWTECH II press-fit bottom-bracket assembly with resin adapters and an 86.5 mm shell, from the 2025–2026 handbook v3.5 dated 15 April 2026. The older 63 g figure appears in the 2014–2015 handbook dated 5 December 2014 and the 2016 USA Bicycle Components catalogue; those publication references are retained.",
   "technical_document": {
-    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2016_Bicycle_Components_usa.pdf#page=147",
-    "title": "Shimano 2016 USA Bicycle Components catalogue, PDF/printed page 147: Ultegra FC-6800 / SM-BBR60 / SM-BB72-41B: exact press-fit SM-BB72-41B 63 g, separately identified from threaded cups",
-    "retrieved_on": "2026-11-24"
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=171",
+    "title": "Shimano 2025–2026 specifications, PDF page 171 (printed page 168): road bottom-bracket mounting types, shell widths and adapter materials",
+    "retrieved_on": "2026-12-02"
   },
   "sources": [
     {
@@ -38,6 +38,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=171",
       "title": "Shimano 2025–2026 specifications, PDF page 171 (printed page 168): road bottom-bracket mounting types, shell widths and adapter materials",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=132",
+      "title": "Shimano 2014–2015 specification handbook v2.0 dated 5 December 2014, PDF page 132 / printed page 129: exact SM-BB4600 96 g with painted aluminum adapters; SM-BB9000 threaded 68/70 mm, anodized aluminum adapters and small ball bearings; older SM-BB72-41B 63 g reference",
+      "retrieved_on": "2026-12-25"
     }
   ],
   "specifications": {
@@ -46,6 +51,7 @@
     "adapter_material": "Resin",
     "available_shell_widths_mm": [
       86.5
-    ]
+    ],
+    "bearing_type": "Small ball bearings"
   }
 }

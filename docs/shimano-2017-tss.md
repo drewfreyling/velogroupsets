@@ -63,6 +63,8 @@ The [XT page, 29](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/20
 
 The [bottom-bracket table, page 302](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2017_TRADE_SALES_SUPPORT_MANUAL.pdf#page=302), identifies **BB-MT800 threaded HOLLOWTECH II, 82.1 g**, and **BB-MT800-PA press-fit HOLLOWTECH II, 68.2 g**. SLX page 38 also prints those weights. XT page 28, the M8050 lineup on page 32 and the SLX pages directly establish membership. Available shell-width options are not misrepresented as a uniquely identified weighed shell width.
 
+These are the 2017 figures. The [25 December edition review](shimano-bottom-bracket-weight-editions.md) selects the newer dated **83 g / 69 g** averages and retains these older values and citations in the component descriptions.
+
 **RD-M7000-10-SGS** is added at **313 g**, explicitly separate from the existing eleven-speed GS model. Product page 39 and the [table, page 284](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2017_TRADE_SALES_SUPPORT_MANUAL.pdf#page=284), agree on that mass and its **43T capacity**. The table directly gives **36T largest sprocket, 11T smallest sprocket and 22T maximum front difference**.
 
 The [XTR table, page 283](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2017_TRADE_SALES_SUPPORT_MANUAL.pdf#page=283), fills RD-M9000-GS's four missing limits: **37T total capacity, 42T largest sprocket for 2×11, 11T smallest sprocket and 10T maximum front difference**. The separate **46T** largest-sprocket allowance is explicitly for **1×11**; it is explained in the reference configuration rather than combined with the double-chainring limits. Its existing selected 221 g weight and primary 2015 document are preserved.

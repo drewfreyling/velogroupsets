@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [25 December bottom-bracket edition review](shimano-bottom-bracket-weight-editions.md) adds SM-BB71-41B at 71 g, fills SM-BB4600 at 96 g and selects newer dated weights for SM-BB72-41B, BB-MT800 and BB-MT800-PA. It adds 25 bearing, material and fitting entries across thirteen models, retaining older figures and dates in the descriptions without schema changes.
+
 The [25 December road-cup and triple-crank review](shimano-road-cup-weights-triple-cranks.md) adds SM-BB6700 and SM-BB5700 at their published 89 g averages, plus the missing FC-4603 and FC-3503 triple cranksets. Their 41 specifications preserve distinct BCDs, speeds, fitting options and unknown crank weights using existing fields and schemas.
 
 The [25 December SM-BB4600 review](shimano-sm-bb4600-cup-unit.md) adds the missing Tiagra 4600 / Sora 3500 cup unit under its manufacturer model number, with paired shell/thread options, fitting tools and crank references. Its weight remains unknown; existing fields and schemas are preserved.

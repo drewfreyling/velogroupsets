@@ -10,12 +10,12 @@
   ],
   "type": "bottom-bracket",
   "model_number": "BB-MT800",
-  "weight_g": 82.1,
-  "weight_description": "Manufacturer-listed 82.1 g for the exact BB-MT800 HOLLOWTECH II bottom-bracket assembly. Threaded and press-fit models remain separate; no single weighed shell width is specified.",
+  "weight_g": 83,
+  "weight_description": "Manufacturer-listed average: 83 g for the BB-MT800 HOLLOWTECH II threaded bottom-bracket assembly, from the 2025–2026 handbook v3.5 dated 15 April 2026. The older 82.1 g figure is retained from the 2017 Trade Sales Support Manual, pages 38 and 302. Available 68/73 mm shell options do not identify a uniquely weighed shell width.",
   "technical_document": {
-    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2017_TRADE_SALES_SUPPORT_MANUAL.pdf#page=302",
-    "title": "Shimano 2017 TSS manual, PDF/printed page 302: HOLLOWTECH II BB-MT800 threaded 82.1 g and BB-MT800-PA press-fit 68.2 g; shell-width compatibility",
-    "retrieved_on": "2026-11-24"
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61",
+    "title": "Shimano 2025–2026 specifications, PDF page 61 (printed page 58): exact MTB bottom-bracket models, shell widths and adapter/spacer materials",
+    "retrieved_on": "2026-12-02"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
     ],
     "adapter_material": "Aluminum",
     "spacer_material": "Aluminum",
-    "adapter_finish": "Anodized"
+    "adapter_finish": "Anodized",
+    "bearing_type": "Small ball bearings"
   }
 }
