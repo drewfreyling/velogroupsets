@@ -33,6 +33,13 @@
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": 16,
     "rear_speeds": 12,
-    "shifting": "Mechanical"
+    "shifting": "Mechanical",
+    "construction": "SHIMANO SHADOW RD",
+    "compatible_chain": "HG 12-speed",
+    "cable_adjuster": true,
+    "cage_material": "Aluminum",
+    "guide_pulley_teeth": 11,
+    "tension_pulley_teeth": 11,
+    "minimum_largest_sprocket_teeth": 34
   }
 }

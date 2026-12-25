@@ -29,6 +29,13 @@
     "maximum_front_difference_teeth": 22,
     "rear_speeds": 10,
     "cage": "GS",
-    "capacity_notes": "GS limits depend on the chainset: maximum rear sprocket 32T with a double or 30T with a triple; maximum front difference 16T with a double or 22T with a triple."
+    "capacity_notes": "GS limits depend on the chainset: maximum rear sprocket 32T with a double or 30T with a triple; maximum front difference 16T with a double or 22T with a triple.",
+    "construction": "Double servo",
+    "compatible_chain": "HG 10-speed",
+    "cable_adjuster": true,
+    "cage_material": "Aluminum",
+    "guide_pulley_teeth": 11,
+    "tension_pulley_teeth": 11,
+    "minimum_largest_sprocket_variants": "27T with a front double; 25T with a front triple, per the 2025–2026 handbook v3.5 (15 April 2026). These are minimum permitted largest sprockets; no single front configuration is selected by this model record."
   }
 }
