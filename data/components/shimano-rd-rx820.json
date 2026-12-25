@@ -34,6 +34,15 @@
     "total_capacity_teeth": 42,
     "maximum_sprocket_teeth": 36,
     "minimum_sprocket_teeth": 11,
-    "maximum_front_difference_teeth": 17
+    "maximum_front_difference_teeth": 17,
+    "minimum_largest_sprocket_teeth": 34,
+    "construction": "SHIMANO SHADOW RD+",
+    "compatible_chain": "HG 12-speed",
+    "cable_adjuster": true,
+    "bracket_material": "Aluminum",
+    "cage_material": "Aluminum",
+    "guide_pulley_teeth": 11,
+    "tension_pulley_teeth": 13,
+    "replacement_pulley_set_code": "Y3JS98010"
   }
 }

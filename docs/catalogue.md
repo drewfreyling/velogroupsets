@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [25 December GRX rear-derailleur review](shimano-grx-rear-derailleur-details.md) fills 41 missing construction, chain, adjuster, material, minimum-largest-sprocket and pulley entries across RD-RX812, RD-RX400, RD-RX820 and both RD-RX822 cage variants. Exact model differences, existing weights, source history and schemas are preserved.
+
 The [25 December crank/GRX follow-up](shimano-road-crank-grx-followup.md) fills 48 missing specifications across FC-4600, FC-4650, FC-3550, BB-MT500 and RD-RX810. It also corrects RD-RX810 to the 255 g printed in both its previously linked 2021 manual and the current handbook, using existing fields and schemas.
 
 The [25 December bottom-bracket edition review](shimano-bottom-bracket-weight-editions.md) adds SM-BB71-41B at 71 g, fills SM-BB4600 at 96 g and selects newer dated weights for SM-BB72-41B, BB-MT800 and BB-MT800-PA. It adds 25 bearing, material and fitting entries across thirteen models, retaining older figures and dates in the descriptions without schema changes.
