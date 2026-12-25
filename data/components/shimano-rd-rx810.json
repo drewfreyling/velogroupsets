@@ -8,12 +8,12 @@
   ],
   "type": "rear-derailleur",
   "model_number": "RD-RX810",
-  "weight_g": 295,
-  "weight_description": "Manufacturer-listed weight for the complete RD-RX810 rear derailleur; the selected table does not assign a cage code.",
+  "weight_g": 255,
+  "weight_description": "Manufacturer-listed 255 g for the complete standard RD-RX810 eleven-speed rear derailleur in the 2025–2026 specification handbook v3.5 dated 15 April 2026. The previously linked 2021 Trade Sales Support Manual, page 290, also explicitly lists 255 g. The selected manufacturer tables do not assign a cage code.",
   "technical_document": {
-    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=290",
-    "title": "Shimano 2021 dealer manual, page 290: model specifications and manufacturer-listed reference weights",
-    "retrieved_on": "2026-11-14"
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=112",
+    "title": "Shimano 2025–2026 handbook v3.5 dated 15 April 2026, PDF page 112 / printed page 109: exact standard RD-RX810 255 g column, 30T minimum largest sprocket, SHADOW RD+, LINKGLIDE / HG 11-speed chain, cable adjuster, aluminum bracket/plates and 13T pulleys; RX810-LE and RX812 are separate columns",
+    "retrieved_on": "2026-12-25"
   },
   "sources": [
     {
@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=33",
       "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 33 / printed page 62: RD-RX810: explicitly listed guide-and-tension replacement pulley pair Y3GE98010; original-equipment pulleys must be checked against the EV",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=112",
+      "title": "Shimano 2025–2026 handbook v3.5 dated 15 April 2026, PDF page 112 / printed page 109: exact standard RD-RX810 255 g column, 30T minimum largest sprocket, SHADOW RD+, LINKGLIDE / HG 11-speed chain, cable adjuster, aluminum bracket/plates and 13T pulleys; RX810-LE and RX812 are separate columns",
+      "retrieved_on": "2026-12-25"
     }
   ],
   "specifications": {
@@ -34,6 +39,14 @@
     "maximum_sprocket_teeth": 34,
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": 17,
-    "replacement_pulley_set_code": "Y3GE98010"
+    "replacement_pulley_set_code": "Y3GE98010",
+    "minimum_largest_sprocket_teeth": 30,
+    "construction": "SHIMANO SHADOW RD+",
+    "compatible_chain": "LINKGLIDE, HG 11-speed",
+    "cable_adjuster": true,
+    "bracket_material": "Aluminum",
+    "cage_material": "Aluminum",
+    "guide_pulley_teeth": 13,
+    "tension_pulley_teeth": 13
   }
 }

@@ -53,7 +53,7 @@ Page 369 has an inconsistent **11 rear speeds** cell for FD-RX400-F, alongside i
 
 The lineup on page 168 names SM-BBR60 and SM-BB72-41B for RX810/Di2 RX815, and BB-RS500 and BB-RS500-PB for RX600/RX400. Those records share the documented memberships and citation. Later reviews fill BB-RS500-PB at 71 g and update SM-BB72-41B's selected weight and primary document.
 
-The product page's 69 g SM-BB72-41B figure agrees with the newer handbook dated 15 April 2026. The [25 December edition review](shimano-bottom-bracket-weight-editions.md) now selects 69 g and preserves the earlier 63 g publication reference in its description. The RD-RX810 255 g / 295 g source comparison remains outside that bottom-bracket review and requires its own model/configuration assessment.
+The product page's 69 g SM-BB72-41B figure agrees with the newer handbook dated 15 April 2026. The [25 December edition review](shimano-bottom-bracket-weight-editions.md) selects 69 g and preserves the earlier 63 g publication reference in its description. The separate [crank/GRX follow-up](shimano-road-crank-grx-followup.md) verifies RD-RX810 at 255 g in both the linked 2021 manual and the current handbook; the previously stored 295 g was a transcription error and is corrected.
 
 ## Remaining review
 
