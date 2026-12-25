@@ -43,6 +43,16 @@
     "rear_speeds": 12,
     "maximum_front_difference_teeth": 17,
     "chainline_mm": 47,
-    "maximum_chainring_teeth": 48
+    "maximum_chainring_teeth": 48,
+    "compatible_chain": "HG 12-speed",
+    "swing_type": "Down swing",
+    "chainstay_angle_range_degrees": [
+      63,
+      66
+    ],
+    "minimum_large_chainring_teeth": 46,
+    "cage_material": "Steel",
+    "etube_firmware_update": true,
+    "total_capacity_teeth": 17
   }
 }

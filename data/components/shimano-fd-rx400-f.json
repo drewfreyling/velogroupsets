@@ -54,6 +54,15 @@
     "total_capacity_teeth": 16,
     "maximum_front_difference_teeth": 16,
     "chainline_mm": 47,
-    "maximum_chainring_teeth": 46
+    "maximum_chainring_teeth": 46,
+    "compatible_chain": "HG-X 10-speed",
+    "swing_type": "Down swing",
+    "chainstay_angle_range_degrees": [
+      63,
+      66
+    ],
+    "minimum_large_chainring_teeth": 46,
+    "cage_material": "Steel",
+    "cable_adjuster": true
   }
 }

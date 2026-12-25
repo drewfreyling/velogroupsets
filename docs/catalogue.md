@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [25 December GRX front-derailleur review](shimano-grx-front-derailleur-details.md) fills 46 missing chain, swing, chainstay-angle, minimum-large-chainring, cage, control and capacity entries across seven existing records. Exact mechanical/Di2 differences, existing weights, source history and schemas are preserved.
+
 The [25 December GRX rear-derailleur review](shimano-grx-rear-derailleur-details.md) fills 41 missing construction, chain, adjuster, material, minimum-largest-sprocket and pulley entries across RD-RX812, RD-RX400, RD-RX820 and both RD-RX822 cage variants. Exact model differences, existing weights, source history and schemas are preserved.
 
 The [25 December crank/GRX follow-up](shimano-road-crank-grx-followup.md) fills 48 missing specifications across FC-4600, FC-4650, FC-3550, BB-MT500 and RD-RX810. It also corrects RD-RX810 to the 255 g printed in both its previously linked 2021 manual and the current handbook, using existing fields and schemas.
