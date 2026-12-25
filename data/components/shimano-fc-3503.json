@@ -1,0 +1,67 @@
+{
+  "id": "shimano-fc-3503",
+  "slug": "fc-3503",
+  "name": "Sora nine-speed triple crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-sora-3500"
+  ],
+  "type": "crankset",
+  "model_number": "FC-3503",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: selected 170 mm, 50/39/30T FC-3503 crankset-only reference excluding the separate bottom bracket. Shimano’s 2013–2014 specification handbook leaves the model’s average-weight cell dashed; no bottom-bracket mass is assumed or deducted.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=99",
+    "title": "Shimano 2013–2014 specification handbook v1.8 dated 25 October 2013, PDF page 99 / printed page 96: exact FC-4603 ten-speed and FC-3503 nine-speed triple columns, 50/39/30T, distinct 130/92 versus 130/74 mm BCDs, 45 mm chainlines, model-specific arm options/chains, two-piece construction and SM-BB4600 / SM-BB71-41B references; both average weights are dashed",
+    "retrieved_on": "2026-12-25"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=99",
+      "title": "Shimano 2013–2014 specification handbook v1.8 dated 25 October 2013, PDF page 99 / printed page 96: exact FC-4603 ten-speed and FC-3503 nine-speed triple columns, 50/39/30T, distinct 130/92 versus 130/74 mm BCDs, 45 mm chainlines, model-specific arm options/chains, two-piece construction and SM-BB4600 / SM-BB71-41B references; both average weights are dashed",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=31",
+      "title": "Shimano 2012–2013 manufacturer line-up v1.7, PDF page 31 / printed page 29: FC-3503 explicitly listed as the 50/39/30T triple in Sora 3500, with SM-BB4600 and CN-HG53",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=101",
+      "title": "Shimano 2013–2014 specification handbook v1.8 dated 25 October 2013, PDF page 101 / printed page 98: exact SM-BB6700 and SM-BB5700 columns each list 89 g average, applicable cranksets and 68 mm BC1.37 / 70 mm M36 HOLLOWTECH II options; the separate SM-BB4600 weight cells are blank",
+      "retrieved_on": "2026-12-25"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "crank_length_mm": 170,
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      175
+    ],
+    "chainrings_teeth": [
+      50,
+      39,
+      30
+    ],
+    "available_chainring_combinations": [
+      "50/39/30T"
+    ],
+    "bolt_circle_diameters_mm": [
+      130,
+      74
+    ],
+    "chainline_mm": 45,
+    "compatible_chain": "CN-HG53 (Super Narrow HG for 9-speed)",
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "bottom_bracket_model": "SM-BB4600",
+    "compatible_bottom_brackets": [
+      "SM-BB4600",
+      "SM-BB71-41B"
+    ],
+    "crankset_construction": "2-piece",
+    "includes_bottom_bracket": false
+  }
+}

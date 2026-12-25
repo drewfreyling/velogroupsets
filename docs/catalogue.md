@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [25 December road-cup and triple-crank review](shimano-road-cup-weights-triple-cranks.md) adds SM-BB6700 and SM-BB5700 at their published 89 g averages, plus the missing FC-4603 and FC-3503 triple cranksets. Their 41 specifications preserve distinct BCDs, speeds, fitting options and unknown crank weights using existing fields and schemas.
+
 The [25 December SM-BB4600 review](shimano-sm-bb4600-cup-unit.md) adds the missing Tiagra 4600 / Sora 3500 cup unit under its manufacturer model number, with paired shell/thread options, fitting tools and crank references. Its weight remains unknown; existing fields and schemas are preserved.
 
 The [24 December Tiagra triple review](shimano-tiagra-4500-triple-components.md) adds the missing FD-4503 and FC-4503 models with 28 sourced speed, capacity, gearing, BCD, chainline, construction and fitting entries. Both weights remain unknown; existing fields and schemas are preserved.

@@ -1,0 +1,51 @@
+{
+  "id": "shimano-sm-bb5700",
+  "slug": "sm-bb5700",
+  "name": "105 HOLLOWTECH II bottom-bracket cup unit",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-5700"
+  ],
+  "type": "bottom-bracket",
+  "model_number": "SM-BB5700",
+  "weight_g": 89,
+  "weight_description": "Manufacturer-listed average: 89 g for the standard SM-BB5700 threaded HOLLOWTECH II external bottom-bracket cup assembly in Shimano’s 2013–2014 specification handbook, v1.8 dated 25 October 2013. The table offers 68 mm BSA and 70 mm Italian shell/thread variants without identifying which supplies the weight reference.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=101",
+    "title": "Shimano 2013–2014 specification handbook v1.8 dated 25 October 2013, PDF page 101 / printed page 98: exact SM-BB6700 and SM-BB5700 columns each list 89 g average, applicable cranksets and 68 mm BC1.37 / 70 mm M36 HOLLOWTECH II options; the separate SM-BB4600 weight cells are blank",
+    "retrieved_on": "2026-12-25"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=101",
+      "title": "Shimano 2013–2014 specification handbook v1.8 dated 25 October 2013, PDF page 101 / printed page 98: exact SM-BB6700 and SM-BB5700 columns each list 89 g average, applicable cranksets and 68 mm BC1.37 / 70 mm M36 HOLLOWTECH II options; the separate SM-BB4600 weight cells are blank",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=29",
+      "title": "Shimano 2012–2013 manufacturer line-up v1.7, PDF page 29 / printed page 27: SM-BB5700 explicitly identified as the BB cup assembly unit for 105 5700 double and triple drivetrains",
+      "retrieved_on": "2026-12-25"
+    }
+  ],
+  "specifications": {
+    "interface": "HOLLOWTECH II external bearing cups",
+    "bottom_bracket_type": "Threaded external cups",
+    "available_shell_widths_mm": [
+      68,
+      70
+    ],
+    "available_thread_standards": [
+      "BSA",
+      "Italian"
+    ],
+    "assembly_options": [
+      "68 mm shell; BC 1.37",
+      "70 mm shell; M36"
+    ],
+    "reference_cranksets": [
+      "FC-5700",
+      "FC-5703",
+      "FC-5750"
+    ]
+  }
+}
