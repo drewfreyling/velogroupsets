@@ -1,0 +1,37 @@
+{
+  "id": "microshift-sb-g7000-r-b-sb-g7000-ld-b",
+  "slug": "sb-g7000-r-b-sb-g7000-ld-b",
+  "name": "Sword 1×10 shift/brake and dropper control pair",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-sword"
+  ],
+  "type": "shifters",
+  "model_number": "SB-G7000-R-B / SB-G7000-LD-B",
+  "weight_g": 496,
+  "weight_description": "Calculated complete Sword 1×10 control-pair weight from the 2026 manufacturer catalogue: SB-G7000-LD-B left brake/dropper control 240 g + SB-G7000-R-B right ten-speed shift/brake control 256 g = 496 g. This reference includes both complete lever units, with dropper actuation on the left instead of front shifting. It does not use the 176 g brake-only left lever or the 252 g double left shifter. Cable and housing inclusion is unspecified; no dropper seatpost or other separately catalogued component is included in the calculation.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=19",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 19 / printed page 34: Sword exact SB-G7000-R-B right ten-speed shift/brake control 256 g and SB-G7000-LD-B complete left brake/dropper control 240 g; separate model codes and control functions in the named range",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=19",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 19 / printed page 34: Sword exact SB-G7000-R-B right ten-speed shift/brake control 256 g and SB-G7000-LD-B complete left brake/dropper control 240 g; separate model codes and control functions in the named range",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 1,
+    "rear_speeds": 10,
+    "handlebar_type": "Drop bar",
+    "left_control": "Brake and dropper",
+    "weight_method": "Sum of manufacturer side weights",
+    "left_model": "SB-G7000-LD-B",
+    "right_model": "SB-G7000-R-B",
+    "left_weight_g": 240,
+    "right_weight_g": 256
+  }
+}

@@ -48,6 +48,11 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-R3000-3992/EV-FC-R3000-3992B.pdf",
       "title": "Shimano FC-R3000 exploded view, PDF page 1: BB-RS500 English and Italian left/right cup options",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=28",
+      "title": "Shimano 2021 Original Parts catalogue, PDF page 28 / printed pages 52–53: exact BB-R9100, SM-BBR60 and BB-RS500 68 mm BSA / 70 mm Italian pairings, plus SM-BB71-41B complete 86.5 mm press-fit unit",
+      "retrieved_on": "2026-12-25"
     }
   ],
   "specifications": {
@@ -62,6 +67,10 @@
     "available_thread_standards": [
       "B.C.1.37 in × 24T (English)",
       "M36 × 24T (Italian)"
+    ],
+    "assembly_options": [
+      "68 mm shell; BSA",
+      "70 mm shell; Italian"
     ]
   }
 }

@@ -1,0 +1,44 @@
+{
+  "id": "shimano-rd-m801-sgs",
+  "slug": "rd-m801-sgs",
+  "name": "Saint SGS-cage nine-speed rear derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-saint-m800"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-M801-SGS",
+  "weight_g": 374,
+  "weight_description": "Manufacturer-listed 374 g for the complete RD-M801-SGS SGS-cage, nine-speed, hub-axle-mounted rear derailleur. The 2008 Trade Support Manual identifies this exact model and cage in its separate weight rows.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=3",
+    "title": "Shimano 2008 specification handbook, revision 12 February 2007, PDF/printed page 3: exact RD-M801 SGS column, nine speeds, 45T capacity, 34T maximum sprocket, 11T minimum and 22T maximum front difference",
+    "retrieved_on": "2026-12-20"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=3",
+      "title": "Shimano 2008 specification handbook, revision 12 February 2007, PDF/printed page 3: exact RD-M801 SGS column, nine speeds, 45T capacity, 34T maximum sprocket, 11T minimum and 22T maximum front difference",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=71",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 71: exact RD-M801-SGS manufacturer reference, 374 g, with cage-specific weights and capacities separated for RD-M801 and RD-M806",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=69",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 69: Saint M800/M805-generation component range explicitly names RD-M801/RD-M806, FH-M801/FH-M806 and HB-M801",
+      "retrieved_on": "2026-12-20"
+    }
+  ],
+  "specifications": {
+    "cage": "SGS",
+    "rear_speeds": 9,
+    "total_capacity_teeth": 45,
+    "maximum_sprocket_teeth": 34,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 22,
+    "mount": "Rear hub axle"
+  }
+}

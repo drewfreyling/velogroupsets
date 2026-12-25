@@ -9,7 +9,7 @@
   "type": "shifters",
   "model_number": "EC-08AVCG",
   "weight_g": 466,
-  "weight_description": "Manufacturer-listed 1998 reference: 466 g for the complete left/right EC-08AVCG 8-speed Ergopower control pair. The original technical table explicitly marks the figure as weight per pair; the matching parts plate identifies both left and right assemblies. Cable and casing inclusion is not stated in the weight row.",
+  "weight_description": "Manufacturer-listed 1999 reference: 466 g for the complete left/right EC-08AVCG eight-speed Ergopower control pair, with cables and casings and without brake-housing ferrules. The exact 1998 technical row also gives 466 g explicitly per pair; the newer dated product row clarifies its cable/casing inclusions. The matching parts plate identifies both left and right assemblies.",
   "technical_document": {
     "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=49",
     "title": "Original Campagnolo 1998 spare-parts catalogue part A, PDF page 49 / printed page 45: exact EC-08AVCG complete Ergopower assembly and left/right replacement parts; reviewed archived manufacturer publication",
@@ -25,6 +25,11 @@
       "url": "https://www.campyonly.com/images/catalogs/1998/1998_tech_specs.pdf#page=25",
       "title": "Original Campagnolo 1998 technical specifications, PDF page 25 / printed page 23: EC-08AVCG, 8-speed Avanti, 466 g explicitly marked “weight per pair”",
       "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=32",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 32: exact EC-08AVCG eight-speed Ergopower row, 466 g with cables and casings, no brake-housing ferrules",
+      "retrieved_on": "2026-12-21"
     }
   ],
   "specifications": {

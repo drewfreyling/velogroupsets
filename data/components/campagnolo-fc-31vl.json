@@ -1,0 +1,39 @@
+{
+  "id": "campagnolo-fc-31vl",
+  "slug": "fc-31vl",
+  "name": "Veloce double crankset",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-veloce-9-speed"
+  ],
+  "type": "crankset",
+  "model_number": "FC-31VL",
+  "weight_g": 650,
+  "weight_description": "Manufacturer-listed nominal 650 g for the FC-31VL crankset: 170 mm arms and 52/39T chainrings, selected by the 1999 product-table weight-reference footnote. Complete crankset with factory fixing hardware; excludes the separately catalogued bottom bracket. No bottom-bracket weight is subtracted.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=24",
+    "title": "Original Campagnolo 1998 spare-parts catalogue part A, PDF page 24 / printed page 20: FC-31VL complete crankset, arm lengths, chainrings and fixing hardware; bottom bracket separate",
+    "retrieved_on": "2026-12-20"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=24",
+      "title": "Original Campagnolo 1998 spare-parts catalogue part A, PDF page 24 / printed page 20: FC-31VL complete crankset, arm lengths, chainrings and fixing hardware; bottom bracket separate",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=31",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 31: Veloce exact FC-31VL row and starred 170 mm, 52/39T weight reference; separate bottom-bracket assembly",
+      "retrieved_on": "2026-12-20"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "crank_length_mm": 170,
+    "chainrings_teeth": [
+      52,
+      39
+    ],
+    "includes_bottom_bracket": false
+  }
+}

@@ -38,6 +38,13 @@
     "maximum_sprocket_teeth": 34,
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": 16,
-    "rear_speeds": 11
+    "rear_speeds": 11,
+    "minimum_largest_sprocket_teeth": 28,
+    "construction": "SHIMANO SHADOW RD",
+    "compatible_chain": "LINKGLIDE, HG 11-speed",
+    "cable_adjuster": true,
+    "cage_material": "Aluminum",
+    "guide_pulley_teeth": 11,
+    "tension_pulley_teeth": 11
   }
 }

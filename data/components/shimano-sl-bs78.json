@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "SL-BS78",
-  "weight_g": null,
-  "weight_description": "Left/right pair: A configuration-specific weight has not yet been sourced.",
+  "weight_g": 178,
+  "weight_description": "Manufacturer-listed average of 178 g for the complete left/right SL-BS78 bar-end shifter pair, 10-speed rear with double/triple front control. The 2008 Trade Support Manual gives this exact model's set reference; the Shimano exploded view identifies both front and rear lever assemblies. The 2006 manual lists the same 178 g. The figure is used directly as the pair weight, not doubled. Cable and housing inclusion is not specified.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/SL-BS78-2282/EV-SL-BS78-2282.pdf",
     "title": "Shimano SL-BS78 exploded view and replacement parts",
@@ -25,6 +25,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=108",
       "title": "Shimano 2008 specification archive, PDF p. 108: exact SL-BS78 control columns; control type, front speeds, optical gear display, rear speeds, shift outer casing lever, shift outer casing rear derailleur",
       "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=200",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 200: exact SL-BS78 column, 178 g average, 10-speed rear, double/triple front and bar-end mount",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=192",
+      "title": "Shimano 2006 Trade Sales Support Manual, PDF/printed page 192: exact SL-BS78 column repeats the 178 g 10-speed bar-end set reference",
+      "retrieved_on": "2026-12-20"
     }
   ],
   "specifications": {

@@ -10,7 +10,7 @@
   "type": "crankset",
   "model_number": "FC-R9100-P",
   "weight_g": 685,
-  "weight_description": "Manufacturer-listed average: 170 mm crank arms, 50/34T chainrings; excludes bottom bracket. Includes the integrated power meter. Selected 2025–2026 specification reference; other chainring combinations have separate listed weights.",
+  "weight_description": "Manufacturer-listed average 685 g for FC-R9100-P with 170 mm crank arms and 50/34T chainrings, including the integrated power meter and excluding the bottom bracket. The 2025–2026 specification handbook v3.5, dated 15 April 2026, lists 685 g; the older 2017–2018 handbook v2.8, dated 6 February 2018, lists 679 g for the identical configuration. The newer dated figure is selected.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/FC-R9100-P-4158/EV-FC-R9100-P-4158A.pdf",
     "title": "Shimano FC-R9100-P exploded view and replacement parts",
@@ -41,6 +41,41 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=170",
       "title": "Shimano 2017 specification archive, PDF p. 170: exact FC-R9100-P column; chainring choices, HOLLOWTECH II designation",
       "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-R9100-P-4158/EV-FC-R9100-P-4158A.pdf",
+      "title": "Shimano FC-R9100-P manufacturer exploded view, PDF page 1: complete power-meter crank assembly, 170 mm arms, 52/36T chainrings and 110 mm BCD",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=170",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 170 / printed page 167: exact FC-R9100-P weight column, 695 g for 170 mm and 52/36T, explicitly without bottom bracket",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=67",
+      "title": "Shimano 2017–2018 line-up v2.4, PDF page 67: R9100 mechanical range explicitly lists FC-R9100-P and its 52/36T and 53/39T options",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=70",
+      "title": "Shimano 2017–2018 line-up v2.4, PDF page 70, continuation of R9150 chart: explicitly listed FC-R9100-P power-meter option and gearing",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-R9100-P-4158/EV-FC-R9100-P-4158A.pdf",
+      "title": "Shimano FC-R9100-P manufacturer exploded view, PDF page 1: complete power-meter crank assembly, 170 mm arms, 53/39T chainrings and 110 mm BCD",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=170",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 170 / printed page 167: exact FC-R9100-P weight column, 696 g for 170 mm and 53/39T, explicitly without bottom bracket",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=170",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF page 170 / printed page 167: older exact FC-R9100-P 170 mm 53/39T 691 g, with power meter and without BB",
+      "retrieved_on": "2026-12-22"
     }
   ],
   "specifications": {
@@ -62,10 +97,21 @@
       175
     ],
     "available_chainring_combinations": [
+      "50/34T",
       "53/39T",
-      "52/36T",
-      "50/34T"
+      "52/36T"
     ],
-    "bottom_bracket_interface": "HOLLOWTECH II"
-  }
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "includes_power_meter": true
+  },
+  "aliases": [
+    {
+      "id": "shimano-fc-r9100-p-52-36",
+      "slug": "fc-r9100-p-52-36"
+    },
+    {
+      "id": "shimano-fc-r9100-p-53-39",
+      "slug": "fc-r9100-p-53-39"
+    }
+  ]
 }

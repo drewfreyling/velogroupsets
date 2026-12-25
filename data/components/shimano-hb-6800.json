@@ -8,8 +8,8 @@
   ],
   "type": "front-hub",
   "model_number": "HB-6800",
-  "weight_g": null,
-  "weight_description": "Weight withheld: the 2025–2026 specification table lists 158 g with an axle exclusion and lockring exclusion. The axle wording has not been resolved to a complete hub without its skewer; no excluded hardware mass is estimated or added.",
+  "weight_g": 158,
+  "weight_description": "Manufacturer-listed average for the HB-6800 rim-brake front hub, 100 mm O.L.D.; without skewer. Shimano's 2025–2026 specifications, revised 15 April 2026, label the weight row 'w/o axle and lock ring'. The source's axle and lockring exclusions are retained under the catalogue's complete hub without skewer convention. The weighed spoke-hole variant is not specified; the published figure is used without hardware adjustments.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/HB-6800-3606/EV-HB-6800-3606.pdf",
     "title": "Shimano HB-6800 exploded view and replacement parts",
@@ -49,7 +49,11 @@
     "flange_offset_mm": 0,
     "flange_pitch_circle_diameter_mm": 40,
     "flange_outer_diameter_mm": 50.4,
-    "quick_release_skewer_length_mm": 133
+    "quick_release_skewer_length_mm": 133,
+    "weight_exclusions": [
+      "Axle",
+      "Lock ring"
+    ]
   },
   "weight_excludes_skewers": true
 }

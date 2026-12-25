@@ -1,0 +1,41 @@
+{
+  "id": "campagnolo-br-42at",
+  "slug": "br-42at",
+  "name": "Athena front/rear brake caliper pair",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-athena-9-speed"
+  ],
+  "type": "brake-calipers",
+  "model_number": "BR-42AT",
+  "weight_g": 380,
+  "weight_description": "Manufacturer-listed 1999 reference: 380 g for the complete BR-42AT front/rear dual-pivot caliper pair, including the factory brake pads and mounting bolts shown in the matching parts plate. Reach 39–50 mm. The weighed mounting-nut/bolt variant is unspecified; the published set weight is used directly.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201999%20-%20Part%20B.pdf#page=23",
+    "title": "Original Campagnolo 1999 spare-parts catalogue part B, PDF page 23 / printed page 46: BR-42AT complete front/rear caliper assemblies, standard brake pads, front/rear pivot hardware and fixing nuts",
+    "retrieved_on": "2026-12-20"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201999%20-%20Part%20B.pdf#page=23",
+      "title": "Original Campagnolo 1999 spare-parts catalogue part B, PDF page 23 / printed page 46: BR-42AT complete front/rear caliper assemblies, standard brake pads, front/rear pivot hardware and fixing nuts",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=31",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 31: BR-42AT complete brake-set weight, 380 g, dual-pivot construction and 39–50 mm reach",
+      "retrieved_on": "2026-12-20"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "brake_type": "Dual-pivot rim brake",
+    "reach_range_mm": [
+      39,
+      50
+    ],
+    "weight_reference_configuration": "Complete front and rear dual-pivot caliper pair with factory pads and mounting bolts"
+  }
+}

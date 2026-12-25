@@ -1,5 +1,7 @@
 # Period Shimano control weights
 
+The [20 December follow-up](shimano-dura-ace-control-saint-weights.md) adds SL-7200's 57 g band pair, the SL-7700 and SL-7800 76 g downtube pairs, and the SL-BS78 178 g bar-end pair. It also records SL-M700's older June 1984 214 g pair while retaining the newer August 1986 212 g reference. The original 6 December counts below are unchanged.
+
 Reviewed on 6 December 2026. This pass fills **19 existing unknown weights**, using original Shimano publications and the [catalogue-set rule](weights-guidelines.md). Each record represents the documented complete left/right control set. These are published per-model figures accepted for their sets, not calculated doubles of unlabelled individual levers.
 
 | Model | Pair weight | Weighed reference | Source page |

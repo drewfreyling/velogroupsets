@@ -1,0 +1,31 @@
+{
+  "id": "campagnolo-cn-09vl",
+  "slug": "cn-09vl",
+  "name": "Veloce nine-speed chain",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-veloce-9-speed",
+    "campagnolo-mirage-9-speed"
+  ],
+  "type": "chain",
+  "model_number": "CN-09VL",
+  "weight_g": 300,
+  "weight_description": "Manufacturer-listed 1999 reference: 300 g for the CN-09VL nine-speed chain at 114 links. The Veloce and Mirage group tables name this exact model, figure and length. Floating Link Action; the source also identifies eight-speed compatibility, which is not used to infer additional groupset memberships. Joining-pin or connector inclusion in the weight is unspecified; no length scaling or hardware adjustment is made.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=31",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 31: Veloce exact CN-09VL chain row, 300 g, nine-speed, 114 links, Floating Link Action and eight-speed compatibility",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=32",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 32: Mirage exact CN-09VL chain row, 300 g, nine-speed and 114 links; independently documented group membership",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "link_count": 114
+  }
+}

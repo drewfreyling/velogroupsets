@@ -1,5 +1,7 @@
 # Shimano 2005 hub weight references
 
+**20 December follow-up:** the owner's [hub-weight clarification](shimano-hub-weight-exclusion-followup.md) accepts axle-excluded figures with an applicable without-QR footnote. FH-M800 is now filled at 482 g, repeated in the newer 2006 manual. The original review counts below remain a historical snapshot.
+
 Reviewed on **5 December 2026** against the original Shimano 2005 Trade Sales Support Manual. Table columns, suffixes, weights and the hub-weight legend were checked visually in the scan. This pass fills **two existing hub weights**, adds **one distinct weighted hub model**, and resolves **two brake/bottom-bracket weights** from the preceding audit. Existing positive weights, identities, memberships, primary documents, specifications and source prefixes are preserved.
 
 ## Weights added
@@ -24,7 +26,7 @@ The figures are the manufacturer's 2005 references. Existing geometry from older
 
 Both the product page and specification column explicitly say **HB-M800A**, not HB-M800. The new record joins the documented Saint M800 family under its actual code and retains 32/36-hole options. The earlier [HB-M800 record](../data/components/shimano-hb-m800.json) remains unchanged and unweighted; no equivalence or alias between the codes is invented.
 
-The front hub's 295 g is not the rear FH-M800 figure. The latter's **482 g is explicitly without axle** and remains unsuitable for the existing complete rear-hub weight. The same table's FH-M805 figure also excludes its axle. No missing axle mass is estimated or added, and neither rear value is transferred to the front hub.
+The front hub's 295 g is not the rear FH-M800 figure. The latter's **482 g is explicitly without axle**, with the applicable four-star footnote excluding quick release. This now qualifies under the [clarified hub guidelines](weights-guidelines.md#hubs), and the existing FH-M800 record uses the unchanged 482 g reference repeated on 2006 PDF/printed page 186. The same 2005 table's FH-M805 figure also excludes its axle; it is a distinct model, not a substitute for FH-M800. No missing axle mass is estimated or added, and neither rear value is transferred to the front hub.
 
 ## Follow-up to the brake/BB audit
 
@@ -36,4 +38,4 @@ BR-R600's exact column specifies **57 mm type**, **R55C +1** pads and **380 g (F
 
 ## Remaining hub gaps
 
-The baseline had **46 of 77 front hubs** and **59 of 102 rear hubs** without weights. Filling HB-M510 and FH-M510 and adding the separate weighted HB-M800A leaves **45 of 78 front hubs** and **58 of 102 rear hubs** unweighted. Older QR-inclusive figures, ambiguous axle exclusions and neighbouring-model weights are not adopted. Every hub still requires `weight_excludes_skewers: true`; see the [weight guidelines](weights-guidelines.md#hubs).
+The baseline had **46 of 77 front hubs** and **59 of 102 rear hubs** without weights. At the 5 December review, filling HB-M510 and FH-M510 and adding the separate weighted HB-M800A left **45 of 78 front hubs** and **58 of 102 rear hubs** unweighted. Later resolutions are recorded in the follow-up above. Older QR-inclusive figures and neighbouring-model weights remain ineligible; axle exclusions follow the clarified acceptance convention. Every hub still requires `weight_excludes_skewers: true`; see the [weight guidelines](weights-guidelines.md#hubs).

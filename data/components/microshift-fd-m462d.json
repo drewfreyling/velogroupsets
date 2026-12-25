@@ -20,13 +20,31 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=21",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 20 (PDF p. 21): exact FD-M462D direct-mount assembly and 140 g reference",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf#page=37",
+      "title": "microSHIFT 2018 original manufacturer catalogue, PDF page 37 / printed page 36: exact FD-M462D column: direct mount, double/nine-speed, 14T capacity, 34–42T largest chainring, 48.8 mm chainline, 66–69° chainstay angle and down-pull route; ambiguous 140 g (B) weight cell not selected",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf#page=30",
+      "title": "microSHIFT 2018 original manufacturer catalogue, PDF page 30 / printed page 29: FD-M462-B/D family block explicitly names direct-mount D, double/nine-speed, 14T capacity, 34–42T largest chainring, 48.8 mm chainline, 66–69° angle, 140 g (D) and dual-pull routing, conflicting with the page-36 technical route",
+      "retrieved_on": "2026-12-19"
     }
   ],
   "specifications": {
     "mount": "Direct mount",
     "front_speeds": 2,
     "rear_speeds": 9,
-    "cable_route": "Dual pull",
-    "maximum_front_difference_teeth": null
+    "cable_route": null,
+    "maximum_front_difference_teeth": 14,
+    "maximum_chainring_teeth": 42,
+    "minimum_large_chainring_teeth": 34,
+    "chainline_mm": 48.8,
+    "chainstay_angle_range_degrees": [
+      66,
+      69
+    ],
+    "specification_reference_note": "The 2018 catalogue conflicts on FD-M462D routing: the FD-M462-B/D product block on printed page 29 says dual pull, while the exact FD-M462D technical column on printed page 36 says down pull. Routing remains unknown because no configuration difference is identified. The product block explicitly lists 140 g (D), confirming the older 2016–2017 direct-mount weight reference; the technical-table weight cell marked 140 g (B) is not used to select a direct-mount weight."
   }
 }

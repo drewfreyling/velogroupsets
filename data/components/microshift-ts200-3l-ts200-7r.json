@@ -1,0 +1,36 @@
+{
+  "id": "microshift-ts200-3l-ts200-7r",
+  "slug": "ts200-3l-ts200-7r",
+  "name": "Estes 3×7 Thumb Tap shifter pair",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-estes"
+  ],
+  "type": "shifters",
+  "model_number": "TS200-3L / TS200-7R",
+  "weight_g": 249,
+  "weight_description": "Calculated pair weight from the 2026 manufacturer catalogue: 126 g (TS200-3L, triple-chainring left control) + 123 g (TS200-7R, 7-speed right control) = 249 g. Complete left/right Thumb Tap shifter pair with indicators, using the exact controls listed in the Estes table. Cable and housing inclusion is unspecified.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=13",
+    "title": "microSHIFT 2026 original manufacturer catalogue, PDF spread 13 / printed page 22: Estes component table independently lists TS200-3L triple left control 126 g and TS200-7R 7-speed right control 123 g, both with indicators; exact source rows for the calculated pair",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=13",
+      "title": "microSHIFT 2026 original manufacturer catalogue, PDF spread 13 / printed page 22: Estes component table independently lists TS200-3L triple left control 126 g and TS200-7R 7-speed right control 123 g, both with indicators; exact source rows for the calculated pair",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 7,
+    "weight_method": "Sum of manufacturer side weights",
+    "left_model": "TS200-3L",
+    "right_model": "TS200-7R",
+    "left_weight_g": 126,
+    "right_weight_g": 123,
+    "gear_indicator": true
+  }
+}

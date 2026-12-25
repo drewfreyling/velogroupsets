@@ -1,0 +1,49 @@
+{
+  "id": "shimano-fh-m805",
+  "slug": "fh-m805",
+  "name": "Saint rear hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-saint-m800"
+  ],
+  "type": "rear-hub",
+  "model_number": "FH-M805",
+  "weight_g": 526,
+  "weight_description": "Manufacturer-listed average of 526 g for the Saint FH-M805 rear freehub, 150 mm O.L.D., 12 mm through axle and eight/nine-speed reference; without skewer. The 2006 Trade Sales Support Manual cell says 'w/o axle', and its four-star hub-weight footnote says 'without QR (QR weight)'. The published figure is used unchanged under the hub guidelines, retaining the axle and quick-release exclusions. The weighed spoke-hole variant and lockring inclusion are not specified.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=186",
+    "title": "Shimano 2006 Trade Sales Support Manual, PDF/printed page 186: exact Saint FH-M805 rear freehub column, 526 g 'w/o axle', four-star hub-weight footnote 'without QR (QR weight)', 150 mm O.L.D., 12 mm axle, 8/9 speeds and 32/36-hole options",
+    "retrieved_on": "2026-12-20"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=186",
+      "title": "Shimano 2006 Trade Sales Support Manual, PDF/printed page 186: exact Saint FH-M805 rear freehub column, 526 g 'w/o axle', four-star hub-weight footnote 'without QR (QR weight)', 150 mm O.L.D., 12 mm axle, 8/9 speeds and 32/36-hole options",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=87",
+      "title": "Shimano 2006 Trade Sales Support Manual, PDF/printed page 87: Saint FH-M805 rear freehub, 150 mm O.L.D. with 12 mm through axle, distinct from FH-M800",
+      "retrieved_on": "2026-12-20"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "available_rear_speeds": [
+      8,
+      9
+    ],
+    "available_spoke_holes": [
+      32,
+      36
+    ],
+    "over_locknut_dimension_mm": 150,
+    "axle_diameter_mm": 12,
+    "axle_type": "12 mm through axle",
+    "weight_exclusions": [
+      "Axle",
+      "Quick release"
+    ]
+  },
+  "weight_excludes_skewers": true
+}

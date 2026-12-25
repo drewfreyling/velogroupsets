@@ -8,8 +8,8 @@
   ],
   "type": "rear-derailleur",
   "model_number": "RD-M800-SS",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the manufacturer service table identifies this exact model and configuration but does not publish an assembly weight.",
+  "weight_g": 359,
+  "weight_description": "Manufacturer-listed 359 g for the complete RD-M800 SS-cage nine-speed, hub-axle-mounted rear derailleur. The 2006 Trade Sales Support Manual specifically labels the 359 g SS reference in its table and repeats it on the product page. The SS reference is for a single front chainring.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2004_Shimano_STI.pdf#page=126",
     "title": "Shimano 2004 STI technical manual, PDF page 126 / printed page 122: RD-M800 exact SS / GS / SGS columns and cage-specific nine-speed gearing limits",
@@ -20,6 +20,16 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2004_Shimano_STI.pdf#page=126",
       "title": "Shimano 2004 STI technical manual, PDF page 126 / printed page 122: RD-M800 exact SS / GS / SGS columns and cage-specific nine-speed gearing limits",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=186",
+      "title": "Shimano 2006 Trade Sales Support Manual, PDF/printed page 186: exact RD-M800 reference, 359 g for SS; front difference 10T GS / 22T SGS and SS front-single-use footnote",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=87",
+      "title": "Shimano 2006 Trade Sales Support Manual, PDF/printed page 87: RD-M800 SS 359 g repeated, distinct from RD-M805",
+      "retrieved_on": "2026-12-20"
     }
   ],
   "specifications": {
@@ -28,6 +38,8 @@
     "total_capacity_teeth": 29,
     "maximum_sprocket_teeth": 34,
     "minimum_sprocket_teeth": 11,
-    "maximum_front_difference_teeth": 22
+    "maximum_front_difference_teeth": null,
+    "front_speeds": 1,
+    "cage_reference_note": "The 2006 manufacturer table specifies front single use for SS; it does not publish a numeric maximum front difference."
   }
 }

@@ -1,0 +1,38 @@
+{
+  "id": "campagnolo-fd-11smi3",
+  "slug": "fd-11smi3",
+  "name": "Mirage Triple braze-on front derailleur",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-mirage-9-speed",
+    "campagnolo-avanti-8-speed"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-11SMI3",
+  "weight_g": 119,
+  "weight_description": "Manufacturer-listed 1999 reference: 119 g for the complete FD-11SMI3 Mirage Triple braze-on front derailleur, without a clamp adapter. Both the Mirage and Avanti group tables name this same model. Triple chainrings, 22T front difference and 52T largest chainring.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201999%20-%20Part%20B.pdf#page=14",
+    "title": "Original Campagnolo 1999 spare-parts catalogue part B, PDF page 14 / printed page 37: FD-11SMI3 Mirage Triple complete braze-on front-derailleur assembly, separately identified from clamp models",
+    "retrieved_on": "2026-12-21"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201999%20-%20Part%20B.pdf#page=14",
+      "title": "Original Campagnolo 1999 spare-parts catalogue part B, PDF page 14 / printed page 37: FD-11SMI3 Mirage Triple complete braze-on front-derailleur assembly, separately identified from clamp models",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=32",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 32: both Mirage and Avanti FD-11SMI3 braze-on rows, 119 g, triple chainrings, 22T capacity and 52T maximum chainring",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "mount": "Braze-on",
+    "front_speeds": 3,
+    "capacity_teeth": 22,
+    "maximum_front_difference_teeth": 22,
+    "maximum_chainring_teeth": 52
+  }
+}

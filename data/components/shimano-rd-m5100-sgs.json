@@ -20,6 +20,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=241",
       "title": "Shimano 2021 dealer manual, page 241: model specifications and manufacturer-listed reference weights",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/en/product/RD-M5100-SGS",
+      "title": "Shimano official current specification table for exact RD-M5100-SGS: Low sprocket Min. row, compatible-chain row and affirmative SHIMANO SHADOW RD+ construction row; undated manufacturer page, no average weight published",
+      "retrieved_on": "2026-12-19"
     }
   ],
   "specifications": {
@@ -28,6 +33,9 @@
     "total_capacity_teeth": 40,
     "maximum_sprocket_teeth": 51,
     "minimum_sprocket_teeth": 11,
-    "maximum_front_difference_teeth": 0
+    "maximum_front_difference_teeth": 0,
+    "minimum_largest_sprocket_teeth": 51,
+    "compatible_chain": "LINKGLIDE, HG 11-speed",
+    "derailleur_technology": "SHIMANO SHADOW RD+"
   }
 }

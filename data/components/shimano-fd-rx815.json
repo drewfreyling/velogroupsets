@@ -44,6 +44,16 @@
     "front_speeds": 2,
     "rear_speeds": 11,
     "chainline_mm": 47,
-    "maximum_chainring_teeth": 48
+    "maximum_chainring_teeth": 48,
+    "compatible_chain": "LINKGLIDE, HG 11-speed",
+    "swing_type": "Down swing",
+    "chainstay_angle_range_degrees": [
+      61,
+      66
+    ],
+    "minimum_large_chainring_teeth": 46,
+    "cage_material": "Steel",
+    "etube_firmware_update": true,
+    "total_capacity_teeth": 17
   }
 }

@@ -1,0 +1,25 @@
+{
+  "id": "campagnolo-cs-09vl",
+  "slug": "cs-09vl",
+  "name": "Veloce nine-speed steel cassette",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-veloce-9-speed"
+  ],
+  "type": "cassette",
+  "model_number": "CS-09VL",
+  "weight_g": 225,
+  "weight_description": "Manufacturer-listed nominal 225 g for the CS-09VL 9-speed cassette in 12–23T, selected by the 1999 group-table weight-reference footnote. Lockring inclusion is assumed under the catalogue guidelines; the source does not state an exclusion for this row. Other offered ranges are not the weighed reference.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=31",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 31: exact CS-09VL model and group row, 225 g; footnoted 12–23T reference, 9 speeds",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "sprocket_range": "12–23T"
+  }
+}

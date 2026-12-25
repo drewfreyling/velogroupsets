@@ -1,0 +1,62 @@
+{
+  "id": "shimano-cs-6700-12-25",
+  "slug": "cs-6700-12-25",
+  "name": "Ultegra 10-speed cassette (12–25T)",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-ultegra-6700",
+    "shimano-ultegra-di2-6770"
+  ],
+  "type": "cassette",
+  "model_number": "CS-6700",
+  "weight_g": 238,
+  "weight_description": "Manufacturer-listed average 238 g for the complete CS-6700 10-speed 12–25T cassette, including lockring. The exact model and sprocket combination are identified in Shimano’s 2017–2018 specification handbook v2.8, dated 6 February 2018. The 2025–2026 handbook v3.5 dated 15 April 2026 labels both 230 g and 238 g as 11–25T; those contradictory labels are not reinterpreted as a weight for this 12–25T configuration.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/CS-6700-2924/EV-CS-6700-2924B.pdf",
+    "title": "Shimano CS-6700 factory exploded view: exact cassette model, 12–25T assembly and lockring",
+    "retrieved_on": "2026-12-22"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/CS-6700-2924/EV-CS-6700-2924B.pdf",
+      "title": "Shimano CS-6700 factory exploded view: exact cassette model, 12–25T assembly and lockring",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=179",
+      "title": "Shimano 2017–2018 specification handbook v2.8, dated 6 February 2018, PDF page 179 / printed page 176: exact CS-6700 12–25T column, 10 sprockets, complete tooth sequence and 238 g manufacturer average",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_LINE-UP_CHART.pdf#page=24",
+      "title": "Shimano manufacturer line-up, PDF page 24: Ultegra 6700, exact CS-6700 cassette and 12–25T option",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=46",
+      "title": "Shimano manufacturer line-up, PDF page 46: Ultegra Di2 6770, exact CS-6700 cassette and 12–25T option",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=174",
+      "title": "Shimano 2025–2026 specification handbook v3.5, dated 15 April 2026, PDF page 174 / printed page 171: CS-6700 has two conflicting 11–25T weight labels and no unambiguous 12–25T weight; no relabelling or override",
+      "retrieved_on": "2026-12-22"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "sprocket_range": "12–25T",
+    "sprockets_teeth": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      21,
+      23,
+      25
+    ]
+  }
+}

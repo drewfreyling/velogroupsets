@@ -9,7 +9,7 @@
   "type": "crankset",
   "model_number": "FC-4600",
   "weight_g": null,
-  "weight_description": "Not yet sourced: a compliant configuration-specific weight for FC-4600 has not been established.",
+  "weight_description": "Not yet sourced for the selected 170 mm, 52/39T FC-4600 crankset-only reference excluding the separate bottom bracket. The 2014–2015 manufacturer table identifies the configuration and fitting options but leaves its average-weight cell dashed; no bottom-bracket mass is assumed or deducted.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/FC-4600-3144/EV-FC-4600-3144.pdf",
     "title": "Shimano FC-4600 exploded view and replacement parts",
@@ -30,6 +30,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=128",
       "title": "Shimano 2014 specification archive, PDF p. 128: exact FC-4600 column; chainring choices, available arm lengths, chainline, chain reference, front speeds",
       "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/1MG0A/SI-1MG0A-001-ENG.pdf",
+      "title": "Shimano SI-1MG0A-001 factory service instructions: exact FC-4600 and FC-4650 configurations, 52/39T versus 50/34T, 170 mm option, BC 9/16 inch × 20 TPI pedal threads, SM-BB4600 and separate crank/adapter installation",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=132",
+      "title": "Shimano 2014–2015 handbook v2.0 dated 5 December 2014, PDF page 132 / printed page 129: explicitly identified SM-BB4600 HOLLOWTECH II external cup interface, paired with the crank models by their separate specification table",
+      "retrieved_on": "2026-12-25"
     }
   ],
   "specifications": {
@@ -46,6 +56,24 @@
     ],
     "chainline_mm": 43.5,
     "compatible_chain": "HG 10-speed",
-    "front_speeds": 2
+    "front_speeds": 2,
+    "crank_length_mm": 170,
+    "chainrings_teeth": [
+      52,
+      39
+    ],
+    "includes_bottom_bracket": false,
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "bottom_bracket_model": "SM-BB4600",
+    "compatible_bottom_brackets": [
+      "SM-BB4600",
+      "SM-BB71-41B"
+    ],
+    "crankset_construction": "2-piece",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Aluminum",
+    "chainring_spider_arms": 5,
+    "pedal_thread": "BC 9/16 inch × 20 TPI"
   }
 }

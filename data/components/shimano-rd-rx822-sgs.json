@@ -34,6 +34,14 @@
     "total_capacity_teeth": 41,
     "maximum_sprocket_teeth": 51,
     "minimum_sprocket_teeth": 10,
-    "maximum_front_difference_teeth": null
+    "maximum_front_difference_teeth": null,
+    "minimum_largest_sprocket_teeth": 51,
+    "construction": "SHIMANO SHADOW RD+",
+    "compatible_chain": "HG 12-speed",
+    "cable_adjuster": true,
+    "bracket_material": "Aluminum",
+    "cage_material": "Aluminum",
+    "guide_pulley_teeth": 13,
+    "tension_pulley_teeth": 13
   }
 }

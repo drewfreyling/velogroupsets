@@ -1,0 +1,39 @@
+{
+  "id": "shimano-br-m810",
+  "slug": "br-m810",
+  "name": "Saint four-piston disc brake caliper pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-saint-m810"
+  ],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-M810",
+  "weight_g": 324,
+  "weight_description": "Manufacturer-listed 324 g for the complete front/rear BR-M810 Saint four-piston post-mount hydraulic caliper pair, with metal brake pads and fixing bolts, without adapters. The 2009 Trade Sales Support Manual explicitly labels this configuration 'F&R, metal pad, w/o adapter' under the caliper heading 'w/fixing bolts'. The specific pad model is not identified. Levers, hoses and rotors have separate table entries and are excluded.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=206",
+    "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed page 206: exact Saint BR-M810 caliper: four opposed pistons, post mount and 324 g F&R with metal pads and fixing bolts, without adapters; separate lever/hose/rotor assemblies",
+    "retrieved_on": "2026-12-20"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=206",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed page 206: exact Saint BR-M810 caliper: four opposed pistons, post mount and 324 g F&R with metal pads and fixing bolts, without adapters; separate lever/hose/rotor assemblies",
+      "retrieved_on": "2026-12-20"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Hydraulic",
+    "mount": "Post mount",
+    "piston_count": 4,
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "includes_lever": false,
+    "includes_hose": false,
+    "includes_rotor": false,
+    "includes_adapter": false,
+    "pad_material": "Metal",
+    "pad_reference": "Manufacturer metal-pad weight reference; pad model not selected in the weight row"
+  }
+}

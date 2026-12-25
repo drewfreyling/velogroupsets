@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "SL-7800",
-  "weight_g": null,
-  "weight_description": "Left/right pair: A configuration-specific weight has not yet been sourced.",
+  "weight_g": 76,
+  "weight_description": "Manufacturer-listed average of 76 g for the complete left/right SL-7800 braze-on downtube shifter pair, 10-speed rear with double/triple front control. The 2008 Trade Support Manual gives this exact model's set reference; the Shimano exploded view identifies both front and rear lever assemblies. The 2006 manual lists the same 76 g. The figure is used directly as the pair weight, not doubled. Cable and housing inclusion is not specified.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/SL-7800-2281/EV-SL-7800-2281A.pdf",
     "title": "Shimano SL-7800 exploded view and replacement parts",
@@ -25,6 +25,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=108",
       "title": "Shimano 2008 specification archive, PDF p. 108: exact SL-7800 control columns; control type, front speeds, optical gear display, rear speeds, shift outer casing rear derailleur",
       "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=200",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 200: exact SL-7800 column, 76 g average, 10-speed rear, double/triple front and braze-on downtube mount",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=192",
+      "title": "Shimano 2006 Trade Sales Support Manual, PDF/printed page 192: exact SL-7800 column repeats the 76 g 10-speed braze-on downtube set reference",
+      "retrieved_on": "2026-12-20"
     }
   ],
   "specifications": {

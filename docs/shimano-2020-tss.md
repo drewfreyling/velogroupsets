@@ -15,6 +15,8 @@ This focused pass adds **12 components: ten with qualified manufacturer weights 
 
 The [GRX table on page 369](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2020_TRADE_SALES_SUPPORT_MANUAL.pdf#page=369) explicitly states **“Average Weight (170 mm, w/o bottom bracket)”**. This resolves the arm-length and BB-exclusion uncertainty left by the product-page figures alone.
 
+The table below records the historical 2020 figures. The [25 December GRX crank edition review](shimano-grx-crank-details-and-weight-editions.md) selects newer dated manufacturer weights of **754 g for FC-RX600-1**, **817 g for FC-RX600-11** and **821 g for FC-RX600-10**, retaining these older figures in the component descriptions. RX810's selected weights remain unchanged.
+
 | Exact model | Weighed rings | Length | Weight | Membership |
 | --- | --- | --- | --- | --- |
 | FC-RX810-1 | 40T | 170 mm | 644 g | RX810 and Di2 RX815 |
@@ -51,9 +53,9 @@ Page 369 has an inconsistent **11 rear speeds** cell for FD-RX400-F, alongside i
 
 ## Shared bottom brackets
 
-The lineup on page 168 names SM-BBR60 and SM-BB72-41B for RX810/Di2 RX815, and BB-RS500 and BB-RS500-PB for RX600/RX400. Those existing records gain memberships and a source citation. Their selected positive weights and primary documents are preserved; BB-RS500-PB remains unknown.
+The lineup on page 168 names SM-BBR60 and SM-BB72-41B for RX810/Di2 RX815, and BB-RS500 and BB-RS500-PB for RX600/RX400. Those records share the documented memberships and citation. Later reviews fill BB-RS500-PB at 71 g and update SM-BB72-41B's selected weight and primary document.
 
-The product page's 69 g SM-BB72-41B figure does not overwrite its selected 63 g reference from another edition. Likewise, RD-RX810's 255 g figure here does not silently replace its existing selected 295 g manufacturer reference. Differences between editions remain further source-review work unless a specific correction is established.
+The product page's 69 g SM-BB72-41B figure agrees with the newer handbook dated 15 April 2026. The [25 December edition review](shimano-bottom-bracket-weight-editions.md) selects 69 g and preserves the earlier 63 g publication reference in its description. The separate [crank/GRX follow-up](shimano-road-crank-grx-followup.md) verifies RD-RX810 at 255 g in both the linked 2021 manual and the current handbook; the previously stored 295 g was a transcription error and is corrected.
 
 ## Remaining review
 

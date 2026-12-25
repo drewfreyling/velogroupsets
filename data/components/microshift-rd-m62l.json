@@ -30,6 +30,11 @@
       "url": "https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=11",
       "title": "microSHIFT 2025 Drivetrain catalogue, manufacturer-hosted PDF spread 11 / printed page 18: exact RD-M62L row explicitly described as 10-speed Long Cage without clutch",
       "retrieved_on": "2026-12-10"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf#page=29",
+      "title": "microSHIFT 2018 original manufacturer catalogue, PDF page 29 / printed page 28: exact RD-M62L product heading explicitly identifies 1×10/11; front-speed configuration stated directly",
+      "retrieved_on": "2026-12-19"
     }
   ],
   "specifications": {
@@ -44,6 +49,8 @@
       10,
       11
     ],
-    "cage": "Long"
+    "cage": "Long",
+    "front_speeds": 1,
+    "front_speed_reference_note": "The exact RD-M62L product heading in the 2018 catalogue, printed page 28, explicitly identifies 1×10/11. These front-speed configurations apply to that published rear-speed configuration, not every separately recorded rear-speed option or chainring/cassette combination. No front-chainring tooth difference is inferred."
   }
 }

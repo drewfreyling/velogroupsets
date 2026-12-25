@@ -8,12 +8,12 @@
   ],
   "type": "crankset",
   "model_number": "FC-RX600-10",
-  "weight_g": 810,
-  "weight_description": "Manufacturer average 810 g for the exact FC-RX600-10 reference with 170 mm arms and 46/30T chainrings; the 2020 table explicitly excludes the bottom bracket. Other arm lengths and ring options do not inherit this mass.",
+  "weight_g": 821,
+  "weight_description": "Manufacturer average 821 g for the exact FC-RX600-10 reference with 170 mm arms and 46/30T chainrings, without bottom bracket, from the 2025–2026 specification handbook v3.5 dated 15 April 2026. The earlier 2020 and 2021 Trade Sales Support Manuals list 810 g for the same reference; the newest dated manufacturer figure is selected. Other crank lengths and chainring options do not inherit this mass.",
   "technical_document": {
-    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2020_TRADE_SALES_SUPPORT_MANUAL.pdf#page=369",
-    "title": "Shimano 2020 TSS manual, PDF/printed page 369: GRX front derailleurs: RX810-F / RX400-F brazed-on 96 g; crank averages explicitly 170 mm without bottom bracket; flat-mount two-piston calipers",
-    "retrieved_on": "2026-11-24"
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=118",
+    "title": "Shimano 2025–2026 specification handbook v3.5 (15 April 2026), PDF p. 118 / printed p. 115: exact FC-RX600-10 column, 170 mm reference weight without bottom bracket, construction, materials and recommended bottom brackets",
+    "retrieved_on": "2026-12-25"
   },
   "sources": [
     {
@@ -72,6 +72,15 @@
     "available_chainring_combinations": [
       "46/30T"
     ],
-    "chainring_spider_arms": 4
+    "chainring_spider_arms": 4,
+    "crankset_construction": "2-piece",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Aluminum",
+    "compatible_bottom_brackets": [
+      "BB-RS501",
+      "BB-RS500-PB"
+    ],
+    "includes_chain_guard": false
   }
 }

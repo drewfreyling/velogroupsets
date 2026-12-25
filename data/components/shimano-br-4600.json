@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=57",
       "title": "Shimano 2014 line-up chart, PDF p. 57: documented family, caliper options and group membership; RS variants additionally identified by the exact manufacturer specification/installation family",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=100",
+      "title": "Shimano 2012 specification table dated 1 February 2011, PDF page 100 / printed page 99: exact BR-4600 Tiagra column, aluminum C-arm/Y-arm/gate, zinc QR lever and separate negative titanium cable-fixing/pivot-bolt flags",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
@@ -49,6 +54,12 @@
       12.5,
       18,
       27
-    ]
+    ],
+    "c_arm_material": "Aluminum",
+    "y_arm_material": "Aluminum",
+    "gate_material": "Aluminum",
+    "quick_release_lever_material": "Zinc",
+    "titanium_cable_fixing_bolt": false,
+    "titanium_pivot_bolt": false
   }
 }

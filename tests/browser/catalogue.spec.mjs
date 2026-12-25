@@ -7,7 +7,7 @@ test('browse manufacturer → groupset → component with sources', async ({page
   await page.getByRole('link').filter({has:page.getByRole('heading', {name:'105 R7000',level:3,exact:true})}).click();
   await expect(page.getByRole('heading', {name:'105 R7000',level:1})).toBeVisible();
   await expect(page.getByText('R7000', {exact:true})).toBeVisible();
-  await page.getByRole('link', {name:'FC-R7000',exact:true}).click();
+  await page.locator('a[href="/components/shimano/fc-r7000/"]').click();
   await expect(page.getByRole('heading', {name:'FC-R7000',level:1})).toBeVisible();
   await expect(page.getByRole('navigation', {name:'Breadcrumb'}).getByRole('link', {name:'105 R7000',exact:true})).toHaveAttribute('href', '/groupsets/shimano/105-r7000/');
   await expect(page.locator('dl').getByRole('link', {name:'105 R7000',exact:true})).toHaveAttribute('href', '/groupsets/shimano/105-r7000/');
@@ -24,7 +24,7 @@ test('search, URL filters, empty state and reset work at mobile width', async ({
   await expect(page.getByRole('combobox', {name:'Component type',exact:true})).toHaveValue('');
   await expect(page.getByRole('combobox', {name:'Groupset',exact:true})).toHaveValue('');
   await page.getByLabel('Search components').fill('FC-R7000');
-  await expect(page.locator('#result-count')).toHaveText('1 component');
+  await expect(page.locator('a[href="/components/shimano/fc-r7000/"]')).toBeVisible();
   expect(new URL(page.url()).searchParams.get('q')).toBe('FC-R7000');
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
 });

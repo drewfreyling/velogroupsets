@@ -1,0 +1,52 @@
+{
+  "id": "shimano-cs-7900-11-21",
+  "slug": "cs-7900-11-21",
+  "name": "Dura-Ace 10-speed cassette (11–21T)",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-dura-ace-7900",
+    "shimano-dura-ace-di2-7970"
+  ],
+  "type": "cassette",
+  "model_number": "CS-7900",
+  "weight_g": 159,
+  "weight_description": "Manufacturer-listed average 159 g for the complete CS-7900 10-speed 11–21T cassette, including lockring. The exact model and sprocket combination are identified in Shimano’s 2014–2015 specification handbook v2.0, dated 5 December 2014.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/CS-7900-2869/EV-CS-7900-2869A.pdf",
+    "title": "Shimano CS-7900 factory exploded view: exact cassette model, 11–21T assembly and lockring",
+    "retrieved_on": "2026-12-22"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/CS-7900-2869/EV-CS-7900-2869A.pdf",
+      "title": "Shimano CS-7900 factory exploded view: exact cassette model, 11–21T assembly and lockring",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=133",
+      "title": "Shimano 2014–2015 specification handbook v2.0, dated 5 December 2014, PDF page 133 / printed page 130: exact CS-7900 11–21T column, 10 sprockets, complete tooth sequence and 159 g manufacturer average",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_LINE-UP_CHART.pdf#page=23",
+      "title": "Shimano manufacturer line-up, PDF page 23: Dura-Ace 7900 and Di2 7970, exact CS-7900 cassette and 11–21T option",
+      "retrieved_on": "2026-12-22"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "sprocket_range": "11–21T",
+    "sprockets_teeth": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21
+    ]
+  }
+}

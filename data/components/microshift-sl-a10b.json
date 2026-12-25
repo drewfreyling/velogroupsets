@@ -1,0 +1,36 @@
+{
+  "id": "microshift-sl-a10b",
+  "slug": "sl-a10b",
+  "name": "Flat bar thumb shifter pair",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-centos-10"
+  ],
+  "type": "shifters",
+  "model_number": "SL-A10B",
+  "weight_g": 111,
+  "weight_description": "Manufacturer-listed 2026 weight for the complete SL-A10B left/right ten-speed flat bar thumb shifter pair: 111 g. The catalogue describes a 2/3×10 set with left friction for double or triple chainrings and right index shifting. The per-model set figure is used directly without doubling; cable and housing inclusion is unspecified. This B-suffix model is listed as Tiagra 4700 compatible.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=25",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 25 / printed page 45: Centos 10 SL-A10B left/right control set, 2/3×10, left friction, right index, Tiagra 4700 compatibility and 111 g reference",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=25",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 25 / printed page 45: Centos 10 SL-A10B left/right control set, 2/3×10, left friction, right index, Tiagra 4700 compatibility and 111 g reference",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "rear_speeds": 10,
+    "handlebar_type": "Flat bar thumb",
+    "front_shifting": "Friction for double or triple chainrings",
+    "right_shifter_mode": "Index",
+    "available_front_speeds": [
+      2,
+      3
+    ]
+  }
+}

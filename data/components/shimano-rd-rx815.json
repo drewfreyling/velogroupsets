@@ -50,6 +50,16 @@
     "reference_configuration": "Manufacturer specification-table reference.",
     "minimum_largest_sprocket_teeth": 30,
     "rear_speeds": 11,
-    "replacement_pulley_set_code": "Y3GE98010"
+    "replacement_pulley_set_code": "Y3GE98010",
+    "construction": "SHIMANO SHADOW RD+",
+    "bracket_material": "Aluminum",
+    "cage_material": "Aluminum",
+    "guide_pulley_teeth": 13,
+    "tension_pulley_teeth": 13,
+    "di2_wired_shifting": true,
+    "di2_wireless_shifting": false,
+    "etube_firmware_update": true,
+    "guide_pulley_bearing_type": "Sealed bearing",
+    "tension_pulley_bearing_type": "Sealed bearing"
   }
 }

@@ -31,6 +31,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=135",
       "title": "Shimano 2005 Trade Sales Support Manual, PDF page 135 / printed page 147: groupset component line-up lists the BR-A550-57 long-reach option / shared BR-3300 caliper",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=116",
+      "title": "Shimano 2008 specification table dated 12 February 2007, PDF/printed page 116: exact BR-4500, BR-3400 and BR-3300 model columns, series, 49 mm reach, pads, materials and control flags; older generic 25 mm assembly-nut entry",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
@@ -39,6 +44,25 @@
     "reach_mm": 49,
     "standard_brake_pads": "R50T",
     "includes_brake_pads": true,
-    "includes_mounting_bolts": true
+    "includes_mounting_bolts": true,
+    "optional_brake_pads": [
+      "M50T"
+    ],
+    "cartridge_shoe_holder": false,
+    "tyre_guide_bumpers": false,
+    "caliper_quick_release_lever": true,
+    "shoe_angle_adjustable": false,
+    "spring_tension_adjustable": false,
+    "c_arm_material": "Aluminum",
+    "y_arm_material": "Aluminum",
+    "gate_material": "Aluminum",
+    "quick_release_lever_material": "Steel",
+    "titanium_cable_fixing_bolt": false,
+    "available_pivot_nut_lengths_mm": [
+      10.5,
+      12.5,
+      18,
+      25
+    ]
   }
 }

@@ -8,8 +8,8 @@
   ],
   "type": "rear-derailleur",
   "model_number": "RD-M980",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the reviewed manufacturer service drawing identifies this assembly but does not give a compliant configuration-specific weight.",
+  "weight_g": 177,
+  "weight_description": "Manufacturer-listed 177 g for the original RD-M980-SGS ten-speed SHIMANO SHADOW rear derailleur. The 2012 Trade-Sales Manual explicitly separates GS 175 g from SGS 177 g; this existing record selects SGS. Later RD-M981 and RD-M986 revisions do not supply this weight.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/RD-M980-3085/EV-RD-M980-3085B.pdf",
     "title": "Shimano RD-M980 manufacturer exploded view: model identification, series and replacement parts",
@@ -35,6 +35,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=33",
       "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 33 / printed page 62: RD-M980: explicitly listed guide-and-tension replacement pulley pair Y5XC98140; original-equipment pulleys must be checked against the EV",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=31",
+      "title": "Shimano 2012 Trade-Sales Manual, PDF/printed page 31: original SL-M980 and SL-M980-I complete control-set weights; RD-M980 and RD-M985 separate GS/SGS weights and capacities in the XTR range",
+      "retrieved_on": "2026-12-22"
     }
   ],
   "specifications": {

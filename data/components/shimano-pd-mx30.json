@@ -1,0 +1,62 @@
+{
+  "id": "shimano-pd-mx30",
+  "slug": "pd-mx30",
+  "name": "DX flat pedal pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-saint-m800",
+    "shimano-hone-m600"
+  ],
+  "type": "pedals",
+  "model_number": "PD-MX30",
+  "weight_g": 492,
+  "weight_description": "Manufacturer-listed 492 g for the left/right PD-MX30 flat pedal pair in the specification table dated 1 February 2011 (2012 edition), explicitly headed “Weight (pair)”. The earlier table dated 11 January 2009 (2010 edition) also lists 492 g per pair. Shimano offers S-size and L-size replacement pins and an optional reflector set; the actual weighed pin size and reflector inclusion are not identified. No hardware adjustment or per-pedal doubling is used.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/PD-MX30-1840/EV-PD-MX30-1840C.pdf",
+    "title": "Shimano DX PD-MX30 factory exploded view EV-1840C: exact model, right/left 9/16 × 20 TPI axle assemblies, S/L replacement pin sets and optional reflector unit",
+    "retrieved_on": "2026-12-24"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=132",
+      "title": "Shimano 2012 specification table dated 1 February 2011, PDF page 132 / printed page 131: exact PD-MX30 column, 492 g Weight (pair), flat-pedal system, chromoly axle, cartridge/sealed mechanism and painted aluminium body",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2010_SPECIFICATION.pdf#page=143",
+      "title": "Shimano 2010 specification table dated 11 January 2009, PDF page 143 / printed page 188: PD-MX30 also listed at 492 g under Weight (pair)",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/PD-MX30-1840/EV-PD-MX30-1840C.pdf",
+      "title": "Shimano DX PD-MX30 factory exploded view EV-1840C: exact model, right/left 9/16 × 20 TPI axle assemblies, S/L replacement pin sets and optional reflector unit",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/MX30B/SI-MX30B-001-ENG.pdf",
+      "title": "Shimano PD-MX30 technical service instructions SI-MX30B-001, December 2008: exact pedal model, replaceable pins and optional reflector set",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2007_LINE-UP_CHART.pdf#page=4",
+      "title": "Shimano 2007 Saint M800-family lineup, PDF page 4 / printed page 3: PD-MX30 explicitly listed alongside PD-M647 as a pedal option",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2007_LINE-UP_CHART.pdf#page=6",
+      "title": "Shimano 2007 Hone M600-family lineup, PDF page 6 / printed page 5: PD-MX30 explicitly listed alongside PD-M647 as a pedal option",
+      "retrieved_on": "2026-12-24"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "pedal_system": "Flat pedal",
+    "body_material": "Aluminum",
+    "body_finish": "Painted",
+    "axle_material": "Chromoly steel",
+    "sealed_mechanism": true,
+    "cartridge_axle": true,
+    "optional_reflector_model": "Y41B98010",
+    "pedal_thread": "BC 9/16 × 20 TPI"
+  }
+}

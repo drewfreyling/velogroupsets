@@ -1,0 +1,44 @@
+{
+  "id": "shimano-fd-5501-f",
+  "slug": "fd-5501-f",
+  "name": "105 double braze-on front derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-5500"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-5501-F",
+  "weight_g": 81,
+  "weight_description": "Manufacturer-listed 2005 average 81 g for the complete FD-5501-F braze-on front derailleur without a clamp adapter. The weight cell explicitly selects FD-5501-F from its shared band/braze-on column. Double chainrings and nine rear speeds; 15T front difference, 56T largest chainring and 43.5 mm chainline. The L/S column does not select a weighed finish. No band-mounted or earlier model weight is substituted.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/FD-5501-2174/EV-FD-5501-2174.pdf",
+    "title": "Shimano FD-5501-F complete 105 double front-derailleur assembly, braze-on version separately identified from band type; original manufacturer exploded view, PDF page 1",
+    "retrieved_on": "2026-12-21"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FD-5501-2174/EV-FD-5501-2174.pdf",
+      "title": "Shimano FD-5501-F complete 105 double front-derailleur assembly, braze-on version separately identified from band type; original manufacturer exploded view, PDF page 1",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=175",
+      "title": "Shimano 2005 Trade Sales Support Manual, PDF page 175 / printed page 187: exact FD-5501-F braze-on weight cell: 81 g, nine rear speeds, 15T front capacity, 56T maximum chainring and 43.5 mm chainline",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/59G0C/SI-59G0C-000-ENG.pdf",
+      "title": "Shimano service instructions SI-59G0C, PDF page 1: exact FD-5501 105 double system, 15T maximum front difference and 43.5 mm chainline",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "mount": "Braze-on",
+    "front_speeds": 2,
+    "rear_speeds": 9,
+    "capacity_teeth": 15,
+    "maximum_front_difference_teeth": 15,
+    "maximum_chainring_teeth": 56,
+    "chainline_mm": 43.5
+  }
+}

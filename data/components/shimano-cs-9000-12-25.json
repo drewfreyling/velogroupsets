@@ -1,0 +1,58 @@
+{
+  "id": "shimano-cs-9000-12-25",
+  "slug": "cs-9000-12-25",
+  "name": "Dura-Ace 11-speed cassette (12–25T)",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-dura-ace-9000",
+    "shimano-dura-ace-di2-9070"
+  ],
+  "type": "cassette",
+  "model_number": "CS-9000",
+  "weight_g": 189,
+  "weight_description": "Manufacturer-listed average 189 g for the complete CS-9000 11-speed 12–25T cassette, including lockring. The exact model and sprocket combination are identified in Shimano’s 2014–2015 specification handbook v2.0, dated 5 December 2014.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/CS-9000-3324/EV-CS-9000-3324B.pdf",
+    "title": "Shimano CS-9000 factory exploded view: exact cassette model, 12–25T assembly and lockring",
+    "retrieved_on": "2026-12-22"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/CS-9000-3324/EV-CS-9000-3324B.pdf",
+      "title": "Shimano CS-9000 factory exploded view: exact cassette model, 12–25T assembly and lockring",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=132",
+      "title": "Shimano 2014–2015 specification handbook v2.0, dated 5 December 2014, PDF page 132 / printed page 129: exact CS-9000 12–25T column, 11 sprockets, complete tooth sequence and 189 g manufacturer average",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=47",
+      "title": "Shimano manufacturer line-up, PDF page 47: Dura-Ace 9000, exact CS-9000 cassette and 12–25T option",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=48",
+      "title": "Shimano manufacturer line-up, PDF page 48: Dura-Ace Di2 9070, exact CS-9000 cassette and 12–25T option",
+      "retrieved_on": "2026-12-22"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "sprocket_range": "12–25T",
+    "sprockets_teeth": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      23,
+      25
+    ]
+  }
+}

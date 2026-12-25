@@ -36,6 +36,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=310",
       "title": "Shimano 2021 Trade Sales Support Manual, page 310: BB-7700, BB-7710 and BB-5500 hollow Octalink spindles and supported spindle/shell/thread configurations",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/1TG0H/SI-1TG0H-001-ENG.pdf",
+      "title": "Shimano BB-7700/BB-7703 service instructions SI-1TG0H-001, November 2007: exact spindle/shell references, distinct installation tools and BB-7700 bearing-cone adjustment procedure",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
@@ -52,6 +57,13 @@
     "available_spindle_shell_configurations": [
       "109.5 mm spindle; 68 mm shell; BC1.37",
       "109.5 mm spindle; 70 mm shell; M36"
-    ]
+    ],
+    "available_thread_standards": [
+      "BSA",
+      "Italian"
+    ],
+    "installation_tool": "TL-UN74-S and TL-FC31",
+    "bearing_type": "Ball and needle bearings",
+    "bearing_system": "Adjustable bearing-cone assembly"
   }
 }

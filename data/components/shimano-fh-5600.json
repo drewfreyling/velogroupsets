@@ -43,7 +43,15 @@
       9,
       10
     ],
-    "dish_mm": 8.8
+    "dish_mm": 8.8,
+    "axle_material": "Steel",
+    "sealed_hub": true,
+    "hub_seal_type": "Labyrinth and Contact",
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "cone_finish": "CBN",
+    "quick_release_lever_material": "Aluminum",
+    "freehub_body_material": "Steel"
   },
   "weight_excludes_skewers": true
 }

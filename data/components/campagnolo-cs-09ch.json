@@ -1,0 +1,25 @@
+{
+  "id": "campagnolo-cs-09ch",
+  "slug": "cs-09ch",
+  "name": "Chorus nine-speed MK2 steel cassette",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-chorus-9-speed"
+  ],
+  "type": "cassette",
+  "model_number": "CS-09CH",
+  "weight_g": 197,
+  "weight_description": "Manufacturer-listed nominal 197 g for the CS-09CH 9-speed cassette in 12–21T, selected by the 1999 group-table weight-reference footnote. The source row explicitly says without lockring; that exclusion is retained. Its weight carries only the nominal-range marker, without the titanium model’s asterisk for lockring inclusion. Other offered ranges are not the weighed reference.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=30",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 30: exact CS-09CH model and group row, 197 g; footnoted 12–21T reference, 9 speeds; source explicitly excludes lockring, nominal-range marker without the lockring-inclusion asterisk",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "sprocket_range": "12–21T"
+  }
+}

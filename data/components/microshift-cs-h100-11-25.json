@@ -1,0 +1,42 @@
+{
+  "id": "microshift-cs-h100-11-25",
+  "slug": "cs-h100-11-25",
+  "name": "10-speed 11–25T cassette",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-r10"
+  ],
+  "type": "cassette",
+  "model_number": "CS-H100",
+  "weight_g": 274,
+  "weight_description": "Manufacturer-listed 2026 weight for the complete CS-H100 10-speed 11–25T cassette, sprockets 11/12/13/14/15/17/19/21/23/25T: 274 g. Lockring inclusion is assumed under the catalogue guidelines.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=26",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 26 / printed page 48: R10 CS-H100 11–25T cassette, complete 10-sprocket sequence, chrome plated finish and 274 g reference",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=26",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 26 / printed page 48: R10 CS-H100 11–25T cassette, complete 10-sprocket sequence, chrome plated finish and 274 g reference",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "sprocket_range": "11–25T",
+    "sprockets_teeth": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      19,
+      21,
+      23,
+      25
+    ],
+    "finish": "Chrome plated"
+  }
+}

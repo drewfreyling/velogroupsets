@@ -38,6 +38,7 @@
     "compatible_rear_speeds": [
       9,
       10
-    ]
+    ],
+    "front_speeds": 3
   }
 }

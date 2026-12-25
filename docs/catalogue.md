@@ -1,5 +1,151 @@
 # Catalogue and UI foundation
 
+The [25 December mechanical road rear-derailleur review](shimano-mechanical-road-rear-details.md) fills 79 missing chain, construction, adjuster, cage-material, pulley and lower-largest-sprocket entries across eleven existing records. RD-4700-GS's conditional double/triple limits, known/null weights, identities and schemas are preserved.
+
+The [25 December road/GRX Di2 rear-derailleur review](shimano-road-gravel-di2-rear-details.md) fills 86 missing construction, material, pulley, connectivity, firmware and lower-largest-sprocket entries across nine existing models. Exact cage-material and bearing distinctions, weights, identities and schemas are preserved.
+
+The [25 December GRX crank review](shimano-grx-crank-details-and-weight-editions.md) fills 48 construction, material, finish, guard and bottom-bracket entries across eight existing records. It selects the newer dated FC-RX600-1 754 g, FC-RX600-10 821 g and FC-RX600-11 817 g references, retaining older figures and the existing schemas.
+
+The [25 December GRX front-derailleur review](shimano-grx-front-derailleur-details.md) fills 46 missing chain, swing, chainstay-angle, minimum-large-chainring, cage, control and capacity entries across seven existing records. Exact mechanical/Di2 differences, existing weights, source history and schemas are preserved.
+
+The [25 December GRX rear-derailleur review](shimano-grx-rear-derailleur-details.md) fills 41 missing construction, chain, adjuster, material, minimum-largest-sprocket and pulley entries across RD-RX812, RD-RX400, RD-RX820 and both RD-RX822 cage variants. Exact model differences, existing weights, source history and schemas are preserved.
+
+The [25 December crank/GRX follow-up](shimano-road-crank-grx-followup.md) fills 48 missing specifications across FC-4600, FC-4650, FC-3550, BB-MT500 and RD-RX810. It also corrects RD-RX810 to the 255 g printed in both its previously linked 2021 manual and the current handbook, using existing fields and schemas.
+
+The [25 December bottom-bracket edition review](shimano-bottom-bracket-weight-editions.md) adds SM-BB71-41B at 71 g, fills SM-BB4600 at 96 g and selects newer dated weights for SM-BB72-41B, BB-MT800 and BB-MT800-PA. It adds 25 bearing, material and fitting entries across thirteen models, retaining older figures and dates in the descriptions without schema changes.
+
+The [25 December road-cup and triple-crank review](shimano-road-cup-weights-triple-cranks.md) adds SM-BB6700 and SM-BB5700 at their published 89 g averages, plus the missing FC-4603 and FC-3503 triple cranksets. Their 41 specifications preserve distinct BCDs, speeds, fitting options and unknown crank weights using existing fields and schemas.
+
+The [25 December SM-BB4600 review](shimano-sm-bb4600-cup-unit.md) adds the missing Tiagra 4600 / Sora 3500 cup unit under its manufacturer model number, with paired shell/thread options, fitting tools and crank references. Its weight remains unknown; existing fields and schemas are preserved.
+
+The [24 December Tiagra triple review](shimano-tiagra-4500-triple-components.md) adds the missing FD-4503 and FC-4503 models with 28 sourced speed, capacity, gearing, BCD, chainline, construction and fitting entries. Both weights remain unknown; existing fields and schemas are preserved.
+
+The [24 December hub, brake-lever and Tiagra-cup review](shimano-road-mtb-brake-levers-tiagra-cups.md) fills 46 construction, geometry, lever-length and control specifications across seven existing Shimano models. It also adds the missing SM-FC4500 cup unit shared by Tiagra 4500 and Sora 3400, using existing fields and schemas.
+
+The [24 December road-seatpost and alternative-caliper review](shimano-road-seatpost-alternative-calipers.md) adds SP-R600 at 250 g and the missing BR-R560 / BR-R450 pairs, with 50 specification entries. It also fills seven BR-R650 construction details and four documented memberships, using existing fields and schemas.
+
+The [24 December Tiagra/Sora caliper inventory review](shimano-tiagra-sora-caliper-inventory.md) adds the missing BR-4500 and BR-3400 model-pair records and fills eighteen absent BR-3300/BR-4600 specifications. Manufacturer line-ups establish membership; exact lever, pad, material and fixing-nut references use existing fields and schemas.
+
+The [24 December road-caliper review](shimano-road-caliper-details-and-weight-bases.md) adds 63 missing specifications, expands pad/nut options and corrects BR-5700’s bumper flag. It also records the published BR-7900 293 g and BR-6700 317 g figures with explicitly inferred pair bases, following the owner’s clarification. Existing model identities, field names and schemas are preserved.
+
+The [24 December 7900/6700/4600 hub review](shimano-7900-6700-4600-hub-specifications.md) fills 103 missing dimension, axle, spoke-option, material, sealing and bearing entries across six existing road hubs. Edition-specific flange figures remain qualified; existing weights, identities, field names and schemas are preserved.
+
+The [24 December M970/M975 and road-hub review](shimano-m970-m975-hub-specifications.md) fills 77 missing construction, sealing, bearing, freehub and geometry entries across seven existing Shimano hubs. Exact model columns, unlabelled flange dimensions, existing known/null weights, field names and schemas are preserved.
+
+The [24 December Octalink fitting follow-up](shimano-octalink-fitting-followup.md) fills 39 missing construction, chainline, conditional spacer/shell and service-tool entries across five existing XTR, XT/LX and track bottom brackets. It also corrects BB-7710’s shell/thread availability to 68 mm BSA. Existing weights, identities, field names and schemas are preserved.
+
+The [24 December Shimano bottom-bracket fitting review](shimano-bottom-bracket-fitting.md) fills 50 missing fitting, bearing, spindle-option and service-tool entries across nine existing records. Conditional shell/thread combinations, existing known/null weights, field names and schemas are preserved.
+
+The [24 December Shimano road-pedal construction review](shimano-road-pedal-construction.md) fills 70 missing binding, axle, body, cleat, reflector, clearance and thread entries across five existing Dura-Ace and Ultegra records. Manufacturer-defined identities, existing weights, field names and schemas are preserved.
+
+The [24 December Shimano pedal review](shimano-dx-and-pedal-specifications.md) adds PD-MX30 at 492 g per pair, fills 58 missing specifications across five existing pedals and clarifies PD-6700’s newer dated 314 g reference. Exact models, documented Saint/Hone memberships, existing field names and schemas are preserved.
+
+The [24 December Shimano road-hub review](shimano-road-hub-construction-specifications.md) fills 99 missing dimension, axle, sealing, freehub, finish and spoke-option entries across nine existing models. Exact manufacturer revisions, previously recorded weights, field names and schemas are preserved.
+
+The [24 December Shimano hub specification follow-up](shimano-2006-hub-specification-followup.md) fills 134 missing dimensions, axle, freehub, mount, sealing, construction and model-option entries across eight existing hubs. Exact manufacturer columns, existing without-QR weights, identities, field names and schemas are preserved.
+
+The [23 December XTR/LX/Deore front-hub review](shimano-m960-m580-m530-hub-specifications.md) fills 34 missing dimensions, axle, sealing, material and model-option values across HB-M960, HB-M580 and HB-M530. Their existing without-QR weights, identities, field names and schemas are preserved.
+
+The [23 December XT hub review](shimano-xt-six-bolt-hub-review.md) adds the exact FH-M756-A rear hub at 426 g, HB-M756 with an explicitly unknown skewerless weight, and fourteen missing HB-M760 specifications. Manufacturer exclusions, model revisions and documented memberships use existing fields and schemas.
+
+The [23 December XTR bottom-bracket review](shimano-xtr-splined-bottom-bracket-weights.md) adds BB-M950 at 185 g and BB-M952 at 213 g, with sourced eight-spline interfaces and 5 mm engagement. Weighed spindle/shell/spacer configurations remain unspecified; existing data, fields and schemas are preserved.
+
+The [23 December Saint pedal and E-type BB review](shimano-saint-pedal-e-type-weights.md) adds the missing PD-MX80 and PD-M820 pedal pairs and BB-ES70-E bottom bracket. Published pin/washer exclusions and the shared BB family-average limitations are explicit; existing data, fields and schemas are preserved.
+
+The [crankset gearing consolidation](crankset-gearing-consolidation.md) merges 28 gearing-only entries into 14 existing model records. Cranksets list chainring combinations as options and select a sourced 50/34T weight reference, then 53/39T when unavailable. Prior gearing-review notes below describe historical source work; their separate gearing records have been consolidated. Existing model URLs remain canonical, retired gearing URLs redirect, and no fields or schemas are added.
+
+The [22 December road-cassette gearing review](shimano-road-cassette-gearing-weights.md) adds ten exact weight references across CS-9000, CS-5800, CS-7900 and CS-6700, with full sprocket sequences and documented groupset membership. Existing data, fields and schemas are preserved; conflicting later CS-6700 weight labels remain unresolved.
+
+The [22 December FC-08/FC-09 weight review](shimano-fc08-fc09-weights.md) adds five exact 170 mm references for two missing Shimano crank models, with sourced gearing, 110 mm BCD and bottom-bracket exclusions. Existing data records, fields and schemas are preserved.
+
+The [22 December earlier eleven-speed crank review](shimano-earlier-eleven-speed-crank-weights.md) adds ten exact 170 mm gearing/weight references for FC-9000, FC-6800 and FC-5800, each excluding the bottom bracket and identifying its 110 mm BCD. Every pre-existing record, field and schema is preserved.
+
+The [22 December road-crank gearing review](shimano-road-crank-gearing-weights.md) adds nine 170 mm weight configurations across Dura-Ace, Ultegra and 105, selects FC-R9100's newer dated 626 g 53/39T reference, and retains older publication figures for the reviewed R9100 and power-meter configurations. Existing fields and schemas are reused.
+
+The [22 December crank/control/front-mount follow-up](shimano-2012-crank-control-front-weights.md) adds four qualified weights: a calculated 767 g FC-M780 crankset-only reference, the original 227 g SL-M780-I pair, 148 g FD-M781-D and 125 g FD-M985-E2. Matched bottom-bracket inputs, mount and model revisions use existing fields and schemas.
+
+The [22 December original XTR/XT review](shimano-original-xtr-xt-2012-weights.md) adds eight exact weights: three on existing original RD-M980, RD-M780 and SL-M980 references, plus five distinct GS/SGS or original I-spec configurations. Later model revisions, existing identities, fields and schemas are preserved.
+
+The [21 December power-meter crank gearing review](shimano-power-crank-gearing-weights.md) adds six 170 mm 52/36T and larger-ring weight configurations for FC-R9100-P, FC-R9200-P, FC-R9200-PX and FC-R8100-P, with explicit bottom-bracket exclusions and 110 mm BCDs. Existing 50/34T records, real model numbers, fields and schemas are preserved.
+
+The [21 December 105 derailleur/brake review](shimano-105-2005-derailleur-brake-weights.md) adds separate RD-5501 SS/GS weights and limits, exact FD-5501-F/FD-5504-F braze-on references, and a complete BR-R550 cantilever brake pair. Existing fields and schemas are reused.
+
+The [21 December 105/Tiagra 2005 weight review](shimano-105-tiagra-2005-weights.md) adds six sourced crankset, hub, triple-bottom-bracket and brake-lever-pair references. Exact model revisions, 170 mm crank/ring configurations, BCDs and explicit skewer exclusions use existing fields and schemas.
+
+The [21 December Shimano Di2 front-weight review](shimano-di2-front-weight-references.md) fills FD-M9050 at 125 g and FD-M8070 at 134 g, and adds the distinct 112 g FD-M9070 double model. Exact direct-type references with fixing bolts/screws use existing fields and schemas.
+
+The [21 December Campagnolo cassette/chain review](campagnolo-1999-cassette-chain-weights.md) adds seven exact cassette models with footnote-defined tooth ranges and three chains with explicit 114-link weights. Shared memberships and the manufacturer’s lockring inclusions/exclusions use existing fields and schemas.
+
+The [21 December Mirage/Avanti weight review](campagnolo-mirage-avanti-1999-weights.md) adds nine exact crankset, derailleur and complete caliper-pair models, sharing the manufacturer-listed triple models across both groupsets. It also clarifies the existing 466 g Ergopower pair’s cable/casing inclusions, using existing fields and schemas.
+
+The [20 December period Campagnolo derailleur/caliper review](campagnolo-1999-derailleur-brake-weights.md) adds ten weighted rear/front derailleur and complete caliper-pair models, with exact mount references and sourced limits. It also corrects RD-09VL’s largest sprocket to the later published 28T, using existing fields and schemas.
+
+The [20 December additional 1999 Campagnolo review](campagnolo-1999-additional-weights.md) adds eleven qualified weights: four existing threaded/threadless headsets, three cranksets with explicit 170 mm/ring references and four complete Ergopower pairs with published cable/casing inclusions. Exact manufacturer codes, existing fields and schemas are preserved.
+
+The [20 December Record control-pair review](campagnolo-record-2002-control-weights.md) adds the 163 g SL00-BE10CG bar-end shifter set and 210 g BL01-RECGC standalone brake-lever pair. Manufacturer parts plates identify both controls in each set; existing fields and schemas are reused.
+
+The [20 December Record/Chorus brake follow-up](campagnolo-2002-brake-pair-weights.md#record-and-chorus-follow-up) adds four complete caliper-pair references: BR02-RED 308 g, BR00-RE 348 g, BR02-CHD 340 g and BR01-CH 380 g. Differentiated rear assemblies remain distinct from conventional dual-pivot sets, using existing fields and schemas.
+
+The [20 December Campagnolo 2002 brake review](campagnolo-2002-brake-pair-weights.md) fills Xenon’s existing 380 g pair reference and adds Centaur, Veloce and Mirage caliper sets at 376 g, 368 g and 380 g. Matching manufacturer parts drawings identify the factory pads and mounting hardware; existing fields and schemas are reused.
+
+The [20 December period-caliper review](shimano-period-caliper-pair-weights.md) fills BR-M966's 104 g front reference and adds BR-M975, BR-M800 and BR-M810 complete front/rear caliper-pair weights. It preserves the published fixing-bolt, pad and adapter conditions using existing fields and schemas.
+
+The [20 December Saint M800-generation follow-up](shimano-saint-m800-followup-weights.md) adds nine sourced weights across existing and newly catalogued rear derailleurs and hubs. It records two unresolved same-publication weight conflicts, fills FH-M800's explicit 32-hole reference and corrects the SS/GS front-chainring limits using existing fields and schemas.
+
+The [20 December Shimano control and Saint follow-up](shimano-dura-ace-control-saint-weights.md) fills four Dura-Ace shifter-pair weights and adds the documented 526 g FH-M805 rear hub. SL-M700 retains its newer 212 g pair reference with the older 214 g figure recorded. Existing fields and schemas are reused.
+
+The [20 December hub-weight clarification](shimano-hub-weight-exclusion-followup.md) accepts the documented axle/quick-release/lockring exclusion headings as complete hub without skewer references and fills eleven existing Shimano weights. Manufacturer exclusions, the HB-7710 rear lockring inclusion and unspecified weighed drillings remain explicit; existing fields and schemas are reused.
+
+The [20 December Sword additional-control review](microshift-sword-extra-control-weights.md) adds a calculated 496 g brake/dropper pair and BS-G10-R's manufacturer-listed 75 g single right-hand reference. Existing catalogue data and schemas are preserved.
+
+The [20 December short-reach R8/R9 and SL-R859 review](microshift-road-short-reach-pair-weights.md) adds four calculated 456 g double/triple control pairs and a directly published 225 g flat-bar pair. Existing catalogue data and schemas are preserved.
+
+The [20 December microSHIFT 1× road-control review](microshift-road-one-by-pair-weights.md) adds four complete R8/R9 pairs at a calculated 390 g each, with separate standard/short-reach references and brake-only left controls. All prior catalogue data and schemas are preserved.
+
+The [20 December Shimano Deore control-pair review](shimano-deore-pair-weight-followup.md) fills BL-MT60 at 310 g after correcting a source transcription and adds SL-M732's 182 g manufacturer set reference. Existing fields, schemas and component identities are preserved.
+
+The [19 December Mezzo seven/nine-speed review](microshift-mezzo-seven-nine-weights.md) adds seven qualified weights across four complete control pairs, two cassettes and one clamp front derailleur. Two documented range entries preserve the historical eight-speed identity; existing fields and schemas are reused.
+
+The [19 December Estes triple-pair weight review](microshift-estes-triple-pair-weights.md) adds three missing 3×7/8/9 control-pair references at a calculated 249 g each from explicit manufacturer side weights. Existing weights, identities and schemas are preserved.
+
+The [19 December Shimano/SENSAH front-mount follow-up](shimano-sensah-front-mount-followup.md) fills thirteen geometry, chain, action, routing, mount and control-function values across four existing records. It preserves weights, capacities and existing fields/schemas.
+
+The [19 December Shimano/SENSAH review](shimano-sensah-specifications-2026-12-19.md) fills fourteen chain-compatibility, sprocket-limit, construction, control, material and profile values across eight existing records. It preserves weights, conditional limits and existing fields/schemas.
+
+The [19 December microSHIFT MTB thumb/bar-end review](microshift-mtb-thumb-bar-end-pairs.md) adds four missing weighted control pairs with explicit double/triple front options and right index/friction modes. It distinguishes historical range membership from later non-group classification and reuses existing fields/schemas.
+
+The [19 December microSHIFT front-chainring review](microshift-front-chainring-limits-2018-followup.md) fills eight missing lower largest-chainring limits and records two band-model routing conflicts as unknown. It preserves weights, capacities and existing fields/schemas.
+
+The [19 December microSHIFT MTB control-mechanism review](microshift-mtb-control-mechanisms-followup.md) fills 42 bearing, cable-adjuster, cable-material, clamp and front-indexing values across nine existing controls. It preserves weights, configurations and existing fields/schemas.
+
+The [19 December microSHIFT MTB front-speed review](microshift-mtb-front-speeds-2018-followup.md) fills eight explicit front-speed configurations and three smallest-sprocket limits from exact manufacturer model headings and table columns. It preserves weights, newer limits and existing fields/schemas.
+
+The [19 December microSHIFT MTB geometry review](microshift-mtb-geometry-2018-followup.md) fills FD-M462D's model-specific limits and geometry, six missing largest-chainring lower limits and two RD-M85 front-speed option sets. It preserves all nine weights and records conflicting FD-M462D routing as unknown, using existing fields and schemas.
+
+The [19 December microSHIFT control-detail review](microshift-control-details-2026-followup.md) fills 22 indicator, trimming and indexed-shifting specifications across twelve existing pairs and selects TS71-8's newer 282 g manufacturer pair reference. It retains older figures and reuses existing fields and schemas.
+
+The [19 December microSHIFT road front-speed review](microshift-road-front-speeds-2026-followup.md) fills eleven explicitly documented double/triple counts and updates the standard SB-R402K/SB-R403K pairs to their newer calculated 456 g references. It preserves older figures, reach variants and existing fields/schemas.
+
+The [19 December microSHIFT rear-derailleur review](microshift-rear-limits-2026-followup.md) fills five missing lower largest-sprocket limits, refreshes dated Marvo/Centos limits and selects RD-R55S's newer 194 g reference. It retains historical figures, unresolved range endpoints and model-code distinctions, using existing fields and schemas.
+
+The [19 December microSHIFT Mezzo front-derailleur review](microshift-mezzo-fronts-2026-followup.md) adds four weighted double models with geometry and chainlines, and fills two existing triples' published chainline options. Conditional/conflicting capacities remain documented unknowns; existing fields and schemas are reused.
+
+The [18 December microSHIFT Mezzo review](microshift-mezzo-2026-followup.md) adds eight weighted components and three documented memberships for existing cassettes, while retaining the eight-speed groupset identity. All fields and schemas are reused; missing derailleur limits remain explicit unknowns.
+
+The [18 December microSHIFT Centos 11/Mezzo review](microshift-centos11-2026-followup.md) adds nine weighted configurations, updates SB-R512B to its newer calculated 494 g pair reference and fills two FD-M30 dimensions. It preserves older citations and reuses existing fields and schemas.
+
+The [18 December microSHIFT R8 review](microshift-r8-2026-followup.md) adds four weighted control pairs and seven cassette configurations, and fills RD-R32S's 25T minimum permitted largest sprocket. It reuses existing fields and schemas, preserving previous weights and identities.
+
+The [18 December microSHIFT Centos/front-derailleur follow-up](microshift-centos-2026-followup.md) adds five weighted configurations, updates the SB-R502B pair to its newer calculated 494 g reference and fills five existing front-derailleur dimensions. It preserves prior citations and reuses existing fields and schemas.
+
+The [18 December microSHIFT R9/R10 review](microshift-road-2026-followup.md) adds six weighted control pairs and five cassette configurations, plus four documented memberships for existing cassettes. It reuses existing fields and schemas, preserving all previous component details.
+
+The [18 December microSHIFT Estes review](microshift-estes.md) adds the manufacturer-documented MTB range and eight components, including seven qualified weights. Its blank RD-M200L weight and undocumented limits remain unknown; existing fields and schemas are reused.
+
+The [18 December microSHIFT Sword follow-up](microshift-sword-2026-followup.md) adds two weighted 11–38T cassettes and two precisely identified control pairs, updates RD-G7005M to 308 g from the newest dated catalogue, and documents RD-G7025L’s conflicting capacity as unknown. Existing fields and schemas are preserved.
+
+The [18 December threaded-headset and Athena inventory review](campagnolo-1998-threaded-headsets.md) adds three exact 1998 headset models with sourced dimensions and fills five Athena nine-speed memberships. It retains unknown weights and the distinction between conflicting Mirage model codes, using existing fields and schemas.
+
 The [18 December threadless-headset and Athena review](campagnolo-threadless-headsets.md) adds three headset models, one with a 117 g manufacturer reference, fills three 52T triple front-derailleur limits and adds four documented Athena options. It preserves existing fields and schemas.
 
 The [18 December Racing Triple follow-up](campagnolo-racing-triple-followup.md) adds three weighted clamp-on models with 22T front capacity and updates FD-11SRA3 to its newer 100 g manufacturer reference. Those initially unresolved annotated chainring limits are addressed by the additional unannotated product catalogue reviewed above; existing fields and schemas are preserved.
@@ -146,7 +292,9 @@ The weight description identifies the weighed configuration: crank length and ch
 
 **All front and rear hub weights exclude skewers.** Hub records additionally require `weight_excludes_skewers: true`; false/missing values fail validation. Include the hub's identifying configuration in `weight_description` and ensure the source supports the weight without skewers. Do not copy a skewer-inclusive weight or estimate an undocumented skewer deduction. The UI states the exclusion beside a known hub weight. For a rear hub with unknown weight, the flag expresses the requirement for a future weight, and the UI says “Any weight added must exclude skewers.”
 
-The [Shimano hub specification review](shimano-hub-specifications.md) fills 219 gaps across 24 existing hubs and adds HB-R7000, FH-R7000, HB-R7070 and FH-R7070 to 105 R7000. It records source-specific spoke options, axle/spacing and flange dimensions, preserves FH-9000's conditional geometry, and keeps new unknown weights separate from those specifications.
+Under the owner's 20 December 2026 clarification, manufacturer headings excluding axle, quick release and lockring, the equivalent front/track “w/o axle and lock ring” heading, and axle-excluded figures with an applicable without-QR footnote qualify as complete hub without skewer references. Retain their exact exclusions in the description and existing `specifications.weight_exclusions`, honour model-specific inclusions over a general heading, and use the published figure unchanged. This acceptance convention does not reinterpret which physical parts the manufacturer calls an axle. See the [hub weight guidelines](weights-guidelines.md#hubs) and [eleven resolved weights](shimano-hub-weight-exclusion-followup.md).
+
+The [Shimano hub specification review](shimano-hub-specifications.md) fills 219 gaps across 24 existing hubs and adds HB-R7000, FH-R7000, HB-R7070 and FH-R7070 to 105 R7000. It records source-specific spoke options, axle/spacing and flange dimensions, preserves FH-9000's conditional geometry, and originally kept unknown weights separate from those specifications. The [hub-weight clarification](shimano-hub-weight-exclusion-followup.md) later resolves eight of those road-hub weights.
 
 Each manufacturer declares an official `website_url`. When present, technical documents use HTTPS on that hostname (ignoring a leading `www.`) or one of its subdomains. The approved historical exception is reviewed original Campagnolo 1985/1987/1989 brochures and 1994/1997 spare-parts pages preserved by Disraeli Gears, plus the exact 1982 Olympic catalogue PDF hosted by Campy Only and the ten original publication paths listed in the [Campagnolo coverage audit](campagnolo-component-coverage.md#exact-archived-publications-reviewed); see the [Record source policy](campagnolo-record.md#approved-archived-manufacturer-documents). The validator limits that exception to Campagnolo and those exact publication page/scan paths. Unreviewed retailer/mirror paths, lookalike suffixes and credential-bearing URLs are rejected. Contributor review must verify domain ownership, that the document covers the exact component, and that the cited page supports the weight/description; offline validation cannot establish these facts. Manufacturer-owned specification pages or PDFs are valid; a generic homepage is not a technical specification. External CDNs need an explicit future ownership/validation design rather than weakening this rule.
 
@@ -159,6 +307,8 @@ The [comparison tool](comparison.md) selects up to four canonical components acr
 The start year is the documented introduction/availability year, not an inferred marketing model year. End years are not collected or displayed. Existing starts and stable IDs are preserved when migrating from the former range field. Optional `generation` remains a descriptive label, separate from the manufacturer’s model number. Manufacturer pages list groupsets by ascending start year, then by name for ties.
 
 Cranksets record a sourced BCD in `specifications.bolt_circle_diameter_mm` or `bolt_circle_diameters_mm` (one or multiple positive diameters in millimetres). Use `chainring_mount` for explicitly documented direct-mount or riveted designs instead of inventing a diameter. Unknown BCD stays omitted/null and is shown as “Not yet sourced”. This is independent of weight qualification. The [Shimano crankset BCD source review](shimano-crankset-bcd.md) documents a further 63 model-specific dimensions. Its [handbook and drawing follow-up](shimano-crankset-dimensions-follow-up.md) adds another 31. See the [crankset guidelines](weights-guidelines.md#cranksets) for configuration and source requirements.
+
+Crankset chainring combinations belong in the existing `available_chainring_combinations` list, not separate components. Select a compliant 50/34T weight reference first, then 53/39T; if neither has a qualified weight, retain another actual reference or null. `chainrings_teeth` identifies the selected weight configuration, while the options list describes the model's sourced choices. Validation rejects duplicate manufacturer/model cranksets unless both records establish a distinct physical variant, such as arm length, ring shape, geometry or a power meter. Missing metadata and differences in source/weight/option inventories do not qualify as physical variants. The owner-authorized [23 December consolidation](crankset-gearing-consolidation.md) preserves 14 canonical model identities and reserves 28 former IDs/slugs as aliases; old component-page and static detail-API URLs permanently redirect to the model. Canonical API collections, search, comparison choices and sitemap entries contain the model once. This is a narrow exception to preserving the retired gearing identities; the schema is unchanged.
 
 The [Shimano MTB crankset geometry review](shimano-mtb-crankset-geometry.md) fills 118 specification gaps across 39 existing models: chainlines, Q-factors, manufacturer chain references and rear-speed applications. Distinct single/double/Boost columns retain their own geometry, and FC-M5100-1 preserves its explicit 10/11-speed options. Existing weights and their configurations remain unchanged.
 

@@ -1,0 +1,62 @@
+{
+  "id": "shimano-bb-es70-e",
+  "slug": "bb-es70-e",
+  "name": "Deore XT / LX E-type splined bottom bracket",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m750",
+    "shimano-deore-lx-m570"
+  ],
+  "type": "bottom-bracket",
+  "model_number": "BB-ES70-E",
+  "weight_g": 255,
+  "weight_description": "Manufacturer-listed 255 g shared average for the BB-ES70 / BB-ES70-E splined bottom-bracket assemblies, explicitly including the E-type model column. The table offers 113 mm and 118 mm E-type spindle options but does not identify the weighed length, shell width or thread. This is the published model-family reference rather than a specific spindle-length measurement.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2000_Shimano_Trade_Sales_Support_Manual.pdf#page=22",
+    "title": "Shimano 2000 Trade Sales Support Manual, PDF page 22 / printed page 20: BB-ES70 / BB-ES70-E shared 255 g weight cell, splined crank assemblies, E-type identification, spindle/shell options and Deore XT/LX columns",
+    "retrieved_on": "2026-12-23"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2000_Shimano_Trade_Sales_Support_Manual.pdf#page=22",
+      "title": "Shimano 2000 Trade Sales Support Manual, PDF page 22 / printed page 20: BB-ES70 / BB-ES70-E shared 255 g weight cell, splined crank assemblies, E-type identification, spindle/shell options and Deore XT/LX columns",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/F650D/SI-F650D-000-00-ENG.pdf",
+      "title": "Shimano XT/LX front-drive service instructions SI-F650D, June 2000: separate BB-ES70 / BB-ES70E spindle, shell, thread and chainline columns; FC-M751/571 references; distinct standard and E-type installation tools",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BB-ES70-1889/EV-BB-ES70-1889A.pdf",
+      "title": "Shimano factory exploded view EV-BB-ES70-1889A, March 2001: explicitly names BB-ES70 and BB-ES70-E, sealed cartridge body, model-specific English/Italian adapters and TL-UN74-S tool",
+      "retrieved_on": "2026-12-24"
+    }
+  ],
+  "specifications": {
+    "interface": "Splined",
+    "bottom_bracket_type": "E-type cartridge",
+    "available_spindle_lengths_mm": [
+      113,
+      118
+    ],
+    "available_shell_widths_mm": [
+      68,
+      73
+    ],
+    "hollow_spindle": true,
+    "adapter_material": "Aluminum",
+    "available_thread_standards": [
+      "BSA"
+    ],
+    "installation_tool": "TL-UN70 and TL-UN74-S (E-type installation)",
+    "available_spindle_shell_configurations": [
+      "113 mm spindle; 68 mm shell; BC 1.37 × 24 TPI; E-type",
+      "118 mm spindle; 73 mm shell; BC 1.37 × 24 TPI; E-type"
+    ],
+    "spindle_chainline_configurations": [
+      "113 mm spindle: 47.5 mm chainline",
+      "118 mm spindle: 50 mm chainline"
+    ]
+  }
+}

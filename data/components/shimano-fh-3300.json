@@ -41,6 +41,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=124",
       "title": "Shimano 2008 manufacturer specifications, PDF/printed p. 124: exact FH-3300 column, spoke-hole options, axle/spacing and flange dimensions",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=124",
+      "title": "Shimano 2008 specification table dated 12 February 2007, PDF/printed page 124: exact FH-3300 column: steel axle/freehub body, single-contact sealing, machined aluminum shell and aluminum QR lever; Tiagra labyrinth sealing, anodized shell and CBN finish are not transferred",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
@@ -58,7 +63,14 @@
       8,
       9
     ],
-    "dish_mm": 8.7
+    "dish_mm": 8.7,
+    "axle_material": "Steel",
+    "sealed_hub": true,
+    "hub_seal_type": "Single Contact",
+    "freehub_body_material": "Steel",
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Machined",
+    "quick_release_lever_material": "Aluminum"
   },
   "weight_excludes_skewers": true
 }

@@ -1,0 +1,68 @@
+{
+  "id": "shimano-sm-fc4500",
+  "slug": "sm-fc4500",
+  "name": "Tiagra HOLLOWTECH II bottom-bracket cup unit",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-tiagra-4500",
+    "shimano-sora-3400"
+  ],
+  "type": "bottom-bracket",
+  "model_number": "SM-FC4500",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete SM-FC4500 external bottom-bracket cup unit with its inner cover. The reviewed manufacturer references identify the model and 68 mm BSA / 70 mm Italian shell/thread options without a separate numeric cup-unit weight; no weighed shell/thread variant is selected.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=123",
+    "title": "Shimano 2008 specification handbook, PDF/printed page 123: table dated 12 February 2007, exact Tiagra SM-FC4500 model, HOLLOWTECH II construction, applicable FC-4500/4503/4550/R600/R550/R553 cranksets and paired 68 mm BC1.37 / 70 mm M36 shell options",
+    "retrieved_on": "2026-12-24"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=123",
+      "title": "Shimano 2008 specification handbook, PDF/printed page 123: table dated 12 February 2007, exact Tiagra SM-FC4500 model, HOLLOWTECH II construction, applicable FC-4500/4503/4550/R600/R550/R553 cranksets and paired 68 mm BC1.37 / 70 mm M36 shell options",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_LINE-UP_CHART.pdf#page=24",
+      "title": "Shimano 2008 manufacturer line-up, PDF page 24 / printed page 23: SM-FC4500 BB cup unit explicitly listed with Tiagra 4500 double/triple cranksets",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_LINE-UP_CHART.pdf#page=25",
+      "title": "Shimano 2008 manufacturer line-up, PDF page 25 / printed page 24: the same SM-FC4500 BB cup unit explicitly listed with Sora 3400 FC-3450 and FC-3403 options",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/0092A/SI-0092A-002-ENG.pdf",
+      "title": "Shimano SI-0092A-002 road two-piece-crank bottom-bracket instructions, October 2010, manufacturer-indexed for SM-FC4500: paired 68 mm / 1.37 × 24 TPI and 70 mm / M36 × 24 TPI, inner cover and TL-FC32/36 adapter installation; triple spacer/ring supplied with the crankset",
+      "retrieved_on": "2026-12-24"
+    }
+  ],
+  "specifications": {
+    "interface": "HOLLOWTECH II external bearing cups",
+    "bottom_bracket_type": "Threaded external cups",
+    "available_shell_widths_mm": [
+      68,
+      70
+    ],
+    "available_thread_standards": [
+      "BSA",
+      "Italian"
+    ],
+    "assembly_options": [
+      "68 mm shell; BC 1.37 × 24 TPI",
+      "70 mm shell; M36 × 24 TPI"
+    ],
+    "installation_tool": "TL-FC32 / TL-FC36",
+    "reference_cranksets": [
+      "FC-4500",
+      "FC-4503",
+      "FC-4550",
+      "FC-3450",
+      "FC-3403",
+      "FC-R600",
+      "FC-R550",
+      "FC-R553"
+    ]
+  }
+}

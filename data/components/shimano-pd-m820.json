@@ -1,0 +1,57 @@
+{
+  "id": "shimano-pd-m820",
+  "slug": "pd-m820",
+  "name": "Saint SPD pedal pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-saint-m820"
+  ],
+  "type": "pedals",
+  "model_number": "PD-M820",
+  "weight_g": 546,
+  "weight_description": "Manufacturer-listed average 546 g for the left/right PD-M820 SPD pedal pair, excluding traction pins and washers. The 2021 Trade Sales Support Manual explicitly labels this configuration in its Average Weight (pair) row. Its model note lists a 1.0 mm cleat spacer as included; cleat inclusion in the weighed figure is not stated. The older 2017–2018 handbook v2.8, dated 6 February 2018, lists 568 g without identifying the same pin/washer exclusions; that differently identified reference is not used to estimate hardware weights.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/PD-M820-4233/EV-PD-M820-4233.pdf",
+    "title": "Shimano PD-M820 factory exploded view: exact Saint SPD model, left/right assemblies, traction pins and washers",
+    "retrieved_on": "2026-12-23"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/PD-M820-4233/EV-PD-M820-4233.pdf",
+      "title": "Shimano PD-M820 factory exploded view: exact Saint SPD model, left/right assemblies, traction pins and washers",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=342",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed page 342: exact PD-M820 Average Weight (pair) cell, 546 g (w/o pins & washers); model note identifies the included 1.0 mm cleat spacer",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=189",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed page 189: exact PD-M820 product, 546 g without pins and four height-adjustable pins per side; the adjacent 568 g belongs to PD-M647",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=45",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed page 45: Saint M820 range explicitly lists PD-M820",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=220",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF page 220 / printed page 217: earlier PD-M820 568 g pair reference without the later pin/washer exclusions; not substituted for the explicitly stripped 2021 reference",
+      "retrieved_on": "2026-12-23"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "pedal_system": "SPD",
+    "weight_exclusions": [
+      "Traction pins",
+      "Washers"
+    ],
+    "pins_per_side": 4,
+    "pins_adjustable": true,
+    "sealed_mechanism": true,
+    "cartridge_axle": true
+  }
+}

@@ -11,15 +11,37 @@
   "weight_g": null,
   "weight_description": "A configuration-specific weight has not yet been sourced.",
   "technical_document": {
-    "url": "https://si.shimano.com/en/pdfs/ev/FC-7800-C-2798/EV-FC-7800-C-2798C.pdf",
-    "title": "Shimano FC-7800-C exploded view and replacement parts",
-    "retrieved_on": "2026-11-08"
+    "url": "https://si.shimano.com/en/pdfs/si/0076A/SI-0076A-002-ENG.pdf",
+    "title": "Shimano service instructions SI-0076A-002, January 2009: explicitly names SM-BB7900, SM-FC7801 and SM-FC7800; paired 68 mm / 1.37 × 24 TPI and 70 mm / M36 × 24 TPI specifications, external adapters and TL-FC32/36 installation tools",
+    "retrieved_on": "2026-12-24"
   },
   "sources": [
     {
       "url": "https://si.shimano.com/en/pdfs/ev/FC-7800-C-2798/EV-FC-7800-C-2798C.pdf",
       "title": "Shimano FC-7800-C exploded view and replacement parts",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/0076A/SI-0076A-002-ENG.pdf",
+      "title": "Shimano service instructions SI-0076A-002, January 2009: explicitly names SM-BB7900, SM-FC7801 and SM-FC7800; paired 68 mm / 1.37 × 24 TPI and 70 mm / M36 × 24 TPI specifications, external adapters and TL-FC32/36 installation tools",
+      "retrieved_on": "2026-12-24"
     }
-  ]
+  ],
+  "specifications": {
+    "interface": "HOLLOWTECH II",
+    "bottom_bracket_type": "Threaded external cups",
+    "available_shell_widths_mm": [
+      68,
+      70
+    ],
+    "available_thread_standards": [
+      "BSA",
+      "Italian"
+    ],
+    "assembly_options": [
+      "68 mm shell; BC 1.37 × 24 TPI",
+      "70 mm shell; M36 × 24 TPI"
+    ],
+    "installation_tool": "TL-FC32 / TL-FC36"
+  }
 }

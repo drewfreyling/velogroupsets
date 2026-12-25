@@ -1,0 +1,43 @@
+{
+  "id": "campagnolo-rd-19ch",
+  "slug": "rd-19ch",
+  "name": "Chorus nine-speed rear derailleur",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-chorus-9-speed"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-19CH",
+  "weight_g": 243,
+  "weight_description": "Manufacturer-listed 1999 reference: 243 g for the complete RD-19CH nine-speed short-cage rear derailleur. The exact 1998 technical row agrees at 243 g and identifies its cage class. The published limits are 27T total capacity and a 26T largest sprocket; independent smallest-sprocket and front-chainring-difference limits remain unspecified.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201999%20-%20Part%20B.pdf#page=2",
+    "title": "Original Campagnolo 1999 spare-parts catalogue part B, PDF page 2 / printed page 25: RD-19CH complete nine-speed rear derailleur; exact standard/triple assembly identity",
+    "retrieved_on": "2026-12-20"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201999%20-%20Part%20B.pdf#page=2",
+      "title": "Original Campagnolo 1999 spare-parts catalogue part B, PDF page 2 / printed page 25: RD-19CH complete nine-speed rear derailleur; exact standard/triple assembly identity",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=30",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 30: RD-19CH, 243 g, 27T total capacity and 26T largest sprocket",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.campyonly.com/images/catalogs/1998/1998_tech_specs.pdf#page=17",
+      "title": "Original Campagnolo 1998 technical specifications, PDF page 17 / printed page 15: exact RD-19CH, 243 g and manufacturer short-cage heading",
+      "retrieved_on": "2026-12-20"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "cage": "Short",
+    "total_capacity_teeth": 27,
+    "maximum_sprocket_teeth": 26,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null
+  }
+}

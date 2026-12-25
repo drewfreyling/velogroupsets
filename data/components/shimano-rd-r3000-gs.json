@@ -34,6 +34,13 @@
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": 20,
     "cage": "GS",
-    "reference_configuration": "Manufacturer specification-table reference."
+    "reference_configuration": "Manufacturer specification-table reference.",
+    "minimum_largest_sprocket_teeth": 28,
+    "construction": "Double servo",
+    "compatible_chain": "HG 9-speed",
+    "cable_adjuster": true,
+    "cage_material": "Steel",
+    "guide_pulley_teeth": 11,
+    "tension_pulley_teeth": 11
   }
 }

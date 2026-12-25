@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "SL-M980",
-  "weight_g": null,
-  "weight_description": "Complete left/right original SL-M980 control pair. Weight not yet sourced for this revision: later SL-M980-A and SL-M980-B handbook figures describe different revisions and mounting options.",
+  "weight_g": 196,
+  "weight_description": "Manufacturer-listed 196 g for the complete original SL-M980 band-clamp left/right RAPIDFIRE Plus shifter set, selectable 2/3-speed front and 10-speed rear. The 2012 Trade-Sales Manual gives this per-model set figure; the factory drawing identifies both lever units. It is accepted as the pair weight, not doubled. Cable/housing inclusion is unspecified. Later SL-M980-A and SL-M980-B-I revisions retain their separate weights.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/SL-M980-3083/EV-SL-M980-3083.pdf",
     "title": "SL-M980 Shimano manufacturer exploded view: model, series and complete assembly",
@@ -20,9 +20,26 @@
       "url": "https://si.shimano.com/en/pdfs/ev/SL-M980-3083/EV-SL-M980-3083.pdf",
       "title": "SL-M980 Shimano manufacturer exploded view: model, series and complete assembly",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=31",
+      "title": "Shimano 2012 Trade-Sales Manual, PDF/printed page 31: original SL-M980 and SL-M980-I complete control-set weights; RD-M980 and RD-M985 separate GS/SGS weights and capacities in the XTR range",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=15",
+      "title": "Shimano 2012 specification handbook, PDF page 15 / printed page 14, dated 1 February 2011: exact SL-M980 and SL-M980-I left/right 2-or-3-speed front / 10-speed rear sets and I-spec distinction",
+      "retrieved_on": "2026-12-22"
     }
   ],
   "specifications": {
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "front_speeds": [
+      2,
+      3
+    ],
+    "rear_speeds": 10,
+    "mounting_system": "Band clamp",
+    "control_type": "RAPIDFIRE PLUS"
   }
 }

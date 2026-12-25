@@ -1,5 +1,7 @@
 # Campagnolo threadless headsets — 18 December 2026
 
+**20 December follow-up:** the [additional 1999 review](campagnolo-1999-additional-weights.md) fills HS-01REHD at **110 g** and HS-01CHHD at **119 g** from their exact manufacturer model rows and matching 1-inch / 24.5 mm configurations. The table below records the earlier review’s source findings.
+
 Three omitted complete headset codes are added using existing fields. The original manufacturer's specifications and parts plates distinguish these assemblies from each other and from the later HS00 models.
 
 | Model | Documented range | Weight | Reference dimensions |
@@ -14,7 +16,7 @@ The original **1997 Technical Specifications V2**, member `1997CampagnoloTechnic
 
 The [1998 technical specifications, PDF page 5 / printed page 3](https://www.campyonly.com/images/catalogs/1998/1998_tech_specs.pdf#page=5), separately identify HS-01REHD and HS-01CHHD. Both have a **24.5 mm** stack, **5/32-inch upper bearing balls** and **3/16-inch lower bearing balls**, plus the documented diameters. Their exact complete assemblies appear in the original [Record parts plate, PDF page 6 / printed page 2](https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=6) and [Chorus plate, PDF page 8 / printed page 4](https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=8). The parts publication already has [primary-document archive approval](campagnolo-component-coverage.md#exact-archived-publications-reviewed). These cached PDFs retain their 12 December retrieval dates.
 
-The original **1998 product catalogue**, archive member **`1998CampagnoloCatalogue.pdf`**, **PDF spread 30**, explicitly lists each later headset as an optional component of its respective nine-speed range. No weight is supplied in these reviewed tables; both records therefore use `weight_g: null`. Neither receives the 1997 HS-01HD weight nor a later HS00 weight.
+The original **1998 product catalogue**, archive member **`1998CampagnoloCatalogue.pdf`**, **PDF spread 30**, explicitly lists each later headset as an optional component of its respective nine-speed range. No weight is supplied in those 1998 tables. The subsequent [1999 review](campagnolo-1999-additional-weights.md) supplies the exact models’ 110 g and 119 g references; neither receives the 1997 HS-01HD weight nor a later HS00 weight.
 
 The archive directory was fetched on 18 December. The cached product catalogue matches the exact member's **43,818,769-byte size** and **CRC32 3632448830**; the cached 1997 technical PDF also matches its archive entry. This is a review of original manufacturer publications preserved by an archive, not a newly dated manufacturer edition or a fresh download of the complete product PDF. The supplementary product citation records this verification date and the exact member name. No new primary-document archive exception is introduced.
 

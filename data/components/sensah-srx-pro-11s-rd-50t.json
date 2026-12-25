@@ -16,6 +16,11 @@
       "url": "https://web.archive.org/web/20250624140346/https://www.sensahsmart.com/productinfo/3149390.html",
       "title": "Archived original SENSAH manufacturer product page: SRX PRO 11S RD: 50T maximum sprocket, aluminium long guide plates, 355 g and 1:1 shifting technology",
       "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://web.archive.org/web/20250624140346/https://www.sensahsmart.com/productinfo/3149390.html",
+      "title": "SENSAH original manufacturer SRX PRO 11S RD product page, archived June 2025: explicit Innovative Lower profile design; exact 355 g / 50T reference",
+      "retrieved_on": "2026-12-12"
     }
   ],
   "specifications": {
@@ -27,6 +32,7 @@
     "cage": "Long",
     "cage_material": "Aluminum",
     "cable_pull_ratio": "1:1",
-    "chain_retention": "Adjustable stabilizer"
+    "chain_retention": "Adjustable stabilizer",
+    "profile": "Low profile"
   }
 }

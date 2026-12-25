@@ -1,0 +1,60 @@
+{
+  "id": "shimano-fd-m781-d",
+  "slug": "fd-m781-d",
+  "name": "Deore XT triple direct-mount front derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m780"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-M781-D",
+  "weight_g": 148,
+  "weight_description": "Manufacturer-listed average 148 g for the original FD-M781-D direct-mount, down-swing 3×10-speed front derailleur, with dual-pull cable routing. The 2012 product page and exact specification-table column agree. Fixing-hardware inclusion is unspecified; no hardware adjustment is made. The later FD-M781-A-D revision retains its separate reference.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/FD-M781-3169/EV-FD-M781-3169.pdf",
+    "title": "Shimano EV-FD-M781-3169: original FD-M781-D direct-attachment silver/black complete assemblies, distinct from the band-mounted FD-M781",
+    "retrieved_on": "2026-12-22"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FD-M781-3169/EV-FD-M781-3169.pdf",
+      "title": "Shimano EV-FD-M781-3169: original FD-M781-D direct-attachment silver/black complete assemblies, distinct from the band-mounted FD-M781",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=43",
+      "title": "Shimano 2012 Trade-Sales Manual, PDF/printed page 43: original FD-M781-D direct-mount triple front derailleur, 148 g",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=241",
+      "title": "Shimano 2012 Trade-Sales Manual, PDF/printed page 241: exact FD-M781-D column, 148 g, 3x10, direct mount, 18T capacity, 42T maximum, 50 mm chainline and dual pull",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/5N30A/SI-5N30A-001-00-ENG.pdf",
+      "title": "Shimano SI-5N30A: FD-M781-D direct attachment, 18T front capacity, 10T top-to-middle difference, 50 mm chainline and original Deore XT system",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=14",
+      "title": "Shimano 2012–2013 specification handbook v1.8, PDF page 14 / printed page 13: exact original FD-M781-D direct-mount triple column, 148 g; distinct from later FD-M781-A-D",
+      "retrieved_on": "2026-12-22"
+    }
+  ],
+  "specifications": {
+    "mount": "Direct mount",
+    "front_speeds": 3,
+    "rear_speeds": 10,
+    "swing_type": "Down swing",
+    "total_capacity_teeth": 18,
+    "maximum_front_difference_teeth": 18,
+    "maximum_chainring_teeth": 42,
+    "chainline_mm": 50,
+    "cable_route": "Dual pull",
+    "chainstay_angle_range_degrees": [
+      66,
+      69
+    ]
+  }
+}

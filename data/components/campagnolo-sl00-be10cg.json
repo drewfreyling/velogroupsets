@@ -1,0 +1,35 @@
+{
+  "id": "campagnolo-sl00-be10cg",
+  "slug": "sl00-be10cg",
+  "name": "Record ten-speed bar-end shifter pair",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-record-10-speed"
+  ],
+  "type": "shifters",
+  "model_number": "SL00-BE10CG",
+  "weight_g": 163,
+  "weight_description": "Manufacturer-listed 163 g for the complete left/right SL00-BE10CG ten-speed bar-end shifter pair in the 2002 Record table. The matching factory parts plate shows the front-control and indexed rear-control assemblies together under this model code. This is the catalogue set reference; cable and casing inclusion is unspecified.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202002.pdf#page=51",
+    "title": "Original Campagnolo 2002 spare-parts catalogue, PDF page 51 / printed page 45: SL00-BE10CG complete paired control assemblies",
+    "retrieved_on": "2026-12-20"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202002.pdf#page=51",
+      "title": "Original Campagnolo 2002 spare-parts catalogue, PDF page 51 / printed page 45: SL00-BE10CG complete paired control assemblies",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2002_Campagnolo%20product%20catalogue.pdf#page=33",
+      "title": "Original Campagnolo 2002 product catalogue, PDF spread 33 / printed page 65: Record SL00-BE10CG control-set reference, 163 g",
+      "retrieved_on": "2026-12-20"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "rear_speeds": 10,
+    "control_type": "Bar end shifter"
+  }
+}

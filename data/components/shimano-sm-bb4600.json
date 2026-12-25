@@ -1,0 +1,79 @@
+{
+  "id": "shimano-sm-bb4600",
+  "slug": "sm-bb4600",
+  "name": "Road HOLLOWTECH II bottom-bracket cup unit",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-tiagra-4600",
+    "shimano-sora-3500"
+  ],
+  "type": "bottom-bracket",
+  "model_number": "SM-BB4600",
+  "weight_g": 96,
+  "weight_description": "Manufacturer-listed average: 96 g for the complete SM-BB4600 threaded HOLLOWTECH II bottom-bracket cup assembly, from the 2014–2015 specification handbook v2.0 dated 5 December 2014. The table offers 68 mm BSA and 70 mm Italian options without identifying the weighed shell/thread variant. The earlier 2013–2014 handbook leaves its weight cells blank.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/si/1MG0A/SI-1MG0A-001-ENG.pdf",
+    "title": "Shimano SI-1MG0A-001 Tiagra front-chainwheel service instructions: explicitly named SM-BB4600 for FC-4600/4603/4650 and FC-R563/R565, paired 68 mm / 1.37 × 24 TPI and 70 mm / M36 × 24 TPI, inner cover and TL-FC32/36 adapter installation",
+    "retrieved_on": "2026-12-25"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/1MG0A/SI-1MG0A-001-ENG.pdf",
+      "title": "Shimano SI-1MG0A-001 Tiagra front-chainwheel service instructions: explicitly named SM-BB4600 for FC-4600/4603/4650 and FC-R563/R565, paired 68 mm / 1.37 × 24 TPI and 70 mm / M36 × 24 TPI, inner cover and TL-FC32/36 adapter installation",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=30",
+      "title": "Shimano 2012–2013 manufacturer line-up, PDF page 30 / printed page 28: SM-BB4600 explicitly listed in Tiagra 4600 double and triple drivetrains",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=32",
+      "title": "Shimano 2012–2013 manufacturer line-up, PDF page 32 / printed page 30: SM-BB4600 BB unit explicitly listed with the Sora 3500 FC-3550 double crankset",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=101",
+      "title": "Shimano 2013–2014 specification handbook v1.8 dated 25 October 2013, PDF page 101 / printed page 98: exact Tiagra/Sora SM-BB4600 columns, HOLLOWTECH II shell/thread options, applicable cranksets and blank average-weight cells",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-4600-3144/EV-FC-4600-3144.pdf",
+      "title": "Shimano FC-4600 factory exploded view dated March 2011: separate left/right English and Italian threaded adapters, inner cover and O-rings for the documented SM-BB4600 assembly",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=132",
+      "title": "Shimano 2014–2015 specification handbook v2.0 dated 5 December 2014, PDF page 132 / printed page 129: exact SM-BB4600 96 g with painted aluminum adapters; SM-BB9000 threaded 68/70 mm, anodized aluminum adapters and small ball bearings; older SM-BB72-41B 63 g reference",
+      "retrieved_on": "2026-12-25"
+    }
+  ],
+  "specifications": {
+    "interface": "HOLLOWTECH II external bearing cups",
+    "bottom_bracket_type": "Threaded external cups",
+    "available_shell_widths_mm": [
+      68,
+      70
+    ],
+    "available_thread_standards": [
+      "BSA",
+      "Italian"
+    ],
+    "assembly_options": [
+      "68 mm shell; BC 1.37 × 24 TPI",
+      "70 mm shell; M36 × 24 TPI"
+    ],
+    "installation_tool": "TL-FC32 / TL-FC36",
+    "reference_cranksets": [
+      "FC-4600",
+      "FC-4603",
+      "FC-4650",
+      "FC-R563",
+      "FC-R565",
+      "FC-CX50",
+      "FC-3550"
+    ],
+    "adapter_material": "Aluminum",
+    "adapter_finish": "Painted"
+  }
+}

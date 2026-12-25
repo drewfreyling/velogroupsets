@@ -1,0 +1,39 @@
+{
+  "id": "microshift-cs-h072-12-28",
+  "slug": "cs-h072-12-28",
+  "name": "7-speed 12–28T cassette",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-mezzo-7"
+  ],
+  "type": "cassette",
+  "model_number": "CS-H072",
+  "weight_g": 261,
+  "weight_description": "Manufacturer-listed 2026 weight for the complete CS-H072 seven-speed 12–28T cassette with nickel plated finish: 261 g. Sprockets 12/13/15/18/21/24/28T. Lockring inclusion is assumed under the catalogue guidelines.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=15",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 15 / printed page 26: Mezzo CS-H072 12–28T nickel plated seven-speed cassette, complete sprocket sequence and 261 g reference",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=15",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 15 / printed page 26: Mezzo CS-H072 12–28T nickel plated seven-speed cassette, complete sprocket sequence and 261 g reference",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 7,
+    "sprocket_range": "12–28T",
+    "sprockets_teeth": [
+      12,
+      13,
+      15,
+      18,
+      21,
+      24,
+      28
+    ],
+    "finish": "Nickel plated"
+  }
+}

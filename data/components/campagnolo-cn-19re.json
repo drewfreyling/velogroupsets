@@ -1,0 +1,32 @@
+{
+  "id": "campagnolo-cn-19re",
+  "slug": "cn-19re",
+  "name": "Record nine-speed chain",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-record-9-speed",
+    "campagnolo-chorus-9-speed",
+    "campagnolo-athena-9-speed"
+  ],
+  "type": "chain",
+  "model_number": "CN-19RE",
+  "weight_g": 300,
+  "weight_description": "Manufacturer-listed 1999 reference: 300 g for the CN-19RE nine-speed chain at 114 links. The Record, Chorus and Athena group tables name this exact model, figure and length. Floating Link Action; the source also identifies eight-speed compatibility, which is not used to infer additional groupset memberships. Joining-pin or connector inclusion in the weight is unspecified; no length scaling or hardware adjustment is made.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=30",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 30: Record and Chorus exact CN-19RE chain rows, 300 g, nine-speed, 114 links, Floating Link Action and eight-speed compatibility",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=31",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 31: Athena exact CN-19RE chain row, 300 g, nine-speed and 114 links; independently documented group membership",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "link_count": 114
+  }
+}

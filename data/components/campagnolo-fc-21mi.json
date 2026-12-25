@@ -1,0 +1,39 @@
+{
+  "id": "campagnolo-fc-21mi",
+  "slug": "fc-21mi",
+  "name": "Mirage double crankset",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-mirage-9-speed"
+  ],
+  "type": "crankset",
+  "model_number": "FC-21MI",
+  "weight_g": 691,
+  "weight_description": "Manufacturer-listed nominal 691 g for the FC-21MI crankset: 170 mm arms and 53/39T chainrings, selected by the 1999 product-table weight-reference footnote. Complete crankset with factory fixing hardware; excludes the separately catalogued bottom bracket. No bottom-bracket weight is subtracted.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=26",
+    "title": "Original Campagnolo 1998 spare-parts catalogue part A, PDF page 26 / printed page 22: FC-21MI complete crankset, both arms, chainrings and fixing hardware; bottom bracket separate",
+    "retrieved_on": "2026-12-21"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=26",
+      "title": "Original Campagnolo 1998 spare-parts catalogue part A, PDF page 26 / printed page 22: FC-21MI complete crankset, both arms, chainrings and fixing hardware; bottom bracket separate",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=32",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 32: exact FC-21MI row, 691 g and starred 170 mm, 53/39T crankset reference; separate bottom-bracket assembly",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "crank_length_mm": 170,
+    "chainrings_teeth": [
+      53,
+      39
+    ],
+    "includes_bottom_bracket": false
+  }
+}

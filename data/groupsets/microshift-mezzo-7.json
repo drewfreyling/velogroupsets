@@ -1,0 +1,17 @@
+{
+  "id": "microshift-mezzo-7",
+  "slug": "mezzo-7",
+  "name": "Mezzo",
+  "manufacturer_id": "microshift",
+  "model_number": "7",
+  "start_year": 2026,
+  "category": "mtb",
+  "generation": "Documented 2026 catalogue offering, not a claimed first introduction. This entry covers the explicitly listed 7-speed configurations in the combined Mezzo seven/eight/nine-speed MTB range; the historical eight-speed entry remains separate.",
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=15",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 15 / printed pages 25–26: Mezzo explicitly headed 2/3×7/8/9-speed in the MTB section; exact 7-speed component configurations in its range tables",
+      "retrieved_on": "2026-12-18"
+    }
+  ]
+}

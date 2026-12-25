@@ -20,8 +20,32 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=30",
       "title": "Shimano 2012-2013 line-up chart, PDF page 30: Tiagra 4600 and listed component options",
       "retrieved_on": "2026-11-09"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=110",
+      "title": "Shimano 2012 specification table dated 1 February 2011, PDF page 110 / printed page 109: exact HB-4600 column: 32/36H options, 38 mm PCD, 100 mm spacing, 71.6 mm flange distance, 133 mm QR, 108 mm M9 steel axle, aluminum shell/lever, labyrinth/contact seals and CBN cones; no qualified weight",
+      "retrieved_on": "2026-12-24"
     }
   ],
-  "specifications": {},
+  "specifications": {
+    "axle_type": "Quick release",
+    "over_locknut_dimension_mm": 100,
+    "spoke_hole_options": [
+      32,
+      36
+    ],
+    "flange_pitch_circle_diameter_mm": 38,
+    "flange_distance_mm": 71.6,
+    "quick_release_skewer_length_mm": 133,
+    "axle_length_mm": 108,
+    "axle_thread": "M9",
+    "axle_material": "Steel",
+    "sealed_hub": true,
+    "hub_seal_type": "Labyrinth and Contact",
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "quick_release_lever_material": "Aluminum",
+    "cone_finish": "CBN"
+  },
   "weight_excludes_skewers": true
 }

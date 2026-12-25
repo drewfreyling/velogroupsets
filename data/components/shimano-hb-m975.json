@@ -20,11 +20,34 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=208",
       "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed page 208: HB-M975 group, hub specification and 145 g without QR; separate 56 g QR",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=69",
+      "title": "Shimano 2008 specification table dated 12 February 2007, PDF/printed page 69: exact HB-M975 column: 100 mm spacing, 28/32/36H options, unlabelled 44/40 mm PCD, 60.6 mm flange distance and 5.4 mm offset, QR/axle dimensions, aluminum construction, hub seal and CBN cup-specific super-finishing footnote",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
     "axle_type": "Quick release",
-    "rotor_mount": "Center Lock"
+    "rotor_mount": "Center Lock",
+    "over_locknut_dimension_mm": 100,
+    "spoke_hole_options": [
+      28,
+      32,
+      36
+    ],
+    "flange_distance_mm": 60.6,
+    "flange_offset_mm": 5.4,
+    "quick_release_skewer_length_mm": 133,
+    "axle_length_mm": 108,
+    "axle_material": "Aluminum",
+    "sealed_hub": true,
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "quick_release_lever_material": "Aluminum",
+    "cone_finish": "CBN",
+    "cup_finish": "CBN with super finishing",
+    "flange_geometry_note": "The HB-M975 manufacturer column prints the spoke-hole PCD as 44/40 mm without labelling the flange sides. No left/right assignment is inferred; the adjacent HB-M775 columns explicitly label their different 44/41 mm dimensions."
   },
   "weight_excludes_skewers": true
 }

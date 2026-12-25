@@ -6,6 +6,8 @@ This pass adds **ten components and three sourced weights**, enriches **five exi
 
 ## Three qualified weights
 
+The table records this 2016 publication's figures. The [25 December edition review](shimano-bottom-bracket-weight-editions.md) selects the newer 69 g SM-BB72-41B average while retaining this older 63 g reference in its description and sources.
+
 | Exact reference | Weight | PDF / printed page |
 | --- | --- | --- |
 | SM-BB92-41B | 54 g | 139: exact Dura-Ace press-fit bottom bracket, separately named from SM-BB9000 threaded cups |

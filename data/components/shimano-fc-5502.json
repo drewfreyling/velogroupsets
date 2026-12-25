@@ -1,0 +1,46 @@
+{
+  "id": "shimano-fc-5502",
+  "slug": "fc-5502",
+  "name": "105 double crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-5500"
+  ],
+  "type": "crankset",
+  "model_number": "FC-5502",
+  "weight_g": 654,
+  "weight_description": "Manufacturer-listed 2005 average 654 g for the FC-5502 crankset with 170 mm arms and 53/39T chainrings. The exact L/S column gives this reference; the manufacturer groups the silver and black versions without selecting a weighed finish. Complete crankset with factory fixing hardware, excluding the separately listed BB-5500 bottom bracket. No bottom-bracket mass is subtracted.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/FC-5502-2167/EV-FC-5502-2167.pdf",
+    "title": "Shimano FC-5502 complete left/right crankset and factory fixing hardware; 130 mm BCD; original manufacturer exploded view, PDF page 1",
+    "retrieved_on": "2026-12-21"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-5502-2167/EV-FC-5502-2167.pdf",
+      "title": "Shimano FC-5502 complete left/right crankset and factory fixing hardware; 130 mm BCD; original manufacturer exploded view, PDF page 1",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=177",
+      "title": "Shimano 2005 Trade Sales Support Manual, PDF page 177 / printed page 189: exact FC-5502-L/S column, 654 g, 170 mm arms, 53/39T reference and separate BB-5500 row",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/1DG0C/SI-1DG0C-000-ENG.pdf",
+      "title": "Shimano service instructions SI-1DG0C, PDF page 1: FC-5502/5505 exact chainrings and BCDs, separate BB-5500 installation, double 109.5 mm and triple 118.5 mm spindles",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "crank_length_mm": 170,
+    "chainrings_teeth": [
+      53,
+      39
+    ],
+    "includes_bottom_bracket": false,
+    "bottom_bracket_interface": "Octalink V1",
+    "bolt_circle_diameter_mm": 130
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "campagnolo-fc-11ra3",
+  "slug": "fc-11ra3",
+  "name": "Racing Triple crankset",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-racing-triple-9-speed",
+    "campagnolo-athena-9-speed"
+  ],
+  "type": "crankset",
+  "model_number": "FC-11RA3",
+  "weight_g": 735,
+  "weight_description": "Manufacturer-listed nominal 735 g for the FC-11RA3 crankset: 170 mm arms and 52/42/30T chainrings, selected by the 1999 product-table weight-reference footnote. Complete crankset with factory fixing hardware; excludes the separately catalogued bottom bracket. No bottom-bracket weight is subtracted.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=23",
+    "title": "Original Campagnolo 1998 spare-parts catalogue part A, PDF page 23 / printed page 19: FC-11RA3 complete crankset, arm lengths, chainrings and fixing hardware; bottom bracket separate",
+    "retrieved_on": "2026-12-20"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201998%20-%20Part%20A.pdf#page=23",
+      "title": "Original Campagnolo 1998 spare-parts catalogue part A, PDF page 23 / printed page 19: FC-11RA3 complete crankset, arm lengths, chainrings and fixing hardware; bottom bracket separate",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=31",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 31: Racing Triple exact FC-11RA3 row and starred 170 mm, 52/42/30T weight reference; separate bottom-bracket assembly",
+      "retrieved_on": "2026-12-20"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "crank_length_mm": 170,
+    "chainrings_teeth": [
+      52,
+      42,
+      30
+    ],
+    "includes_bottom_bracket": false
+  }
+}

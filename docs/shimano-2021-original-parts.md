@@ -48,7 +48,7 @@ Original Parts **PDF spread 32 / printed page 60** fills the full, range-specifi
 **PDF spread 28 / printed pages 52–53** supplies seven additional bottom-bracket fields:
 
 - **BB-UN300:** 68/73 mm shell options, available spindle lengths, shell-specific spindle combinations and the distinction between **122.5 mm LL123** and **122.5 mm D-NL** references. The 68 mm table contains standard, chain-case and E-type choices; the 73 mm table separately lists 113, 118 and 122.5 mm spindles. The shell-specific reference does not imply that every spindle, shell and assembly option combines freely. No weighed spindle configuration or mass is selected.
-- **BB-7710:** 68 mm BSA / 70 mm Italian shell options and the separate **EBB7710B09NS** with-seal-ring assembly for a 68 mm BSA shell and 109.5 mm spindle. Its existing selected spindle length, shell width and thread remain unchanged.
+- **BB-7710:** the separate **EBB7710B09NS** with-seal-ring assembly for a 68 mm BSA shell and 109.5 mm spindle. **Corrected on 24 December 2026:** PDF spread 28 / printed page 52 lists BB-7710 only for 68 mm BSA; its 70 mm Italian rows belong to BB-7700, BB-ES300 and BB-5500. The [Octalink fitting follow-up](shimano-octalink-fitting-followup.md#track-reference) corrects the earlier availability claim while preserving the selected weight and dimensions.
 
 ## Replacement pulley sets
 

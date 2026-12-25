@@ -9,7 +9,7 @@
   "type": "shifters",
   "model_number": "SL-M700",
   "weight_g": 212,
-  "weight_description": "Manufacturer-listed 212 g for the complete left/right SL-M700 friction thumb-shifter pair with 22.2 mm clamps; the catalogue explicitly says pair. Cable/housing inclusion is not specified.",
+  "weight_description": "Manufacturer-listed 212 g for the complete left/right SL-M700 friction thumb-shifter pair with 22.2 mm clamps, explicitly labelled pair in the August 1986 catalogue, PDF page 15. The newer dated publication's 212 g is retained over the June 1984 catalogue's 214 g pair reference on PDF page 53 / printed page 52. Cable and housing inclusion is not specified.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/SL-M700-0560/EV-SL-M700-0560C.pdf",
     "title": "Shimano SL-M700 original manufacturer assembly drawing: exact model and replacement parts",
@@ -25,6 +25,11 @@
       "url": "https://drive.google.com/file/d/1xB-btuu8aJkkBD1JzsDKX5ki0wtZ1U9_/view",
       "title": "Original Shimano 1986 catalogue (copyright August 1986), PDF page 15: SL-M700 component identity, membership and published reference configuration",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1sLOMGjcPBzkKLw70IicwaOOS7qI4zAAn/view",
+      "title": "Original Shimano Bicycle System Components, June 1984, PDF page 53 / printed page 52: SL-M700, 214 g explicitly per pair with 22.2 mm clamps; older than the selected August 1986 212 g pair reference",
+      "retrieved_on": "2026-12-20"
     }
   ],
   "specifications": {

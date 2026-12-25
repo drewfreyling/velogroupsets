@@ -4,7 +4,8 @@
   "name": "10-speed 11–34T cassette",
   "manufacturer_id": "microshift",
   "groupset_ids": [
-    "microshift-xle-10"
+    "microshift-xle-10",
+    "microshift-r10"
   ],
   "type": "cassette",
   "model_number": "CS-H100",
@@ -25,6 +26,11 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=20",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 19 (PDF p. 20): explicit cassette model and range association",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=26",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 26 / printed page 48: R10 range explicitly lists CS-H100 11–34T cassette; existing weight and tooth sequence also confirmed",
+      "retrieved_on": "2026-12-18"
     }
   ],
   "specifications": {

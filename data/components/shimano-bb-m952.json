@@ -1,0 +1,74 @@
+{
+  "id": "shimano-bb-m952",
+  "slug": "bb-m952",
+  "name": "XTR eight-spline bottom bracket",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m950"
+  ],
+  "type": "bottom-bracket",
+  "model_number": "BB-M952",
+  "weight_g": 213,
+  "weight_description": "Manufacturer-listed average 213 g for the BB-M952 bottom-bracket assembly in the 2000 Trade Sales Support Manual. The exact model column lists 112.5 mm and 116 mm spindle options and 68/73 mm shell configurations without identifying the weighed spindle, shell or spacer combination. This is the published model-average reference; no particular physical variant is assigned this mass.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/BB-M952-1807/EV-BB-M952-1807.pdf",
+    "title": "Shimano BB-M952 factory exploded view: exact XTR bottom-bracket assembly, 112.5/116 mm spindle variants, 68/73 mm shell/spacer configurations and TL-UN74-S tool",
+    "retrieved_on": "2026-12-23"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BB-M952-1807/EV-BB-M952-1807.pdf",
+      "title": "Shimano BB-M952 factory exploded view: exact XTR bottom-bracket assembly, 112.5/116 mm spindle variants, 68/73 mm shell/spacer configurations and TL-UN74-S tool",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2000_Shimano_Trade_Sales_Support_Manual.pdf#page=22",
+      "title": "Shimano 2000 Trade Sales Support Manual, PDF page 22 / printed page 20: exact XTR BB-M952 bottom-bracket model and 213 g weight cell; 112.5/116 mm spindle and 68/73 mm shell options; separate crankset weights",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2001_Shimano_STI.pdf#page=60",
+      "title": "Shimano 2001 STI technical manual, PDF page 60 / printed page 66: BB-M950 and BB-M952 eight-serration profiles with 5 mm spline engagement, distinguished from the 9 mm BB-ES70/C900 interface",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/1TL0A/SI-1TL0A-000-00-ENG_FRA.pdf",
+      "title": "Shimano BB-M952 service instructions SI-1TL0A, January 1999: six conditional spindle/shell/derailleur spacer configurations, 47.5/50 mm chainlines and FC-M952 reference",
+      "retrieved_on": "2026-12-24"
+    }
+  ],
+  "specifications": {
+    "interface": "8-spline",
+    "spline_length_mm": 5,
+    "available_spindle_lengths_mm": [
+      112.5,
+      116
+    ],
+    "available_shell_widths_mm": [
+      68,
+      73
+    ],
+    "hollow_spindle": true,
+    "adapter_material": "Aluminum",
+    "available_thread_standards": [
+      "BSA"
+    ],
+    "installation_tool": "TL-UN74-S",
+    "bottom_bracket_type": "Cartridge",
+    "available_spindle_shell_configurations": [
+      "112.5 mm spindle; 68 mm BSA shell; FD-M952 band type; 2.5 mm spacer each side",
+      "112.5 mm spindle; 73 mm BSA shell; FD-M952 band type; no spacers",
+      "116 mm spindle; 68 mm BSA shell; FD-M952 band type; 3.5 mm spacer each side",
+      "116 mm spindle; 73 mm BSA shell; FD-M952 band type; 1.0 mm spacer each side",
+      "112.5 mm spindle; 68 mm BSA shell; FD-M952-E bracket type; 2.5 mm left spacer and 2.5 mm right derailleur bracket",
+      "116 mm spindle; 73 mm BSA shell; FD-M952-E bracket type; no left spacer and 2.5 mm right derailleur bracket"
+    ],
+    "spindle_chainline_configurations": [
+      "112.5 mm spindle: 47.5 mm chainline",
+      "116 mm spindle: 50 mm chainline"
+    ],
+    "reference_cranksets": [
+      "FC-M952"
+    ]
+  }
+}

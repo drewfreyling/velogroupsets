@@ -4,7 +4,11 @@
   "name": "Long-reach brake caliper pair",
   "manufacturer_id": "shimano",
   "groupset_ids": [
-    "shimano-105-5800"
+    "shimano-105-5800",
+    "shimano-dura-ace-7800",
+    "shimano-ultegra-6600",
+    "shimano-ultegra-sl-6600",
+    "shimano-105-5600"
   ],
   "type": "brake-calipers",
   "model_number": "BR-R650",
@@ -25,6 +29,26 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=58",
       "title": "Shimano 2016 line-up chart, PDF p. 58: documented family, caliper options and group membership; RS variants additionally identified by the exact manufacturer specification/installation family",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=101",
+      "title": "Shimano 2012 specification table dated 1 February 2011, PDF page 101 / printed page 100: exact BR-R450 and BR-R650 columns, SUPER SLR compatibility, pads, controls, aluminum arms/gates, resin versus aluminum QR levers and titanium-fastener flags; QR Wider Open belongs only to adjacent BR-R451",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_LINE-UP_CHART.pdf#page=21",
+      "title": "Shimano 2008 manufacturer line-up, PDF page 21 / printed page 20: SP-R600 seatpost and BR-R650 long-reach option explicitly listed with Dura-Ace 7800",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_LINE-UP_CHART.pdf#page=22",
+      "title": "Shimano 2008 manufacturer line-up, PDF page 22 / printed page 21: SP-R600 and BR-R650 in the shared accessory/options columns alongside both Ultegra 6600 silver and SL ice-grey versions",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_LINE-UP_CHART.pdf#page=23",
+      "title": "Shimano 2008 manufacturer line-up, PDF page 23 / printed page 22: SP-R600 seatpost, BR-R560 short-reach option and BR-R650 long-reach option explicitly listed with Shimano 105 5600",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
@@ -53,6 +77,13 @@
       18,
       27
     ],
-    "rear_pivot_nut_length_mm": 10.5
+    "rear_pivot_nut_length_mm": 10.5,
+    "cartridge_shoe_holder_material": "Aluminum",
+    "c_arm_material": "Aluminum",
+    "y_arm_material": "Aluminum",
+    "gate_material": "Aluminum",
+    "quick_release_lever_material": "Aluminum",
+    "titanium_cable_fixing_bolt": false,
+    "titanium_pivot_bolt": false
   }
 }

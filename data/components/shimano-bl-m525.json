@@ -20,10 +20,21 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=185",
       "title": "Shimano 2006 Trade Sales Support Manual, PDF/printed page 185: BL-M525 standalone hydraulic brake levers, explicit 246 g pair reference",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=32",
+      "title": "Shimano 2005 specification handbook, PDF/printed page 32: table dated 1 March 2004, separate exact BL-M570 and BL-M525 columns: 1.5-finger levers, aluminum blades/brackets, reach adjustment, distinct Servo Wave and mechanical cable-adjustment flags; ST-M570 and finish-specific BL-M570-G/S are separate columns",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "brake_compatibility": "Hydraulic disc brake"
+    "brake_compatibility": "Hydraulic disc brake",
+    "lever_length_fingers": 1.5,
+    "lever_material": "Aluminum",
+    "bracket_material": "Aluminum",
+    "servo_wave": false,
+    "reach_adjustable": true,
+    "cable_adjuster": false
   }
 }

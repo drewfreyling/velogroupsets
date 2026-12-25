@@ -47,6 +47,7 @@
       92
     ],
     "adapter_material": "Resin",
-    "spacer_material": "Resin"
+    "spacer_material": "Resin",
+    "bearing_type": "Small ball bearings"
   }
 }

@@ -1,0 +1,43 @@
+{
+  "id": "shimano-rd-m985-gs",
+  "slug": "rd-m985-gs",
+  "name": "XTR rear derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m980"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-M985-GS",
+  "weight_g": 208,
+  "weight_description": "Manufacturer-listed 208 g for the original RD-M985-GS ten-speed GS rear derailleur, published separately for this cage in the 2012 Trade-Sales Manual. This is a direct manufacturer figure; another cage or later model revision is not substituted.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/RD-M985-3156/EV-RD-M985-3156A.pdf",
+    "title": "Shimano EV-RD-M985-3156A: original XTR RD-M985 GS/SGS complete assemblies, stabilizer and cage-specific plates",
+    "retrieved_on": "2026-12-22"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/RD-M985-3156/EV-RD-M985-3156A.pdf",
+      "title": "Shimano EV-RD-M985-3156A: original XTR RD-M985 GS/SGS complete assemblies, stabilizer and cage-specific plates",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=31",
+      "title": "Shimano 2012 Trade-Sales Manual, PDF/printed page 31: original SL-M980 and SL-M980-I complete control-set weights; RD-M980 and RD-M985 separate GS/SGS weights and capacities in the XTR range",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=2",
+      "title": "Shimano 2012 specification handbook, PDF page 2 / printed page 1, dated 1 February 2011: separate original RD-M980, RD-M985 and RD-M780 GS/SGS columns, ten speeds, capacities and sprocket/front-difference limits",
+      "retrieved_on": "2026-12-22"
+    }
+  ],
+  "specifications": {
+    "cage": "GS",
+    "rear_speeds": 10,
+    "total_capacity_teeth": 35,
+    "maximum_sprocket_teeth": 36,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 18
+  }
+}

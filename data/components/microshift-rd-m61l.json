@@ -25,6 +25,11 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=20",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 19 (PDF p. 20): range membership and named variant",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf#page=29",
+      "title": "microSHIFT 2018 original manufacturer catalogue, PDF page 29 / printed page 28: exact RD-M61L product heading explicitly identifies 2/3×10; front-speed configuration stated directly",
+      "retrieved_on": "2026-12-19"
     }
   ],
   "specifications": {
@@ -38,6 +43,11 @@
     "compatible_rear_speeds": [
       10,
       11
-    ]
+    ],
+    "available_front_speeds": [
+      2,
+      3
+    ],
+    "front_speed_reference_note": "The exact RD-M61L product heading in the 2018 catalogue, printed page 28, explicitly identifies 2/3×10. These front-speed configurations apply to that published rear-speed configuration, not every separately recorded rear-speed option or chainring/cassette combination. No front-chainring tooth difference is inferred."
   }
 }

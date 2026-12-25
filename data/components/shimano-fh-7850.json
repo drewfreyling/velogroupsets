@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=124",
       "title": "Shimano 2008 manufacturer specifications, PDF/printed p. 124: exact FH-7850 column, spoke-hole options, axle/spacing and flange dimensions",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=204",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 204: exact FH-7850 rear-hub column, 36.9 mm left / 21.1 mm right centre-to-flange dimensions, titanium freehub body and separate without-QR weight heading",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "weight_excludes_skewers": true,
@@ -56,6 +61,18 @@
     "aero_spoke_hole_options": [
       24,
       28
-    ]
+    ],
+    "axle_material": "Aluminum",
+    "sealed_hub": true,
+    "hub_seal_type": "Labyrinth and Contact",
+    "freehub_body_material": "Titanium",
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "cone_finish": "CBN (superfinished)",
+    "cup_finish": "CBN (superfinished)",
+    "quick_release_lever_material": "Aluminum",
+    "engagement_reference": "Quick engagement (manufacturer wording)",
+    "center_to_flange_left_mm": 36.9,
+    "center_to_flange_right_mm": 21.1
   }
 }

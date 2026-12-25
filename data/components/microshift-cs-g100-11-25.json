@@ -1,0 +1,42 @@
+{
+  "id": "microshift-cs-g100-11-25",
+  "slug": "cs-g100-11-25",
+  "name": "10-speed 11–25T cassette",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-centos-10"
+  ],
+  "type": "cassette",
+  "model_number": "CS-G100",
+  "weight_g": 239,
+  "weight_description": "Manufacturer-listed 2026 weight for the complete CS-G100 ten-speed 11–25T cassette with alloy spider and chrome-plated finish: 239 g. Sprockets 11/12/13/14/15/17/19/21/23/25T. Lockring inclusion is assumed under the catalogue guidelines.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=25",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 25 / printed page 45: Centos 10 CS-G100 11–25T, alloy spider, chrome-plated ten-speed cassette, complete sprocket sequence and 239 g reference",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=25",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 25 / printed page 45: Centos 10 CS-G100 11–25T, alloy spider, chrome-plated ten-speed cassette, complete sprocket sequence and 239 g reference",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "sprocket_range": "11–25T",
+    "sprockets_teeth": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      19,
+      21,
+      23,
+      25
+    ],
+    "finish": "Chrome plated"
+  }
+}

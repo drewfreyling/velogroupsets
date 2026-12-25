@@ -35,6 +35,16 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2007_Trade_Sales_Support_Manual.pdf#page=220",
       "title": "Shimano 2007 trade sales/support manual, PDF page 220 / printed page 220: BR-6600 complete caliper and F&R reference",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=107",
+      "title": "Shimano 2006 specification table dated 14 March 2005, PDF/printed page 107: exact BR-7800, BR-6600, BR-5600 and BR-R600 columns, cartridge holders, controls, materials, titanium cable-bolt flags, optional pads and fixing-nut options",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=115",
+      "title": "Shimano 2008 specification table dated 12 February 2007, PDF/printed page 115: BR-7800, BR-6600-S/G finish variants and BR-5600; corroborating controls/materials and a 25 mm assembly-nut entry differing from the older 27 mm reference",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
@@ -43,6 +53,22 @@
     "reach_mm": 49,
     "standard_brake_pads": "R55C2",
     "includes_brake_pads": true,
-    "includes_mounting_bolts": true
+    "includes_mounting_bolts": true,
+    "cartridge_shoe_holder": true,
+    "tyre_guide_bumpers": true,
+    "caliper_quick_release_lever": true,
+    "shoe_angle_adjustable": true,
+    "spring_tension_adjustable": true,
+    "cartridge_shoe_holder_material": "Aluminum",
+    "c_arm_material": "Aluminum",
+    "y_arm_material": "Aluminum",
+    "gate_material": "Aluminum",
+    "quick_release_lever_material": "Aluminum",
+    "titanium_cable_fixing_bolt": false,
+    "optional_brake_pads": [
+      "R55C for carbon rim",
+      "R55C for ceramic rim"
+    ],
+    "pivot_nut_note": "The 2006 table dated 14 March 2005 (PDF/printed 107) lists 10.5, 12.5, 18 and 27 mm assembly nuts for BR-6600. The 2008 table dated 12 February 2007 (PDF/printed 115) instead lists 10.5, 12.5, 18 and 25 mm in both BR-6600-S and BR-6600-G finish columns. The edition difference is retained without selecting an unconditional nut-option list or the fixing-nut length of the existing weighed pair."
   }
 }

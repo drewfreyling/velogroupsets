@@ -1,0 +1,42 @@
+{
+  "id": "campagnolo-fd-21svl3",
+  "slug": "fd-21svl3",
+  "name": "Veloce Triple braze-on front derailleur",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-veloce-9-speed"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-21SVL3",
+  "weight_g": 99,
+  "weight_description": "Manufacturer-listed 1999 reference: 99 g for the complete FD-21SVL3 Veloce Triple braze-on front derailleur, without a clamp adapter. The exact 1998 braze-on row gives 101 g for the same mount; the newer dated 1999 99 g reference is selected. Triple chainrings, 22T front difference and 52T largest chainring.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201999%20-%20Part%20B.pdf#page=12",
+    "title": "Original Campagnolo 1999 spare-parts catalogue part B, PDF page 12 / printed page 35: FD-21SVL3 Veloce Triple complete braze-on front-derailleur assembly",
+    "retrieved_on": "2026-12-20"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201999%20-%20Part%20B.pdf#page=12",
+      "title": "Original Campagnolo 1999 spare-parts catalogue part B, PDF page 12 / printed page 35: FD-21SVL3 Veloce Triple complete braze-on front-derailleur assembly",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=31",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 31: FD-21SVL3 braze-on reference, 99 g, 22T front capacity and unannotated 52T largest chainring",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.campyonly.com/images/catalogs/1998/1998_tech_specs.pdf#page=15",
+      "title": "Original Campagnolo 1998 technical specifications, PDF page 15 / printed page 13: exact FD-21SVL3 braze-on triple, earlier 101 g weight and 22T capacity",
+      "retrieved_on": "2026-12-20"
+    }
+  ],
+  "specifications": {
+    "mount": "Braze-on",
+    "front_speeds": 3,
+    "capacity_teeth": 22,
+    "maximum_front_difference_teeth": 22,
+    "maximum_chainring_teeth": 52
+  }
+}

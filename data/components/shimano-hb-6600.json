@@ -54,6 +54,14 @@
     "quick_release_skewer_length_mm": 133,
     "aero_spoke_hole_options": [
       18
-    ]
+    ],
+    "axle_material": "Steel",
+    "sealed_hub": true,
+    "hub_seal_type": "Labyrinth and Contact",
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "cone_finish": "CBN",
+    "quick_release_lever_material": "Aluminum",
+    "axle_thread": "M9"
   }
 }

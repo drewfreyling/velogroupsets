@@ -35,6 +35,17 @@
   "specifications": {
     "weight_basis": "Pair",
     "pedal_system": "SPD",
-    "pedal_binding": "Dual sided"
+    "pedal_binding": "Dual sided",
+    "axle_material": "Chromoly steel",
+    "cartridge_axle": true,
+    "sealed_mechanism": true,
+    "cleat_retention_adjustable": true,
+    "supplied_cleat_model": "SM-SH51",
+    "optional_cleat_models": [
+      "SM-SH56"
+    ],
+    "optional_reflector_model": "SM-PD22",
+    "body_material": "Aluminum",
+    "body_finish": "Anodized"
   }
 }

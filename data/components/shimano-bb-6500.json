@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1998_Shimano_STI.pdf#page=59",
       "title": "Shimano 1998 STI technical manual, PDF page 59 / printed page 58: BB-6500 specification explicitly publishes 221.5 g for the 68 mm-shell reference; the weighed spindle option is unspecified",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/16T0B/SI-16T0B-000-ENG.pdf",
+      "title": "Shimano FC-6500/6503 and BB-6500 service instructions SI-16T0B, July 1997: exact double/triple spindle, chainline and conditional shell/thread combinations, plus TL-UN74-S installation",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
@@ -34,6 +39,30 @@
       109.5,
       118.5
     ],
-    "reference_edition": "1998 STI manual"
+    "reference_edition": "1998 STI manual",
+    "available_shell_widths_mm": [
+      68,
+      70,
+      73
+    ],
+    "available_thread_standards": [
+      "BSA",
+      "Italian"
+    ],
+    "available_spindle_shell_configurations": [
+      "109.5 mm spindle; 68 mm shell; BC 1.37 × 24 TPI; double",
+      "109.5 mm spindle; 70 mm shell; M36 × 24 TPI; double",
+      "118.5 mm spindle; 68 mm shell; BC 1.37 × 24 TPI; triple",
+      "118.5 mm spindle; 73 mm shell; BC 1.37 × 24 TPI; triple"
+    ],
+    "spindle_chainline_configurations": [
+      "109.5 mm spindle: 43.5 mm chainline (double)",
+      "118.5 mm spindle: 45 mm chainline (triple)"
+    ],
+    "installation_tool": "TL-UN74-S",
+    "reference_cranksets": [
+      "FC-6500",
+      "FC-6503"
+    ]
   }
 }

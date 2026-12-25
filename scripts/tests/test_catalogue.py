@@ -475,7 +475,47 @@ class CatalogueTests(unittest.TestCase):
         data["components"][0]["specifications"] = {"crank_length_mm": 170, "chainrings_teeth": [50, 34], "chainline_mm": None, "includes_bottom_bracket": False}
         variant = deepcopy(data["components"][0])
         variant.update(id="another-crankset", slug="another-crankset")
+        variant['specifications']['crank_length_mm'] = 175
+        variant['weight_description'] = '175 mm, 50/34T; excludes bottom bracket'
         data["components"].append(variant)
+        self.assertEqual(validate_catalogue(data), [])
+
+    def test_chainring_options_do_not_create_separate_crankset_components(self):
+        for weight in (None, 500):
+            for rings in ([50, 34], [52, 36], [53, 39]):
+                with self.subTest(weight=weight, rings=rings):
+                    data = fixture()
+                    part = data['components'][0]
+                    part['weight_g'] = weight
+                    variant = deepcopy(part)
+                    variant.update(id='other-gearing', slug='other-gearing', name='Another gearing',
+                                   weight_description='Another sourced reference', weight_g=weight)
+                    variant['specifications'].update(chainrings_teeth=rings,
+                        available_chainring_combinations=['50/34T', '52/36T', '53/39T'],
+                        compatible_chain='Additional compatibility metadata', chainline_mm=43.5)
+                    data['components'].append(variant)
+                    self.assertTrue(any('combine crankset chainring options' in error
+                                        for error in validate_catalogue(data)))
+
+    def test_distinct_crankset_hardware_and_manufacturer_codes_stay_separate(self):
+        for field, first, second in (
+                ('chainring_shape', 'Round', 'Biopace'),
+                ('chainline_mm', 43.5, 44.5),
+                ('bolt_circle_diameter_mm', 110, 130),
+                ('includes_power_meter', False, True)):
+            with self.subTest(field=field):
+                data = fixture()
+                part = data['components'][0]
+                part['specifications'][field] = first
+                variant = deepcopy(part)
+                variant.update(id='physical-variant', slug='physical-variant')
+                variant['specifications'][field] = second
+                data['components'].append(variant)
+                self.assertEqual(validate_catalogue(data), [])
+        data = fixture()
+        variant = deepcopy(data['components'][0])
+        variant.update(id='power-meter-model', slug='power-meter-model', model_number='EC-100-P')
+        data['components'].append(variant)
         self.assertEqual(validate_catalogue(data), [])
 
     def test_required_component_identity_weight_description_and_document(self):

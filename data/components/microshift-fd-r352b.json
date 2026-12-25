@@ -30,6 +30,11 @@
       "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=23",
       "title": "microSHIFT 2016–2017 catalogue, printed p. 22 (PDF p. 23): exact FD-R352B column, front capacity and chainstay angle",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf#page=36",
+      "title": "microSHIFT 2018 original manufacturer catalogue, PDF page 36 / printed page 35: exact FD-R352B model column, 46–52T largest-chainring range; B band and F braze-on variants explicitly named",
+      "retrieved_on": "2026-12-19"
     }
   ],
   "specifications": {
@@ -45,6 +50,7 @@
     "chainstay_angle_range_degrees": [
       61,
       66
-    ]
+    ],
+    "minimum_large_chainring_teeth": 46
   }
 }

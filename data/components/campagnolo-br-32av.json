@@ -1,0 +1,41 @@
+{
+  "id": "campagnolo-br-32av",
+  "slug": "br-32av",
+  "name": "Avanti front/rear brake caliper pair",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-avanti-8-speed"
+  ],
+  "type": "brake-calipers",
+  "model_number": "BR-32AV",
+  "weight_g": 375,
+  "weight_description": "Manufacturer-listed 1999 reference: 375 g for the complete BR-32AV front/rear dual-pivot caliper pair, including the factory brake pads and mounting bolts shown in the matching parts plate. Reach 39–50 mm. The weighed mounting-nut/bolt variant is unspecified; the published set weight is used directly.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201999%20-%20Part%20B.pdf#page=26",
+    "title": "Original Campagnolo 1999 spare-parts catalogue part B, PDF page 26 / printed page 49: BR-32AV complete front/rear caliper assemblies, standard brake pads, front/rear pivot hardware and fixing nuts",
+    "retrieved_on": "2026-12-21"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201999%20-%20Part%20B.pdf#page=26",
+      "title": "Original Campagnolo 1999 spare-parts catalogue part B, PDF page 26 / printed page 49: BR-32AV complete front/rear caliper assemblies, standard brake pads, front/rear pivot hardware and fixing nuts",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=32",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 32: exact BR-32AV complete brake-set weight, 375 g, dual-pivot construction and 39–50 mm reach",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "brake_type": "Dual-pivot rim brake",
+    "reach_range_mm": [
+      39,
+      50
+    ],
+    "weight_reference_configuration": "Complete front and rear dual-pivot caliper pair with factory pads and mounting bolts"
+  }
+}

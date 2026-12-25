@@ -13,7 +13,7 @@ This selected MTB review adds **four control records** and **six newly sourced w
 | FD-M730 | 112 g | Normal-band clamp fitting 28.0–28.6 mm, not the 31.8 mm EC clamp | 22 |
 | FD-MT60 | 113 g | Normal-band clamp fitting 28.0–28.6 mm, not the 31.8 mm EC clamp | 24 |
 | BL-M730 | 317 g | Complete left/right brake-lever pair, 22.2 mm handlebar clamps | 23 |
-| BL-MT60 | 300 g | Complete left/right brake-lever pair, 22.2 mm handlebar clamps | 24 |
+| BL-MT60 | 310 g | Complete left/right brake-lever pair, 22.2 mm handlebar clamps; corrected transcription, see follow-up | 24 |
 
 The front-derailleur tables identify the actual normal band's **28.0–28.6 mm fitting range** and list the separate 31.8 mm EC endless clamp. The canonical records identify `mount: "Clamp"`, `clamp_diameter_range_mm: [28, 28.6]` and the normal-band reference. They do not assign the weight to an arbitrary selection from different clamp sizes. The weighed AL/HS guide option is not identified; that source limitation remains explicit rather than inventing a variant-specific figure.
 
@@ -46,4 +46,4 @@ The 1987 FC-M730 illustration also describes an earlier Biopace II assembly. Its
 
 ## Follow-up source review
 
-The subsequent [1989 review](shimano-mtb-1989.md) makes the RD-M730 weight reference explicitly SGS and withholds the BL-MT60 pair weight after finding a conflicting 310 g figure. The figures above document this earlier review, not an exception to the current weight rules.
+The subsequent [1989 review](shimano-mtb-1989.md) makes the RD-M730 weight reference explicitly SGS. The [20 December pair-weight follow-up](shimano-deore-pair-weight-followup.md) corrects this review's original BL-MT60 transcription: the 1987 scan actually prints 310 g per pair, agreeing with 1989. BL-MT60 now has that qualified weight. The earlier control-weight discussion above records the original review; SL-M730 and SL-MT60 subsequently gained their manufacturer set weights under the current shifter guidelines.

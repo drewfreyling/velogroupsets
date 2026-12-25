@@ -11,7 +11,7 @@
   "type": "bottom-bracket",
   "model_number": "BB-MT500",
   "weight_g": null,
-  "weight_description": "Not yet sourced: Standalone BB-MT500 bottom bracket; no mass for an identified assembly is established. The reviewed 2021 entry catalogue identifies this model/configuration but does not publish its weight.",
+  "weight_description": "Not yet sourced for the standalone BB-MT500 threaded bottom-bracket assembly. The reviewed 2021 Entry catalogue and handbook dated 15 April 2026 identify the model/fitting without a numeric weight. Its 68/73 mm shell options are availability, not a selected weighed shell width.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=55",
     "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 55: BB-MT500 manufacturer specifications",
@@ -37,10 +37,23 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=33",
       "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 33: Manufacturer altus-m2000 lineup lists BB-MT500",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61",
+      "title": "Shimano 2025–2026 handbook v3.5 dated 15 April 2026, PDF page 61 / printed page 58: exact BB-MT500 HOLLOWTECH II threaded column, 68/73 mm options, anodized aluminum adapters, resin spacer and blank average weight",
+      "retrieved_on": "2026-12-25"
     }
   ],
   "specifications": {
     "bottom_bracket_type": "Threaded",
-    "compatible_crankset_construction": "2-piece"
+    "compatible_crankset_construction": "2-piece",
+    "interface": "HOLLOWTECH II",
+    "available_shell_widths_mm": [
+      68,
+      73
+    ],
+    "adapter_material": "Aluminum",
+    "adapter_finish": "Anodized",
+    "spacer_material": "Resin"
   }
 }

@@ -1,0 +1,38 @@
+{
+  "id": "microshift-cs-h074-12-40",
+  "slug": "cs-h074-12-40",
+  "name": "Estes 12–40T seven-speed cassette",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-estes"
+  ],
+  "type": "cassette",
+  "model_number": "CS-H074",
+  "weight_g": 384,
+  "weight_description": "Manufacturer-listed 384 g for the complete CS-H074 seven-speed 12–40T cassette, sprockets 12/15/18/22/28/34/40T. Lockring inclusion is assumed under catalogue guidelines.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=14",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 14 / printed page 23: Estes CS-H074 12–40T seven-speed cassette, sequence 12/15/18/22/28/34/40T and 384 g reference",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=14",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 14 / printed page 23: Estes CS-H074 12–40T seven-speed cassette, sequence 12/15/18/22/28/34/40T and 384 g reference",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 7,
+    "sprocket_range": "12–40T",
+    "sprockets_teeth": [
+      12,
+      15,
+      18,
+      22,
+      28,
+      34,
+      40
+    ]
+  }
+}

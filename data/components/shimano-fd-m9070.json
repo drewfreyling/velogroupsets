@@ -1,0 +1,43 @@
+{
+  "id": "shimano-fd-m9070",
+  "slug": "fd-m9070",
+  "name": "XTR Di2 double front derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-di2-m9050"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-M9070",
+  "weight_g": 112,
+  "weight_description": "Manufacturer-listed average 112 g for the FD-M9070 2×11-speed front derailleur in the direct-type reference with fixing bolt. The 2017–2018 handbook explicitly labels the weight row “Band type: L size, direct type w/ bolt” and names SM-FD905-D for direct mounting. This is the double-chainring model, separate from triple FD-M9050. Clamp-band and E-type configurations are not selected and no adapter or hardware mass is estimated.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/FD-M9070-3806/EV-FD-M9070-3806C.pdf",
+    "title": "Shimano FD-M9070 exploded view 3806C, April 2019, PDF page 1: exact XTR 2×11-speed assembly, distinct from FD-M9050, with SM-FD905 D-type adapter and fixing bolt",
+    "retrieved_on": "2026-12-21"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FD-M9070-3806/EV-FD-M9070-3806C.pdf",
+      "title": "Shimano FD-M9070 exploded view 3806C, April 2019, PDF page 1: exact XTR 2×11-speed assembly, distinct from FD-M9050, with SM-FD905 D-type adapter and fixing bolt",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=227",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF page 227 / printed page 224: exact FD-M9050 125 g, FD-M9070 112 g and FD-M8070 134 g average-weight columns; direct type with bolt, separate from band references; direct-mount adapters, speeds and limits",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=9",
+      "title": "Shimano 2017–2018 line-up v2.4, PDF page 9: M9050-series 2×11-speed XTR Di2 range explicitly lists FD-M9070 and SM-FD905-D direct mount",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "mount": "Direct mount",
+    "front_speeds": 2,
+    "rear_speeds": 11,
+    "maximum_front_difference_teeth": 10,
+    "capacity_teeth": 10,
+    "maximum_chainring_teeth": 38
+  }
+}

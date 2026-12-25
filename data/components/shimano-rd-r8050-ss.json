@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=348",
       "title": "Shimano 2021 trade sales/support manual, PDF page 348 / printed page 348: RD-R8050-SS weight and all four rear-derailleur limits",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=128",
+      "title": "Shimano 2025–2026 specification handbook v3.5 (15 April 2026), PDF p. 128 / printed p. 125: exact RD-R8050-SS column, construction, bracket/cage materials, pulley teeth, Di2 connectivity, firmware updates and minimum largest sprocket",
+      "retrieved_on": "2026-12-25"
     }
   ],
   "specifications": {
@@ -33,6 +38,15 @@
     "maximum_sprocket_teeth": 30,
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": 16,
-    "cage": "SS"
+    "cage": "SS",
+    "construction": "SHIMANO SHADOW RD",
+    "bracket_material": "Aluminum",
+    "cage_material": "Aluminum",
+    "guide_pulley_teeth": 11,
+    "tension_pulley_teeth": 11,
+    "di2_wired_shifting": true,
+    "di2_wireless_shifting": false,
+    "etube_firmware_update": true,
+    "minimum_largest_sprocket_teeth": 25
   }
 }

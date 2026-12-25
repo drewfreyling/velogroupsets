@@ -1,0 +1,77 @@
+{
+  "id": "shimano-fc-4503",
+  "slug": "fc-4503",
+  "name": "Tiagra triple crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-tiagra-4500"
+  ],
+  "type": "crankset",
+  "model_number": "FC-4503",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: selected 170 mm, 50/39/30T FC-4503 crankset-only reference excluding the separate SM-FC4500 bottom-bracket cup unit. The reviewed manufacturer references document this configuration without a numeric crankset-only weight; no bottom-bracket mass is assumed or deducted.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/si/1H60A/SI-1H60A-001-ENG.pdf",
+    "title": "Shimano SI-1H60A-001 front-chainwheel service instructions: exact FC-4503 triple column, 50/39/30T, 130/74 mm bolt circles, 165/170/175 mm arms, 45 mm chainline, CN-HG53, pedal thread and external-adapter installation",
+    "retrieved_on": "2026-12-24"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/1H60A/SI-1H60A-001-ENG.pdf",
+      "title": "Shimano SI-1H60A-001 front-chainwheel service instructions: exact FC-4503 triple column, 50/39/30T, 130/74 mm bolt circles, 165/170/175 mm arms, 45 mm chainline, CN-HG53, pedal thread and external-adapter installation",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_LINE-UP_CHART.pdf#page=24",
+      "title": "Shimano 2008 manufacturer line-up, PDF page 24 / printed page 23: independently lists FC-4503 with FD-4503 in the Tiagra 4500 triple drivetrain and names its SM-FC4500 BB cup unit",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=120",
+      "title": "Shimano 2008 specification handbook, PDF/printed page 120, dated 12 February 2007: exact FC-4503 nine-speed 50/39/30T column, 130/74 mm BCD, arm options, 45 mm chainline, two-piece solid crank, anodized aluminum arms and aluminum outer/middle versus steel inner chainring",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=123",
+      "title": "Shimano 2008 bottom-bracket specification handbook, PDF/printed page 123: exact SM-FC4500 HOLLOWTECH II cup-unit interface and explicit FC-4503 crank reference",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=203",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 203: exact FC-4503 Tiagra triple column, 50/39/30T, 130/74 mm BCD, crank lengths and separately named SM-FC4500; no numeric crankset-only weight supplied",
+      "retrieved_on": "2026-12-24"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "crank_length_mm": 170,
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      175
+    ],
+    "chainrings_teeth": [
+      50,
+      39,
+      30
+    ],
+    "available_chainring_combinations": [
+      "50/39/30T"
+    ],
+    "bolt_circle_diameters_mm": [
+      130,
+      74
+    ],
+    "chainline_mm": 45,
+    "compatible_chain": "CN-HG53 (Super Narrow HG for 9-speed)",
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "bottom_bracket_model": "SM-FC4500",
+    "crankset_construction": "2-piece solid crank",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Aluminum outer and middle chainrings; steel inner chainring",
+    "pedal_thread": "BC 9/16 inch × 20 TPI",
+    "includes_bottom_bracket": false
+  }
+}

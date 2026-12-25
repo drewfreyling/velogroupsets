@@ -1,0 +1,46 @@
+{
+  "id": "microshift-cs-h082-12-32",
+  "slug": "cs-h082-12-32",
+  "name": "8-speed 12–32T cassette",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-r8",
+    "microshift-mezzo-8"
+  ],
+  "type": "cassette",
+  "model_number": "CS-H082",
+  "weight_g": 339,
+  "weight_description": "Manufacturer-listed 2026 weight for the complete CS-H082 eight-speed 12–32T cassette with nickel plated finish: 339 g. Sprockets 12/13/15/18/21/24/28/32T. Lockring inclusion is assumed under the catalogue guidelines.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=28",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 28 / printed page 52: R8 CS-H082 12–32T eight-speed cassette, nickel plated finish, complete eight-sprocket sequence and 339 g reference",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=28",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 28 / printed page 52: R8 CS-H082 12–32T eight-speed cassette, nickel plated finish, complete eight-sprocket sequence and 339 g reference",
+      "retrieved_on": "2026-12-18"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=15",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 15 / printed page 26: Mezzo explicitly lists CS-H082 12–32T nickel-plated eight-speed cassette; confirms existing 339 g weight and tooth sequence",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 8,
+    "sprocket_range": "12–32T",
+    "sprockets_teeth": [
+      12,
+      13,
+      15,
+      18,
+      21,
+      24,
+      28,
+      32
+    ],
+    "finish": "Nickel plated"
+  }
+}

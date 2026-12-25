@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=67",
       "title": "Shimano 2008 manufacturer specifications, PDF/printed p. 67: exact HB-M970 column, spoke-hole options, axle/spacing and flange dimensions",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=67",
+      "title": "Shimano 2008 specification table dated 12 February 2007, PDF/printed page 67: exact HB-M970 column: aluminum axle/shell and QR lever, hub seal, stainless bearing balls and CBN cone/cup races; axle thread is not stated",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
@@ -38,7 +43,15 @@
     "flange_distance_mm": 74,
     "axle_length_mm": 108,
     "flange_pitch_circle_diameter_mm": 40,
-    "quick_release_skewer_length_mm": 133
+    "quick_release_skewer_length_mm": 133,
+    "axle_material": "Aluminum",
+    "sealed_hub": true,
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "quick_release_lever_material": "Aluminum",
+    "cone_finish": "CBN",
+    "cup_finish": "CBN",
+    "stainless_steel_bearing_balls": true
   },
   "weight_excludes_skewers": true
 }

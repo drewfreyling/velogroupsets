@@ -21,6 +21,11 @@
       "url": "https://web.archive.org/web/20230806171031/https://nwzimg.wezhan.cn/pubsf/10138/10138146/cdn-static-pages/productinfo/pc/1260812_zh-cn.html.Body.js?version=20230610093448",
       "title": "Original manufacturer-hosted static page body loaded by the archived SRX PRO 11S RD page: 318 g, 46T cassette support and 1:1 shifting technology; reviewed decoded HTML without executing code",
       "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://web.archive.org/web/20230806171031/https://nwzimg.wezhan.cn/pubsf/10138/10138146/cdn-static-pages/productinfo/pc/1260812_zh-cn.html.Body.js?version=20230610093448",
+      "title": "SENSAH original manufacturer-hosted SRX PRO 11S RD static page body, archived August 2023: explicit Innovative Lower profile design; exact 318 g / 46T reference; decoded as data without executing code",
+      "retrieved_on": "2026-12-12"
     }
   ],
   "specifications": {
@@ -31,6 +36,7 @@
     "maximum_front_difference_teeth": null,
     "cable_pull_ratio": "1:1",
     "chain_retention": "Adjustable stabilizer",
-    "capacity_notes": "46T is the expressly advertised cassette support in this manufacturer entry; this is not the 50T / 355 g reference."
+    "capacity_notes": "46T is the expressly advertised cassette support in this manufacturer entry; this is not the 50T / 355 g reference.",
+    "profile": "Low profile"
   }
 }

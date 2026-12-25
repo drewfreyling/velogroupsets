@@ -1,0 +1,43 @@
+{
+  "id": "campagnolo-rd-09vl3",
+  "slug": "rd-09vl3",
+  "name": "Veloce triple nine-speed rear derailleur",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-veloce-9-speed"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-09VL3",
+  "weight_g": 268,
+  "weight_description": "Manufacturer-listed 1999 reference: 268 g for the complete RD-09VL3 nine-speed long-cage rear derailleur. The exact 1998 technical row agrees at 268 g and identifies its cage class. The published limits are 37T total capacity and a 28T largest sprocket; independent smallest-sprocket and front-chainring-difference limits remain unspecified.",
+  "technical_document": {
+    "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201999%20-%20Part%20B.pdf#page=5",
+    "title": "Original Campagnolo 1999 spare-parts catalogue part B, PDF page 5 / printed page 28: RD-09VL3 complete nine-speed rear derailleur; exact standard/triple assembly identity",
+    "retrieved_on": "2026-12-20"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201999%20-%20Part%20B.pdf#page=5",
+      "title": "Original Campagnolo 1999 spare-parts catalogue part B, PDF page 5 / printed page 28: RD-09VL3 complete nine-speed rear derailleur; exact standard/triple assembly identity",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2350#page=31",
+      "title": "Original Campagnolo 1999 Technology and Emotion product catalogue, PDF spread 31: RD-09VL3, 268 g, 37T total capacity and 28T largest sprocket",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.campyonly.com/images/catalogs/1998/1998_tech_specs.pdf#page=18",
+      "title": "Original Campagnolo 1998 technical specifications, PDF page 18 / printed page 16: exact RD-09VL3, 268 g and manufacturer long-cage heading",
+      "retrieved_on": "2026-12-20"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "cage": "Long",
+    "total_capacity_teeth": 37,
+    "maximum_sprocket_teeth": 28,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null
+  }
+}

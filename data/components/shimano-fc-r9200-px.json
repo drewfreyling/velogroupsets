@@ -23,13 +23,28 @@
     },
     {
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=170",
-      "title": "Shimano 2025\u20132026 specifications v3.5, PDF page 170 / printed page 167: FC-R9200-PX, 745 g at 170 mm with 50/34T, without bottom bracket",
+      "title": "Shimano 2025–2026 specifications v3.5, PDF page 170 / printed page 167: FC-R9200-PX, 745 g at 170 mm with 50/34T, without bottom bracket",
       "retrieved_on": "2026-11-28"
     },
     {
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=54",
-      "title": "Shimano 2025\u20132026 line-up v3.3, PDF page 54 / printed page 52, continuation of R9100 chart on page 53: FC-R9200-PX listed power-meter option",
+      "title": "Shimano 2025–2026 line-up v3.3, PDF page 54 / printed page 52, continuation of R9100 chart on page 53: FC-R9200-PX listed power-meter option",
       "retrieved_on": "2026-11-28"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-R9200-PX-4994/EV-FC-R9200-PX-4994B.pdf",
+      "title": "Shimano FC-R9200-PX manufacturer exploded view, PDF page 1: complete power-meter crank assembly, 170 mm arms, 52/36T chainrings and 110 mm BCD",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=170",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 170 / printed page 167: exact FC-R9200-PX weight column, 752 g for 170 mm and 52/36T, explicitly without bottom bracket",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=54",
+      "title": "Shimano 2025–2026 line-up v3.3, PDF page 54, continuation of R9100 chart on page 53: exact FC-R9200-PX power-meter option; preserves its separate R9100 membership",
+      "retrieved_on": "2026-12-21"
     }
   ],
   "specifications": {
@@ -41,6 +56,16 @@
     "includes_bottom_bracket": false,
     "front_speeds": 2,
     "includes_power_meter": true,
-    "bolt_circle_diameter_mm": 110
-  }
+    "bolt_circle_diameter_mm": 110,
+    "available_chainring_combinations": [
+      "50/34T",
+      "52/36T"
+    ]
+  },
+  "aliases": [
+    {
+      "id": "shimano-fc-r9200-px-52-36",
+      "slug": "fc-r9200-px-52-36"
+    }
+  ]
 }

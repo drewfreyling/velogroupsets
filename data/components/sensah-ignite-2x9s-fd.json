@@ -16,12 +16,17 @@
       "url": "https://web.archive.org/web/20240612151255/https://www.sensahsmart.com/productinfo/56988.html",
       "title": "Archived original SENSAH manufacturer product page: IGNITE 2X9S FD; mounting configuration and mount-specific weight not established from available material",
       "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://img.wanwang.xin/contents/sitefiles2027/10138146/images/14220541.png",
+      "title": "SENSAH IGNITE FD manufacturer product photograph: exact site-account/asset path referenced by archived IGNITE 2X9S FD product 56988, available on the publisher CDN alias; IGNITE-marked braze-on mounting assembly without a band; no weight or capacity inferred",
+      "retrieved_on": "2026-12-19"
     }
   ],
   "specifications": {
     "front_speeds": 2,
     "rear_speeds": 9,
-    "mount": null,
+    "mount": "Braze-on",
     "maximum_front_difference_teeth": null
   }
 }

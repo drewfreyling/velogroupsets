@@ -1,5 +1,7 @@
 # Campagnolo 1999 weight references
 
+The [20 December additional review](campagnolo-1999-additional-weights.md) supplies eleven further qualified references from the exact 1999 model rows, including separate FC-31VL and EC-29 Record/Chorus identities. The original seven-record review below retains its dated scope and source boundaries.
+
 Reviewed on **6 December 2026** against the original **1999 Campagnolo “Technology and Emotion” product catalogue**, preserved by [Bike Catalogs](https://www.bikecatalogs.com/document/2350) as a [35-spread PDF](https://www.bikecatalogs.com/download/2350). This pass fills **seven existing unknown weights**; component IDs, memberships, model numbers, technical documents and earlier citations are preserved.
 
 ## Qualified weights

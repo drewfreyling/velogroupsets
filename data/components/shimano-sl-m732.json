@@ -1,0 +1,30 @@
+{
+  "id": "shimano-sl-m732",
+  "slug": "sl-m732",
+  "name": "Deore XT II seven-speed thumb-shifter pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m732"
+  ],
+  "type": "shifters",
+  "model_number": "SL-M732",
+  "weight_g": 182,
+  "weight_description": "Manufacturer-listed 182 g for the complete left/right SL-M732 seven-speed thumb-shifter set with 22.2 mm handlebar clamps, from the 1989 catalogue (copyright August 1988), PDF page 24. The exact per-model figure is accepted as the pair weight for the two-control set catalogued and photographed in the Deore XT II range; it is not doubled or treated as a per-lever figure. Cable and housing inclusion is unspecified.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://drive.google.com/file/d/1DjMjm22K9deQRXb2jHrivPKqs0Y_FAYr/view",
+      "title": "Original Shimano 1989 catalogue (copyright August 1988), PDF page 24: Deore XT II SL-M732 left/right control set photographed together; exact model lists 182 g, seven-speed SIS/friction switching and 22.2 mm handlebar clamps",
+      "retrieved_on": "2026-11-21"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "rear_speeds": 7,
+    "clamp_diameter_mm": 22.2,
+    "shift_modes": [
+      "SIS",
+      "Friction"
+    ]
+  }
+}

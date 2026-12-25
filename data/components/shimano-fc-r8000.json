@@ -9,8 +9,8 @@
   ],
   "type": "crankset",
   "model_number": "FC-R8000",
-  "weight_g": 681,
-  "weight_description": "Manufacturer average: FC-R8000, 170 mm crank arms and 52/36T chainrings; excludes bottom bracket.",
+  "weight_g": 674,
+  "weight_description": "Manufacturer-listed average 674 g for FC-R8000 with 170 mm crank arms and 50/34T chainrings, explicitly excluding the bottom bracket. The 2025–2026 specification handbook v3.5, dated 15 April 2026, publishes this exact gearing under its 170 mm, without-bottom-bracket weight heading.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/FC-R8000-4256/EV-FC-R8000-4256B.pdf",
     "title": "Shimano FC-R8000 exploded view and replacement parts",
@@ -46,13 +46,43 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=166",
       "title": "Shimano 2025 specification archive, PDF p. 166: exact FC-R8000 column; chainring choices, HOLLOWTECH II designation, spider arms",
       "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-R8000-4256/EV-FC-R8000-4256B.pdf",
+      "title": "Shimano FC-R8000 factory assembly drawing: exact model, 170 mm arm, matched 50/34T chainrings and 110 mm bolt circle",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=166",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 166 / printed page 163: exact FC-R8000 column, 50/34T 674 g under Average weight (g) (170 mm, w/o bottom bracket), 110 mm PCD, speeds, chainline and Q-factor",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=73",
+      "title": "Shimano manufacturer line-up, PDF page 73: Ultegra R8000, including the exact FC-R8000 crank model",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=75",
+      "title": "Shimano manufacturer line-up, PDF page 75: Ultegra Di2 R8050, including the exact FC-R8000 crank model",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-R8000-4256/EV-FC-R8000-4256B.pdf",
+      "title": "Shimano FC-R8000 factory assembly drawing: exact model, 170 mm arm, matched 53/39T chainrings and 110 mm bolt circle",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=166",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF page 166 / printed page 163: exact FC-R8000 column, 53/39T 690 g under Average weight (g) (170 mm, w/o bottom bracket), 110 mm PCD, speeds, chainline and Q-factor",
+      "retrieved_on": "2026-12-22"
     }
   ],
   "specifications": {
     "crank_length_mm": 170,
     "chainrings_teeth": [
-      52,
-      36
+      50,
+      34
     ],
     "includes_bottom_bracket": false,
     "rear_speeds": 11,
@@ -68,12 +98,22 @@
       175
     ],
     "available_chainring_combinations": [
-      "46/36T",
       "50/34T",
+      "46/36T",
       "52/36T",
       "53/39T"
     ],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "chainring_spider_arms": 4
-  }
+  },
+  "aliases": [
+    {
+      "id": "shimano-fc-r8000-50-34",
+      "slug": "fc-r8000-50-34"
+    },
+    {
+      "id": "shimano-fc-r8000-53-39",
+      "slug": "fc-r8000-53-39"
+    }
+  ]
 }

@@ -1,0 +1,47 @@
+{
+  "id": "shimano-hb-5501-a",
+  "slug": "hb-5501-a",
+  "name": "105 A-revision front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-5500"
+  ],
+  "type": "front-hub",
+  "model_number": "HB-5501-A",
+  "weight_g": 148,
+  "weight_description": "Manufacturer-listed 2005 average 148 g for the complete HB-5501-A front hub, 100 mm over locknuts, excluding the quick-release skewer. The table explicitly labels the row “Average Weight w/o QR (QR weight)” and lists 148 g with a separate 59 g QR figure. Its HB-5501-AS/AL column matches the manufacturer’s HB-5501-A-S / A-L assembly drawing. The weighed drilling and finish are unspecified; no skewer mass is deducted and no unsuffixed or earlier hub weight is substituted.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/HB-5501-A-2321/EV-HB-5501-A-2321.pdf",
+    "title": "Shimano HB-5501-A-S / HB-5501-A-L front-hub assemblies and 100 mm over-locknut width; exact A revision, separate from HB-5501; original manufacturer exploded view, PDF page 1",
+    "retrieved_on": "2026-12-21"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HB-5501-A-2321/EV-HB-5501-A-2321.pdf",
+      "title": "Shimano HB-5501-A-S / HB-5501-A-L front-hub assemblies and 100 mm over-locknut width; exact A revision, separate from HB-5501; original manufacturer exploded view, PDF page 1",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=177",
+      "title": "Shimano 2005 Trade Sales Support Manual, PDF page 177 / printed page 189: HB-5501-AS/AL exact front-hub column; 148 g without QR under the preceding page’s shared row heading, separate 59 g QR; 100 mm O.L.D.",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=176",
+      "title": "Shimano 2005 Trade Sales Support Manual, PDF page 176 / printed page 188: front-hub row heading explicitly states Average Weight w/o QR (QR weight), continued across the spread onto PDF page 177",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "specifications": {
+    "over_locknut_dimension_mm": 100,
+    "axle_length_mm": 108,
+    "spoke_hole_options": [
+      32,
+      36
+    ],
+    "weight_exclusions": [
+      "Quick-release skewer"
+    ]
+  },
+  "weight_excludes_skewers": true
+}

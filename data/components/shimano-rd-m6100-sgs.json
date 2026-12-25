@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf#page=16",
       "title": "Shimano 2021 MTB Product Guide USA, PDF spread 16 / printed pages 29–30: RD-M6100-SGS named family: thirteen-tooth pulleys, adjustable chain stabilizer and SHADOW RD+; no weights copied from mislabeled rows",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/en/product/RD-M6100-SGS",
+      "title": "Shimano official current specification table for exact RD-M6100-SGS: Low sprocket Min. row, compatible-chain row; undated manufacturer page, no average weight published",
+      "retrieved_on": "2026-12-19"
     }
   ],
   "specifications": {
@@ -37,6 +42,8 @@
     "guide_pulley_teeth": 13,
     "tension_pulley_teeth": 13,
     "chain_stabilizer_adjustable": true,
-    "derailleur_technology": "SHIMANO SHADOW RD+"
+    "derailleur_technology": "SHIMANO SHADOW RD+",
+    "minimum_largest_sprocket_teeth": 51,
+    "compatible_chain": "HG 12-speed"
   }
 }

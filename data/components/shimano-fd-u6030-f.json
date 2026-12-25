@@ -46,6 +46,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=219",
       "title": "Shimano 2025 specification handbook, PDF page 219: FD-U6030-F Top gear teeth 46T, 50T; largest supported front chainring, separate from total capacity",
       "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://productinfo.shimano.com/en/product/FD-U6030-F",
+      "title": "Shimano official exact FD-U6030-F specification table: compatible chain LINKGLIDE/HG 11-speed, chainstay angle, affirmative Down swing action and Cable adjust rows; affirmative Down-pull exclusive cable route, discrete 46T and 50T largest-chainring options preserved",
+      "retrieved_on": "2026-12-19"
     }
   ],
   "specifications": {
@@ -62,6 +67,14 @@
     "largest_chainring_options_teeth": [
       46,
       50
-    ]
+    ],
+    "compatible_chain": "LINKGLIDE, HG 11-speed",
+    "chainstay_angle_range_degrees": [
+      62,
+      66
+    ],
+    "cable_route": "Down pull",
+    "cable_adjuster": true,
+    "swing_type": "Down swing"
   }
 }

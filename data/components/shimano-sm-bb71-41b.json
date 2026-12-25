@@ -1,0 +1,61 @@
+{
+  "id": "shimano-sm-bb71-41b",
+  "slug": "sm-bb71-41b",
+  "name": "Road HOLLOWTECH II press-fit bottom bracket",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-ultegra-6700",
+    "shimano-ultegra-di2-6770"
+  ],
+  "type": "bottom-bracket",
+  "model_number": "SM-BB71-41B",
+  "weight_g": 71,
+  "weight_description": "Manufacturer-listed average: 71 g for the complete SM-BB71-41B HOLLOWTECH II press-fit bottom-bracket assembly, for an 86.5 mm shell with resin adapters, from the 2025–2026 specification handbook v3.5 dated 15 April 2026. SM-BB71-41A and SM-BB71-41C are separately documented MTB shell-width configurations.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=171",
+    "title": "Shimano 2025–2026 specification handbook v3.5 dated 15 April 2026, PDF page 171 / printed page 168: exact road HOLLOWTECH II models, SM-BB71-41B 71 g, SM-BB72-41B 69 g, 86.5 mm press-fit shells, adapter materials and model-specific small-ball-bearing flags",
+    "retrieved_on": "2026-12-25"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=171",
+      "title": "Shimano 2025–2026 specification handbook v3.5 dated 15 April 2026, PDF page 171 / printed page 168: exact road HOLLOWTECH II models, SM-BB71-41B 71 g, SM-BB72-41B 69 g, 86.5 mm press-fit shells, adapter materials and model-specific small-ball-bearing flags",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=28",
+      "title": "Shimano 2021 Original Parts catalogue, PDF page 28 / printed pages 52–53: exact BB-R9100, SM-BBR60 and BB-RS500 68 mm BSA / 70 mm Italian pairings, plus SM-BB71-41B complete 86.5 mm press-fit unit",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=28",
+      "title": "Shimano 2012–2013 line-up v1.7, PDF page 28 / printed page 26: SM-BB71-41B explicitly offered as the Ultegra 6700 press-fit BB option alongside FC-6700, FC-6703 and FC-6750",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=46",
+      "title": "Shimano 2012–2013 line-up v1.7, PDF page 46 / printed page 44: SM-BB71-41B explicitly offered as the Ultegra Di2 6770 press-fit BB option",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=99",
+      "title": "Shimano 2013–2014 handbook v1.8 dated 25 October 2013, PDF page 99 / printed page 96: SM-BB71-41B additionally recommended for FC-4603 and FC-3503; compatibility recorded separately from independently sourced groupset membership",
+      "retrieved_on": "2026-12-25"
+    }
+  ],
+  "specifications": {
+    "interface": "HOLLOWTECH II",
+    "bottom_bracket_type": "Press fit",
+    "available_shell_widths_mm": [
+      86.5
+    ],
+    "adapter_material": "Resin",
+    "reference_cranksets": [
+      "FC-6700",
+      "FC-6703",
+      "FC-6750",
+      "FC-4603",
+      "FC-3503"
+    ]
+  }
+}

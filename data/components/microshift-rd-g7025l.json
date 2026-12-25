@@ -9,7 +9,7 @@
   "type": "rear-derailleur",
   "model_number": "RD-G7025L",
   "weight_g": 329,
-  "weight_description": "Manufacturer-listed weight for the complete long-cage Sword 2× rear derailleur.",
+  "weight_description": "Manufacturer-listed weight for the complete long-cage Sword 2×10 rear derailleur: 329 g, also confirmed by the 2026 catalogue. Total capacity is unresolved: that same 2026 publication prints 45T on PDF spread 19 / printed page 34 but 44T in its rear-derailleur directory on PDF spread 42. The earlier undated manufacturer page also listed 44T; neither conflicting catalogue value is selected or averaged.",
   "technical_document": {
     "url": "https://www.microshift.com/models/rd-g7025l/",
     "title": "microSHIFT RD-G7025L manufacturer specifications: group, exact configuration and published figures",
@@ -20,13 +20,23 @@
       "url": "https://www.microshift.com/models/rd-g7025l/",
       "title": "microSHIFT RD-G7025L manufacturer specifications: group, exact configuration and published figures",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=19",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 19 / printed page 34: RD-G7025L, 329 g, largest-sprocket range 34–38T, but 45T capacity conflicts with the same publication directory",
+      "retrieved_on": "2026-12-18"
+    },
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=42",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 42, right-hand rear-derailleur directory: RD-G7025L 44T capacity conflicts with the 45T Sword range-table value; same model code",
+      "retrieved_on": "2026-12-18"
     }
   ],
   "specifications": {
     "cage": "Long",
     "rear_speeds": 10,
     "front_speeds": 2,
-    "total_capacity_teeth": 44,
+    "total_capacity_teeth": null,
     "maximum_sprocket_teeth": 38,
     "minimum_sprocket_teeth": null,
     "maximum_front_difference_teeth": null

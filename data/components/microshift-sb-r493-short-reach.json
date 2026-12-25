@@ -1,0 +1,38 @@
+{
+  "id": "microshift-sb-r493-short-reach",
+  "slug": "sb-r493-short-reach",
+  "name": "R9 short-reach 3×9 shift/brake control pair",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-r9"
+  ],
+  "type": "shifters",
+  "model_number": "SB-R493(S)-L-BK / SB-R490(S)-R-BK",
+  "weight_g": 456,
+  "weight_description": "Calculated complete short-reach 3×9 drop-bar shift/brake control-pair weight from the 2026 manufacturer catalogue: SB-R493(S)-L-BK left triple control 226 g + SB-R490(S)-R-BK right 9-speed control 230 g = 456 g. Both exact sides are manufacturer-listed short-reach models in R9. The reference includes both complete lever units; cable and housing inclusion is unspecified. No standard-reach or brake-only left lever is substituted.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=27",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 27 / printed page 49: R9 exact short-reach SB-R493(S)-L-BK left triple shift/brake control 226 g and SB-R490(S)-R-BK right 9-speed shift/brake control 230 g, explicitly listed in the named range",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=27",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 27 / printed page 49: R9 exact short-reach SB-R493(S)-L-BK left triple shift/brake control 226 g and SB-R490(S)-R-BK right 9-speed shift/brake control 230 g, explicitly listed in the named range",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "handlebar_type": "Drop bar",
+    "reach_version": "Short reach",
+    "left_control": "Shift/brake",
+    "weight_method": "Sum of manufacturer side weights",
+    "left_model": "SB-R493(S)-L-BK",
+    "right_model": "SB-R490(S)-R-BK",
+    "left_weight_g": 226,
+    "right_weight_g": 230
+  }
+}

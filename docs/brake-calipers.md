@@ -1,5 +1,15 @@
 # Brake calipers
 
+The [24 December alternative-caliper review](shimano-road-seatpost-alternative-calipers.md) adds the BR-R560 short-reach and BR-R450 long-reach model pairs, fills seven BR-R650 construction fields and documents four earlier road-range memberships. The reviewed new-model weight cells are blank, so their weights remain unknown.
+
+The [24 December Tiagra/Sora inventory follow-up](shimano-tiagra-sora-caliper-inventory.md) adds the missing BR-4500 and BR-3400 pairs, plus eighteen missing details on BR-3300/4600. Both new weights remain unknown because the reviewed manufacturer weight cells are blank.
+
+The [24 December caliper review](shimano-road-caliper-details-and-weight-bases.md) fills 63 missing specifications, expands pad/nut options and corrects BR-5700’s bumper flag. It also adds BR-7900 at **293 g** and BR-6700 at **317 g**, using published figures with explicitly inferred pair bases under the owner’s clarification.
+
+The [21 December Mirage/Avanti review](campagnolo-mirage-avanti-1999-weights.md#derailleur-and-brake-assemblies) adds BR-22MI at 390 g and BR-32AV at 375 g as complete front/rear pairs with factory pads and mounting hardware.
+
+The [20 December Campagnolo period review](campagnolo-1999-derailleur-brake-weights.md#caliper-assemblies) adds BR-44RE, BR-52CH, BR-42AT and BR-32VL as complete front/rear pairs with their factory pads and mounting hardware, preserving their 1999 codes and 39–50 mm reach references.
+
 The [BR-5700 follow-up](shimano-5700-stx-weight-bcd.md) adds Shimano's explicitly listed 358 g complete-pair reference from the 2013–2014 handbook.
 
 The [2 December 2026 road-caliper review](shimano-road-caliper-specifications.md) adds ten weighted Dura-Ace/Ultegra models, fills 109 specification gaps across ten existing calipers and documents BR-R8000's shared R8050 membership. It preserves actual manufacturer mount codes, pad-specific rim limits and publication-specific weight references.
@@ -13,6 +23,8 @@ Brake calipers use the `brake-calipers` component type, separate from standalone
 Every caliper record declares `specifications.weight_basis` as `Pair`, `Front` or `Rear`, even when `weight_g` is null. Each manufacturer model and configuration has one record. A published complete front/rear total stays in its top-level `weight_g`. Separate weights of the same model use `position_weights.front` and `.rear`, each containing a positive or null `weight_g`, identifying `weight_description` and `sources`. Both positions are required and the parent uses `weight_basis: "Pair"`. Its top-level weight remains null unless a complete pair total is independently sourced; no sum is calculated. Each known position requires its own hardware inclusion flags. Distinct manufacturer model codes and reach variants remain separate.
 
 Known weights require `includes_brake_pads: true` and `includes_mounting_bolts: true`, supported by the cited complete factory assembly or contributor measurement. They are not automatic assumptions for bare calipers. Keep a published pair total intact: never divide it, double an individual weight or derive a missing side by subtraction. See the [weight guidelines](weights-guidelines.md#brake-calipers).
+
+For an unlabelled manufacturer rim-caliper figure, a supported pair interpretation may use complete factory-configuration evidence and same-tier adjacent-generation manufacturer pair weights. Keep the numeric figure unchanged and identify the inference with existing `weight_method: "Manufacturer-listed figure; pair basis inferred"`, an explicit description and the comparison citations. BR-7900 and BR-6700 use this interpretation; their brochures are not described as explicitly labelling a pair. See the [weight guidelines](weights-guidelines.md#brake-calipers).
 
 The component page displays each position with its own notes and source links. The search index and static API include the nested references. The comparison tool uses one slot per model and shows separate front/rear weight and configuration rows; a pair-only reference does not supply estimated position weights. Unknown weights remain null throughout. No database or Worker execution is added to curated catalogue reads.
 
@@ -82,7 +94,9 @@ The additional records fill documented gaps in 1050, 105 SC, RX100, Exage 500EX/
 | BR-A250-49 / BR-A250-57 | 313 g for the 49 type; 57 type unknown | [Same manual, p. 34](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_34.html) |
 | BR-A450-49 / BR-A450-57 | Unknown | Sport identity and variants from the manufacturer drawing; membership also in the [August 1988 Exage brochure, p. 9](https://www.disraeligears.co.uk/site/shimano_-_the_new_system_component_family_for_every_riding_style_-_page_9.html) |
 | BR-A410 / BR-A416 | Unknown | Separate RSX manufacturer drawings; [1995 catalogue, p. 53](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_-_95_page_53.html) leaves the RSX weight blank |
-| BR-5700 / BR-6700 | Unknown | [2010–2011 specifications, PDF / printed p. 90](https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=90), no weight row |
+| BR-5700 | 358 g | [2013–2014 specifications, PDF p. 89 / printed p. 86](https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=89), explicitly per pair |
+| BR-6700 | 317 g; pair basis inferred | [2012 TSS, PDF/printed p. 135](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=135); [basis review](shimano-road-caliper-details-and-weight-bases.md#published-figures-with-inferred-pair-bases) |
+| BR-7900 | 293 g; pair basis inferred | [2012 TSS, PDF/printed p. 125](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=125); same basis review |
 | BR-5800 | 388 g | [2014–2015 specifications, PDF p. 117 / printed p. 114](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=117), explicit pair with standard R55C4 pads |
 | BR-6800 | 335 g | [Same handbook, PDF p. 116 / printed p. 113](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=116), explicit pair with standard R55C4 pads |
 

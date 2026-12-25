@@ -9,8 +9,8 @@
   ],
   "type": "front-hub",
   "model_number": "HB-9000",
-  "weight_g": null,
-  "weight_description": "Weight withheld: the 2025–2026 specification table lists 120 g with an axle exclusion and lockring exclusion. The axle wording has not been resolved to a complete hub without its skewer; no excluded hardware mass is estimated or added.",
+  "weight_g": 120,
+  "weight_description": "Manufacturer-listed average for the HB-9000 rim-brake front hub, 100 mm O.L.D.; without skewer. Shimano's 2025–2026 specifications, revised 15 April 2026, label the weight row 'w/o axle and lock ring'. The source's axle and lockring exclusions are retained under the catalogue's complete hub without skewer convention. The weighed spoke-hole variant is not specified; the published figure is used without hardware adjustments.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/HB-9000-3328/EV-HB-9000-3328.pdf",
     "title": "Shimano HB-9000 exploded view and replacement parts",
@@ -52,6 +52,10 @@
     "aero_spoke_hole_options": [
       18,
       24
+    ],
+    "weight_exclusions": [
+      "Axle",
+      "Lock ring"
     ]
   }
 }

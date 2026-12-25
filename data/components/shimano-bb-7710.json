@@ -33,8 +33,18 @@
     },
     {
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=28",
-      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 28 / printed page 53: BB-7710 109.5 mm reference: BSA 68 mm, Italian 70 mm and separate BSA seal-ring product code",
+      "title": "Shimano 2021 Original Parts catalogue (copyright August 2020), PDF spread 28 / printed page 52: BB-7710 109.5 mm reference is BSA 68 mm, with separate EBB7710B09NS seal-ring product code; 70 mm Italian rows belong to BB-7700, BB-ES300 and BB-5500",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/16S0A/SI-16S0A-001-ENG.pdf",
+      "title": "Shimano FC-7710 / BB-7710 service instructions SI-16S0A-001, September 2024: exact 109.5 mm track spindle, 42.5 mm chainline, FC-7710 reference, 68 mm English thread and TL-UN74-S installation",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2022-2023_Specifications_v035_en.pdf#page=182",
+      "title": "Shimano 2022–2023 specification handbook v3.5, dated 16 December 2022, PDF page 182 / printed page 179: exact BB-7710 column permits 109.5 mm / 68 mm BC1.37, explicitly excludes the 70 mm M36 row, and lists an anodized aluminum left-hand adapter",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
@@ -44,13 +54,22 @@
     "thread": "BC 1.37",
     "hollow_spindle": true,
     "available_shell_widths_mm": [
-      68,
-      70
+      68
     ],
     "available_thread_standards": [
-      "BSA",
-      "Italian"
+      "BSA"
     ],
-    "seal_ring_reference": "Separately listed 68 mm BSA / 109.5 mm with-seal-ring assembly: EBB7710B09NS."
+    "seal_ring_reference": "Separately listed 68 mm BSA / 109.5 mm with-seal-ring assembly: EBB7710B09NS.",
+    "bottom_bracket_type": "Cartridge",
+    "installation_tool": "TL-UN74-S",
+    "chainline_mm": 42.5,
+    "reference_cranksets": [
+      "FC-7710"
+    ],
+    "available_spindle_shell_configurations": [
+      "109.5 mm spindle; 68 mm shell; BC 1.37 × 24 TPI"
+    ],
+    "adapter_material": "Aluminum (left-hand adapter)",
+    "adapter_finish": "Anodized (left-hand adapter)"
   }
 }

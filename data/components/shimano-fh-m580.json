@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=60",
       "title": "Shimano 2008 manufacturer specifications, PDF/printed p. 60: exact FH-M580 column, spoke-hole options, axle/spacing and flange dimensions",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=60",
+      "title": "Shimano 2008 specification table dated 12 February 2007, PDF/printed page 60: exact FH-M580 column: steel freehub body and M10 axle, aluminum anodized shell and QR lever, separate hub/freewheel seals and CBN cone races; no XTR titanium or cup-super-finishing transfer",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
@@ -45,7 +50,16 @@
       8,
       9
     ],
-    "dish_mm": 7.6
+    "dish_mm": 7.6,
+    "freehub_body_material": "Steel",
+    "axle_material": "Steel",
+    "axle_thread": "M10",
+    "sealed_hub": true,
+    "sealed_freehub_body": true,
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "quick_release_lever_material": "Aluminum",
+    "cone_finish": "CBN"
   },
   "weight_excludes_skewers": true
 }

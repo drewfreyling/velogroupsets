@@ -8,8 +8,8 @@
   ],
   "type": "disc-brake-caliper",
   "model_number": "BR-M966",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the combination chart identifies the caliper and mounting configuration but does not publish a position-specific weight including pads and mounting bolts.",
+  "weight_g": 104,
+  "weight_description": "Manufacturer-listed 104 g for the complete front BR-M966 XTR post-mount hydraulic caliper with factory brake pads and fixing bolts. The 2006 Trade Sales Support Manual identifies the exact column as 'Front:104g' and 'Front only', under the caliper heading 'w/fixing bolts'. The weighed pad compound and adapter inclusion are not separately specified for this model. This is a caliper reference; levers, hoses and rotors are separate assemblies.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2003_Shimano_STI.pdf#page=56",
     "title": "Shimano 2003 STI technical manual, PDF page 56 / printed page 55: named XTR / XT / Deore hydraulic-disc combination chart: exact caliper codes and mounting/position conditions",
@@ -25,6 +25,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=42",
       "title": "Shimano 2005 specification archive, dated 1 March 2004, PDF / printed page 42: exact BR-M966 column explicitly marks Opposed 2-Piston; hydraulic actuation and model-specific mount reference",
       "retrieved_on": "2026-12-07"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=184",
+      "title": "Shimano 2006 Trade Sales Support Manual, PDF/printed page 184: exact BR-M966 front-only post-mount caliper: Front 104 g, with fixing bolts; own column and front-only note remain distinct from BR-M965's resin-pad front/rear figures",
+      "retrieved_on": "2026-12-20"
     }
   ],
   "specifications": {
@@ -32,6 +37,12 @@
     "actuation": "Hydraulic",
     "mount": "Post mount",
     "piston_count": 2,
-    "mounting_note": "Manufacturer table identifies a front-only post-mount reference."
+    "mounting_note": "Manufacturer table identifies a front-only post-mount reference.",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "pad_reference": "Complete factory pad assembly; weighed compound not identified in the weight row",
+    "includes_lever": false,
+    "includes_hose": false,
+    "includes_rotor": false
   }
 }

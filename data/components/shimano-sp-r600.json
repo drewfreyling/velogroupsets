@@ -1,0 +1,68 @@
+{
+  "id": "shimano-sp-r600",
+  "slug": "sp-r600",
+  "name": "Road single-bolt seatpost",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-dura-ace-7800",
+    "shimano-ultegra-6600",
+    "shimano-ultegra-sl-6600",
+    "shimano-105-5600"
+  ],
+  "type": "seatpost",
+  "model_number": "SP-R600",
+  "weight_g": 250,
+  "weight_description": "Manufacturer-listed: SP-R600 round aluminum seatpost, 330 mm long and 27.2 mm diameter, with anodized finish and its single-bolt saddle clamp. Shimano’s 2008 Trade Support Manual lists this exact model and configuration at 250 g; the neighbouring SP-6600 is a different model and length.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/SP-R600-2502/EV-SP-R600-2502.pdf",
+    "title": "Shimano SP-R600 factory exploded view: exact seatpost, upper/lower saddle plates and single M8 fixing-bolt/washer assembly",
+    "retrieved_on": "2026-12-24"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/SP-R600-2502/EV-SP-R600-2502.pdf",
+      "title": "Shimano SP-R600 factory exploded view: exact seatpost, upper/lower saddle plates and single M8 fixing-bolt/washer assembly",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/49E0A/SI-49E0A-000-ENG.pdf",
+      "title": "Shimano SP-R600 technical service instructions: exact seat-pillar model and saddle-clamp installation",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=204",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 204: exact SP-R600 round 27.2 mm × 330 mm aluminum/anodized seatpost at 250 g",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=135",
+      "title": "Shimano 2008 seatpost specification table dated 12 February 2007, PDF/printed page 135: exact non-series SP-R600, round 27.2 mm × 330 mm post, one-bolt clamp, easy adjustment, no special Easton tubing and anodized aluminum construction",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_LINE-UP_CHART.pdf#page=21",
+      "title": "Shimano 2008 manufacturer line-up, PDF page 21 / printed page 20: SP-R600 seatpost and BR-R650 long-reach option explicitly listed with Dura-Ace 7800",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_LINE-UP_CHART.pdf#page=22",
+      "title": "Shimano 2008 manufacturer line-up, PDF page 22 / printed page 21: SP-R600 and BR-R650 in the shared accessory/options columns alongside both Ultegra 6600 silver and SL ice-grey versions",
+      "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_LINE-UP_CHART.pdf#page=23",
+      "title": "Shimano 2008 manufacturer line-up, PDF page 23 / printed page 22: SP-R600 seatpost, BR-R560 short-reach option and BR-R650 long-reach option explicitly listed with Shimano 105 5600",
+      "retrieved_on": "2026-12-24"
+    }
+  ],
+  "specifications": {
+    "diameter_mm": 27.2,
+    "length_mm": 330,
+    "tube_profile": "Round",
+    "one_bolt_clamp": true,
+    "easy_adjust": true,
+    "special_easton_tubing": false,
+    "material": "Aluminum",
+    "finish": "Anodized"
+  }
+}

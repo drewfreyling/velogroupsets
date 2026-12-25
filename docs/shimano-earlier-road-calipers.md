@@ -65,7 +65,7 @@ The selected 2017 table separately lists front nut lengths and includes **27 mm*
 
 The [2011 specification table, PDF/printed p. 90](https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=90) supplies **14 fields for each existing model**: cartridge-holder and bumper availability, quick release, shoe-angle and spring adjustment, optional pads, pivot-nut options, five material references and two titanium-fastener flags. BR-6700's spring adjustment is available; BR-5700's is marked unavailable.
 
-BR-6700 keeps its unknown weight. BR-5700 keeps its independently sourced **358 g complete-pair** reference. The additional available fixing-nut choices do not change its weighed finish or select a new weight configuration. No tyre or rim-width limit is fabricated from this older table, which does not state those limits.
+At the time of this review BR-6700's weight remained unknown. The [24 December follow-up](shimano-road-caliper-details-and-weight-bases.md) now records its published 317 g with an explicitly inferred pair basis under the owner's clarification. That follow-up also corrects BR-5700's bumper flag to false (matching the cited 2011 table), expands later pad/nut options and adds its published 28 mm tyre limit. BR-5700 keeps its independently sourced **358 g complete-pair** reference. The additional available fixing-nut choices do not change its weighed finish or select a new weight configuration. No tyre or rim-width limit is fabricated from this older table, which does not state those limits.
 
 ## Remaining gaps
 

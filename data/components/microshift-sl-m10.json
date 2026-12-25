@@ -1,0 +1,48 @@
+{
+  "id": "microshift-sl-m10",
+  "slug": "sl-m10",
+  "name": "Flat bar thumb shifter pair",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-xle-10"
+  ],
+  "type": "shifters",
+  "model_number": "SL-M10",
+  "weight_g": 128,
+  "weight_description": "Manufacturer-listed 2026 weight for the complete SL-M10 left/right 10-speed flat bar thumb shifter pair: 128 g. The catalogue identifies this exact model as a 2/3×10 set, with left friction for double or triple chainrings and right index/friction shifting. The per-model set weight is used directly, without doubling or summing individual-side figures; the 2018 catalogue also explicitly lists 128 g (Pair). Cable and housing inclusion in the weight is unspecified.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=16",
+    "title": "microSHIFT 2026 original manufacturer catalogue, PDF spread 16 / printed page 27: exact SL-M10 complete 2/3×10 left/right set, 128 g, left friction and right index/friction; distinct single-right and SRAM-compatible codes listed separately",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=16",
+      "title": "microSHIFT 2026 original manufacturer catalogue, PDF spread 16 / printed page 27: exact SL-M10 complete 2/3×10 left/right set, 128 g, left friction and right index/friction; distinct single-right and SRAM-compatible codes listed separately",
+      "retrieved_on": "2026-12-18"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf#page=32",
+      "title": "microSHIFT 2018 original manufacturer catalogue, PDF page 32 / printed page 31: exact SL-M10 2/3×10 product heading, explicit 128 g pair figure, left micro-index and right index/friction modes",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "url": "https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf#page=36",
+      "title": "microSHIFT 2018 original manufacturer catalogue, PDF page 36 / printed page 35: exact SL-M10 technical column under the XLE series heading; documented historical range association, separate from Shimano compatibility",
+      "retrieved_on": "2026-12-19"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "rear_speeds": 10,
+    "handlebar_type": "Flat bar thumb",
+    "front_shifting": "Friction for double or triple chainrings",
+    "right_shifter_mode": "Index / Friction",
+    "available_front_speeds": [
+      2,
+      3
+    ],
+    "compatibility": "Shimano MTB; compatibility is separate from groupset membership",
+    "specification_reference_note": "The 2026 catalogue describes left shifting as friction and lists SL-M10 under MTB non-group components. The 2018 catalogue describes its left mode as micro-index and explicitly places the exact model under XLE in the technical table. Its recorded XLE membership follows that historical manufacturer classification, not compatibility alone or a claim about the entire 2026 non-group range."
+  }
+}

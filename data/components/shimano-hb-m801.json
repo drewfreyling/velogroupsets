@@ -1,0 +1,55 @@
+{
+  "id": "shimano-hb-m801",
+  "slug": "hb-m801",
+  "name": "Saint front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-saint-m800"
+  ],
+  "type": "front-hub",
+  "model_number": "HB-M801",
+  "weight_g": 265,
+  "weight_description": "Manufacturer-listed average of 265 g for the HB-M801 Saint front hub, 110 mm O.L.D., for a separate 20 mm fork through axle; without skewer. The 2008 product page and specification table agree at 265 g, and the table's hub footnote excludes quick release. The matching specification handbook says the axle is supplied with the front suspension fork. The weighed spoke-hole variant and rotor-lockring inclusion are not specified; no hardware mass is adjusted.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=73",
+    "title": "Shimano 2008 specification handbook, revision 12 February 2007, PDF/printed page 73: exact HB-M801 column, 110 mm O.L.D., 20 mm axle reference, 32/36-hole options and oversized Center Lock mount; axle supplied with front suspension fork",
+    "retrieved_on": "2026-12-20"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=73",
+      "title": "Shimano 2008 specification handbook, revision 12 February 2007, PDF/printed page 73: exact HB-M801 column, 110 mm O.L.D., 20 mm axle reference, 32/36-hole options and oversized Center Lock mount; axle supplied with front suspension fork",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=194",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 194: exact HB-M801 column, 265 g front reference, with the three-star hub footnote 'without QR (QR weight)'",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=71",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 71: exact HB-M801 front hub, 265 g, 32/36-hole options",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=69",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed page 69: Saint M800/M805-generation component range explicitly names RD-M801/RD-M806, FH-M801/FH-M806 and HB-M801",
+      "retrieved_on": "2026-12-20"
+    }
+  ],
+  "specifications": {
+    "over_locknut_dimension_mm": 110,
+    "available_spoke_holes": [
+      32,
+      36
+    ],
+    "axle_diameter_mm": 20,
+    "axle_type": "20 mm through axle",
+    "rotor_mount_reference": "Oversized Center Lock",
+    "weight_exclusions": [
+      "Quick release",
+      "Fork through axle"
+    ]
+  },
+  "weight_excludes_skewers": true
+}

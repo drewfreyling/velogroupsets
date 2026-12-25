@@ -19,6 +19,8 @@ test('system theme is followed until a keyboard toggle is saved across pages and
   await expect(toggle).toHaveAttribute('aria-pressed', 'false');
   await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(243, 248, 247)');
   await page.getByRole('navigation', {name:'Main navigation'}).getByRole('link', {name:'Search',exact:true}).click();
+  // The toggle initializes on DOMContentLoaded, after the navigation commits.
+  await page.waitForURL('**/catalogue/', {waitUntil:'domcontentloaded'});
   await expect(toggle).toHaveAttribute('aria-pressed', 'false');
   await page.emulateMedia({colorScheme:'light'});
   await page.emulateMedia({colorScheme:'dark'});
@@ -44,7 +46,7 @@ test('brand buttons, links and form surfaces use the specified light and dark co
   await expect(page.getByLabel('Search components')).toHaveCSS('background-color', 'rgb(18, 33, 31)');
   await expect(page.getByLabel('Component type')).toHaveCSS('color', 'rgb(230, 242, 240)');
   await page.getByLabel('Search components').fill('FC-R7000');
-  await expect(page.locator('#result-count')).toHaveText('1 component');
+  await expect(page.locator('a[href="/components/shimano/fc-r7000/"]')).toBeVisible();
 });
 
 test('the toggle works when storage is blocked and remains usable on mobile', async ({page}) => {

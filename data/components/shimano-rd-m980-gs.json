@@ -1,0 +1,43 @@
+{
+  "id": "shimano-rd-m980-gs",
+  "slug": "rd-m980-gs",
+  "name": "XTR rear derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m980"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-M980-GS",
+  "weight_g": 175,
+  "weight_description": "Manufacturer-listed 175 g for the original RD-M980-GS ten-speed GS rear derailleur, published separately for this cage in the 2012 Trade-Sales Manual. This is a direct manufacturer figure; another cage or later model revision is not substituted.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/RD-M980-3085/EV-RD-M980-3085B.pdf",
+    "title": "Shimano RD-M980 manufacturer exploded view: model identification, series and replacement parts",
+    "retrieved_on": "2026-11-15"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/RD-M980-3085/EV-RD-M980-3085B.pdf",
+      "title": "Shimano RD-M980 manufacturer exploded view: model identification, series and replacement parts",
+      "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=31",
+      "title": "Shimano 2012 Trade-Sales Manual, PDF/printed page 31: original SL-M980 and SL-M980-I complete control-set weights; RD-M980 and RD-M985 separate GS/SGS weights and capacities in the XTR range",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=2",
+      "title": "Shimano 2012 specification handbook, PDF page 2 / printed page 1, dated 1 February 2011: separate original RD-M980, RD-M985 and RD-M780 GS/SGS columns, ten speeds, capacities and sprocket/front-difference limits",
+      "retrieved_on": "2026-12-22"
+    }
+  ],
+  "specifications": {
+    "cage": "GS",
+    "rear_speeds": 10,
+    "total_capacity_teeth": 35,
+    "maximum_sprocket_teeth": 36,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 18
+  }
+}

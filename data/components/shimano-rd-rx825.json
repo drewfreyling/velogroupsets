@@ -34,6 +34,18 @@
     "total_capacity_teeth": 40,
     "maximum_sprocket_teeth": 36,
     "minimum_sprocket_teeth": 11,
-    "maximum_front_difference_teeth": 17
+    "maximum_front_difference_teeth": 17,
+    "construction": "SHIMANO SHADOW RD+",
+    "bracket_material": "Aluminum",
+    "cage_material": "Aluminum",
+    "guide_pulley_teeth": 11,
+    "tension_pulley_teeth": 13,
+    "di2_wired_shifting": true,
+    "di2_wireless_shifting": true,
+    "etube_firmware_update": true,
+    "guide_pulley_bearing_type": "Sealed bearing",
+    "tension_pulley_bearing_type": "Sealed bearing",
+    "minimum_largest_sprocket_teeth": 34,
+    "replacement_pulley_set_code": "Y3JS98010"
   }
 }

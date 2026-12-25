@@ -16,12 +16,18 @@
       "url": "https://web.archive.org/web/20250624141605/https://www.sensahsmart.com/productinfo/3149119.html",
       "title": "Archived original SENSAH manufacturer product page: IGNITE 1X9/2X9S SL; body specifies 2x9 controls, unqualified 230 g and 2:1 cable pull",
       "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://web.archive.org/web/20250624141605/https://www.sensahsmart.com/productinfo/3149119.html",
+      "title": "SENSAH original manufacturer IGNITE SL product page, archived June 2025: explicit integrated shifting/braking design and Three-in-one technology; existing 2×9 pair reference, no claim about the unit count of the unqualified 230 g figure",
+      "retrieved_on": "2026-12-12"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
     "rear_speeds": 9,
     "front_speeds": 2,
-    "cable_pull_ratio": "2:1"
+    "cable_pull_ratio": "2:1",
+    "control_type": "Integrated shift/brake"
   }
 }

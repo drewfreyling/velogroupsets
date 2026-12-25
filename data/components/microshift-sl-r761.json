@@ -1,0 +1,32 @@
+{
+  "id": "microshift-sl-r761",
+  "slug": "sl-r761",
+  "name": "Flat bar shifter pair",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-centos-11"
+  ],
+  "type": "shifters",
+  "model_number": "SL-R761",
+  "weight_g": 292,
+  "weight_description": "Manufacturer-listed 2026 weight for the complete SL-R761 left/right 2×11 flat bar shifter pair: 292 g. The catalogue identifies this model as a complete set with Xpress Plus controls with gear indicators. The per-model set figure is used directly without doubling; cable and housing inclusion is unspecified.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=24",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 24 / printed page 43: Centos 11 SL-R761 complete left/right 2×11 control set, Xpress Plus controls with gear indicators, 292 g reference",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=24",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 24 / printed page 43: Centos 11 SL-R761 complete left/right 2×11 control set, Xpress Plus controls with gear indicators, 292 g reference",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 2,
+    "rear_speeds": 11,
+    "handlebar_type": "Flat bar",
+    "indicator": true
+  }
+}

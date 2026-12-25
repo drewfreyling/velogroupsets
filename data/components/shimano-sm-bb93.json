@@ -48,6 +48,7 @@
     ],
     "adapter_material": "Aluminum",
     "spacer_material": "Aluminum",
-    "adapter_finish": "Anodized"
+    "adapter_finish": "Anodized",
+    "bearing_type": "Small ball bearings"
   }
 }

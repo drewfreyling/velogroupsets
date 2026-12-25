@@ -8,8 +8,8 @@
   ],
   "type": "rear-hub",
   "model_number": "FH-6800",
-  "weight_g": null,
-  "weight_description": "Weight withheld: the 2025–2026 specification table lists 330 g with an axle exclusion and explicit quick-release/lockring exclusions. The axle wording has not been resolved to a complete hub without its skewer; no excluded hardware mass is estimated or added.",
+  "weight_g": 330,
+  "weight_description": "Manufacturer-listed average for the FH-6800 rim-brake rear freehub, 130 mm O.L.D.; without skewer. Shimano's 2025–2026 specifications, revised 15 April 2026, label the weight row 'w/o axle, quick release nor lock ring'. The source's axle and lockring exclusions are retained under the catalogue's complete hub without skewer convention. The weighed spoke-hole variant is not specified; the published figure is used without hardware adjustments.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/FH-6800-3605/EV-FH-6800-3605.pdf",
     "title": "Shimano FH-6800 exploded view and replacement parts",
@@ -59,7 +59,12 @@
       10,
       11
     ],
-    "rear_speed_note": "The 2021 manufacturer table permits 10-speed use with an additional spacer; no spacer thickness is inferred."
+    "rear_speed_note": "The 2021 manufacturer table permits 10-speed use with an additional spacer; no spacer thickness is inferred.",
+    "weight_exclusions": [
+      "Axle",
+      "Quick release",
+      "Lock ring"
+    ]
   },
   "weight_excludes_skewers": true
 }

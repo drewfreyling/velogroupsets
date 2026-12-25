@@ -36,10 +36,30 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=125",
       "title": "Shimano 2012 Trade Sales Support Manual, PDF/printed page 125: PD-7900 pedals 248 g, cleats separately 70 g",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=130",
+      "title": "Shimano 2012 specification table dated 1 February 2011, PDF page 130 / printed page 129: exact PD-7900 column, 248 g pair, nickel-chromoly axle, non-cartridge/sealed mechanism, carbon body, cleat and clearance rows",
+      "retrieved_on": "2026-12-24"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "includes_cleats": false
+    "includes_cleats": false,
+    "pedal_system": "SPD-SL",
+    "pedal_binding": "Single sided",
+    "axle_material": "Nickel-chromoly steel",
+    "cartridge_axle": false,
+    "sealed_mechanism": true,
+    "cleat_retention_adjustable": true,
+    "supplied_cleat_model": "SM-SH11",
+    "optional_cleat_models": [
+      "SM-SH10"
+    ],
+    "optional_reflector_model": "SM-PD58",
+    "body_material": "Carbon",
+    "body_finish": "Painted",
+    "body_cover_material": "Polished special stainless steel",
+    "road_clearance_degrees": 35
   }
 }

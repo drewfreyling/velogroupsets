@@ -1,0 +1,60 @@
+{
+  "id": "shimano-fd-m985-e2",
+  "slug": "fd-m985-e2",
+  "name": "XTR double direct-mount front derailleur without BB plate",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m980"
+  ],
+  "type": "front-derailleur",
+  "model_number": "FD-M985-E2",
+  "weight_g": 125,
+  "weight_description": "Manufacturer-listed average 125 g for the exact FD-M985-E2 top-swing 2×10-speed direct-mount assembly without BB plate. The dated 2014–2015 specification handbook and the older 2012 manufacturer product/specification pages agree at 125 g for this E2 model. Fixing-hardware inclusion is unspecified. This reference excludes the BB plate; band-mounted FD-M985 and plate-type FD-M985-E are different assemblies.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/FD-M985-3081/EV-FD-M985-3081.pdf",
+    "title": "Shimano EV-FD-M985-3081: exact FD-M985-E2 complete bracket-type assembly without BB plate, separately identified from FD-M985 and FD-M985-E",
+    "retrieved_on": "2026-12-22"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FD-M985-3081/EV-FD-M985-3081.pdf",
+      "title": "Shimano EV-FD-M985-3081: exact FD-M985-E2 complete bracket-type assembly without BB plate, separately identified from FD-M985 and FD-M985-E",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=31",
+      "title": "Shimano 2014–2015 specification handbook v2.0, dated 5 December 2014, PDF page 31 / printed page 28: exact FD-M985-E2 without-BB-plate column, 125 g, 2x10, 14T capacity, 44T maximum and conditional chainlines",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=29",
+      "title": "Shimano 2012 Trade-Sales Manual, PDF/printed page 29: XTR FD-M985-E2 explicitly described as direct mount without BB plate, 125 g",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=241",
+      "title": "Shimano 2012 Trade-Sales Manual, PDF/printed page 241: original FD-M985-E2 direct-mount without-BB-plate column, 125 g; older 12T capacity and 38–40T limits remain edition-specific",
+      "retrieved_on": "2026-12-22"
+    }
+  ],
+  "specifications": {
+    "mount": "Direct mount",
+    "front_speeds": 2,
+    "rear_speeds": 10,
+    "swing_type": "Top swing",
+    "total_capacity_teeth": 14,
+    "maximum_front_difference_teeth": 14,
+    "maximum_chainring_teeth": 44,
+    "chain_compatibility": "HG-X 10-speed",
+    "cable_route": "Dual pull",
+    "chainstay_angle_range_degrees": [
+      66,
+      69
+    ],
+    "available_chainlines_mm": [
+      46.8,
+      48.8
+    ],
+    "chainline_reference_note": "46.8 mm with a 38T top chainring; 48.8 mm with 40–44T, following the 2014–2015 manufacturer column. The older 2012 table limits this E2 model to 38–40T and 12T front capacity."
+  }
+}

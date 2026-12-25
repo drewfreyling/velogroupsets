@@ -1,0 +1,41 @@
+{
+  "id": "microshift-cs-h092-11-28",
+  "slug": "cs-h092-11-28",
+  "name": "9-speed 11–28T cassette",
+  "manufacturer_id": "microshift",
+  "groupset_ids": [
+    "microshift-r9"
+  ],
+  "type": "cassette",
+  "model_number": "CS-H092",
+  "weight_g": 276,
+  "weight_description": "Manufacturer-listed 2026 weight for the complete CS-H092 9-speed 11–28T cassette, sprockets 11/12/13/15/17/19/21/24/28T: 276 g. Lockring inclusion is assumed under the catalogue guidelines.",
+  "technical_document": {
+    "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=27",
+    "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 27 / printed page 50: R9 CS-H092 11–28T cassette, complete 9-sprocket sequence, nickel plated finish and 276 g reference",
+    "retrieved_on": "2026-12-18"
+  },
+  "sources": [
+    {
+      "url": "https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=27",
+      "title": "microSHIFT 2026 manufacturer catalogue, PDF spread 27 / printed page 50: R9 CS-H092 11–28T cassette, complete 9-sprocket sequence, nickel plated finish and 276 g reference",
+      "retrieved_on": "2026-12-18"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "sprocket_range": "11–28T",
+    "sprockets_teeth": [
+      11,
+      12,
+      13,
+      15,
+      17,
+      19,
+      21,
+      24,
+      28
+    ],
+    "finish": "Nickel plated"
+  }
+}
