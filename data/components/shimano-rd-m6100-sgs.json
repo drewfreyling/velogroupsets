@@ -30,6 +30,11 @@
       "url": "https://productinfo.shimano.com/en/product/RD-M6100-SGS",
       "title": "Shimano official current specification table for exact RD-M6100-SGS: Low sprocket Min. row, compatible-chain row; undated manufacturer page, no average weight published",
       "retrieved_on": "2026-12-19"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=30",
+      "title": "Shimano 2025–2026 specifications v3.5 (15 April 2026), PDF page 30 / printed page 27: RD-M6100-SGS exact column; compatible chain, low-sprocket minimum, outer/inner cage-plate materials, pulley teeth and separately identified pulley bearings",
+      "retrieved_on": "2026-12-25"
     }
   ],
   "specifications": {
@@ -44,6 +49,7 @@
     "chain_stabilizer_adjustable": true,
     "derailleur_technology": "SHIMANO SHADOW RD+",
     "minimum_largest_sprocket_teeth": 51,
-    "compatible_chain": "HG 12-speed"
+    "compatible_chain": "HG 12-speed",
+    "cage_material": "Steel"
   }
 }

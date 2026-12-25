@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [25 December MTB rear-derailleur review](shimano-mtb-rear-details-and-weight-editions.md) fills 56 missing chain, minimum-largest-sprocket, cage-material, pulley, construction and front-speed entries across eleven existing records. It selects newer dated RD-M8120-SGS 287 g, RD-M7100-SGS 313 g and RD-M7120-SGS 307 g figures, preserving older values, conditional limits and schemas.
+
 The [25 December road Di2 front-derailleur review](shimano-road-di2-front-details.md) fills 42 missing chain, swing, chainstay-angle, minimum-large-chainring, guide/bracket-material and firmware entries across six existing records. Exact model limits, weights, identities and schemas are preserved.
 
 The [25 December mechanical road front-derailleur review](shimano-mechanical-road-front-details.md) fills 51 missing chain, swing, chainstay-angle, minimum-large-chainring, guide-material and adjuster entries across ten existing records. Exact Dura-Ace material differences, unknowns, weights, identities and schemas are preserved.

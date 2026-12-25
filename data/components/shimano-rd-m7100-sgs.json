@@ -8,8 +8,8 @@
   ],
   "type": "rear-derailleur",
   "model_number": "RD-M7100-SGS",
-  "weight_g": 316,
-  "weight_description": "Manufacturer-listed weight for the SGS cage RD-M7100-SGS rear derailleur.",
+  "weight_g": 313,
+  "weight_description": "Manufacturer-listed average: 313 g for RD-M7100-SGS, 12-speed SGS rear derailleur with bumper on the pulley cage, in Shimano’s 2025–2026 specifications v3.5 (15 April 2026), PDF page 30. The same model and configuration is listed at 316 g in the 2021 Trade Sales & Support Manual, PDF page 240 (also with the bumper). The newer dated manufacturer figure is used; the older 316 g figure and its citation are retained.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=240",
     "title": "Shimano 2021 dealer manual, page 240: model specifications and manufacturer-listed reference weights",
@@ -30,6 +30,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf#page=16",
       "title": "Shimano 2021 MTB Product Guide USA, PDF spread 16 / printed pages 29–30: RD-M7100-SGS named family: thirteen-tooth pulleys, adjustable chain stabilizer and SHADOW RD+; no weights copied from mislabeled rows",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=30",
+      "title": "Shimano 2025–2026 specifications v3.5 (15 April 2026), PDF page 30 / printed page 27: RD-M7100-SGS exact column; compatible chain, low-sprocket minimum, outer/inner cage-plate materials, pulley teeth and separately identified pulley bearings; manufacturer average 313 g, with bumper on pulley cage",
+      "retrieved_on": "2026-12-25"
     }
   ],
   "specifications": {
@@ -43,6 +48,9 @@
     "guide_pulley_teeth": 13,
     "tension_pulley_teeth": 13,
     "chain_stabilizer_adjustable": true,
-    "derailleur_technology": "SHIMANO SHADOW RD+"
+    "derailleur_technology": "SHIMANO SHADOW RD+",
+    "compatible_chain": "HG 12-speed",
+    "minimum_largest_sprocket_teeth": 51,
+    "cage_material": "Steel outer plate; aluminum inner plate"
   }
 }

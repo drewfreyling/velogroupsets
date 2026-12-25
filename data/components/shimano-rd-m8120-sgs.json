@@ -8,8 +8,8 @@
   ],
   "type": "rear-derailleur",
   "model_number": "RD-M8120-SGS",
-  "weight_g": 290,
-  "weight_description": "Manufacturer-listed weight for the SGS cage RD-M8120-SGS rear derailleur.",
+  "weight_g": 287,
+  "weight_description": "Manufacturer-listed average: 287 g for RD-M8120-SGS, 2×12-speed SGS rear derailleur, in Shimano’s 2025–2026 specifications v3.5 (15 April 2026), PDF page 29. The same model and configuration is listed at 290 g in the 2021 Trade Sales & Support Manual, PDF page 239. The newer dated manufacturer figure is used; the older 290 g figure and its citation are retained.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=239",
     "title": "Shimano 2021 dealer manual, page 239: model specifications and manufacturer-listed reference weights",
@@ -30,6 +30,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf#page=16",
       "title": "Shimano 2021 MTB Product Guide USA, PDF spread 16 / printed pages 29–30: RD-M8120-SGS named family: thirteen-tooth pulleys, adjustable chain stabilizer and SHADOW RD+; no weights copied from mislabeled rows",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=29",
+      "title": "Shimano 2025–2026 specifications v3.5 (15 April 2026), PDF page 29 / printed page 26: RD-M8120-SGS exact column; compatible chain, low-sprocket minimum, outer/inner cage-plate materials, pulley teeth and separately identified pulley bearings; manufacturer average 287 g",
+      "retrieved_on": "2026-12-25"
     }
   ],
   "specifications": {
@@ -44,6 +49,12 @@
     "tension_pulley_teeth": 13,
     "chain_stabilizer_adjustable": true,
     "derailleur_technology": "SHIMANO SHADOW RD+",
-    "pulley_bearing_type": "Sealed bearings"
+    "pulley_bearing_type": "Sealed bearings",
+    "compatible_chain": "HG 12-speed",
+    "minimum_largest_sprocket_teeth": 45,
+    "cage_material": "Aluminum",
+    "guide_pulley_bearing_type": "Sealed bearing",
+    "tension_pulley_bearing_type": "Sealed bearing",
+    "front_speeds": 2
   }
 }

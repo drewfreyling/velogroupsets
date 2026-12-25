@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_SHIMANO_MTB_PRODUCT_GUIDE_USA.pdf#page=16",
       "title": "Shimano 2021 MTB Product Guide USA, PDF spread 16 / printed pages 29–30: RD-M9120-SGS named family: thirteen-tooth pulleys, adjustable chain stabilizer and SHADOW RD+; no weights copied from mislabeled rows",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=29",
+      "title": "Shimano 2025–2026 specifications v3.5 (15 April 2026), PDF page 29 / printed page 26: RD-M9120-SGS exact column; compatible chain, low-sprocket minimum, outer/inner cage-plate materials, pulley teeth and separately identified pulley bearings",
+      "retrieved_on": "2026-12-25"
     }
   ],
   "specifications": {
@@ -38,6 +43,12 @@
     "tension_pulley_teeth": 13,
     "chain_stabilizer_adjustable": true,
     "derailleur_technology": "SHIMANO SHADOW RD+",
-    "pulley_bearing_type": "Sealed bearings"
+    "pulley_bearing_type": "Sealed bearings",
+    "compatible_chain": "HG 12-speed",
+    "minimum_largest_sprocket_teeth": 45,
+    "cage_material": "Carbon outer plate; aluminum inner plate",
+    "guide_pulley_bearing_type": "Sealed bearing",
+    "tension_pulley_bearing_type": "Sealed bearing",
+    "front_speeds": 2
   }
 }

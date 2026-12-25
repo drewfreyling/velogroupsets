@@ -20,6 +20,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=239",
       "title": "Shimano 2021 dealer manual, page 239: model specifications and manufacturer-listed reference weights",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=30",
+      "title": "Shimano 2025–2026 specifications v3.5 (15 April 2026), PDF page 30 / printed page 27: RD-M8000-SGS exact column; compatible chain, low-sprocket minimum, outer/inner cage-plate materials, pulley teeth and separately identified pulley bearings; separate bracket material and 3×11-speed 40T low-sprocket maximum",
+      "retrieved_on": "2026-12-25"
     }
   ],
   "specifications": {
@@ -29,6 +34,16 @@
     "maximum_sprocket_teeth": 40,
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": 18,
-    "reference_configuration": "3 \u00d7 11; the larger 42T and 46T limits apply to two and one front chainrings respectively."
+    "reference_configuration": "3 × 11; the larger 42T and 46T limits apply to two and one front chainrings respectively.",
+    "compatible_chain": "LINKGLIDE, HG 11-speed",
+    "minimum_largest_sprocket_teeth": 40,
+    "cage_material": "Aluminum",
+    "guide_pulley_teeth": 11,
+    "tension_pulley_teeth": 11,
+    "derailleur_technology": "SHIMANO SHADOW RD+",
+    "guide_pulley_bearing_type": "Sealed bearing",
+    "tension_pulley_bearing_type": "Sealed bearing",
+    "front_speeds": 3,
+    "bracket_material": "Aluminum"
   }
 }

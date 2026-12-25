@@ -40,6 +40,14 @@
     "maximum_sprocket_teeth": 45,
     "minimum_sprocket_teeth": 10,
     "maximum_front_difference_teeth": 0,
-    "reference_configuration": "1×12-speed with 10–45T cassette; the published low-sprocket maximum and minimum are both 45T."
+    "reference_configuration": "1×12-speed with 10–45T cassette; the published low-sprocket maximum and minimum are both 45T.",
+    "compatible_chain": "HG 12-speed",
+    "minimum_largest_sprocket_teeth": 45,
+    "cage_material": "Aluminum",
+    "guide_pulley_teeth": 13,
+    "tension_pulley_teeth": 13,
+    "derailleur_technology": "SHIMANO SHADOW RD+",
+    "guide_pulley_bearing_type": "Sealed bearing",
+    "tension_pulley_bearing_type": "Sealed bearing"
   }
 }
