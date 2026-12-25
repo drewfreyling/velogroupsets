@@ -61,6 +61,14 @@
       36
     ],
     "sprocket_reference_note": "The 2025–2026 manufacturer table lists 28T and 36T largest-sprocket references with a mode converter. No mode is selected for this record, so the unconditional largest sprocket remains unknown. Shimano specifies a single front chainring without a numeric front-difference value.",
-    "replacement_pulley_set_code": "Y5XC98140"
+    "replacement_pulley_set_code": "Y5XC98140",
+    "compatible_chain": "HG-X 10-speed",
+    "minimum_largest_sprocket_teeth": 23,
+    "cage_material": "Aluminum",
+    "guide_pulley_teeth": 11,
+    "tension_pulley_teeth": 11,
+    "derailleur_technology": "SHIMANO SHADOW RD+",
+    "bracket_material": "Aluminum",
+    "tension_pulley_bearing_type": "Sealed bearing"
   }
 }

@@ -48,6 +48,13 @@
       10,
       11
     ],
-    "replacement_pulley_set_code": "Y3HM98010"
+    "replacement_pulley_set_code": "Y3HM98010",
+    "compatible_chain": "HG-X11 11-speed, HG-X 10-speed",
+    "minimum_largest_sprocket_teeth": 42,
+    "cage_material": "Steel",
+    "guide_pulley_teeth": 11,
+    "tension_pulley_teeth": 11,
+    "derailleur_technology": "SHIMANO SHADOW RD",
+    "bracket_material": "Steel"
   }
 }

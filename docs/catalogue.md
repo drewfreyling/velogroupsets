@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [25 December Deore/SLX/Saint rear-derailleur review](shimano-deore-slx-saint-rear-details.md) fills 68 missing chain, minimum-largest-sprocket, cage/bracket-material, pulley and construction entries across ten existing records. It corrects RD-M5120-SGS's conditional 46T note to include 1×11, preserving all weights, Saint's mode-dependent unknowns and the existing schemas.
+
 The [25 December MTB rear-derailleur review](shimano-mtb-rear-details-and-weight-editions.md) fills 56 missing chain, minimum-largest-sprocket, cage-material, pulley, construction and front-speed entries across eleven existing records. It selects newer dated RD-M8120-SGS 287 g, RD-M7100-SGS 313 g and RD-M7120-SGS 307 g figures, preserving older values, conditional limits and schemas.
 
 The [25 December road Di2 front-derailleur review](shimano-road-di2-front-details.md) fills 42 missing chain, swing, chainstay-angle, minimum-large-chainring, guide/bracket-material and firmware entries across six existing records. Exact model limits, weights, identities and schemas are preserved.

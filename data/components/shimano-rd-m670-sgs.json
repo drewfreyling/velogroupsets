@@ -20,6 +20,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=240",
       "title": "Shimano 2021 dealer manual, page 240: model specifications and manufacturer-listed reference weights",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=31",
+      "title": "Shimano 2025–2026 specifications v3.5 (15 April 2026), PDF page 31 / printed page 28: RD-M670-SGS exact column; compatible chain, low-sprocket minimum, outer/inner cage-plate and separate bracket materials, eleven-tooth pulleys and SHADOW construction",
+      "retrieved_on": "2026-12-25"
     }
   ],
   "specifications": {
@@ -28,6 +33,13 @@
     "total_capacity_teeth": 43,
     "maximum_sprocket_teeth": 36,
     "minimum_sprocket_teeth": 11,
-    "maximum_front_difference_teeth": 22
+    "maximum_front_difference_teeth": 22,
+    "compatible_chain": "HG-X 10-speed",
+    "minimum_largest_sprocket_teeth": 32,
+    "cage_material": "Steel outer plate; aluminum inner plate",
+    "guide_pulley_teeth": 11,
+    "tension_pulley_teeth": 11,
+    "derailleur_technology": "SHIMANO SHADOW RD",
+    "bracket_material": "Steel"
   }
 }

@@ -36,6 +36,11 @@
       "url": "https://productinfo.shimano.com/en/product/RD-M5120-SGS",
       "title": "Shimano official current specification table for exact RD-M5120-SGS: Low sprocket Min. row, compatible-chain row and affirmative SHIMANO SHADOW RD+ construction row; undated manufacturer page, no average weight published",
       "retrieved_on": "2026-12-19"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=31",
+      "title": "Shimano 2025–2026 specifications v3.5 (15 April 2026), PDF page 31 / printed page 28: RD-M5120-SGS exact column; compatible chain, low-sprocket minimum, outer/inner cage-plate and separate bracket materials, eleven-tooth pulleys and SHADOW construction; 46T for 1×10/1×11 and 42T for 2×10/2×11",
+      "retrieved_on": "2026-12-25"
     }
   ],
   "specifications": {
@@ -49,9 +54,13 @@
     "maximum_sprocket_teeth": 42,
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": 10,
-    "reference_configuration": "2x10/11-speed; the separate 46T largest-sprocket allowance is for 1x10-speed.",
+    "reference_configuration": "2×10/11-speed reference, with a 42T maximum largest sprocket; the separate 46T allowance is for 1×10 or 1×11-speed in Shimano’s 2025–2026 specifications v3.5 (15 April 2026).",
     "minimum_largest_sprocket_teeth": 42,
     "compatible_chain": "HG-X11 11-speed, HG-X 10-speed",
-    "derailleur_technology": "SHIMANO SHADOW RD+"
+    "derailleur_technology": "SHIMANO SHADOW RD+",
+    "cage_material": "Steel",
+    "guide_pulley_teeth": 11,
+    "tension_pulley_teeth": 11,
+    "bracket_material": "Steel"
   }
 }

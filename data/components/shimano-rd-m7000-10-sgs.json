@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2017_TRADE_SALES_SUPPORT_MANUAL.pdf#page=39",
       "title": "Shimano 2017 TSS manual, PDF/printed page 39: SLX RD-M7000-10-SGS ten-speed rear derailleur, 313 g and 43T capacity",
       "retrieved_on": "2026-11-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=31",
+      "title": "Shimano 2025–2026 specifications v3.5 (15 April 2026), PDF page 31 / printed page 28: RD-M7000-10-SGS exact column; compatible chain, low-sprocket minimum, outer/inner cage-plate and separate bracket materials, eleven-tooth pulleys and SHADOW construction",
+      "retrieved_on": "2026-12-25"
     }
   ],
   "specifications": {
@@ -33,6 +38,13 @@
     "total_capacity_teeth": 43,
     "maximum_sprocket_teeth": 36,
     "minimum_sprocket_teeth": 11,
-    "maximum_front_difference_teeth": 22
+    "maximum_front_difference_teeth": 22,
+    "compatible_chain": "HG-X 10-speed",
+    "minimum_largest_sprocket_teeth": 32,
+    "cage_material": "Steel outer plate; aluminum inner plate",
+    "guide_pulley_teeth": 11,
+    "tension_pulley_teeth": 11,
+    "derailleur_technology": "SHIMANO SHADOW RD+",
+    "bracket_material": "Steel"
   }
 }
