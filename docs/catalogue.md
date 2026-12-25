@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [25 December 105 5500 inventory review](shimano-105-5500-chain-headset.md) adds CN-HG72 at 304 g for 116 links and HP-5500 at 109 g, and corroborates the existing CS-HG70-9 cassette with an official dealer table. The 1998 introduction year, existing models, weights and schemas are preserved.
+
 The [25 December road rear-derailleur follow-up](shimano-road-rear-specifications-followup.md) fills 49 missing chain, construction, adjuster, cage-material, pulley and lower-largest-sprocket entries across seven existing records. RD-5701-GS's double/triple conditions, known/null weights, identities and schemas are preserved.
 
 The [25 December mechanical road rear-derailleur review](shimano-mechanical-road-rear-details.md) fills 79 missing chain, construction, adjuster, cage-material, pulley and lower-largest-sprocket entries across eleven existing records. RD-4700-GS's conditional double/triple limits, known/null weights, identities and schemas are preserved.

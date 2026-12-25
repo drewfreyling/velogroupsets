@@ -1,0 +1,34 @@
+{
+  "id": "shimano-cn-hg72",
+  "slug": "cn-hg72",
+  "name": "105 nine-speed chain",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-5500"
+  ],
+  "type": "chain",
+  "model_number": "CN-HG72",
+  "weight_g": 304,
+  "weight_description": "Manufacturer-listed 304 g for a 116-link, nine-speed CN-HG72 Super Narrow HG chain in the 2001 Trade Sales Support Manual. Joining-pin inclusion is not specified in the weight row; no conversion to 114 links or another supplied length is made.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2001_Trade_Sales_Support_Manual.pdf#page=166",
+    "title": "Shimano 2001 Trade Sales Support Manual, PDF p. 166 / printed p. 164: exact SHIMANO 105 column lists CS-HG70-9 at 236 g (12–23T), CN-HG72 at 304 g (116 links) and HP-5500 at 109 g with threaded headset construction",
+    "retrieved_on": "2026-12-25"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2001_Trade_Sales_Support_Manual.pdf#page=166",
+      "title": "Shimano 2001 Trade Sales Support Manual, PDF p. 166 / printed p. 164: exact SHIMANO 105 column lists CS-HG70-9 at 236 g (12–23T), CN-HG72 at 304 g (116 links) and HP-5500 at 109 g with threaded headset construction",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2001_Trade_Sales_Support_Manual.pdf#page=150",
+      "title": "Shimano 2001 Trade Sales Support Manual, PDF p. 150 / printed p. 148: 105 5500-series lineup explicitly names CS-HG70-9 and CN-HG72",
+      "retrieved_on": "2026-12-25"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "link_count": 116
+  }
+}
