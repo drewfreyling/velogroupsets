@@ -41,6 +41,14 @@
     "cage": "GS",
     "reference_configuration": "Selected 2016 catalogue double reference: 39T total capacity; the separately printed triple reference is 41T. Existing handbook limits of 34T largest, 11T smallest and 16T front difference remain the double reference.",
     "total_capacity_triple_teeth": 41,
-    "capacity_reference_note": "The 2016 catalogue explicitly distinguishes 39T for 2× and 41T for 3×. The later handbook lists a generic 41T maximum without that split; it is not applied indiscriminately to this selected double reference."
+    "capacity_reference_note": "The 2016 catalogue explicitly distinguishes 39T for 2× and 41T for 3×. The later handbook lists a generic 41T maximum without that split; it is not applied indiscriminately to this selected double reference.",
+    "minimum_largest_sprocket_teeth": 28,
+    "construction": "Double servo",
+    "compatible_chain": "HG-X 10-speed",
+    "cable_adjuster": true,
+    "cage_material": "Steel",
+    "guide_pulley_teeth": 11,
+    "tension_pulley_teeth": 11,
+    "minimum_largest_sprocket_variants": "28T with a front double (selected reference); 25T with a front triple, per the 2025–2026 handbook v3.5 (15 April 2026). These are minimum permitted largest sprockets."
   }
 }

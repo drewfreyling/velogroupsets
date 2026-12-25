@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [25 December mechanical road rear-derailleur review](shimano-mechanical-road-rear-details.md) fills 79 missing chain, construction, adjuster, cage-material, pulley and lower-largest-sprocket entries across eleven existing records. RD-4700-GS's conditional double/triple limits, known/null weights, identities and schemas are preserved.
+
 The [25 December road/GRX Di2 rear-derailleur review](shimano-road-gravel-di2-rear-details.md) fills 86 missing construction, material, pulley, connectivity, firmware and lower-largest-sprocket entries across nine existing models. Exact cage-material and bearing distinctions, weights, identities and schemas are preserved.
 
 The [25 December GRX crank review](shimano-grx-crank-details-and-weight-editions.md) fills 48 construction, material, finish, guard and bottom-bracket entries across eight existing records. It selects the newer dated FC-RX600-1 754 g, FC-RX600-10 821 g and FC-RX600-11 817 g references, retaining older figures and the existing schemas.
