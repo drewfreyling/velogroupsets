@@ -15,6 +15,8 @@ This focused pass adds **12 components: ten with qualified manufacturer weights 
 
 The [GRX table on page 369](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2020_TRADE_SALES_SUPPORT_MANUAL.pdf#page=369) explicitly states **“Average Weight (170 mm, w/o bottom bracket)”**. This resolves the arm-length and BB-exclusion uncertainty left by the product-page figures alone.
 
+The table below records the historical 2020 figures. The [25 December GRX crank edition review](shimano-grx-crank-details-and-weight-editions.md) selects newer dated manufacturer weights of **754 g for FC-RX600-1**, **817 g for FC-RX600-11** and **821 g for FC-RX600-10**, retaining these older figures in the component descriptions. RX810's selected weights remain unchanged.
+
 | Exact model | Weighed rings | Length | Weight | Membership |
 | --- | --- | --- | --- | --- |
 | FC-RX810-1 | 40T | 170 mm | 644 g | RX810 and Di2 RX815 |

@@ -9,7 +9,7 @@
   "type": "crankset",
   "model_number": "FC-RX600",
   "weight_g": 817,
-  "weight_description": "Manufacturer-listed FC-RX600-11 reference: 170 mm arms and 46/30T chainrings, without bottom bracket. This is the 11-speed double, not the -10 double or -1 single-ring variant.",
+  "weight_description": "Manufacturer-listed FC-RX600-11 reference: 817 g for 170 mm arms and 46/30T chainrings, without bottom bracket, from the 2025–2026 specification handbook v3.5 dated 15 April 2026. The earlier 2021 Trade Sales Support Manual lists 806 g for the same reference; the newest dated manufacturer figure is selected. This is the 11-speed double, not the -10 double or -1 single-ring variant.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/FC-RX600-4579/EV-FC-RX600-4579B.pdf",
     "title": "Shimano FC-RX600 manufacturer exploded view: model identification, series and replacement parts",
@@ -68,6 +68,15 @@
     "available_chainring_combinations": [
       "46/30T"
     ],
-    "chainring_spider_arms": 4
+    "chainring_spider_arms": 4,
+    "crankset_construction": "2-piece",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Aluminum",
+    "compatible_bottom_brackets": [
+      "BB-RS501",
+      "BB-RS500-PB"
+    ],
+    "includes_chain_guard": false
   }
 }
