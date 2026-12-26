@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [26 December XT/SLX front-derailleur review](shimano-xt-slx-front-details.md) fills 52 missing chain, chainstay-angle, minimum-large-chainring, guide/bracket-material, routing, action and top-to-middle-difference entries across ten existing records. FD-M772A's distinct angle range, qualified routing, weights, actual mounts and existing schemas are preserved.
+
 The [25 December Deore/SLX/Saint rear-derailleur review](shimano-deore-slx-saint-rear-details.md) fills 68 missing chain, minimum-largest-sprocket, cage/bracket-material, pulley and construction entries across ten existing records. It corrects RD-M5120-SGS's conditional 46T note to include 1×11, preserving all weights, Saint's mode-dependent unknowns and the existing schemas.
 
 The [25 December MTB rear-derailleur review](shimano-mtb-rear-details-and-weight-editions.md) fills 56 missing chain, minimum-largest-sprocket, cage-material, pulley, construction and front-speed entries across eleven existing records. It selects newer dated RD-M8120-SGS 287 g, RD-M7100-SGS 313 g and RD-M7120-SGS 307 g figures, preserving older values, conditional limits and schemas.

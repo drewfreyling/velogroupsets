@@ -48,6 +48,9 @@
       "Dual pull",
       "Top pull exclusive"
     ],
-    "chainline_mm": 48.8
+    "chainline_mm": 48.8,
+    "minimum_large_chainring_teeth": 38,
+    "cage_material": "Steel",
+    "bracket_material": "Aluminum"
   }
 }

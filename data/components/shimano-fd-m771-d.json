@@ -49,6 +49,15 @@
     "swing_type": "Down swing",
     "maximum_front_difference_teeth": 22,
     "chainline_mm": 50,
-    "maximum_chainring_teeth": 44
+    "maximum_chainring_teeth": 44,
+    "chain_compatibility": "HG 9-speed",
+    "chainstay_angle_range_degrees": [
+      66,
+      69
+    ],
+    "minimum_large_chainring_teeth": 44,
+    "cage_material": "Steel",
+    "cable_route": "Dual pull",
+    "applicable_top_middle_difference_teeth": 12
   }
 }

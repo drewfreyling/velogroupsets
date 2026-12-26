@@ -56,6 +56,9 @@
       44,
       48
     ],
-    "applicable_top_middle_difference_teeth": 12
+    "applicable_top_middle_difference_teeth": 12,
+    "minimum_large_chainring_teeth": 44,
+    "cage_material": "Steel",
+    "bracket_material": "Aluminum"
   }
 }

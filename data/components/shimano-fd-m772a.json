@@ -49,6 +49,15 @@
     "largest_chainring_options_teeth": [
       44,
       48
-    ]
+    ],
+    "chain_compatibility": "HG 9-speed",
+    "chainstay_angle_range_degrees": [
+      63,
+      66
+    ],
+    "minimum_large_chainring_teeth": 44,
+    "cage_material": "Steel",
+    "bracket_material": "Aluminum",
+    "applicable_top_middle_difference_teeth": 12
   }
 }

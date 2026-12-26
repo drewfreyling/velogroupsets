@@ -44,6 +44,15 @@
     "swing_type": "Top swing",
     "maximum_front_difference_teeth": 14,
     "chainline_mm": 48.8,
-    "maximum_chainring_teeth": 44
+    "maximum_chainring_teeth": 44,
+    "chain_compatibility": "HG-X 10-speed",
+    "chainstay_angle_range_degrees": [
+      66,
+      69
+    ],
+    "minimum_large_chainring_teeth": 38,
+    "cage_material": "Steel",
+    "bracket_material": "Aluminum",
+    "cable_route": "Dual pull"
   }
 }
