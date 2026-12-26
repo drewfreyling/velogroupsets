@@ -1,0 +1,46 @@
+{
+  "id": "sram-x01-dh-7-speed-short-rear-derailleur",
+  "slug": "x01-dh-7-speed-short-rear-derailleur",
+  "name": "X01 DH seven-speed short-cage rear derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x01-dh-7-speed"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "X01 DH X-HORIZON",
+  "weight_g": null,
+  "weight_description": "Not yet qualified for this specific seven-speed assembly: the 2016 manufacturer family table gives 257 g for the short cage, but covers separate seven-speed X-Actuation and ten-speed Exact Actuation variants without identifying which speed/revision the weighed reference uses. The original figure is retained here without transferring it to an unverified configuration.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=51",
+    "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 51: X01 DH rear-derailleur family and service assemblies",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=79",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 79: X01 DH rear derailleur, separate seven-/ten-speed actuation variants; 257 g short cage; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=141",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 141: X01 DH family weight table includes both seven- and ten-speed variants; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=51",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 51: X01 DH rear-derailleur family and service assemblies",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "rear_speeds": 7,
+    "cage": "Short",
+    "cage_material": "Aluminum",
+    "cable_pull_ratio": "X-Actuation",
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": null,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null
+  }
+}

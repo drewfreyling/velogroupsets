@@ -1,0 +1,41 @@
+{
+  "id": "sram-xg-795",
+  "slug": "xg-795",
+  "name": "XG-795 seven-speed 10–24T downhill cassette",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x01-dh-7-speed"
+  ],
+  "type": "cassette",
+  "model_number": "XG-795",
+  "weight_g": 136,
+  "weight_description": "Manufacturer-listed 136 g for the XG-795 seven-sprocket 10–24T XD cassette in the 2016 catalogue, with the explicit 10-12-14-16-18-21-24T sequence. Lockring inclusion is assumed under the catalogue guidelines; this is not an eleven-speed X01 cassette.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=79",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 79: X01 DH XG-795 MINI BLOCK cassette, 136 g, XD interface and exact seven-sprocket tooth sequence; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=141",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 141: XG-795 seven-speed reference weight 136 g; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 7,
+    "sprocket_range": "10–24T",
+    "sprockets_teeth": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      21,
+      24
+    ],
+    "freehub_interface": "SRAM XD",
+    "construction": "MINI BLOCK"
+  }
+}

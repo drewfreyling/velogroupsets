@@ -1,0 +1,28 @@
+{
+  "id": "sram-xx-direct-mount-front-derailleur",
+  "slug": "xx-direct-mount-front-derailleur",
+  "name": "XX direct-mount double front derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-xx-10-speed"
+  ],
+  "type": "front-derailleur",
+  "model_number": "XX",
+  "weight_g": 116,
+  "weight_description": "Manufacturer-listed 116 g for the explicitly identified direct-mount XX front derailleur in the 2016 catalogue, not the separate 118 g low-clamp or 120 g high-clamp references. Applies to the original 2×10 family; no weighed clamp diameter is required for this direct-mount assembly.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=145",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 145: XX front derailleur: 116 g direct mount, 2×10, 15T maximum front difference and 45T maximum chainring; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "mount": "Direct mount",
+    "front_speeds": 2,
+    "rear_speeds": 10,
+    "maximum_front_difference_teeth": 15,
+    "maximum_chainring_teeth": 45
+  }
+}

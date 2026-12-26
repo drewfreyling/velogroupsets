@@ -1,0 +1,31 @@
+{
+  "id": "sram-x0-10-speed-trigger-pair",
+  "slug": "x0-10-speed-trigger-pair",
+  "name": "X0 ten-speed trigger control pair",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x0-10-speed"
+  ],
+  "type": "shifters",
+  "model_number": "X0 Trigger",
+  "weight_g": 232,
+  "weight_description": "Manufacturer-listed 232 g explicitly per pair for the left/right X0 ten-speed trigger controls in the 2016 catalogue. Cable and clamp inclusion in this weight is not explicitly specified. Double and triple front options are listed together; the table does not distinguish their reference weights.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=145",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 145: X0 Trigger: complete ten-speed front/rear controls, 232 g explicitly per pair; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "rear_speeds": 10,
+    "control_type": "Trigger",
+    "cable_pull_ratio": "Exact Actuation",
+    "available_front_speeds": [
+      2,
+      3
+    ]
+  }
+}

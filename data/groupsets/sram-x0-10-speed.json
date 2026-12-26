@@ -1,0 +1,37 @@
+{
+  "id": "sram-x0-10-speed",
+  "slug": "x0-10-speed",
+  "name": "X0",
+  "manufacturer_id": "sram",
+  "model_number": "10-speed",
+  "start_year": 2010,
+  "category": "mtb",
+  "sources": [
+    {
+      "url": "https://www.bikeradar.com/news/sram-x9-and-x0-components-first-look",
+      "title": "BikeRadar, 16 April 2010: new model-year 2011 X0 ten-speed generation and explicit GXP Team bottom-bracket membership",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=92",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 92: X0 drivetrain inventory and reference specifications; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=93",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 93: X0 drivetrain inventory and reference specifications; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=145",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 145: X0 drivetrain inventory and reference specifications; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=146",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 146: X0 drivetrain inventory and reference specifications; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "generation": "Original pre-Eagle X0 ten-speed MTB generation, distinct from later Eagle/Transmission namesakes and earlier nine-speed X0. Inventory follows the reviewed 2016 catalogue, including later control and clutch options where stated; later hardware is not assumed to have existed at launch."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "sram-x01-dh-7-speed",
+  "slug": "x01-dh-7-speed",
+  "name": "X01 DH",
+  "manufacturer_id": "sram",
+  "model_number": "7-speed",
+  "start_year": 2014,
+  "category": "mtb",
+  "sources": [
+    {
+      "url": "https://www.bikeradar.com/news/sram-x01-dh-downhill-specific-groupset-first-look",
+      "title": "BikeRadar, 4 March 2014: original X01 DH launch with distinct seven- and ten-speed branches",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=78",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 78: X01 DH drivetrain inventory and reference specifications; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=79",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 79: X01 DH drivetrain inventory and reference specifications; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=141",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 141: X01 DH drivetrain inventory and reference specifications; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "generation": "Original X01 DH seven-speed downhill branch, distinct from X01 eleven-speed, Eagle and later DH generations. The separately introduced ten-speed branch is not inventoried here. Published later configurations do not imply every revision existed at the 2014 launch."
+}

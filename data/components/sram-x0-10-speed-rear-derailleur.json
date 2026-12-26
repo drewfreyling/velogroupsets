@@ -1,0 +1,53 @@
+{
+  "id": "sram-x0-10-speed-rear-derailleur",
+  "slug": "x0-10-speed-rear-derailleur",
+  "name": "X0 ten-speed rear derailleur without clutch",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x0-10-speed"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "X0",
+  "weight_g": 203,
+  "weight_description": "Manufacturer-listed 203 g for the X0 ten-speed rear-derailleur option without Roller Bearing Clutch in the 2016 table. Short, medium and long cages are available, but the weighed cage is not identified; this is a family reference, not a weight transferred to an exact unverified numeric revision. The older 16 April 2010 launch report quoted 190 g without establishing the same cage/revision; that secondary launch claim does not override the dated 2016 manufacturer figure.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=53",
+    "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 53: X0 ten-speed non-clutch 2011–2013 family and service parts; no exact revision assigned to the 2016 weight",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=145",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 145: X0 ten-speed rear derailleur: 203 g without clutch / 235 g with Roller Bearing Clutch, 36T maximum; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=53",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 53: X0 ten-speed non-clutch 2011–2013 family and service parts; no exact revision assigned to the 2016 weight",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.bikeradar.com/news/sram-x9-and-x0-components-first-look",
+      "title": "BikeRadar, 16 April 2010: new model-year 2011 X0 ten-speed generation and explicit GXP Team bottom-bracket membership",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "available_front_speeds": [
+      2,
+      3
+    ],
+    "cage_variants": [
+      "Short",
+      "Medium",
+      "Long"
+    ],
+    "clutch": false,
+    "cable_pull_ratio": "Exact Actuation",
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 36,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null
+  }
+}

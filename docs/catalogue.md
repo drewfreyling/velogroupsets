@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [XX, X0 and X01 DH follow-up](sram-xx-x0-and-x01-dh.md) adds three earlier SRAM MTB generations, 19 component records and 13 weights. It preserves shared chain identities, records XX/X01 DH BCDs and retains unresolved same-publication weight conflicts as unknowns. Existing fields and schemas are unchanged.
+
 The [SRAM pre-Eagle review](sram-pre-eagle-mtb.md) adds XX1, X01, X1, GX and NX eleven-speed plus EX1 eight-speed: six MTB groupsets, 32 new component records and 19 weights. Shared chains retain one identity and the existing PG-1130 cassette gains NX membership. No fields or schemas change.
 
 The [flat-bar and gravel range review](flatbar-cues-essa-and-ekar-ranges.md) adds CUES U8000/U6000/U4000, original ESSA U2000, Ekar and Ekar GT: six groupsets, 30 new components and 15 sourced or explicitly calculated weights. Ten existing Shimano records gain documented memberships while retaining their identities, weights and specifications. Existing fields and schemas are preserved.

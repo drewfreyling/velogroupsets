@@ -1,0 +1,37 @@
+{
+  "id": "sram-xx-10-speed",
+  "slug": "xx-10-speed",
+  "name": "XX",
+  "manufacturer_id": "sram",
+  "model_number": "10-speed",
+  "start_year": 2009,
+  "category": "mtb",
+  "sources": [
+    {
+      "url": "https://www.bikeradar.com/news/sram-unveil-new-xx-mountain-bike-groupset",
+      "title": "BikeRadar, 27 May 2009: launch of original SRAM XX 2×10 MTB family",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=90",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 90: XX drivetrain inventory and reference specifications; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=91",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 91: XX drivetrain inventory and reference specifications; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=145",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 145: XX drivetrain inventory and reference specifications; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=146",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 146: XX drivetrain inventory and reference specifications; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "generation": "Original pre-Eagle XX ten-speed MTB generation, distinct from later Eagle/Transmission namesakes. Inventory follows the reviewed 2016 catalogue, including later control and clutch options where stated; later hardware is not assumed to have existed at launch."
+}

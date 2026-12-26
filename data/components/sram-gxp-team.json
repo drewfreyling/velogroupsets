@@ -1,0 +1,30 @@
+{
+  "id": "sram-gxp-team",
+  "slug": "gxp-team",
+  "name": "GXP Team bottom bracket",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x0-10-speed"
+  ],
+  "type": "bottom-bracket",
+  "model_number": "GXP Team",
+  "weight_g": 106,
+  "weight_description": "Manufacturer-listed 106 g for the GXP Team bottom-bracket reference in the 2016 catalogue; separate from the 102 g Ceramic and 107 g XR options. The table does not identify the weighed shell/thread configuration. This figure is not subtracted from a BB-inclusive crankset without proof that the same Team unit was weighed with that crankset.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=146",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 146: GXP bottom brackets: Team 106 g, distinct from Ceramic 102 g and XR 107 g; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.bikeradar.com/news/sram-x9-and-x0-components-first-look",
+      "title": "BikeRadar, 16 April 2010: new model-year 2011 X0 ten-speed generation and explicit GXP Team bottom-bracket membership",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "interface": "GXP",
+    "bearing_type": "Team"
+  }
+}
