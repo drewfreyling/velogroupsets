@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [26 December 1997 Veloce/Avanti Triple weight review](campagnolo-1997-triple-front-weights.md) adds five missing model records at 114, 115, 115, 116 and 131 g, with exact clamp/braze-on references and sourced 22T capacity / 52T largest-chainring limits. Existing records, later model codes and schemas are preserved.
+
 The [26 December original RED control-weight review](sram-original-red-control-weight.md) fills SB-RED-A1 at 280 g for the complete left/right ten-speed DoubleTap set, using the original 2011 manufacturer catalogue and the existing catalogue-set pair rule. The 2008–2011 model identity, later revisions and existing schemas are preserved.
 
 The [26 December XTR/SLX cassette review](shimano-mtb-cassette-construction.md) fills 67 missing chain, freehub, system, material-count, finish, group-code and tooth-sequence entries across eight existing references. Exact CS-M9100-12 model identity, SLX range-dependent material counts, qualified weights and existing schemas are preserved.
