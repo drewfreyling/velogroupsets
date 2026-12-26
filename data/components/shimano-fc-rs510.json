@@ -69,6 +69,15 @@
       "46/36T",
       "50/34T",
       "52/36T"
-    ]
+    ],
+    "crankset_construction": "2-piece",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Aluminum+Resin outer chainring; aluminum inner chainring",
+    "compatible_bottom_brackets": [
+      "BB-RS501",
+      "BB-RS500-PB"
+    ],
+    "includes_chain_guard": false
   }
 }

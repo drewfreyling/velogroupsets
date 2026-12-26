@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [26 December road-crank construction review](shimano-road-crank-construction.md) fills 60 missing construction, material, finish, recommended-bottom-bracket and guard entries across ten existing records. Conditional outer-ring materials, full BB model codes, 170 mm 50/34T weights and existing schemas are preserved.
+
 The [26 December XTR/XT/SLX/Deore front-derailleur review](shimano-modern-mtb-front-details.md) fills 52 missing minimum-large-chainring, guide/bracket-material, chain, angle, routing and top-to-middle-difference entries across thirteen existing records. Exact XTR materials, FD-M7025-11-L's down-pull routing, weights, mounts and existing schemas are preserved.
 
 The [26 December XT/SLX front-derailleur review](shimano-xt-slx-front-details.md) fills 52 missing chain, chainstay-angle, minimum-large-chainring, guide/bracket-material, routing, action and top-to-middle-difference entries across ten existing records. FD-M772A's distinct angle range, qualified routing, weights, actual mounts and existing schemas are preserved.

@@ -78,7 +78,16 @@
     "chainring_spider_arms": 4,
     "compatible_chain": "HG 12-speed",
     "front_speeds": 2,
-    "q_factor_mm": 148
+    "q_factor_mm": 148,
+    "crankset_construction": "HOLLOWTECH II",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Aluminum/CFRP outer chainring (aluminum for 46/36T); aluminum inner chainring",
+    "compatible_bottom_brackets": [
+      "SM-BBR60",
+      "SM-BB72-41B"
+    ],
+    "includes_chain_guard": false
   },
   "aliases": [
     {

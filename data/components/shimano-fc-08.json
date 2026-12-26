@@ -81,7 +81,16 @@
       "50/34T",
       "46/36T",
       "52/36T"
-    ]
+    ],
+    "crankset_construction": "HOLLOWTECH II",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Aluminum",
+    "compatible_bottom_brackets": [
+      "SM-BBR60",
+      "SM-BB72-41B"
+    ],
+    "includes_chain_guard": false
   },
   "aliases": [
     {

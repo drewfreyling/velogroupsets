@@ -85,7 +85,16 @@
       "53/39T"
     ],
     "bottom_bracket_interface": "HOLLOWTECH II",
-    "chainring_spider_arms": 4
+    "chainring_spider_arms": 4,
+    "crankset_construction": "HOLLOWTECH II",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Aluminum+GFRP outer chainring; aluminum inner chainring",
+    "compatible_bottom_brackets": [
+      "SM-BBR60",
+      "SM-BB72-41B"
+    ],
+    "includes_chain_guard": false
   },
   "model_number": "FC-R7000",
   "weight_g": 713.4,
