@@ -43,6 +43,8 @@ The [design guide](docs/design.md) documents the teal palette, self-hosted Sourc
 
 The [Shimano component coverage audit](docs/shimano-component-coverage.md) fills 57 previously empty ranges with 141 sourced components. The [Campagnolo coverage audit](docs/campagnolo-component-coverage.md) adds 61 identities and fills the remaining 30 empty Campagnolo groupsets. The [inventory and specification review](docs/catalogue-gaps.md) adds another 68 identities and 201 derailleur limit fields, including Campagnolo/SRAM calipers and SRAM bottom brackets. Every catalogued groupset has at least two sourced components; individual inventories and weights remain incomplete.
 
+The [flat-bar and gravel range review](docs/flatbar-cues-essa-and-ekar-ranges.md) adds Shimano CUES U8000/U6000/U4000, original ESSA U2000, and Campagnolo Ekar/Ekar GT. Their sourced starter inventories use shared component records, retain exact weight configurations and preserve the distinct drop-bar ranges.
+
 **TRP** coverage includes DH7, TR12, EVO7, EVO12, E.A.S.I. A12 and VISTAR road/gravel systems, with 23 component references and 13 manufacturer-listed weights. See the [source review](docs/trp.md) for exact models, single/pair control references, Classified hub integration, chronology and remaining gaps.
 
 **SENSAH** coverage starts with six road/gravel ranges, seventeen component references and seven qualified rear-derailleur weights from archived original manufacturer pages. See the [source review](docs/sensah.md) for material variants, separate SRX PRO configurations, further MTB/control findings, unresolved control-pair weights and date provenance.

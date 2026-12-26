@@ -5,7 +5,8 @@
   "manufacturer_id": "shimano",
   "groupset_ids": [
     "shimano-ultegra-r8000",
-    "shimano-deore-xt-m8000"
+    "shimano-deore-xt-m8000",
+    "shimano-cues-u8000"
   ],
   "type": "chain",
   "model_number": "CN-HG701-11",
@@ -31,6 +32,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=29",
       "title": "Shimano 2021 Trade Sales Support Manual, PDF page 29: Deore XT M8000-series Di2 lineup lists CN-HG701-11",
       "retrieved_on": "2026-12-07"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=80",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 80: CUES U8000 flat-handlebar 1×11 system: exact controls, RD-U8000, FC-U8000-1, CS-LG700-11, CN-HG701-11 and bottom brackets",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {

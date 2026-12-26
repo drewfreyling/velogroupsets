@@ -1,0 +1,42 @@
+{
+  "id": "campagnolo-ekar-gt-ergopower",
+  "slug": "ekar-gt-ergopower",
+  "name": "Ekar GT left/right shift-brake controls",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-ekar-gt-13-speed"
+  ],
+  "type": "shifters",
+  "model_number": "Ekar GT Ergopower",
+  "weight_g": 400,
+  "weight_description": "Calculated complete left/right Ekar GT control-pair reference: manufacturer-published 230 g right + 170 g left = 400 g, explicitly without calipers or hydraulic tubes. The same page separately lists complete hydraulic-system side figures of 420 g right / 340 g left; those kit weights are not used for these controls.",
+  "technical_document": {
+    "url": "https://www.campagnolo.com/gb-en/ekar-gt-ergopower-control-levers/CCLEKAR1X13SGT.html",
+    "title": "Campagnolo Ekar GT Ergopower: exact lever-only figures 230 g RH / 170 g LH, separately from hydraulic-kit side weights",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://www.campagnolo.com/gb-en/ekar-gt-ergopower-control-levers/CCLEKAR1X13SGT.html",
+      "title": "Campagnolo Ekar GT Ergopower: exact lever-only figures 230 g RH / 170 g LH, separately from hydraulic-kit side weights",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.campagnolo.com/gb-en/ekar-gt-groupset/",
+      "title": "Campagnolo Ekar GT manufacturer groupset page: named controls, rear derailleur, crankset, Ekar caliper, C13 chain and Pro-Tech cups",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 1,
+    "rear_speeds": 13,
+    "shifting": "Mechanical",
+    "brake_actuation": "Hydraulic",
+    "weight_method": "Sum of manufacturer side weights",
+    "left_model": "Ekar GT Ergopower left control",
+    "right_model": "Ekar GT Ergopower right control",
+    "left_weight_g": 170,
+    "right_weight_g": 230
+  }
+}

@@ -1,10 +1,11 @@
 {
   "id": "shimano-fc-u2001-1",
   "slug": "fc-u2001-1",
-  "name": "ESSA Drop Bar crankset",
+  "name": "ESSA crankset",
   "manufacturer_id": "shimano",
   "groupset_ids": [
-    "shimano-essa-drop-bar-u2030"
+    "shimano-essa-drop-bar-u2030",
+    "shimano-essa-u2000"
   ],
   "type": "crankset",
   "model_number": "FC-U2001-1",
@@ -30,6 +31,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=231",
       "title": "Shimano 2025 specification archive, PDF p. 231: exact FC-U2001-1 column; chainring choices, available arm lengths, chainline, chainring attachment, chain reference, front speeds, Q-factor",
       "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=97",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 97: ESSA flat-handlebar 1×8 system: RD-U2000, SL-M315-8R, FC-U2000-1 / FC-U2001-1, CS-HG400-8, CN-HG40 and BB-UN101",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {

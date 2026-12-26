@@ -1,0 +1,46 @@
+{
+  "id": "shimano-cs-lg400-9",
+  "slug": "cs-lg400-9",
+  "name": "CUES LINKGLIDE 11–46T cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-cues-u4000"
+  ],
+  "type": "cassette",
+  "model_number": "CS-LG400-9",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the CS-LG400-9 weight cell is blank. This reference is the complete 9-sprocket 11–46T cassette; no mass is borrowed from a neighbouring LINKGLIDE or HYPERGLIDE model.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=236",
+    "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 236 / printed p. 233: exact CS-LG400-9 cassette column: 9 sprockets, 11–46T combination, tooth sequence, spline and model-specific weight cell",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=236",
+      "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 236 / printed p. 233: exact CS-LG400-9 cassette column: 9 sprockets, 11–46T combination, tooth sequence, spline and model-specific weight cell",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=94",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 94: CUES U4000 flat-handlebar 1×9 system: SL-U4000-9R, RD-U4000, FC-U4000-1, CS-LG400-9, CN-LG500 and square bottom-bracket option",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "sprocket_range": "11–46T",
+    "sprockets_teeth": [
+      11,
+      13,
+      15,
+      17,
+      20,
+      23,
+      28,
+      36,
+      46
+    ],
+    "freehub_interface": "HG spline M"
+  }
+}

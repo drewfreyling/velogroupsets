@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [flat-bar and gravel range review](flatbar-cues-essa-and-ekar-ranges.md) adds CUES U8000/U6000/U4000, original ESSA U2000, Ekar and Ekar GT: six groupsets, 30 new components and 15 sourced or explicitly calculated weights. Ten existing Shimano records gain documented memberships while retaining their identities, weights and specifications. Existing fields and schemas are preserved.
+
 The [26 December 105 5700 hub review](shimano-105-5700-hubs.md) adds HB-5700 and FH-5700 with sourced drilling, spacing, axle, flange and construction details. Their skewer-excluded weights remain unknown. It also confirms HP-5500 is already linked to 105 5500 at 109 g; existing records and schemas are preserved.
 
 The [TRP source review](trp.md) adds TRP as the eighth manufacturer, with seven DH/MTB, e-MTB, road and gravel ranges, 23 component identities and 13 manufacturer-listed weights. VISTAR's physical cassette speeds, shared controls and separate Classified hub ratios use existing fields; earlier catalogue records and schemas are preserved.

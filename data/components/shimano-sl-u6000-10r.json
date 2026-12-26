@@ -1,0 +1,38 @@
+{
+  "id": "shimano-sl-u6000-10r",
+  "slug": "sl-u6000-10r",
+  "name": "CUES right-hand shift control",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-cues-u6000"
+  ],
+  "type": "shifters",
+  "model_number": "SL-U6000-10R",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the manufacturer’s SL-U6000-10R weight cell is blank. This reference is one right-hand 10-speed Clamp band control in the documented 1× system; it is not a left/right pair.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=194",
+    "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 194 / printed p. 191: exact SL-U6000-10R control, rear speeds, mounting and model-specific weight cell",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=194",
+      "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 194 / printed p. 191: exact SL-U6000-10R control, rear speeds, mounting and model-specific weight cell",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=84",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 84: CUES U6000 flat-handlebar 1×10 system: SL-U6000-10R, shared RD-U6000 / FC-U6000-1, CS-LG400-10 and CN-LG500",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 10,
+    "mount": "Clamp band",
+    "shifting": "Mechanical"
+  }
+}

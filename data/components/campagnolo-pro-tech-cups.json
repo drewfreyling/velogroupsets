@@ -1,0 +1,41 @@
+{
+  "id": "campagnolo-pro-tech-cups",
+  "slug": "pro-tech-cups",
+  "name": "Ekar / Ekar GT Pro-Tech bottom-bracket cups",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-ekar-13-speed",
+    "campagnolo-ekar-gt-13-speed"
+  ],
+  "type": "bottom-bracket",
+  "model_number": "Pro-Tech",
+  "weight_g": 50,
+  "weight_description": "Manufacturer-listed 50 g Pro-Tech bottom-bracket cup-set reference, published in the 2022 catalogue and repeated on the manufacturer page. Bearings are carried by the crank arms rather than these cups. The manufacturer does not identify the weighed shell standard; do not imply every listed threaded/press-fit option weighs the same.",
+  "technical_document": {
+    "url": "https://www.campagnolo.com/gb-en/pro-tech%E2%84%A2-bottom-bracket/CCUEKAR1X13S.html",
+    "title": "Campagnolo Pro-Tech manufacturer cup-set specifications: 50 g model reference; crank-mounted bearings and threaded/press-fit options",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://www.campagnolo.com/gb-en/pro-tech%E2%84%A2-bottom-bracket/CCUEKAR1X13S.html",
+      "title": "Campagnolo Pro-Tech manufacturer cup-set specifications: 50 g model reference; crank-mounted bearings and threaded/press-fit options",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.campagnolo.com/on/demandware.static/-/Library-Sites-campagnoloLibrary/default/dw12beb808/pdf/035_2482_Campagnolo-catalogue-6-2022-ENG.pdf#page=8",
+      "title": "Campagnolo 2022 manufacturer catalogue, PDF p. 8: Ekar Pro-Tech cup-set 50 g and crank-mounted bearing description",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.campagnolo.com/gb-en/ekar-gt-groupset/",
+      "title": "Campagnolo Ekar GT manufacturer groupset page: named controls, rear derailleur, crankset, Ekar caliper, C13 chain and Pro-Tech cups",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "interface": "Pro-Tech",
+    "bottom_bracket_type": "External cup set",
+    "includes_crank_bearings": false
+  }
+}

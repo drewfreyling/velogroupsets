@@ -6,7 +6,8 @@
   "groupset_ids": [
     "shimano-tourney-a070",
     "shimano-altus-m310",
-    "shimano-acera-m360"
+    "shimano-acera-m360",
+    "shimano-essa-u2000"
   ],
   "type": "chain",
   "model_number": "CN-HG40",
@@ -32,6 +33,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=73",
       "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed page 73: Acera/Altus RD-M360/RD-M310 eight-speed lineups list CN-HG71 and CN-HG40; seven-speed lineup lists CN-HG40",
       "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=97",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 97: ESSA flat-handlebar 1×8 system: RD-U2000, SL-M315-8R, FC-U2000-1 / FC-U2001-1, CS-HG400-8, CN-HG40 and BB-UN101",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {

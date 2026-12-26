@@ -1,0 +1,48 @@
+{
+  "id": "shimano-cs-lg400-11",
+  "slug": "cs-lg400-11",
+  "name": "CUES LINKGLIDE 11–50T cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-cues-u6000"
+  ],
+  "type": "cassette",
+  "model_number": "CS-LG400-11",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the CS-LG400-11 weight cell is blank. This reference is the complete 11-sprocket 11–50T cassette; no mass is borrowed from a neighbouring LINKGLIDE or HYPERGLIDE model.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=236",
+    "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 236 / printed p. 233: exact CS-LG400-11 cassette column: 11 sprockets, 11–50T combination, tooth sequence, spline and model-specific weight cell",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=236",
+      "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 236 / printed p. 233: exact CS-LG400-11 cassette column: 11 sprockets, 11–50T combination, tooth sequence, spline and model-specific weight cell",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=82",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 82: CUES U6000 flat-handlebar 1×11 system: SL-U6000-11R, RD-U6000, FC-U6000-1, CS-LG400-11, CN-LG500 and bottom brackets",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "sprocket_range": "11–50T",
+    "sprockets_teeth": [
+      11,
+      13,
+      15,
+      17,
+      20,
+      23,
+      26,
+      30,
+      36,
+      43,
+      50
+    ],
+    "freehub_interface": "HG spline M"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "shimano-fc-u4000-1",
+  "slug": "fc-u4000-1",
+  "name": "CUES single-chainring crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-cues-u4000"
+  ],
+  "type": "crankset",
+  "model_number": "FC-U4000-1",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the dated manufacturer weight row is blank. The ring and arm-length lists are options, not a weighed configuration; bottom-bracket mass is not included or estimated.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=231",
+    "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 231 / printed p. 228: exact FC-U4000-1 column: chainring/arm options, conditional BCD and chainline, Q-factor and construction; no numeric weight",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=231",
+      "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 231 / printed p. 228: exact FC-U4000-1 column: chainring/arm options, conditional BCD and chainline, Q-factor and construction; no numeric weight",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=94",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 94: CUES U4000 flat-handlebar 1×9 system: SL-U4000-9R, RD-U4000, FC-U4000-1, CS-LG400-9, CN-LG500 and square bottom-bracket option",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "rear_speeds": 9,
+    "available_rear_speeds": [
+      9,
+      10,
+      11
+    ],
+    "available_chainring_combinations": [
+      "30T",
+      "32T",
+      "40T",
+      "42T"
+    ],
+    "available_crank_lengths_mm": [
+      170,
+      175
+    ],
+    "chainring_spider_arms": 4,
+    "q_factor_mm": 178,
+    "compatible_chain": "LINKGLIDE, HG 11-speed",
+    "crank_arm_material": "Aluminum",
+    "chainring_configuration_note": "Riveted square-taper design; no BCD is invented. Chainline is 52 mm for 30/32T and 50 mm for 40/42T.",
+    "chainring_mount": "Riveted"
+  }
+}

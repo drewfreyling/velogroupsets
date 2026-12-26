@@ -1,0 +1,44 @@
+{
+  "id": "shimano-rd-u8000",
+  "slug": "rd-u8000",
+  "name": "CUES rear derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-cues-u8000"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-U8000",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the exact manufacturer specification column has no numeric average weight. Published capacity and sprocket limits do not establish a weight or a Shimano SS/GS cage code.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=214",
+    "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 214 / printed p. 211: exact RD-U8000 column: all four tooth limits, smallest supported largest sprocket, chain and pulley references",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=214",
+      "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 214 / printed p. 211: exact RD-U8000 column: all four tooth limits, smallest supported largest sprocket, chain and pulley references",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=80",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 80: CUES U8000 flat-handlebar 1×11 system: exact controls, RD-U8000, FC-U8000-1, CS-LG700-11, CN-HG701-11 and bottom brackets",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "cage": null,
+    "front_speeds": 1,
+    "rear_speeds": 11,
+    "total_capacity_teeth": 39,
+    "maximum_sprocket_teeth": 50,
+    "minimum_largest_sprocket_teeth": 50,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 0,
+    "guide_pulley_teeth": 13,
+    "tension_pulley_teeth": 13,
+    "compatible_chain": "LINKGLIDE, HG 11-speed",
+    "derailleur_technology": "SHIMANO SHADOW RD+"
+  }
+}

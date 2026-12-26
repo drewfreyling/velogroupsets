@@ -8,7 +8,9 @@
     "shimano-acera-m3000",
     "shimano-altus-m2000",
     "shimano-acera-m360",
-    "shimano-altus-m310"
+    "shimano-altus-m310",
+    "shimano-cues-u4000",
+    "shimano-essa-u2000"
   ],
   "type": "bottom-bracket",
   "model_number": "BB-UN101",
@@ -49,6 +51,16 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=37",
       "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 37: Manufacturer altus-m310 lineup lists BB-UN101",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=94",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 94: CUES U4000 flat-handlebar 1×9 system: SL-U4000-9R, RD-U4000, FC-U4000-1, CS-LG400-9, CN-LG500 and square bottom-bracket option",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=97",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 97: ESSA flat-handlebar 1×8 system: RD-U2000, SL-M315-8R, FC-U2000-1 / FC-U2001-1, CS-HG400-8, CN-HG40 and BB-UN101",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {

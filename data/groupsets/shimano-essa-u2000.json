@@ -1,0 +1,22 @@
+{
+  "id": "shimano-essa-u2000",
+  "slug": "essa-u2000",
+  "name": "ESSA Flat Bar",
+  "manufacturer_id": "shimano",
+  "model_number": "U2000",
+  "start_year": 2024,
+  "category": "mtb",
+  "generation": "Original front-single eight-speed flat-handlebar offering for MTB, fitness and city bikes. Distinct from the 2025 U2030 drop-bar offering; existing shared drivetrain models retain their identities.",
+  "sources": [
+    {
+      "url": "https://media.shimano-eu.com/en-CEU/236145-shimano-essa-a-new-front-single-8-speed-drivetrain-for-active-entry-level-cyclists-at-an-affordable-price-point/",
+      "title": "Shimano original 2 April 2024 ESSA launch: new U2000 front-single eight-speed system, RD-U2000 / FC-U2000-1 and CS-HG400-8 11–45T",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=97",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 97: ESSA flat-handlebar 1×8 system: RD-U2000, SL-M315-8R, FC-U2000-1 / FC-U2001-1, CS-HG400-8, CN-HG40 and BB-UN101",
+      "retrieved_on": "2026-12-26"
+    }
+  ]
+}

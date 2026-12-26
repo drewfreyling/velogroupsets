@@ -1,0 +1,45 @@
+{
+  "id": "shimano-cs-hg400-8",
+  "slug": "cs-hg400-8",
+  "name": "ESSA-compatible HYPERGLIDE 11–45T cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-essa-u2000"
+  ],
+  "type": "cassette",
+  "model_number": "CS-HG400-8",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the CS-HG400-8 weight cell is blank. This reference is the complete 8-sprocket 11–45T cassette; no mass is borrowed from a neighbouring LINKGLIDE or HYPERGLIDE model.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=237",
+    "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 237 / printed p. 234: exact CS-HG400-8 cassette column: 8 sprockets, 11–45T combination, tooth sequence, spline and model-specific weight cell",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=237",
+      "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 237 / printed p. 234: exact CS-HG400-8 cassette column: 8 sprockets, 11–45T combination, tooth sequence, spline and model-specific weight cell",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=97",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 97: ESSA flat-handlebar 1×8 system: RD-U2000, SL-M315-8R, FC-U2000-1 / FC-U2001-1, CS-HG400-8, CN-HG40 and BB-UN101",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 8,
+    "sprocket_range": "11–45T",
+    "sprockets_teeth": [
+      11,
+      13,
+      15,
+      18,
+      22,
+      27,
+      35,
+      45
+    ],
+    "freehub_interface": "HG spline M"
+  }
+}

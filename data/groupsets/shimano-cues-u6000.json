@@ -1,0 +1,22 @@
+{
+  "id": "shimano-cues-u6000",
+  "slug": "cues-u6000",
+  "name": "CUES Flat Bar",
+  "manufacturer_id": "shimano",
+  "model_number": "U6000",
+  "start_year": 2023,
+  "category": "mtb",
+  "generation": "Ten/eleven-speed flat-handlebar LINKGLIDE range, including entry-level mountain bikes. Starter inventory covers the documented single-chainring configurations; double-chainring options are not claimed to be fully inventoried. The MTB category does not exclude the manufacturer’s trekking/city applications.",
+  "sources": [
+    {
+      "url": "https://media.shimano-eu.com/en-CEU/223217-shimano-unveils-new-highly-compatible-ecosystem-with-shimano-cues/",
+      "title": "Shimano original 28 February 2023 CUES launch: U8000, U6000 and U4000 flat-bar ecosystem for trekking and mountain biking",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=82",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 82: CUES U6000 flat-handlebar 1×11 system: SL-U6000-11R, RD-U6000, FC-U6000-1, CS-LG400-11, CN-LG500 and bottom brackets",
+      "retrieved_on": "2026-12-26"
+    }
+  ]
+}

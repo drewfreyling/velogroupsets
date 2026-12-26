@@ -1,0 +1,46 @@
+{
+  "id": "shimano-cn-lg500",
+  "slug": "cn-lg500",
+  "name": "LINKGLIDE chain",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-cues-u6000",
+    "shimano-cues-u4000"
+  ],
+  "type": "chain",
+  "model_number": "CN-LG500",
+  "weight_g": 257,
+  "weight_description": "Manufacturer-listed 257 g for the 114-link CN-LG500 reference in the specification table dated 15 April 2026. Connector inclusion is unspecified. This nominal HG 11-speed / LINKGLIDE chain is explicitly listed in the nine-, ten- and eleven-speed CUES systems; no weight is scaled to another length.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+    "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 277 / printed p. 274: exact CN-LG500 column and 114-link weight heading: 257 g",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277",
+      "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 277 / printed p. 274: exact CN-LG500 column and 114-link weight heading: 257 g",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=82",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 82: CUES U6000 flat-handlebar 1×11 system: SL-U6000-11R, RD-U6000, FC-U6000-1, CS-LG400-11, CN-LG500 and bottom brackets",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=84",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 84: CUES U6000 flat-handlebar 1×10 system: SL-U6000-10R, shared RD-U6000 / FC-U6000-1, CS-LG400-10 and CN-LG500",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=94",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 94: CUES U4000 flat-handlebar 1×9 system: SL-U4000-9R, RD-U4000, FC-U4000-1, CS-LG400-9, CN-LG500 and square bottom-bracket option",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "link_count": 114,
+    "reference_configuration": "Nominal LINKGLIDE / HG 11-speed chain; shared across the documented CUES 1×9, 1×10 and 1×11 systems."
+  }
+}
