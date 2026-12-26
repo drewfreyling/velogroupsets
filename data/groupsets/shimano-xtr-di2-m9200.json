@@ -1,0 +1,27 @@
+{
+  "id": "shimano-xtr-di2-m9200",
+  "slug": "xtr-di2-m9200",
+  "name": "XTR Di2",
+  "manufacturer_id": "shimano",
+  "model_number": "M9200",
+  "start_year": 2025,
+  "category": "mtb",
+  "generation": "Wireless 1×12-speed XTR Di2 introduced in the manufacturer’s 2025 announcement; XC and enduro crank/brake options share this range. E-bike-specific wired rear derailleurs are not substituted for the battery-powered M9250 models.",
+  "sources": [
+    {
+      "url": "https://bike.shimano.com/en-NA/stories/article/shimano-xtr-m9200-di2-mountain-bike-components.html",
+      "title": "Shimano introduces XTR M9200 Di2; original announcement with a manufacturer page-level June 2025 timestamp",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=5",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 5: M9200 named range and explicit component inventory",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=6",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 6: M9200 named range and explicit component inventory",
+      "retrieved_on": "2026-12-26"
+    }
+  ]
+}

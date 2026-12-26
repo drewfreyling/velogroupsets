@@ -4,7 +4,8 @@
   "name": "Deore XT single-ring crankset",
   "manufacturer_id": "shimano",
   "groupset_ids": [
-    "shimano-deore-xt-m8100"
+    "shimano-deore-xt-m8100",
+    "shimano-deore-xt-di2-m8200"
   ],
   "type": "crankset",
   "model_number": "FC-M8200",
@@ -35,6 +36,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=49",
       "title": "Shimano 2025 specification archive, PDF p. 49: exact FC-M8200 column; chainring choices, available arm lengths, HOLLOWTECH II designation, chain reference, Q-factor",
       "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=9",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 9: FC-M8200 explicitly listed in the M8200 range",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {

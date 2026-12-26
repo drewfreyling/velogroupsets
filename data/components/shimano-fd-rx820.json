@@ -4,7 +4,8 @@
   "name": "GRX braze-on front derailleur",
   "manufacturer_id": "shimano",
   "groupset_ids": [
-    "shimano-grx-rx820"
+    "shimano-grx-rx820",
+    "shimano-grx-rx610"
   ],
   "type": "front-derailleur",
   "model_number": "FD-RX820",
@@ -35,6 +36,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=114",
       "title": "Shimano 2025 specification handbook, PDF page 114: FD-RX820 Top gear teeth 46-48T; largest supported front chainring, separate from total capacity",
       "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=34",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 34: FD-RX820 explicitly listed in the RX610 range",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {

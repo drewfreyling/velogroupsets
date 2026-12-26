@@ -1,0 +1,78 @@
+{
+  "id": "shimano-cs-hg710-12",
+  "slug": "cs-hg710-12",
+  "name": "Twelve-speed 11–36T cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-grx-rx610",
+    "shimano-grx-di2-rx825",
+    "shimano-grx-rx820"
+  ],
+  "type": "cassette",
+  "model_number": "CS-HG710-12",
+  "weight_g": 391,
+  "weight_description": "Manufacturer average for the complete twelve-speed CS-HG710-12 11–36T cassette. The exact tooth sequence identifies the weighed assembly; lockring inclusion follows the cassette contribution convention.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=173",
+    "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 173: CS-HG710-12 exact 11–36T weight, full tooth sequence, spline and sprocket materials",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=173",
+      "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 173: CS-HG710-12 exact 11–36T weight, full tooth sequence, spline and sprocket materials",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=34",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 34: CS-HG710-12 explicitly listed in the RX610 range",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=35",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 35: CS-HG710-12 explicitly listed in the RX610 range",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=29",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 29: CS-HG710-12 explicitly listed in the grx-di2-rx825 range",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=31",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 31: CS-HG710-12 explicitly listed in the grx-rx820 range",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=32",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 32: CS-HG710-12 explicitly listed in the grx-rx820 range",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 12,
+    "sprocket_range": "11–36T",
+    "sprockets_teeth": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      19,
+      21,
+      24,
+      28,
+      32,
+      36
+    ],
+    "freehub_interface": "HG spline L2 / HG spline L",
+    "cassette_system": "HYPERGLIDE",
+    "chain_compatibility": "HG 12-speed",
+    "titanium_sprocket_count": 0,
+    "aluminum_sprocket_count": 0,
+    "steel_sprocket_count": 12,
+    "aluminum_spider_count": 1,
+    "lockring_material": "Steel"
+  }
+}

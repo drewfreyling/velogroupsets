@@ -8,7 +8,9 @@
     "shimano-grx-rx600",
     "shimano-grx-rx400",
     "shimano-claris-r2000",
-    "shimano-sora-r3000"
+    "shimano-sora-r3000",
+    "shimano-grx-rx610",
+    "shimano-grx-di2-rx717"
   ],
   "type": "bottom-bracket",
   "model_number": "BB-RS500-PB",
@@ -53,6 +55,21 @@
     {
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=92",
       "title": "Shimano 2017–2018 line-up chart v2.4 (7 December 2017), PDF page 92 / printed page 90: Sora R3000 2×9-speed mechanical-disc line-up explicitly lists BB-RS500 threaded and BB-RS500-PB press-fit bottom bracket options",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=34",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 34: BB-RS500-PB explicitly listed in the RX610 range",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=35",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 35: BB-RS500-PB explicitly listed in the RX610 range",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=33",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 33: BB-RS500-PB explicitly listed in the RX717 range",
       "retrieved_on": "2026-12-26"
     }
   ],

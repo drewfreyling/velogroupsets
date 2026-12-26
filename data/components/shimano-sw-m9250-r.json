@@ -1,0 +1,43 @@
+{
+  "id": "shimano-sw-m9250-r",
+  "slug": "sw-m9250-r",
+  "name": "XTR Di2 right-hand wireless shift switch",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-di2-m9200"
+  ],
+  "type": "shifters",
+  "model_number": "SW-M9250-R",
+  "weight_g": 104,
+  "weight_description": "Manufacturer average for one complete right-hand Band clamp SW-M9250-R wireless switch in a 1×12-speed drivetrain. Battery inclusion is not separately qualified in the weight row.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=5",
+    "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 5: SW-M9250-R exact mount, wireless connection, two CR1632 batteries and individual control average",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=5",
+      "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 5: SW-M9250-R exact mount, wireless connection, two CR1632 batteries and individual control average",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=5",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 5: SW-M9250-R explicitly listed in the M9200 range",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 12,
+    "mounting_system": "Band clamp",
+    "control_type": "Three-button wireless Di2 switch",
+    "shifting": "Electronic Di2",
+    "di2_wireless_shifting": true,
+    "di2_wired_shifting": false,
+    "battery": "CR1632 × 2",
+    "reference_configuration": "One right-hand rear-shift control; Band clamp version, not a left/right pair."
+  }
+}

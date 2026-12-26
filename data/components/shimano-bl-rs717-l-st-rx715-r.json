@@ -1,0 +1,50 @@
+{
+  "id": "shimano-bl-rs717-l-st-rx715-r",
+  "slug": "bl-rs717-l-st-rx715-r",
+  "name": "GRX Di2 shift/brake control pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-grx-di2-rx717"
+  ],
+  "type": "shifters",
+  "model_number": "BL-RS717-L / ST-RX715-R",
+  "weight_g": 398,
+  "weight_description": "Calculated left/right 1×12-speed control-pair weight: manufacturer-published BL-RS717-L left brake-only lever 188 g + ST-RX715-R right Di2 shift/brake lever 210 g = 398 g. These exact matching sides are listed together in the RX717 line-up. Excludes separate calipers; hose inclusion is not separately specified.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=101",
+    "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 101: ST-RX715-R is explicitly 210 g per piece, with wireless Di2 and hydraulic braking",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=101",
+      "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 101: ST-RX715-R is explicitly 210 g per piece, with wireless Di2 and hydraulic braking",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=108",
+      "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 108: Exact BL-RS717-L left brake-only lever: 188 g",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=33",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 33: BL-RS717-L / ST-RX715-R explicitly listed in the RX717 range",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 1,
+    "rear_speeds": 12,
+    "left_model": "BL-RS717-L",
+    "right_model": "ST-RX715-R",
+    "left_weight_g": 188,
+    "right_weight_g": 210,
+    "weight_method": "Sum of manufacturer side weights",
+    "control_type": "Right dual control with left brake-only lever",
+    "shifting": "Electronic Di2",
+    "brake_actuation": "Hydraulic",
+    "brake_type": "Hydraulic disc",
+    "reference_configuration": "Left BL-RS717-L brake-only lever and right ST-RX715-R wireless rear-shift lever."
+  }
+}

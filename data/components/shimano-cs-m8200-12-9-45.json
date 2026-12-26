@@ -1,0 +1,56 @@
+{
+  "id": "shimano-cs-m8200-12-9-45",
+  "slug": "cs-m8200-12-9-45",
+  "name": "Twelve-speed 9–45T cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-di2-m8200"
+  ],
+  "type": "cassette",
+  "model_number": "CS-M8200-12",
+  "weight_g": 426,
+  "weight_description": "Manufacturer average for the complete twelve-speed CS-M8200-12 9–45T cassette. The exact tooth sequence identifies the weighed assembly; lockring inclusion follows the cassette contribution convention.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=63",
+    "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 63: CS-M8200-12 exact 9–45T weight, full tooth sequence, spline and sprocket materials",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=63",
+      "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 63: CS-M8200-12 exact 9–45T weight, full tooth sequence, spline and sprocket materials",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=9",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 9: CS-M8200-12 explicitly listed in the M8200 range",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 12,
+    "sprocket_range": "9–45T",
+    "sprockets_teeth": [
+      9,
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      24,
+      28,
+      33,
+      39,
+      45
+    ],
+    "freehub_interface": "MICRO SPLINE",
+    "cassette_system": "HYPERGLIDE+",
+    "chain_compatibility": "HG 12-speed",
+    "titanium_sprocket_count": 0,
+    "aluminum_sprocket_count": 1,
+    "steel_sprocket_count": 11,
+    "aluminum_spider_count": 1,
+    "lockring_material": "Aluminum"
+  }
+}

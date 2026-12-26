@@ -1,0 +1,43 @@
+{
+  "id": "shimano-sw-m6250-ir",
+  "slug": "sw-m6250-ir",
+  "name": "Deore Di2 right-hand wireless shift switch",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-di2-m6200"
+  ],
+  "type": "shifters",
+  "model_number": "SW-M6250-IR",
+  "weight_g": null,
+  "weight_description": "One right-hand I-SPEC EV SW-M6250-IR wireless control in a 1×12-speed drivetrain. The exact model’s average-weight cell is blank in the reviewed handbook; no XTR or XT figure is transferred.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=6",
+    "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 6: SW-M6250-IR exact mount, wireless connection, two CR1632 batteries and individual control average",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=6",
+      "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 6: SW-M6250-IR exact mount, wireless connection, two CR1632 batteries and individual control average",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=23",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 23: SW-M6250-IR explicitly listed in the M6200 range",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 12,
+    "mounting_system": "I-SPEC EV",
+    "control_type": "Three-button wireless Di2 switch",
+    "shifting": "Electronic Di2",
+    "di2_wireless_shifting": true,
+    "di2_wired_shifting": false,
+    "battery": "CR1632 × 2",
+    "reference_configuration": "One right-hand rear-shift control; I-SPEC EV version, not a left/right pair."
+  }
+}

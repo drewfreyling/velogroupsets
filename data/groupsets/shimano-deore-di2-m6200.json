@@ -1,0 +1,22 @@
+{
+  "id": "shimano-deore-di2-m6200",
+  "slug": "deore-di2-m6200",
+  "name": "Deore Di2",
+  "manufacturer_id": "shimano",
+  "model_number": "M6200",
+  "start_year": 2025,
+  "category": "mtb",
+  "generation": "Wireless 1×12-speed Deore Di2 using M6250 rear derailleurs and controls. The December 2025 RX717 manufacturer announcement already names Deore M6250; 2025 records documented availability, not a separately established first-sale date. Distinct from M6200 mechanical equipment.",
+  "sources": [
+    {
+      "url": "https://bike.shimano.com/en-NA/stories/article/shimano-expands-grx-family-with-rx717-components.html",
+      "title": "Shimano RX717 announcement, manufacturer page-level December 2025 timestamp: explicitly names the existing Deore M6250 Di2 battery-sharing system",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=23",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 23: M6200 named range and explicit component inventory",
+      "retrieved_on": "2026-12-26"
+    }
+  ]
+}

@@ -6,7 +6,8 @@
   "groupset_ids": [
     "shimano-xtr-m9000",
     "shimano-xtr-m9100",
-    "shimano-xtr-di2-m9050"
+    "shimano-xtr-di2-m9050",
+    "shimano-xtr-di2-m9200"
   ],
   "type": "bottom-bracket",
   "model_number": "SM-BB93",
@@ -37,6 +38,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61",
       "title": "Shimano 2025–2026 specifications, PDF page 61 (printed page 58): exact MTB bottom-bracket models, shell widths and adapter/spacer materials",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=5",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 5: SM-BB93 explicitly listed in the M9200 range",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {

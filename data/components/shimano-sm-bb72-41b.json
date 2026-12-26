@@ -7,7 +7,8 @@
     "shimano-ultegra-6800",
     "shimano-105-5800",
     "shimano-grx-rx810",
-    "shimano-grx-di2-rx815"
+    "shimano-grx-di2-rx815",
+    "shimano-grx-di2-rx827"
   ],
   "type": "bottom-bracket",
   "model_number": "SM-BB72-41B",
@@ -43,6 +44,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=132",
       "title": "Shimano 2014–2015 specification handbook v2.0 dated 5 December 2014, PDF page 132 / printed page 129: exact SM-BB4600 96 g with painted aluminum adapters; SM-BB9000 threaded 68/70 mm, anodized aluminum adapters and small ball bearings; older SM-BB72-41B 63 g reference",
       "retrieved_on": "2026-12-25"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=30",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 30: SM-BB72-41B explicitly listed in the RX827 range",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {

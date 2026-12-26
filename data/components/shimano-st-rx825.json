@@ -4,7 +4,8 @@
   "name": "GRX dual-control levers pair",
   "manufacturer_id": "shimano",
   "groupset_ids": [
-    "shimano-grx-di2-rx825"
+    "shimano-grx-di2-rx825",
+    "shimano-grx-di2-rx827"
   ],
   "type": "shifters",
   "model_number": "ST-RX825",
@@ -40,6 +41,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=30",
       "title": "Shimano 2025–2026 line-up, PDF page 30: ST-RX825-L/R in the 1×12-speed GRX Di2 configuration",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=30",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 30: ST-RX825 explicitly listed in the RX827 range",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {

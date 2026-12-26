@@ -1,0 +1,56 @@
+{
+  "id": "shimano-fc-m9200",
+  "slug": "fc-m9200",
+  "name": "MTB crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-di2-m9200"
+  ],
+  "type": "crankset",
+  "model_number": "FC-M9200",
+  "weight_g": 572,
+  "weight_description": "Manufacturer average for FC-M9200, 170 mm crank arms with 32T chainring configuration; excludes bottom bracket, as specified by the table heading. Other gearing options are not separate component identities.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=48",
+    "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 48: FC-M9200 exact column: chainline, gearing, mounting standard and 170 mm weight without bottom bracket where published",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=48",
+      "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 48: FC-M9200 exact column: chainline, gearing, mounting standard and 170 mm weight without bottom bracket where published",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=5",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 5: FC-M9200 explicitly listed in the M9200 range",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "rear_speeds": 12,
+    "chainline_mm": 55,
+    "available_chainring_combinations": [
+      "30T",
+      "32T",
+      "34T",
+      "36T",
+      "38T"
+    ],
+    "compatible_chain": "HG 12-speed",
+    "includes_bottom_bracket": false,
+    "crank_length_mm": 170,
+    "chainrings_teeth": [
+      32
+    ],
+    "q_factor_mm": 170,
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      175
+    ],
+    "chainring_mount": "Direct mount",
+    "crankset_construction": "HOLLOWTECH II"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "shimano-fc-rx610-2",
+  "slug": "fc-rx610-2",
+  "name": "GRX crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-grx-rx610"
+  ],
+  "type": "crankset",
+  "model_number": "FC-RX610-2",
+  "weight_g": 811,
+  "weight_description": "Manufacturer average for FC-RX610-2, 170 mm crank arms with 46/30T chainring configuration; excludes bottom bracket, as specified by the table heading. Other gearing options are not separate component identities.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=118",
+    "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 118: FC-RX610-2 exact column: chainline, gearing, mounting standard and 170 mm weight without bottom bracket where published",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=118",
+      "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 118: FC-RX610-2 exact column: chainline, gearing, mounting standard and 170 mm weight without bottom bracket where published",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=34",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 34: FC-RX610-2 explicitly listed in the RX610 range",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "rear_speeds": 12,
+    "chainline_mm": 47,
+    "available_chainring_combinations": [
+      "46/30T"
+    ],
+    "compatible_chain": "HG 12-speed",
+    "includes_bottom_bracket": false,
+    "crank_length_mm": 170,
+    "chainrings_teeth": [
+      46,
+      30
+    ],
+    "q_factor_mm": 151,
+    "available_crank_lengths_mm": [
+      160,
+      165,
+      170,
+      172.5,
+      175
+    ],
+    "chainring_spider_arms": 4,
+    "crankset_construction": "HOLLOWTECH II",
+    "bottom_bracket_interface": "HOLLOWTECH II",
+    "compatible_bottom_brackets": [
+      "BB-RS501",
+      "BB-RS500-PB"
+    ],
+    "bolt_circle_diameters_mm": [
+      110,
+      80
+    ]
+  }
+}

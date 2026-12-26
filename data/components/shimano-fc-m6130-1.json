@@ -1,0 +1,43 @@
+{
+  "id": "shimano-fc-m6130-1",
+  "slug": "fc-m6130-1",
+  "name": "MTB crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-di2-m6200"
+  ],
+  "type": "crankset",
+  "model_number": "FC-M6130-1",
+  "weight_g": null,
+  "weight_description": "FC-M6130-1 single-chainring crankset. The handbook gives 30T/32T options but no average weight for this exact model. Any future weight must identify arm length and chainring and exclude the bottom bracket.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=51",
+    "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 51: FC-M6130-1 exact column: chainline, gearing, mounting standard and 170 mm weight without bottom bracket where published",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=51",
+      "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 51: FC-M6130-1 exact column: chainline, gearing, mounting standard and 170 mm weight without bottom bracket where published",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=23",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 23: FC-M6130-1 explicitly listed in the M6200 range",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "rear_speeds": 12,
+    "chainline_mm": 56.5,
+    "available_chainring_combinations": [
+      "30T",
+      "32T"
+    ],
+    "compatible_chain": "HG 12-speed",
+    "includes_bottom_bracket": false,
+    "chainring_mount": "Direct mount",
+    "crankset_construction": "2-PIECE CRANKSET"
+  }
+}

@@ -6,7 +6,9 @@
   "groupset_ids": [
     "shimano-deore-xt-m8100",
     "shimano-grx-di2-rx825",
-    "shimano-grx-rx820"
+    "shimano-grx-rx820",
+    "shimano-deore-xt-di2-m8200",
+    "shimano-grx-di2-rx827"
   ],
   "type": "cassette",
   "model_number": "CS-M8200-12",
@@ -47,6 +49,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=63",
       "title": "Shimano 2025–2026 specifications v3.5, PDF page 63 (printed page 60): exact cassette gearing, chain, spline and construction columns",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=9",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 9: CS-M8200-12 explicitly listed in the M8200 range",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=30",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 30: CS-M8200-12 explicitly listed in the RX827 range",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {

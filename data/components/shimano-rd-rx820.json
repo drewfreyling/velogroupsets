@@ -4,7 +4,8 @@
   "name": "GRX 2×12-speed mechanical rear derailleur",
   "manufacturer_id": "shimano",
   "groupset_ids": [
-    "shimano-grx-rx820"
+    "shimano-grx-rx820",
+    "shimano-grx-rx610"
   ],
   "type": "rear-derailleur",
   "model_number": "RD-RX820",
@@ -25,6 +26,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=112",
       "title": "Shimano 2025–2026 specifications v3.5, PDF p. 112: RD-RX820 weight, capacity and sprocket limits",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=34",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 34: RD-RX820 explicitly listed in the RX610 range",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=35",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 35: RD-RX820 explicitly listed in the RX610 range",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {

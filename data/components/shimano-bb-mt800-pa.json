@@ -6,7 +6,8 @@
   "groupset_ids": [
     "shimano-deore-xt-m8000",
     "shimano-deore-xt-di2-m8050",
-    "shimano-slx-m7000"
+    "shimano-slx-m7000",
+    "shimano-deore-xt-di2-m8200"
   ],
   "type": "bottom-bracket",
   "model_number": "BB-MT800-PA",
@@ -42,6 +43,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61",
       "title": "Shimano 2025–2026 specifications, PDF page 61 (printed page 58): exact MTB bottom-bracket models, shell widths and adapter/spacer materials",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=9",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 9: BB-MT800-PA explicitly listed in the M8200 range",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {

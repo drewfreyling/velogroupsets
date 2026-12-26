@@ -1,0 +1,22 @@
+{
+  "id": "shimano-grx-di2-rx717",
+  "slug": "grx-di2-rx717",
+  "name": "GRX Di2",
+  "manufacturer_id": "shimano",
+  "model_number": "RX717",
+  "start_year": 2025,
+  "category": "gravel",
+  "generation": "More affordable wireless 1×12-speed GRX Di2, documented in the manufacturer’s December 2025 announcement. Inventory follows the exact April 2026 line-up: ST-RX715-R, BL-RS717-L, RD-RX717-SGS and shared RX610 crankset.",
+  "sources": [
+    {
+      "url": "https://bike.shimano.com/en-NA/stories/article/shimano-expands-grx-family-with-rx717-components.html",
+      "title": "Shimano introduces GRX RX717 and ST-RX715 / BL-RS717 controls; original announcement with a manufacturer page-level December 2025 timestamp",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=33",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 33: RX717 named range and explicit component inventory",
+      "retrieved_on": "2026-12-26"
+    }
+  ]
+}

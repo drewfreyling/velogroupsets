@@ -1,0 +1,42 @@
+{
+  "id": "shimano-st-rx610",
+  "slug": "st-rx610",
+  "name": "GRX mechanical shift/brake control pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-grx-rx610"
+  ],
+  "type": "shifters",
+  "model_number": "ST-RX610",
+  "weight_g": 610,
+  "weight_description": "Manufacturer-published complete ST-RX610-L + ST-RX610-R left/right control-pair average, configured for 2×12. The left control shifts the front derailleur. This is the published pair figure, excluding separate calipers; hose inclusion is not separately specified.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=105",
+    "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 105: Exact ST-RX610-L + ST-RX610-R pair figure and hydraulic control configuration",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=105",
+      "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 105: Exact ST-RX610-L + ST-RX610-R pair figure and hydraulic control configuration",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=34",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 34: ST-RX610 explicitly listed in the RX610 range",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 2,
+    "rear_speeds": 12,
+    "left_model": "ST-RX610-L",
+    "right_model": "ST-RX610-R",
+    "control_type": "Dual control",
+    "shifting": "Mechanical",
+    "brake_actuation": "Hydraulic",
+    "brake_type": "Hydraulic disc",
+    "reference_configuration": "Left ST-RX610-L and right ST-RX610-R; 2×12-speed pair."
+  }
+}

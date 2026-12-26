@@ -4,7 +4,8 @@
   "name": "Deore four-piston hydraulic disc caliper",
   "manufacturer_id": "shimano",
   "groupset_ids": [
-    "shimano-deore-m6100"
+    "shimano-deore-m6100",
+    "shimano-deore-di2-m6200"
   ],
   "type": "disc-brake-caliper",
   "model_number": "BR-M6120",
@@ -30,6 +31,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=34",
       "title": "Shimano 2021 TSS manual, PDF/printed page 34: Deore M6100 lineup explicitly lists BR-M6120",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=23",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 23: BR-M6120 explicitly listed in the M6200 range",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {

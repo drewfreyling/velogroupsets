@@ -1,0 +1,49 @@
+{
+  "id": "shimano-br-rx410-f",
+  "slug": "br-rx410-f",
+  "name": "Hydraulic disc-brake caliper",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-grx-rx610",
+    "shimano-grx-di2-rx717"
+  ],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-RX410-F",
+  "weight_g": null,
+  "weight_description": "BR-RX410-F caliper only, with 2 pistons and flat mount attachment. A qualified positional weight including pads and mounting bolts is not established by the reviewed table. Caliper-only and complete hydraulic-kit averages are not substituted.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=115",
+    "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 115: BR-RX410-F exact manufacturer model, hydraulic actuation, mount, piston count and fluid",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=115",
+      "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 115: BR-RX410-F exact manufacturer model, hydraulic actuation, mount, piston count and fluid",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=34",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 34: BR-RX410-F explicitly listed in the RX610 range",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=35",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 35: BR-RX410-F explicitly listed in the RX610 range",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=33",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 33: BR-RX410-F explicitly listed in the RX717 range",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Front",
+    "actuation": "Hydraulic",
+    "mount": "Flat mount",
+    "piston_count": 2,
+    "piston_material": "Resin",
+    "fluid_type": "SHIMANO mineral oil"
+  }
+}

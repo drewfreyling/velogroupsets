@@ -1,0 +1,38 @@
+{
+  "id": "shimano-br-m9200",
+  "slug": "br-m9200",
+  "name": "Hydraulic disc-brake caliper",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-di2-m9200"
+  ],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-M9200",
+  "weight_g": null,
+  "weight_description": "BR-M9200 caliper only, with 2 pistons and post mount attachment. A qualified positional weight including pads and mounting bolts is not established by the reviewed table. Caliper-only and complete hydraulic-kit averages are not substituted.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=42",
+    "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 42: BR-M9200 exact manufacturer model, hydraulic actuation, mount, piston count and fluid",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=42",
+      "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 42: BR-M9200 exact manufacturer model, hydraulic actuation, mount, piston count and fluid",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=5",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 5: BR-M9200 explicitly listed in the M9200 range",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "actuation": "Hydraulic",
+    "mount": "Post mount",
+    "piston_count": 2,
+    "piston_material": "Resin",
+    "fluid_type": "SHIMANO LOW VISCOSITY OIL"
+  }
+}

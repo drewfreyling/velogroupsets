@@ -1,0 +1,44 @@
+{
+  "id": "shimano-rd-m6250-sgs",
+  "slug": "rd-m6250-sgs",
+  "name": "Wireless Di2 rear derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-di2-m6200"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-M6250-SGS",
+  "weight_g": null,
+  "weight_description": "Exact RD-M6250-SGS SGS-cage wireless 1×12-speed derailleur for a 10–51T cassette. No average weight is printed for this model in the reviewed handbook; adjacent XT and GRX figures are not substituted.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=10",
+    "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 10: RD-M6250-SGS exact cage, 12 speeds, four derailleur limits and manufacturer average-weight row",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=10",
+      "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 10: RD-M6250-SGS exact cage, 12 speeds, four derailleur limits and manufacturer average-weight row",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=23",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 23: RD-M6250-SGS explicitly listed in the M6200 range",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "cage": "SGS",
+    "front_speeds": 1,
+    "rear_speeds": 12,
+    "total_capacity_teeth": 41,
+    "maximum_sprocket_teeth": 51,
+    "minimum_sprocket_teeth": 10,
+    "minimum_largest_sprocket_teeth": 51,
+    "maximum_front_difference_teeth": 0,
+    "construction": "SHIMANO SHADOW ES",
+    "compatible_chain": "HG 12-speed",
+    "di2_wireless_shifting": true,
+    "di2_wired_shifting": false
+  }
+}

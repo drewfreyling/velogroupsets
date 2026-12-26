@@ -4,7 +4,8 @@
   "name": "CS-M7100-12 cassette",
   "manufacturer_id": "shimano",
   "groupset_ids": [
-    "shimano-slx-m7100"
+    "shimano-slx-m7100",
+    "shimano-grx-rx610"
   ],
   "type": "cassette",
   "model_number": "CS-M7100-12",
@@ -40,6 +41,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=63",
       "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 63 / printed page 60: CS-M7100-12 10–51T: selected 534 g reference",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=35",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 35: CS-M7100-12 explicitly listed in the RX610 range",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {

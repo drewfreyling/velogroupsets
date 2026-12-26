@@ -1,5 +1,7 @@
 # Missing groupsets — 26 December 2026
 
+The [Shimano range follow-up](shimano-wireless-mtb-grx-ranges.md) closes the six modern Shimano gaps below with sourced inventories, 34 new components and 21 qualified weights. It also identifies three further mechanical Shimano ranges for review. The original audit below preserves its baseline inventory and source boundaries.
+
 Compared with the curated data at commit `1eafd68adfcad486ea8a0ca6d26cdec12fe0d770`: **319 groupsets, 2,969 components and seven manufacturers**. This is a review of the publications and manufacturer listings below, rather than a claim to have checked every historical groupset. A missing range is different from an existing range with missing components.
 
 | Manufacturer | Existing groupsets | Main gaps found |
@@ -85,4 +87,4 @@ The previously unavailable [WHEELTOP 2026 general catalogue](https://www.wheelto
 
 Shimano's 2025–2026 chart also documents flat-bar **CUES U8000/U6000/U4000**, **U6060 automatic shifting** and further Tourney equipment beyond the current drop-bar/road records. These are additional coverage gaps, but the chart places them under **Lifestyle Active**. Review their category and family boundaries rather than treating every handlebar option as a new MTB groupset. BMX DXR and internal-gear/e-bike-only systems also need a deliberate scope decision; this audit does not introduce new categories.
 
-Start with the **six Shimano systems and two Ekar ranges**, whose manufacturer publications provide the clearest component inventories, then work through SRAM's pre-Eagle tables and the three historical Campagnolo MTB groups. Follow the existing [catalogue contract](catalogue.md) and [weight guidelines](weights-guidelines.md); a missing weight must not block a documented component identity, and an unqualified figure must not become a canonical weight.
+The six modern Shimano systems are now covered by the [range follow-up](shimano-wireless-mtb-grx-ranges.md). Next priorities are **Ekar/Ekar GT**, SRAM's pre-Eagle tables and the three historical Campagnolo MTB groups, alongside the newly identified mechanical Shimano systems. Follow the existing [catalogue contract](catalogue.md) and [weight guidelines](weights-guidelines.md); a missing weight must not block a documented component identity, and an unqualified figure must not become a canonical weight.

@@ -1,0 +1,55 @@
+{
+  "id": "shimano-br-rx820",
+  "slug": "br-rx820",
+  "name": "Hydraulic disc-brake caliper",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-grx-di2-rx827",
+    "shimano-grx-di2-rx825",
+    "shimano-grx-rx820"
+  ],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-RX820",
+  "weight_g": null,
+  "weight_description": "BR-RX820 caliper only, with 2 pistons and flat mount attachment. A qualified positional weight including pads and mounting bolts is not established by the reviewed table. Caliper-only and complete hydraulic-kit averages are not substituted.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=115",
+    "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 115: BR-RX820 exact manufacturer model, hydraulic actuation, mount, piston count and fluid",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=115",
+      "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 115: BR-RX820 exact manufacturer model, hydraulic actuation, mount, piston count and fluid",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=30",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 30: BR-RX820 explicitly listed in the RX827 range",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=29",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 29: BR-RX820 explicitly listed in the grx-di2-rx825 range",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=31",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 31: BR-RX820 explicitly listed in the grx-rx820 range",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=32",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 32: BR-RX820 explicitly listed in the grx-rx820 range",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "actuation": "Hydraulic",
+    "mount": "Flat mount",
+    "piston_count": 2,
+    "piston_material": "Resin",
+    "fluid_type": "SHIMANO mineral oil"
+  }
+}

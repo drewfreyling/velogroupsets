@@ -5,7 +5,8 @@
   "manufacturer_id": "shimano",
   "groupset_ids": [
     "shimano-105-r7100",
-    "shimano-105-di2-r7100"
+    "shimano-105-di2-r7100",
+    "shimano-grx-rx610"
   ],
   "type": "cassette",
   "model_number": "CS-R7101-12",
@@ -31,6 +32,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=173",
       "title": "Shimano 2025–2026 specifications v3.5, PDF page 173 (printed page 170): exact cassette gearing, chain, spline and construction columns",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=34",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 34: CS-R7101-12 explicitly listed in the RX610 range",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=35",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 35: CS-R7101-12 explicitly listed in the RX610 range",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {

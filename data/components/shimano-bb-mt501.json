@@ -1,0 +1,41 @@
+{
+  "id": "shimano-bb-mt501",
+  "slug": "bb-mt501",
+  "name": "MTB threaded bottom bracket",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-di2-m6200"
+  ],
+  "type": "bottom-bracket",
+  "model_number": "BB-MT501",
+  "weight_g": null,
+  "weight_description": "BB-MT501 threaded HOLLOWTECH II cup assembly. The April 2026 handbook leaves its exact-model average-weight cell blank; BB-MT500 and BB-MT800 averages are not substituted. Offered 68/73 mm shells do not identify a weighed reference.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61",
+    "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 61: BB-MT501 exact threaded cup assembly, 68/73 mm shells, adapter/spacer materials and blank weight cell",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61",
+      "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 61: BB-MT501 exact threaded cup assembly, 68/73 mm shells, adapter/spacer materials and blank weight cell",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=23",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 23: BB-MT501 explicitly listed in the M6200 range",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "interface": "HOLLOWTECH II",
+    "bottom_bracket_type": "Threaded external cups",
+    "available_shell_widths_mm": [
+      68,
+      73
+    ],
+    "adapter_material": "Aluminum",
+    "adapter_finish": "Anodized",
+    "spacer_material": "Resin"
+  }
+}

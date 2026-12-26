@@ -1,0 +1,43 @@
+{
+  "id": "shimano-sw-m8250-ir",
+  "slug": "sw-m8250-ir",
+  "name": "Deore XT Di2 right-hand wireless shift switch",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-di2-m8200"
+  ],
+  "type": "shifters",
+  "model_number": "SW-M8250-IR",
+  "weight_g": 97,
+  "weight_description": "Manufacturer average for one complete right-hand I-SPEC EV SW-M8250-IR wireless switch in a 1×12-speed drivetrain. Battery inclusion is not separately qualified in the weight row.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=5",
+    "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 5: SW-M8250-IR exact mount, wireless connection, two CR1632 batteries and individual control average",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=5",
+      "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 5: SW-M8250-IR exact mount, wireless connection, two CR1632 batteries and individual control average",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=9",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 9: SW-M8250-IR explicitly listed in the M8200 range",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 12,
+    "mounting_system": "I-SPEC EV",
+    "control_type": "Three-button wireless Di2 switch",
+    "shifting": "Electronic Di2",
+    "di2_wireless_shifting": true,
+    "di2_wired_shifting": false,
+    "battery": "CR1632 × 2",
+    "reference_configuration": "One right-hand rear-shift control; I-SPEC EV version, not a left/right pair."
+  }
+}

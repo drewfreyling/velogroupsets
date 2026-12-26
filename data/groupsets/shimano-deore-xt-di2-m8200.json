@@ -1,0 +1,27 @@
+{
+  "id": "shimano-deore-xt-di2-m8200",
+  "slug": "deore-xt-di2-m8200",
+  "name": "Deore XT Di2",
+  "manufacturer_id": "shimano",
+  "model_number": "M8200",
+  "start_year": 2025,
+  "category": "mtb",
+  "generation": "Wireless 1×12-speed Deore XT Di2 documented in Shimano’s 2025 introduction. This electronic range is distinct from the later M8200 mechanical controls.",
+  "sources": [
+    {
+      "url": "https://bike.shimano.com/en-NA/stories/article/shimano-deore-xt-m8200--.html",
+      "title": "Shimano introduces Deore XT M8200 Di2; original announcement with a manufacturer page-level June 2025 timestamp",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=9",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 9: M8200 named range and explicit component inventory",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=10",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 10: M8200 named range and explicit component inventory",
+      "retrieved_on": "2026-12-26"
+    }
+  ]
+}

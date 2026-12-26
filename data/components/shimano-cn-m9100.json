@@ -4,7 +4,8 @@
   "name": "XTR M9100 chain",
   "manufacturer_id": "shimano",
   "groupset_ids": [
-    "shimano-xtr-m9100"
+    "shimano-xtr-m9100",
+    "shimano-xtr-di2-m9200"
   ],
   "type": "chain",
   "model_number": "CN-M9100",
@@ -25,6 +26,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=4",
       "title": "Shimano 2021 Original Parts catalogue, PDF page 4: CN-M9100 explicitly listed for XTR M9100 series",
       "retrieved_on": "2026-12-07"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=6",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 6: CN-M9100 explicitly listed in the M9200 range",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {

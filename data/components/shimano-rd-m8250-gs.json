@@ -1,0 +1,44 @@
+{
+  "id": "shimano-rd-m8250-gs",
+  "slug": "rd-m8250-gs",
+  "name": "Wireless Di2 rear derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-di2-m8200"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-M8250-GS",
+  "weight_g": 446,
+  "weight_description": "Manufacturer average for the exact RD-M8250-GS, GS cage, wireless 1×12-speed rear derailleur for the documented 9–45T cassette. The selected average row does not separately state battery inclusion.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=8",
+    "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 8: RD-M8250-GS exact cage, 12 speeds, four derailleur limits and manufacturer average-weight row",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=8",
+      "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 8: RD-M8250-GS exact cage, 12 speeds, four derailleur limits and manufacturer average-weight row",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=9",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 9: RD-M8250-GS explicitly listed in the M8200 range",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "cage": "GS",
+    "front_speeds": 1,
+    "rear_speeds": 12,
+    "total_capacity_teeth": 36,
+    "maximum_sprocket_teeth": 45,
+    "minimum_sprocket_teeth": 9,
+    "minimum_largest_sprocket_teeth": 45,
+    "maximum_front_difference_teeth": 0,
+    "construction": "SHIMANO SHADOW ES",
+    "compatible_chain": "HG 12-speed",
+    "di2_wireless_shifting": true,
+    "di2_wired_shifting": false
+  }
+}

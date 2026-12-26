@@ -8,7 +8,8 @@
     "shimano-deore-m6100",
     "shimano-deore-m5100",
     "shimano-deore-m4100",
-    "shimano-acera-m3000"
+    "shimano-acera-m3000",
+    "shimano-deore-di2-m6200"
   ],
   "type": "bottom-bracket",
   "model_number": "SM-BB52",
@@ -44,6 +45,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=31",
       "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 31: Acera nine-speed bottom-bracket lineup lists SM-BB52 and BB-MT500-PA",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=23",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 23: SM-BB52 explicitly listed in the M6200 range",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {
