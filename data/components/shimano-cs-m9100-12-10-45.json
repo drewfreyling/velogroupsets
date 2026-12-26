@@ -38,6 +38,13 @@
       36,
       40,
       45
-    ]
+    ],
+    "cassette_system": "HYPERGLIDE+",
+    "chain_compatibility": "CN-M9100",
+    "freehub_interface": "MICRO SPLINE",
+    "aluminum_spider_count": 1,
+    "titanium_sprocket_count": 5,
+    "aluminum_sprocket_count": 3,
+    "steel_sprocket_count": 4
   }
 }

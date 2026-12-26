@@ -20,10 +20,37 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2017_TRADE_SALES_SUPPORT_MANUAL.pdf#page=37",
       "title": "Shimano 2017 TSS manual, PDF/printed page 37: SLX FC-M7000-11-B1/B2 outboard-chainline cranks; CS-M7000-11 450 g 11–40T / 476 g 11–42T; BB-MT800 / BB-MT800-PA",
       "retrieved_on": "2026-11-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2022-2023_Specifications_v035_en.pdf#page=77",
+      "title": "Shimano 2022–2023 specifications v3.5 (16 December 2022), PDF page 77 / printed page 74: exact CS-M7000-11 ranges, group codes, tooth sequences, HG spline M, chain compatibility, range-specific material counts, steel lockring and qualified finishes",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {
     "rear_speeds": 11,
-    "sprocket_range": "11–42T"
+    "sprocket_range": "11–42T",
+    "cassette_system": "HG",
+    "chain_compatibility": "LINKGLIDE, HG 11-speed",
+    "freehub_interface": "HG spline M",
+    "aluminum_spider_count": 1,
+    "aluminum_sprocket_count": 1,
+    "steel_sprocket_count": 10,
+    "lockring_material": "Steel",
+    "finish": "Shot-Ni steel sprockets; anodized aluminum spider; plated steel lockring",
+    "cassette_group": "bt",
+    "sprockets_teeth": [
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      24,
+      28,
+      32,
+      37,
+      42
+    ]
   }
 }

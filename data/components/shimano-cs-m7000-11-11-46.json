@@ -25,6 +25,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=41",
       "title": "Shimano 2018 SLX page 41: CS-M7000-11 with additional 11–46T option",
       "retrieved_on": "2026-11-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2022-2023_Specifications_v035_en.pdf#page=77",
+      "title": "Shimano 2022–2023 specifications v3.5 (16 December 2022), PDF page 77 / printed page 74: exact CS-M7000-11 ranges, group codes, tooth sequences, HG spline M, chain compatibility, range-specific material counts, steel lockring and qualified finishes",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {
@@ -42,6 +47,15 @@
       32,
       37,
       46
-    ]
+    ],
+    "cassette_system": "HG",
+    "chain_compatibility": "LINKGLIDE, HG 11-speed",
+    "freehub_interface": "HG spline M",
+    "aluminum_spider_count": 1,
+    "aluminum_sprocket_count": 2,
+    "steel_sprocket_count": 9,
+    "lockring_material": "Steel",
+    "finish": "Shot-Ni steel sprockets; anodized aluminum spider; plated steel lockring",
+    "cassette_group": "bu"
   }
 }

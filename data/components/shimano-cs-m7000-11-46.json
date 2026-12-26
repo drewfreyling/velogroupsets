@@ -49,6 +49,14 @@
       46
     ],
     "cassette_system": "HG",
-    "manufacturer_product_code": "ICSM7000146"
+    "manufacturer_product_code": "ICSM7000146",
+    "chain_compatibility": "LINKGLIDE, HG 11-speed",
+    "freehub_interface": "HG spline M",
+    "aluminum_spider_count": 1,
+    "aluminum_sprocket_count": 2,
+    "steel_sprocket_count": 9,
+    "lockring_material": "Steel",
+    "finish": "Shot-Ni steel sprockets; anodized aluminum spider; plated steel lockring",
+    "cassette_group": "bu"
   }
 }
