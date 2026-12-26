@@ -6,7 +6,10 @@
   "groupset_ids": [
     "shimano-105-r7100",
     "shimano-105-di2-r7100",
-    "shimano-tiagra-r4000"
+    "shimano-tiagra-r4000",
+    "shimano-tiagra-4700",
+    "shimano-sora-r3000",
+    "shimano-claris-r2000"
   ],
   "type": "bottom-bracket",
   "model_number": "BB-RS501",
@@ -42,6 +45,21 @@
       "url": "https://si.shimano.com/en/pdfs/ev/FC-R3000-3992/EV-FC-R3000-3992B.pdf",
       "title": "Shimano FC-R3000 exploded view, PDF page 1: BB-RS501 English and Italian left/right cup options",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=71",
+      "title": "Shimano 2025–2026 line-up chart v3.3 (15 April 2026), PDF page 71 / printed page 69: Tiagra 4700 2×10-speed line-up explicitly lists BB-RS501 and BB-RS500 threaded bottom bracket options alongside BB-RS500-PB press-fit",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=74",
+      "title": "Shimano 2025–2026 line-up chart v3.3 (15 April 2026), PDF page 74 / printed page 72: Sora R3000 2×9-speed line-up explicitly lists BB-RS501 and BB-RS500 threaded bottom bracket options alongside BB-RS500-PB press-fit",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=78",
+      "title": "Shimano 2025–2026 line-up chart v3.3 (15 April 2026), PDF page 78 / printed page 76: Claris R2000 2×8-speed line-up explicitly lists BB-RS501 and BB-RS500 threaded bottom bracket options alongside BB-RS500-PB press-fit",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {
