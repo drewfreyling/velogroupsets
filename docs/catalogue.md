@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [26 December 105 5500 hub review](shimano-105-5500-hubs.md) adds the missing HB-5500 and HB-5501 front hubs, preserves the distinct HB-5501-A and rear-hub records, and fills FH-5500's spacing and axle details. Existing weights and schemas are unchanged.
+
 The [26 December Shimano range expansion](shimano-wireless-mtb-grx-ranges.md) adds XTR M9200, XT M8200 and Deore M6200 Di2 plus GRX RX610, RX827 and RX717, with 34 components, 21 qualified weights and documented shared parts. The catalogue now contains 325 groupsets and 3,003 components across seven manufacturers; existing fields and schemas are preserved.
 
 The [26 December 1997 Veloce/Avanti Triple weight review](campagnolo-1997-triple-front-weights.md) adds five missing model records at 114, 115, 115, 116 and 131 g, with exact clamp/braze-on references and sourced 22T capacity / 52T largest-chainring limits. Existing records, later model codes and schemas are preserved.

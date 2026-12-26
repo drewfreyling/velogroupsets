@@ -1,0 +1,36 @@
+{
+  "id": "shimano-hb-5501",
+  "slug": "hb-5501",
+  "name": "105 front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-5500"
+  ],
+  "type": "front-hub",
+  "model_number": "HB-5501",
+  "weight_g": null,
+  "weight_description": "HB-5501 front hub covering the manufacturer's silver S and black L versions, with 100 mm over-locknut spacing and a 108 mm quick-release hub axle. No qualified skewerless weight is established for this exact unsuffixed model. The distinct HB-5501-A revision retains its own 148 g reference.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/HB-5501-2169/EV-HB-5501-2169.pdf",
+    "title": "Shimano HB-5501-S / HB-5501-L front-hub assemblies: exact unsuffixed model, silver/black versions, 100 mm spacing and 108 mm axle; separate from HB-5501-A",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HB-5501-2169/EV-HB-5501-2169.pdf",
+      "title": "Shimano HB-5501-S / HB-5501-L front-hub assemblies: exact unsuffixed model, silver/black versions, 100 mm spacing and 108 mm axle; separate from HB-5501-A",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=25",
+      "title": "Shimano 2005 line-up chart, PDF page 25 / printed page 24: 105 range explicitly lists HB-5501, HB-5501-A and FH-5501 as hub options",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "over_locknut_dimension_mm": 100,
+    "axle_length_mm": 108,
+    "axle_type": "Quick release"
+  },
+  "weight_excludes_skewers": true
+}

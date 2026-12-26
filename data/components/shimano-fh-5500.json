@@ -20,10 +20,18 @@
       "url": "https://www.charlie-taylor.net/bikes/library/shimano/2001/32-33.htm",
       "title": "Shimano 2001 Bicycle Components, pages 32–33: 105 5500 reference configurations and weights (archived by Charlie Taylor)",
       "retrieved_on": "2026-11-07"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FH-5500-1734/EV-FH-5500-1734.pdf",
+      "title": "Shimano FH-5500 original 105 nine-speed freehub assembly: 130 mm over-locknut spacing, 141 mm hub axle and separate quick release",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {
-    "rear_speeds": 9
+    "rear_speeds": 9,
+    "over_locknut_dimension_mm": 130,
+    "axle_length_mm": 141,
+    "axle_type": "Quick release"
   },
   "weight_excludes_skewers": true
 }
