@@ -1,0 +1,22 @@
+{
+  "id": "trp-tr12",
+  "slug": "tr12",
+  "name": "TR12",
+  "manufacturer_id": "trp",
+  "model_number": "12-speed",
+  "start_year": 2020,
+  "category": "mtb",
+  "generation": "Original mechanical twelve-speed trail drivetrain, introduced in May 2020; distinct from the later EVO12 range.",
+  "sources": [
+    {
+      "url": "https://tektro.eu/trp/featured_item/tr12/",
+      "title": "Tektro Europe original TRP TR12 range: twelve-speed control and matching rear derailleur",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://bikerumor.com/shift-up-the-trail-with-new-trp-12-speed-derailleur-and-shifter-for-wide-range-cassettes/",
+      "title": "Contemporary 19 May 2020 TR12 introduction and availability; chronology only",
+      "retrieved_on": "2026-12-26"
+    }
+  ]
+}

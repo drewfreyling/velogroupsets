@@ -1,0 +1,30 @@
+{
+  "id": "trp-rd-m9050-m",
+  "slug": "rd-m9050-m",
+  "name": "EVO12 rear derailleur",
+  "manufacturer_id": "trp",
+  "groupset_ids": [
+    "trp-evo-12"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-M9050-M",
+  "weight_g": null,
+  "weight_description": "EVO12 rear derailleur; no qualified manufacturer weight is established for this exact reference. An adjacent derailleur, other cage or complete-system figure is not substituted.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0840/7783/8623/files/EVO7-and-EVO12-RD-SL-WEB.pdf?v=1705447579",
+      "title": "TRP EVO7/EVO12 original setup manual: named RD-M9070 and RD-M9050-L/M models, cassette maxima and illustrated single right-hand controls",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "cage": null,
+    "rear_speeds": 12,
+    "front_speeds": 1,
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 46,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null
+  }
+}

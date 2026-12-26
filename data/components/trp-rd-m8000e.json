@@ -1,0 +1,35 @@
+{
+  "id": "trp-rd-m8000e",
+  "slug": "rd-m8000e",
+  "name": "E.A.S.I. A12 electronic rear derailleur",
+  "manufacturer_id": "trp",
+  "groupset_ids": [
+    "trp-easi-a12"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-M8000E",
+  "weight_g": null,
+  "weight_description": "E.A.S.I. A12 electronic rear derailleur; no qualified manufacturer weight is established for this exact reference. An adjacent derailleur, other cage or complete-system figure is not substituted.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://trpcycling.com/pages/e-a-s-i-a12",
+      "title": "TRP E.A.S.I. A12 manufacturer system overview: Bosch integration and CMD electronic shifting",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0840/7783/8623/files/E.A.S.I._A12_User_manual__250618_4afab047-dc88-4e0a-b2d1-f6dc7ce497bd.pdf?v=1771352597",
+      "title": "Original TRP E.A.S.I. A12 manual, 250618 edition: RD-M8000E and SW-M8000E, right-hand mounting on PDF page 6, 52T maximum on page 8 and single-chainring reference on page 12",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "cage": null,
+    "rear_speeds": 12,
+    "front_speeds": 1,
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 52,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null
+  }
+}

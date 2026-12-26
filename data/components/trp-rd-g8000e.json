@@ -1,0 +1,45 @@
+{
+  "id": "trp-rd-g8000e",
+  "slug": "rd-g8000e",
+  "name": "VISTAR gravel electronic rear derailleur",
+  "manufacturer_id": "trp",
+  "groupset_ids": [
+    "trp-vistar-gravel"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-G8000E",
+  "weight_g": 378,
+  "weight_description": "Manufacturer-listed 378 g for one complete RD-G8000E derailleur with battery included. The same page separately lists 361 g without battery; that lighter configuration is not selected. Exact road/gravel codes follow the original VISTAR manual, including RD-G8000E despite a missing zero in the web-store variant label.",
+  "technical_document": {
+    "url": "https://trpcycling.com/products/vistar-road-derailleur",
+    "title": "TRP VISTAR manufacturer road/gravel derailleur specifications: separate max sprockets, pulley sizes and with/without-battery weights; exact codes follow the original manual",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://trpcycling.com/products/vistar-road-derailleur",
+      "title": "TRP VISTAR manufacturer road/gravel derailleur specifications: separate max sprockets, pulley sizes and with/without-battery weights; exact codes follow the original manual",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0840/7783/8623/files/VISTARPOWERSHIFT_User_Manuel.pdf?v=1749144350",
+      "title": "Original TRP VISTAR manual: RD-C8000E/RD-G8000E, HD-S8000E controls, FC-C8000/FC-G8000 cranks and twelve-sprocket cassette compatibility",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "cage": null,
+    "rear_speeds": 12,
+    "front_speeds": 1,
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 40,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": null,
+    "cage_material": "Carbon fiber",
+    "guide_pulley_teeth": 12,
+    "tension_pulley_teeth": 14,
+    "includes_battery": true,
+    "shifting": "Electronic CMD",
+    "capacity_notes": "The manufacturer’s Capacity label is its maximum cassette sprocket, not total chain capacity. The original manual lists the 11T minimum separately. QuantumShift counts do not describe cassette sprockets."
+  }
+}

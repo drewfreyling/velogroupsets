@@ -1,0 +1,32 @@
+{
+  "id": "trp-easi-a12",
+  "slug": "easi-a12",
+  "name": "E.A.S.I.",
+  "manufacturer_id": "trp",
+  "model_number": "A12",
+  "start_year": 2024,
+  "category": "mtb",
+  "generation": "Bosch eShift-integrated electronic e-MTB system announced in 2024. Exact RD-M8000E/SW-M8000E references follow the reviewed 2025 manual; original-announcement year does not assert that every later reference was sold at launch.",
+  "sources": [
+    {
+      "url": "https://trpcycling.com/pages/e-a-s-i-a12",
+      "title": "TRP manufacturer E.A.S.I. A12 overview: Bosch eShift collaboration and automatic/manual CMD electronic shifting",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://tektro.eu/wp-json/wp/v2/media?search=A12&per_page=100",
+      "title": "Public Tektro Europe manufacturer media index: Easi-A12-weiss product image dated 8 July 2024, separate from unrelated older A12 brake-pad entries",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://bikerumor.com/bosch-trp-autoshift-app-updates/",
+      "title": "Contemporary 10 July 2024 TRP/Bosch electronic e-MTB introduction; chronology and application context only",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0840/7783/8623/files/E.A.S.I._A12_User_manual__250618_4afab047-dc88-4e0a-b2d1-f6dc7ce497bd.pdf?v=1771352597",
+      "title": "Original TRP E.A.S.I. A12 manual, 250618 edition: RD-M8000E and SW-M8000E, right-hand mounting on PDF page 6, 52T maximum on page 8 and single-chainring reference on page 12",
+      "retrieved_on": "2026-12-26"
+    }
+  ]
+}

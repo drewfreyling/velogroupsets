@@ -1,0 +1,44 @@
+{
+  "id": "trp-cs-m8070-7",
+  "slug": "cs-m8070-7",
+  "name": "EVO 7 cassette",
+  "manufacturer_id": "trp",
+  "groupset_ids": [
+    "trp-evo-7"
+  ],
+  "type": "cassette",
+  "model_number": "CS-M8070-7",
+  "weight_g": 240,
+  "weight_description": "Manufacturer-listed 240 g for the complete 7-sprocket 11–24T CS-M8070-7 cassette. Lockring inclusion follows the cassette contribution convention; no mass is scaled or divided.",
+  "technical_document": {
+    "url": "https://trpcycling.com/products/evo-7-cassette",
+    "title": "TRP CS-M8070-7 manufacturer specification: 7 sprockets, complete tooth sequence, 240 g and freehub interface",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://trpcycling.com/products/evo-7-cassette",
+      "title": "TRP CS-M8070-7 manufacturer specification: 7 sprockets, complete tooth sequence, 240 g and freehub interface",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0840/7783/8623/files/CS-M8070-7-Cassette-Installation.pdf",
+      "title": "Original TRP CS-M8070-7 cassette installation manual: actual manufacturer model code",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 7,
+    "sprocket_range": "11–24T",
+    "sprockets_teeth": [
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      24
+    ],
+    "freehub_interface": "HG"
+  }
+}

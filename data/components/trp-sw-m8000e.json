@@ -1,0 +1,35 @@
+{
+  "id": "trp-sw-m8000e",
+  "slug": "sw-m8000e",
+  "name": "E.A.S.I. A12 wireless right-hand switch",
+  "manufacturer_id": "trp",
+  "groupset_ids": [
+    "trp-easi-a12"
+  ],
+  "type": "shifters",
+  "model_number": "SW-M8000E",
+  "weight_g": null,
+  "weight_description": "One SW-M8000E right-hand wireless rear-shift control in the documented 1×12 A12 configuration. PDF page 6 illustrates the right-hand grip/mounting reference. No standalone switch weight is established; the motor-powered derailleur and full e-bike system are not weighed as this control.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://trpcycling.com/pages/e-a-s-i-a12",
+      "title": "TRP E.A.S.I. A12 manufacturer system overview: Bosch integration and CMD electronic shifting",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0840/7783/8623/files/E.A.S.I._A12_User_manual__250618_4afab047-dc88-4e0a-b2d1-f6dc7ce497bd.pdf?v=1771352597",
+      "title": "Original TRP E.A.S.I. A12 manual, 250618 edition: RD-M8000E and SW-M8000E, right-hand mounting on PDF page 6, 52T maximum on page 8 and single-chainring reference on page 12",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 12,
+    "shifting": "Electronic CMD with Bosch eShift",
+    "control_type": "Wireless switch",
+    "reference_configuration": "One right-hand SW-M8000E rear-shift control, as illustrated in the A12 manual."
+  }
+}

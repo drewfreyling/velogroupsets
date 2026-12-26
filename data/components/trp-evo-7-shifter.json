@@ -1,0 +1,39 @@
+{
+  "id": "trp-evo-7-shifter",
+  "slug": "evo-7-shifter",
+  "name": "EVO 7 right-hand shifter",
+  "manufacturer_id": "trp",
+  "groupset_ids": [
+    "trp-evo-7"
+  ],
+  "type": "shifters",
+  "model_number": "EVO 7",
+  "weight_g": 139,
+  "weight_description": "Manufacturer-listed 139 g for one complete EVO 7 right-hand control in the documented 1×7 EVO configuration. Exact cable and mounting-hardware inclusion is not separately stated. The manual illustrates this single rear-shift control; no left counterpart is invented.",
+  "technical_document": {
+    "url": "https://trpcycling.com/products/evo-7-shifter",
+    "title": "TRP EVO 7 manufacturer specification: one complete rear-shift control, 139 g and its documented mounting/lever features",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://trpcycling.com/products/evo-7-shifter",
+      "title": "TRP EVO 7 manufacturer specification: one complete rear-shift control, 139 g and its documented mounting/lever features",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0840/7783/8623/files/EVO7-and-EVO12-RD-SL-WEB.pdf?v=1705447579",
+      "title": "TRP EVO7/EVO12 original setup manual: named RD-M9070 and RD-M9050-L/M models, cassette maxima and illustrated single right-hand controls",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 7,
+    "shifting": "Mechanical",
+    "control_type": "Trigger shifter",
+    "reference_configuration": "One right-hand rear-shift control in the manufacturer’s 1×7 setup."
+  }
+}

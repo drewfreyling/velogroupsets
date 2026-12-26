@@ -1,0 +1,48 @@
+{
+  "id": "trp-fc-c8000",
+  "slug": "fc-c8000",
+  "name": "FC-C8000 crankset",
+  "manufacturer_id": "trp",
+  "groupset_ids": [
+    "trp-vistar-road"
+  ],
+  "type": "crankset",
+  "model_number": "FC-C8000",
+  "weight_g": null,
+  "weight_description": "FC-C8000 crank reference. Published arm/assembly weights do not establish the complete weighed crank length and installed chainring required by the catalogue. A future weight must identify the actual arm and ring configuration and exclude the bottom bracket; no chainring or BB mass is guessed.",
+  "technical_document": {
+    "url": "https://trpcycling.com/products/vistar-gravel-carbon-crankset",
+    "title": "TRP FC-C8000 manufacturer crank reference: actual material/length options; published mass does not identify a complete weighed arm-and-chainring configuration",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://trpcycling.com/products/vistar-gravel-carbon-crankset",
+      "title": "TRP FC-C8000 manufacturer crank reference: actual material/length options; published mass does not identify a complete weighed arm-and-chainring configuration",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0840/7783/8623/files/VISTARPOWERSHIFT_User_Manuel.pdf?v=1749144350",
+      "title": "Original TRP VISTAR manual: RD-C8000E/RD-G8000E, HD-S8000E controls, FC-C8000/FC-G8000 cranks and twelve-sprocket cassette compatibility",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "rear_speeds": 12,
+    "crank_arm_material": "Carbon fiber",
+    "available_crank_lengths_mm": [
+      165,
+      170,
+      172.5,
+      175
+    ],
+    "chainring_mount": "Direct mount",
+    "chainline_mm": 45,
+    "q_factor_mm": 146,
+    "available_chainring_combinations": [
+      "50T",
+      "52T"
+    ]
+  }
+}

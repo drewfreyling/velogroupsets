@@ -1,0 +1,27 @@
+{
+  "id": "trp-vistar-gravel",
+  "slug": "vistar-gravel",
+  "name": "VISTAR // Powershift",
+  "manufacturer_id": "trp",
+  "model_number": "Gravel",
+  "start_year": 2024,
+  "category": "gravel",
+  "generation": "Electronic gravel system unveiled in 2024 with a twelve-sprocket cassette and Classified two-ratio rear hub. QuantumShift presents 15 sequential effective gears; those are not cassette sprocket counts or front chainring speeds. Component identities follow the later reviewed manual and current manufacturer specifications.",
+  "sources": [
+    {
+      "url": "https://trpcycling.com/pages/vistar-powershift",
+      "title": "TRP VISTAR // Powershift manufacturer range overview: road/gravel systems, CMD controls and Classified hub integration",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0840/7783/8623/files/VISTARPOWERSHIFT_User_Manuel.pdf?v=1749144350",
+      "title": "Original TRP VISTAR manual: RD-C8000E/RD-G8000E, HD-S8000E controls, FC-C8000/FC-G8000 cranks and twelve-sprocket cassette compatibility",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://bikerumor.com/trp-x-classified-launch-vistar-wireless-1x16-drivetrain/",
+      "title": "Contemporary 3 July 2024 VISTAR unveiling explicitly covers road and gravel; announcement chronology, not a claim of immediate retail availability",
+      "retrieved_on": "2026-12-26"
+    }
+  ]
+}
