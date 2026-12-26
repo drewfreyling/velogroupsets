@@ -1,0 +1,26 @@
+{
+  "id": "sram-pc-1110",
+  "slug": "pc-1110",
+  "name": "PC-1110 eleven-speed chain",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-nx-11-speed"
+  ],
+  "type": "chain",
+  "model_number": "PC-1110",
+  "weight_g": null,
+  "weight_description": "Not yet sourced from a reviewed original manufacturer or distributor weight table. The 2016 launch report quotes 273 g for 114 links; this secondary-source lead is not promoted to a manufacturer-table reference or scaled to another length.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikeradar.com/news/sram-nx-the-most-affordable-1x11-drivetrain-yet",
+      "title": "BikeRadar, 11 February 2016 NX launch report: original eleven-speed component list, manufacturer-supplied product images and configuration details",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "link_type": "PowerLock",
+    "construction": "Solid pins; chrome-hardened steel"
+  }
+}

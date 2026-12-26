@@ -1,0 +1,27 @@
+{
+  "id": "sram-pc-xx1",
+  "slug": "pc-xx1",
+  "name": "PC-XX1 eleven-speed chain",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-xx1-11-speed",
+    "sram-x01-11-speed"
+  ],
+  "type": "chain",
+  "model_number": "PC-XX1",
+  "weight_g": 252,
+  "weight_description": "Manufacturer-listed 252 g for the PC-XX1 chain at the original 2016 catalogue’s 114-link reference length. PowerLock is specified as the connecting system, but its inclusion in the weighed reference is not explicitly identified. No scaling to retail chain lengths is applied.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=140",
+      "title": "SRAM 2016 original manufacturer catalogue, PDF/printed p. 140: PC-XX1 252 g / 114 links and explicit XX1 / X01 range membership; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "link_count": 114,
+    "link_type": "PowerLock"
+  }
+}

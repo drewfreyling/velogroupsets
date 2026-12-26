@@ -1,0 +1,45 @@
+{
+  "id": "sram-gx-11-speed-rear-derailleur",
+  "slug": "gx-11-speed-rear-derailleur",
+  "name": "GX eleven-speed rear derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-gx-11-speed"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "GX X-HORIZON",
+  "weight_g": 265,
+  "weight_description": "Manufacturer-listed 265 g for the GX X-HORIZON 1×11 rear derailleur in the original 2016 catalogue, not its later Eagle namesake. The public catalogue family designation identifies this reference; the figure is not transferred to an unverified numeric hardware revision.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=59",
+    "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 59: GX pre-Eagle rear-derailleur family and exploded service parts",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=142",
+      "title": "SRAM 2016 original manufacturer catalogue, PDF/printed p. 142: GX original eleven-speed X-HORIZON rear derailleur, 265 g; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=142",
+      "title": "SRAM 2016 original manufacturer catalogue, PDF/printed p. 142: GX rear derailleur explicitly compatible with 10–42T cassette; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=59",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 59: GX pre-Eagle rear-derailleur family and exploded service parts",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "rear_speeds": 11,
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 42,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null,
+    "cage_material": "Aluminum",
+    "cable_pull_ratio": "X-Actuation"
+  }
+}

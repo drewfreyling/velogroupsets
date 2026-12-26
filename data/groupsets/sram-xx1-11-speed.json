@@ -1,0 +1,27 @@
+{
+  "id": "sram-xx1-11-speed",
+  "slug": "xx1-11-speed",
+  "name": "XX1",
+  "manufacturer_id": "sram",
+  "model_number": "11-speed",
+  "start_year": 2012,
+  "category": "mtb",
+  "sources": [
+    {
+      "url": "https://www.sram.com/en/company/about/history",
+      "title": "SRAM manufacturer history: XX1 1×11 introduced in 2012 with a 10–42T cassette",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=74",
+      "title": "SRAM 2016 original manufacturer catalogue, PDF/printed p. 74: XX1 original eleven-speed range and component inventory; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=140",
+      "title": "SRAM 2016 original manufacturer catalogue, PDF/printed p. 140: XX1 original eleven-speed range and component inventory; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "generation": "Original pre-Eagle 1×11 mountain-bike drivetrain. Inventory follows the reviewed period catalogue configurations, including later direct-mount crank options where stated; it does not imply every hardware revision existed at the first launch. Distinct from twelve-speed Eagle and Transmission."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "sram-xg-899",
+  "slug": "xg-899",
+  "name": "XG-899 EX1 eight-speed 11–48T cassette",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-ex1-8-speed"
+  ],
+  "type": "cassette",
+  "model_number": "XG-899",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the reviewed EX1 distributor inventory identifies an eight-sprocket 11–48T XG-899 cassette but supplies no numeric weight for that configuration.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.sportimport.de/downloads/SI_Kataloge/2019/Sport_Import-Katalog_2019-SRAM.pdf#page=15",
+      "title": "Sport Import 2019 distributor catalogue, PDF p. 15 / printed p. 177: EX1 eight-speed system, XG-899 11–48T cassette and PC EX1 144-link chain",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 8,
+    "sprocket_range": "11–48T"
+  }
+}

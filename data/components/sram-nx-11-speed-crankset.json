@@ -1,0 +1,53 @@
+{
+  "id": "sram-nx-11-speed-crankset",
+  "slug": "nx-11-speed-crankset",
+  "name": "NX eleven-speed single-chainring crankset",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-nx-11-speed"
+  ],
+  "type": "crankset",
+  "model_number": "NX X-SYNC",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the 2016 launch report gives only a 680–780 g range across NX crank options, without an exact arm/ring/BB-exclusion reference. No single configuration or numeric canonical weight is inferred.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikeradar.com/news/sram-nx-the-most-affordable-1x11-drivetrain-yet",
+      "title": "BikeRadar, 11 February 2016 NX launch report: original eleven-speed component list, manufacturer-supplied product images and configuration details",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "rear_speeds": 11,
+    "crank_arm_material": "6000-series aluminum",
+    "available_crank_lengths_mm": [
+      155,
+      165,
+      170,
+      175
+    ],
+    "available_chainring_combinations": [
+      "26T",
+      "28T",
+      "30T",
+      "32T",
+      "34T",
+      "36T",
+      "38T",
+      "40T"
+    ],
+    "available_chainlines_mm": [
+      49,
+      52,
+      66.5
+    ],
+    "spindle_interfaces": [
+      "GXP",
+      "BB30/PF30"
+    ],
+    "chainring_mount": "94 mm BCD and direct-mount options",
+    "configuration_reference_note": "The source lists alternative 94 mm BCD and direct-mount assemblies; the BCD does not apply to the direct-mount option."
+  }
+}

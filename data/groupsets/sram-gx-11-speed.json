@@ -1,0 +1,27 @@
+{
+  "id": "sram-gx-11-speed",
+  "slug": "gx-11-speed",
+  "name": "GX",
+  "manufacturer_id": "sram",
+  "model_number": "11-speed",
+  "start_year": 2015,
+  "category": "mtb",
+  "sources": [
+    {
+      "url": "https://www.bikeradar.com/news/sram-gx-groupset-first-look-2",
+      "title": "BikeRadar contemporary 2015 GX introduction report: first launch of the original 11-speed range",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=82",
+      "title": "SRAM 2016 original manufacturer catalogue, PDF/printed p. 82: GX original eleven-speed range and component inventory; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=142",
+      "title": "SRAM 2016 original manufacturer catalogue, PDF/printed p. 142: GX original eleven-speed range and component inventory; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "generation": "Original pre-Eagle 1×11 mountain-bike drivetrain. Inventory follows the reviewed period catalogue configurations, including later direct-mount crank options where stated; it does not imply every hardware revision existed at the first launch. Distinct from twelve-speed Eagle and Transmission."
+}

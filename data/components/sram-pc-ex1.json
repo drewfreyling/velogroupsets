@@ -1,0 +1,29 @@
+{
+  "id": "sram-pc-ex1",
+  "slug": "pc-ex1",
+  "name": "PC EX1 e-MTB chain",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-ex1-8-speed"
+  ],
+  "type": "chain",
+  "model_number": "PC EX1",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the reviewed distributor inventory lists the PC EX1 chain for the EX1 eight-speed system and identifies a 144-link retail configuration, but gives no qualified numeric weight. Retail length is not a weighed reference and no mass is scaled or inferred.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.sportimport.de/downloads/SI_Kataloge/2019/Sport_Import-Katalog_2019-SRAM.pdf#page=15",
+      "title": "Sport Import 2019 distributor catalogue, PDF p. 15 / printed p. 177: EX1 eight-speed system, XG-899 11–48T cassette and PC EX1 144-link chain",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 8,
+    "available_rear_speeds": [
+      8,
+      10
+    ],
+    "configuration_reference_note": "Distributor lists 8-/10-speed compatibility and a 144-link retail chain; reference weight and connector inclusion are unresolved."
+  }
+}

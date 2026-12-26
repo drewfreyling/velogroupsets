@@ -1,0 +1,30 @@
+{
+  "id": "sram-nx-11-speed-trigger",
+  "slug": "nx-11-speed-trigger",
+  "name": "NX eleven-speed right-hand trigger shifter",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-nx-11-speed"
+  ],
+  "type": "shifters",
+  "model_number": "NX Trigger",
+  "weight_g": null,
+  "weight_description": "Not yet sourced from a reviewed original manufacturer or distributor weight table. This is a single right-hand mechanical NX 1×11 trigger, not an NX Eagle twelve-speed control or a left/right pair; the 2016 launch report’s 142 g claim remains a secondary-source lead.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikeradar.com/news/sram-nx-the-most-affordable-1x11-drivetrain-yet",
+      "title": "BikeRadar, 11 February 2016 NX launch report: original eleven-speed component list, manufacturer-supplied product images and configuration details",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 11,
+    "control_type": "Trigger",
+    "mount": "Integrated single-bolt clamp",
+    "shifter_mount_compatibility": "Not MatchMaker compatible"
+  }
+}

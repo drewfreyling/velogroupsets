@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [SRAM pre-Eagle review](sram-pre-eagle-mtb.md) adds XX1, X01, X1, GX and NX eleven-speed plus EX1 eight-speed: six MTB groupsets, 32 new component records and 19 weights. Shared chains retain one identity and the existing PG-1130 cassette gains NX membership. No fields or schemas change.
+
 The [flat-bar and gravel range review](flatbar-cues-essa-and-ekar-ranges.md) adds CUES U8000/U6000/U4000, original ESSA U2000, Ekar and Ekar GT: six groupsets, 30 new components and 15 sourced or explicitly calculated weights. Ten existing Shimano records gain documented memberships while retaining their identities, weights and specifications. Existing fields and schemas are preserved.
 
 The [26 December 105 5700 hub review](shimano-105-5700-hubs.md) adds HB-5700 and FH-5700 with sourced drilling, spacing, axle, flange and construction details. Their skewer-excluded weights remain unknown. It also confirms HP-5500 is already linked to 105 5500 at 109 g; existing records and schemas are preserved.
