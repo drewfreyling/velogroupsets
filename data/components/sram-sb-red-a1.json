@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "SB-RED-A1",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: no compliant weight for this complete assembly and reference configuration has been established.",
+  "weight_g": 280,
+  "weight_description": "Manufacturer-listed 280 g model figure for the original RED left/right DoubleTap control set, with double front shifting and ten rear speeds, from the 2011 SRAM Road catalogue. Accepted as the pair weight under the catalogue-set rule; the published figure is not doubled. SRAM’s parts catalogue identifies SB-RED-A1 as the 2008–2011 assembly. The weight row does not identify hood colour or cable/housing inclusion; later RED revisions do not inherit this reference.",
   "technical_document": {
     "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=25",
     "title": "SRAM 2020 spare-parts catalogue, PDF page 25: original RED 2008–2011 left/right DoubleTap control assemblies",
@@ -20,10 +20,16 @@
       "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=25",
       "title": "SRAM 2020 spare-parts catalogue, PDF page 25: original RED 2008–2011 left/right DoubleTap control assemblies",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://image.isu.pub/110624023228-b1a1b76f5d0f4628a2ed27836f8c1694/jpg/page_16.jpg",
+      "title": "Original SRAM Road Bicycle 2011 Catalogue, Monza Imports publication image, viewer page 16: original RED DoubleTap controls, 280 g model figure, ten rear speeds and double front shifting; paired assembly identity from the existing SB-RED-A1 parts plate",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {
     "rear_speeds": 10,
-    "weight_basis": "Pair"
+    "weight_basis": "Pair",
+    "front_speeds": 2
   }
 }

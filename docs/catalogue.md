@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [26 December original RED control-weight review](sram-original-red-control-weight.md) fills SB-RED-A1 at 280 g for the complete left/right ten-speed DoubleTap set, using the original 2011 manufacturer catalogue and the existing catalogue-set pair rule. The 2008–2011 model identity, later revisions and existing schemas are preserved.
+
 The [26 December XTR/SLX cassette review](shimano-mtb-cassette-construction.md) fills 67 missing chain, freehub, system, material-count, finish, group-code and tooth-sequence entries across eight existing references. Exact CS-M9100-12 model identity, SLX range-dependent material counts, qualified weights and existing schemas are preserved.
 
 The [26 December MTB crank construction review](shimano-mtb-crank-construction.md) fills 108 missing construction, material, finish, recommended-bottom-bracket and guard entries across eighteen existing XTR, XT, SLX and Deore records. Exact composite-ring materials, two-piece versus HOLLOWTECH II construction, known/null weights and existing schemas are preserved.
