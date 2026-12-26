@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [26 December 105 5700 hub review](shimano-105-5700-hubs.md) adds HB-5700 and FH-5700 with sourced drilling, spacing, axle, flange and construction details. Their skewer-excluded weights remain unknown. It also confirms HP-5500 is already linked to 105 5500 at 109 g; existing records and schemas are preserved.
+
 The [TRP source review](trp.md) adds TRP as the eighth manufacturer, with seven DH/MTB, e-MTB, road and gravel ranges, 23 component identities and 13 manufacturer-listed weights. VISTAR's physical cassette speeds, shared controls and separate Classified hub ratios use existing fields; earlier catalogue records and schemas are preserved.
 
 The [26 December 105 5500 hub review](shimano-105-5500-hubs.md) adds the missing HB-5500 and HB-5501 front hubs, preserves the distinct HB-5501-A and rear-hub records, and fills FH-5500's spacing and axle details. Existing weights and schemas are unchanged.

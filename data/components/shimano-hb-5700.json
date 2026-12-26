@@ -1,0 +1,60 @@
+{
+  "id": "shimano-hb-5700",
+  "slug": "hb-5700",
+  "name": "105 front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-105-5700"
+  ],
+  "type": "front-hub",
+  "model_number": "HB-5700",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: a complete HB-5700 front-hub weight explicitly excluding the quick-release skewer has not been established. The 2012 Trade-Sales Manual lists 158 g for HB-5700-L, and the 2013–2014 specification table repeats 158 g for HB-5700-S/L, but neither reviewed weight row establishes skewer exclusion. The weighed spoke-hole variant is unspecified; no hardware mass is deducted.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=110",
+    "title": "Shimano 2013–2014 specifications, version 1.8 dated 25 October 2013, PDF p. 110 / printed p. 107: exact HB-5700-S/L front-hub column, drilling options and dimensions; average-weight row does not identify skewer exclusion",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=139",
+      "title": "Shimano 2012 Trade-Sales Manual, PDF/printed p. 139: SHIMANO 105 range explicitly names HB-5700 and FH-5700",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=110",
+      "title": "Shimano 2013–2014 specifications, version 1.8 dated 25 October 2013, PDF p. 110 / printed p. 107: exact HB-5700-S/L front-hub column, drilling options and dimensions; average-weight row does not identify skewer exclusion",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=98",
+      "title": "Shimano 2011 specification handbook, table dated 1 February 2010, PDF/printed p. 98: HB-5700-S/L materials, labyrinth/contact sealing, CBN cone races, M10 axle and radial-lacing entry",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=143",
+      "title": "Shimano 2012 Trade-Sales Manual, PDF/printed p. 143: exact HB-5700-L / FH-5700-L product references and 158 g / 353 g figures; skewer exclusions not specified",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "axle_type": "Quick release",
+    "over_locknut_dimension_mm": 100,
+    "spoke_hole_options": [
+      32,
+      36
+    ],
+    "flange_distance_mm": 71.6,
+    "flange_pitch_circle_diameter_mm": 38,
+    "axle_length_mm": 108,
+    "axle_thread": "M10",
+    "axle_material": "Steel",
+    "quick_release_skewer_length_mm": 133,
+    "hub_seal_type": "Labyrinth and Contact",
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "cone_finish": "CBN",
+    "quick_release_lever_material": "Aluminum"
+  },
+  "weight_excludes_skewers": true
+}
