@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [26 December MTB crank construction review](shimano-mtb-crank-construction.md) fills 108 missing construction, material, finish, recommended-bottom-bracket and guard entries across eighteen existing XTR, XT, SLX and Deore records. Exact composite-ring materials, two-piece versus HOLLOWTECH II construction, known/null weights and existing schemas are preserved.
+
 The [26 December Claris and shared road bottom-bracket review](shimano-claris-bottom-brackets.md) fills six memberships across three existing bottom brackets and the Claris R2000, Sora R3000 and Tiagra 4700 ranges. Shimano's dated line-up charts identify the original BB-RS500 options and newer BB-RS501 alternative; existing identities, weights, specifications and schemas are preserved.
 
 The [26 December 105/Tiagra/Sora/Claris crank review](shimano-road-crank-construction-followup.md) fills 58 missing construction, material, finish, recommended-bottom-bracket and guard entries across ten existing records, and adds FC-4700's 48/34T option. Qualified ring materials, triple BCDs, known/null weights, FC-R3030's unresolved chainline and existing schemas are preserved.

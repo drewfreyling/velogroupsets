@@ -67,6 +67,15 @@
       175
     ],
     "bottom_bracket_interface": "HOLLOWTECH II",
-    "chainring_spider_arms": 4
+    "chainring_spider_arms": 4,
+    "crankset_construction": "HOLLOWTECH II",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Aluminum",
+    "compatible_bottom_brackets": [
+      "SM-BB93",
+      "SM-BB94-41A"
+    ],
+    "includes_chain_guard": false
   }
 }

@@ -59,6 +59,15 @@
       170,
       175
     ],
-    "chainring_spider_arms": 4
+    "chainring_spider_arms": 4,
+    "crankset_construction": "2-piece",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Painted",
+    "chainring_material": "Steel outer and inner chainrings",
+    "compatible_bottom_brackets": [
+      "BB-MT501",
+      "BB-MT500-PA"
+    ],
+    "includes_chain_guard": false
   }
 }

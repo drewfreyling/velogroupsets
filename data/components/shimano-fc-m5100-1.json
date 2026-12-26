@@ -70,6 +70,15 @@
     "rear_speeds": [
       10,
       11
-    ]
+    ],
+    "crankset_construction": "2-piece",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Painted",
+    "chainring_material": "Steel",
+    "compatible_bottom_brackets": [
+      "BB-MT501",
+      "BB-MT500-PA"
+    ],
+    "includes_chain_guard": false
   }
 }

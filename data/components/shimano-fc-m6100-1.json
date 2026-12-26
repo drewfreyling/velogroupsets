@@ -58,6 +58,15 @@
       175
     ],
     "chainring_spider_arms": 4,
-    "front_speeds": 1
+    "front_speeds": 1,
+    "crankset_construction": "2-piece",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Steel teeth, GFRP body and aluminum arm",
+    "compatible_bottom_brackets": [
+      "BB-MT501",
+      "BB-MT500-PA"
+    ],
+    "includes_chain_guard": false
   }
 }
