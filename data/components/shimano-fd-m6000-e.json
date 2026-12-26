@@ -47,6 +47,9 @@
     "cable_route": "Front pull",
     "chainline_mm": 50,
     "applicable_top_middle_difference_teeth": 10,
-    "mounting_type": "E-type without bottom-bracket plate"
+    "mounting_type": "E-type without bottom-bracket plate",
+    "minimum_large_chainring_teeth": 40,
+    "cage_material": "Steel",
+    "bracket_material": "Aluminum"
   }
 }

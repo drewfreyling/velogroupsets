@@ -53,6 +53,9 @@
       48.8,
       51.8
     ],
-    "mount": "Direct mount"
+    "mount": "Direct mount",
+    "minimum_large_chainring_teeth": 36,
+    "cage_material": "Steel",
+    "bracket_material": "Aluminum"
   }
 }

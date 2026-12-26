@@ -51,6 +51,15 @@
     "clamp_position": "Low clamp",
     "maximum_front_difference_teeth": 10,
     "chainline_mm": 48.8,
-    "maximum_chainring_teeth": 38
+    "maximum_chainring_teeth": 38,
+    "minimum_large_chainring_teeth": 34,
+    "cage_material": "Steel",
+    "bracket_material": "Aluminum",
+    "chain_compatibility": "LINKGLIDE, HG 11-speed",
+    "chainstay_angle_range_degrees": [
+      66,
+      69
+    ],
+    "cable_route": "Down pull exclusive"
   }
 }

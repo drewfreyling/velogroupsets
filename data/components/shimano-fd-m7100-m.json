@@ -69,6 +69,9 @@
     "compatible_chainring_combinations": [
       "38/28T",
       "36/26T"
-    ]
+    ],
+    "minimum_large_chainring_teeth": 36,
+    "cage_material": "Steel",
+    "bracket_material": "Aluminum"
   }
 }

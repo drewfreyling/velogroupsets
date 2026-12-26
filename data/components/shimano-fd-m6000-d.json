@@ -47,6 +47,9 @@
     "cable_route": "Front pull",
     "chainline_mm": 50,
     "applicable_top_middle_difference_teeth": 10,
-    "mount": "Direct mount"
+    "mount": "Direct mount",
+    "minimum_large_chainring_teeth": 40,
+    "cage_material": "Steel",
+    "bracket_material": "Aluminum"
   }
 }
