@@ -56,6 +56,14 @@
     ],
     "available_chainring_combinations": [
       "50/39/30T"
+    ],
+    "crankset_construction": "2-piece",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Painted",
+    "chainring_material": "Steel+Resin outer chainring; steel middle and inner chainrings",
+    "compatible_bottom_brackets": [
+      "BB-RS501",
+      "BB-RS500-PB"
     ]
   }
 }

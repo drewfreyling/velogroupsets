@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [26 December 105/Tiagra/Sora/Claris crank review](shimano-road-crank-construction-followup.md) fills 58 missing construction, material, finish, recommended-bottom-bracket and guard entries across ten existing records, and adds FC-4700's 48/34T option. Qualified ring materials, triple BCDs, known/null weights, FC-R3030's unresolved chainline and existing schemas are preserved.
+
 The [26 December road-crank construction review](shimano-road-crank-construction.md) fills 60 missing construction, material, finish, recommended-bottom-bracket and guard entries across ten existing records. Conditional outer-ring materials, full BB model codes, 170 mm 50/34T weights and existing schemas are preserved.
 
 The [26 December XTR/XT/SLX/Deore front-derailleur review](shimano-modern-mtb-front-details.md) fills 52 missing minimum-large-chainring, guide/bracket-material, chain, angle, routing and top-to-middle-difference entries across thirteen existing records. Exact XTR materials, FD-M7025-11-L's down-pull routing, weights, mounts and existing schemas are preserved.

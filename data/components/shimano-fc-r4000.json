@@ -54,6 +54,15 @@
     "chainring_spider_arms": 4,
     "compatible_chain": "LINKGLIDE, HG 11-speed",
     "front_speeds": 2,
-    "q_factor_mm": 150
+    "q_factor_mm": 150,
+    "crankset_construction": "2-piece",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Aluminum+Resin outer chainring; aluminum inner chainring",
+    "compatible_bottom_brackets": [
+      "BB-RS501",
+      "BB-RS500-PB"
+    ],
+    "includes_chain_guard": false
   }
 }

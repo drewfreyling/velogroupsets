@@ -57,6 +57,15 @@
     "available_chainring_combinations": [
       "50/34T"
     ],
-    "chainring_spider_arms": 4
+    "chainring_spider_arms": 4,
+    "crankset_construction": "2-piece",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Painted",
+    "chainring_material": "Steel+Resin outer chainring; steel inner chainring",
+    "compatible_bottom_brackets": [
+      "BB-RS501",
+      "BB-RS500-PB"
+    ],
+    "includes_chain_guard": false
   }
 }

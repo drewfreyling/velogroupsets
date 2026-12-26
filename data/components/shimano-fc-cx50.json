@@ -63,6 +63,15 @@
     ],
     "available_chainring_combinations": [
       "46/36T"
-    ]
+    ],
+    "crankset_construction": "2-piece",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Aluminum",
+    "compatible_bottom_brackets": [
+      "BB-RS501",
+      "SM-BB71-41B"
+    ],
+    "includes_chain_guard": false
   }
 }

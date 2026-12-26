@@ -57,6 +57,14 @@
     "chainline_note": "Unresolved manufacturer references: the 2021 TSS table lists 43.5 mm; the 2022–2023 handbook lists 45 mm. No hardware revision is established and no single chainline is selected.",
     "available_chainring_combinations": [
       "50/39/30T"
+    ],
+    "crankset_construction": "2-piece",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Painted",
+    "chainring_material": "Aluminum+Resin outer chainring; steel middle and inner chainrings",
+    "compatible_bottom_brackets": [
+      "BB-RS501",
+      "BB-RS500-PB"
     ]
   }
 }

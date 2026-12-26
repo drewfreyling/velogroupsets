@@ -52,7 +52,8 @@
     "front_speeds": 2,
     "available_chainring_combinations": [
       "50/34T",
-      "52/36T"
+      "52/36T",
+      "48/34T"
     ],
     "includes_bottom_bracket": false,
     "bolt_circle_diameter_mm": 110,
@@ -65,6 +66,15 @@
       172.5,
       175
     ],
-    "chainring_spider_arms": 4
+    "chainring_spider_arms": 4,
+    "crankset_construction": "2-piece",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Aluminum/Resin outer chainring for 48/34T; Aluminum/GFRP outer chainring for 50/34T or 52/36T; aluminum inner chainring",
+    "compatible_bottom_brackets": [
+      "BB-RS501",
+      "BB-RS500-PB"
+    ],
+    "includes_chain_guard": false
   }
 }
