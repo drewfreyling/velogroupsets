@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [27 December X9/X7/X5 review](sram-x9-x7-x5.md) adds three missing SRAM ten-speed MTB ranges, 17 component records and five manufacturer-listed weights. Shared GXP Team and PC-1031 identities and their existing weights are preserved; X7's smaller verified inventory and remaining configuration gaps are documented. No fields or schemas change.
+
 The [XX, X0 and X01 DH follow-up](sram-xx-x0-and-x01-dh.md) adds three earlier SRAM MTB generations, 19 component records and 13 weights. It preserves shared chain identities, records XX/X01 DH BCDs and retains unresolved same-publication weight conflicts as unknowns. Existing fields and schemas are unchanged.
 
 The [SRAM pre-Eagle review](sram-pre-eagle-mtb.md) adds XX1, X01, X1, GX and NX eleven-speed plus EX1 eight-speed: six MTB groupsets, 32 new component records and 19 weights. Shared chains retain one identity and the existing PG-1130 cassette gains NX membership. No fields or schemas change.

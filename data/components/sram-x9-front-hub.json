@@ -1,0 +1,40 @@
+{
+  "id": "sram-x9-front-hub",
+  "slug": "x9-front-hub",
+  "name": "X9 six-bolt front hub",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x9-10-speed"
+  ],
+  "type": "front-hub",
+  "model_number": "HU-X9-A1",
+  "weight_g": null,
+  "weight_description": "Not yet sourced as a skewer-excluded reference: the 2010 launch report quotes 165 g for the X9 front hub, but does not identify the weighed axle option or establish quick-release/skewer exclusion. The claim is retained as a lead; no hardware mass is deducted. Any future canonical weight must exclude skewers.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=90",
+    "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 90: HU-X9-A1 X9 MTB hubs: manufacturer exploded front/rear assemblies and axle-specific service parts",
+    "retrieved_on": "2026-12-27"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=90",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 90: HU-X9-A1 X9 MTB hubs: manufacturer exploded front/rear assemblies and axle-specific service parts",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.bikeradar.com/news/sram-x9-and-x0-components-first-look",
+      "title": "BikeRadar, 16 April 2010: original X9 ten-speed introduction, previously unveiled X7 ten-speed, exact X9 component list and shared GXP references",
+      "retrieved_on": "2026-12-27"
+    }
+  ],
+  "specifications": {
+    "rotor_mount": "6-bolt",
+    "spoke_holes": 32,
+    "axle_type_options": [
+      "9 mm quick release",
+      "15×100 mm through axle",
+      "20×110 mm through axle"
+    ]
+  },
+  "weight_excludes_skewers": true
+}

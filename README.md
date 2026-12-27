@@ -49,6 +49,8 @@ The [SRAM pre-Eagle MTB review](docs/sram-pre-eagle-mtb.md) adds the original XX
 
 The [XX, X0 and X01 DH follow-up](docs/sram-xx-x0-and-x01-dh.md) adds three more SRAM MTB generations, 19 components and 13 weights, including sourced crank BCDs and shared chain memberships.
 
+The [X9/X7/X5 follow-up](docs/sram-x9-x7-x5.md) adds their ten-speed MTB generations, 17 components and five manufacturer-listed weights, preserving shared parts and documenting the smaller verified X7 inventory.
+
 **TRP** coverage includes DH7, TR12, EVO7, EVO12, E.A.S.I. A12 and VISTAR road/gravel systems, with 23 component references and 13 manufacturer-listed weights. See the [source review](docs/trp.md) for exact models, single/pair control references, Classified hub integration, chronology and remaining gaps.
 
 **SENSAH** coverage starts with six road/gravel ranges, seventeen component references and seven qualified rear-derailleur weights from archived original manufacturer pages. See the [source review](docs/sensah.md) for material variants, separate SRX PRO configurations, further MTB/control findings, unresolved control-pair weights and date provenance.

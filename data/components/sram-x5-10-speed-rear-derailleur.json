@@ -1,0 +1,46 @@
+{
+  "id": "sram-x5-10-speed-rear-derailleur",
+  "slug": "x5-10-speed-rear-derailleur",
+  "name": "X5 ten-speed rear derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x5-10-speed"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "X5",
+  "weight_g": 295,
+  "weight_description": "Manufacturer-listed 295 g for the X5 ten-speed rear-derailleur family on the 2016 range page. Medium and long cages are listed without identifying the weighed cage; no cage-specific numeric revision weight is inferred. The explicit ten-speed range-page figure is not transferred to an earlier nine-speed X5.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=65",
+    "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 65: X5 ten-speed 2012 service assembly RD-X5-A1, separately headed from earlier nine-speed X5",
+    "retrieved_on": "2026-12-27"
+  },
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=94",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 94: X5 explicitly ten-speed Exact Actuation rear derailleur, 295 g, medium/long cage options and 36T cassette compatibility; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=65",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 65: X5 ten-speed 2012 service assembly RD-X5-A1, separately headed from earlier nine-speed X5",
+      "retrieved_on": "2026-12-27"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "available_front_speeds": [
+      2,
+      3
+    ],
+    "cage_variants": [
+      "Medium",
+      "Long"
+    ],
+    "cable_pull_ratio": "Exact Actuation",
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 36,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "sram-x5-10-speed-crankset",
+  "slug": "x5-10-speed-crankset",
+  "name": "X5 ten-speed crankset",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x5-10-speed"
+  ],
+  "type": "crankset",
+  "model_number": "X5",
+  "weight_g": null,
+  "weight_description": "Not yet sourced as a qualified crankset-only weight: the 2016 catalogue gives 921 g for 175 mm arms, 38/24T rings and a 24 mm spindle including a GXP bottom bracket, without identifying the exact weighed bearing variant. The 2011 launch names GXP XR, but that earlier pairing does not prove the same XR unit is included in the later weighed assembly, so no 107 g deduction is assumed.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=94",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 94: X5 crankset, 921 g at 175 mm / 38/24T including GXP BB; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=146",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 146: X5 crank gearing/length options and construction; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.bikeradar.com/news/sram-x5-goes-2x10-for-2012",
+      "title": "BikeRadar, 31 August 2011: X5 ten-speed update announced for late autumn 2011 availability, exact drivetrain list and GXP XR bottom bracket",
+      "retrieved_on": "2026-12-27"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "available_front_speeds": [
+      2,
+      3
+    ],
+    "available_crank_lengths_mm": [
+      170,
+      175
+    ],
+    "available_chainring_combinations": [
+      "34/22T",
+      "36/22T",
+      "38/24T",
+      "39/26T",
+      "42/28T",
+      "44/33/22T"
+    ],
+    "spindle_interfaces": [
+      "GXP",
+      "BB30"
+    ],
+    "crank_arm_material": "AL-6061",
+    "chainring_material": "AL-7075"
+  }
+}

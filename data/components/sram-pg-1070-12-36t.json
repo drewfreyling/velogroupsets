@@ -1,0 +1,36 @@
+{
+  "id": "sram-pg-1070-12-36t",
+  "slug": "pg-1070-12-36t",
+  "name": "PG-1070 ten-speed 12–36T cassette",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x9-10-speed"
+  ],
+  "type": "cassette",
+  "model_number": "PG-1070",
+  "weight_g": 360,
+  "weight_description": "Manufacturer-listed 360 g for the PG-1070 ten-sprocket 12–36T cassette in the 2016 table. X9’s launch inventory independently specifies the same model and tooth range. Other listed tooth ranges do not inherit this weight; lockring inclusion is assumed under the catalogue guidelines.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=146",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 146: PG-1070 exact column: ten speeds, 360 g at 12–36T; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.bikeradar.com/news/sram-x9-and-x0-components-first-look",
+      "title": "BikeRadar, 16 April 2010: original X9 ten-speed introduction, previously unveiled X7 ten-speed, exact X9 component list and shared GXP references",
+      "retrieved_on": "2026-12-27"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "sprocket_range": "12–36T",
+    "available_sprocket_ranges": [
+      "11–32T",
+      "12–32T",
+      "11–36T",
+      "12–36T"
+    ]
+  }
+}

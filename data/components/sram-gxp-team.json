@@ -4,7 +4,8 @@
   "name": "GXP Team bottom bracket",
   "manufacturer_id": "sram",
   "groupset_ids": [
-    "sram-x0-10-speed"
+    "sram-x0-10-speed",
+    "sram-x9-10-speed"
   ],
   "type": "bottom-bracket",
   "model_number": "GXP Team",
@@ -21,6 +22,11 @@
       "url": "https://www.bikeradar.com/news/sram-x9-and-x0-components-first-look",
       "title": "BikeRadar, 16 April 2010: new model-year 2011 X0 ten-speed generation and explicit GXP Team bottom-bracket membership",
       "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.bikeradar.com/news/sram-x9-and-x0-components-first-look",
+      "title": "BikeRadar, 16 April 2010: original X9 ten-speed introduction, previously unveiled X7 ten-speed, exact X9 component list and shared GXP references",
+      "retrieved_on": "2026-12-27"
     }
   ],
   "specifications": {

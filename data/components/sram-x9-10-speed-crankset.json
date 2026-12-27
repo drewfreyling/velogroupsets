@@ -1,0 +1,35 @@
+{
+  "id": "sram-x9-10-speed-crankset",
+  "slug": "x9-10-speed-crankset",
+  "name": "X9 ten-speed double crankset",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x9-10-speed"
+  ],
+  "type": "crankset",
+  "model_number": "X9",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the original launch report identifies the hollow-forged X9 double crankset and 39/26T or 42/28T rings, but gives no weight with an exact crank length and explicit BB exclusion. No bottom-bracket deduction is assumed.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikeradar.com/news/sram-x9-and-x0-components-first-look",
+      "title": "BikeRadar, 16 April 2010: original X9 ten-speed introduction, previously unveiled X7 ten-speed, exact X9 component list and shared GXP references",
+      "retrieved_on": "2026-12-27"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "rear_speeds": 10,
+    "available_chainring_combinations": [
+      "39/26T",
+      "42/28T"
+    ],
+    "spindle_interfaces": [
+      "GXP",
+      "BB30"
+    ],
+    "crankset_construction": "Hollow-forged arms with forged aluminum spider",
+    "crank_arm_material": "Aluminum"
+  }
+}

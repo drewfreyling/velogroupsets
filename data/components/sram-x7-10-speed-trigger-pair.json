@@ -1,0 +1,35 @@
+{
+  "id": "sram-x7-10-speed-trigger-pair",
+  "slug": "x7-10-speed-trigger-pair",
+  "name": "X7 ten-speed trigger control pair",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x7-10-speed"
+  ],
+  "type": "shifters",
+  "model_number": "X7 Trigger",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: a complete left/right X7 ten-speed trigger set is recorded with an unknown pair weight. The service page identifies two-/three-by-ten controls; no nine-speed weight or unidentified individual-side figure is doubled or transferred.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=74",
+    "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 74: X7 ten-speed trigger family: SL-X7-A1, 2×10 / 3×10 service grouping, distinct from nine-speed page 75",
+    "retrieved_on": "2026-12-27"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=74",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 74: X7 ten-speed trigger family: SL-X7-A1, 2×10 / 3×10 service grouping, distinct from nine-speed page 75",
+      "retrieved_on": "2026-12-27"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "rear_speeds": 10,
+    "available_front_speeds": [
+      2,
+      3
+    ],
+    "control_type": "Trigger",
+    "cable_pull_ratio": "Exact Actuation"
+  }
+}

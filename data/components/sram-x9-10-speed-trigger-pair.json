@@ -1,0 +1,40 @@
+{
+  "id": "sram-x9-10-speed-trigger-pair",
+  "slug": "x9-10-speed-trigger-pair",
+  "name": "X9 ten-speed trigger control pair",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x9-10-speed"
+  ],
+  "type": "shifters",
+  "model_number": "X9 Trigger",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: a complete left/right X9 ten-speed trigger set is recorded with an unknown pair weight. The service page identifies two-/three-by-ten controls; no nine-speed weight or unidentified individual-side figure is doubled or transferred.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=74",
+    "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 74: X9 ten-speed trigger family: SL-X9-A1, 2×10 / 3×10 service grouping, distinct from nine-speed page 75",
+    "retrieved_on": "2026-12-27"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=74",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 74: X9 ten-speed trigger family: SL-X9-A1, 2×10 / 3×10 service grouping, distinct from nine-speed page 75",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.bikeradar.com/news/sram-x9-and-x0-components-first-look",
+      "title": "BikeRadar, 16 April 2010: original X9 ten-speed introduction, previously unveiled X7 ten-speed, exact X9 component list and shared GXP references",
+      "retrieved_on": "2026-12-27"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "rear_speeds": 10,
+    "available_front_speeds": [
+      2,
+      3
+    ],
+    "control_type": "Trigger",
+    "cable_pull_ratio": "Exact Actuation"
+  }
+}

@@ -4,7 +4,8 @@
   "name": "PC-1031 ten-speed chain",
   "manufacturer_id": "sram",
   "groupset_ids": [
-    "sram-apex-10-speed"
+    "sram-apex-10-speed",
+    "sram-x5-10-speed"
   ],
   "type": "chain",
   "model_number": "PC-1031",
@@ -21,6 +22,11 @@
       "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=146",
       "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed page 146: ten-speed chain table, exact PC-1031 column, conflicting 272 g at 114 links; archived manufacturer publication",
       "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=94",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 94: X5 range explicitly includes PC-1031 chain at 114 links; membership only, existing unresolved 272/277 g conflict retained; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-27"
     }
   ],
   "specifications": {

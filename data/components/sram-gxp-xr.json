@@ -1,0 +1,36 @@
+{
+  "id": "sram-gxp-xr",
+  "slug": "gxp-xr",
+  "name": "GXP XR bottom bracket",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x9-10-speed",
+    "sram-x5-10-speed"
+  ],
+  "type": "bottom-bracket",
+  "model_number": "GXP XR",
+  "weight_g": 107,
+  "weight_description": "Manufacturer-listed 107 g for the GXP XR bottom-bracket reference in the 2016 catalogue, distinct from Ceramic 102 g and Team 106 g. The weighed shell/thread configuration is not specified. No use as a crankset subtraction is implied without a matching assembly reference.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=146",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 146: GXP bottom-bracket table: XR 107 g, distinct from Ceramic and Team variants; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.bikeradar.com/news/sram-x9-and-x0-components-first-look",
+      "title": "BikeRadar, 16 April 2010: original X9 ten-speed introduction, previously unveiled X7 ten-speed, exact X9 component list and shared GXP references",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.bikeradar.com/news/sram-x5-goes-2x10-for-2012",
+      "title": "BikeRadar, 31 August 2011: X5 ten-speed update announced for late autumn 2011 availability, exact drivetrain list and GXP XR bottom bracket",
+      "retrieved_on": "2026-12-27"
+    }
+  ],
+  "specifications": {
+    "interface": "GXP",
+    "bearing_type": "XR"
+  }
+}
