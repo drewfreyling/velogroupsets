@@ -8,8 +8,8 @@
   ],
   "type": "rear-derailleur",
   "model_number": "X-7",
-  "weight_g": 275,
-  "weight_description": "Manufacturer-listed 275 g for the X-7 long-cage eight/nine-speed SRAM 1:1 rear derailleur, selected nine-speed reference. Original MY2008 Rev. A technical specifications, released March 2007, PDF page 25 / printed page 23. The cage-specific weight column, capacities, spring, pulley and cage-material references were checked against the existing 2010 manual configuration. This is the dated MY2008 manufacturer weight reference, not a newly measured 2010 mass or a later ten-speed assembly. The newer reviewed 2010 manual supplies no replacement weight; the published figure is retained unchanged.",
+  "weight_g": null,
+  "weight_description": "Not yet resolved for the redesigned 2010 X-7 long cage: the detailed 2010 Product Collections plate, PDF page 79, explicitly labels Long as 235 g and Medium as 225 g, but page 80 prints 225/235 g under its L/M/S header. The cage assignment conflicts within the same publication. The older MY2008 Rev. A publication, released March 2007, lists 275 g for an earlier Long chassis and is not a qualified substitute for this later redesign. No disputed figure is selected or averaged.",
   "technical_document": {
     "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=40",
     "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 40: X-7 2010 nine-speed long-cage rear derailleur: original manufacturer technical data and assembly requirements"
@@ -22,6 +22,16 @@
     {
       "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_RoadMTB_MY08_RevA.pdf#page=25",
       "title": "Original SRAM New Technical Specifications 2008, Rev. A, released March 2007, publication 95.3115.003.000 E, PDF p. 25 / printed p. 23: X-7 long cage: exact 275 g weight column, eight/nine speeds, capacity and matching construction reference; original manufacturer specification book preserved by nuxx.net",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4129#page=79",
+      "title": "Original SRAM 2010 Product Collections, PDF p. 79: X-7 new slim-chassis rear derailleur: explicit cage captions differ in ordering from the same catalogue’s summary; manufacturer catalogue scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4129#page=80",
+      "title": "Original SRAM 2010 Product Collections, PDF p. 80: X-7 summary L/M/S ordering conflicts with the detailed caption for this long reference; weight retained as unknown; manufacturer catalogue scan preserved by Bike Catalogs",
       "retrieved_on": "2026-12-29"
     }
   ],

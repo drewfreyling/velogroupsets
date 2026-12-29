@@ -47,7 +47,7 @@ X.0/X-9 triggers retain Zero Loss release, PTFE-coated stainless cables, no gear
 
 The three twist references select the **indexed triple-front / nine-speed rear Shorty pair**. The manufacturer’s separate micro-adjust front and eight-speed rear variants are not silently substituted for that configuration. The published **70 mm** length is per control, not a combined pair length. SRS release and window indicators are retained.
 
-**All 16 weights were null at the initial inventory review.** The 2010 technical tables publish no numerical mass for these exact assemblies. The [subsequent original-specification review](sram-nine-speed-weight-references.md) fills five matching references from the older MY2008 publication: four cage-specific rear derailleurs and the X-5 trigger pair. Unmatched configurations remain unknown. No individual-side weight is doubled, and no later-generation figure is copied across.
+**All 16 weights were null at the initial inventory review.** The 2010 technical tables publish no numerical mass for these exact assemblies. An [earlier weight review](sram-nine-speed-weight-references.md) used five MY2008 references; the [2010–2011 product-catalogue follow-up](sram-2010-2011-weight-review.md) corrects the older/newer chassis matching and now establishes ten of the sixteen weights. Unmatched configurations and same-publication cage conflicts remain unknown. No individual-side weight is doubled, and no later-generation figure is copied across.
 
 ## Remaining gaps and checks
 

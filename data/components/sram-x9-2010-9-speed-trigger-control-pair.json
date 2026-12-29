@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "X-9",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: complete left/right X-9 trigger-shifter pair, indexed three-speed front and nine-speed SRAM 1:1 rear, from the 2010 manufacturer technical table. No numeric pair or per-lever weight is given, so no later revision or individual-side figure is substituted.",
+  "weight_g": 240,
+  "weight_description": "Manufacturer-listed 240 g for the complete left/right X-9 trigger-shifter pair, selected indexed triple-front/nine-speed rear configuration using SRAM 1:1 rear actuation. The original 2010 Product Collections catalogue explicitly labels the figure per pair in its PDF page 80 table, corroborated by the range plate on PDF page 78. This is a directly published pair total, not a doubled individual control or a calculated sum. Additional cable/housing inclusion in the weighing is not defined. Later ten-speed Exact Actuation figures are separate references.",
   "technical_document": {
     "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=52",
     "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 52: X-9 2010 3×9 trigger-shifter pair: original manufacturer technical data and assembly requirements"
@@ -18,6 +18,16 @@
     {
       "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=52",
       "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 52: X-9 2010 3×9 trigger-shifter pair: named component family and exact selected configuration"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4129#page=78",
+      "title": "Original SRAM 2010 Product Collections, PDF p. 78: X-9 nine-speed trigger controls and exact 240 g reference; separate from later ten-speed equipment; manufacturer catalogue scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4129#page=80",
+      "title": "Original SRAM 2010 Product Collections, PDF p. 80: nine-speed MTB control table explicitly gives X-9 trigger controls as 240 g per pair; manufacturer catalogue scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
     }
   ],
   "specifications": {
@@ -33,6 +43,7 @@
     "cable_adjuster": "Indexing, composite",
     "control_assembly": "Complete left/right reference: indexed triple-front control and indexed nine-speed rear trigger. The manual separately identifies front-derailleur and SRAM 1:1 rear-derailleur operation; no modern Exact Actuation equivalence is inferred.",
     "shift_inner_cable_finish": "PTFE coated",
-    "reference_edition": "SRAM 2010 Technical Manual, English edition, GEN.0000000001482"
+    "reference_edition": "SRAM 2010 Technical Manual, English edition, GEN.0000000001482",
+    "weight_source_type": "Manufacturer-listed"
   }
 }

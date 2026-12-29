@@ -55,6 +55,8 @@ The [earlier nine-speed MTB review](docs/sram-nine-speed-mtb.md) adds X0, X9, X7
 
 The [nine-speed weight follow-up](docs/sram-nine-speed-weight-references.md) fills five missing weights from the original MY2008 specification book: X9 Long/Medium, X7 Long, X5 Long and the X5 trigger pair. Dated source references, exact cage/control configurations and remaining model differences are documented.
 
+The [2010–2011 product-catalogue follow-up](docs/sram-2010-2011-weight-review.md) supersedes some earlier weight references: it fills seven missing weights, corrects two older-design figures and leaves two newly disputed cage weights unknown. Ten of the sixteen nine-speed references now have qualified weights, with explicit pair totals and the remaining source conflicts documented.
+
 The [1991 Campagnolo MTB review](docs/campagnolo-mtb-1991.md) adds Olympus, Centaur MTB and Euclid with sourced derailleur/crank configurations and one shared Bullet control-pair reference. The original manufacturer's dated edition establishes their reference year; weights and unverified numerical part codes remain unknown.
 
 The [Record OR/Icarus follow-up](docs/campagnolo-record-or-icarus.md) adds their eight-speed MTB ranges with 35 complete-model references, eight shared records and sourced rear-derailleur limits. The manufacturer's November 1991 brochure establishes the recorded year despite its 1992 model-range title; unresolved weights remain unknown.

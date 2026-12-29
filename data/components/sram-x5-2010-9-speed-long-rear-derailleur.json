@@ -8,8 +8,8 @@
   ],
   "type": "rear-derailleur",
   "model_number": "X-5",
-  "weight_g": 309,
-  "weight_description": "Manufacturer-listed 309 g for the X-5 long-cage eight/nine-speed SRAM 1:1 rear derailleur, selected nine-speed reference. Original MY2008 Rev. A technical specifications, released March 2007, PDF page 25 / printed page 23. The cage-specific weight column, capacities, spring, pulley and cage-material references were checked against the existing 2010 manual configuration. This is the dated MY2008 manufacturer weight reference, not a newly measured 2010 mass or a later ten-speed assembly. The newer reviewed 2010 manual supplies no replacement weight; the published figure is retained unchanged.",
+  "weight_g": 299,
+  "weight_description": "Manufacturer-listed 299 g for the long-cage X-5 eight/nine-speed SRAM 1:1 rear derailleur, selected nine-speed reference. The original 2011 Product Collections X5 table, PDF page 137, explicitly assigns 299 g to Long and 290 g to Medium; the 2010 line-up table on PDF page 80 agrees. The older MY2008 Rev. A publication, released March 2007, listed 309 g for Long; that older figure and citation are retained as publication history rather than used for this later reference. No hardware deduction, cage conversion or ten-speed model substitution is made.",
   "technical_document": {
     "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=40",
     "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 40: X-5 2010 nine-speed long-cage rear derailleur: original manufacturer technical data and assembly requirements"
@@ -22,6 +22,16 @@
     {
       "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_RoadMTB_MY08_RevA.pdf#page=25",
       "title": "Original SRAM New Technical Specifications 2008, Rev. A, released March 2007, publication 95.3115.003.000 E, PDF p. 25 / printed p. 23: X-5 long cage: exact 309 g weight column, eight/nine speeds, capacity and matching construction reference; original manufacturer specification book preserved by nuxx.net",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4129#page=80",
+      "title": "Original SRAM 2010 Product Collections, PDF p. 80: X5 eight/nine-speed rear-derailleur row: 299/290 g in the L/M weight columns; manufacturer catalogue scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4132#page=137",
+      "title": "Original SRAM 2011 Product Collections, PDF p. 137: X5 eight/nine-speed rear derailleur: explicitly labelled 299 g long / 290 g medium; manufacturer catalogue scan preserved by Bike Catalogs",
       "retrieved_on": "2026-12-29"
     }
   ],

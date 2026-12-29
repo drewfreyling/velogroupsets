@@ -1,5 +1,7 @@
 # SRAM nine-speed weight references
 
+**Partly superseded by the [2010–2011 product-catalogue review](sram-2010-2011-weight-review.md).** The table below records the earlier MY2008 figures, not the current weights for redesigned 2010 assemblies. The newer review corrects the source matching, retains older figures as history and leaves conflicting cage references unknown.
+
 Reviewed on **29 December 2026**. Fills **five previously unknown weights** on existing SRAM nine-speed records. IDs, memberships, primary technical documents, capacities and construction specifications are preserved. No records or schema fields are added. Catalogue totals remain **eight manufacturers, 361 groupsets and 3,195 components**.
 
 | Existing reference | Manufacturer weight | Exact source |
