@@ -1,0 +1,30 @@
+{
+  "id": "campagnolo-hs-01or",
+  "slug": "hs-01or",
+  "name": "Record one-inch threaded headset",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-record-or-8-speed"
+  ],
+  "type": "headset",
+  "model_number": "HS-01OR",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the manufacturer identifies the complete HS-01OR assembly and its reference configuration, but the reviewed group plates provide no qualified numeric weight for this exact model.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_2.html",
+      "title": "Original Campagnolo 1992 Off-Road Range, printed November 1991 (11/91), scan 2: HS-01OR: Record one-inch threaded headset and explicit group membership; manufacturer brochure preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "headset_type": "Threaded",
+    "steerer_diameter_inches": 1,
+    "thread": "BC 1×24 TPI",
+    "system": "Selform",
+    "seal_type": "O-ring sealed mechanism",
+    "specification_reference_note": "Lubricating rings on both cups; manufacturer Selform system.",
+    "reference_edition": "Campagnolo 1992 Off-Road Range, printed November 1991 (11/91)"
+  }
+}

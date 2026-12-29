@@ -1,0 +1,37 @@
+{
+  "id": "campagnolo-bs-02ic-cg",
+  "slug": "bs-02ic-cg",
+  "name": "Icarus Bullet control pair",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-record-or-8-speed",
+    "campagnolo-icarus-8-speed"
+  ],
+  "type": "shifters",
+  "model_number": "BS-02IC CG",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the original brochure identifies the complete left/right BS-02IC CG control set and its eight-speed group configurations, but publishes no numeric pair weight. The matching brake levers have separate catalogue codes; their mass is not included or inferred.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_2.html",
+      "title": "Original Campagnolo 1992 Off-Road Range, printed November 1991 (11/91), scan 2: BS-02IC CG: Icarus Bullet control pair and explicit group membership; manufacturer brochure preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_4.html",
+      "title": "Original Campagnolo 1992 Off-Road Range, printed November 1991 (11/91), scan 4: BS-02IC CG: Icarus Bullet control pair and explicit group membership; manufacturer brochure preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 8,
+    "control_type": "Twist grip",
+    "shifting": "Indexed",
+    "control_assembly": "Complete left/right shifting-control reference; matching brake levers are catalogued separately.",
+    "shifter_mount_compatibility": "Integrated mounting with the corresponding separately listed Bullet or thumb-shifter brake levers",
+    "reference_edition": "Campagnolo 1992 Off-Road Range, printed November 1991 (11/91)"
+  }
+}

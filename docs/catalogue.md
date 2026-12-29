@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [Record OR/Icarus review](campagnolo-record-or-icarus.md) adds two eight-speed MTB ranges from the original 1992 Off-Road Range brochure printed in November 1991: 35 component records, eight shared identities and six rear-derailleur models with sourced capacities/sprocket maxima. All new weights remain unknown. Existing fields, schemas and records are preserved.
+
 The [January 1991 Campagnolo MTB review](campagnolo-mtb-1991.md) adds Olympus, Centaur MTB and Euclid with ten component references and one shared Bullet control pair. The cover's 1/91 publication date establishes the recorded reference year; earlier introductions and exact assembly codes remain qualified. All new weights remain unknown, using the existing fields and schemas.
 
 The [27 December X9/X7/X5 review](sram-x9-x7-x5.md) adds three missing SRAM ten-speed MTB ranges, 17 component records and five manufacturer-listed weights. Shared GXP Team and PC-1031 identities and their existing weights are preserved; X7's smaller verified inventory and remaining configuration gaps are documented. No fields or schemas change.

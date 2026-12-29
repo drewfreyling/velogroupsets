@@ -1,0 +1,29 @@
+{
+  "id": "campagnolo-bl-02or-cg",
+  "slug": "bl-02or-cg",
+  "name": "Record OR brake-lever pair for Bullet controls",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-record-or-8-speed"
+  ],
+  "type": "brake-levers",
+  "model_number": "BL-02OR CG",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the brochure lists BL-02OR CG as the brake-lever model for Bullet controls. This record represents a complete left/right lever pair; no numeric pair weight is supplied or calculated.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_3.html",
+      "title": "Original Campagnolo 1992 Off-Road Range, printed November 1991 (11/91), scan 3: BL-02OR CG: Record OR brake-lever pair for Bullet controls and explicit group membership; manufacturer brochure preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "brake_lever_style": "Flat bar",
+    "lever_length_fingers": "2–3",
+    "compatibility": "Integrated mounting for the separately catalogued Bullet shifting controls",
+    "lever_material": "Aluminum",
+    "reference_edition": "Campagnolo 1992 Off-Road Range, printed November 1991 (11/91)"
+  }
+}

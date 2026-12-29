@@ -1,0 +1,28 @@
+{
+  "id": "campagnolo-hs-01co",
+  "slug": "hs-01co",
+  "name": "Contax one-inch threaded headset",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-icarus-8-speed"
+  ],
+  "type": "headset",
+  "model_number": "HS-01CO",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the manufacturer identifies the complete HS-01CO assembly and its reference configuration, but the reviewed group plates provide no qualified numeric weight for this exact model.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_4.html",
+      "title": "Original Campagnolo 1992 Off-Road Range, printed November 1991 (11/91), scan 4: HS-01CO: Contax one-inch threaded headset and explicit group membership; manufacturer brochure preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "headset_type": "Threaded",
+    "steerer_diameter_inches": 1,
+    "thread": "BC 1×24 TPI",
+    "system": "Selform",
+    "reference_edition": "Campagnolo 1992 Off-Road Range, printed November 1991 (11/91)"
+  }
+}

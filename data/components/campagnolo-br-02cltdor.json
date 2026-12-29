@@ -1,0 +1,30 @@
+{
+  "id": "campagnolo-br-02cltdor",
+  "slug": "br-02cltdor",
+  "name": "Record OR cantilever brake model",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-record-or-8-speed"
+  ],
+  "type": "brake-calipers",
+  "model_number": "BR-02CLTDOR",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the manufacturer identifies the BR-02CLTDOR cantilever brake model but publishes no complete front/rear pair weight qualified with pads and mounting bolts. Pair declares the required future weight reference, not a claimed weight or an inferred sum.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_3.html",
+      "title": "Original Campagnolo 1992 Off-Road Range, printed November 1991 (11/91), scan 3: BR-02CLTDOR: Record OR cantilever brake model and explicit group membership; manufacturer brochure preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "brake_type": "Cantilever",
+    "brake_shoe_model": "HP",
+    "finish": "Anodized",
+    "return_spring_tension_adjustable": true,
+    "specification_reference_note": "Manufacturer describes pad positioning in four directions and adjustable axial free play. One model record covers its front/rear reference; a future known pair weight must include pads and mounting bolts.",
+    "reference_edition": "Campagnolo 1992 Off-Road Range, printed November 1991 (11/91)"
+  }
+}

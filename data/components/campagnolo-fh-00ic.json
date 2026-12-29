@@ -1,0 +1,34 @@
+{
+  "id": "campagnolo-fh-00ic",
+  "slug": "fh-00ic",
+  "name": "Icarus eight-speed rear freehub",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-icarus-8-speed"
+  ],
+  "type": "rear-hub",
+  "model_number": "FH-00IC",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the manufacturer identifies FH-00IC, 135 mm over-locknut spacing and 32/36-hole options, but provides no numeric weight explicitly excluding skewers. The illustrations include quick-releases. Any future canonical weight must exclude skewers; no hardware mass is deducted.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_5.html",
+      "title": "Original Campagnolo 1992 Off-Road Range, printed November 1991 (11/91), scan 5: FH-00IC: Icarus eight-speed rear freehub and explicit group membership; manufacturer brochure preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "over_locknut_dimension_mm": 135,
+    "available_spoke_hole_counts": [
+      32,
+      36
+    ],
+    "flange": "Small flange",
+    "axle_type": "Quick release",
+    "sealing": "Sealed mechanism with dual lubricant system",
+    "rear_speeds": 8,
+    "reference_edition": "Campagnolo 1992 Off-Road Range, printed November 1991 (11/91)"
+  },
+  "weight_excludes_skewers": true
+}
