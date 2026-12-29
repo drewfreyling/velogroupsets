@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [SRAM nine-speed MTB review](sram-nine-speed-mtb.md) adds X0, X9, X7 and X5 with 16 component references, including nine cage-specific rear derailleurs with all four sourced limits and seven complete control pairs. These are dated 2010 manual references, separate from the later ten-speed generations; weights remain unknown. Existing data, fields and schemas are preserved.
+
 The [1991 Campagnolo tandem review](campagnolo-tandem-1991.md) adds the Croce d’Aune road and Centaur MTB tandem ranges, with six new component references, three shared tandem identities and a sourced membership for the existing Bullet pair. Seven-speed threaded-hub references remain separate from later eight-speed cassette equipment; all new weights are unknown. Existing fields and schemas are preserved.
 
 The [Record OR/Icarus review](campagnolo-record-or-icarus.md) adds two eight-speed MTB ranges from the original 1992 Off-Road Range brochure printed in November 1991: 35 component records, eight shared identities and six rear-derailleur models with sourced capacities/sprocket maxima. All new weights remain unknown. Existing fields, schemas and records are preserved.

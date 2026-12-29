@@ -51,6 +51,8 @@ The [XX, X0 and X01 DH follow-up](docs/sram-xx-x0-and-x01-dh.md) adds three more
 
 The [X9/X7/X5 follow-up](docs/sram-x9-x7-x5.md) adds their ten-speed MTB generations, 17 components and five manufacturer-listed weights, preserving shared parts and documenting the smaller verified X7 inventory.
 
+The [earlier nine-speed MTB review](docs/sram-nine-speed-mtb.md) adds X0, X9, X7 and X5 with nine cage-specific rear derailleurs and seven complete control pairs from SRAM’s 2010 Technical Manual. All four derailleur limits are sourced; unpublished weights remain unknown, and the original family/control configurations stay separate from the ten-speed generations.
+
 The [1991 Campagnolo MTB review](docs/campagnolo-mtb-1991.md) adds Olympus, Centaur MTB and Euclid with sourced derailleur/crank configurations and one shared Bullet control-pair reference. The original manufacturer's dated edition establishes their reference year; weights and unverified numerical part codes remain unknown.
 
 The [Record OR/Icarus follow-up](docs/campagnolo-record-or-icarus.md) adds their eight-speed MTB ranges with 35 complete-model references, eight shared records and sourced rear-derailleur limits. The manufacturer's November 1991 brochure establishes the recorded year despite its 1992 model-range title; unresolved weights remain unknown.

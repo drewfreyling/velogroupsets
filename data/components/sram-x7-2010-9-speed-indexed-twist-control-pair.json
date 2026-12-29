@@ -1,0 +1,38 @@
+{
+  "id": "sram-x7-2010-9-speed-indexed-twist-control-pair",
+  "slug": "x7-2010-9-speed-indexed-twist-control-pair",
+  "name": "X-7 2010 Shorty indexed 3×9 twist-shifter pair",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x7-9-speed"
+  ],
+  "type": "shifters",
+  "model_number": "X-7",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: complete left/right X-7 Shorty indexed triple/nine-speed twist-control pair, with 70 mm length per control. The 2010 manufacturer table also lists distinct micro-adjust front and eight-speed rear options but supplies no numeric weight for the selected pair. No ambiguous individual control weight is doubled.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=57",
+    "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 57: X-7 2010 Shorty indexed 3×9 twist-shifter pair: original manufacturer technical data and assembly requirements"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=57",
+      "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 57: X-7 2010 Shorty indexed 3×9 twist-shifter pair: named component family and exact selected configuration"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "control_type": "Twist grip",
+    "shifting": "Indexed",
+    "actuation": "SRAM 1:1 Actuation Ratio (rear)",
+    "release_mechanism": "SRS",
+    "gear_indicator": "Window",
+    "cable_adjuster": "Indexing",
+    "length_mm": 70,
+    "control_assembly": "Shorty complete left/right reference: indexed triple-front control plus the nine-speed rear version. The 70 mm shifter length is per control. Separately catalogued micro-adjust front and eight-speed rear variants are not substituted for this configuration.",
+    "specification_reference_note": "The manufacturer lists front compatibility separately from SRAM 1:1 rear actuation. This selected indexed 3×9 pair does not imply universal cross-brand or later-generation compatibility.",
+    "reference_edition": "SRAM 2010 Technical Manual, English edition, GEN.0000000001482"
+  }
+}

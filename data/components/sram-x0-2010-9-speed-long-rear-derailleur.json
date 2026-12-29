@@ -1,0 +1,43 @@
+{
+  "id": "sram-x0-2010-9-speed-long-rear-derailleur",
+  "slug": "x0-2010-9-speed-long-rear-derailleur",
+  "name": "X.0 2010 nine-speed long-cage rear derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x0-9-speed"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "X.0",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: original 2010 X.0 long-cage eight/nine-speed SRAM 1:1 rear derailleur, selected nine-speed reference. The manufacturer publishes 45T total capacity, 34T largest and 11T smallest sprocket limits, and 22T maximum front difference, but no numeric weight for this exact assembly. No later ten-speed model code or weight is substituted.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=40",
+    "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 40: X.0 2010 nine-speed long-cage rear derailleur: original manufacturer technical data and assembly requirements"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=40",
+      "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 40: X.0 2010 nine-speed long-cage rear derailleur: named component family and exact selected configuration"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "available_rear_speeds": [
+      8,
+      9
+    ],
+    "cage": "Long",
+    "total_capacity_teeth": 45,
+    "maximum_sprocket_teeth": 34,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 22,
+    "actuation": "SRAM 1:1 Actuation Ratio, eight/nine-speed",
+    "spring_type": "Titanium parallelogram spring",
+    "pulley_bearing_type": "Cartridge bearing, stainless (manufacturer wording)",
+    "cage_material": "Carbon-composite outer cage; forged aluminum 7075 T6 inner cage",
+    "construction": "Forged aluminum 7075 T6 B-knuckle, forged aluminum outer link, CNC-machined aluminum inner link; anodized aluminum hanger bolt.",
+    "configuration_reference_note": "The manufacturer explicitly lists eight/nine-speed operation for this family. Nine speeds identifies the selected matching range/control reference, not a later Exact Actuation assembly. Cage names and individual limits are transcribed from the table, not inferred from gearing or Shimano cage codes.",
+    "reference_edition": "SRAM 2010 Technical Manual, English edition, GEN.0000000001482"
+  }
+}

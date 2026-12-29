@@ -1,0 +1,38 @@
+{
+  "id": "sram-x0-2010-9-speed-trigger-control-pair",
+  "slug": "x0-2010-9-speed-trigger-control-pair",
+  "name": "X.0 2010 3×9 trigger-shifter pair",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x0-9-speed"
+  ],
+  "type": "shifters",
+  "model_number": "X.0",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: complete left/right X.0 trigger-shifter pair, indexed three-speed front and nine-speed SRAM 1:1 rear, from the 2010 manufacturer technical table. No numeric pair or per-lever weight is given, so no later revision or individual-side figure is substituted.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=52",
+    "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 52: X.0 2010 3×9 trigger-shifter pair: original manufacturer technical data and assembly requirements"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=52",
+      "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 52: X.0 2010 3×9 trigger-shifter pair: named component family and exact selected configuration"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "control_type": "Trigger",
+    "shifting": "Indexed",
+    "actuation": "SRAM 1:1 Actuation Ratio (rear)",
+    "release_mechanism": "Zero Loss Technology",
+    "shift_inner_cable_material": "Stainless steel",
+    "gear_indicator": "None",
+    "cable_adjuster": "Indexing, composite",
+    "control_assembly": "Complete left/right reference: indexed triple-front control and indexed nine-speed rear trigger. The manual separately identifies front-derailleur and SRAM 1:1 rear-derailleur operation; no modern Exact Actuation equivalence is inferred.",
+    "shift_inner_cable_finish": "PTFE coated",
+    "reference_edition": "SRAM 2010 Technical Manual, English edition, GEN.0000000001482"
+  }
+}
