@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [NX/EX1 service-page review](sram-nx-ex1-service-weights.md) fills the original NX eleven-speed rear derailleur at 322 g, PC-1110 at 259 g for 114 links and XG-899 at 320 g for eight-speed 11–48T. It also adds NX's 42T maximum and two manufacturer technical links while preserving the dated-publication rule and existing schemas.
+
 The [X9/X7 Type 2 weight follow-up](sram-x9-x7-type2-weight-followup.md) fills four existing weights from the original 2013/2014 books: the original X9 medium rear derailleur and trigger pair, plus the X9/X7 Type 2 rear derailleurs. It preserves cage/configuration limits and earlier figures, distinguishes the redesigned triggers and adds two sourced 36T maxima without schema changes.
 
 The [original X7 ten-speed weight review](sram-original-x7-ten-speed-weights.md) fills the 239 g carbon long-cage RD-X7-A1 reference and the 232 g 2×10 trigger pair from the manufacturer's 2011 catalogue. It also adds separate X7/X9 36T sprocket limits and documents unresolved X9 weight figures. Four existing records change, using existing fields and schemas.

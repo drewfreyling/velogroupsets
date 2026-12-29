@@ -47,6 +47,8 @@ The [flat-bar and gravel range review](docs/flatbar-cues-essa-and-ekar-ranges.md
 
 The [SRAM pre-Eagle MTB review](docs/sram-pre-eagle-mtb.md) adds the original XX1, X01, X1, GX and NX eleven-speed ranges and EX1 eight-speed, with 32 new component records and 19 weights. These remain separate from Eagle and Transmission.
 
+The [NX/EX1 weight follow-up](docs/sram-nx-ex1-service-weights.md) fills the original NX eleven-speed rear derailleur at 322 g, PC-1110 at 259 g for 114 links and XG-899 at 320 g for eight-speed 11–48T, directly from SRAM's service specifications. Existing identities and schemas are preserved.
+
 The [XX, X0 and X01 DH follow-up](docs/sram-xx-x0-and-x01-dh.md) adds three more SRAM MTB generations, 19 components and 13 weights, including sourced crank BCDs and shared chain memberships.
 
 The [X9/X7/X5 follow-up](docs/sram-x9-x7-x5.md) adds their ten-speed MTB generations, 17 components and five manufacturer-listed weights, preserving shared parts and documenting the smaller verified X7 inventory.

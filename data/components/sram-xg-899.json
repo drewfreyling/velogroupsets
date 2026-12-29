@@ -8,18 +8,38 @@
   ],
   "type": "cassette",
   "model_number": "XG-899",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the reviewed EX1 distributor inventory identifies an eight-sprocket 11–48T XG-899 cassette but supplies no numeric weight for that configuration.",
-  "technical_document": null,
+  "weight_g": 320,
+  "weight_description": "Manufacturer-listed 320 g for the XG-899 EX1 eight-speed 11–48T cassette, service model CS-XG-899-A1, on SRAM’s undated exact-model service page. The listed eight sprockets are 11, 13, 15, 18, 24, 32, 40 and 48 teeth. Lockring inclusion follows the catalogue convention; no component is subtracted or inferred. SRAM’s separate 10 Speed Powerchain compatibility label describes the chain technology, not a ten-sprocket cassette or a different weighed range.",
+  "technical_document": {
+    "url": "https://www.sram.com/en/service/models/cs-xg-899-a1",
+    "title": "SRAM CS-XG-899-A1 official service specifications: XG-899 EX1 cassette, 320 g, eight sprockets, 11–48T with complete tooth sequence; undated manufacturer page",
+    "retrieved_on": "2026-12-29"
+  },
   "sources": [
     {
       "url": "https://www.sportimport.de/downloads/SI_Kataloge/2019/Sport_Import-Katalog_2019-SRAM.pdf#page=15",
       "title": "Sport Import 2019 distributor catalogue, PDF p. 15 / printed p. 177: EX1 eight-speed system, XG-899 11–48T cassette and PC EX1 144-link chain",
       "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.sram.com/en/service/models/cs-xg-899-a1",
+      "title": "SRAM CS-XG-899-A1 official service specifications: XG-899 EX1 cassette, 320 g, eight sprockets, 11–48T with complete tooth sequence; undated manufacturer page",
+      "retrieved_on": "2026-12-29"
     }
   ],
   "specifications": {
     "rear_speeds": 8,
-    "sprocket_range": "11–48T"
+    "sprocket_range": "11–48T",
+    "sprockets_teeth": [
+      11,
+      13,
+      15,
+      18,
+      24,
+      32,
+      40,
+      48
+    ],
+    "weight_source_type": "Manufacturer-listed"
   }
 }

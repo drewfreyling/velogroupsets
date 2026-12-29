@@ -8,19 +8,30 @@
   ],
   "type": "chain",
   "model_number": "PC-1110",
-  "weight_g": null,
-  "weight_description": "Not yet sourced from a reviewed original manufacturer or distributor weight table. The 2016 launch report quotes 273 g for 114 links; this secondary-source lead is not promoted to a manufacturer-table reference or scaled to another length.",
-  "technical_document": null,
+  "weight_g": 259,
+  "weight_description": "Manufacturer-listed 259 g at 114 links for the PC-1110 eleven-speed chain, service model CN-1110-A1. SRAM’s undated exact-model page explicitly gives Weight (g): 259 and Weight Based On: 114 links. PowerLock is the specified connector, but its inclusion in the weighed reference is not stated. The earlier 11 February 2016 secondary launch report quotes 273 g at 114 links; it is not a dated manufacturer publication and does not override this directly published manufacturer reference. The weight is not scaled from an available retail length or adjusted for connector mass.",
+  "technical_document": {
+    "url": "https://www.sram.com/en/service/models/cn-1110-a1",
+    "title": "SRAM CN-1110-A1 official service specifications: PC-1110 eleven-speed chain, 259 g explicitly based on 114 links; PowerLock connector, solid pins; undated manufacturer page",
+    "retrieved_on": "2026-12-29"
+  },
   "sources": [
     {
       "url": "https://www.bikeradar.com/news/sram-nx-the-most-affordable-1x11-drivetrain-yet",
       "title": "BikeRadar, 11 February 2016 NX launch report: original eleven-speed component list, manufacturer-supplied product images and configuration details",
       "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.sram.com/en/service/models/cn-1110-a1",
+      "title": "SRAM CN-1110-A1 official service specifications: PC-1110 eleven-speed chain, 259 g explicitly based on 114 links; PowerLock connector, solid pins; undated manufacturer page",
+      "retrieved_on": "2026-12-29"
     }
   ],
   "specifications": {
     "rear_speeds": 11,
     "link_type": "PowerLock",
-    "construction": "Solid pins; chrome-hardened steel"
+    "construction": "Solid pins; chrome-hardened steel",
+    "link_count": 114,
+    "weight_source_type": "Manufacturer-listed"
   }
 }
