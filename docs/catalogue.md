@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [SRAM nine-speed weight review](sram-nine-speed-weight-references.md) fills five missing weights: four cage-specific X9/X7/X5 rear derailleurs and the X5 trigger pair. The original MY2008 specification book was released in March 2007; exact configurations were checked against the later manual, whose empty weight entries do not replace the older figures. Existing identities, other specifications and schemas are preserved.
+
 The [SRAM nine-speed MTB review](sram-nine-speed-mtb.md) adds X0, X9, X7 and X5 with 16 component references, including nine cage-specific rear derailleurs with all four sourced limits and seven complete control pairs. These are dated 2010 manual references, separate from the later ten-speed generations; weights remain unknown. Existing data, fields and schemas are preserved.
 
 The [1991 Campagnolo tandem review](campagnolo-tandem-1991.md) adds the Croce d’Aune road and Centaur MTB tandem ranges, with six new component references, three shared tandem identities and a sourced membership for the existing Bullet pair. Seven-speed threaded-hub references remain separate from later eight-speed cassette equipment; all new weights are unknown. Existing fields and schemas are preserved.

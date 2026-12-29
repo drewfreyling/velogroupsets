@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "X-5",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: complete left/right X-5 trigger-shifter pair, indexed three-speed front and nine-speed SRAM 1:1 rear, from the 2010 manufacturer technical table. No numeric pair or per-lever weight is given, so no later revision or individual-side figure is substituted.",
+  "weight_g": 260,
+  "weight_description": "Manufacturer-listed 260 g per-model catalogue-set figure for the complete left/right X-5 trigger pair: indexed triple front and nine-speed SRAM 1:1 rear, stainless cables, Impulse release and window indicators. Original MY2008 Rev. A technical specifications, released March 2007, PDF page 34 / printed page 32. The table identifies both front and rear controls and repeats the same 260 g model figure; it is retained as the pair weight under the catalogue-set convention, not doubled to 520 g. The selected three-/nine-speed configuration and stated cable, release, indicator and adjuster details match the existing 2010 manual reference. Additional cable/housing inclusion in the weighing is not separately defined. The newer reviewed manual gives no replacement weight.",
   "technical_document": {
     "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=54",
     "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 54: X-5 2010 3×9 trigger-shifter pair: original manufacturer technical data and assembly requirements"
@@ -18,6 +18,11 @@
     {
       "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=54",
       "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 54: X-5 2010 3×9 trigger-shifter pair: named component family and exact selected configuration"
+    },
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_RoadMTB_MY08_RevA.pdf#page=34",
+      "title": "Original SRAM New Technical Specifications 2008, Rev. A, released March 2007, publication 95.3115.003.000 E, PDF p. 34 / printed p. 32: X-5 complete front/rear trigger-control family: three-speed indexed front, nine-/eight-speed rear options, repeated per-model 260 g weight, stainless cables and Impulse technology; selected nine-speed pair; original manufacturer specification book preserved by nuxx.net",
+      "retrieved_on": "2026-12-29"
     }
   ],
   "specifications": {
@@ -32,6 +37,7 @@
     "gear_indicator": "Window",
     "cable_adjuster": "Indexing",
     "control_assembly": "Complete left/right reference: indexed triple-front control and indexed nine-speed rear trigger. The manual separately identifies front-derailleur and SRAM 1:1 rear-derailleur operation; no modern Exact Actuation equivalence is inferred.",
-    "reference_edition": "SRAM 2010 Technical Manual, English edition, GEN.0000000001482"
+    "reference_edition": "SRAM 2010 Technical Manual, English edition, GEN.0000000001482",
+    "weight_source_type": "Manufacturer-listed"
   }
 }
