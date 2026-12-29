@@ -1,0 +1,22 @@
+{
+  "id": "campagnolo-olympus-7-8-speed",
+  "slug": "olympus-7-8-speed",
+  "name": "Olympus",
+  "manufacturer_id": "campagnolo",
+  "model_number": "7/8-speed",
+  "start_year": 1991,
+  "category": "mtb",
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=1",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 1: manufacturer publication date 1/91 and English-language GB edition; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=9",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 9 / printed p. 8: Olympus named mountain-bike range, standard/optional build table and component inventory; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-27"
+    }
+  ],
+  "generation": "January 1991 catalogue reference: start_year records documented availability, not a claim of first introduction. Standard seven-speed freewheel configuration, with eight-speed equipment also documented. Separate from Campagnolo road ranges and later Record OR/Icarus assemblies; later numeric part codes are not assigned to these earlier family references."
+}

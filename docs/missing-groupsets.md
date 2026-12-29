@@ -1,5 +1,7 @@
 # Missing groupsets — 26 December 2026
 
+The [27 December Campagnolo MTB follow-up](campagnolo-mtb-1991.md) adds Olympus, Centaur MTB and Euclid from the original January 1991 English catalogue, with ten component records. It also identifies later Record OR/Icarus and two period tandem groups as further review leads. Reference years and unresolved numerical assembly identities are documented explicitly.
+
 The [27 December X9/X7/X5 follow-up](sram-x9-x7-x5.md) closes three further ten-speed SRAM gaps with 17 new component records and five manufacturer-listed weights. X7's starter inventory covers the three assemblies verified in the manufacturer service catalogue; its other component memberships still need review.
 
 The [Shimano range follow-up](shimano-wireless-mtb-grx-ranges.md) closes the six modern Shimano gaps below with sourced inventories, 34 new components and 21 qualified weights. The [flat-bar/gravel follow-up](flatbar-cues-essa-and-ekar-ranges.md) adds CUES U8000/U6000/U4000, ESSA U2000, Ekar and Ekar GT. The [SRAM pre-Eagle follow-up](sram-pre-eagle-mtb.md) adds XX1, X01, X1, GX and NX eleven-speed plus EX1 eight-speed, with 32 new components and 19 weights. The [XX/X0/X01 DH review](sram-xx-x0-and-x01-dh.md) adds three further generations, 19 components and 13 weights. The original audit below preserves its baseline inventory and source boundaries; entries described as missing refer to that baseline unless a follow-up is noted.
@@ -49,7 +51,7 @@ The [original 1991 Campagnolo catalogue preserved by Bike Catalogs](https://www.
 | Centaur MTB | MTB | 10 | Distinct from the existing Centaur road groupsets |
 | Euclid | MTB | 11 | Separate named range |
 
-Page 8 also establishes **Themis**, but explicitly describes a touring/city/hybrid range. Its category needs review; it should not be labelled MTB just because it uses some shared off-road parts. Component part codes and first introduction years need further primary-document review before importing these historical groups.
+Page 8 also establishes **Themis**, but explicitly describes a touring/city/hybrid range. Its category needs review; it should not be labelled MTB just because it uses some shared off-road parts. The [MTB follow-up](campagnolo-mtb-1991.md) now provides dated family-reference inventories for the three MTB ranges under the existing catalogue contract. Earlier first introduction years and exact numerical component codes remain research gaps.
 
 ## SRAM before Eagle
 
@@ -89,4 +91,4 @@ The previously unavailable [WHEELTOP 2026 general catalogue](https://www.wheelto
 
 Shimano's 2025–2026 chart also documents flat-bar **CUES U8000/U6000/U4000**, **U6060 automatic shifting** and further Tourney equipment beyond the current drop-bar/road records. These are additional coverage gaps, but the chart places them under **Lifestyle Active**. Review their category and family boundaries rather than treating every handlebar option as a new MTB groupset. BMX DXR and internal-gear/e-bike-only systems also need a deliberate scope decision; this audit does not introduce new categories.
 
-The six modern Shimano systems, four flat-bar Shimano ranges, Ekar/Ekar GT and twelve earlier SRAM ranges now have sourced inventories in the linked follow-ups. Next priorities are **SRAM's earlier nine-speed X0/X9/X7/X5 ranges, X4/X3**, the ten-speed X01 DH branch, and the three historical Campagnolo MTB groups. X7 ten-speed still needs a fuller inventory. Further L-TWOO and SENSAH leads still need dates and component reviews. Follow the existing [catalogue contract](catalogue.md) and [weight guidelines](weights-guidelines.md); a missing weight must not block a documented component identity, and an unqualified figure must not become a canonical weight.
+The six modern Shimano systems, four flat-bar Shimano ranges, Ekar/Ekar GT, twelve earlier SRAM ranges and the three 1991 Campagnolo MTB ranges now have sourced inventories in the linked follow-ups. Next priorities are **SRAM's earlier nine-speed X0/X9/X7/X5 ranges, X4/X3**, the ten-speed X01 DH branch, and **Campagnolo Record OR/Icarus and the two documented tandem groups**. X7 ten-speed and the early Campagnolo groups still need fuller inventories. Further L-TWOO and SENSAH leads need dates and component reviews. Follow the existing [catalogue contract](catalogue.md) and [weight guidelines](weights-guidelines.md); a missing weight must not block a documented component identity, and an unqualified figure must not become a canonical weight.

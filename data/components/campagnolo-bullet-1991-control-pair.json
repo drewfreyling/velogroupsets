@@ -1,0 +1,44 @@
+{
+  "id": "campagnolo-bullet-1991-control-pair",
+  "slug": "bullet-1991-control-pair",
+  "name": "Bullet 1991 MTB twist-grip control pair",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-olympus-7-8-speed",
+    "campagnolo-centaur-mtb-8-speed",
+    "campagnolo-euclid-8-speed"
+  ],
+  "type": "shifters",
+  "model_number": "Bullet",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the January 1991 manufacturer range plates name Bullet front/rear twist-grip controls and show complete left/right sets, but supply no numeric pair weight. This record is the documented product-family reference across the Olympus seven-speed and Centaur/Euclid eight-speed builds, not an assertion of an exact later numerical assembly revision.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=9",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 9 / printed p. 8: Olympus explicitly lists Bullet controls as standard and shows the front/rear control set in its 7-speed configuration; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=10",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 10 / printed p. 9: Centaur explicitly lists Bullet controls as standard and shows the front/rear control set in its 8-speed configuration; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=11",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 11 / printed p. 10: Euclid explicitly lists Bullet controls as standard and shows the front/rear control set in its 8-speed configuration; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-27"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "available_rear_speeds": [
+      7,
+      8
+    ],
+    "control_type": "Twist grip",
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)",
+    "configuration_reference_note": "One canonical reference for the named Bullet control-pair family documented by all three 1991 range plates. Seven/eight speeds identify those catalogue builds, not a universal compatibility claim. The later 1993 BS-02IC code is not assigned to this earlier reference."
+  }
+}
