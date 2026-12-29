@@ -53,6 +53,8 @@ The [X9/X7/X5 follow-up](docs/sram-x9-x7-x5.md) adds their ten-speed MTB generat
 
 The [original X7 weight follow-up](docs/sram-original-x7-ten-speed-weights.md) adds a 239 g carbon long-cage rear-derailleur reference and a 232 g 2×10 trigger-pair reference. Manufacturer 36T limits and unresolved X9 weight figures are documented without transferring nine-speed or Type 2 weights.
 
+The [X9/X7 Type 2 follow-up](docs/sram-x9-x7-type2-weight-followup.md) fills four further weights from the original 2013/2014 books: X9's original 204 g medium rear derailleur and 230 g trigger pair, the 250 g X9 Type 2 medium cage and the 239 g X7 Type 2 model reference with unspecified cage length. Older figures, redesign boundaries and two new 36T limits are documented using existing fields.
+
 The [earlier nine-speed MTB review](docs/sram-nine-speed-mtb.md) adds X0, X9, X7 and X5 with nine cage-specific rear derailleurs and seven complete control pairs from SRAM’s 2010 Technical Manual. All four derailleur limits are sourced; unpublished weights remain unknown, and the original family/control configurations stay separate from the ten-speed generations.
 
 The [nine-speed weight follow-up](docs/sram-nine-speed-weight-references.md) fills five missing weights from the original MY2008 specification book: X9 Long/Medium, X7 Long, X5 Long and the X5 trigger pair. Dated source references, exact cage/control configurations and remaining model differences are documented.

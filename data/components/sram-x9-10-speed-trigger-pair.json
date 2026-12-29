@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "X9 Trigger",
-  "weight_g": null,
-  "weight_description": "Weight remains unresolved for the complete left/right X9 ten-speed trigger pair: the original 2011 Product Collections plate on PDF page 119 gives 232 g (2×10), while the same catalogue’s PDF page 136 family table lists 230 g beside combined 2×10/3×10 options without selecting the weighed front variant. The source does not establish whether those figures refer to different configurations. No figure is selected, averaged or doubled, and no nine-speed control weight is transferred.",
+  "weight_g": 230,
+  "weight_description": "Manufacturer-listed 230 g for the original X9 ten-speed complete left/right trigger-control set in the 2013 Product Collections catalogue, PDF/printed page 43. This is the catalogue per-model pair reference, not a doubled single-control figure; both 2×10 and 3×10 are listed, with no weighed front variant or cable/clamp inclusion selected. Earlier 2011 references give 232 g specifically for 2×10 (PDF 119) and an unqualified 230 g family figure (PDF 136); those older configurations are not silently equated. The 2014 catalogue names a new smaller UPDATED X9 trigger at 232 g per pair: that revised control is not substituted for this original set. No nine-speed weight is transferred.",
   "technical_document": {
     "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=74",
     "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 74: X9 ten-speed trigger family: SL-X9-A1, 2×10 / 3×10 service grouping, distinct from nine-speed page 75",
@@ -35,6 +35,16 @@
       "url": "https://www.bikecatalogs.com/download/4132#page=136",
       "title": "Original SRAM 2011 Product Collections, PDF p. 136: X9 trigger front/rear family: 230 g beside combined 2×10/3×10 options, without a selected weight configuration; manufacturer catalogue scan preserved by Bike Catalogs",
       "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4136#page=43",
+      "title": "Original SRAM 2013 Product Collections, PDF/printed p. 43: original X9 ten-speed left/right trigger set, 230 g per-model reference; 2×10 / 3×10 options and Impulse technology; manufacturer catalogue scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4139#page=19",
+      "title": "Original SRAM 2014 Product Collections, PDF/printed p. 19: new smaller UPDATED X9 trigger: separate 232 g per-pair reference, excluded from the original control weight; manufacturer catalogue scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
     }
   ],
   "specifications": {
@@ -45,6 +55,7 @@
       3
     ],
     "control_type": "Trigger",
-    "cable_pull_ratio": "Exact Actuation"
+    "cable_pull_ratio": "Exact Actuation",
+    "weight_source_type": "Manufacturer-listed"
   }
 }

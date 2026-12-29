@@ -1,5 +1,7 @@
 # Original SRAM X7 ten-speed weights
 
+The later [2013/2014 follow-up](sram-x9-x7-type2-weight-followup.md) resolves the original X9 medium-cage and trigger-pair references from the 2013 book, and fills the separate X9/X7 Type 2 weights. The unresolved discussion below records the evidence available at this initial review.
+
 Reviewed on **29 December 2026**. Fills **two previously unknown weights**, adds **two sourced 36T rear-sprocket limits**, and documents unresolved X9 weight references across **four existing component records**. No records or schema fields are added. Catalogue totals remain **eight manufacturers, 361 groupsets and 3,195 components**.
 
 | Existing reference | Qualified weight | Actual configuration |

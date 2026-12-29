@@ -1,5 +1,7 @@
 # SRAM X9, X7 and X5 ten-speed ranges
 
+The [2013/2014 weight follow-up](sram-x9-x7-type2-weight-followup.md) fills four further references: original X9 medium RD **204 g**, original X9 trigger pair **230 g**, X9 Type 2 medium RD **250 g** and X7 Type 2 **239 g** with unspecified weighed cage length. It also fills both Type 2 36T limits. **Six of the twelve initially unknown weights remain unknown**; the earlier counts and unresolved notes below describe their respective review stages.
+
 The [29 December original X7 follow-up](sram-original-x7-ten-speed-weights.md) now fills **RD-X7-A1 at 239 g for the carbon long cage** and **X7's 2×10 trigger pair at 232 g**. It also establishes separate X7/X9 36T limits and records unresolved X9 manufacturer weight figures. The original inventory review below retains its initial counts and source boundaries.
 
 Reviewed on **27 December 2026**. Adds **three MTB groupsets, 17 new component records and five manufacturer-listed weights**, using existing fields and types. Two existing records gain documented memberships without changes to their weights or specifications. The catalogue now contains **eight manufacturers, 350 groupsets and 3,128 components**.
