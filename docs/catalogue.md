@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [1991 Campagnolo tandem review](campagnolo-tandem-1991.md) adds the Croce d’Aune road and Centaur MTB tandem ranges, with six new component references, three shared tandem identities and a sourced membership for the existing Bullet pair. Seven-speed threaded-hub references remain separate from later eight-speed cassette equipment; all new weights are unknown. Existing fields and schemas are preserved.
+
 The [Record OR/Icarus review](campagnolo-record-or-icarus.md) adds two eight-speed MTB ranges from the original 1992 Off-Road Range brochure printed in November 1991: 35 component records, eight shared identities and six rear-derailleur models with sourced capacities/sprocket maxima. All new weights remain unknown. Existing fields, schemas and records are preserved.
 
 The [January 1991 Campagnolo MTB review](campagnolo-mtb-1991.md) adds Olympus, Centaur MTB and Euclid with ten component references and one shared Bullet control pair. The cover's 1/91 publication date establishes the recorded reference year; earlier introductions and exact assembly codes remain qualified. All new weights remain unknown, using the existing fields and schemas.

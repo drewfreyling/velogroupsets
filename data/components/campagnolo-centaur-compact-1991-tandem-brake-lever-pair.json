@@ -1,0 +1,27 @@
+{
+  "id": "campagnolo-centaur-compact-1991-tandem-brake-lever-pair",
+  "slug": "centaur-compact-1991-tandem-brake-lever-pair",
+  "name": "Centaur Compact 1991 tandem brake-lever pair",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-centaur-tandem-7-speed"
+  ],
+  "type": "brake-levers",
+  "model_number": "Centaur Compact",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: complete left/right Centaur Compact brake-lever pair listed as standard for the January 1991 MTB tandem group, with provision for an additional brake cable. The source gives no numeric pair weight and does not establish equivalence to later numbered lever assemblies.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=13",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 13 / printed p. 12: Centaur Compact 1991 tandem brake-lever pair: named range inventory and illustrated assembly; January 1991 configuration, not an inferred later numerical model code; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "brake_lever_style": "Flat bar",
+    "configuration_reference_note": "Centaur Compact is the standard brake-lever choice in the Tandem Centaur table. The text describes provision for an additional brake cable operating a drum/disc brake on the double-threaded rear hub. The optional Euclid three-brake assembly and later numbered brake-lever revisions are not assigned to this pair.",
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)"
+  }
+}

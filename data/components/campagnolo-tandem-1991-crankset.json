@@ -1,0 +1,48 @@
+{
+  "id": "campagnolo-tandem-1991-crankset",
+  "slug": "tandem-1991-crankset",
+  "name": "Tandem 1991 timing and drive crankset",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-croce-daune-tandem-7-speed",
+    "campagnolo-centaur-tandem-7-speed"
+  ],
+  "type": "crankset",
+  "model_number": "Tandem",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: January 1991 Tandem crankset family with 170 mm arms, road 52/40/28T or MTB 50/38/28T drive rings and a separately identified 42T timing transmission. The source illustrates all four crank arms but gives no numeric crankset-only weight. Any future weight must identify the complete tandem crank configuration and exclude both bottom brackets; no BB mass is inferred or subtracted.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=12",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 12 / printed p. 11: Tandem 1991 timing and drive crankset: named range inventory and illustrated assembly; January 1991 configuration, not an inferred later numerical model code; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=13",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 13 / printed p. 12: Tandem 1991 timing and drive crankset: named range inventory and illustrated assembly; January 1991 configuration, not an inferred later numerical model code; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 7,
+    "crank_length_mm": 170,
+    "chainrings_teeth": [
+      52,
+      40,
+      28
+    ],
+    "available_crank_lengths_mm": [
+      170,
+      175
+    ],
+    "available_chainring_combinations": [
+      "52/40/28T",
+      "50/38/28T"
+    ],
+    "chainring_options": "Road standard 52/40/28T; MTB standard 50/38/28T. Both tables separately select a 42T connecting/timing ring, with 36T and 38T timing-ring alternatives. Drive-ring options are inner 24/26/28/30/34T, middle 36/38/40/42T, outer 46/48/50/52T; no unprinted cross-combinations are inferred.",
+    "configuration_reference_note": "One tandem crankset-family record covers both manufacturer-listed gearing configurations. The illustrated assembly includes four crank arms, the drive triple and two connecting/timing rings. chainrings_teeth identifies the road drive triple only; the 42T timing transmission is not a fourth front speed. No exact numerical assembly code, BCD or weighing is established.",
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)"
+  }
+}

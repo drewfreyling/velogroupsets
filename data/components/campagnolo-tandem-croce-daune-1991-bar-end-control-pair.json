@@ -1,0 +1,30 @@
+{
+  "id": "campagnolo-tandem-croce-daune-1991-bar-end-control-pair",
+  "slug": "tandem-croce-daune-1991-bar-end-control-pair",
+  "name": "Croce d’Aune Tandem 1991 bar-end shifter pair",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": [
+    "campagnolo-croce-daune-tandem-7-speed"
+  ],
+  "type": "shifters",
+  "model_number": "Tandem Croce d’Aune",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: complete left/right bar-end control pair selected as standard for the January 1991 Tandem Croce d’Aune triple/seven-speed build. The manufacturer describes friction and indexed operation but publishes no numeric pair weight. No later bar-end assembly code or individual-side weight is assumed.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=12",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 12 / printed p. 11: Croce d’Aune Tandem 1991 bar-end shifter pair: named range inventory and illustrated assembly; January 1991 configuration, not an inferred later numerical model code; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 7,
+    "control_type": "Bar end",
+    "shifting": "Friction or indexed",
+    "configuration_reference_note": "Standard bar-end controls in the Tandem Croce d’Aune table, pictured as the left/right control set. The manufacturer explicitly permits friction or index operation. The public range name identifies this edition reference; no individual numerical assembly code is printed or inferred.",
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)"
+  }
+}

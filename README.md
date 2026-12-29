@@ -55,6 +55,8 @@ The [1991 Campagnolo MTB review](docs/campagnolo-mtb-1991.md) adds Olympus, Cent
 
 The [Record OR/Icarus follow-up](docs/campagnolo-record-or-icarus.md) adds their eight-speed MTB ranges with 35 complete-model references, eight shared records and sourced rear-derailleur limits. The manufacturer's November 1991 brochure establishes the recorded year despite its 1992 model-range title; unresolved weights remain unknown.
 
+The [1991 tandem review](docs/campagnolo-tandem-1991.md) adds the Croce d’Aune road and Centaur MTB tandem ranges with shared timing/drive cranks and hubs, their standard control pairs and six new component references. The earlier seven-speed threaded rear hub remains distinct from later eight-speed cassette equipment; unsourced weights stay unknown.
+
 **TRP** coverage includes DH7, TR12, EVO7, EVO12, E.A.S.I. A12 and VISTAR road/gravel systems, with 23 component references and 13 manufacturer-listed weights. See the [source review](docs/trp.md) for exact models, single/pair control references, Classified hub integration, chronology and remaining gaps.
 
 **SENSAH** coverage starts with six road/gravel ranges, seventeen component references and seven qualified rear-derailleur weights from archived original manufacturer pages. See the [source review](docs/sensah.md) for material variants, separate SRX PRO configurations, further MTB/control findings, unresolved control-pair weights and date provenance.
