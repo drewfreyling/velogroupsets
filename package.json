@@ -21,7 +21,7 @@
     "check:changed": "node scripts/check-changed.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/source-sans-3": "~5.3.2",
+    "@fontsource-variable/source-sans-3": "~6.0.0",
     "@tailwindcss/vite": "~4.3.5",
     "astro": "~7.5.2",
     "jose": "~6.3.1",
