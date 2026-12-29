@@ -8,8 +8,8 @@
   ],
   "type": "shifters",
   "model_number": "X7 Trigger",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: a complete left/right X7 ten-speed trigger set is recorded with an unknown pair weight. The service page identifies two-/three-by-ten controls; no nine-speed weight or unidentified individual-side figure is doubled or transferred.",
+  "weight_g": 232,
+  "weight_description": "Manufacturer-listed 232 g for the complete left/right X7 Exact Actuation trigger-shifter pair in the explicitly identified 2×10 configuration. The original 2011 Product Collections X7 table, PDF page 136, labels the model figure 232 g (2×10), with separate front and rear controls catalogued together. Accepted as the manufacturer catalogue-set pair reference, without doubling or a side-weight calculation. The record retains the separately offered three-front-speed option, but this weight selects the two-front-speed pair. Cable and clamp inclusion in the weighing is not separately defined; nine-speed and later control revisions are separate references.",
   "technical_document": {
     "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=74",
     "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 74: X7 ten-speed trigger family: SL-X7-A1, 2×10 / 3×10 service grouping, distinct from nine-speed page 75",
@@ -20,6 +20,16 @@
       "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=74",
       "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 74: X7 ten-speed trigger family: SL-X7-A1, 2×10 / 3×10 service grouping, distinct from nine-speed page 75",
       "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4132#page=136",
+      "title": "Original SRAM 2011 Product Collections, PDF p. 136: X7 trigger-control front/rear family: exact 232 g (2×10) catalogue-set weight, separate from the listed 3×10 and nine-speed options; manufacturer catalogue scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4132#page=127",
+      "title": "Original SRAM 2011 Product Collections, PDF p. 127: X7 ten-speed trigger family: paired front/rear control configuration and Impulse/Exact Actuation design; complete numerical model-set reference is on PDF 136; manufacturer catalogue scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
     }
   ],
   "specifications": {
@@ -30,6 +40,8 @@
       3
     ],
     "control_type": "Trigger",
-    "cable_pull_ratio": "Exact Actuation"
+    "cable_pull_ratio": "Exact Actuation",
+    "front_speeds": 2,
+    "weight_source_type": "Manufacturer-listed"
   }
 }

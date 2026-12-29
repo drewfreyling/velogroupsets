@@ -9,7 +9,7 @@
   "type": "shifters",
   "model_number": "X9 Trigger",
   "weight_g": null,
-  "weight_description": "Not yet sourced: a complete left/right X9 ten-speed trigger set is recorded with an unknown pair weight. The service page identifies two-/three-by-ten controls; no nine-speed weight or unidentified individual-side figure is doubled or transferred.",
+  "weight_description": "Weight remains unresolved for the complete left/right X9 ten-speed trigger pair: the original 2011 Product Collections plate on PDF page 119 gives 232 g (2×10), while the same catalogue’s PDF page 136 family table lists 230 g beside combined 2×10/3×10 options without selecting the weighed front variant. The source does not establish whether those figures refer to different configurations. No figure is selected, averaged or doubled, and no nine-speed control weight is transferred.",
   "technical_document": {
     "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=74",
     "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 74: X9 ten-speed trigger family: SL-X9-A1, 2×10 / 3×10 service grouping, distinct from nine-speed page 75",
@@ -25,6 +25,16 @@
       "url": "https://www.bikeradar.com/news/sram-x9-and-x0-components-first-look",
       "title": "BikeRadar, 16 April 2010: original X9 ten-speed introduction, previously unveiled X7 ten-speed, exact X9 component list and shared GXP references",
       "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4132#page=119",
+      "title": "Original SRAM 2011 Product Collections, PDF p. 119: X9 ten-speed trigger plate: 232 g specifically labelled 2×10; differs from the unqualified 230 g family-table figure; manufacturer catalogue scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4132#page=136",
+      "title": "Original SRAM 2011 Product Collections, PDF p. 136: X9 trigger front/rear family: 230 g beside combined 2×10/3×10 options, without a selected weight configuration; manufacturer catalogue scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
     }
   ],
   "specifications": {

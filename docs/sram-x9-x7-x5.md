@@ -1,5 +1,7 @@
 # SRAM X9, X7 and X5 ten-speed ranges
 
+The [29 December original X7 follow-up](sram-original-x7-ten-speed-weights.md) now fills **RD-X7-A1 at 239 g for the carbon long cage** and **X7's 2×10 trigger pair at 232 g**. It also establishes separate X7/X9 36T limits and records unresolved X9 manufacturer weight figures. The original inventory review below retains its initial counts and source boundaries.
+
 Reviewed on **27 December 2026**. Adds **three MTB groupsets, 17 new component records and five manufacturer-listed weights**, using existing fields and types. Two existing records gain documented memberships without changes to their weights or specifications. The catalogue now contains **eight manufacturers, 350 groupsets and 3,128 components**.
 
 | Range | Start | Listed components | Coverage |
@@ -46,13 +48,13 @@ GXP XR is one shared record across the explicitly documented X9 and X5 pairings.
 
 The shifter records represent complete pairs, including when unknown. No individual control figure is doubled, and no genuine pair is reclassified as a single 1× control. Cassette reference weights apply to their stated sprocket counts and tooth ranges; lockring inclusion follows the existing convention. The GXP table does not identify each weighed shell/thread configuration, which remains explicit in the descriptions.
 
-**Twelve new weights remain unknown.** The unqualified 179 g X5 FD figure does not identify a weighed clamp diameter or exact front-speed variant. Its mount stays Clamp, with no availability-only clamp-diameter lists. X9's 204 g medium-cage launch claim is retained as a secondary lead without assigning it to an unverified exact service revision. The quoted X9 hub weights, 165 g front and 385 g rear, do not establish the weighed axle option or skewer exclusion; no hardware mass is deducted. The hub records' required skewer-exclusion flag declares the accepted weight basis, while their null values and descriptions explicitly state that no qualified weight is established.
+**Twelve weights were unknown at the initial review; ten remain unknown after the X7 follow-up.** The unqualified 179 g X5 FD figure does not identify a weighed clamp diameter or exact front-speed variant. Its mount stays Clamp, with no availability-only clamp-diameter lists. The original 2011 catalogue now independently prints X9's 204 g medium-cage figure, but its unassigned 225 g family-table reference leaves the weighing configuration unresolved; the [follow-up](sram-original-x7-ten-speed-weights.md) records both locations. The quoted X9 hub weights, 165 g front and 385 g rear, do not establish the weighed axle option or skewer exclusion; no hardware mass is deducted. The hub records' required skewer-exclusion flag declares the accepted weight basis, while their null values and descriptions explicitly state that no qualified weight is established.
 
 X9 cranks lack a weight with actual arm length and BB exclusion. X5's 921 g reference identifies 175 mm arms, 38/24T and an included GXP BB, but not its exact bearing variant. The earlier XR launch pairing does not establish that the later weighed assembly contains the same 107 g XR unit, so no deduction is made. Chainring combinations remain options within one crank model, and unknown BCDs are not guessed.
 
 ## Limits, remaining gaps and checks
 
-X5's 36T rear-sprocket support is explicit on the original ten-speed range page. All new rear derailleurs include the four required sourced-or-null limits. X9/X7's unpublished capacities and sprocket limits remain null rather than being copied from nine-speed manuals or calculated from a cassette range. Both new FDs include an explicit null maximum front difference; no front-chainring limit is invented.
+X5's 36T rear-sprocket support is explicit on the original ten-speed range page. The [X7/X9 follow-up](sram-original-x7-ten-speed-weights.md) now supplies their separate manufacturer-listed 36T maxima too. All rear derailleurs include the four required sourced-or-null limits; other unpublished limits remain null rather than being copied from nine-speed manuals or calculated from a cassette range. Both new FDs include an explicit null maximum front difference; no front-chainring limit is invented.
 
 Further manufacturer review is needed for fuller X7 inventory, X9/X7 numeric weights and limits, Type 2.1 assemblies, the earlier nine-speed ranges, X4/X3, historical Campagnolo MTB families and the ten-speed X01 DH branch. Brake-system weights are not imported from partly specified launch-kit claims.
 

@@ -9,7 +9,7 @@
   "type": "rear-derailleur",
   "model_number": "RD-X9-A1",
   "weight_g": null,
-  "weight_description": "Not yet sourced: the reviewed manufacturer service catalogue identifies this X9 ten-speed non-clutch assembly, but gives no numeric weight tied to its exact cage and revision. Nine-speed figures and later Type 2.1 weights are not transferred. The 2010 launch report’s 204 g medium-cage claim is retained as a secondary-source lead without assigning it to this numeric assembly revision.",
+  "weight_description": "Weight remains unresolved: the original 2011 Product Collections catalogue gives 204 g for the medium carbon/alloy ten-speed X9 cage on PDF page 119, while its PDF page 136 family table gives 225 g across unselected short/medium/long and carbon/aluminum options. The family-table weighing configuration is not identified, so these figures are not silently equated or assigned to a guessed variant. Both manufacturer references now supplement the earlier secondary launch lead. No nine-speed or later Type 2 weight is transferred to RD-X9-A1.",
   "technical_document": {
     "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=53",
     "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 53: RD-X9-A1: explicit X9 ten-speed non-clutch 2011–2013 assembly, distinct from nine-speed uses of the same family code",
@@ -25,6 +25,16 @@
       "url": "https://www.bikeradar.com/news/sram-x9-and-x0-components-first-look",
       "title": "BikeRadar, 16 April 2010: original X9 ten-speed introduction, previously unveiled X7 ten-speed, exact X9 component list and shared GXP references",
       "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4132#page=119",
+      "title": "Original SRAM 2011 Product Collections, PDF p. 119: X9 ten-speed rear derailleur: 204 g medium carbon/alloy cage; weight not assigned while the same publication’s family-table reference remains unqualified; manufacturer catalogue scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4132#page=136",
+      "title": "Original SRAM 2011 Product Collections, PDF p. 136: X9 ten-speed rear family: 225 g without a selected cage/material; explicit maximum 36T sprocket compatibility; manufacturer catalogue scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
     }
   ],
   "specifications": {
@@ -32,7 +42,7 @@
     "clutch": false,
     "cable_pull_ratio": "Exact Actuation",
     "total_capacity_teeth": null,
-    "maximum_sprocket_teeth": null,
+    "maximum_sprocket_teeth": 36,
     "minimum_sprocket_teeth": null,
     "maximum_front_difference_teeth": null,
     "available_front_speeds": [

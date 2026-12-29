@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [original X7 ten-speed weight review](sram-original-x7-ten-speed-weights.md) fills the 239 g carbon long-cage RD-X7-A1 reference and the 232 g 2×10 trigger pair from the manufacturer's 2011 catalogue. It also adds separate X7/X9 36T sprocket limits and documents unresolved X9 weight figures. Four existing records change, using existing fields and schemas.
+
 The [2010–2011 SRAM weight review](sram-2010-2011-weight-review.md) fills seven missing weights, corrects two earlier-chassis references and withdraws two incorrectly matched older weights. Explicit pair totals, cage-specific X5 figures and same-publication X9/X7 ordering conflicts are documented across 13 existing records. Existing identities, other specifications and schemas are preserved.
 
 The [SRAM nine-speed weight review](sram-nine-speed-weight-references.md) fills five missing weights: four cage-specific X9/X7/X5 rear derailleurs and the X5 trigger pair. The original MY2008 specification book was released in March 2007; exact configurations were checked against the later manual, whose empty weight entries do not replace the older figures. Existing identities, other specifications and schemas are preserved.
