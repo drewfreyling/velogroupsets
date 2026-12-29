@@ -1,5 +1,7 @@
 # SRAM nine-speed MTB ranges
 
+The [X0 chain/cassette follow-up](sram-x0-nine-speed-chain-cassette-weights.md) adds **PC-991 HP at 279 g**, **PC-991 CS at 294 g** (both 114 links) and **PG-990 at 272 g for 11–32T**, explicitly named in X0's 2010 inventory. X0 now has eight models. The counts and missing-inventory notes below describe the initial sixteen-component review.
+
 Reviewed on **29 December 2026**. Adds **X0, X9, X7 and X5 nine-speed MTB ranges**, with **16 component references**: nine rear derailleurs, four trigger-shifter pairs and three indexed twist-shifter pairs. The catalogue now contains **eight manufacturers, 361 groupsets and 3,195 components**. Every pre-existing data record, identity, weight and membership is preserved; no fields, types or schemas change.
 
 | Range | Recorded reference year | Component references |

@@ -1,0 +1,61 @@
+{
+  "id": "sram-pg-990",
+  "slug": "pg-990",
+  "name": "PG-990 nine-speed 11–32T cassette",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x0-9-speed"
+  ],
+  "type": "cassette",
+  "model_number": "PG-990",
+  "weight_g": 272,
+  "weight_description": "Manufacturer-listed 272 g for the PG-990 nine-sprocket 11–32T cassette in the 2011 Product Collections table, PDF page 138 / printed page 143; the 2010 table on PDF page 81 gives the same weight and range. The selected assembly has steel sprockets and the catalogued red anodized alloy spider. The dated 2010 Technical Manual supplies the nine-speed 11–12–14–16–18–21–24–28–32T sequence. The separately offered 11–34T option does not inherit this weight. Lockring inclusion follows the catalogue convention, with no hardware deduction.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=68",
+    "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 68: PG-990 nine-speed MTB cassette, exact 11–32T tooth sequence, separate 11–34T option, steel cogs, forged aluminum spider and anodized aluminum lockring",
+    "retrieved_on": "2026-12-29"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/4129#page=75",
+      "title": "Original SRAM 2010 Product Collections, PDF p. 75: X.0 nine-speed Select inventory explicitly names PG-990 11–32T / 11–34T and recommends PC-991 CS/HP chains; manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4132#page=138",
+      "title": "Original SRAM 2011 Product Collections, PDF p. 138 / printed p. 143: PG-990: 272 g specifically at 11–32T; steel sprockets with red anodized alloy spider; separate 11–34T option; manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4129#page=81",
+      "title": "Original SRAM 2010 Product Collections, PDF p. 81: PG-990: 272 g specifically at 11–32T; steel sprockets with red anodized alloy spider; separate 11–34T option; matching earlier reference, manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=68",
+      "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 68: PG-990 nine-speed MTB cassette, exact 11–32T tooth sequence, separate 11–34T option, steel cogs, forged aluminum spider and anodized aluminum lockring",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "sprocket_range": "11–32T",
+    "sprockets_teeth": [
+      11,
+      12,
+      14,
+      16,
+      18,
+      21,
+      24,
+      28,
+      32
+    ],
+    "available_sprocket_ranges": [
+      "11–32T",
+      "11–34T"
+    ],
+    "material": "Steel sprockets with red anodized alloy spider",
+    "weight_source_type": "Manufacturer-listed"
+  }
+}

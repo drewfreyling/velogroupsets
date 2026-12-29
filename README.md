@@ -59,6 +59,8 @@ The [X9/X7 Type 2 follow-up](docs/sram-x9-x7-type2-weight-followup.md) fills fou
 
 The [earlier nine-speed MTB review](docs/sram-nine-speed-mtb.md) adds X0, X9, X7 and X5 with nine cage-specific rear derailleurs and seven complete control pairs from SRAM’s 2010 Technical Manual. All four derailleur limits are sourced; unpublished weights remain unknown, and the original family/control configurations stay separate from the ten-speed generations.
 
+The [X0 chain/cassette follow-up](docs/sram-x0-nine-speed-chain-cassette-weights.md) adds the explicitly recommended PC-991 HP and CS chains at 279 g and 294 g for 114 links, plus PG-990 at 272 g for 11–32T. X0's nine-speed inventory now has eight models; all existing data and schemas remain unchanged.
+
 The [nine-speed weight follow-up](docs/sram-nine-speed-weight-references.md) fills five missing weights from the original MY2008 specification book: X9 Long/Medium, X7 Long, X5 Long and the X5 trigger pair. Dated source references, exact cage/control configurations and remaining model differences are documented.
 
 The [2010–2011 product-catalogue follow-up](docs/sram-2010-2011-weight-review.md) supersedes some earlier weight references: it fills seven missing weights, corrects two older-design figures and leaves two newly disputed cage weights unknown. Ten of the sixteen nine-speed references now have qualified weights, with explicit pair totals and the remaining source conflicts documented.

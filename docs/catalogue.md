@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [X0 nine-speed chain/cassette review](sram-x0-nine-speed-chain-cassette-weights.md) adds PC-991 HP at 279 g and PC-991 CS at 294 g, both at 114 links, plus PG-990 at 272 g for 11–32T. Original manufacturer inventories establish membership, and dated tables establish the weights. Three new component records bring the total to 3,198; every prior data file and schema is preserved.
+
 The [NX/EX1 service-page review](sram-nx-ex1-service-weights.md) fills the original NX eleven-speed rear derailleur at 322 g, PC-1110 at 259 g for 114 links and XG-899 at 320 g for eight-speed 11–48T. It also adds NX's 42T maximum and two manufacturer technical links while preserving the dated-publication rule and existing schemas.
 
 The [X9/X7 Type 2 weight follow-up](sram-x9-x7-type2-weight-followup.md) fills four existing weights from the original 2013/2014 books: the original X9 medium rear derailleur and trigger pair, plus the X9/X7 Type 2 rear derailleurs. It preserves cage/configuration limits and earlier figures, distinguishes the redesigned triggers and adds two sourced 36T maxima without schema changes.
