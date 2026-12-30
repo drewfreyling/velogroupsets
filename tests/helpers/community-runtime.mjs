@@ -6,7 +6,7 @@ export async function communityRuntime() {
   const env={
     ENVIRONMENT:'local',SITE_ORIGIN:'http://127.0.0.1:8787',GOOGLE_CLIENT_ID:'test-client.apps.googleusercontent.com',GOOGLE_CLIENT_SECRET:'fictional-test-secret',
     PUBLIC_SITE_OPERATOR:'Example Operator',PUBLIC_CONTACT_EMAIL:'contact@example.test',CONTACT_READY:'true',UPLOADS_ENABLED:'true',
-    CSAM_SCANNING_CONFIRMED:'true',PHOTOS_BASE_URL:'https://images.example.test',MODERATOR_EMAILS:'moderator@example.test',
+    CSAM_SCANNING_CONFIRMED:'true',PHOTOS_BASE_URL:'https://images.example.test',MODERATOR_GOOGLE_SUBS:'approved-sub',
     TURNSTILE_SITE_KEY:'test-site-key',TURNSTILE_SECRET:'test-secret',PHOTO_CACHE_PURGE_TOKEN:'test-purge-token',CLOUDFLARE_ZONE_ID:'a'.repeat(32),
     COMMUNITY_DB:await mf.getD1Database('COMMUNITY_DB'),UPLOADS:await mf.getR2Bucket('UPLOADS'),PHOTOS:await mf.getR2Bucket('PHOTOS'),EVIDENCE:await mf.getR2Bucket('EVIDENCE'),IMAGES:await mf.getImagesBinding('IMAGES'),
   };

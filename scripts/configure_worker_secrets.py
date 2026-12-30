@@ -7,13 +7,16 @@ import re
 import subprocess
 import sys
 
-NAMES = ('GOOGLE_CLIENT_SECRET', 'TURNSTILE_SECRET', 'MODERATOR_EMAILS', 'PHOTO_CACHE_PURGE_TOKEN')
+NAMES = ('GOOGLE_CLIENT_SECRET', 'TURNSTILE_SECRET', 'MODERATOR_GOOGLE_SUBS', 'PHOTO_CACHE_PURGE_TOKEN')
 
 def activation_errors(config, values):
     settings = config.get('vars', {})
     if settings.get('UPLOADS_ENABLED') != 'true':
         return []
     missing = [name for name in NAMES if not values.get(name)]
+    subjects = values.get('MODERATOR_GOOGLE_SUBS', '')
+    if subjects and any(not re.fullmatch(r'[A-Za-z0-9_-]{1,255}', item.strip()) for item in subjects.split(',')):
+        missing.append('MODERATOR_GOOGLE_SUBS')
     for name in ('PUBLIC_SITE_OPERATOR', 'GOOGLE_CLIENT_ID', 'TURNSTILE_SITE_KEY', 'PHOTOS_BASE_URL'):
         if not settings.get(name):
             missing.append(name)
@@ -37,9 +40,8 @@ def main():
     if missing:
         print('Uploads were requested but setup is incomplete: ' + ', '.join(missing), file=sys.stderr)
         return 1
-    if not values:
-        print('No new community credentials supplied; community readiness gates remain in force.')
-        return 0
+    # Wrangler bulk updates retain omitted secrets. Explicitly clear stale grants.
+    values.setdefault('MODERATOR_GOOGLE_SUBS', '[]')
     result = subprocess.run(['npx', '--no-install', 'wrangler', 'secret', 'bulk', '--config', 'wrangler.generated.json'],
                             input=json.dumps(values), text=True, capture_output=True)
     if result.returncode:

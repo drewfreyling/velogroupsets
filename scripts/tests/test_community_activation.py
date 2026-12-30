@@ -20,9 +20,13 @@ class CommunityActivationTests(unittest.TestCase):
     def test_upload_activation_requires_contact_scanning_storage_and_credentials(self):
         config={'vars':{'UPLOADS_ENABLED':'true'},'r2_buckets':[]}
         missing=activation_errors(config,{})
-        for key in ('GOOGLE_CLIENT_SECRET','TURNSTILE_SECRET','MODERATOR_EMAILS','PHOTO_CACHE_PURGE_TOKEN','PUBLIC_CONTACT_EMAIL','CONTACT_READY','CSAM_SCANNING_CONFIRMED','EVIDENCE binding'):
+        for key in ('GOOGLE_CLIENT_SECRET','TURNSTILE_SECRET','MODERATOR_GOOGLE_SUBS','PHOTO_CACHE_PURGE_TOKEN','PUBLIC_CONTACT_EMAIL','CONTACT_READY','CSAM_SCANNING_CONFIRMED','EVIDENCE binding'):
             self.assertIn(key,missing)
         config['vars'].update(PUBLIC_SITE_OPERATOR='Example Operator',PUBLIC_CONTACT_EMAIL='contact@example.test',GOOGLE_CLIENT_ID='test-client',TURNSTILE_SITE_KEY='test-widget',PHOTOS_BASE_URL='https://images.staging.velogroupsets.com',CONTACT_READY='true',CSAM_SCANNING_CONFIRMED='true')
         config['r2_buckets']=[{'binding':'EVIDENCE'}]
-        values={key:'fictional-test-value' for key in ('GOOGLE_CLIENT_SECRET','TURNSTILE_SECRET','MODERATOR_EMAILS','PHOTO_CACHE_PURGE_TOKEN')}
+        values={key:'fictional-test-value' for key in ('GOOGLE_CLIENT_SECRET','TURNSTILE_SECRET','MODERATOR_GOOGLE_SUBS','PHOTO_CACHE_PURGE_TOKEN')}
         self.assertEqual(activation_errors(config,values),[])
+        for invalid in ('moderator@example.test', 'sub,', ' ', '[]'):
+            with self.subTest(invalid=invalid):
+                values['MODERATOR_GOOGLE_SUBS'] = invalid
+                self.assertEqual(activation_errors(config, values), ['MODERATOR_GOOGLE_SUBS'])
