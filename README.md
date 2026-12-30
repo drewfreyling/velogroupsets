@@ -61,6 +61,8 @@ The [earlier nine-speed MTB review](docs/sram-nine-speed-mtb.md) adds X0, X9, X7
 
 The [X4/X3 MTB review](docs/sram-x4-x3-mtb.md) adds the missing eight-speed X4 and seven-speed X3 ranges with five listed components each. Nine new component records include seven manufacturer-listed weights and one shared 3.0 front derailleur; uncertain first-introduction dates and unpublished limits are documented without changing the schemas.
 
+The [NX controls / RED Yaw weight review](docs/sram-nx-controls-red-yaw-weights.md) fills two existing weights and adds the missing original NX eleven-speed Grip Shift control. It records the actual single-control and braze-on configurations without changing the schema.
+
 The [GX double-chainring review](docs/sram-gx-double-ranges.md) adds the missing 2015 GX 2×11 and 2×10 ranges with eight listed components each. Nine new component identities, seven shared parts and five qualified weights preserve the distinct actuation systems and the original GX 1×11 range; unresolved source contradictions remain documented.
 
 The [3.0/X01 DH ten-speed review](docs/sram-30-x01-dh-ten-speed.md) adds two further MTB ranges with five listed components each, seven new component identities and three shared existing parts. Indexed 3.0 control versions and ten-speed DH Exact Actuation remain distinct from neighboring systems; uncertain weights and cassette details stay documented.

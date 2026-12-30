@@ -8,14 +8,18 @@
   ],
   "type": "shifters",
   "model_number": "NX Trigger",
-  "weight_g": null,
-  "weight_description": "Not yet sourced from a reviewed original manufacturer or distributor weight table. This is a single right-hand mechanical NX 1×11 trigger, not an NX Eagle twelve-speed control or a left/right pair; the 2016 launch report’s 142 g claim remains a secondary-source lead.",
+  "weight_g": 142,
+  "weight_description": "Distributor-listed 142 g for one original NX eleven-speed right-hand rear trigger in Sport Import’s 2018 catalogue, PDF p. 98 / printed p. 400. The NX group page explicitly identifies the 1×11 control and its rear-shift version; this is neither a left/right pair nor an NX Eagle twelve-speed trigger. Cable and clamp inclusion in the figure is not stated. The earlier 2016 launch report also quoted 142 g; the reviewed dated distributor table now supplies a direct dealer reference, not a claimed original manufacturer weight table.",
   "technical_document": null,
   "sources": [
     {
       "url": "https://www.bikeradar.com/news/sram-nx-the-most-affordable-1x11-drivetrain-yet",
       "title": "BikeRadar, 11 February 2016 NX launch report: original eleven-speed component list, manufacturer-supplied product images and configuration details",
       "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.sportimport.de/downloads/SI_Kataloge/Sport_Import_Katalog_2018-Seite303_401-SRAM-Teil1-Screen.pdf#page=98",
+      "title": "Sport Import 2018 distributor catalogue, PDF p. 98 / printed p. 400: original NX eleven-speed rear Trigger at 142 g and Grip Shift at 144 g, under the NX group; not NX Eagle"
     }
   ],
   "specifications": {

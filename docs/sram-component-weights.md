@@ -37,7 +37,7 @@ Sources distinguish original manufacturer tables, manufacturer claims reported b
 
 | Model / pair | Reason retained as null |
 | --- | --- |
-| [FD-RED-B1](../data/components/sram-fd-red-b1.json) | The service page supplies a braze-on weight basis without a numerical weight. A generic used RED ten-speed listing does not identify the Yaw/revision reference reliably; the 2012 launch sample figures are not adopted as a production B1 weight. |
+| [FD-RED-B1](../data/components/sram-fd-red-b1.json) | Resolved by the later [production catalogue review](sram-nx-controls-red-yaw-weights.md): **74 g**, ten-speed Yaw braze-on, without the separately listed 12 g chain spotter. The earlier generic used listing and prototype-sample figures remain unqualified. |
 | [FD-RIV-EW-D1](../data/components/sram-fd-riv-ew-d1.json) | A used braze-on Wide listing gives 180 g and separately says the battery is not supplied, but does not establish battery inclusion in the weighed assembly. Delivery contents are not treated as proof of weight inclusions. |
 
 ## Cranksets

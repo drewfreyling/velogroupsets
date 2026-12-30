@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [NX controls / RED Yaw review](sram-nx-controls-red-yaw-weights.md) fills the original NX eleven-speed trigger at 142 g and FD-RED-B1 at 74 g braze-on, and adds the missing NX eleven-speed Grip Shift at 144 g. The two single rear controls and separately listed RED chain spotter are qualified explicitly. Existing specifications and unresolved weights are preserved; totals become 367 groupsets and 3,224 components without schema changes.
+
 The [GX double-chainring review](sram-gx-double-ranges.md) adds the missing 2015 GX 2×11 and 2×10 ranges with eight components each. Nine new identities, seven shared existing parts and five qualified weights bring the catalogue to 367 groupsets and 3,223 components. Existing fields and source prefixes are preserved; disputed chain weights and unqualified crank/front-derailleur masses remain unknown. No schema changes are needed.
 
 The [3.0/X01 DH ten-speed review](sram-30-x01-dh-ten-speed.md) adds two missing SRAM ranges with five listed components each. Seven new identities and three sourced shared memberships preserve distinct actuation systems, control versions and existing weights; the standard 3.0 set gains its 162 g catalogue reference under the existing pair rule. Totals become 365 groupsets and 3,214 components without schema changes.

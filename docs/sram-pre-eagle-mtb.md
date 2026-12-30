@@ -1,6 +1,6 @@
 # SRAM pre-Eagle mountain-bike ranges
 
-The [NX/EX1 service-page follow-up](sram-nx-ex1-service-weights.md) now fills **RD-NX-1-A1 at 322 g**, **PC-1110 at 259 g / 114 links** and **XG-899 at 320 g / 11–48T**. It also adds NX's 42T maximum and two manufacturer technical links. Ten of the thirteen initially unknown weights remain unknown; the counts and source limitations below describe the initial review.
+The [NX/EX1 service-page follow-up](sram-nx-ex1-service-weights.md) fills **RD-NX-1-A1 at 322 g**, **PC-1110 at 259 g / 114 links** and **XG-899 at 320 g / 11–48T**, plus NX's 42T maximum and two manufacturer technical links. The later [NX control review](sram-nx-controls-red-yaw-weights.md) fills its original **142 g trigger** and adds the **144 g Grip Shift** alternative. The counts and source limitations below describe the initial review.
 
 Reviewed on **26 December 2026**. Adds **six groupsets, 32 component records and 19 weights**, using existing catalogue fields and types. The existing PG-1130 cassette gains a documented NX membership; its identity, weight, specifications, earlier memberships and sources are preserved. After this batch the catalogue contains **eight manufacturers, 344 groupsets and 3,092 components**.
 

@@ -1,5 +1,7 @@
 # SRAM NX and EX1 service-page weights
 
+The later [NX controls / RED Yaw review](sram-nx-controls-red-yaw-weights.md) fills the original eleven-speed NX trigger at **142 g** from a dated dealer table and adds its **144 g Grip Shift** alternative. The unresolved trigger note below describes this earlier service-page review.
+
 Reviewed on **29 December 2026**. Fills **three missing weights**, a **42T maximum sprocket** and **two missing manufacturer technical links** across three existing components. No records, memberships or schema fields are added. Totals remain **eight manufacturers, 361 groupsets and 3,195 components**.
 
 | Existing reference | Weight | Manufacturer configuration |
@@ -24,7 +26,7 @@ The chain and cassette service specifications also fill their previously null `t
 
 The [PC-1130 service page](https://www.sram.com/en/service/models/cn-1130-a1) lists **259 g at 114 links**. Its undated reference does not override the conflicting figures in the dated **2016 manufacturer catalogue**: **270 g** on page 52, **259 g** on page 143 and **272 g** on page 144, all at 114 links, with an additional speed-label inconsistency on page 144. The [existing PC-1130 record](../data/components/sram-pc-1130.json) stays unchanged and its weight remains null under the [publication precedence rule](weights-guidelines.md#recording-a-weight).
 
-The reviewed NX eleven-speed trigger page supplies no numeric weight, so the secondary 142 g claim remains a lead. EX1's chain page supplies retail lengths and chain compatibility without a weight reference. The X01 DH service table combines seven-/ten-speed and short-/medium-cage options without resolving the existing configuration gaps. No weights or limits are transferred across those options. Later Eagle revisions likewise retain their existing unknown weights where the exact-model page supplies no number.
+The reviewed NX eleven-speed trigger page supplies no numeric weight, so the secondary 142 g claim remained a lead at this review; the later dealer-table follow-up above resolves it. EX1's chain page supplies retail lengths and chain compatibility without a weight reference. The X01 DH service table combines seven-/ten-speed and short-/medium-cage options without resolving the existing configuration gaps. No weights or limits are transferred across those options. Later Eagle revisions likewise retain their existing unknown weights where the exact-model page supplies no number.
 
 ## Validation
 
