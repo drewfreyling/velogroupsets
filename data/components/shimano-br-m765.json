@@ -1,0 +1,53 @@
+{
+  "id": "shimano-br-m765",
+  "slug": "br-m765",
+  "name": "Deore XT hydraulic disc-brake caliper pair with adapters",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m760"
+  ],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-M765",
+  "weight_g": 353,
+  "weight_description": "Manufacturer-listed 353 g for the complete front/rear BR-M765 hydraulic caliper pair with resin pads, fixing bolts and International Standard adapters. The 2006 table (PDF/printed p. 184) explicitly says F&R and resin pad under the with-fixing-bolts heading; its International A-type footnote identifies the mounting reference. The same edition’s Deore XT brochure (page 91) explicitly identifies adapter and resin-pad inclusion. The 2005 table repeats 353 g for the same reference. The weighed adapter sizes and exact resin-pad revision are unspecified. Lever, hose and rotor are separate assemblies and are excluded. The published pair total is not divided into estimated front/rear weights.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=42",
+    "title": "Shimano 2005 specification archive, dated 1 March 2004, PDF/printed p. 42: exact BR-M965 and BR-M765 hydraulic two-piston calipers, respective International Standard / post-mount support, complete factory pads, materials and recommended controls"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=42",
+      "title": "Shimano 2005 specification archive, dated 1 March 2004, PDF/printed p. 42: exact BR-M965 and BR-M765 hydraulic two-piston calipers, respective International Standard / post-mount support, complete factory pads, materials and recommended controls"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=168",
+      "title": "Shimano 2005 Trade Sales Support Manual, PDF p. 168 / printed p. 180: BR-M965 front 98 g / rear 100 g resin references and BR-M765 353 g F&R with resin pads; caliper heading explicitly with fixing bolts, International A-type footnote; levers, hoses and rotors separate"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=184",
+      "title": "Shimano 2006 Trade Sales Support Manual, PDF/printed p. 184: exact XTR BR-M965 front 98 g / rear 100 g resin references; Deore XT BR-M765 353 g F&R, resin pads; caliper heading with fixing bolts and International A-type footnote"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=91",
+      "title": "Shimano 2006 Trade Sales Support Manual, PDF/printed p. 91: Deore XT named BR-M765 hydraulic and BR-M760 V-brake inventories; 353 g BR-M765 explicitly with adapter and resin pads, 502 g BR-M760 explicitly F&R"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Hydraulic",
+    "mount": "International Standard",
+    "piston_count": 2,
+    "fluid_type": "SHIMANO mineral oil",
+    "recommended_lever_model": "ST-M765 / BL-M756S",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "includes_adapter": true,
+    "includes_lever": false,
+    "includes_hose": false,
+    "includes_rotor": false,
+    "adapter_reference": "International Standard adapters included; weighed adapter sizes not identified",
+    "pad_reference": "Resin pads; exact weighed revision not identified in the weight row",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2006 Trade Sales Support Manual"
+  }
+}

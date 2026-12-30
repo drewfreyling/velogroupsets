@@ -6,6 +6,8 @@ Inventory reviewed on **5 December 2026**, at catalogue revision `d8c03d8`. The 
 
 ## Subsequent source findings
 
+The later [2005–2006 brake review](shimano-2005-2006-brake-weights.md) fills **BR-M525 at 219 g front** and adds two further weighted models: BR-M765 and BR-M760. These additions do not rewrite the historical inventory counts below. The former unpositioned BR-M525 reference now has an explicitly sourced Front basis with factory pads and fixing bolts.
+
 The [30 December cantilever review](shimano-cantilever-pair-weights.md) fills the existing **BR-M900 (340 g)** and **BR-M560 (360 g)** gaps and adds the missing **BR-M737 (364 g)**. Explicit front/rear set labels and complete factory assembly evidence qualify those references. The original audit counts and missing-record lists below remain historical.
 
 The [24 December caliper follow-up](shimano-road-caliper-details-and-weight-bases.md) resolves **BR-7900 at 293 g** and **BR-6700 at 317 g**, using the published figures unchanged and explicitly inferred pair bases approved by the owner. The earlier missing-record counts and lists below remain historical snapshots.

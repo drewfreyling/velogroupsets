@@ -1,5 +1,7 @@
 # Disc brakes
 
+The [30 December period brake review](shimano-2005-2006-brake-weights.md) fills the existing BR-M525 front reference at **219 g** and adds BR-M765 at **353 g per complete pair** with resin pads, fixing bolts and adapters. The source's BR-M525 rear figure remains in its positional weight notes without an inferred pair total. Existing BR-M965 position records are preserved, with no duplicate model added.
+
 The catalogue distinguishes three assemblies. Existing `brake-calipers` records and URLs remain unchanged for rim brakes. The new types are additive to the v1 API and use the shared component-type schema for search, groupset sections and API labels.
 
 | Type | Assembly | Required identity/configuration, including unknown weights |

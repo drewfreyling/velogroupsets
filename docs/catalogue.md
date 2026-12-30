@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [2005–2006 Shimano brake review](shimano-2005-2006-brake-weights.md) fills BR-M525's 219 g front reference and adds BR-M765 at 353 g per pair and BR-M760 at 502 g per pair. Published pad, bolt and adapter configurations stay explicit, with one record per added model. Totals become 367 groupsets and 3,227 components without schema changes.
+
 The [Shimano cantilever review](shimano-cantilever-pair-weights.md) fills BR-M900 at 340 g and BR-M560 at 360 g, and adds the missing BR-M737 at 364 g. Each is an explicitly published front/rear set with documented factory shoes and fixing hardware. Existing specifications and ambiguous single-wheel figures are preserved; totals become 367 groupsets and 3,225 components using the existing schema.
 
 The [NX controls / RED Yaw review](sram-nx-controls-red-yaw-weights.md) fills the original NX eleven-speed trigger at 142 g and FD-RED-B1 at 74 g braze-on, and adds the missing NX eleven-speed Grip Shift at 144 g. The two single rear controls and separately listed RED chain spotter are qualified explicitly. Existing specifications and unresolved weights are preserved; totals become 367 groupsets and 3,224 components without schema changes.

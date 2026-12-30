@@ -1,5 +1,7 @@
 # Brake calipers
 
+The [2005–2006 brake review](shimano-2005-2006-brake-weights.md) adds the missing **BR-M760 V-brake pair at 502 g**, explicitly published as F&R, with standard S70C cartridge shoes and mounting hardware. Its hydraulic BR-M765 counterpart remains a separate disc-caliper type and reference.
+
 The [30 December Shimano cantilever review](shimano-cantilever-pair-weights.md) fills BR-M900 at **340 g** and BR-M560 at **360 g**, and adds BR-M737 at **364 g**. Each source explicitly identifies a front/rear set; the factory assembly evidence qualifies the standard shoes and mounting bolts under the existing weight contract.
 
 The [24 December alternative-caliper review](shimano-road-seatpost-alternative-calipers.md) adds the BR-R560 short-reach and BR-R450 long-reach model pairs, fills seven BR-R650 construction fields and documents four earlier road-range memberships. The reviewed new-model weight cells are blank, so their weights remain unknown.

@@ -8,8 +8,8 @@
   ],
   "type": "disc-brake-caliper",
   "model_number": "BR-M525",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the combination chart identifies the caliper and mounting configuration but does not publish a position-specific weight including pads and mounting bolts.",
+  "weight_g": 219,
+  "weight_description": "Manufacturer-listed 219 g for the front BR-M525 hydraulic caliper in the International Standard reference configuration, including its complete factory pad assembly and fixing bolts. The 2005 dealer table (PDF p. 169 / printed p. 181) explicitly separates front 219 g from rear 224 g under the with-fixing-bolts caliper heading; the selected weight is the front reference, not a pair total. The weight row does not identify the weighed pad compound. Lever, hose and rotor are separate table rows and are excluded. The rear 224 g figure is retained here as a separate source reference, without summing, doubling or creating a duplicate model record.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2003_Shimano_STI.pdf#page=56",
     "title": "Shimano 2003 STI technical manual, PDF page 56 / printed page 55: named XTR / XT / Deore hydraulic-disc combination chart: exact caliper codes and mounting/position conditions",
@@ -25,13 +25,29 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=44",
       "title": "Shimano 2005 specification archive, dated 1 March 2004, PDF / printed page 44: exact BR-M525 column explicitly marks Opposed 2-Piston; hydraulic actuation and model-specific mount reference",
       "retrieved_on": "2026-12-07"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=169",
+      "title": "Shimano 2005 Trade Sales Support Manual, PDF p. 169 / printed p. 181: exact Deore BR-M525 caliper column, front 219 g / rear 224 g with fixing bolts; complete factory-caliper reference, pad compound not selected by the weight row"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=44",
+      "title": "Shimano 2005 specification archive, dated 1 March 2004, PDF/printed p. 44: exact BR-M525 complete hydraulic two-piston caliper, factory pad assembly and International Standard front/rear mounting reference"
     }
   ],
   "specifications": {
-    "weight_basis": "Single",
+    "weight_basis": "Front",
     "actuation": "Hydraulic",
     "mount": "International Standard",
     "piston_count": 2,
-    "mounting_note": "Selected International Standard front/rear reference; the manufacturer also lists a front post-mount option."
+    "mounting_note": "Selected International Standard front/rear reference; the manufacturer also lists a front post-mount option.",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "includes_lever": false,
+    "includes_hose": false,
+    "includes_rotor": false,
+    "pad_reference": "Complete factory pad assembly; weighed compound not selected in the weight row",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2005 Trade Sales Support Manual"
   }
 }
