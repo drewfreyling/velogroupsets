@@ -21,7 +21,7 @@ The exact front/rear exploded views linked on each record establish the complete
 
 The chosen mount describes the **International Standard adapter assembly**. The same caliper body also supports post mounting, but the adapter-inclusive mass is not assigned to a bare post-mount configuration. The weight tables do not select an adapter diameter, so none is inferred from optional service-drawing adapters. Front/rear IDs distinguish the sourced assemblies while retaining the actual manufacturer model numbers **BR-M601** and **BR-M585**; no manufacturer positional suffix is invented.
 
-BR-M535’s 180 g front / 185 g rear values remain outside this pass: its table lists International Standard and post-mount options without selecting adapter inclusion for the weighed reference. A neighboring model’s adapter statement is not transferred.
+BR-M535’s 180 g front / 185 g rear values remained outside this initial pass: its table lists International Standard and post-mount options, and the weighed adapter reference had not been established. The [30 December follow-up](shimano-xt-vbrake-rotor-weights.md#br-m535-mounting-reference) reviews the caliper-weight footnotes across the 2006 and 2008 spreads together with the matching factory drawing, qualifying the front IS-adapter assembly at 180 g. A neighboring model’s adapter statement is not transferred.
 
 ## Rotor identity and hardware
 

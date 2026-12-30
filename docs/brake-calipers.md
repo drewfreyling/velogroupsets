@@ -1,5 +1,7 @@
 # Brake calipers
 
+The [BR-M770 review](shimano-xt-vbrake-rotor-weights.md#br-m770-pair-interpretation) adds its published **350 g** reference as a complete factory V-brake pair. The pair basis is explicitly inferred from Shimano's 152 g reduction claim and the preceding BR-M760's published 502 g F&R reference; the numeric weight is printed unchanged.
+
 The [2005–2006 brake review](shimano-2005-2006-brake-weights.md) adds the missing **BR-M760 V-brake pair at 502 g**, explicitly published as F&R, with standard S70C cartridge shoes and mounting hardware. Its hydraulic BR-M765 counterpart remains a separate disc-caliper type and reference.
 
 The [30 December Shimano cantilever review](shimano-cantilever-pair-weights.md) fills BR-M900 at **340 g** and BR-M560 at **360 g**, and adds BR-M737 at **364 g**. Each source explicitly identifies a front/rear set; the factory assembly evidence qualifies the standard shoes and mounting bolts under the existing weight contract.

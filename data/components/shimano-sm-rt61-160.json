@@ -1,0 +1,47 @@
+{
+  "id": "shimano-sm-rt61-160",
+  "slug": "sm-rt61-160",
+  "name": "Deore 160 mm six-bolt rotor",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-m510"
+  ],
+  "type": "disc-brake-rotor",
+  "model_number": "SM-RT61",
+  "weight_g": 160,
+  "weight_description": "Manufacturer-listed 160 g for one SM-RT61 160 mm six-bolt rotor including its rotor-fixing bolts. The exact 2008 Trade Support Manual column (PDF/printed p. 193) lists 160 mm, six-bolt mounting and 160 g under Average Weight (w/fixing bolts). The 2006 edition p. 185 and 2005 edition PDF p. 169 / printed p. 181 repeat 160 g with fixing bolts. The manufacturer exploded view identifies the 160 mm rotor unit and six fixing bolts/plates separately from the caliper, lever and hose. The 2005 Deore M510 inventory explicitly names SM-RT61. No caliper or hydraulic-system mass is included, and no hardware adjustment is made.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/BR-M525-F-2092/EV-BR-M525-F-2092E.pdf",
+    "title": "Shimano EV-BR-M525-F-2092E, revision 0810-2092E, p. 1: SM-RT61 160 mm disc rotor unit, item 33, and six rotor-fixing bolts/plates, items 34–36, separate from caliper, lever and hose"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BR-M525-F-2092/EV-BR-M525-F-2092E.pdf",
+      "title": "Shimano EV-BR-M525-F-2092E, revision 0810-2092E, p. 1: SM-RT61 160 mm disc rotor unit, item 33, and six rotor-fixing bolts/plates, items 34–36, separate from caliper, lever and hose"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=87",
+      "title": "Shimano 2005 Trade Sales Support Manual, PDF p. 87 / printed p. 99: Deore M510 inventory explicitly includes SM-RT61 disc rotor with separately named BR-M525 caliper and SM-BH59 hose"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=169",
+      "title": "Shimano 2005 Trade Sales Support Manual, PDF p. 169 / printed p. 181: exact SM-RT61 column, 160 mm diameter, 44 mm PCD and 160 g under the rotor with-fixing-bolts heading"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=185",
+      "title": "Shimano 2006 Trade Sales Support Manual, PDF/printed p. 185: BR-M535 hydraulic two-piston caliper, front 180 g / rear 185 g with fixing bolts; SM-RT61 160 mm / 44 mm PCD / 160 g with fixing bolts"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=193",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed p. 193: BR-M535 front 180 g / rear 185 g under the with-fixing-bolts heading, continuing the International Standard footnote from p. 192; SM-RT61 160 mm / six-bolt / 160 g under the rotor with-fixing-bolts heading"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "diameter_mm": 160,
+    "mount": "6-bolt",
+    "includes_mounting_hardware": true,
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2008 Trade Support Manual"
+  }
+}
