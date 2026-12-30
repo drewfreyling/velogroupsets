@@ -1,5 +1,7 @@
 # Disc brakes
 
+The [XTR / XT / SLX caliper review](shimano-xtr-xt-slx-caliper-pair-weights.md) adds **BR-M985 at 190 g**, **BR-M987 at 186 g**, **BR-M785 at 262 g** and **BR-M666 at 260 g**, each an explicitly published complete front/rear caliper pair with factory pads and fixing bolts. The references identify resin-pad fin configuration and retain the source's unspecified adapter allowance.
+
 The [Deore caliper / rotor follow-up](shimano-xt-vbrake-rotor-weights.md) adds **BR-M535 at 180 g front**, including its IS adapter, pads and fixing bolts, and **SM-RT61 at 160 g** for the 160 mm six-bolt rotor including fixing bolts. The rear caliper's published 185 g remains in the single model record's description; neither weight includes a hydraulic system.
 
 The [30 December period brake review](shimano-2005-2006-brake-weights.md) fills the existing BR-M525 front reference at **219 g** and adds BR-M765 at **353 g per complete pair** with resin pads, fixing bolts and adapters. The source's BR-M525 rear figure remains in its positional weight notes without an inferred pair total. Existing BR-M965 position records are preserved, with no duplicate model added.

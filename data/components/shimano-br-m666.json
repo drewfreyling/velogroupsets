@@ -1,0 +1,48 @@
+{
+  "id": "shimano-br-m666",
+  "slug": "br-m666",
+  "name": "SLX post-mount hydraulic disc-brake caliper pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-slx-m660"
+  ],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-M666",
+  "weight_g": 260,
+  "weight_description": "Manufacturer-listed 260 g for the complete front/rear BR-M666 post-mount caliper pair with resin pads with radiator fins. The exact SLX BR-M666 column in the 2012 Trade Sales Manual (PDF/printed p. 251) explicitly lists 260 g F&R with resin pads and radiator fins. BR-M675 is a different later model and its weight is not transferred. Includes the complete factory pads and caliper-fixing bolts identified by the matching factory documents, following the factory-caliper weight convention. The weighed fixing-bolt lengths and any adapter allowance are not identified; optional IS adapters are separate service parts and no adapter or hardware mass is added or deducted. Lever, hose and rotor are separate assemblies and excluded. The published pair total is not split into estimated position weights.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=38",
+    "title": "Shimano 2012 specification archive, 1 February 2011, PDF p. 38 / printed p. 37: exact BR-M985, BR-M785 and BR-M666 hydraulic two-piston post-mount calipers, factory pad alternatives, mineral oil and separate controls, hoses and rotors"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=38",
+      "title": "Shimano 2012 specification archive, 1 February 2011, PDF p. 38 / printed p. 37: exact BR-M985, BR-M785 and BR-M666 hydraulic two-piston post-mount calipers, factory pad alternatives, mineral oil and separate controls, hoses and rotors"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BR-M666-F-3201/EV-BR-M666-F-3201B.pdf",
+      "title": "Shimano EV-BR-M666-F-3201B: exact BR-M666 factory caliper assembly, resin pad alternatives, springs and caliper-fixing hardware; adapter/rotor/hose parts separately identified"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=251",
+      "title": "Shimano 2012 Trade Sales Manual, PDF/printed p. 251: exact XTR BR-M985 190 g F&R resin / 220 g F&R finned resin, Deore XT BR-M785 262 g F&R finned resin and SLX BR-M666 260 g F&R finned resin; post-mount calipers, separate levers, hoses and rotors"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Hydraulic",
+    "mount": "Post mount",
+    "piston_count": 2,
+    "fluid_type": "SHIMANO mineral oil",
+    "recommended_lever_model": "BL-M666",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "includes_lever": false,
+    "includes_hose": false,
+    "includes_rotor": false,
+    "pad_reference": "Resin pads with radiator fins; exact weighed pad revision not selected",
+    "adapter_reference": "Post-mount caliper reference; weight row does not identify an adapter allowance",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2012 Trade Sales Manual"
+  }
+}

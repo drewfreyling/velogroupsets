@@ -1,0 +1,56 @@
+{
+  "id": "shimano-br-m785",
+  "slug": "br-m785",
+  "name": "Deore XT post-mount hydraulic disc-brake caliper pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m780"
+  ],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-M785",
+  "weight_g": 262,
+  "weight_description": "Manufacturer-listed 262 g for the complete front/rear BR-M785 post-mount caliper pair with resin pads with radiator fins. The 2013–2014 specification handbook v1.8 (25 October 2013, PDF p. 35 / printed p. 32) explicitly lists 262 g F&R with resin pads and radiator fins. The 2012 dealer table p. 251 gives the same configuration and figure. The later 2014–2015 handbook v2.0 p. 44 retains BR-M785 but leaves its weight blank, so it supplies no replacement mass. Includes the complete factory pads and caliper-fixing bolts identified by the matching factory documents, following the factory-caliper weight convention. The weighed fixing-bolt lengths and any adapter allowance are not identified; optional IS adapters are separate service parts and no adapter or hardware mass is added or deducted. Lever, hose and rotor are separate assemblies and excluded. The published pair total is not split into estimated position weights.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=35",
+    "title": "Shimano 2013–2014 specifications v1.8, 25 October 2013, PDF p. 35 / printed p. 32: exact BR-M985 190 g F&R resin / 220 g F&R finned resin, BR-M987 186 g F&R resin and BR-M785 262 g F&R finned resin; factory pads, post mounts, two pistons and caliper-fixing hardware"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=35",
+      "title": "Shimano 2013–2014 specifications v1.8, 25 October 2013, PDF p. 35 / printed p. 32: exact BR-M985 190 g F&R resin / 220 g F&R finned resin, BR-M987 186 g F&R resin and BR-M785 262 g F&R finned resin; factory pads, post mounts, two pistons and caliper-fixing hardware"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BR-M785-F-3161/EV-BR-M785-F-3161C.pdf",
+      "title": "Shimano EV-BR-M785-F-3161C: exact BR-M785 factory caliper assembly, resin pad alternatives, springs and caliper-fixing hardware; adapter/rotor/hose parts separately identified"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=251",
+      "title": "Shimano 2012 Trade Sales Manual, PDF/printed p. 251: exact XTR BR-M985 190 g F&R resin / 220 g F&R finned resin, Deore XT BR-M785 262 g F&R finned resin and SLX BR-M666 260 g F&R finned resin; post-mount calipers, separate levers, hoses and rotors"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Line-up_chart_all_v019_en.pdf#page=7",
+      "title": "Shimano 2013–2014 line-up v1.9, 13 December 2013, PDF p. 7 / printed p. 5: Deore XT M780-family inventory explicitly lists BR-M785"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=44",
+      "title": "Shimano 2014–2015 specifications v2.0, 5 December 2014, PDF p. 44 / printed p. 41: BR-M785 factory caliper/pad/fixing-hardware column retained with a blank weight cell"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Hydraulic",
+    "mount": "Post mount",
+    "piston_count": 2,
+    "fluid_type": "SHIMANO mineral oil",
+    "recommended_lever_model": "BL-M785 / BL-T785",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "includes_lever": false,
+    "includes_hose": false,
+    "includes_rotor": false,
+    "pad_reference": "Resin pads with radiator fins; exact weighed pad revision not selected",
+    "adapter_reference": "Post-mount caliper reference; weight row does not identify an adapter allowance",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2013–2014 specifications v1.8, 25 October 2013"
+  }
+}

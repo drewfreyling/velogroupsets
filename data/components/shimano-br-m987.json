@@ -1,0 +1,48 @@
+{
+  "id": "shimano-br-m987",
+  "slug": "br-m987",
+  "name": "XTR post-mount hydraulic disc-brake caliper pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m980"
+  ],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-M987",
+  "weight_g": 186,
+  "weight_description": "Manufacturer-listed 186 g for the complete front/rear BR-M987 post-mount caliper pair with resin pads without radiator fins. The 2013–2014 specification handbook v1.8 (25 October 2013, PDF p. 35 / printed p. 32) explicitly lists 186 g F&R with resin pads. This is the distinct BR-M987 caliper, not BR-M985 or a complete hydraulic kit. Includes the complete factory pads and caliper-fixing bolts identified by the matching factory documents, following the factory-caliper weight convention. The weighed fixing-bolt lengths and any adapter allowance are not identified; optional IS adapters are separate service parts and no adapter or hardware mass is added or deducted. Lever, hose and rotor are separate assemblies and excluded. The published pair total is not split into estimated position weights.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=35",
+    "title": "Shimano 2013–2014 specifications v1.8, 25 October 2013, PDF p. 35 / printed p. 32: exact BR-M985 190 g F&R resin / 220 g F&R finned resin, BR-M987 186 g F&R resin and BR-M785 262 g F&R finned resin; factory pads, post mounts, two pistons and caliper-fixing hardware"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=35",
+      "title": "Shimano 2013–2014 specifications v1.8, 25 October 2013, PDF p. 35 / printed p. 32: exact BR-M985 190 g F&R resin / 220 g F&R finned resin, BR-M987 186 g F&R resin and BR-M785 262 g F&R finned resin; factory pads, post mounts, two pistons and caliper-fixing hardware"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BR-M987-3614/EV-BR-M987-3614.pdf",
+      "title": "Shimano EV-BR-M987-3614: exact BR-M987 factory caliper assembly, resin pad alternatives, springs and caliper-fixing hardware; adapter/rotor/hose parts separately identified"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Line-up_chart_all_v019_en.pdf#page=4",
+      "title": "Shimano 2013–2014 line-up v1.9, 13 December 2013, PDF p. 4 / printed p. 2: XTR M980-family inventory explicitly lists BR-M987 separately from BR-M985"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Hydraulic",
+    "mount": "Post mount",
+    "piston_count": 2,
+    "fluid_type": "SHIMANO mineral oil",
+    "recommended_lever_model": "BL-M987",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "includes_lever": false,
+    "includes_hose": false,
+    "includes_rotor": false,
+    "pad_reference": "Resin pads without radiator fins; exact weighed pad revision not selected",
+    "adapter_reference": "Post-mount caliper reference; weight row does not identify an adapter allowance",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2013–2014 specifications v1.8, 25 October 2013"
+  }
+}
