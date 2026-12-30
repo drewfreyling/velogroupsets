@@ -74,7 +74,7 @@ Crank weights identify arm length and chainrings and exclude the bottom bracket.
 
 Published average weights can differ between specification editions. Each numeric weight cites the edition and reference configuration used; values from different editions have not been averaged. Unknown rear-derailleur capacity limits remain null and display as unsourced. On 9 December 2026, RD-7800's SS reference was corrected to the **16T maximum front chainring difference** explicitly listed in the [2008 specification handbook, PDF/printed page 97](https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=97), in the same table as RD-6600 SS. The table is dated 12 February 2007, and the 2008 consumer catalogue corroborates 16T. SI-5V50E's differing 14T figure remains documented in the record's capacity note and citations. The distinct GS reference and all other limits are unchanged.
 
-Still to add: further early track parts, additional cage/mount/chainring/cassette variants, and missing configurations or weights. Brake calipers now have [initial records and documented gaps](brake-calipers.md); chains, fixed track sprockets, batteries and complete wheelsets are outside the current component taxonomy. Their omission does not imply they were absent from a groupset.
+Still to add: further early track parts, additional cage/mount/chainring/cassette variants, and missing configurations or weights. Brake calipers now have [initial records and documented gaps](brake-calipers.md), and [chains](chains.md) have their own component type. Fixed track sprockets, batteries and complete wheelsets remain outside the current component taxonomy. Their omission does not imply they were absent from a groupset.
 
 Standalone brake-lever models and their source limitations are documented in the [brake-lever source notes](brake-levers.md). Integrated shift/brake controls remain in the Shifters category.
 
@@ -91,6 +91,8 @@ The [146-record component weight review](shimano-component-weights.md) adds ten 
 The [Shimano component coverage audit](shimano-component-coverage.md) adds the original-family hub using a later period catalogue reference. This does not date it to the 1973 launch, and its skewer-free weight remains unknown.
 
 ## 1981 catalogue follow-up
+
+The [7500 inventory audit](dura-ace-7500-audit.md) fills 39 missing specifications across the existing FC-7500, shared BB-7500 and front/rear HB-7520 records. It confirms HP-7500's existing details and the 240/313 g hub references, while documenting the SS-7500 fixed sprockets, fork ends and unresolved crank/BB/headset weights without schema changes.
 
 The [1981 review](shimano-1981.md) adds early track hubs and EX calipers/freehubs, corrects Dura-Ace 10 to the explicitly documented track category, and records the remaining numbered original-family document gaps.
 

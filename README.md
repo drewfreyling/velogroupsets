@@ -31,6 +31,8 @@ The component types are Crankset, Bottom Bracket, Front Derailleur, Rear Deraill
 
 [Chains](docs/chains.md) have sourced groupset memberships, speed ratings and weights qualified by their reference link count. Shared chains have one canonical record across groupsets.
 
+The [Dura-Ace Track 7500 audit](docs/dura-ace-7500-audit.md) fills missing crank, bottom-bracket and hub specifications and documents the remaining fixed-sprocket and weight gaps, using the existing schema.
+
 [Brake calipers](docs/brake-calipers.md) support sourced front/rear pair weights or separate front and rear weights in one model record, including pads and mounting bolts. Unknown weights remain explicit.
 
 [Disc brakes](docs/disc-brakes.md) distinguish calipers, diameter-specific rotors and complete hydraulic systems. Their weights identify the actual included hardware; a complete system weight is never presented as a caliper weight. The [MTB inventory review](docs/mtb-inventory-review.md) documents the expanded Shimano inventories, Eagle AXS controls and newly sourced crank references.

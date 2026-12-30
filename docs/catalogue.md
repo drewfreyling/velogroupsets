@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [Dura-Ace Track 7500 audit](dura-ace-7500-audit.md) fills 39 missing crank, bottom-bracket and hub specification entries across four existing records. It confirms the five-record inventory and existing hub weights, and documents the missing SS-7500 fixed sprockets and fork ends that the current component types cannot represent. Weights, identities and schemas are preserved.
+
 The [SX 5 / SX 4 review](sram-sx4-sx5-mtb-ranges.md) adds two missing SRAM MTB ranges with seven sourced component configurations. Both Long rear derailleurs weigh 309 g; SX 4 control-pair sums are 174 g for Half Pipe twist and 260 g for Uni-Lever triggers. Medium-cage and SX 5 control weights stay unknown. The 2005 reference year follows the manufacturer's explicit publication date. Totals become 369 groupsets and 3,253 components without schema changes.
 
 The [Saint / SLX hub review](shimano-saint-slx-hub-weights.md) adds FH-M815 at 367 g and FH-M810 at 355 g with the manufacturer's axle/QR exclusions, plus HB-M810 and HB-M667 at 225 g each without QR. The SLX front weight explicitly excludes its lockring; the Saint front row leaves lockring inclusion unspecified. Four unique model additions bring the catalogue to 367 groupsets and 3,246 components, preserving earlier data and existing schemas.

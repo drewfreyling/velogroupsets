@@ -25,11 +25,48 @@
       "url": "https://drive.google.com/file/d/1nhlBEB76WGQO9qj5PtkOyTIPzvBFie6V/view",
       "title": "Original Shimano Bicycle System Components 1981, PDF page 29: FC-7500 group membership and published reference configuration",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Original Shimano Bicycle System Components, April 1982, PDF page 26 / printed page 23: FC-7500 single-chainring construction, 45–52T complete-crank options, standard/by-request arm lengths, chain and pedal threads, BB-7500 spindle/shell pairings and A/B service-ring sizes",
+      "retrieved_on": "2026-12-30"
     }
   ],
   "specifications": {
     "chainring_count": 1,
     "chain_pitch_mm": 12.7,
-    "includes_bottom_bracket": false
+    "includes_bottom_bracket": false,
+    "front_speeds": 1,
+    "available_crank_lengths_mm": [
+      165,
+      167.5,
+      170,
+      172.5,
+      175
+    ],
+    "available_chainring_combinations": [
+      "45T",
+      "46T",
+      "47T",
+      "48T",
+      "49T",
+      "50T",
+      "51T",
+      "52T"
+    ],
+    "chainring_configuration_note": "The complete-chainwheel specification lists 45–52T. The replacement-parts table separately lists A-type rings from 44–55T and B-type rings from 45–55T; the extra service-ring sizes are not presented as standard complete-crank configurations.",
+    "crank_type": "Cotterless",
+    "crank_material": "Anodized light alloy",
+    "chainring_material": "Anodized light alloy",
+    "chain_size": "1/2 × 1/8 inch",
+    "pedal_thread": "BC 9/16 inch × 20 TPI",
+    "bottom_bracket_model": "BB-7500",
+    "bottom_bracket_reference": "68 mm shell: 107 mm spindle; 70 mm shell: 109 mm spindle",
+    "available_bottom_bracket_cup_threads": [
+      "English 1.37 inch × 24 TPI",
+      "French 35 × 1.0 mm",
+      "Italian 36 mm × 24 TPI"
+    ],
+    "specification_reference_note": "165, 170 and 175 mm arms are standard catalogue options; 167.5 and 172.5 mm are available by request. No bolt-circle diameter or configuration-specific crankset weight is printed on the reviewed pages."
   }
 }

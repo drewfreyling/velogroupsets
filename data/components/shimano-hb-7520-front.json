@@ -25,11 +25,33 @@
       "url": "https://drive.google.com/file/d/1nhlBEB76WGQO9qj5PtkOyTIPzvBFie6V/view",
       "title": "Original Shimano Bicycle System Components 1981, PDF page 29: HB-7520 group membership and published reference configuration",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Original Shimano Bicycle System Components, April 1982, PDF page 27 / printed page 24: HB-7520 front 240 g, rear 313 g including lockring; anodized light-alloy shells, 28/32/36-hole options, rear 110/120 mm spacing and sprocket/lockring threads",
+      "retrieved_on": "2026-12-30"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HB-7520-0133/EV-HB-7520-0133B.pdf",
+      "title": "Shimano HB-7520 exploded view EV-0133B: large-flange front/rear track hubs, loose-ball sizes, M9 × 142 mm front axle and 110 mm/M10 × 156 mm or 120 mm/M10 × 164 mm rear assemblies",
+      "retrieved_on": "2026-12-30"
     }
   ],
   "specifications": {
     "axle_type": "Solid, nut-fastened",
-    "over_locknut_dimension_mm": 100
+    "over_locknut_dimension_mm": 100,
+    "flange_type": "Large flange",
+    "spoke_hole_options": [
+      28,
+      32,
+      36
+    ],
+    "hub_shell_material": "Anodized light alloy",
+    "ball_race_finish": "Super polished",
+    "bearing_type": "Loose balls",
+    "bearing_ball_size": "3/16 inch",
+    "axle_thread": "M9",
+    "axle_length_mm": 142
   },
   "weight_excludes_skewers": true
 }
