@@ -3,9 +3,7 @@
   "slug": "gx-11-speed-grip-shift",
   "name": "GX eleven-speed right-hand grip shift shifter",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-gx-11-speed"
-  ],
+  "groupset_ids": ["sram-gx-11-speed"],
   "type": "shifters",
   "model_number": "GX X-ACTUATION Grip Shift",
   "weight_g": 144,

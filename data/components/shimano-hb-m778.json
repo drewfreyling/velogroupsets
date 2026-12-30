@@ -3,9 +3,7 @@
   "slug": "hb-m778",
   "name": "Deore XT 15 mm Center Lock front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m770"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m770"],
   "type": "front-hub",
   "model_number": "HB-M778",
   "weight_g": 169,
@@ -29,15 +27,8 @@
     "axle_type": "15 mm through axle",
     "rotor_mount": "Center Lock",
     "over_locknut_dimension_mm": 100,
-    "spoke_hole_options": [
-      32,
-      36
-    ],
-    "weight_exclusions": [
-      "Quick release",
-      "Fork through axle",
-      "Disc brake rotor lock ring"
-    ],
+    "spoke_hole_options": [32, 36],
+    "weight_exclusions": ["Quick release", "Fork through axle", "Disc brake rotor lock ring"],
     "weight_source_type": "Manufacturer-listed",
     "weight_reference_edition": "2009 Trade Sales Support Manual",
     "includes_rotor_lockring": false

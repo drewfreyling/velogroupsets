@@ -2,11 +2,11 @@
 
 Reviewed on **21 December 2026** against the original manufacturer handbooks and matching assembly drawings. Two existing null weights are filled and the omitted FD-M9070 double model is added to the existing XTR Di2 M9050 group. Existing positive weights, identities, memberships, specification values and primary technical documents are preserved. No schema fields are added.
 
-| Model | Weight | Reference configuration | Manufacturer weight source |
-| --- | ---: | --- | --- |
-| [FD-M9050](../data/components/shimano-fd-m9050.json) | 125 g | XTR Di2 3×11-speed, direct type with fixing bolt | 2017–2018 specification handbook, PDF 227 / printed 224 |
-| [FD-M9070](../data/components/shimano-fd-m9070.json) | 112 g | XTR Di2 2×11-speed, direct type with fixing bolt | Same exact model table |
-| [FD-M8070](../data/components/shimano-fd-m8070.json) | 134 g | Deore XT Di2 2×11-speed, direct type with fixing screw | 2025–2026 specification handbook, PDF 11 / printed 8 |
+| Model                                                | Weight | Reference configuration                                | Manufacturer weight source                              |
+| ---------------------------------------------------- | -----: | ------------------------------------------------------ | ------------------------------------------------------- |
+| [FD-M9050](../data/components/shimano-fd-m9050.json) |  125 g | XTR Di2 3×11-speed, direct type with fixing bolt       | 2017–2018 specification handbook, PDF 227 / printed 224 |
+| [FD-M9070](../data/components/shimano-fd-m9070.json) |  112 g | XTR Di2 2×11-speed, direct type with fixing bolt       | Same exact model table                                  |
+| [FD-M8070](../data/components/shimano-fd-m8070.json) |  134 g | Deore XT Di2 2×11-speed, direct type with fixing screw | 2025–2026 specification handbook, PDF 11 / printed 8    |
 
 ## Weight and mount evidence
 

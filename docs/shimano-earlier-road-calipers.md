@@ -6,23 +6,23 @@ Original manufacturer tables were checked in rendered PDFs. New direct-mount pos
 
 ## Added models
 
-| Model | Weight | Basis | Primary manufacturer specification |
-| --- | ---: | --- | --- |
-| [BR-9000](../data/components/shimano-br-9000.json) | 297 g | Pair | [2017, PDF p. 149](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=149) |
-| [BR-9010-F](../data/components/shimano-br-9010-f.json) | 153 g | Front | [2017, PDF p. 149](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=149) |
-| [BR-9010-R](../data/components/shimano-br-9010-r.json) | 127 g | Rear | [2017, PDF p. 150](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=150) |
-| [BR-9010-RS](../data/components/shimano-br-9010-rs.json) | 149 g | Rear | [2017, PDF p. 150](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=150) |
-| [BR-5810-F](../data/components/shimano-br-5810-f.json) | 174 g | Front | [2017, PDF p. 152](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=152) |
-| [BR-5810-R](../data/components/shimano-br-5810-r.json) | 176 g | Rear | [2017, PDF p. 152](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=152) |
-| [BR-5810-RS](../data/components/shimano-br-5810-rs.json) | 175 g | Rear | [2017, PDF p. 152](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=152) |
-| [BR-5710-F](../data/components/shimano-br-5710-f.json) | 189 g | Front | [2013, PDF p. 89](https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=89) |
-| [BR-5710-R](../data/components/shimano-br-5710-r.json) | 177 g | Rear | [2013, PDF p. 89](https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=89) |
-| [BR-7900](../data/components/shimano-br-7900.json) | Not yet sourced | Pair | [2011, PDF p. 90](https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=90) |
-| [BR-4600](../data/components/shimano-br-4600.json) | Not yet sourced | Pair | [2014, PDF p. 118](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=118) |
-| [BR-3500](../data/components/shimano-br-3500.json) | Not yet sourced | Pair | [2014, PDF p. 118](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=118) |
-| [BR-2400](../data/components/shimano-br-2400.json) | Not yet sourced | Pair | [2014, PDF p. 118](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=118) |
-| [BR-R451](../data/components/shimano-br-r451.json) | Not yet sourced | Pair | [2017, PDF p. 152](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=152) |
-| [BR-R650](../data/components/shimano-br-r650.json) | Not yet sourced | Pair | [2017, PDF p. 151](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=151) |
+| Model                                                    |          Weight | Basis | Primary manufacturer specification                                                                                     |
+| -------------------------------------------------------- | --------------: | ----- | ---------------------------------------------------------------------------------------------------------------------- |
+| [BR-9000](../data/components/shimano-br-9000.json)       |           297 g | Pair  | [2017, PDF p. 149](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=149) |
+| [BR-9010-F](../data/components/shimano-br-9010-f.json)   |           153 g | Front | [2017, PDF p. 149](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=149) |
+| [BR-9010-R](../data/components/shimano-br-9010-r.json)   |           127 g | Rear  | [2017, PDF p. 150](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=150) |
+| [BR-9010-RS](../data/components/shimano-br-9010-rs.json) |           149 g | Rear  | [2017, PDF p. 150](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=150) |
+| [BR-5810-F](../data/components/shimano-br-5810-f.json)   |           174 g | Front | [2017, PDF p. 152](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=152) |
+| [BR-5810-R](../data/components/shimano-br-5810-r.json)   |           176 g | Rear  | [2017, PDF p. 152](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=152) |
+| [BR-5810-RS](../data/components/shimano-br-5810-rs.json) |           175 g | Rear  | [2017, PDF p. 152](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=152) |
+| [BR-5710-F](../data/components/shimano-br-5710-f.json)   |           189 g | Front | [2013, PDF p. 89](https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=89)   |
+| [BR-5710-R](../data/components/shimano-br-5710-r.json)   |           177 g | Rear  | [2013, PDF p. 89](https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=89)   |
+| [BR-7900](../data/components/shimano-br-7900.json)       | Not yet sourced | Pair  | [2011, PDF p. 90](https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=90)                 |
+| [BR-4600](../data/components/shimano-br-4600.json)       | Not yet sourced | Pair  | [2014, PDF p. 118](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=118) |
+| [BR-3500](../data/components/shimano-br-3500.json)       | Not yet sourced | Pair  | [2014, PDF p. 118](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=118) |
+| [BR-2400](../data/components/shimano-br-2400.json)       | Not yet sourced | Pair  | [2014, PDF p. 118](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=118) |
+| [BR-R451](../data/components/shimano-br-r451.json)       | Not yet sourced | Pair  | [2017, PDF p. 152](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=152) |
+| [BR-R650](../data/components/shimano-br-r650.json)       | Not yet sourced | Pair  | [2017, PDF p. 151](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=151) |
 
 The nine known weights refer to **complete factory assemblies with standard R55C4 pads and mounting bolts**. The selected mounting-bolt/nut length is not identified. Under-bottom-bracket caliper references exclude the separate required SM-CB90 inline adjuster. No accessory weight is deducted to produce a caliper figure.
 

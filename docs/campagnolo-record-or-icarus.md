@@ -2,10 +2,10 @@
 
 Reviewed on **29 December 2026**. Adds **two eight-speed MTB ranges and 35 component records**, using existing fields and types. **Eight records are shared** between the two inventories. The catalogue now contains **eight manufacturers, 355 groupsets and 3,173 components**. All pre-existing catalogue records, weights and memberships are preserved.
 
-| Range | Recorded start | Listed models | Source |
-| --- | ---: | ---: | --- |
-| [Record OR 8-speed](../data/groupsets/campagnolo-record-or-8-speed.json) | 1991 | 22 | Original brochure scans 2–3 |
-| [Icarus 8-speed](../data/groupsets/campagnolo-icarus-8-speed.json) | 1991 | 21 | Original brochure scans 4–5 |
+| Range                                                                    | Recorded start | Listed models | Source                      |
+| ------------------------------------------------------------------------ | -------------: | ------------: | --------------------------- |
+| [Record OR 8-speed](../data/groupsets/campagnolo-record-or-8-speed.json) |           1991 |            22 | Original brochure scans 2–3 |
+| [Icarus 8-speed](../data/groupsets/campagnolo-icarus-8-speed.json)       |           1991 |            21 | Original brochure scans 4–5 |
 
 ## Publication date and provenance
 
@@ -23,16 +23,16 @@ Each range includes all three rear-derailleur cage models, fixed-clamp standard/
 
 The original plates explicitly share the following products:
 
-| Shared record | Manufacturer identity |
-| --- | --- |
-| [FD-01FOR](../data/components/campagnolo-fd-01for.json) | Fixed 28.6 mm clip-on front derailleur |
-| [FD-01TPOR](../data/components/campagnolo-fd-01tpor.json) | Fixed 28.6 mm top-pull front derailleur |
-| [BS-02IC CG](../data/components/campagnolo-bs-02ic-cg.json) | Icarus Bullet shifting-control pair |
-| [SL-02TB CG](../data/components/campagnolo-sl-02tb-cg.json) | Icarus thumb-shifter control pair |
-| [SP-IC](../data/components/campagnolo-sp-ic.json) | Icarus seatpost, selected 325 mm × 27.2 mm steel-stem configuration |
-| [CN-CA68S](../data/components/campagnolo-cn-ca68s.json) | Contax chain, listed at 116 supplied links and 6.85 mm width |
-| [CS-8S](../data/components/campagnolo-cs-8s.json) | Steel eight-speed cassette family |
-| [CS-8SR](../data/components/campagnolo-cs-8sr.json) | Super Record aluminum cassette family |
+| Shared record                                               | Manufacturer identity                                               |
+| ----------------------------------------------------------- | ------------------------------------------------------------------- |
+| [FD-01FOR](../data/components/campagnolo-fd-01for.json)     | Fixed 28.6 mm clip-on front derailleur                              |
+| [FD-01TPOR](../data/components/campagnolo-fd-01tpor.json)   | Fixed 28.6 mm top-pull front derailleur                             |
+| [BS-02IC CG](../data/components/campagnolo-bs-02ic-cg.json) | Icarus Bullet shifting-control pair                                 |
+| [SL-02TB CG](../data/components/campagnolo-sl-02tb-cg.json) | Icarus thumb-shifter control pair                                   |
+| [SP-IC](../data/components/campagnolo-sp-ic.json)           | Icarus seatpost, selected 325 mm × 27.2 mm steel-stem configuration |
+| [CN-CA68S](../data/components/campagnolo-cn-ca68s.json)     | Contax chain, listed at 116 supplied links and 6.85 mm width        |
+| [CS-8S](../data/components/campagnolo-cs-8s.json)           | Steel eight-speed cassette family                                   |
+| [CS-8SR](../data/components/campagnolo-cs-8sr.json)         | Super Record aluminum cassette family                               |
 
 Membership comes from those explicit group inventories rather than general compatibility or a family-name suffix. The separately coded Record OR/Icarus hubs, pedals, cranks and cantilever models retain their own identities. Icarus' separately catalogued brake levers carry the actual Centaur model names and codes. Those names are not used to add unreviewed memberships to the earlier January 1991 Centaur inventory.
 
@@ -40,11 +40,11 @@ Membership comes from those explicit group inventories rather than general compa
 
 The original [Record OR](https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_2.html) and [Icarus](https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_4.html) columns explicitly assign the same limits to their corresponding cage models:
 
-| Cage | Record OR | Icarus | Total capacity | Largest sprocket |
-| --- | --- | --- | ---: | ---: |
-| Short | RD-01OR | RD-01IC | 32T | 30T |
-| Medium | RD-02OR | RD-02IC | 38T | 32T |
-| Long | RD-03OR | RD-03IC | 44T | 32T |
+| Cage   | Record OR | Icarus  | Total capacity | Largest sprocket |
+| ------ | --------- | ------- | -------------: | ---------------: |
+| Short  | RD-01OR   | RD-01IC |            32T |              30T |
+| Medium | RD-02OR   | RD-02IC |            38T |              32T |
+| Long   | RD-03OR   | RD-03IC |            44T |              32T |
 
 All six records retain explicit null smallest-sprocket and maximum-front-difference fields. No missing limit is calculated from a cassette spread or from the documented total capacity. The manufacturer's short/medium/long labels are preserved without invented Shimano SS/GS codes.
 

@@ -3,9 +3,7 @@
   "slug": "st-gr6010-l-st-gr6010-r",
   "name": "ST-GR6010-L / ST-GR6010-R shifter pair",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-gr9"
-  ],
+  "groupset_ids": ["ltwoo-gr9"],
   "type": "shifters",
   "model_number": "ST-GR6010-L / ST-GR6010-R",
   "weight_g": 475,

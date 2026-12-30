@@ -3,9 +3,7 @@
   "slug": "bl-02ce-cg",
   "name": "Centaur brake-lever pair for Bullet controls",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-icarus-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-icarus-8-speed"],
   "type": "brake-levers",
   "model_number": "BL-02CE CG",
   "weight_g": null,

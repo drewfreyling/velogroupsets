@@ -3,9 +3,7 @@
   "slug": "gx-11-speed-trigger",
   "name": "GX eleven-speed right-hand trigger shifter",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-gx-11-speed"
-  ],
+  "groupset_ids": ["sram-gx-11-speed"],
   "type": "shifters",
   "model_number": "GX X-ACTUATION Trigger",
   "weight_g": 122,

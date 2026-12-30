@@ -3,9 +3,7 @@
   "slug": "br-5600",
   "name": "105 brake calipers (front and rear pair)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5600"
-  ],
+  "groupset_ids": ["shimano-105-5600"],
   "type": "brake-calipers",
   "model_number": "BR-5600",
   "weight_g": 359,

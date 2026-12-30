@@ -3,9 +3,7 @@
   "slug": "rd-l541-ss",
   "name": "Light Action L541 SS rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-light-action"
-  ],
+  "groupset_ids": ["shimano-light-action"],
   "type": "rear-derailleur",
   "model_number": "RD-L541-SS",
   "weight_g": 314,

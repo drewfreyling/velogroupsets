@@ -3,9 +3,7 @@
   "slug": "rd-xx-1-b1",
   "name": "XX1 Eagle 50T rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-xx1-eagle"
-  ],
+  "groupset_ids": ["sram-xx1-eagle"],
   "type": "rear-derailleur",
   "model_number": "RD-XX-1-B1",
   "weight_g": 264,

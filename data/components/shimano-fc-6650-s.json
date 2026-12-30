@@ -3,9 +3,7 @@
   "slug": "fc-6650-s",
   "name": "Ultegra ten-speed compact crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6600"
-  ],
+  "groupset_ids": ["shimano-ultegra-6600"],
   "type": "crankset",
   "model_number": "FC-6650-S",
   "weight_g": null,
@@ -34,16 +32,11 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      50,
-      34
-    ],
+    "chainrings_teeth": [50, 34],
     "front_speeds": 2,
     "rear_speeds": 10,
     "bolt_circle_diameter_mm": 110,
-    "available_chainring_combinations": [
-      "50/34T"
-    ],
+    "available_chainring_combinations": ["50/34T"],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "compatible_chain": "Super Narrow HG for 10-speed"
   }

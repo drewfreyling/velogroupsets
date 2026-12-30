@@ -3,9 +3,7 @@
   "slug": "bl-a550",
   "name": "RX100 aero brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rx100-a550"
-  ],
+  "groupset_ids": ["shimano-rx100-a550"],
   "type": "brake-levers",
   "model_number": "BL-A550",
   "weight_g": 252,
@@ -24,10 +22,7 @@
   ],
   "specifications": {
     "lever_style": "Aero",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "lever_stroke_mm": 84,
     "brake_system": "Super SLR",
     "compatibility_notes": "The 1989 dealer manual specifies BL-A550 with BR-A550 brakes and Shimano SLR outer cable as a set.",

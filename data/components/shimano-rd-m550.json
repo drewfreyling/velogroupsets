@@ -3,9 +3,7 @@
   "slug": "rd-m550",
   "name": "Deore LX rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m550"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m550"],
   "type": "rear-derailleur",
   "model_number": "RD-M550",
   "weight_g": null,

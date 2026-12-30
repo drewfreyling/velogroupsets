@@ -2,10 +2,10 @@
 
 Reviewed on **30 December 2026**. Adds **two missing MTB ranges**, **seven new component records** and **three sourced memberships on existing shared parts**, using existing fields and schemas. Each new range has **five listed components**. Existing weights, specifications, identities, primary documents and earlier citations are preserved. Totals become **eight manufacturers, 365 groupsets and 3,214 components**.
 
-| Range | Recorded year | Inventory |
-| --- | ---: | --- |
-| [3.0 eight-speed](../data/groupsets/sram-3-0-8-speed.json) | 2010 reference | Long rear derailleur; Comp Shorty, standard Shorty and Plus Half Pipe control pairs; shared high-clamp 3.0 front derailleur |
-| [X01 DH ten-speed](../data/groupsets/sram-x01-dh-10-speed.json) | 2014 introduction | Short/medium Exact Actuation rear derailleurs; one X0 right-hand ten-speed trigger; shared X01 DH crank and PC-1091 chain |
+| Range                                                           |     Recorded year | Inventory                                                                                                                   |
+| --------------------------------------------------------------- | ----------------: | --------------------------------------------------------------------------------------------------------------------------- |
+| [3.0 eight-speed](../data/groupsets/sram-3-0-8-speed.json)      |    2010 reference | Long rear derailleur; Comp Shorty, standard Shorty and Plus Half Pipe control pairs; shared high-clamp 3.0 front derailleur |
+| [X01 DH ten-speed](../data/groupsets/sram-x01-dh-10-speed.json) | 2014 introduction | Short/medium Exact Actuation rear derailleurs; one X0 right-hand ten-speed trigger; shared X01 DH crank and PC-1091 chain   |
 
 ## Manufacturer sources and range boundaries
 
@@ -17,13 +17,13 @@ The original **[2016 manufacturer range page 79](https://propartes.com/wp-conten
 
 ## 3.0 components and specifications
 
-| Component | Selected reference | Weight |
-| --- | --- | ---: |
-| [3.0 Long rear derailleur](../data/components/sram-3-0-2010-8-speed-long-rear-derailleur.json) | Eight-speed SRAM 1:1; **45T total / 34T largest / 11T smallest / 22T front difference** | Unknown |
-| [3.0 Comp Shorty pair](../data/components/sram-3-0-comp-2010-3x8-twist-pair.json) | Indexed **3×8**, **67 mm per control**, SRS release and standard steel cables | Unknown |
-| [3.0 Shorty pair](../data/components/sram-3-0-shorty-2010-3x8-twist-pair.json) | Indexed **3×8**, **64 mm per control**, die-drawn steel cables | 162 g per catalogue set |
-| [3.0 Plus Half Pipe pair](../data/components/sram-3-0-plus-2010-3x8-twist-pair.json) | Indexed **3×8**, **96 mm per control**, die-drawn steel cables | Unknown |
-| [Shared 3.0 front derailleur](../data/components/sram-3-0-high-clamp-front-derailleur.json) | Existing high-clamp triple assembly, now shared with X4, X3 and this 3.0 range | Unchanged unknown |
+| Component                                                                                      | Selected reference                                                                      |                  Weight |
+| ---------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | ----------------------: |
+| [3.0 Long rear derailleur](../data/components/sram-3-0-2010-8-speed-long-rear-derailleur.json) | Eight-speed SRAM 1:1; **45T total / 34T largest / 11T smallest / 22T front difference** |                 Unknown |
+| [3.0 Comp Shorty pair](../data/components/sram-3-0-comp-2010-3x8-twist-pair.json)              | Indexed **3×8**, **67 mm per control**, SRS release and standard steel cables           |                 Unknown |
+| [3.0 Shorty pair](../data/components/sram-3-0-shorty-2010-3x8-twist-pair.json)                 | Indexed **3×8**, **64 mm per control**, die-drawn steel cables                          | 162 g per catalogue set |
+| [3.0 Plus Half Pipe pair](../data/components/sram-3-0-plus-2010-3x8-twist-pair.json)           | Indexed **3×8**, **96 mm per control**, die-drawn steel cables                          |                 Unknown |
+| [Shared 3.0 front derailleur](../data/components/sram-3-0-high-clamp-front-derailleur.json)    | Existing high-clamp triple assembly, now shared with X4, X3 and this 3.0 range          |       Unchanged unknown |
 
 The long-cage 3.0 rear derailleur's **45T** total is printed directly in its own column; it is not copied from X4 or inferred from gearing. Other limits span the named 3.0 column explicitly. Seven-/eight-speed rear compatibility, composite inner cage, steel outer cage, steel spring and bushing pulleys remain source-specific details.
 

@@ -6,18 +6,18 @@ Reviewed on **22 December 2026** against dated Shimano specification handbooks, 
 
 Each reference identifies its exact sprocket range, rear-speed count and complete tooth sequence. Weights include the lockring under the [cassette weight guidelines](weights-guidelines.md#cassettes); no lockring mass is estimated or added.
 
-| Model | Speeds | Sprocket range | Weight | Catalogue reference |
-| --- | ---: | --- | ---: | --- |
-| CS-9000 | 11 | 11–25T | 175 g | [11–25T](../data/components/shimano-cs-9000-11-25.json) |
-| CS-9000 | 11 | 11–28T | 193 g | [11–28T](../data/components/shimano-cs-9000-11-28.json) |
-| CS-9000 | 11 | 12–25T | 189 g | [12–25T](../data/components/shimano-cs-9000-12-25.json) |
-| CS-9000 | 11 | 12–28T | 205 g | [12–28T](../data/components/shimano-cs-9000-12-28.json) |
-| CS-5800 | 11 | 11–32T | 320 g | [11–32T](../data/components/shimano-cs-5800-11-32.json) |
-| CS-7900 | 10 | 11–21T | 159 g | [11–21T](../data/components/shimano-cs-7900-11-21.json) |
-| CS-7900 | 10 | 11–23T | 163 g | [11–23T](../data/components/shimano-cs-7900-11-23.json) |
-| CS-7900 | 10 | 11–27T | 184 g | [11–27T](../data/components/shimano-cs-7900-11-27.json) |
-| CS-7900 | 10 | 12–27T | 189 g | [12–27T](../data/components/shimano-cs-7900-12-27.json) |
-| CS-6700 | 10 | 12–25T | 238 g | [12–25T](../data/components/shimano-cs-6700-12-25.json) |
+| Model   | Speeds | Sprocket range | Weight | Catalogue reference                                     |
+| ------- | -----: | -------------- | -----: | ------------------------------------------------------- |
+| CS-9000 |     11 | 11–25T         |  175 g | [11–25T](../data/components/shimano-cs-9000-11-25.json) |
+| CS-9000 |     11 | 11–28T         |  193 g | [11–28T](../data/components/shimano-cs-9000-11-28.json) |
+| CS-9000 |     11 | 12–25T         |  189 g | [12–25T](../data/components/shimano-cs-9000-12-25.json) |
+| CS-9000 |     11 | 12–28T         |  205 g | [12–28T](../data/components/shimano-cs-9000-12-28.json) |
+| CS-5800 |     11 | 11–32T         |  320 g | [11–32T](../data/components/shimano-cs-5800-11-32.json) |
+| CS-7900 |     10 | 11–21T         |  159 g | [11–21T](../data/components/shimano-cs-7900-11-21.json) |
+| CS-7900 |     10 | 11–23T         |  163 g | [11–23T](../data/components/shimano-cs-7900-11-23.json) |
+| CS-7900 |     10 | 11–27T         |  184 g | [11–27T](../data/components/shimano-cs-7900-11-27.json) |
+| CS-7900 |     10 | 12–27T         |  189 g | [12–27T](../data/components/shimano-cs-7900-12-27.json) |
+| CS-6700 |     10 | 12–25T         |  238 g | [12–25T](../data/components/shimano-cs-6700-12-25.json) |
 
 The existing CS-9000 **165 g at 11–23T**, CS-5800 **269 g at 12–25T** and **284 g at 11–28T**, CS-7900 **180 g at 11–25T** and **187 g at 11–28T**, and CS-6700 **209 g at 11–23T** references remain intact. Equal weights or tooth ranges do not merge different manufacturer models.
 

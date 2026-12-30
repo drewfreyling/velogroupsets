@@ -3,9 +3,7 @@
   "slug": "sl-m819-l-sl-m819-r",
   "name": "ADVENT Xpress double shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent"
-  ],
+  "groupset_ids": ["microshift-advent"],
   "type": "shifters",
   "model_number": "SL-M819-L / SL-M819-R",
   "weight_g": 224,

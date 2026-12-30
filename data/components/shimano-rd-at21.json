@@ -3,9 +3,7 @@
   "slug": "rd-at21",
   "name": "Altus ST long-cage rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-selecta-road"
-  ],
+  "groupset_ids": ["shimano-altus-selecta-road"],
   "type": "rear-derailleur",
   "model_number": "RD-AT21",
   "weight_g": 318,

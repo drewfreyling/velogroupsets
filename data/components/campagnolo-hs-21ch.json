@@ -3,9 +3,7 @@
   "slug": "hs-21ch",
   "name": "Chorus threaded headset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-chorus-9-speed"],
   "type": "headset",
   "model_number": "HS-21CH",
   "weight_g": 106,

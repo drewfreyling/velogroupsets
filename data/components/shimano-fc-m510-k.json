@@ -3,9 +3,7 @@
   "slug": "fc-m510-k",
   "name": "FC-M510-K MTB crankset with chaincase support",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510"
-  ],
+  "groupset_ids": ["shimano-deore-m510"],
   "type": "crankset",
   "model_number": "FC-M510-K",
   "weight_g": null,
@@ -32,19 +30,9 @@
     "includes_bottom_bracket": false,
     "chaincase_compatible": true,
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      44,
-      32,
-      22
-    ],
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
+    "chainrings_teeth": [44, 32, 22],
+    "available_crank_lengths_mm": [170, 175],
     "front_speeds": 3,
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ]
+    "bolt_circle_diameters_mm": [104, 64]
   }
 }

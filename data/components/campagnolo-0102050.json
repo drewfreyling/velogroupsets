@@ -3,9 +3,7 @@
   "slug": "0102050",
   "name": "C-Record rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-c-record-180"
-  ],
+  "groupset_ids": ["campagnolo-c-record-180"],
   "type": "rear-derailleur",
   "model_number": "0102050",
   "weight_g": null,

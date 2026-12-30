@@ -3,9 +3,7 @@
   "slug": "sl-m700",
   "name": "Deore XT friction thumb-shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m700"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m700"],
   "type": "shifters",
   "model_number": "SL-M700",
   "weight_g": 212,

@@ -3,9 +3,7 @@
   "slug": "fd-6100",
   "name": "600 front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-original"
-  ],
+  "groupset_ids": ["shimano-600-original"],
   "type": "front-derailleur",
   "model_number": "FD-6100",
   "weight_g": 133,

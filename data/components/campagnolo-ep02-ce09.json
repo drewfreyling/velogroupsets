@@ -3,9 +3,7 @@
   "slug": "ep02-ce09",
   "name": "Centaur shifters pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-centaur-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-centaur-9-speed"],
   "type": "shifters",
   "model_number": "EP02-CE09",
   "weight_g": 399,

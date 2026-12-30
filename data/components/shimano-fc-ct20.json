@@ -3,9 +3,7 @@
   "slug": "fc-ct20",
   "name": "Altus C20 crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-c20"
-  ],
+  "groupset_ids": ["shimano-altus-c20"],
   "type": "crankset",
   "model_number": "FC-CT20",
   "weight_g": null,
@@ -28,16 +26,10 @@
     }
   ],
   "specifications": {
-    "chainrings_teeth": [
-      48,
-      38,
-      28
-    ],
+    "chainrings_teeth": [48, 38, 28],
     "front_speeds": 3,
     "rear_speeds": 6,
     "includes_bottom_bracket": false,
-    "available_crank_lengths_mm": [
-      170
-    ]
+    "available_crank_lengths_mm": [170]
   }
 }

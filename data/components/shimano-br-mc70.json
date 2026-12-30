@@ -3,9 +3,7 @@
   "slug": "br-mc70",
   "name": "Deore XT front/rear cantilever set",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m700"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m700"],
   "type": "brake-calipers",
   "model_number": "BR-MC70",
   "weight_g": null,

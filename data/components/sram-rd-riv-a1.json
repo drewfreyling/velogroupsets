@@ -3,9 +3,7 @@
   "slug": "rd-riv-a1",
   "name": "Rival rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-rival-10-speed"
-  ],
+  "groupset_ids": ["sram-rival-10-speed"],
   "type": "rear-derailleur",
   "model_number": "RD-RIV-A1",
   "weight_g": 188,

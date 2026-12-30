@@ -3,9 +3,7 @@
   "slug": "rd-08ch",
   "name": "Chorus 8-speed rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-chorus-8-speed"],
   "type": "rear-derailleur",
   "model_number": "RD-08CH",
   "weight_g": 250,

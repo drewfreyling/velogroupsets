@@ -3,9 +3,7 @@
   "slug": "bb-ct90",
   "name": "Altus C90 sealed bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-c90"
-  ],
+  "groupset_ids": ["shimano-altus-c90"],
   "type": "bottom-bracket",
   "model_number": "BB-CT90",
   "weight_g": null,
@@ -29,9 +27,6 @@
   ],
   "specifications": {
     "interface": "Square taper",
-    "spindle_length_options_mm": [
-      116,
-      121
-    ]
+    "spindle_length_options_mm": [116, 121]
   }
 }

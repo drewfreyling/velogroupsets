@@ -3,9 +3,7 @@
   "slug": "st-ct90-6s",
   "name": "Altus C90 3×6 combined shift/brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-c90"
-  ],
+  "groupset_ids": ["shimano-altus-c90"],
   "type": "shifters",
   "model_number": "ST-CT90-6S",
   "weight_g": null,

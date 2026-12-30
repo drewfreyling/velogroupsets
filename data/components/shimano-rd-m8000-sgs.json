@@ -3,9 +3,7 @@
   "slug": "rd-m8000-sgs",
   "name": "Deore XT rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8000"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8000"],
   "type": "rear-derailleur",
   "model_number": "RD-M8000-SGS",
   "weight_g": 275,

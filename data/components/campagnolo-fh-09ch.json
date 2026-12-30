@@ -3,9 +3,7 @@
   "slug": "fh-09ch",
   "name": "Chorus 9-speed freehub",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-chorus-9-speed"],
   "type": "rear-hub",
   "model_number": "FH-09CH",
   "weight_g": null,

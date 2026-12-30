@@ -3,9 +3,7 @@
   "slug": "fc-6200",
   "name": "600 EX crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6200"
-  ],
+  "groupset_ids": ["shimano-600-ex-6200"],
   "type": "crankset",
   "model_number": "FC-6200",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "st-m535",
   "name": "Deore hydraulic dual-control lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m530"
-  ],
+  "groupset_ids": ["shimano-deore-m530"],
   "type": "shifters",
   "model_number": "ST-M535",
   "weight_g": 520,

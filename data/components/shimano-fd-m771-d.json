@@ -3,9 +3,7 @@
   "slug": "fd-m771-d",
   "name": "Deore XT direct-mount front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m770"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m770"],
   "type": "front-derailleur",
   "model_number": "FD-M771-D",
   "weight_g": 147,
@@ -51,10 +49,7 @@
     "chainline_mm": 50,
     "maximum_chainring_teeth": 44,
     "chain_compatibility": "HG 9-speed",
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
+    "chainstay_angle_range_degrees": [66, 69],
     "minimum_large_chainring_teeth": 44,
     "cage_material": "Steel",
     "cable_route": "Dual pull",

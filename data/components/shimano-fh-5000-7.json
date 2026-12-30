@@ -3,9 +3,7 @@
   "slug": "fh-5000-7",
   "name": "Santé rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sante-5000"
-  ],
+  "groupset_ids": ["shimano-sante-5000"],
   "type": "rear-hub",
   "model_number": "FH-5000-7",
   "weight_g": null,
@@ -29,11 +27,7 @@
   ],
   "specifications": {
     "over_locknut_dimension_mm": 126,
-    "available_spoke_hole_counts": [
-      28,
-      32,
-      36
-    ],
+    "available_spoke_hole_counts": [28, 32, 36],
     "rear_speeds": 7
   },
   "weight_excludes_skewers": true

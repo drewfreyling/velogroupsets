@@ -3,9 +3,7 @@
   "slug": "cs9-vlx15",
   "name": "Veloce ten-speed cassette (11–25T)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-veloce-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-veloce-10-speed"],
   "type": "cassette",
   "model_number": "CS9-VLX15",
   "weight_g": null,

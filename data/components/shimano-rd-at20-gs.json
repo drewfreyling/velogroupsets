@@ -3,9 +3,7 @@
   "slug": "rd-at20-gs",
   "name": "Altus A20 rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-a20"
-  ],
+  "groupset_ids": ["shimano-altus-a20"],
   "type": "rear-derailleur",
   "model_number": "RD-AT20-GS",
   "weight_g": null,

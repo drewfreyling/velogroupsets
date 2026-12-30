@@ -3,9 +3,7 @@
   "slug": "cs-xg-1251-d1",
   "name": "Rival XPLR eTap AXS cassette",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-rival-xplr-etap-axs-d1"
-  ],
+  "groupset_ids": ["sram-rival-xplr-etap-axs-d1"],
   "type": "cassette",
   "model_number": "CS-XG-1251-D1",
   "weight_g": 412,

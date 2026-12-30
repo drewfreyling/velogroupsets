@@ -4,11 +4,11 @@
 
 Three omitted complete headset codes are added using existing fields. The original manufacturer's specifications and parts plates distinguish these assemblies from each other and from the later HS00 models.
 
-| Model | Documented range | Weight | Reference dimensions |
-| --- | --- | ---: | --- |
-| [HS-01HD](../data/components/campagnolo-hs-01hd.json) | HS-100, Record and Chorus | 117 g | 1-inch steerer, 30.2 mm cups, 26.4 mm crown-race seat |
-| [HS-01REHD](../data/components/campagnolo-hs-01rehd.json) | Record nine-speed | Not supplied | Same diameters; 24.5 mm stack |
-| [HS-01CHHD](../data/components/campagnolo-hs-01chhd.json) | Chorus nine-speed | Not supplied | Same diameters; 24.5 mm stack |
+| Model                                                     | Documented range          |       Weight | Reference dimensions                                  |
+| --------------------------------------------------------- | ------------------------- | -----------: | ----------------------------------------------------- |
+| [HS-01HD](../data/components/campagnolo-hs-01hd.json)     | HS-100, Record and Chorus |        117 g | 1-inch steerer, 30.2 mm cups, 26.4 mm crown-race seat |
+| [HS-01REHD](../data/components/campagnolo-hs-01rehd.json) | Record nine-speed         | Not supplied | Same diameters; 24.5 mm stack                         |
+| [HS-01CHHD](../data/components/campagnolo-hs-01chhd.json) | Chorus nine-speed         | Not supplied | Same diameters; 24.5 mm stack                         |
 
 ## Original manufacturer sources
 

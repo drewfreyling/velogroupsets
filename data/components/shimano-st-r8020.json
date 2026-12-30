@@ -3,9 +3,7 @@
   "slug": "st-r8020",
   "name": "Ultegra eleven-speed hydraulic Dual Control lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-r8000"
-  ],
+  "groupset_ids": ["shimano-ultegra-r8000"],
   "type": "shifters",
   "model_number": "ST-R8020",
   "weight_g": 554,
@@ -48,20 +46,13 @@
     "reach_adjustable": true,
     "brake_lever_material": "Engineering composite",
     "bracket_material": "Engineering composite",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "brake_actuation": "Hydraulic",
     "brake_type": "Hydraulic disc",
     "brake_fluid": "Shimano mineral oil",
-    "brake_hose_options": [
-      "SM-BH90-JK-SSR"
-    ],
+    "brake_hose_options": ["SM-BH90-JK-SSR"],
     "hose_joint": "Straight",
-    "recommended_caliper_models": [
-      "BR-R8070"
-    ],
+    "recommended_caliper_models": ["BR-R8070"],
     "funnel_bleeding": true,
     "clamp_band_material": "Steel",
     "shift_outer_casing_lever": "OT-SP41",

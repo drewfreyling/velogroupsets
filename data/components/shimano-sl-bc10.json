@@ -3,9 +3,7 @@
   "slug": "sl-bc10",
   "name": "600 bar-end shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-original"
-  ],
+  "groupset_ids": ["shimano-600-original"],
   "type": "shifters",
   "model_number": "SL-BC10",
   "weight_g": 160,

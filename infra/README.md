@@ -4,12 +4,12 @@ OpenTofu manages Cloudflare resources; GitHub Actions runs checks, creates plans
 
 ## Deployed staging foundation
 
-| Resource | Name |
-| --- | --- |
-| D1 database | `velogroupsets-staging-community` |
-| Private temporary-upload R2 bucket | `velogroupsets-staging-uploads` |
-| Approved-photo R2 bucket, public access disabled | `velogroupsets-staging-photos` |
-| Turnstile widget | `velogroupsets-staging-submissions` |
+| Resource                                         | Name                                |
+| ------------------------------------------------ | ----------------------------------- |
+| D1 database                                      | `velogroupsets-staging-community`   |
+| Private temporary-upload R2 bucket               | `velogroupsets-staging-uploads`     |
+| Approved-photo R2 bucket, public access disabled | `velogroupsets-staging-photos`      |
+| Turnstile widget                                 | `velogroupsets-staging-submissions` |
 
 The apply also configured upload CORS, lifecycle policies, and disabled public `r2.dev` access. State and saved plans use the separately bootstrapped `velogroupsets-infra-state` bucket, with encrypted pre/post-apply snapshots. The staging GitHub environment has a required reviewer. Runtime binding IDs and the public Turnstile site key are available in secured OpenTofu outputs; the widget secret stays private.
 
@@ -23,10 +23,10 @@ Each environment defines one D1 community database, temporary-upload and approve
 
 Temporary originals expire after seven days; processing must finish first. Incomplete multipart uploads expire after one day. Published photos do not expire automatically. The state bucket is separate from these application buckets and is bootstrapped independently.
 
-| Environment | Website | Backend key |
-| --- | --- | --- |
-| staging | `staging.velogroupsets.com` | `state/staging/terraform.tfstate` |
-| production | `velogroupsets.com` | `state/production/terraform.tfstate` |
+| Environment | Website                     | Backend key                          |
+| ----------- | --------------------------- | ------------------------------------ |
+| staging     | `staging.velogroupsets.com` | `state/staging/terraform.tfstate`    |
+| production  | `velogroupsets.com`         | `state/production/terraform.tfstate` |
 
 Account ID and hostnames in [environment inputs](opentofu/environments/) are non-secret. Backend settings in [backends](opentofu/backends/) contain no credentials. The backend uses the default CLI workspace and separate state keys; environment input files alone do not isolate state.
 
@@ -65,13 +65,13 @@ Each containerised application job explicitly trusts its checked-out `$GITHUB_WO
 
 All external actions use full commit SHAs. Release tags and their resolved commits were checked against the official repositories on **28 November 2026**:
 
-| Action | Stable release | Pinned commit |
-| --- | --- | --- |
-| [actions/checkout](https://github.com/actions/checkout/releases/tag/v7.0.1) | v7.0.1 | `3d3c42e5aac5ba805825da76410c181273ba90b1` |
-| [actions/setup-python](https://github.com/actions/setup-python/releases/tag/v7.1.0) | v7.1.0 | `6d4fd22b20465ccc0f7354476588e8df7c9ca0e0` |
-| [actions/setup-node](https://github.com/actions/setup-node/releases/tag/v7.1.0) | v7.1.0 | `949feb2413d6458794dcd2491c4babbbce0c15c1` |
-| [actions/setup-go](https://github.com/actions/setup-go/releases/tag/v7.1.0) | v7.1.0 | `d8cbb8045d7f43706b9177cceb36c1f91a6644d5` |
-| [actions/upload-artifact](https://github.com/actions/upload-artifact/releases/tag/v7.0.2) | v7.0.2 | `cf430e030ddbb5b0abf93d22962f4752f3646cd9` |
+| Action                                                                                    | Stable release | Pinned commit                              |
+| ----------------------------------------------------------------------------------------- | -------------- | ------------------------------------------ |
+| [actions/checkout](https://github.com/actions/checkout/releases/tag/v7.0.1)               | v7.0.1         | `3d3c42e5aac5ba805825da76410c181273ba90b1` |
+| [actions/setup-python](https://github.com/actions/setup-python/releases/tag/v7.1.0)       | v7.1.0         | `6d4fd22b20465ccc0f7354476588e8df7c9ca0e0` |
+| [actions/setup-node](https://github.com/actions/setup-node/releases/tag/v7.1.0)           | v7.1.0         | `949feb2413d6458794dcd2491c4babbbce0c15c1` |
+| [actions/setup-go](https://github.com/actions/setup-go/releases/tag/v7.1.0)               | v7.1.0         | `d8cbb8045d7f43706b9177cceb36c1f91a6644d5` |
+| [actions/upload-artifact](https://github.com/actions/upload-artifact/releases/tag/v7.0.2) | v7.0.2         | `cf430e030ddbb5b0abf93d22962f4752f3646cd9` |
 
 The setup-node v7 migration keeps the existing Node version-file and npm-cache inputs. Its removal of the dummy `NODE_AUTH_TOKEN` fallback does not affect these workflows: none configures `registry-url` or package publishing. Both updated setup actions run on Node 24, supported by the hosted Ubuntu runners and the existing Playwright Noble container. Deployment triggers, CI gates, environment approval, permissions and toolchain versions are unchanged.
 
@@ -97,11 +97,11 @@ Create four GitHub environments: `staging-plan`, `staging`, `production-plan`, a
 
 Set these secrets in both the plan and apply environments for a given target:
 
-| Secret | Purpose |
-| --- | --- |
-| `CLOUDFLARE_API_TOKEN` | Account-scoped provider API token |
-| `R2_ACCESS_KEY_ID` | S3 key ID for the dedicated state bucket |
-| `R2_SECRET_ACCESS_KEY` | Corresponding S3 secret |
+| Secret                       | Purpose                                                                                                                               |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `CLOUDFLARE_API_TOKEN`       | Account-scoped provider API token                                                                                                     |
+| `R2_ACCESS_KEY_ID`           | S3 key ID for the dedicated state bucket                                                                                              |
+| `R2_SECRET_ACCESS_KEY`       | Corresponding S3 secret                                                                                                               |
 | `TOFU_ENCRYPTION_PASSPHRASE` | Strong passphrase of at least 16 characters; 64 random hex characters recommended; identical in that target's plan/apply environments |
 
 Use provider **read** permissions in plan environments and **edit/write** permissions in apply environments for D1, Workers R2 Storage, and Turnstile Sites. Backend S3 credentials need writes for locking and snapshots even during planning. For website deployment and custom-domain activation, add the permissions described below. CAA records additionally require zone-scoped DNS Read in the plan environment and DNS Edit in the apply environment; zone TLS/HSTS settings use Zone Settings permissions. WAF permissions are not used by the current resources. Shared-bucket S3 credentials can access both environment prefixes; use separate state buckets/credentials if stronger environment isolation is required.
@@ -154,10 +154,10 @@ After approval, it builds Astro/Tailwind for the target hostname, reads the encr
 
 Extend `CLOUDFLARE_API_TOKEN` permissions while retaining existing D1/R2/Turnstile permissions:
 
-| Environment | Account permissions | Zone permissions for **velogroupsets.com only** |
-| --- | --- | --- |
-| `staging-plan` | Workers Scripts: Read | Workers Routes: Read; Zone: Read; Zone Settings: Read; DNS: Read |
-| `staging` | Workers product: **Admin for the initial Worker creation**, then product-level Editor for releases/domain management; retain existing D1/R2/Turnstile permissions | Workers Routes: Edit; Zone: Read; Zone Settings: Edit; DNS: Edit |
+| Environment    | Account permissions                                                                                                                                               | Zone permissions for **velogroupsets.com only**                  |
+| -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| `staging-plan` | Workers Scripts: Read                                                                                                                                             | Workers Routes: Read; Zone: Read; Zone Settings: Read; DNS: Read |
+| `staging`      | Workers product: **Admin for the initial Worker creation**, then product-level Editor for releases/domain management; retain existing D1/R2/Turnstile permissions | Workers Routes: Edit; Zone: Read; Zone Settings: Edit; DNS: Edit |
 
 Scope account permissions to `5ccb67114ff0fa1a13cb46ef3d08cb49`. Cloudflare's current granular authorization distinguishes **Admin** (can create/delete Workers) from **Editor** (can deploy existing Workers). Initial creation requires **Workers product-level Admin** on this account; Editor is insufficient for bootstrap. After creation, reduce to Workers product-level Editor while this shared token also manages custom domains. Custom Domains currently do not support per-Worker roles. A separate code-only deployment token can later use per-Worker Editor. For granular roles, use an account-owned API token; do not grant broad Developer Platform administration. See [Cloudflare's Workers permissions](https://developers.cloudflare.com/workers/authorization/workers/). Keep raw tokens only in the GitHub environment secrets. Existing R2 state credentials/encryption passphrases are reused without changing their values.
 
@@ -208,7 +208,6 @@ Before the first apply, add **Zone → DNS → Read** to the `staging-plan` Clou
 
 Verify the effective policy after approval using `dig velogroupsets.com CAA +short` and check HTTPS certificate renewal status in Cloudflare. CAA controls certificate issuance, not browser certificate validation or HTTP security headers. The website's generated sitemap and robots policy are described in the [local development guide](../README.md#local-development).
 
-
 ## Community photo infrastructure and activation
 
 The photo implementation adds a third application bucket, `velogroupsets-<environment>-evidence`, private with public access disabled and no expiry rule. It is separate from temporary sanitised submissions, approved/public photos and encrypted infrastructure state. Staging inputs now request the approved-photo custom domain `images.staging.velogroupsets.com` with TLS 1.3; these additions require a reviewed plan/apply before they are live. Production remains opt-in.
@@ -216,7 +215,6 @@ The photo implementation adds a third application bucket, `velogroupsets-<enviro
 Wrangler owns the Images optimization binding and application code. The deployment workflow applies additive D1 migrations before releasing the Worker, and reads only allowlisted non-secret output values for storage, the Turnstile site key and approved-photo origin. The configuration generator accepts the previous two-bucket state during a disabled rollout, but photo activation requires the new evidence binding. Runtime Google/Turnstile/moderator/purge credentials are separate Worker secrets supplied through GitHub, never OpenTofu outputs or public files.
 
 CSAM enrolment is currently operator-owned through the dashboard, with a verified monitored email and service-specific terms acceptance. Cloudflare now documents a [CSAM configuration API](https://developers.cloudflare.com/api/resources/csam_scanner/methods/edit/), but the pinned provider 5.28.1 has [no supported CSAM resource](https://developers.cloudflare.com/api/terraform/resources/csam_scanner/). A separate API integration is possible; it is not implemented here. Do not assume the generic zone-setting resource supports this specialised endpoint, or conflate a successful configuration request with verified, active scanning. `CSAM_SCANNING_CONFIRMED` records completion and does not enable the tool itself. Refer to [photo setup and operations](../docs/photo-uploads.md) for exact Google redirect URLs, credential names, zone-scoped cache-purge permission, contact verification, readiness gates, limits and incident handling.
-
 
 ## Email Routing ownership
 

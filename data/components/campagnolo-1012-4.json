@@ -3,10 +3,7 @@
   "slug": "1012-4",
   "name": "Gran Sport rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-gran-sport-original",
-    "campagnolo-record-original"
-  ],
+  "groupset_ids": ["campagnolo-gran-sport-original", "campagnolo-record-original"],
   "type": "rear-derailleur",
   "model_number": "1012/4",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "hf-100-front",
   "name": "Dura-Ace EX small-flange front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ex-7200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ex-7200"],
   "type": "front-hub",
   "model_number": "HF-100",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "bb-7710",
   "name": "Dura-Ace bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-track"
-  ],
+  "groupset_ids": ["shimano-dura-ace-track"],
   "type": "bottom-bracket",
   "model_number": "BB-7710",
   "weight_g": 244,
@@ -53,22 +51,14 @@
     "shell_width_mm": 68,
     "thread": "BC 1.37",
     "hollow_spindle": true,
-    "available_shell_widths_mm": [
-      68
-    ],
-    "available_thread_standards": [
-      "BSA"
-    ],
+    "available_shell_widths_mm": [68],
+    "available_thread_standards": ["BSA"],
     "seal_ring_reference": "Separately listed 68 mm BSA / 109.5 mm with-seal-ring assembly: EBB7710B09NS.",
     "bottom_bracket_type": "Cartridge",
     "installation_tool": "TL-UN74-S",
     "chainline_mm": 42.5,
-    "reference_cranksets": [
-      "FC-7710"
-    ],
-    "available_spindle_shell_configurations": [
-      "109.5 mm spindle; 68 mm shell; BC 1.37 × 24 TPI"
-    ],
+    "reference_cranksets": ["FC-7710"],
+    "available_spindle_shell_configurations": ["109.5 mm spindle; 68 mm shell; BC 1.37 × 24 TPI"],
     "adapter_material": "Aluminum (left-hand adapter)",
     "adapter_finish": "Anodized (left-hand adapter)"
   }

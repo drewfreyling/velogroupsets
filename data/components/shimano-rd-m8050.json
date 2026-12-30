@@ -3,9 +3,7 @@
   "slug": "rd-m8050",
   "name": "Deore XT Di2 rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-di2-m8050"
-  ],
+  "groupset_ids": ["shimano-deore-xt-di2-m8050"],
   "type": "rear-derailleur",
   "model_number": "RD-M8050",
   "weight_g": 319,

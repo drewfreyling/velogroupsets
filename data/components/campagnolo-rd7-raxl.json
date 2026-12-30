@@ -3,9 +3,7 @@
   "slug": "rd7-raxl",
   "name": "Race Triple rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-race-triple-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-race-triple-10-speed"],
   "type": "rear-derailleur",
   "model_number": "RD7-RAXL",
   "weight_g": 275,

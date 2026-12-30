@@ -3,9 +3,7 @@
   "slug": "fc-m610",
   "name": "Deore crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m610"
-  ],
+  "groupset_ids": ["shimano-deore-m610"],
   "type": "crankset",
   "model_number": "FC-M610",
   "weight_g": null,
@@ -33,14 +31,8 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ],
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
+    "bolt_circle_diameters_mm": [104, 64],
+    "available_crank_lengths_mm": [170, 175],
     "chainline_mm": 50,
     "compatible_chain": "HG-X 10-speed",
     "front_speeds": 3,

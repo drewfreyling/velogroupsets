@@ -3,9 +3,7 @@
   "slug": "rd-a450",
   "name": "Exage Sport rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-sport"
-  ],
+  "groupset_ids": ["shimano-exage-sport"],
   "type": "rear-derailleur",
   "model_number": "RD-A450",
   "weight_g": null,

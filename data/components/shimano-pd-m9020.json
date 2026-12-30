@@ -3,9 +3,7 @@
   "slug": "pd-m9020",
   "name": "XTR SPD pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9000"
-  ],
+  "groupset_ids": ["shimano-xtr-m9000"],
   "type": "pedals",
   "model_number": "PD-M9020",
   "weight_g": 379,
@@ -51,9 +49,7 @@
     "sealed_mechanism": true,
     "cleat_retention_adjustable": true,
     "supplied_cleat_model": "SM-SH51",
-    "optional_cleat_models": [
-      "SM-SH56"
-    ],
+    "optional_cleat_models": ["SM-SH56"],
     "cartridge_axle": true,
     "integrated_cage": true,
     "oval_axle_body_housing": true

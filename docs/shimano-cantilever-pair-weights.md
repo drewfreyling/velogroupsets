@@ -2,11 +2,11 @@
 
 Reviewed on **30 December 2026**. Fills **two existing unknown weights** and adds the missing **BR-M737** component with its published weight. All three figures explicitly cover **front-and-rear sets**. Existing identities, memberships, populated specifications, primary documents and earlier citations are preserved. No schema changes are required. Totals become **eight manufacturers, 367 groupsets and 3,225 components**.
 
-| Model | Weight | Exact factory reference |
-| --- | ---: | --- |
-| [BR-M900](../data/components/shimano-br-m900.json) | **340 g** | Original XTR cantilevers, standard shoes and mounting bolts; distinct from BR-M900-C |
+| Model                                              |    Weight | Exact factory reference                                                                       |
+| -------------------------------------------------- | --------: | --------------------------------------------------------------------------------------------- |
+| [BR-M900](../data/components/shimano-br-m900.json) | **340 g** | Original XTR cantilevers, standard shoes and mounting bolts; distinct from BR-M900-C          |
 | [BR-M560](../data/components/shimano-br-m560.json) | **360 g** | Deore LX M-arm front/rear set, M-System shoes and mounting bolts; distinct from L-arm BR-M561 |
-| [BR-M737](../data/components/shimano-br-m737.json) | **364 g** | Deore XT front/rear set, Super M70 cartridge shoes and mounting bolts |
+| [BR-M737](../data/components/shimano-br-m737.json) | **364 g** | Deore XT front/rear set, Super M70 cartridge shoes and mounting bolts                         |
 
 ## Manufacturer references
 

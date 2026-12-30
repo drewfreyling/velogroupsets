@@ -3,9 +3,7 @@
   "slug": "fd03-re13wrl",
   "name": "Record front derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-13-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-13-speed"],
   "type": "front-derailleur",
   "model_number": "FD03-RE13WRL",
   "weight_g": 142,

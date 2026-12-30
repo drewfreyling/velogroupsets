@@ -3,9 +3,7 @@
   "slug": "cs-pg-1130-a1-11-32t",
   "name": "PG-1130 11\u201332T cassette",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-rival-22"
-  ],
+  "groupset_ids": ["sram-rival-22"],
   "type": "cassette",
   "model_number": "CS-PG-1130-A1",
   "weight_g": 310,

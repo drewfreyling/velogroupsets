@@ -3,9 +3,7 @@
   "slug": "br-m535",
   "name": "Deore front hydraulic disc-brake caliper with IS adapter",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m530"
-  ],
+  "groupset_ids": ["shimano-deore-m530"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M535",
   "weight_g": 180,

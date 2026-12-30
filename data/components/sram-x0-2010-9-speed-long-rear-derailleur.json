@@ -3,9 +3,7 @@
   "slug": "x0-2010-9-speed-long-rear-derailleur",
   "name": "X.0 2010 nine-speed long-cage rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x0-9-speed"
-  ],
+  "groupset_ids": ["sram-x0-9-speed"],
   "type": "rear-derailleur",
   "model_number": "X.0",
   "weight_g": null,
@@ -23,10 +21,7 @@
   "specifications": {
     "front_speeds": 3,
     "rear_speeds": 9,
-    "available_rear_speeds": [
-      8,
-      9
-    ],
+    "available_rear_speeds": [8, 9],
     "cage": "Long",
     "total_capacity_teeth": 45,
     "maximum_sprocket_teeth": 34,

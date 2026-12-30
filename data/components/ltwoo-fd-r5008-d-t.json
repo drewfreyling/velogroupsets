@@ -3,9 +3,7 @@
   "slug": "fd-r5008-d-t",
   "name": "FD-R5008-D-T front derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-r3"
-  ],
+  "groupset_ids": ["ltwoo-r3"],
   "type": "front-derailleur",
   "model_number": "FD-R5008-D-T",
   "weight_g": 95,

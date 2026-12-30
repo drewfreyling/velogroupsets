@@ -3,9 +3,7 @@
   "slug": "rd-m662-gs",
   "name": "SLX GS rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m660"
-  ],
+  "groupset_ids": ["shimano-slx-m660"],
   "type": "rear-derailleur",
   "model_number": "RD-M662-GS",
   "weight_g": 253,

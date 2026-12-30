@@ -3,9 +3,7 @@
   "slug": "sb-apx-b1-with-bl-apx-a1",
   "name": "Apex 1 left/right control pair (brake-only left lever)",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-apex-1-11-speed"
-  ],
+  "groupset_ids": ["sram-apex-1-11-speed"],
   "type": "shifters",
   "model_number": "SB-APX-B1 / BL-APX-A1",
   "weight_g": null,

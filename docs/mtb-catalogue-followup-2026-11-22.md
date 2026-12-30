@@ -11,18 +11,18 @@ The tables were checked visually against their model numbers and extracted text.
 
 ## Components and weights added
 
-| Model / variant | Weight | Exact reference |
-| --- | --- | --- |
-| RD-M5185M-B | 387 g | Acolyte eight-speed Ver.2 medium cage, clutch |
-| RD-M5180M-B | 311 g | Acolyte eight-speed Ver.2 medium cage, no clutch |
-| SL-M6285-R | 130 g | Single right-hand 1×8 Quick Trigger Pro, rubber pad and indicator |
-| SL-M6285-ER | 130 g | Same reference class with e-bike single-click shifting |
-| SL-M6280-R | 130 g | Single right-hand 1×8 Quick Trigger, indicator |
-| SL-M6185-ER | 122 g | Single right-hand 1×8 Quick Trigger Pro, rubber pad, no indicator, e-bike single-click shifting |
-| SL-M6180-R | 122 g | Single right-hand 1×8 Quick Trigger, no indicator |
-| CS-H083 12–42T | 505 g | Eight-speed ED Black; 12/15/18/21/24/28/34/42T |
-| CS-H083 11–42T | 505 g | Eight-speed ED Black; 11/13/15/18/22/28/34/42T |
-| CS-MT62 13–30T | 325 g | Seven-speed Hyperglide; 13/15/17/20/23/26/30T, sprockets and spacers |
+| Model / variant | Weight | Exact reference                                                                                 |
+| --------------- | ------ | ----------------------------------------------------------------------------------------------- |
+| RD-M5185M-B     | 387 g  | Acolyte eight-speed Ver.2 medium cage, clutch                                                   |
+| RD-M5180M-B     | 311 g  | Acolyte eight-speed Ver.2 medium cage, no clutch                                                |
+| SL-M6285-R      | 130 g  | Single right-hand 1×8 Quick Trigger Pro, rubber pad and indicator                               |
+| SL-M6285-ER     | 130 g  | Same reference class with e-bike single-click shifting                                          |
+| SL-M6280-R      | 130 g  | Single right-hand 1×8 Quick Trigger, indicator                                                  |
+| SL-M6185-ER     | 122 g  | Single right-hand 1×8 Quick Trigger Pro, rubber pad, no indicator, e-bike single-click shifting |
+| SL-M6180-R      | 122 g  | Single right-hand 1×8 Quick Trigger, no indicator                                               |
+| CS-H083 12–42T  | 505 g  | Eight-speed ED Black; 12/15/18/21/24/28/34/42T                                                  |
+| CS-H083 11–42T  | 505 g  | Eight-speed ED Black; 11/13/15/18/22/28/34/42T                                                  |
+| CS-MT62 13–30T  | 325 g  | Seven-speed Hyperglide; 13/15/17/20/23/26/30T, sprockets and spacers                            |
 
 Cassette lockring inclusion is assumed under the existing weight guidelines; no lockring mass is estimated or added. All five new shifters are genuine single right-hand controls for Acolyte’s 1×8 system, not left/right pairs. Their weight basis and speed fields preserve that distinction.
 

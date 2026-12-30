@@ -3,9 +3,7 @@
   "slug": "br-6102",
   "name": "600 front/rear cantilever brake set",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-original"
-  ],
+  "groupset_ids": ["shimano-600-original"],
   "type": "brake-calipers",
   "model_number": "BR-6102",
   "weight_g": null,

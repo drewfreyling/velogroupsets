@@ -3,9 +3,7 @@
   "slug": "x01-11-speed-grip-shift",
   "name": "X01 eleven-speed right-hand grip shift shifter",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x01-11-speed"
-  ],
+  "groupset_ids": ["sram-x01-11-speed"],
   "type": "shifters",
   "model_number": "X01 X-ACTUATION Grip Shift",
   "weight_g": 143,

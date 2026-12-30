@@ -3,9 +3,7 @@
   "slug": "sl-m980-a",
   "name": "SL-M980-A control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m980"
-  ],
+  "groupset_ids": ["shimano-xtr-m980"],
   "type": "shifters",
   "model_number": "SL-M980-A",
   "weight_g": 203,
@@ -45,10 +43,7 @@
     "left_weight_g": 104,
     "right_weight_g": 99,
     "rear_speeds": 10,
-    "available_front_speeds": [
-      2,
-      3
-    ],
+    "available_front_speeds": [2, 3],
     "mounting_system": "Band clamp",
     "control_type": "RAPIDFIRE PLUS",
     "shift_main_lever_material": "Aluminum",

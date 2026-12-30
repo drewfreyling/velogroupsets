@@ -3,10 +3,7 @@
   "slug": "cn-hg601-11",
   "name": "105 and Deore chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-r7000",
-    "shimano-deore-m5100"
-  ],
+  "groupset_ids": ["shimano-105-r7000", "shimano-deore-m5100"],
   "type": "chain",
   "model_number": "CN-HG601-11",
   "weight_g": 257,

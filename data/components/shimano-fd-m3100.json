@@ -3,9 +3,7 @@
   "slug": "fd-m3100",
   "name": "Alivio front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-m3100"
-  ],
+  "groupset_ids": ["shimano-alivio-m3100"],
   "type": "front-derailleur",
   "model_number": "FD-M3100",
   "weight_g": null,
@@ -44,8 +42,6 @@
     "chainline_mm": 50,
     "swing_type": "Side swing",
     "catalogue_model": "FD-M3100-M",
-    "compatible_chainring_combinations": [
-      "40/30/22T"
-    ]
+    "compatible_chainring_combinations": ["40/30/22T"]
   }
 }

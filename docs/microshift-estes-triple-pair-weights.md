@@ -6,22 +6,22 @@ This weight-focused review adds **three missing weighted control-pair configurat
 
 The original [2026 microSHIFT catalogue, PDF spread 13 / printed page 22](https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=13), retrieved on 18 December and reviewed again on 19 December, explicitly lists these separate rows under **Estes**:
 
-| Exact model | Manufacturer description | Side weight |
-| --- | --- | ---: |
-| TS200-3L | Thumb Tap left shifter, 3× triple, indicator | 126 g |
-| TS200-7R | Thumb Tap right shifter, seven speeds, indicator | 123 g |
-| TS200-8R | Thumb Tap right shifter, eight speeds, indicator | 123 g |
-| TS200-9R | Thumb Tap right shifter, nine speeds, indicator | 123 g |
+| Exact model | Manufacturer description                         | Side weight |
+| ----------- | ------------------------------------------------ | ----------: |
+| TS200-3L    | Thumb Tap left shifter, 3× triple, indicator     |       126 g |
+| TS200-7R    | Thumb Tap right shifter, seven speeds, indicator |       123 g |
+| TS200-8R    | Thumb Tap right shifter, eight speeds, indicator |       123 g |
+| TS200-9R    | Thumb Tap right shifter, nine speeds, indicator  |       123 g |
 
 The triple left has its **own explicitly published 126 g figure**. The nearby double TS200-2L's identical mass is not used as a substitute. Both sides' complete model codes, speed configurations and weights were checked visually against the original table.
 
 The [manufacturer side-weight rule](weights-guidelines.md#shifters) gives these calculated complete references:
 
-| New canonical pair | Configuration | Recorded pair weight |
-| --- | --- | ---: |
-| [TS200-3L / TS200-7R](../data/components/microshift-ts200-3l-ts200-7r.json) | 3×7 | 126 + 123 = **249 g** |
-| [TS200-3L / TS200-8R](../data/components/microshift-ts200-3l-ts200-8r.json) | 3×8 | 126 + 123 = **249 g** |
-| [TS200-3L / TS200-9R](../data/components/microshift-ts200-3l-ts200-9r.json) | 3×9 | 126 + 123 = **249 g** |
+| New canonical pair                                                          | Configuration |  Recorded pair weight |
+| --------------------------------------------------------------------------- | ------------- | --------------------: |
+| [TS200-3L / TS200-7R](../data/components/microshift-ts200-3l-ts200-7r.json) | 3×7           | 126 + 123 = **249 g** |
+| [TS200-3L / TS200-8R](../data/components/microshift-ts200-3l-ts200-8r.json) | 3×8           | 126 + 123 = **249 g** |
+| [TS200-3L / TS200-9R](../data/components/microshift-ts200-3l-ts200-9r.json) | 3×9           | 126 + 123 = **249 g** |
 
 Each record retains `weight_basis: "Pair"`, `weight_method: "Sum of manufacturer side weights"`, `left_model`, `right_model`, both positive side weights and the actual front/rear speed counts. Its description preserves the calculation and identifies both weighed controls. Neither side is doubled. Cable and housing inclusion remains unspecified.
 

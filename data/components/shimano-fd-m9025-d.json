@@ -3,9 +3,7 @@
   "slug": "fd-m9025-d",
   "name": "XTR direct-mount front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9000"
-  ],
+  "groupset_ids": ["shimano-xtr-m9000"],
   "type": "front-derailleur",
   "model_number": "FD-M9025-D",
   "weight_g": 141.3,
@@ -39,15 +37,9 @@
     "swing_type": "Down swing",
     "maximum_front_difference_teeth": 10,
     "chain_compatibility": "HG-X11",
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
+    "chainstay_angle_range_degrees": [66, 69],
     "maximum_chainring_teeth": 38,
-    "available_cable_routes": [
-      "Dual pull",
-      "Top pull exclusive"
-    ],
+    "available_cable_routes": ["Dual pull", "Top pull exclusive"],
     "chainline_mm": 48.8,
     "chainline_note": "The manufacturer additionally permits a special crankset with its chainline 3 mm outboard; this footnote belongs to this direct-mount column. No new numeric chainline is calculated."
   }

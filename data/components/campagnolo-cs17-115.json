@@ -3,10 +3,7 @@
   "slug": "cs17-115",
   "name": "Potenza eleven-speed cassette (11–25T)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-potenza-11-speed",
-    "campagnolo-athena-triple-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-potenza-11-speed", "campagnolo-athena-triple-11-speed"],
   "type": "cassette",
   "model_number": "CS17-115",
   "weight_g": 251,

@@ -3,10 +3,7 @@
   "slug": "br-m201",
   "name": "Exage LX cantilever brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-400lx-m400",
-    "shimano-exage-300lx-m300"
-  ],
+  "groupset_ids": ["shimano-exage-400lx-m400", "shimano-exage-300lx-m300"],
   "type": "brake-calipers",
   "model_number": "BR-M201",
   "weight_g": null,

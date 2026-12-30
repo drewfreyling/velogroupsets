@@ -3,9 +3,7 @@
   "slug": "x7-2010-9-speed-medium-rear-derailleur",
   "name": "X-7 2010 nine-speed medium-cage rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x7-9-speed"
-  ],
+  "groupset_ids": ["sram-x7-9-speed"],
   "type": "rear-derailleur",
   "model_number": "X-7",
   "weight_g": null,
@@ -33,10 +31,7 @@
   "specifications": {
     "front_speeds": 3,
     "rear_speeds": 9,
-    "available_rear_speeds": [
-      8,
-      9
-    ],
+    "available_rear_speeds": [8, 9],
     "cage": "Medium",
     "total_capacity_teeth": 37,
     "maximum_sprocket_teeth": 34,

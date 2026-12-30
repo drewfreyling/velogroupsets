@@ -3,9 +3,7 @@
   "slug": "sl-m780",
   "name": "SL-M780 control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m780"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m780"],
   "type": "shifters",
   "model_number": "SL-M780",
   "weight_g": 255,
@@ -44,20 +42,14 @@
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "front_speeds": [
-      2,
-      3
-    ],
+    "front_speeds": [2, 3],
     "rear_speeds": 10,
     "control_type": "RAPIDFIRE PLUS",
     "mounting_system": "Band clamp",
     "bracket_material": "Aluminum",
     "shift_outer_casing_lever": "OT-SP41",
     "shift_main_lever_material": "Aluminum",
-    "optical_gear_display_options": [
-      "With (removable)",
-      "Without"
-    ],
+    "optical_gear_display_options": ["With (removable)", "Without"],
     "shift_release_lever_material": "Steel+GFRP",
     "shift_cable_adjustable": true,
     "clamp_bolt_material": "Stainless steel",

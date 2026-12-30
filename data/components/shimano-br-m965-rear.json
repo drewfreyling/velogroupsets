@@ -3,9 +3,7 @@
   "slug": "br-m965-rear",
   "name": "XTR rear hydraulic disc-brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m960"
-  ],
+  "groupset_ids": ["shimano-xtr-m960"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M965",
   "weight_g": 100,

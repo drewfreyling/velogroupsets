@@ -3,9 +3,7 @@
   "slug": "rd-m591",
   "name": "Deore rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m590"
-  ],
+  "groupset_ids": ["shimano-deore-m590"],
   "type": "rear-derailleur",
   "model_number": "RD-M591",
   "weight_g": null,

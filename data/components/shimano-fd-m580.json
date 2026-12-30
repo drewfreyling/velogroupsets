@@ -3,9 +3,7 @@
   "slug": "fd-m580",
   "name": "Deore LX front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m580"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m580"],
   "type": "front-derailleur",
   "model_number": "FD-M580",
   "weight_g": null,

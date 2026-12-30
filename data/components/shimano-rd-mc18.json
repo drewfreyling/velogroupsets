@@ -3,9 +3,7 @@
   "slug": "rd-mc18",
   "name": "Alivio MC18 SGS 8-speed rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc18"
-  ],
+  "groupset_ids": ["shimano-alivio-mc18"],
   "type": "rear-derailleur",
   "model_number": "RD-MC18",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "hb-m560-f",
   "name": "Deore LX front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m560"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m560"],
   "type": "front-hub",
   "model_number": "HB-M560-F",
   "weight_g": null,
@@ -25,15 +23,9 @@
   "specifications": {
     "over_locknut_dimension_mm": 100,
     "axle_diameter_mm": 9,
-    "available_spoke_holes": [
-      32,
-      36
-    ],
+    "available_spoke_holes": [32, 36],
     "flange_pitch_circle_diameter_mm": 38,
-    "axle_configurations": [
-      "Quick release: 108 mm axle",
-      "Nut type: 142 mm axle"
-    ]
+    "axle_configurations": ["Quick release: 108 mm axle", "Nut type: 142 mm axle"]
   },
   "weight_excludes_skewers": true
 }

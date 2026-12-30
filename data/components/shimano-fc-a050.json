@@ -3,9 +3,7 @@
   "slug": "fc-a050",
   "name": "Road crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-a050"
-  ],
+  "groupset_ids": ["shimano-a050"],
   "type": "crankset",
   "model_number": "FC-A050",
   "weight_g": null,
@@ -35,10 +33,7 @@
   "specifications": {
     "rear_speeds": 7,
     "bolt_circle_diameter_mm": 130,
-    "available_chainring_combinations": [
-      "52/39T",
-      "50/39T"
-    ],
+    "available_chainring_combinations": ["52/39T", "50/39T"],
     "compatible_chain": "HG",
     "front_speeds": 2
   }

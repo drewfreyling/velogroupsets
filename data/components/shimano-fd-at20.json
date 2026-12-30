@@ -3,9 +3,7 @@
   "slug": "fd-at20",
   "name": "Altus front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-ax-road"
-  ],
+  "groupset_ids": ["shimano-altus-ax-road"],
   "type": "front-derailleur",
   "model_number": "FD-AT20",
   "weight_g": null,

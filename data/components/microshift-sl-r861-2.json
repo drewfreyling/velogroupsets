@@ -3,9 +3,7 @@
   "slug": "sl-r861-2",
   "name": "Flat bar shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-centos-11"
-  ],
+  "groupset_ids": ["microshift-centos-11"],
   "type": "shifters",
   "model_number": "SL-R861-2",
   "weight_g": 205,

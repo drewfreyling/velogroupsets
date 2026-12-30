@@ -3,34 +3,34 @@
 Reviewed on **15 November 2026**. This review adds **19 groupsets and 65 component identities**, with **32 manufacturer-listed reference weights**. The catalogue now contains **257 groupsets and 1,312 components**. Every new group has at least two documented assemblies. These are starter inventories, not complete historical coverage or universal compatibility lists.
 
 | Manufacturer | New groupsets | New components | Known weights |
-| --- | --- | --- | --- |
-| SRAM | 14 | 38 | 16 |
-| microSHIFT | 3 | 17 | 7 |
-| Shimano | 2 | 10 | 9 |
+| ------------ | ------------- | -------------- | ------------- |
+| SRAM         | 14            | 38             | 16            |
+| microSHIFT   | 3             | 17             | 7             |
+| Shimano      | 2             | 10             | 9             |
 
 ## Ranges and dates
 
-| Range | Category | Start/availability year | Components |
-| --- | --- | --- | --- |
-| [ADVENT X 10-speed](../data/groupsets/microshift-advent-x.json) | mtb | 2021 | 5 |
-| [Acolyte 8-speed](../data/groupsets/microshift-acolyte.json) | mtb | 2021 | 4 |
-| [Sword 10-speed](../data/groupsets/microshift-sword.json) | gravel | 2024 | 9 |
-| [GRX RX820](../data/groupsets/shimano-grx-rx820.json) | gravel | 2023 | 7 |
-| [GRX Di2 RX825](../data/groupsets/shimano-grx-di2-rx825.json) | gravel | 2024 | 4 |
-| [X01 Eagle 12-speed](../data/groupsets/sram-x01-eagle.json) | mtb | 2016 | 3 |
-| [XX1 Eagle 12-speed](../data/groupsets/sram-xx1-eagle.json) | mtb | 2016 | 3 |
-| [GX Eagle 12-speed](../data/groupsets/sram-gx-eagle.json) | mtb | 2017 | 3 |
-| [X01 Eagle AXS 12-speed](../data/groupsets/sram-x01-eagle-axs.json) | mtb | 2019 | 2 |
-| [XX1 Eagle AXS 12-speed](../data/groupsets/sram-xx1-eagle-axs.json) | mtb | 2019 | 2 |
-| [NX Eagle 12-speed](../data/groupsets/sram-nx-eagle.json) | mtb | 2020 | 3 |
-| [SX Eagle 12-speed](../data/groupsets/sram-sx-eagle.json) | mtb | 2020 | 3 |
-| [GX Eagle AXS 12-speed](../data/groupsets/sram-gx-eagle-axs.json) | mtb | 2021 | 2 |
-| [GX Eagle Transmission T-Type AXS](../data/groupsets/sram-gx-eagle-transmission.json) | mtb | 2023 | 4 |
-| [X0 Eagle Transmission T-Type AXS](../data/groupsets/sram-x0-eagle-transmission.json) | mtb | 2023 | 4 |
-| [XX Eagle Transmission T-Type AXS](../data/groupsets/sram-xx-eagle-transmission.json) | mtb | 2023 | 4 |
-| [XX SL Eagle Transmission T-Type AXS](../data/groupsets/sram-xx-sl-eagle-transmission.json) | mtb | 2023 | 4 |
-| [Eagle 70 Transmission T-Type mechanical](../data/groupsets/sram-eagle-70-transmission.json) | mtb | 2025 | 3 |
-| [Eagle 90 Transmission T-Type mechanical](../data/groupsets/sram-eagle-90-transmission.json) | mtb | 2025 | 4 |
+| Range                                                                                        | Category | Start/availability year | Components |
+| -------------------------------------------------------------------------------------------- | -------- | ----------------------- | ---------- |
+| [ADVENT X 10-speed](../data/groupsets/microshift-advent-x.json)                              | mtb      | 2021                    | 5          |
+| [Acolyte 8-speed](../data/groupsets/microshift-acolyte.json)                                 | mtb      | 2021                    | 4          |
+| [Sword 10-speed](../data/groupsets/microshift-sword.json)                                    | gravel   | 2024                    | 9          |
+| [GRX RX820](../data/groupsets/shimano-grx-rx820.json)                                        | gravel   | 2023                    | 7          |
+| [GRX Di2 RX825](../data/groupsets/shimano-grx-di2-rx825.json)                                | gravel   | 2024                    | 4          |
+| [X01 Eagle 12-speed](../data/groupsets/sram-x01-eagle.json)                                  | mtb      | 2016                    | 3          |
+| [XX1 Eagle 12-speed](../data/groupsets/sram-xx1-eagle.json)                                  | mtb      | 2016                    | 3          |
+| [GX Eagle 12-speed](../data/groupsets/sram-gx-eagle.json)                                    | mtb      | 2017                    | 3          |
+| [X01 Eagle AXS 12-speed](../data/groupsets/sram-x01-eagle-axs.json)                          | mtb      | 2019                    | 2          |
+| [XX1 Eagle AXS 12-speed](../data/groupsets/sram-xx1-eagle-axs.json)                          | mtb      | 2019                    | 2          |
+| [NX Eagle 12-speed](../data/groupsets/sram-nx-eagle.json)                                    | mtb      | 2020                    | 3          |
+| [SX Eagle 12-speed](../data/groupsets/sram-sx-eagle.json)                                    | mtb      | 2020                    | 3          |
+| [GX Eagle AXS 12-speed](../data/groupsets/sram-gx-eagle-axs.json)                            | mtb      | 2021                    | 2          |
+| [GX Eagle Transmission T-Type AXS](../data/groupsets/sram-gx-eagle-transmission.json)        | mtb      | 2023                    | 4          |
+| [X0 Eagle Transmission T-Type AXS](../data/groupsets/sram-x0-eagle-transmission.json)        | mtb      | 2023                    | 4          |
+| [XX Eagle Transmission T-Type AXS](../data/groupsets/sram-xx-eagle-transmission.json)        | mtb      | 2023                    | 4          |
+| [XX SL Eagle Transmission T-Type AXS](../data/groupsets/sram-xx-sl-eagle-transmission.json)  | mtb      | 2023                    | 4          |
+| [Eagle 70 Transmission T-Type mechanical](../data/groupsets/sram-eagle-70-transmission.json) | mtb      | 2025                    | 3          |
+| [Eagle 90 Transmission T-Type mechanical](../data/groupsets/sram-eagle-90-transmission.json) | mtb      | 2025                    | 4          |
 
 The catalogue uses the earliest reviewed manufacturer availability year where the original introduction has not been established. NX/SX Eagle use the reviewed 2020 parts book; ADVENT X and Acolyte use the 2021 microSHIFT catalogue; Sword uses its 2024 catalogue. Their generation notes explicitly distinguish these dates from first launch dates. Earlier primary launch documents remain a chronology gap. SRAM's manufacturer history supplies the 2016 XX1/X01 Eagle, 2017 GX Eagle and 2019 XX1/X01 Eagle AXS dates. Its 2021, 2023 and 2025 parts catalogues establish GX AXS, Transmission and Eagle 70/90 availability. Later component revisions can belong to an earlier family without implying the revision existed in its first year.
 

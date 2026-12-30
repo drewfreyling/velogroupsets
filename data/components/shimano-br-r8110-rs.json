@@ -3,9 +3,7 @@
   "slug": "br-r8110-rs",
   "name": "Ultegra rear brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-di2-r8100"
-  ],
+  "groupset_ids": ["shimano-ultegra-di2-r8100"],
   "type": "brake-calipers",
   "model_number": "BR-R8110-RS",
   "weight_g": 178,

@@ -3,11 +3,7 @@
   "slug": "hb-m3050",
   "name": "Acera disc-brake front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-acera-m3000",
-    "shimano-acera-m360",
-    "shimano-altus-m310"
-  ],
+  "groupset_ids": ["shimano-acera-m3000", "shimano-acera-m360", "shimano-altus-m310"],
   "type": "front-hub",
   "model_number": "HB-M3050",
   "weight_g": null,

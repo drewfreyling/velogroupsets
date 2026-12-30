@@ -3,9 +3,7 @@
   "slug": "d0h0",
   "name": "Athena bottom bracket",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-d000a"
-  ],
+  "groupset_ids": ["campagnolo-athena-d000a"],
   "type": "bottom-bracket",
   "model_number": "D0H0",
   "weight_g": null,

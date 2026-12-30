@@ -3,9 +3,7 @@
   "slug": "br-6210",
   "name": "600 EX brake calipers (CS-49)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6200"
-  ],
+  "groupset_ids": ["shimano-600-ex-6200"],
   "type": "brake-calipers",
   "model_number": "BR-6210",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "evo-12-chain",
   "name": "EVO12 chain",
   "manufacturer_id": "trp",
-  "groupset_ids": [
-    "trp-evo-12"
-  ],
+  "groupset_ids": ["trp-evo-12"],
   "type": "chain",
   "model_number": "EVO 12",
   "weight_g": 234,

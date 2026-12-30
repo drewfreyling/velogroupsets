@@ -3,9 +3,7 @@
   "slug": "sl-u8000-11r",
   "name": "CUES right-hand shift control",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-cues-u8000"
-  ],
+  "groupset_ids": ["shimano-cues-u8000"],
   "type": "shifters",
   "model_number": "SL-U8000-11R",
   "weight_g": 120,

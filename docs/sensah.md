@@ -6,14 +6,14 @@ The [19 December follow-up](shimano-sensah-specifications-2026-12-19.md#sensah-c
 
 The initial SENSAH inventory adds **six ranges and seventeen component references**, including **seven configuration-specific rear-derailleur weights**. It uses the existing manufacturer, groupset and component formats; no fields, component types, category values or schemas are introduced.
 
-| Manufacturer range | Category | Documented reference year | Components |
-| --- | --- | ---: | ---: |
-| [EMPIRE 11S](../data/groupsets/sensah-empire-11s.json) | Road | 2019 | 2 |
-| [EMPIRE PRO 12S](../data/groupsets/sensah-empire-pro-12s.json) | Road | 2019 | 2 |
-| [SENSAH R7](../data/groupsets/sensah-r7.json) | Road | 2020 | 2 |
-| [IGNITE 9S](../data/groupsets/sensah-ignite-9s.json) | Road | 2020 | 4 |
-| [REFLEX 8S](../data/groupsets/sensah-reflex-8s.json) | Road | 2020 | 4 |
-| [SRX PRO 11S](../data/groupsets/sensah-srx-pro-11s.json) | Gravel | 2023 reference | 3 |
+| Manufacturer range                                             | Category | Documented reference year | Components |
+| -------------------------------------------------------------- | -------- | ------------------------: | ---------: |
+| [EMPIRE 11S](../data/groupsets/sensah-empire-11s.json)         | Road     |                      2019 |          2 |
+| [EMPIRE PRO 12S](../data/groupsets/sensah-empire-pro-12s.json) | Road     |                      2019 |          2 |
+| [SENSAH R7](../data/groupsets/sensah-r7.json)                  | Road     |                      2020 |          2 |
+| [IGNITE 9S](../data/groupsets/sensah-ignite-9s.json)           | Road     |                      2020 |          4 |
+| [REFLEX 8S](../data/groupsets/sensah-reflex-8s.json)           | Road     |                      2020 |          4 |
+| [SRX PRO 11S](../data/groupsets/sensah-srx-pro-11s.json)       | Gravel   |            2023 reference |          3 |
 
 These are sourced starting inventories, not complete groupsets. The existing minimum of two sourced components per groupset is preserved. QUANTUM and CRX-PRO findings below remain research notes because only one fully qualified component record was established for each. Compatibility with another brand does not add that brand's components to SENSAH inventories.
 
@@ -29,15 +29,15 @@ All model numbers retain the manufacturer's actual product designations, such as
 
 ## Qualified weights and rear limits
 
-| Component reference | Weight | Manufacturer's largest-sprocket reference | Other sourced configuration |
-| --- | ---: | ---: | --- |
-| [SENSAH R7 RD](../data/components/sensah-r7-rd.json) | 230 g | 32T maximum | Seven speeds; medium steel guide plates |
-| [IGNITE 9S RD, plastic](../data/components/sensah-ignite-9s-rd-plastic.json) | 230 g | 32T maximum | Plastic body |
-| [IGNITE 9S RD, aluminium](../data/components/sensah-ignite-9s-rd-aluminum.json) | 260 g | 32T maximum | Aluminium body |
-| [REFLEX 8S RD, plastic](../data/components/sensah-reflex-8s-rd-plastic.json) | 230 g | 32T maximum | Plastic body; medium cage |
-| [REFLEX 8S RD, aluminium](../data/components/sensah-reflex-8s-rd-aluminum.json) | 260 g | 32T maximum | Aluminium body; medium cage |
-| [SRX PRO 11S RD, 46T reference](../data/components/sensah-srx-pro-11s-rd-46t.json) | 318 g | Advertised 46T cassette support | Earlier manufacturer entry; 1:1 technology; adjustable stabilizer |
-| [SRX PRO 11S RD, 50T reference](../data/components/sensah-srx-pro-11s-rd-50t.json) | 355 g | 50T maximum | Aluminium long guide plates; 1:1 technology; adjustable stabilizer |
+| Component reference                                                                | Weight | Manufacturer's largest-sprocket reference | Other sourced configuration                                        |
+| ---------------------------------------------------------------------------------- | -----: | ----------------------------------------: | ------------------------------------------------------------------ |
+| [SENSAH R7 RD](../data/components/sensah-r7-rd.json)                               |  230 g |                               32T maximum | Seven speeds; medium steel guide plates                            |
+| [IGNITE 9S RD, plastic](../data/components/sensah-ignite-9s-rd-plastic.json)       |  230 g |                               32T maximum | Plastic body                                                       |
+| [IGNITE 9S RD, aluminium](../data/components/sensah-ignite-9s-rd-aluminum.json)    |  260 g |                               32T maximum | Aluminium body                                                     |
+| [REFLEX 8S RD, plastic](../data/components/sensah-reflex-8s-rd-plastic.json)       |  230 g |                               32T maximum | Plastic body; medium cage                                          |
+| [REFLEX 8S RD, aluminium](../data/components/sensah-reflex-8s-rd-aluminum.json)    |  260 g |                               32T maximum | Aluminium body; medium cage                                        |
+| [SRX PRO 11S RD, 46T reference](../data/components/sensah-srx-pro-11s-rd-46t.json) |  318 g |           Advertised 46T cassette support | Earlier manufacturer entry; 1:1 technology; adjustable stabilizer  |
+| [SRX PRO 11S RD, 50T reference](../data/components/sensah-srx-pro-11s-rd-50t.json) |  355 g |                               50T maximum | Aluminium long guide plates; 1:1 technology; adjustable stabilizer |
 
 Each record cites its exact archived manufacturer product page. The older SRX PRO page loads its substantive HTML through a manufacturer-hosted static JavaScript file. The corresponding archived file was decoded as a string literal for review, without executing its code, and is cited alongside the original page.
 

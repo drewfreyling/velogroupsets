@@ -3,9 +3,7 @@
   "slug": "x01-11-speed-direct-mount-crankset",
   "name": "X01 single-chainring crankset — direct mount",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x01-11-speed"
-  ],
+  "groupset_ids": ["sram-x01-11-speed"],
   "type": "crankset",
   "model_number": "X01 X-SYNC",
   "weight_g": null,
@@ -22,21 +20,9 @@
     "front_speeds": 1,
     "rear_speeds": 11,
     "crank_arm_material": "Carbon composite",
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
-    "available_chainring_combinations": [
-      "30T",
-      "32T",
-      "34T",
-      "36T",
-      "38T"
-    ],
-    "spindle_interfaces": [
-      "GXP",
-      "BB30"
-    ],
+    "available_crank_lengths_mm": [170, 175],
+    "available_chainring_combinations": ["30T", "32T", "34T", "36T", "38T"],
+    "spindle_interfaces": ["GXP", "BB30"],
     "chainring_mount": "Direct mount",
     "configuration_reference_note": "The reviewed 2016 reference has a direct-mount ring. This record does not identify the earlier bolted-spider assembly as the same physical crankset."
   }

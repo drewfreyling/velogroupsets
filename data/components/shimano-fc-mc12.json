@@ -3,9 +3,7 @@
   "slug": "fc-mc12",
   "name": "Alivio crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc12"
-  ],
+  "groupset_ids": ["shimano-alivio-mc12"],
   "type": "crankset",
   "model_number": "FC-MC12",
   "weight_g": null,
@@ -34,15 +32,8 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
-    "chainrings_teeth": [
-      42,
-      34,
-      24
-    ],
+    "available_crank_lengths_mm": [170, 175],
+    "chainrings_teeth": [42, 34, 24],
     "front_speeds": 3,
     "includes_bottom_bracket": false,
     "bolt_circle_diameter_mm": 67

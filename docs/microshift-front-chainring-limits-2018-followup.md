@@ -4,16 +4,16 @@ This review fills eight missing `minimum_large_chainring_teeth` values and recor
 
 ## Lower limits for the largest chainring
 
-| Existing model | Manufacturer largest-chainring range | Newly recorded minimum | PDF / printed page |
-| --- | --- | ---: | --- |
-| [FD-R68B](../data/components/microshift-fd-r68b.json) | 50–56T | 50T | 36 / 35 |
-| [FD-R68F](../data/components/microshift-fd-r68f.json) | 50–56T | 50T | 36 / 35 |
-| [FD-R352B](../data/components/microshift-fd-r352b.json) | 46–52T | 46T | 36 / 35 |
-| [FD-R352F](../data/components/microshift-fd-r352f.json) | 46–52T | 46T | 36 / 35 |
-| [FD-R252B](../data/components/microshift-fd-r252b.json) | 46–52T | 46T | 36 / 35 |
-| [FD-R252F](../data/components/microshift-fd-r252f.json) | 46–52T | 46T | 36 / 35 |
-| [FD-M612B](../data/components/microshift-fd-m612b.json) | 44–38T | 38T | 37 / 36 |
-| [FD-M613B](../data/components/microshift-fd-m613b.json) | 42–40T | 40T | 37 / 36 |
+| Existing model                                          | Manufacturer largest-chainring range | Newly recorded minimum | PDF / printed page |
+| ------------------------------------------------------- | ------------------------------------ | ---------------------: | ------------------ |
+| [FD-R68B](../data/components/microshift-fd-r68b.json)   | 50–56T                               |                    50T | 36 / 35            |
+| [FD-R68F](../data/components/microshift-fd-r68f.json)   | 50–56T                               |                    50T | 36 / 35            |
+| [FD-R352B](../data/components/microshift-fd-r352b.json) | 46–52T                               |                    46T | 36 / 35            |
+| [FD-R352F](../data/components/microshift-fd-r352f.json) | 46–52T                               |                    46T | 36 / 35            |
+| [FD-R252B](../data/components/microshift-fd-r252b.json) | 46–52T                               |                    46T | 36 / 35            |
+| [FD-R252F](../data/components/microshift-fd-r252f.json) | 46–52T                               |                    46T | 36 / 35            |
+| [FD-M612B](../data/components/microshift-fd-m612b.json) | 44–38T                               |                    38T | 37 / 36            |
+| [FD-M613B](../data/components/microshift-fd-m613b.json) | 42–40T                               |                    40T | 37 / 36            |
 
 The road table names the B band and F braze-on codes together; its ranges apply to both identified mounts. The MTB table gives each band model its own column, separate from the D direct-mount assembly. The new values are the lower endpoints of the published **largest-chainring** ranges, not inner-ring sizes or front-chainring tooth differences. Existing upper limits, front capacities and chainlines remain unchanged. The retired `top_chainring_range_teeth` field is not restored.
 

@@ -3,9 +3,7 @@
   "slug": "br-m785",
   "name": "Deore XT post-mount hydraulic disc-brake caliper pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m780"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m780"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M785",
   "weight_g": 262,

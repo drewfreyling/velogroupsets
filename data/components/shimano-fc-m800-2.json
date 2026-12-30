@@ -3,9 +3,7 @@
   "slug": "fc-m800-2",
   "name": "Saint 2-chainring crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m800"
-  ],
+  "groupset_ids": ["shimano-saint-m800"],
   "type": "crankset",
   "model_number": "FC-M800-2",
   "weight_g": null,
@@ -34,26 +32,13 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      32,
-      22
-    ],
+    "chainrings_teeth": [32, 22],
     "includes_bottom_bracket": false,
     "front_speeds": 2,
     "chainline_mm": 50,
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      175,
-      180
-    ],
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ],
-    "available_chainring_combinations": [
-      "32/22T"
-    ],
+    "available_crank_lengths_mm": [165, 170, 175, 180],
+    "bolt_circle_diameters_mm": [104, 64],
+    "available_chainring_combinations": ["32/22T"],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "compatible_chain": "Super Narrow HG for 9-speed",
     "rear_speeds": 9

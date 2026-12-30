@@ -3,9 +3,7 @@
   "slug": "fc-7500",
   "name": "Dura-Ace conventional-pitch track crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-track-7500"
-  ],
+  "groupset_ids": ["shimano-dura-ace-track-7500"],
   "type": "crankset",
   "model_number": "FC-7500",
   "weight_g": null,
@@ -37,23 +35,8 @@
     "chain_pitch_mm": 12.7,
     "includes_bottom_bracket": false,
     "front_speeds": 1,
-    "available_crank_lengths_mm": [
-      165,
-      167.5,
-      170,
-      172.5,
-      175
-    ],
-    "available_chainring_combinations": [
-      "45T",
-      "46T",
-      "47T",
-      "48T",
-      "49T",
-      "50T",
-      "51T",
-      "52T"
-    ],
+    "available_crank_lengths_mm": [165, 167.5, 170, 172.5, 175],
+    "available_chainring_combinations": ["45T", "46T", "47T", "48T", "49T", "50T", "51T", "52T"],
     "chainring_configuration_note": "The complete-chainwheel specification lists 45–52T. The replacement-parts table separately lists A-type rings from 44–55T and B-type rings from 45–55T; the extra service-ring sizes are not presented as standard complete-crank configurations.",
     "crank_type": "Cotterless",
     "crank_material": "Anodized light alloy",

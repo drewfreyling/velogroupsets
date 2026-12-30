@@ -3,11 +3,7 @@
   "slug": "bl-r600",
   "name": "Road aero brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7800",
-    "shimano-ultegra-6600",
-    "shimano-105-5600"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7800", "shimano-ultegra-6600", "shimano-105-5600"],
   "type": "brake-levers",
   "model_number": "BL-R600",
   "weight_g": 260,
@@ -48,10 +44,7 @@
     "lever_style": "Aero",
     "membership_notes": "Listed as a separate-control option in the 2007 Dura-Ace, Ultegra and 105 line-ups; this does not make BL-R600 a series-numbered component.",
     "weight_basis": "Pair",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "brake_system": "Super SLR",
     "reach_adjustable": false,
     "lever_material": "Aluminum",

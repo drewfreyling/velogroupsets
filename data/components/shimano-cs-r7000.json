@@ -3,9 +3,7 @@
   "slug": "cs-r7000",
   "name": "105 cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-r7000"
-  ],
+  "groupset_ids": ["shimano-105-r7000"],
   "type": "cassette",
   "sources": [
     {
@@ -36,18 +34,6 @@
     "lockring_material": "Steel",
     "aluminum_spider_count": 1,
     "freehub_interface": "HG spline L",
-    "sprockets_teeth": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      17,
-      19,
-      21,
-      23,
-      25,
-      28
-    ]
+    "sprockets_teeth": [11, 12, 13, 14, 15, 17, 19, 21, 23, 25, 28]
   }
 }

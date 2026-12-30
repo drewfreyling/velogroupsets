@@ -3,9 +3,7 @@
   "slug": "rd-r58s",
   "name": "Centos rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-centos-11"
-  ],
+  "groupset_ids": ["microshift-centos-11"],
   "type": "rear-derailleur",
   "model_number": "RD-R58S",
   "weight_g": 194,

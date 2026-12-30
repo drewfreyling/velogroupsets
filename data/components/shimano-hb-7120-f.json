@@ -3,9 +3,7 @@
   "slug": "hb-7120-f",
   "name": "Dura-Ace large-flange front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-original"
-  ],
+  "groupset_ids": ["shimano-dura-ace-original"],
   "type": "front-hub",
   "model_number": "HB-7120",
   "weight_g": null,

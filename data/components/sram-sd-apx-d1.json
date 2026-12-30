@@ -3,9 +3,7 @@
   "slug": "sd-apx-d1",
   "name": "Apex XPLR shift/brake control pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-apex-xplr-d1"
-  ],
+  "groupset_ids": ["sram-apex-xplr-d1"],
   "type": "shifters",
   "model_number": "SD-APX-D1",
   "weight_g": null,

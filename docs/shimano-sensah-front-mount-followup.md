@@ -6,14 +6,14 @@ This review fills **13 specification values across four existing records**, usin
 
 The official [FD-R4000-F](https://productinfo.shimano.com/en/product/FD-R4000-F) and [FD-U6030-F](https://productinfo.shimano.com/en/product/FD-U6030-F) tables were retrieved on 19 December. Their embedded data were decoded without executing page scripts; each named attribute was matched to the exact model's values.
 
-| Newly filled specification | FD-R4000-F | FD-U6030-F |
-| --- | --- | --- |
-| Compatible chain | LINKGLIDE, HG 11-speed | LINKGLIDE, HG 11-speed |
-| Chainstay angle | 61–66° | 62–66° |
-| Cable adjustment | Present, affirmative Cable adjust row | Present, affirmative Cable adjust row |
-| Swing type | Down swing, affirmative action row | Down swing, affirmative action row |
-| Minimum supported largest chainring | 50T, from the explicit 50–52T range | Existing discrete 46T/50T options retained |
-| Cable route | Not inferred from an absent top-pull mark | Down pull, affirmative Down-pull exclusive row |
+| Newly filled specification          | FD-R4000-F                                | FD-U6030-F                                     |
+| ----------------------------------- | ----------------------------------------- | ---------------------------------------------- |
+| Compatible chain                    | LINKGLIDE, HG 11-speed                    | LINKGLIDE, HG 11-speed                         |
+| Chainstay angle                     | 61–66°                                    | 62–66°                                         |
+| Cable adjustment                    | Present, affirmative Cable adjust row     | Present, affirmative Cable adjust row          |
+| Swing type                          | Down swing, affirmative action row        | Down swing, affirmative action row             |
+| Minimum supported largest chainring | 50T, from the explicit 50–52T range       | Existing discrete 46T/50T options retained     |
+| Cable route                         | Not inferred from an absent top-pull mark | Down pull, affirmative Down-pull exclusive row |
 
 These fill the existing `compatible_chain`, `chainstay_angle_range_degrees`, `cable_adjuster`, `swing_type`, `minimum_large_chainring_teeth` and `cable_route` properties where supported. The chainstay angle is not a chainline dimension, and down-swing action does not establish cable routing. An absent or negative top-pull entry is not used to invent a bottom route for FD-R4000-F.
 

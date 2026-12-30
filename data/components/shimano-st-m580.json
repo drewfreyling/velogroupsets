@@ -3,9 +3,7 @@
   "slug": "st-m580",
   "name": "Deore LX 3×9 combined shift/brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m580"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m580"],
   "type": "shifters",
   "model_number": "ST-M580",
   "weight_g": 430,

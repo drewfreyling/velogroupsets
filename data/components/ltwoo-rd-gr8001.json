@@ -3,9 +3,7 @@
   "slug": "rd-gr8001",
   "name": "RD-GR8001 rear derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-egr"
-  ],
+  "groupset_ids": ["ltwoo-egr"],
   "type": "rear-derailleur",
   "model_number": "RD-GR8001",
   "weight_g": 333,
@@ -24,11 +22,7 @@
   ],
   "specifications": {
     "front_speeds": 1,
-    "rear_speeds": [
-      10,
-      11,
-      12
-    ],
+    "rear_speeds": [10, 11, 12],
     "total_capacity_teeth": null,
     "maximum_sprocket_teeth": 46,
     "minimum_sprocket_teeth": 11,

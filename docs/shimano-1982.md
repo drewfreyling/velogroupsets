@@ -12,7 +12,6 @@
 
 **22 November follow-up:** the [early-model import](shimano-early-followup-2026-11-22.md) resolves further inventory/document-link gaps under the optional-link policy, adding 26 components and five weights across the reviewed editions. The original review below records the earlier batch and its findings.
 
-
 Reviewed on 21 November 2026 from the [owner-supplied original Shimano Bicycle System Components catalogue](https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view). The scan contains **144 PDF pages**. Its final page states copyright April 1982 and print code `0482 C1/22M`; PDF metadata is not used as its publication date. For the numbered product sections, printed page numbers are PDF page numbers minus three.
 
 This follows the earlier [600 EX review](shimano-600-ex-1982.md), rather than repeating that import. It adds **43 component records**, **two groupsets** and **12 previously unknown weights**: eleven new-record weights and the existing BB-SL31 reference. It also fills **six rear-derailleur limit fields across four existing Altus records**. The catalogue contains 261 groupsets and 1,561 components after this batch.
@@ -21,49 +20,49 @@ Existing component IDs, slugs, model numbers and primary technical-document URLs
 
 ## Whole-scan coverage
 
-| PDF pages | Section and outcome |
-| --- | --- |
-| 1–23 | Publisher information, contents, aerodynamic mechanisms and general technical explanations; no complete-component mass inferred from diagrams or promotional comparisons |
-| 24–27 | Track systems; corroborates existing Dura-Ace 10 and 7500 crank/hub identities. Existing solid-axle hub weights remain unchanged |
-| 28–36 | Dura-Ace AX; adds mount-specific controls, braze-on derailleurs, front/rear hubs, caliper pair and seatpost variants |
-| 37–42 | 600 AX; adds five control pairs, front/rear hubs, pedal/lever pairs, both caliper variants and seatposts |
-| 43–52 | Dura-Ace EX; corroborates the existing early EX inventory. QR-unspecified hub figures do not replace explicitly skewer-free service-instruction references |
-| 53–60 | 600 EX; already reviewed separately. Further large-flange/early hub models still need exact primary documents |
-| 61–69 | Original Dura-Ace and 600; confirms the earlier numbered-model and bar-end-control leads. Exact manufacturer-document gaps remain |
-| 70–71 | Fork ends; outside current component types |
-| 72–76 | Original Deore touring; corroborates existing identities and records the PD-DE10 gram/ounce inconsistency rather than importing a pair weight |
-| 77–86 | Adamas AX; adds its range, derailleurs, controls, cranksets, pedals, nut/QR hub assemblies and Para-Pull brakes; shares BB-SL31 rather than duplicating it |
-| 87 | Integer AX; adds FC-AX21. The manufacturer drawing independently identifies BB-AX31, which is added as a follow-up reference without equating it to the catalogue’s BB-SL32 |
-| 88 | Positron AX; adds RD-AX10 within the named Shimano AX road system. Front/console controls remain separate document/modelling leads |
-| 89–92 | Altus; the clearer tables supply short-cage total capacities and resolve long-cage largest-sprocket/total-capacity references |
-| 93–102 | FF and Positron/PPS systems; system-specific controls and model families need a separate membership/control review before import |
-| 103–107 | General freehubs and threaded freewheels; isolated general parts are not assigned invented groupset memberships or changed into cassette records |
-| 108–116 | General derailleurs, controls, hubs and Tourney brakes/levers; indexed as leads below, without assuming a shared groupset from chapter proximity |
-| 117–123 | Coaster brakes, internal-gear hubs and their controls; distinct component/control types need modelling before import |
-| 124 | Chain protectors; outside current component types |
-| 125–132 | BMX DX/SX/Takagi ranges; BMX is not an existing riding category and Takagi is not a current manufacturer record. They are not silently categorised as road or MTB |
-| 133–137 | Cables, bands, tools and small parts; not imported as complete component weights |
-| 138–143 | System charts cross-check membership where an exact named range/model is given. Compatibility alone does not create membership or override conflicting model headings |
-| 144 | Publisher and copyright details |
+| PDF pages | Section and outcome                                                                                                                                                         |
+| --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1–23      | Publisher information, contents, aerodynamic mechanisms and general technical explanations; no complete-component mass inferred from diagrams or promotional comparisons    |
+| 24–27     | Track systems; corroborates existing Dura-Ace 10 and 7500 crank/hub identities. Existing solid-axle hub weights remain unchanged                                            |
+| 28–36     | Dura-Ace AX; adds mount-specific controls, braze-on derailleurs, front/rear hubs, caliper pair and seatpost variants                                                        |
+| 37–42     | 600 AX; adds five control pairs, front/rear hubs, pedal/lever pairs, both caliper variants and seatposts                                                                    |
+| 43–52     | Dura-Ace EX; corroborates the existing early EX inventory. QR-unspecified hub figures do not replace explicitly skewer-free service-instruction references                  |
+| 53–60     | 600 EX; already reviewed separately. Further large-flange/early hub models still need exact primary documents                                                               |
+| 61–69     | Original Dura-Ace and 600; confirms the earlier numbered-model and bar-end-control leads. Exact manufacturer-document gaps remain                                           |
+| 70–71     | Fork ends; outside current component types                                                                                                                                  |
+| 72–76     | Original Deore touring; corroborates existing identities and records the PD-DE10 gram/ounce inconsistency rather than importing a pair weight                               |
+| 77–86     | Adamas AX; adds its range, derailleurs, controls, cranksets, pedals, nut/QR hub assemblies and Para-Pull brakes; shares BB-SL31 rather than duplicating it                  |
+| 87        | Integer AX; adds FC-AX21. The manufacturer drawing independently identifies BB-AX31, which is added as a follow-up reference without equating it to the catalogue’s BB-SL32 |
+| 88        | Positron AX; adds RD-AX10 within the named Shimano AX road system. Front/console controls remain separate document/modelling leads                                          |
+| 89–92     | Altus; the clearer tables supply short-cage total capacities and resolve long-cage largest-sprocket/total-capacity references                                               |
+| 93–102    | FF and Positron/PPS systems; system-specific controls and model families need a separate membership/control review before import                                            |
+| 103–107   | General freehubs and threaded freewheels; isolated general parts are not assigned invented groupset memberships or changed into cassette records                            |
+| 108–116   | General derailleurs, controls, hubs and Tourney brakes/levers; indexed as leads below, without assuming a shared groupset from chapter proximity                            |
+| 117–123   | Coaster brakes, internal-gear hubs and their controls; distinct component/control types need modelling before import                                                        |
+| 124       | Chain protectors; outside current component types                                                                                                                           |
+| 125–132   | BMX DX/SX/Takagi ranges; BMX is not an existing riding category and Takagi is not a current manufacturer record. They are not silently categorised as road or MTB           |
+| 133–137   | Cables, bands, tools and small parts; not imported as complete component weights                                                                                            |
+| 138–143   | System charts cross-check membership where an exact named range/model is given. Compatibility alone does not create membership or override conflicting model headings       |
+| 144       | Publisher and copyright details                                                                                                                                             |
 
 The two new named road offerings are **Adamas AX** and **Shimano AX**. The original system chart on PDF page 138 / printed page 135 explicitly puts Integer AX’s FC-AX21 and Positron AX’s RD-AX10 in the same **Shimano AX Series Road & Touring Ensemble**. They are therefore kept together in that manufacturer-defined group, with their Integer/Positron names retained in component descriptions. Their 1982 start records availability in this reviewed edition, not a claimed exact first launch. The Shimano AX inventory is incomplete; the console/front-derailleur gaps below remain explicit.
 
 ## Weight references added
 
-| Model | Manufacturer weight | Identified configuration | PDF / printed page |
-| --- | --- | --- | --- |
-| FD-7310 | 88 g | Standard round-tube braze-on assembly; separate frame braze-on parts are not added | 29 / 26 |
-| BR-7300 | 344 g | Complete front/rear Para-Pull pair, standard pads and mounting bolts | 34 / 31 |
-| SP-7310 | 244 g | Semi-oval B-type, 26.8 mm reference; weighed length not stated | 36 / 33 |
-| SP-6300 | 268 g | A-type, 26.8 mm reference; weighed length not stated | 42 / 39 |
-| SP-6310 | 270 g | Semi-oval B-type, 26.8 mm reference; weighed length not stated | 42 / 39 |
-| RD-AD10 | 283 g | Without mounting bracket; the separate 319 g bracket-inclusive figure is not selected | 77 / 74 |
-| FD-AD10 | 111 g | Clamp assembly with 28.6 mm band, 14T front capacity | 77 / 74 |
-| FH-AD61, front | 194 g | Nut-fastened solid axle, 36 holes, 93 mm OLD, no QR skewer | 80 / 77 |
-| FH-AD61, rear | 389 g | Nut-fastened solid axle, six-speed, 36 holes, 124 mm OLD, sprockets excluded, no QR skewer | 80 / 77 |
-| BR-AD20 | 397 g | Complete front/rear Para-Pull pair, standard AW pads and mounting bolts; weighed front-bolt length not specified | 84 / 81 |
-| RD-AX10 | 283 g | Steel Positron AX assembly without mounting bracket; distinct from RD-AD10 | 88 / 85 |
-| BB-SL31 | 328 g | Octa Joint BB parts for the FC-AD11/FC-AD21 reference, separately listed from chainwheel/crank figures | 81 / 78 |
+| Model          | Manufacturer weight | Identified configuration                                                                                         | PDF / printed page |
+| -------------- | ------------------- | ---------------------------------------------------------------------------------------------------------------- | ------------------ |
+| FD-7310        | 88 g                | Standard round-tube braze-on assembly; separate frame braze-on parts are not added                               | 29 / 26            |
+| BR-7300        | 344 g               | Complete front/rear Para-Pull pair, standard pads and mounting bolts                                             | 34 / 31            |
+| SP-7310        | 244 g               | Semi-oval B-type, 26.8 mm reference; weighed length not stated                                                   | 36 / 33            |
+| SP-6300        | 268 g               | A-type, 26.8 mm reference; weighed length not stated                                                             | 42 / 39            |
+| SP-6310        | 270 g               | Semi-oval B-type, 26.8 mm reference; weighed length not stated                                                   | 42 / 39            |
+| RD-AD10        | 283 g               | Without mounting bracket; the separate 319 g bracket-inclusive figure is not selected                            | 77 / 74            |
+| FD-AD10        | 111 g               | Clamp assembly with 28.6 mm band, 14T front capacity                                                             | 77 / 74            |
+| FH-AD61, front | 194 g               | Nut-fastened solid axle, 36 holes, 93 mm OLD, no QR skewer                                                       | 80 / 77            |
+| FH-AD61, rear  | 389 g               | Nut-fastened solid axle, six-speed, 36 holes, 124 mm OLD, sprockets excluded, no QR skewer                       | 80 / 77            |
+| BR-AD20        | 397 g               | Complete front/rear Para-Pull pair, standard AW pads and mounting bolts; weighed front-bolt length not specified | 84 / 81            |
+| RD-AX10        | 283 g               | Steel Positron AX assembly without mounting bracket; distinct from RD-AD10                                       | 88 / 85            |
+| BB-SL31        | 328 g               | Octa Joint BB parts for the FC-AD11/FC-AD21 reference, separately listed from chainwheel/crank figures           | 81 / 78            |
 
 The FH-AD61 drawings explicitly identify both **front and rear models as FH-AD61** and show nut-fastened axles. Separate position IDs retain that actual model number; no HB code or manufacturer F/R suffix is invented. Front and rear have different exact primary drawings. The corresponding FH-AD65 QR assemblies remain unweighed because skewer exclusion is not established.
 
@@ -86,12 +85,12 @@ The original import added no crankset weights. FC-7300 is now resolved through t
 
 ## Altus limits resolved
 
-| Model | Total capacity added | Largest sprocket | PDF / printed page |
-| --- | --- | --- | --- |
-| RD-AT12 | 28T | Existing general 28T limit retained; separate Shimano-only 30T allowance preserved | 89 / 86 |
-| RD-AT11 | 28T | Existing general 28T limit retained; separate Shimano-only 30T allowance preserved | 90 / 87 |
-| RD-AT22 | 34T | 34T added from the distinct long-cage specification | 89 / 86 |
-| RD-AT21 | 34T | 34T added from the distinct long-cage specification | 90 / 87 |
+| Model   | Total capacity added | Largest sprocket                                                                   | PDF / printed page |
+| ------- | -------------------- | ---------------------------------------------------------------------------------- | ------------------ |
+| RD-AT12 | 28T                  | Existing general 28T limit retained; separate Shimano-only 30T allowance preserved | 89 / 86            |
+| RD-AT11 | 28T                  | Existing general 28T limit retained; separate Shimano-only 30T allowance preserved | 90 / 87            |
+| RD-AT22 | 34T                  | 34T added from the distinct long-cage specification                                | 89 / 86            |
+| RD-AT21 | 34T                  | 34T added from the distinct long-cage specification                                | 90 / 87            |
 
 The short-cage Shimano-only footnote is clearly confined to the short-cage block in this edition. It is not copied into the long-cage block. This resolves the [1981 review’s](shimano-1981.md#derailleur-limits) ambiguous long-cage footnote. Existing measured/reference weights and 13T front-difference limits remain unchanged; smallest-sprocket limits remain unknown.
 

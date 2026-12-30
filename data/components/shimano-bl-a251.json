@@ -3,10 +3,7 @@
   "slug": "bl-a251",
   "name": "Exage aero brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-300ex",
-    "shimano-exage-motion"
-  ],
+  "groupset_ids": ["shimano-exage-300ex", "shimano-exage-motion"],
   "type": "brake-levers",
   "model_number": "BL-A251",
   "weight_g": 310,
@@ -31,10 +28,7 @@
   "specifications": {
     "weight_basis": "Pair",
     "lever_style": "Aero",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "lever_stroke_mm": 88,
     "brake_system": "SLR",
     "compatibility_notes": "The 1989 dealer manual specifies SLR-compatible brakes and Shimano outer cable with a liner. BL-A251-EX with auxiliary extension levers is a separate model."

@@ -3,9 +3,7 @@
   "slug": "fc-1050-bp",
   "name": "105 Biopace double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-1050"
-  ],
+  "groupset_ids": ["shimano-105-1050"],
   "type": "crankset",
   "model_number": "FC-1050-BP",
   "weight_g": 664,
@@ -30,10 +28,7 @@
   "specifications": {
     "front_speeds": 2,
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      42
-    ],
+    "chainrings_teeth": [52, 42],
     "chainring_shape": "Biopace",
     "includes_bottom_bracket": false,
     "bolt_circle_diameter_mm": 130

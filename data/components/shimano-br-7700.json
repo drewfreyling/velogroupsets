@@ -3,9 +3,7 @@
   "slug": "br-7700",
   "name": "Dura-Ace brake calipers (front and rear pair)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7700"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7700"],
   "type": "brake-calipers",
   "model_number": "BR-7700",
   "weight_g": 317.5,

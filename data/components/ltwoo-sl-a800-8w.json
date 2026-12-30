@@ -3,9 +3,7 @@
   "slug": "sl-a800-8w",
   "name": "SL-A800-8W shift controls",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-a3"
-  ],
+  "groupset_ids": ["ltwoo-a3"],
   "type": "shifters",
   "model_number": "SL-A800-8W",
   "weight_g": 126,

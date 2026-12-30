@@ -3,9 +3,7 @@
   "slug": "fd-m510",
   "name": "Deore front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510"
-  ],
+  "groupset_ids": ["shimano-deore-m510"],
   "type": "front-derailleur",
   "model_number": "FD-M510",
   "weight_g": 128,
@@ -52,16 +50,10 @@
     "clamp_diameter_mm": 34.9,
     "capacity_teeth": 22,
     "minimum_top_middle_difference_teeth": 12,
-    "largest_chainring_options_teeth": [
-      44,
-      48
-    ],
+    "largest_chainring_options_teeth": [44, 48],
     "rear_speeds": 9,
     "front_speeds": 3,
-    "available_chainlines_mm": [
-      47.5,
-      50
-    ],
+    "available_chainlines_mm": [47.5, 50],
     "maximum_front_difference_teeth": 22,
     "maximum_chainring_teeth": 48
   }

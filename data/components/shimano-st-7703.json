@@ -3,9 +3,7 @@
   "slug": "st-7703",
   "name": "Dura-Ace shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7700"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7700"],
   "type": "shifters",
   "model_number": "ST-7703",
   "weight_g": null,

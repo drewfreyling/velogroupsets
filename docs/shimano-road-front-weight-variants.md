@@ -4,16 +4,16 @@ Reviewed on **28 November 2026**. This pass adds **eight weighted road front der
 
 ## Manufacturer references
 
-| Component | Weighed configuration | Weight | Manufacturer reference |
-| --- | --- | ---: | --- |
-| [FD-6800-B](../data/components/shimano-fd-6800-b.json) | Ultegra, 2×11-speed, L-size 34.9 mm band | 104 g | [PDF 122 / printed 119, upper table](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=122) |
-| [FD-6700-B](../data/components/shimano-fd-6700-b.json) | Ultegra, 2×10-speed, L-size 34.9 mm band | 104 g | Same upper table |
-| [FD-6703-B](../data/components/shimano-fd-6703-b.json) | Ultegra, 3×10-speed, L-size 34.9 mm band | 131 g | [PDF 122 / printed 119, lower table](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=122) |
-| [FD-5700-B](../data/components/shimano-fd-5700-b.json) | 105, 2×10-speed, L-size 34.9 mm band | 105 g | [PDF 123 / printed 120, upper table](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=123) |
-| [FD-5703-B](../data/components/shimano-fd-5703-b.json) | 105, 3×10-speed, L-size 34.9 mm band | 132 g | Same upper table |
-| [FD-4600-B](../data/components/shimano-fd-4600-b.json) | Tiagra, 2×10-speed, L-size 34.9 mm band | 105 g | [PDF 123 / printed 120, lower table](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=123) |
-| [FD-4603-B](../data/components/shimano-fd-4603-b.json) | Tiagra, 3×10-speed, L-size 34.9 mm band | 132 g | Same lower table |
-| [FD-4603-F](../data/components/shimano-fd-4603-f.json) | Tiagra, 3×10-speed, braze-on | 114 g | Same lower table |
+| Component                                              | Weighed configuration                    | Weight | Manufacturer reference                                                                                                                   |
+| ------------------------------------------------------ | ---------------------------------------- | -----: | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| [FD-6800-B](../data/components/shimano-fd-6800-b.json) | Ultegra, 2×11-speed, L-size 34.9 mm band |  104 g | [PDF 122 / printed 119, upper table](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=122) |
+| [FD-6700-B](../data/components/shimano-fd-6700-b.json) | Ultegra, 2×10-speed, L-size 34.9 mm band |  104 g | Same upper table                                                                                                                         |
+| [FD-6703-B](../data/components/shimano-fd-6703-b.json) | Ultegra, 3×10-speed, L-size 34.9 mm band |  131 g | [PDF 122 / printed 119, lower table](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=122) |
+| [FD-5700-B](../data/components/shimano-fd-5700-b.json) | 105, 2×10-speed, L-size 34.9 mm band     |  105 g | [PDF 123 / printed 120, upper table](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=123) |
+| [FD-5703-B](../data/components/shimano-fd-5703-b.json) | 105, 3×10-speed, L-size 34.9 mm band     |  132 g | Same upper table                                                                                                                         |
+| [FD-4600-B](../data/components/shimano-fd-4600-b.json) | Tiagra, 2×10-speed, L-size 34.9 mm band  |  105 g | [PDF 123 / printed 120, lower table](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=123) |
+| [FD-4603-B](../data/components/shimano-fd-4603-b.json) | Tiagra, 3×10-speed, L-size 34.9 mm band  |  132 g | Same lower table                                                                                                                         |
+| [FD-4603-F](../data/components/shimano-fd-4603-f.json) | Tiagra, 3×10-speed, braze-on             |  114 g | Same lower table                                                                                                                         |
 
 ## Mount and model identification
 

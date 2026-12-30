@@ -3,9 +3,7 @@
   "slug": "rb-apx-a1",
   "name": "Apex brake calipers pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-apex-10-speed"
-  ],
+  "groupset_ids": ["sram-apex-10-speed"],
   "type": "brake-calipers",
   "model_number": "RB-APX-A1",
   "weight_g": 308,

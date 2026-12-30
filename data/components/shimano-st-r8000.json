@@ -3,9 +3,7 @@
   "slug": "st-r8000",
   "name": "Ultegra eleven-speed rim-brake Dual Control lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-r8000"
-  ],
+  "groupset_ids": ["shimano-ultegra-r8000"],
   "type": "shifters",
   "model_number": "ST-R8000",
   "weight_g": 438,
@@ -58,10 +56,7 @@
     "reach_adjustable": true,
     "brake_lever_material": "CFRP",
     "bracket_material": "CFRP",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "brake_actuation": "Cable",
     "brake_system": "SLR-EV",
     "reach_adjustment_type": "Screw",

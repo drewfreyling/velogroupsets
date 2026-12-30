@@ -3,9 +3,7 @@
   "slug": "cs-eh103-11-40",
   "name": "11–40T e-bike cassette",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-xle-10"
-  ],
+  "groupset_ids": ["microshift-xle-10"],
   "type": "cassette",
   "model_number": "CS-EH103",
   "weight_g": 595,
@@ -30,21 +28,8 @@
   "specifications": {
     "rear_speeds": 10,
     "sprocket_range": "11–40T",
-    "sprockets_teeth": [
-      11,
-      13,
-      15,
-      18,
-      21,
-      24,
-      28,
-      32,
-      36,
-      40
-    ],
+    "sprockets_teeth": [11, 13, 15, 18, 21, 24, 28, 32, 36, 40],
     "finish": "ED Black",
-    "chromoly_sprockets_teeth": [
-      11
-    ]
+    "chromoly_sprockets_teeth": [11]
   }
 }

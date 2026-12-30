@@ -3,9 +3,7 @@
   "slug": "st-3303-st-3300",
   "name": "Sora triple left/right shift/brake control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sora-3300"
-  ],
+  "groupset_ids": ["shimano-sora-3300"],
   "type": "shifters",
   "model_number": "ST-3303 / ST-3300",
   "weight_g": null,

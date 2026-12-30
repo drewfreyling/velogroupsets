@@ -3,9 +3,7 @@
   "slug": "bl-m739",
   "name": "Deore XT standalone V-Brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m739"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m739"],
   "type": "brake-levers",
   "model_number": "BL-M739",
   "weight_g": 159,

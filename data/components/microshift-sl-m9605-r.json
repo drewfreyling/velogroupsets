@@ -3,9 +3,7 @@
   "slug": "sl-m9605-r",
   "name": "ADVENT X Trail Trigger Pro with silicone pad shifter",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent-x"
-  ],
+  "groupset_ids": ["microshift-advent-x"],
   "type": "shifters",
   "model_number": "SL-M9605-R",
   "weight_g": 120,

@@ -3,9 +3,7 @@
   "slug": "fh-m565",
   "name": "FH-M565 rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m560"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m560"],
   "type": "rear-hub",
   "model_number": "FH-M565",
   "weight_g": null,

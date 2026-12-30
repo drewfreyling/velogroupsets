@@ -3,9 +3,7 @@
   "slug": "cs-m900-8-p",
   "name": "XTR P-group cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m900"
-  ],
+  "groupset_ids": ["shimano-xtr-m900"],
   "type": "cassette",
   "model_number": "CS-M900-8",
   "weight_g": 316,
@@ -36,16 +34,7 @@
     "rear_speeds": 8,
     "sprocket_group": "P",
     "sprocket_range": "12–32T",
-    "sprockets_teeth": [
-      12,
-      14,
-      16,
-      18,
-      21,
-      24,
-      28,
-      32
-    ],
+    "sprockets_teeth": [12, 14, 16, 18, 21, 24, 28, 32],
     "chain_compatibility": "HG"
   }
 }

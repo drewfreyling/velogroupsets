@@ -3,9 +3,7 @@
   "slug": "rd-m9120-sgs",
   "name": "XTR rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9100"
-  ],
+  "groupset_ids": ["shimano-xtr-m9100"],
   "type": "rear-derailleur",
   "model_number": "RD-M9120-SGS",
   "weight_g": 241,

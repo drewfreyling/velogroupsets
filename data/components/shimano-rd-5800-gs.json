@@ -3,9 +3,7 @@
   "slug": "rd-5800-gs",
   "name": "105 eleven-speed GS rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5800"
-  ],
+  "groupset_ids": ["shimano-105-5800"],
   "type": "rear-derailleur",
   "model_number": "RD-5800-GS",
   "weight_g": 250,

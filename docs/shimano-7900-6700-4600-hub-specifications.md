@@ -2,14 +2,14 @@
 
 Reviewed on **24 December 2026** against Shimano's [2012 specification handbook](https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf) and [2010 handbook](https://productinfo.shimano.com/pdfs/product/archive/2010_SPECIFICATION.pdf). The exact reviewed pages are dated **1 February 2011** and **11 January 2009**, respectively. This pass fills **103 previously absent specification entries across six existing hubs** using established fields and unchanged schemas.
 
-| Model | Entries filled | Existing weight, unchanged |
-| --- | ---: | ---: |
-| [FH-7900](../data/components/shimano-fh-7900.json) | 21 | 254 g |
-| [HB-7900](../data/components/shimano-hb-7900.json) | 17 | 125 g |
-| [FH-6700](../data/components/shimano-fh-6700.json) | 18 | 354 g |
-| [HB-6700](../data/components/shimano-hb-6700.json) | 15 | 156 g |
-| [FH-4600](../data/components/shimano-fh-4600.json) | 17 | Not yet sourced |
-| [HB-4600](../data/components/shimano-hb-4600.json) | 15 | Not yet sourced |
+| Model                                              | Entries filled | Existing weight, unchanged |
+| -------------------------------------------------- | -------------: | -------------------------: |
+| [FH-7900](../data/components/shimano-fh-7900.json) |             21 |                      254 g |
+| [HB-7900](../data/components/shimano-hb-7900.json) |             17 |                      125 g |
+| [FH-6700](../data/components/shimano-fh-6700.json) |             18 |                      354 g |
+| [HB-6700](../data/components/shimano-hb-6700.json) |             15 |                      156 g |
+| [FH-4600](../data/components/shimano-fh-4600.json) |             17 |            Not yet sourced |
+| [HB-4600](../data/components/shimano-hb-4600.json) |             15 |            Not yet sourced |
 
 ## Exact road-hub columns
 

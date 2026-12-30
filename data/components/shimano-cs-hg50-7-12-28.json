@@ -3,11 +3,7 @@
   "slug": "cs-hg50-7-12-28",
   "name": "Exage LX 7-speed 12–28T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-500lx-m500",
-    "shimano-exage-400lx-m400",
-    "shimano-exage-300lx-m300"
-  ],
+  "groupset_ids": ["shimano-exage-500lx-m500", "shimano-exage-400lx-m400", "shimano-exage-300lx-m300"],
   "type": "cassette",
   "model_number": "CS-HG50",
   "weight_g": 325,
@@ -38,14 +34,6 @@
     "rear_speeds": 7,
     "sprocket_range": "12–28T",
     "cassette_group": "E",
-    "sprockets_teeth": [
-      12,
-      14,
-      16,
-      18,
-      21,
-      24,
-      28
-    ]
+    "sprockets_teeth": [12, 14, 16, 18, 21, 24, 28]
   }
 }

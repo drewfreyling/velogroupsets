@@ -3,9 +3,7 @@
   "slug": "nx-11-speed-grip-shift",
   "name": "NX eleven-speed right-hand Grip Shift shifter",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-nx-11-speed"
-  ],
+  "groupset_ids": ["sram-nx-11-speed"],
   "type": "shifters",
   "model_number": "NX Grip Shift",
   "weight_g": 144,

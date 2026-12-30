@@ -3,9 +3,7 @@
   "slug": "fc13-ceb0092",
   "name": "Centaur Triple crankset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-centaur-triple-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-centaur-triple-10-speed"],
   "type": "crankset",
   "model_number": "FC13-CEB0092",
   "weight_g": null,
@@ -35,11 +33,7 @@
   "specifications": {
     "rear_speeds": 10,
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      39,
-      30
-    ],
+    "chainrings_teeth": [52, 39, 30],
     "includes_bottom_bracket": false,
     "bolt_circle_diameter_mm": 135,
     "front_speeds": 3,

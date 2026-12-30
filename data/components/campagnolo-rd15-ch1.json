@@ -3,9 +3,7 @@
   "slug": "rd15-ch1",
   "name": "Chorus eleven-speed rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-chorus-11-speed"],
   "type": "rear-derailleur",
   "model_number": "RD15-CH1",
   "weight_g": 183,

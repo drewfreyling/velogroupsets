@@ -3,9 +3,7 @@
   "slug": "rd-rx825",
   "name": "GRX 2×12-speed Di2 rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-di2-rx825"
-  ],
+  "groupset_ids": ["shimano-grx-di2-rx825"],
   "type": "rear-derailleur",
   "model_number": "RD-RX825",
   "weight_g": 310,

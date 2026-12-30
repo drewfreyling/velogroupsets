@@ -3,10 +3,7 @@
   "slug": "pd-m737",
   "name": "Deore XT pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m735",
-    "shimano-xtr-m900"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m735", "shimano-xtr-m900"],
   "type": "pedals",
   "model_number": "PD-M737",
   "weight_g": 510,

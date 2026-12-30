@@ -3,9 +3,7 @@
   "slug": "fd-ad10",
   "name": "Adamas AX clamp front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-adamas-ax"
-  ],
+  "groupset_ids": ["shimano-adamas-ax"],
   "type": "front-derailleur",
   "model_number": "FD-AD10",
   "weight_g": 111,

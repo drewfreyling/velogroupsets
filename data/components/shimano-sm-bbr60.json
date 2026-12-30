@@ -65,20 +65,11 @@
   "specifications": {
     "interface": "External cups",
     "adapter_material": "Aluminum",
-    "available_shell_widths_mm": [
-      68,
-      70
-    ],
+    "available_shell_widths_mm": [68, 70],
     "adapter_finish": "Anodized",
     "bottom_bracket_type": "Threaded external cups",
-    "available_thread_standards": [
-      "B.C.1.37 in × 24T (English)",
-      "M36 × 24T (Italian)"
-    ],
+    "available_thread_standards": ["B.C.1.37 in × 24T (English)", "M36 × 24T (Italian)"],
     "bearing_type": "Small ball bearings",
-    "assembly_options": [
-      "68 mm shell; BSA",
-      "70 mm shell; Italian"
-    ]
+    "assembly_options": ["68 mm shell; BSA", "70 mm shell; Italian"]
   }
 }

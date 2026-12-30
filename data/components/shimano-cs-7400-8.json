@@ -3,9 +3,7 @@
   "slug": "cs-7400-8",
   "name": "Dura-Ace cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7400"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7400"],
   "type": "cassette",
   "model_number": "CS-7400-8",
   "weight_g": 255,
@@ -35,15 +33,6 @@
   "specifications": {
     "rear_speeds": 8,
     "sprocket_range": "12–21T",
-    "sprockets_teeth": [
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      19,
-      21
-    ]
+    "sprockets_teeth": [12, 13, 14, 15, 16, 17, 19, 21]
   }
 }

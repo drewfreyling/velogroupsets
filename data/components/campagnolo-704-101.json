@@ -3,9 +3,7 @@
   "slug": "704-101",
   "name": "Chorus threaded headset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-700"
-  ],
+  "groupset_ids": ["campagnolo-chorus-700"],
   "type": "headset",
   "model_number": "704/101",
   "weight_g": null,

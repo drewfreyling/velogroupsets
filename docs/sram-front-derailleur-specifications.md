@@ -6,44 +6,44 @@ The current manufacturer service tables were fetched directly and checked agains
 
 ## Added facts
 
-| Field or reference | New values |
-| --- | ---: |
-| Rear speeds | 15 |
-| Known chainlines | 13 |
-| Explicit chainline discrepancies | 2 |
-| Listed chainring combinations | 14 |
-| Cable routes | 16 |
-| Front-derailleur technology | 17 |
-| Chain technology | 17 |
-| AXS protocol references | 9 |
-| Available mounting options | 14 |
-| Available clamp-diameter lists | 17 |
-| Chainstay-angle ranges | 14 |
-| Maximum front chainring differences | 2 |
+| Field or reference                  | New values |
+| ----------------------------------- | ---------: |
+| Rear speeds                         |         15 |
+| Known chainlines                    |         13 |
+| Explicit chainline discrepancies    |          2 |
+| Listed chainring combinations       |         14 |
+| Cable routes                        |         16 |
+| Front-derailleur technology         |         17 |
+| Chain technology                    |         17 |
+| AXS protocol references             |          9 |
+| Available mounting options          |         14 |
+| Available clamp-diameter lists      |         17 |
+| Chainstay-angle ranges              |         14 |
+| Maximum front chainring differences |          2 |
 
 ## Model and manufacturer source audit
 
 SRAM's **Speed (FD)** field is the rear-speed application; **Drivetrain Configuration: 2x** independently identifies the front double. The two Wide models already had 12 rear speeds and 47.5 mm chainlines, which agree with the fetched tables and are preserved.
 
-| Existing record | Rear speeds | Chainline reference | Front-derailleur technology | Manufacturer service table |
-| --- | ---: | --- | --- | --- |
-| [FD-APX-A1](../data/components/sram-fd-apx-a1.json) | 10 | 45 mm | Road-Non Yaw | [Exact FD-APX-A1 model table](https://www.sram.com/en/service/models/fd-apx-a1) |
-| [FD-FRC-A1](../data/components/sram-fd-frc-a1.json) | 10 | Unresolved: 44.5 / 45 mm sources | Road-Non Yaw | [Exact FD-FRC-A1 model table](https://www.sram.com/en/service/models/fd-frc-a1) |
-| [FD-FRC-B1](../data/components/sram-fd-frc-b1.json) | 11 | 45 mm | Road-Yaw | [Exact FD-FRC-B1 model table](https://www.sram.com/en/service/models/fd-frc-b1) |
-| [FD-FRC-E-D1](../data/components/sram-fd-frc-e-d1.json) | 12 | 45 mm | Road-Yaw | [Exact FD-FRC-E-D1 model table](https://www.sram.com/en/service/models/fd-frc-e-d1) |
-| [FD-FRC-E-D2](../data/components/sram-fd-frc-e-d2.json) | 12 | 45 mm | Road-Yaw | [Exact FD-FRC-E-D2 model table](https://www.sram.com/en/service/models/fd-frc-e-d2) |
-| [FD-FRC-E-E1](../data/components/sram-fd-frc-e-e1.json) | 12 | 45 mm | Road-Yaw | [Exact FD-FRC-E-E1 model table](https://www.sram.com/en/service/models/fd-frc-e-e1) |
-| [FD-FRC-EW-D1](../data/components/sram-fd-frc-ew-d1.json) | 12 | 47.5 mm | Road-Yaw | [Exact FD-FRC-EW-D1 model table](https://www.sram.com/en/service/models/fd-frc-ew-d1) |
-| [FD-RED-B1](../data/components/sram-fd-red-b1.json) | 10 | 45 mm | Road-Yaw | [Exact FD-RED-B1 model table](https://www.sram.com/en/service/models/fd-red-b1) |
-| [FD-RED-C2](../data/components/sram-fd-red-c2.json) | 11 | 45 mm | Road-Yaw | [Exact FD-RED-C2 model table](https://www.sram.com/en/service/models/fd-red-c2) |
-| [FD-RED-E-A1](../data/components/sram-fd-red-e-a1.json) | 11 | 45 mm | Road-Yaw | [Exact FD-RED-E-A1 model table](https://www.sram.com/en/service/models/fd-red-e-a1) |
-| [FD-RED-E-D1](../data/components/sram-fd-red-e-d1.json) | 12 | 45 mm | Road-Yaw | [Exact FD-RED-E-D1 model table](https://www.sram.com/en/service/models/fd-red-e-d1) |
-| [FD-RED-E-E1](../data/components/sram-fd-red-e-e1.json) | 12 | 45 mm | Road-Yaw | [Exact FD-RED-E-E1 model table](https://www.sram.com/en/service/models/fd-red-e-e1) |
-| [FD-RIV-A1](../data/components/sram-fd-riv-a1.json) | 10 | Unresolved: 44.5 / 45 mm sources | Road-Non Yaw | [Exact FD-RIV-A1 model table](https://www.sram.com/en/service/models/fd-riv-a1) |
-| [FD-RIV-B1](../data/components/sram-fd-riv-b1.json) | 11 | 45 mm | Road-Yaw | [Exact FD-RIV-B1 model table](https://www.sram.com/en/service/models/fd-riv-b1) |
-| [FD-RIV-E-D1](../data/components/sram-fd-riv-e-d1.json) | 12 | 45 mm | Road-Yaw | [Exact FD-RIV-E-D1 model table](https://www.sram.com/en/service/models/fd-riv-e-d1) |
-| [FD-RIV-E-E1](../data/components/sram-fd-riv-e-e1.json) | 12 | 45 mm | Road-Yaw | [Exact FD-RIV-E-E1 model table](https://www.sram.com/en/service/models/fd-riv-e-e1) |
-| [FD-RIV-EW-D1](../data/components/sram-fd-riv-ew-d1.json) | 12 | 47.5 mm | Road-Yaw | [Exact FD-RIV-EW-D1 model table](https://www.sram.com/en/service/models/fd-riv-ew-d1) |
+| Existing record                                           | Rear speeds | Chainline reference              | Front-derailleur technology | Manufacturer service table                                                            |
+| --------------------------------------------------------- | ----------: | -------------------------------- | --------------------------- | ------------------------------------------------------------------------------------- |
+| [FD-APX-A1](../data/components/sram-fd-apx-a1.json)       |          10 | 45 mm                            | Road-Non Yaw                | [Exact FD-APX-A1 model table](https://www.sram.com/en/service/models/fd-apx-a1)       |
+| [FD-FRC-A1](../data/components/sram-fd-frc-a1.json)       |          10 | Unresolved: 44.5 / 45 mm sources | Road-Non Yaw                | [Exact FD-FRC-A1 model table](https://www.sram.com/en/service/models/fd-frc-a1)       |
+| [FD-FRC-B1](../data/components/sram-fd-frc-b1.json)       |          11 | 45 mm                            | Road-Yaw                    | [Exact FD-FRC-B1 model table](https://www.sram.com/en/service/models/fd-frc-b1)       |
+| [FD-FRC-E-D1](../data/components/sram-fd-frc-e-d1.json)   |          12 | 45 mm                            | Road-Yaw                    | [Exact FD-FRC-E-D1 model table](https://www.sram.com/en/service/models/fd-frc-e-d1)   |
+| [FD-FRC-E-D2](../data/components/sram-fd-frc-e-d2.json)   |          12 | 45 mm                            | Road-Yaw                    | [Exact FD-FRC-E-D2 model table](https://www.sram.com/en/service/models/fd-frc-e-d2)   |
+| [FD-FRC-E-E1](../data/components/sram-fd-frc-e-e1.json)   |          12 | 45 mm                            | Road-Yaw                    | [Exact FD-FRC-E-E1 model table](https://www.sram.com/en/service/models/fd-frc-e-e1)   |
+| [FD-FRC-EW-D1](../data/components/sram-fd-frc-ew-d1.json) |          12 | 47.5 mm                          | Road-Yaw                    | [Exact FD-FRC-EW-D1 model table](https://www.sram.com/en/service/models/fd-frc-ew-d1) |
+| [FD-RED-B1](../data/components/sram-fd-red-b1.json)       |          10 | 45 mm                            | Road-Yaw                    | [Exact FD-RED-B1 model table](https://www.sram.com/en/service/models/fd-red-b1)       |
+| [FD-RED-C2](../data/components/sram-fd-red-c2.json)       |          11 | 45 mm                            | Road-Yaw                    | [Exact FD-RED-C2 model table](https://www.sram.com/en/service/models/fd-red-c2)       |
+| [FD-RED-E-A1](../data/components/sram-fd-red-e-a1.json)   |          11 | 45 mm                            | Road-Yaw                    | [Exact FD-RED-E-A1 model table](https://www.sram.com/en/service/models/fd-red-e-a1)   |
+| [FD-RED-E-D1](../data/components/sram-fd-red-e-d1.json)   |          12 | 45 mm                            | Road-Yaw                    | [Exact FD-RED-E-D1 model table](https://www.sram.com/en/service/models/fd-red-e-d1)   |
+| [FD-RED-E-E1](../data/components/sram-fd-red-e-e1.json)   |          12 | 45 mm                            | Road-Yaw                    | [Exact FD-RED-E-E1 model table](https://www.sram.com/en/service/models/fd-red-e-e1)   |
+| [FD-RIV-A1](../data/components/sram-fd-riv-a1.json)       |          10 | Unresolved: 44.5 / 45 mm sources | Road-Non Yaw                | [Exact FD-RIV-A1 model table](https://www.sram.com/en/service/models/fd-riv-a1)       |
+| [FD-RIV-B1](../data/components/sram-fd-riv-b1.json)       |          11 | 45 mm                            | Road-Yaw                    | [Exact FD-RIV-B1 model table](https://www.sram.com/en/service/models/fd-riv-b1)       |
+| [FD-RIV-E-D1](../data/components/sram-fd-riv-e-d1.json)   |          12 | 45 mm                            | Road-Yaw                    | [Exact FD-RIV-E-D1 model table](https://www.sram.com/en/service/models/fd-riv-e-d1)   |
+| [FD-RIV-E-E1](../data/components/sram-fd-riv-e-e1.json)   |          12 | 45 mm                            | Road-Yaw                    | [Exact FD-RIV-E-E1 model table](https://www.sram.com/en/service/models/fd-riv-e-e1)   |
+| [FD-RIV-EW-D1](../data/components/sram-fd-riv-ew-d1.json) |          12 | 47.5 mm                          | Road-Yaw                    | [Exact FD-RIV-EW-D1 model table](https://www.sram.com/en/service/models/fd-riv-ew-d1) |
 
 ## Original ten-speed Force and Rival limits
 

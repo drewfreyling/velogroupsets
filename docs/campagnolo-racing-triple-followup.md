@@ -4,12 +4,12 @@
 
 Three missing clamp-on models extend the existing Racing Triple eight- and nine-speed inventories. The existing braze-on model receives the newer manufacturer weight reference. All record/specification keys follow existing records; schemas and application code remain unchanged.
 
-| Complete model | Actual mount reference | Selected manufacturer weight | Front capacity | Maximum chainring |
-| --- | --- | ---: | ---: | --- |
-| [FD-11FRA3](../data/components/campagnolo-fd-11fra3.json) | 28.6 mm clamp | 114 g | 22T | Unresolved |
-| [FD-12FRA3](../data/components/campagnolo-fd-12fra3.json) | 32 mm clamp | 115 g | 22T | Unresolved |
-| [FD-13FRA3](../data/components/campagnolo-fd-13fra3.json) | 35 mm clamp | 115 g | 22T | Unresolved |
-| [FD-11SRA3](../data/components/campagnolo-fd-11sra3.json) | Braze-on | **100 g**, replacing the 1997 98 g reference | 22T | 52T, already recorded |
+| Complete model                                            | Actual mount reference |                 Selected manufacturer weight | Front capacity | Maximum chainring     |
+| --------------------------------------------------------- | ---------------------- | -------------------------------------------: | -------------: | --------------------- |
+| [FD-11FRA3](../data/components/campagnolo-fd-11fra3.json) | 28.6 mm clamp          |                                        114 g |            22T | Unresolved            |
+| [FD-12FRA3](../data/components/campagnolo-fd-12fra3.json) | 32 mm clamp            |                                        115 g |            22T | Unresolved            |
+| [FD-13FRA3](../data/components/campagnolo-fd-13fra3.json) | 35 mm clamp            |                                        115 g |            22T | Unresolved            |
+| [FD-11SRA3](../data/components/campagnolo-fd-11sra3.json) | Braze-on               | **100 g**, replacing the 1997 98 g reference |            22T | 52T, already recorded |
 
 The actual nominal 32 mm and 35 mm clamp references are retained as printed. Each is a distinct complete manufacturer code, rather than a list of available clamp diameters. All four assemblies are explicitly for triple chainrings; no rear-speed compatibility limit is inferred.
 

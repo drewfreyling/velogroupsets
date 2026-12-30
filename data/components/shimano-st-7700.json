@@ -3,9 +3,7 @@
   "slug": "st-7700",
   "name": "Dura-Ace shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7700"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7700"],
   "type": "shifters",
   "model_number": "ST-7700",
   "weight_g": 390,

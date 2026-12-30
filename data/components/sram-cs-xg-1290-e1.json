@@ -3,9 +3,7 @@
   "slug": "cs-xg-1290-e1",
   "name": "RED AXS cassette",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-red-axs-e1"
-  ],
+  "groupset_ids": ["sram-red-axs-e1"],
   "type": "cassette",
   "model_number": "CS-XG-1290-E1",
   "weight_g": 180,
@@ -32,19 +30,6 @@
     "sprocket_options": "10-28T, 10-30T, 10-33T, 10-36T",
     "freehub_interface": "XDR",
     "sprocket_range": "10–28T",
-    "sprockets_teeth": [
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      19,
-      21,
-      24,
-      28
-    ]
+    "sprockets_teeth": [10, 11, 12, 13, 14, 15, 16, 17, 19, 21, 24, 28]
   }
 }

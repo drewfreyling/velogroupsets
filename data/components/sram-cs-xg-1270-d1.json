@@ -3,10 +3,7 @@
   "slug": "cs-xg-1270-d1",
   "name": "Force eTap AXS cassette",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-force-etap-axs-d1",
-    "sram-force-axs-d2"
-  ],
+  "groupset_ids": ["sram-force-etap-axs-d1", "sram-force-axs-d2"],
   "type": "cassette",
   "model_number": "CS-XG-1270-D1",
   "weight_g": 232,

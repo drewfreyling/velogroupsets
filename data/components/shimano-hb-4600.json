@@ -3,9 +3,7 @@
   "slug": "hb-4600",
   "name": "Tiagra front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4600"
-  ],
+  "groupset_ids": ["shimano-tiagra-4600"],
   "type": "front-hub",
   "model_number": "HB-4600",
   "weight_g": null,
@@ -30,10 +28,7 @@
   "specifications": {
     "axle_type": "Quick release",
     "over_locknut_dimension_mm": 100,
-    "spoke_hole_options": [
-      32,
-      36
-    ],
+    "spoke_hole_options": [32, 36],
     "flange_pitch_circle_diameter_mm": 38,
     "flange_distance_mm": 71.6,
     "quick_release_skewer_length_mm": 133,

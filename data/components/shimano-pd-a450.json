@@ -3,10 +3,7 @@
   "slug": "pd-a450",
   "name": "Exage road platform pedals",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-sport",
-    "shimano-exage-motion"
-  ],
+  "groupset_ids": ["shimano-exage-sport", "shimano-exage-motion"],
   "type": "pedals",
   "model_number": "PD-A450",
   "weight_g": 565,

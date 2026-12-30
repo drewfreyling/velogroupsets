@@ -3,9 +3,7 @@
   "slug": "rd-at12",
   "name": "Altus rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-selecta-road"
-  ],
+  "groupset_ids": ["shimano-altus-selecta-road"],
   "type": "rear-derailleur",
   "model_number": "RD-AT12",
   "weight_g": 262,

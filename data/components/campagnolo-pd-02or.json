@@ -3,9 +3,7 @@
   "slug": "pd-02or",
   "name": "Record OR cage pedal pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-or-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-or-8-speed"],
   "type": "pedals",
   "model_number": "PD-02OR",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "sl-a10b",
   "name": "Flat bar thumb shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-centos-10"
-  ],
+  "groupset_ids": ["microshift-centos-10"],
   "type": "shifters",
   "model_number": "SL-A10B",
   "weight_g": 111,
@@ -28,9 +26,6 @@
     "handlebar_type": "Flat bar thumb",
     "front_shifting": "Friction for double or triple chainrings",
     "right_shifter_mode": "Index",
-    "available_front_speeds": [
-      2,
-      3
-    ]
+    "available_front_speeds": [2, 3]
   }
 }

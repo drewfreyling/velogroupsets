@@ -3,10 +3,7 @@
   "slug": "cs-r8000-12-25",
   "name": "Ultegra 11-speed 12–25T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-r8000",
-    "shimano-ultegra-di2-r8050"
-  ],
+  "groupset_ids": ["shimano-ultegra-r8000", "shimano-ultegra-di2-r8050"],
   "type": "cassette",
   "model_number": "CS-R8000",
   "weight_g": 243,
@@ -43,18 +40,6 @@
     "freehub_interface": "HG spline L",
     "rear_speeds": 11,
     "sprocket_range": "12–25T",
-    "sprockets_teeth": [
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      21,
-      23,
-      25
-    ]
+    "sprockets_teeth": [12, 13, 14, 15, 16, 17, 18, 19, 21, 23, 25]
   }
 }

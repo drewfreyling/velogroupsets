@@ -3,9 +3,7 @@
   "slug": "hb-5501",
   "name": "105 front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5500"
-  ],
+  "groupset_ids": ["shimano-105-5500"],
   "type": "front-hub",
   "model_number": "HB-5501",
   "weight_g": null,

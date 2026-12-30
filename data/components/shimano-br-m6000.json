@@ -3,9 +3,7 @@
   "slug": "br-m6000",
   "name": "BR-M6000 hydraulic disc-brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m6000"
-  ],
+  "groupset_ids": ["shimano-deore-m6000"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M6000",
   "weight_g": null,

@@ -3,10 +3,7 @@
   "slug": "hs-21re",
   "name": "Record threaded headset (1997 revision)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-8-speed",
-    "campagnolo-record-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-8-speed", "campagnolo-record-9-speed"],
   "type": "headset",
   "model_number": "HS-21RE",
   "weight_g": 106,

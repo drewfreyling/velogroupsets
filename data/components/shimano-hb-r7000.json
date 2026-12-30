@@ -3,9 +3,7 @@
   "slug": "hb-r7000",
   "name": "105 rim-brake front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-r7000"
-  ],
+  "groupset_ids": ["shimano-105-r7000"],
   "type": "front-hub",
   "model_number": "HB-R7000",
   "weight_g": 155,
@@ -29,10 +27,7 @@
   ],
   "specifications": {
     "over_locknut_dimension_mm": 100,
-    "spoke_hole_options": [
-      32,
-      36
-    ],
+    "spoke_hole_options": [32, 36],
     "axle_type": "Quick release",
     "brake_type": "Rim brake",
     "flange_distance_mm": 71.6,
@@ -40,10 +35,7 @@
     "flange_pitch_circle_diameter_mm": 38,
     "flange_outer_diameter_mm": 48.4,
     "quick_release_skewer_length_mm": 133,
-    "weight_exclusions": [
-      "Axle",
-      "Lock ring"
-    ]
+    "weight_exclusions": ["Axle", "Lock ring"]
   },
   "weight_excludes_skewers": true
 }

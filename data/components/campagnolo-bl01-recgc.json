@@ -3,9 +3,7 @@
   "slug": "bl01-recgc",
   "name": "Record Carbon standalone brake-lever pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-10-speed"],
   "type": "brake-levers",
   "model_number": "BL01-RECGC",
   "weight_g": 210,

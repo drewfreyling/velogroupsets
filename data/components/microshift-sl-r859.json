@@ -3,9 +3,7 @@
   "slug": "sl-r859",
   "name": "R9 2×9 Xpress Plus shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-r9"
-  ],
+  "groupset_ids": ["microshift-r9"],
   "type": "shifters",
   "model_number": "SL-R859",
   "weight_g": 225,

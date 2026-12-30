@@ -3,11 +3,7 @@
   "slug": "bb-mt501",
   "name": "MTB threaded bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-di2-m6200",
-    "shimano-cues-u6000",
-    "shimano-cues-u4000"
-  ],
+  "groupset_ids": ["shimano-deore-di2-m6200", "shimano-cues-u6000", "shimano-cues-u4000"],
   "type": "bottom-bracket",
   "model_number": "BB-MT501",
   "weight_g": null,
@@ -47,10 +43,7 @@
   "specifications": {
     "interface": "HOLLOWTECH II",
     "bottom_bracket_type": "Threaded external cups",
-    "available_shell_widths_mm": [
-      68,
-      73
-    ],
+    "available_shell_widths_mm": [68, 73],
     "adapter_material": "Aluminum",
     "adapter_finish": "Anodized",
     "spacer_material": "Resin"

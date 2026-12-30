@@ -3,9 +3,7 @@
   "slug": "br-1050-49",
   "name": "105 brake calipers (front and rear pair)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-1050"
-  ],
+  "groupset_ids": ["shimano-105-1050"],
   "type": "brake-calipers",
   "model_number": "BR-1050-49",
   "weight_g": 335,
@@ -31,10 +29,7 @@
     "weight_basis": "Pair",
     "brake_type": "SLR single pivot rim brake",
     "nominal_reach_mm": 49,
-    "reach_range_mm": [
-      39,
-      49
-    ],
+    "reach_range_mm": [39, 49],
     "includes_brake_pads": true,
     "includes_mounting_bolts": true
   }

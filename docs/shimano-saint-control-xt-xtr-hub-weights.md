@@ -2,12 +2,12 @@
 
 Reviewed on **30 December 2026**. Four missing models gain manufacturer-listed weights using existing fields. Earlier data remains unchanged. Totals become **367 groupsets and 3,242 components**.
 
-| Component | Weighed reference | Weight | Manufacturer weight source |
-| --- | --- | ---: | --- |
-| [HB-M758](../data/components/shimano-hb-m758.json) | Single XT 15 mm / 100 mm six-bolt front hub, without QR | 205 g | [2009 dealer manual, PDF/printed p. 209](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=209) |
-| [HB-M778](../data/components/shimano-hb-m778.json) | Single XT 15 mm / 100 mm Center Lock front hub, without QR or lockring | 169 g | [2009 dealer manual, PDF/printed p. 209](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=209) |
-| [HB-M978](../data/components/shimano-hb-m978.json) | Single XTR 15 mm / 100 mm Center Lock front hub, without QR or lockring | 165 g | [2009 dealer manual, PDF/printed p. 208](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=208) |
-| [BL-M810](../data/components/shimano-bl-m810.json) | Complete Saint left/right hydraulic brake-lever pair | 266 g | [2009 dealer manual, PDF/printed p. 206](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=206) |
+| Component                                          | Weighed reference                                                       | Weight | Manufacturer weight source                                                                                                                                               |
+| -------------------------------------------------- | ----------------------------------------------------------------------- | -----: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [HB-M758](../data/components/shimano-hb-m758.json) | Single XT 15 mm / 100 mm six-bolt front hub, without QR                 |  205 g | [2009 dealer manual, PDF/printed p. 209](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=209) |
+| [HB-M778](../data/components/shimano-hb-m778.json) | Single XT 15 mm / 100 mm Center Lock front hub, without QR or lockring  |  169 g | [2009 dealer manual, PDF/printed p. 209](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=209) |
+| [HB-M978](../data/components/shimano-hb-m978.json) | Single XTR 15 mm / 100 mm Center Lock front hub, without QR or lockring |  165 g | [2009 dealer manual, PDF/printed p. 208](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=208) |
+| [BL-M810](../data/components/shimano-bl-m810.json) | Complete Saint left/right hydraulic brake-lever pair                    |  266 g | [2009 dealer manual, PDF/printed p. 206](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=206) |
 
 ## Hub hardware references
 

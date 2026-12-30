@@ -3,9 +3,7 @@
   "slug": "fd-m600",
   "name": "Hone front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-hone-m600"
-  ],
+  "groupset_ids": ["shimano-hone-m600"],
   "type": "front-derailleur",
   "model_number": "FD-M600",
   "weight_g": 174,

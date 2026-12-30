@@ -3,9 +3,7 @@
   "slug": "hb-mc30",
   "name": "STX front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-mc30"
-  ],
+  "groupset_ids": ["shimano-stx-mc30"],
   "type": "front-hub",
   "model_number": "HB-MC30",
   "weight_g": null,
@@ -23,10 +21,7 @@
     }
   ],
   "specifications": {
-    "available_spoke_holes": [
-      32,
-      36
-    ],
+    "available_spoke_holes": [32, 36],
     "over_locknut_dimension_mm": 100
   },
   "weight_excludes_skewers": true

@@ -3,9 +3,7 @@
   "slug": "bl-a500",
   "name": "Exage 500EX aero brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-500ex"
-  ],
+  "groupset_ids": ["shimano-exage-500ex"],
   "type": "brake-levers",
   "model_number": "BL-A500",
   "weight_g": 258,
@@ -25,10 +23,7 @@
   "specifications": {
     "weight_basis": "Pair",
     "lever_style": "Aero",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "lever_stroke_mm": 84,
     "brake_system": "Super SLR",
     "compatibility_notes": "The 1989 dealer manual specifies BL-A500 with BR-A500 brakes and Shimano outer cable as a set."

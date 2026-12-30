@@ -3,9 +3,7 @@
   "slug": "cs-hg50-7-11-24",
   "name": "RSX seven-speed 11–24T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rsx"
-  ],
+  "groupset_ids": ["shimano-rsx"],
   "type": "cassette",
   "model_number": "CS-HG50",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "hb-6500",
   "name": "Ultegra front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6500"
-  ],
+  "groupset_ids": ["shimano-ultegra-6500"],
   "type": "front-hub",
   "model_number": "HB-6500",
   "weight_g": 136,

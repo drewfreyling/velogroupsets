@@ -2,17 +2,17 @@
 
 Reviewed on **24 December 2026** against original manufacturer service sheets, exploded views and model-specific specification matrices. This pass fills **50 missing specification entries across nine existing records**, using established fields and unchanged schemas. All existing weight numbers and descriptions remain unchanged, including four explicitly unknown external-cup weights.
 
-| Record | Entries filled | Existing weight, unchanged |
-| --- | ---: | ---: |
-| [SM-FC7800](../data/components/shimano-sm-fc7800.json) | 7 | Not yet sourced |
-| [SM-FC7801](../data/components/shimano-sm-fc7801.json) | 6 | Not yet sourced |
-| [SM-BB7900](../data/components/shimano-sm-bb7900.json) | 6 | Not yet sourced |
-| [SM-FC5600](../data/components/shimano-sm-fc5600.json) | 6 | Not yet sourced |
-| [BB-7700](../data/components/shimano-bb-7700.json) | 4 | 173 g |
-| [BB-7703](../data/components/shimano-bb-7703.json) | 5 | 217 g |
-| [BB-6500](../data/components/shimano-bb-6500.json) | 6 | 221.5 g |
-| [BB-5500 double reference](../data/components/shimano-bb-5500.json) | 4 | 250 g |
-| [BB-5500 118.5 mm triple reference](../data/components/shimano-bb-5500-118-5.json) | 6 | 259 g |
+| Record                                                                             | Entries filled | Existing weight, unchanged |
+| ---------------------------------------------------------------------------------- | -------------: | -------------------------: |
+| [SM-FC7800](../data/components/shimano-sm-fc7800.json)                             |              7 |            Not yet sourced |
+| [SM-FC7801](../data/components/shimano-sm-fc7801.json)                             |              6 |            Not yet sourced |
+| [SM-BB7900](../data/components/shimano-sm-bb7900.json)                             |              6 |            Not yet sourced |
+| [SM-FC5600](../data/components/shimano-sm-fc5600.json)                             |              6 |            Not yet sourced |
+| [BB-7700](../data/components/shimano-bb-7700.json)                                 |              4 |                      173 g |
+| [BB-7703](../data/components/shimano-bb-7703.json)                                 |              5 |                      217 g |
+| [BB-6500](../data/components/shimano-bb-6500.json)                                 |              6 |                    221.5 g |
+| [BB-5500 double reference](../data/components/shimano-bb-5500.json)                |              4 |                      250 g |
+| [BB-5500 118.5 mm triple reference](../data/components/shimano-bb-5500-118-5.json) |              6 |                      259 g |
 
 ## External-cup fitting
 

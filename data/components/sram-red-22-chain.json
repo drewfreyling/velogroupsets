@@ -3,9 +3,7 @@
   "slug": "red-22-chain",
   "name": "RED 22 eleven-speed chain",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-red-22"
-  ],
+  "groupset_ids": ["sram-red-22"],
   "type": "chain",
   "model_number": "RED 22",
   "weight_g": 242,

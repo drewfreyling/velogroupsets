@@ -3,9 +3,7 @@
   "slug": "x0-10-speed-right-trigger",
   "name": "X0 ten-speed right-hand trigger for 1×10 DH",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x01-dh-10-speed"
-  ],
+  "groupset_ids": ["sram-x01-dh-10-speed"],
   "type": "shifters",
   "model_number": "X0 Trigger",
   "weight_g": null,

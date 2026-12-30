@@ -2,14 +2,14 @@
 
 Reviewed on **26 December 2026**, following the [missing-groupset audit](missing-groupsets.md). This batch adds **six groupsets, 34 component identities and 21 qualified weights**. Thirty existing component records gain documented memberships and citations; their identities, weights and specifications remain unchanged. The catalogue now contains **325 groupsets and 3,003 components across seven manufacturers**.
 
-| Added range | Start year | Category | Components listed |
-| --- | ---: | --- | ---: |
-| [XTR Di2 M9200](../data/groupsets/shimano-xtr-di2-m9200.json) | 2025 | MTB | 13 |
-| [Deore XT Di2 M8200](../data/groupsets/shimano-deore-xt-di2-m8200.json) | 2025 | MTB | 12 |
-| [Deore Di2 M6200](../data/groupsets/shimano-deore-di2-m6200.json) | 2025 | MTB | 13 |
-| [GRX RX610](../data/groupsets/shimano-grx-rx610.json) | 2023 | Gravel | 18 |
-| [GRX Di2 RX827](../data/groupsets/shimano-grx-di2-rx827.json) | 2025 | Gravel | 8 |
-| [GRX Di2 RX717](../data/groupsets/shimano-grx-di2-rx717.json) | 2025 | Gravel | 9 |
+| Added range                                                             | Start year | Category | Components listed |
+| ----------------------------------------------------------------------- | ---------: | -------- | ----------------: |
+| [XTR Di2 M9200](../data/groupsets/shimano-xtr-di2-m9200.json)           |       2025 | MTB      |                13 |
+| [Deore XT Di2 M8200](../data/groupsets/shimano-deore-xt-di2-m8200.json) |       2025 | MTB      |                12 |
+| [Deore Di2 M6200](../data/groupsets/shimano-deore-di2-m6200.json)       |       2025 | MTB      |                13 |
+| [GRX RX610](../data/groupsets/shimano-grx-rx610.json)                   |       2023 | Gravel   |                18 |
+| [GRX Di2 RX827](../data/groupsets/shimano-grx-di2-rx827.json)           |       2025 | Gravel   |                 8 |
+| [GRX Di2 RX717](../data/groupsets/shimano-grx-di2-rx717.json)           |       2025 | Gravel   |                 9 |
 
 These are starter inventories, not claims that every option is represented. Shared chains, cups, cranks, cassettes and derailleurs retain one canonical component with multiple memberships. There are **77 new membership relationships**, including new BR-RX820 and CS-HG710-12 records explicitly listed for existing RX820/RX825 groupsets. No fields or schemas are added.
 
@@ -27,24 +27,24 @@ The April 2026 handbook date is the selected specification edition, not an infer
 
 ## Qualified weights
 
-| Reference | Weight | Configuration | Handbook PDF page |
-| --- | ---: | --- | ---: |
-| SW-M9250-R / SW-M8250-R | 104 g each | One right-hand band-clamp wireless control | 5 |
-| SW-M9250-IR / SW-M8250-IR | 97 g each | One right-hand I-SPEC EV wireless control | 5 |
-| RD-M9250-GS / RD-M9250-SGS | 389 / 391 g | Exact GS / SGS wireless derailleur models | 7 |
-| RD-M8250-GS / RD-M8250-SGS | 446 / 449 g | Exact GS / SGS wireless derailleur models | 8 |
-| RD-RX827-SGS / RD-RX717-SGS | 449 / 494 g | Exact SGS wireless GRX models | 102 |
-| FC-M9200 | 572 g | 170 mm, 32T, without bottom bracket | 48 |
-| FC-M9220 | 587 g | 170 mm, 30T, without bottom bracket | 48 |
-| FC-RX610-1 | 812 g | 170 mm, 40T, without bottom bracket | 118 |
-| FC-RX610-2 | 811 g | 170 mm, 46/30T, without bottom bracket | 118 |
-| CS-M9200-12, 9–45T | 327 g | Complete twelve-speed cassette | 63 |
-| CS-M9200-12, 10–51T | 369 g | Complete twelve-speed cassette | 63 |
-| CS-M8200-12, 9–45T | 426 g | Complete twelve-speed cassette; existing 10–51T record stays at 463 g | 63 |
-| CS-HG710-12 | 391 g | Complete twelve-speed 11–36T cassette | 173 |
-| ST-RX610-L + ST-RX610-R | 610 g | Published complete 2×12-speed control pair | 105 |
-| BL-RX610-L + ST-RX610-R | 543 g | Published complete 1×12-speed control pair | 108 |
-| BL-RS717-L + ST-RX715-R | 398 g | Calculated 1×12 pair: 188 g left + explicit 210 g per-piece right | 108 + 101 |
+| Reference                   |      Weight | Configuration                                                         | Handbook PDF page |
+| --------------------------- | ----------: | --------------------------------------------------------------------- | ----------------: |
+| SW-M9250-R / SW-M8250-R     |  104 g each | One right-hand band-clamp wireless control                            |                 5 |
+| SW-M9250-IR / SW-M8250-IR   |   97 g each | One right-hand I-SPEC EV wireless control                             |                 5 |
+| RD-M9250-GS / RD-M9250-SGS  | 389 / 391 g | Exact GS / SGS wireless derailleur models                             |                 7 |
+| RD-M8250-GS / RD-M8250-SGS  | 446 / 449 g | Exact GS / SGS wireless derailleur models                             |                 8 |
+| RD-RX827-SGS / RD-RX717-SGS | 449 / 494 g | Exact SGS wireless GRX models                                         |               102 |
+| FC-M9200                    |       572 g | 170 mm, 32T, without bottom bracket                                   |                48 |
+| FC-M9220                    |       587 g | 170 mm, 30T, without bottom bracket                                   |                48 |
+| FC-RX610-1                  |       812 g | 170 mm, 40T, without bottom bracket                                   |               118 |
+| FC-RX610-2                  |       811 g | 170 mm, 46/30T, without bottom bracket                                |               118 |
+| CS-M9200-12, 9–45T          |       327 g | Complete twelve-speed cassette                                        |                63 |
+| CS-M9200-12, 10–51T         |       369 g | Complete twelve-speed cassette                                        |                63 |
+| CS-M8200-12, 9–45T          |       426 g | Complete twelve-speed cassette; existing 10–51T record stays at 463 g |                63 |
+| CS-HG710-12                 |       391 g | Complete twelve-speed 11–36T cassette                                 |               173 |
+| ST-RX610-L + ST-RX610-R     |       610 g | Published complete 2×12-speed control pair                            |               105 |
+| BL-RX610-L + ST-RX610-R     |       543 g | Published complete 1×12-speed control pair                            |               108 |
+| BL-RS717-L + ST-RX715-R     |       398 g | Calculated 1×12 pair: 188 g left + explicit 210 g per-piece right     |         108 + 101 |
 
 The two XTR cassette assemblies retain distinct tooth sequences and sprocket materials. Crank gearing stays in `available_chainring_combinations`; there are no extra crankset records for each chainring choice. RX610 BCD is **110 mm for the single** and **110/80 mm for the double**. XTR and the added Deore crank models are direct mount, without a fabricated zero BCD.
 
@@ -64,11 +64,11 @@ Hoses, batteries, chargers, every wheel/rotor option, optional brake-only RX825 
 
 Two further original manufacturer announcements, retrieved on 26 December, establish missing **mechanical** ranges beyond the earlier audit:
 
-| Missing range | Manufacturer evidence | Exact component leads |
-| --- | --- | --- |
-| Deore XT M8200 mechanical | [2026 mechanical XT introduction](https://bike.shimano.com/en-NA/stories/article/confidence-redefined-with-deore-xt-mechanical.html); the article explicitly names 2026 | SL-M8200, SL-M8210 and SL-M8230; exact rear-derailleur part codes still need review |
-| Deore M7200 mechanical | [New mechanical Deore introduction](https://bike.shimano.com/en-NA/stories/article/new-shimano-deore-mechanical-mtb-components.html), manufacturer page-level June 2026 timestamp | RD-M7200, RD-M7230 and CS-M7200; confirm the shared control mapping |
-| Deore M6200 mechanical | Same manufacturer introduction | RD-M6200, SL-M6200 / SL-M6210 / SL-M6230 and CS-M6200, with their distinct HG+/HG/LINKGLIDE configurations |
+| Missing range             | Manufacturer evidence                                                                                                                                                             | Exact component leads                                                                                      |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| Deore XT M8200 mechanical | [2026 mechanical XT introduction](https://bike.shimano.com/en-NA/stories/article/confidence-redefined-with-deore-xt-mechanical.html); the article explicitly names 2026           | SL-M8200, SL-M8210 and SL-M8230; exact rear-derailleur part codes still need review                        |
+| Deore M7200 mechanical    | [New mechanical Deore introduction](https://bike.shimano.com/en-NA/stories/article/new-shimano-deore-mechanical-mtb-components.html), manufacturer page-level June 2026 timestamp | RD-M7200, RD-M7230 and CS-M7200; confirm the shared control mapping                                        |
+| Deore M6200 mechanical    | Same manufacturer introduction                                                                                                                                                    | RD-M6200, SL-M6200 / SL-M6210 / SL-M6230 and CS-M6200, with their distinct HG+/HG/LINKGLIDE configurations |
 
 These are research findings, not additional imported groupsets. The three mechanical systems are not silently assigned the Di2 groupset identities or the older handbook's electronic specifications. Ekar/Ekar GT, pre-Eagle SRAM, historical Campagnolo MTB and the other manufacturers' gaps remain in the [audit](missing-groupsets.md).
 

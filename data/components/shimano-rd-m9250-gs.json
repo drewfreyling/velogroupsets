@@ -3,9 +3,7 @@
   "slug": "rd-m9250-gs",
   "name": "Wireless Di2 rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-di2-m9200"
-  ],
+  "groupset_ids": ["shimano-xtr-di2-m9200"],
   "type": "rear-derailleur",
   "model_number": "RD-M9250-GS",
   "weight_g": 389,

@@ -3,9 +3,7 @@
   "slug": "bl-m9100",
   "name": "MTB hydraulic brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9100"
-  ],
+  "groupset_ids": ["shimano-xtr-m9100"],
   "type": "brake-levers",
   "model_number": "BL-M9100",
   "weight_g": null,
@@ -45,9 +43,6 @@
     "shifter_rotation_adjustment_degrees": 60,
     "fluid_type": "SHIMANO mineral oil",
     "funnel_bleeding": true,
-    "recommended_caliper_models": [
-      "BR-M9100",
-      "BR-M9110-R"
-    ]
+    "recommended_caliper_models": ["BR-M9100", "BR-M9110-R"]
   }
 }

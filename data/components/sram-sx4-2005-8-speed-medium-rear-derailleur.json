@@ -3,9 +3,7 @@
   "slug": "sx4-2005-8-speed-medium-rear-derailleur",
   "name": "SX 4 8-speed medium-cage rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-sx4-8-speed"
-  ],
+  "groupset_ids": ["sram-sx4-8-speed"],
   "type": "rear-derailleur",
   "model_number": "SX 4",
   "weight_g": null,
@@ -24,10 +22,7 @@
   "specifications": {
     "front_speeds": 3,
     "rear_speeds": 8,
-    "available_rear_speeds": [
-      7,
-      8
-    ],
+    "available_rear_speeds": [7, 8],
     "cage": "Medium",
     "total_capacity_teeth": 37,
     "maximum_sprocket_teeth": 34,

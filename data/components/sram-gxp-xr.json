@@ -3,10 +3,7 @@
   "slug": "gxp-xr",
   "name": "GXP XR bottom bracket",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x9-10-speed",
-    "sram-x5-10-speed"
-  ],
+  "groupset_ids": ["sram-x9-10-speed", "sram-x5-10-speed"],
   "type": "bottom-bracket",
   "model_number": "GXP XR",
   "weight_g": 107,

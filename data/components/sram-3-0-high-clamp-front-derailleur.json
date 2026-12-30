@@ -3,11 +3,7 @@
   "slug": "3-0-high-clamp-front-derailleur",
   "name": "3.0 high-clamp triple front derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x4-8-speed",
-    "sram-x3-7-speed",
-    "sram-3-0-8-speed"
-  ],
+  "groupset_ids": ["sram-x4-8-speed", "sram-x3-7-speed", "sram-3-0-8-speed"],
   "type": "front-derailleur",
   "model_number": "3.0",
   "weight_g": null,
@@ -31,10 +27,7 @@
     "mount": "Clamp",
     "mounting_type_detail": "High clamp",
     "front_speeds": 3,
-    "available_rear_speeds": [
-      7,
-      8
-    ],
+    "available_rear_speeds": [7, 8],
     "capacity_teeth": 20,
     "maximum_front_difference_teeth": 20,
     "minimum_top_middle_difference_teeth": 10,
@@ -42,10 +35,7 @@
     "cable_route": "Dual pull",
     "chainline_min_mm": 47.5,
     "chainline_max_mm": 51,
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
+    "chainstay_angle_range_degrees": [66, 69],
     "clamp_band_material": "Steel",
     "cage_material": "Chrome-plated steel",
     "configuration_reference_note": "Manufacturer separately lists 42T and 48T top-chainring versions. Maximum 48T describes the family ceiling, not a guarantee for every cage version."

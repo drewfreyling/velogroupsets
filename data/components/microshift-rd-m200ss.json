@@ -3,9 +3,7 @@
   "slug": "rd-m200ss",
   "name": "Estes super short-cage rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-estes"
-  ],
+  "groupset_ids": ["microshift-estes"],
   "type": "rear-derailleur",
   "model_number": "RD-M200SS",
   "weight_g": 265,
@@ -24,11 +22,7 @@
   ],
   "specifications": {
     "cage": "Super Short",
-    "rear_speed_options": [
-      7,
-      8,
-      9
-    ],
+    "rear_speed_options": [7, 8, 9],
     "total_capacity_teeth": null,
     "maximum_sprocket_teeth": null,
     "minimum_sprocket_teeth": null,

@@ -3,9 +3,7 @@
   "slug": "rd-m61l",
   "name": "XLE rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-xle-10"
-  ],
+  "groupset_ids": ["microshift-xle-10"],
   "type": "rear-derailleur",
   "model_number": "RD-M61L",
   "weight_g": 281,
@@ -40,14 +38,8 @@
     "maximum_front_difference_teeth": null,
     "compatibility": "Shimano MTB / trekking; compatibility is separate from groupset membership",
     "cage": "Long",
-    "compatible_rear_speeds": [
-      10,
-      11
-    ],
-    "available_front_speeds": [
-      2,
-      3
-    ],
+    "compatible_rear_speeds": [10, 11],
+    "available_front_speeds": [2, 3],
     "front_speed_reference_note": "The exact RD-M61L product heading in the 2018 catalogue, printed page 28, explicitly identifies 2/3×10. These front-speed configurations apply to that published rear-speed configuration, not every separately recorded rear-speed option or chainring/cassette combination. No front-chainring tooth difference is inferred."
   }
 }

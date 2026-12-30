@@ -3,9 +3,7 @@
   "slug": "cn-eagl-gx-a1",
   "name": "GX Eagle chain",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-gx-eagle"
-  ],
+  "groupset_ids": ["sram-gx-eagle"],
   "type": "chain",
   "model_number": "CN-EAGL-GX-A1",
   "weight_g": 244,

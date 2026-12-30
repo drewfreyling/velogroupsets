@@ -3,9 +3,7 @@
   "slug": "sw-m9250-r",
   "name": "XTR Di2 right-hand wireless shift switch",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-di2-m9200"
-  ],
+  "groupset_ids": ["shimano-xtr-di2-m9200"],
   "type": "shifters",
   "model_number": "SW-M9250-R",
   "weight_g": 104,

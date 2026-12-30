@@ -3,10 +3,7 @@
   "slug": "br-rx810",
   "name": "GRX hydraulic disc brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-rx810",
-    "shimano-grx-di2-rx815"
-  ],
+  "groupset_ids": ["shimano-grx-rx810", "shimano-grx-di2-rx815"],
   "type": "disc-brake-caliper",
   "model_number": "BR-RX810",
   "weight_g": null,

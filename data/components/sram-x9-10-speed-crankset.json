@@ -3,9 +3,7 @@
   "slug": "x9-10-speed-crankset",
   "name": "X9 ten-speed double crankset",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x9-10-speed"
-  ],
+  "groupset_ids": ["sram-x9-10-speed"],
   "type": "crankset",
   "model_number": "X9",
   "weight_g": null,
@@ -21,14 +19,8 @@
   "specifications": {
     "front_speeds": 2,
     "rear_speeds": 10,
-    "available_chainring_combinations": [
-      "39/26T",
-      "42/28T"
-    ],
-    "spindle_interfaces": [
-      "GXP",
-      "BB30"
-    ],
+    "available_chainring_combinations": ["39/26T", "42/28T"],
+    "spindle_interfaces": ["GXP", "BB30"],
     "crankset_construction": "Hollow-forged arms with forged aluminum spider",
     "crank_arm_material": "Aluminum"
   }

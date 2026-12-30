@@ -3,9 +3,7 @@
   "slug": "fc-m440-o",
   "name": "FC-M440-O MTB crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510"
-  ],
+  "groupset_ids": ["shimano-deore-m510"],
   "type": "crankset",
   "model_number": "FC-M440-O",
   "weight_g": null,

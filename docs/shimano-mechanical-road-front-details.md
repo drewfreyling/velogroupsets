@@ -2,18 +2,18 @@
 
 Reviewed on **25 December 2026** from Shimano's original specification tables. This pass fills **51 absent specification entries across ten existing records**, using only existing fields and schemas.
 
-| Existing record | Compatible chain | Minimum supported large chainring | Chain-guide material | Cable adjuster added | Entries added |
-| --- | --- | --- | --- | --- | --- |
-| [FD-R9100](../data/components/shimano-fd-r9100.json), existing braze-on reference | LINKGLIDE, HG 11-speed | 50T | Aluminum | Yes | 6 |
-| [FD-9000](../data/components/shimano-fd-9000.json), existing braze-on reference | LINKGLIDE, HG 11-speed | 50T | Aluminum | — | 5 |
-| [FD-R8000-F](../data/components/shimano-fd-r8000-f.json) | LINKGLIDE, HG 11-speed | 46T | Steel | Yes | 6 |
-| [FD-6800-F](../data/components/shimano-fd-6800-f.json) | LINKGLIDE, HG 11-speed | 46T | Steel | — | 5 |
-| [FD-6800-B](../data/components/shimano-fd-6800-b.json) | LINKGLIDE, HG 11-speed | 46T | Steel | — | 4 |
-| [FD-R7000-F](../data/components/shimano-fd-r7000-f.json) | LINKGLIDE, HG 11-speed | 46T | Steel | Yes | 6 |
-| [FD-5700-F](../data/components/shimano-fd-5700-f.json) | HG 10-speed | 50T | Steel | — | 5 |
-| [FD-4700-F](../data/components/shimano-fd-4700-f.json) | HG-X 10-speed | 46T | Steel | — | 5 |
-| [FD-R3000-F](../data/components/shimano-fd-r3000-f.json) | Not added: source cell is blank | 46T | Steel | — | 4 |
-| [FD-R2000-F](../data/components/shimano-fd-r2000-f.json) | HG 8/7/6-speed | 46T | Steel | — | 5 |
+| Existing record                                                                   | Compatible chain                | Minimum supported large chainring | Chain-guide material | Cable adjuster added | Entries added |
+| --------------------------------------------------------------------------------- | ------------------------------- | --------------------------------- | -------------------- | -------------------- | ------------- |
+| [FD-R9100](../data/components/shimano-fd-r9100.json), existing braze-on reference | LINKGLIDE, HG 11-speed          | 50T                               | Aluminum             | Yes                  | 6             |
+| [FD-9000](../data/components/shimano-fd-9000.json), existing braze-on reference   | LINKGLIDE, HG 11-speed          | 50T                               | Aluminum             | —                    | 5             |
+| [FD-R8000-F](../data/components/shimano-fd-r8000-f.json)                          | LINKGLIDE, HG 11-speed          | 46T                               | Steel                | Yes                  | 6             |
+| [FD-6800-F](../data/components/shimano-fd-6800-f.json)                            | LINKGLIDE, HG 11-speed          | 46T                               | Steel                | —                    | 5             |
+| [FD-6800-B](../data/components/shimano-fd-6800-b.json)                            | LINKGLIDE, HG 11-speed          | 46T                               | Steel                | —                    | 4             |
+| [FD-R7000-F](../data/components/shimano-fd-r7000-f.json)                          | LINKGLIDE, HG 11-speed          | 46T                               | Steel                | Yes                  | 6             |
+| [FD-5700-F](../data/components/shimano-fd-5700-f.json)                            | HG 10-speed                     | 50T                               | Steel                | —                    | 5             |
+| [FD-4700-F](../data/components/shimano-fd-4700-f.json)                            | HG-X 10-speed                   | 46T                               | Steel                | —                    | 5             |
+| [FD-R3000-F](../data/components/shimano-fd-r3000-f.json)                          | Not added: source cell is blank | 46T                               | Steel                | —                    | 4             |
+| [FD-R2000-F](../data/components/shimano-fd-r2000-f.json)                          | HG 8/7/6-speed                  | 46T                               | Steel                | —                    | 5             |
 
 All ten columns specify a **61–66° chainstay-angle range** and **Down swing** action. The latter is added to nine records; FD-6800-B already records it. Cable adjustment is added only for the three affirmative cells above; a dash does not generate a new negative entry.
 

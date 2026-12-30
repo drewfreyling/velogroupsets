@@ -3,10 +3,7 @@
   "slug": "pc-1091r",
   "name": "PC-1091R ten-speed chain",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-red-10-speed",
-    "sram-xx-10-speed"
-  ],
+  "groupset_ids": ["sram-red-10-speed", "sram-xx-10-speed"],
   "type": "chain",
   "model_number": "PC-1091R",
   "weight_g": 251,

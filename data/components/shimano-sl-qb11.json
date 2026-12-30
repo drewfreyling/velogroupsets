@@ -3,9 +3,7 @@
   "slug": "sl-qb11",
   "name": "600 QB-Lever DX shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-original"
-  ],
+  "groupset_ids": ["shimano-600-original"],
   "type": "shifters",
   "model_number": "SL-QB11",
   "weight_g": 88,

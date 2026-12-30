@@ -4,15 +4,15 @@ Reviewed on **28 November 2026**. This pass adds **seven weighted front deraille
 
 ## Manufacturer references
 
-| Component | Weighed configuration | Weight | Manufacturer reference |
-| --- | --- | ---: | --- |
-| [FD-M981-D](../data/components/shimano-fd-m981-d.json) | XTR, 3×10-speed, direct mount | 143 g | [PDF 30 / printed 27](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=30) |
-| [FD-M986-D](../data/components/shimano-fd-m986-d.json) | XTR, 2×10-speed, direct mount | 122 g | [PDF 31 / printed 28](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=31) |
-| [FD-M781-A-D](../data/components/shimano-fd-m781-a-d.json) | Deore XT, 3×10-speed, direct mount, dual pull | 143 g | [PDF 32 / printed 29](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=32) |
-| [FD-M671-A-D](../data/components/shimano-fd-m671-a-d.json) | SLX, 3×10-speed, direct mount | 145 g | [PDF 34 / printed 31](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=34) |
-| [FD-M676-D](../data/components/shimano-fd-m676-d.json) | SLX, 2×10-speed, direct mount | 148 g | [PDF 35 / printed 32](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=35) |
-| [FD-M611-D](../data/components/shimano-fd-m611-d.json) | Deore, 3×10-speed, direct mount, dual pull | 146 g | [PDF 36 / printed 33](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=36) |
-| [FD-M616-D](../data/components/shimano-fd-m616-d.json) | Deore, 2×10-speed, direct mount, dual pull | 149 g | [PDF 37 / printed 34](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=37) |
+| Component                                                  | Weighed configuration                         | Weight | Manufacturer reference                                                                                                   |
+| ---------------------------------------------------------- | --------------------------------------------- | -----: | ------------------------------------------------------------------------------------------------------------------------ |
+| [FD-M981-D](../data/components/shimano-fd-m981-d.json)     | XTR, 3×10-speed, direct mount                 |  143 g | [PDF 30 / printed 27](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=30) |
+| [FD-M986-D](../data/components/shimano-fd-m986-d.json)     | XTR, 2×10-speed, direct mount                 |  122 g | [PDF 31 / printed 28](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=31) |
+| [FD-M781-A-D](../data/components/shimano-fd-m781-a-d.json) | Deore XT, 3×10-speed, direct mount, dual pull |  143 g | [PDF 32 / printed 29](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=32) |
+| [FD-M671-A-D](../data/components/shimano-fd-m671-a-d.json) | SLX, 3×10-speed, direct mount                 |  145 g | [PDF 34 / printed 31](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=34) |
+| [FD-M676-D](../data/components/shimano-fd-m676-d.json)     | SLX, 2×10-speed, direct mount                 |  148 g | [PDF 35 / printed 32](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=35) |
+| [FD-M611-D](../data/components/shimano-fd-m611-d.json)     | Deore, 3×10-speed, direct mount, dual pull    |  146 g | [PDF 36 / printed 33](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=36) |
+| [FD-M616-D](../data/components/shimano-fd-m616-d.json)     | Deore, 2×10-speed, direct mount, dual pull    |  149 g | [PDF 37 / printed 34](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=37) |
 
 ## Configuration and source limits
 

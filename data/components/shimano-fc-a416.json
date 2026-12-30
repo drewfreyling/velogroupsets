@@ -3,9 +3,7 @@
   "slug": "fc-a416",
   "name": "RSX 8-speed double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rsx"
-  ],
+  "groupset_ids": ["shimano-rsx"],
   "type": "crankset",
   "model_number": "FC-A416",
   "weight_g": null,
@@ -28,10 +26,7 @@
     }
   ],
   "specifications": {
-    "chainrings_teeth": [
-      52,
-      42
-    ],
+    "chainrings_teeth": [52, 42],
     "front_speeds": 2,
     "rear_speeds": 8,
     "bolt_circle_diameter_mm": 130

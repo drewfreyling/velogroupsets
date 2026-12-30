@@ -3,9 +3,7 @@
   "slug": "br17-posdp",
   "name": "BR17-POSDP front/rear caliper pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-potenza-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-potenza-11-speed"],
   "type": "brake-calipers",
   "model_number": "BR17-POSDP",
   "weight_g": null,

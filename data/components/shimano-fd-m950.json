@@ -3,9 +3,7 @@
   "slug": "fd-m950",
   "name": "XTR front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m950"
-  ],
+  "groupset_ids": ["shimano-xtr-m950"],
   "type": "front-derailleur",
   "model_number": "FD-M950",
   "weight_g": null,
@@ -30,10 +28,7 @@
   "specifications": {
     "capacity_teeth": 22,
     "minimum_top_middle_difference_teeth": 12,
-    "largest_chainring_options_teeth": [
-      46,
-      48
-    ],
+    "largest_chainring_options_teeth": [46, 48],
     "rear_speeds": 8,
     "maximum_front_difference_teeth": 22,
     "maximum_chainring_teeth": 48

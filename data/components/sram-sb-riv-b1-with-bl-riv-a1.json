@@ -3,9 +3,7 @@
   "slug": "sb-riv-b1-with-bl-riv-a1",
   "name": "Rival 1 left/right control pair (brake-only left lever)",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-rival-1-11-speed"
-  ],
+  "groupset_ids": ["sram-rival-1-11-speed"],
   "type": "shifters",
   "model_number": "SB-RIV-B1 / BL-RIV-A1",
   "weight_g": 299,

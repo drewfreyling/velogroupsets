@@ -3,9 +3,7 @@
   "slug": "cs-rs400-11",
   "name": "Tiagra cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-r4000"
-  ],
+  "groupset_ids": ["shimano-tiagra-r4000"],
   "type": "cassette",
   "model_number": "CS-RS400-11",
   "weight_g": null,
@@ -36,18 +34,6 @@
     "aluminum_spider_count": 1,
     "freehub_interface": "HG spline M",
     "sprocket_range": "11–36T",
-    "sprockets_teeth": [
-      11,
-      13,
-      15,
-      17,
-      19,
-      21,
-      23,
-      25,
-      28,
-      32,
-      36
-    ]
+    "sprockets_teeth": [11, 13, 15, 17, 19, 21, 23, 25, 28, 32, 36]
   }
 }

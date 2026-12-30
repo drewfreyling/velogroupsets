@@ -3,9 +3,7 @@
   "slug": "fc-a413",
   "name": "RSX 7-speed triple crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rsx"
-  ],
+  "groupset_ids": ["shimano-rsx"],
   "type": "crankset",
   "model_number": "FC-A413",
   "weight_g": null,
@@ -28,16 +26,9 @@
     }
   ],
   "specifications": {
-    "chainrings_teeth": [
-      46,
-      36,
-      26
-    ],
+    "chainrings_teeth": [46, 36, 26],
     "front_speeds": 3,
     "rear_speeds": 7,
-    "bolt_circle_diameters_mm": [
-      110,
-      74
-    ]
+    "bolt_circle_diameters_mm": [110, 74]
   }
 }

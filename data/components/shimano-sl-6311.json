@@ -3,9 +3,7 @@
   "slug": "sl-6311",
   "name": "600 AX braze-on b downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ax-6300"
-  ],
+  "groupset_ids": ["shimano-600-ax-6300"],
   "type": "shifters",
   "model_number": "SL-6311",
   "weight_g": 64,

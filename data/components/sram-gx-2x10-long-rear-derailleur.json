@@ -3,9 +3,7 @@
   "slug": "gx-2x10-long-rear-derailleur",
   "name": "GX 2×10 long-cage rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-gx-2x10"
-  ],
+  "groupset_ids": ["sram-gx-2x10"],
   "type": "rear-derailleur",
   "model_number": "RD-GX-T21-A1",
   "weight_g": 302,

@@ -3,9 +3,7 @@
   "slug": "fd-apx-a1",
   "name": "Apex braze-on front derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-apex-10-speed"
-  ],
+  "groupset_ids": ["sram-apex-10-speed"],
   "type": "front-derailleur",
   "model_number": "FD-APX-A1",
   "weight_g": 89,

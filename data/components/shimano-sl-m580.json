@@ -3,9 +3,7 @@
   "slug": "sl-m580",
   "name": "SL-M580 control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m580"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m580"],
   "type": "shifters",
   "model_number": "SL-M580",
   "weight_g": null,

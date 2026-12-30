@@ -3,9 +3,7 @@
   "slug": "sl-ad24",
   "name": "Adamas AX top tube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-adamas-ax"
-  ],
+  "groupset_ids": ["shimano-adamas-ax"],
   "type": "shifters",
   "model_number": "SL-AD24",
   "weight_g": null,

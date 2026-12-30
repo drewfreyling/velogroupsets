@@ -3,9 +3,7 @@
   "slug": "hb-m665",
   "name": "SLX front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m660"
-  ],
+  "groupset_ids": ["shimano-slx-m660"],
   "type": "front-hub",
   "model_number": "HB-M665",
   "weight_g": 189,

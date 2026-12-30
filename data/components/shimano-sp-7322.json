@@ -3,9 +3,7 @@
   "slug": "sp-7322",
   "name": "Dura-Ace AX oval E-tube seatpost",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ax-7300"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ax-7300"],
   "type": "seatpost",
   "model_number": "SP-7322",
   "weight_g": null,
@@ -25,10 +23,7 @@
   ],
   "specifications": {
     "tube_profile": "Oval E",
-    "tube_dimensions_mm": [
-      18.5,
-      29
-    ],
+    "tube_dimensions_mm": [18.5, 29],
     "material": "Light alloy",
     "finish": "Anodized",
     "release_mechanism": "Hexagon release",

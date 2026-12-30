@@ -3,9 +3,7 @@
   "slug": "br-m810",
   "name": "Saint four-piston disc brake caliper pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m810"
-  ],
+  "groupset_ids": ["shimano-saint-m810"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M810",
   "weight_g": 324,

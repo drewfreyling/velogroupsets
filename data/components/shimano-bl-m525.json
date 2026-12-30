@@ -3,9 +3,7 @@
   "slug": "bl-m525",
   "name": "Deore hydraulic brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m530"
-  ],
+  "groupset_ids": ["shimano-deore-m530"],
   "type": "brake-levers",
   "model_number": "BL-M525",
   "weight_g": 246,

@@ -3,9 +3,7 @@
   "slug": "fd-m735",
   "name": "Deore XT front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m735"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m735"],
   "type": "front-derailleur",
   "model_number": "FD-M735",
   "weight_g": 116,
@@ -34,10 +32,7 @@
   ],
   "specifications": {
     "mount": "Clamp",
-    "clamp_diameter_range_mm": [
-      28,
-      28.6
-    ],
+    "clamp_diameter_range_mm": [28, 28.6],
     "reference_mount": "Normal band",
     "maximum_front_difference_teeth": null,
     "capacity_teeth_biopace": 24,

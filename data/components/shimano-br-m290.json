@@ -3,9 +3,7 @@
   "slug": "br-m290",
   "name": "Acera-X cantilever brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-acera-x"
-  ],
+  "groupset_ids": ["shimano-acera-x"],
   "type": "brake-calipers",
   "model_number": "BR-M290",
   "weight_g": null,
@@ -30,10 +28,7 @@
   "specifications": {
     "weight_basis": "Pair",
     "brake_type": "Cantilever",
-    "available_arm_sizes": [
-      "M",
-      "L"
-    ],
+    "available_arm_sizes": ["M", "L"],
     "link_type": "Unit link (alignment type)"
   }
 }

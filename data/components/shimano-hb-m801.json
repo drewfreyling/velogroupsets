@@ -3,9 +3,7 @@
   "slug": "hb-m801",
   "name": "Saint front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m800"
-  ],
+  "groupset_ids": ["shimano-saint-m800"],
   "type": "front-hub",
   "model_number": "HB-M801",
   "weight_g": 265,
@@ -39,17 +37,11 @@
   ],
   "specifications": {
     "over_locknut_dimension_mm": 110,
-    "available_spoke_holes": [
-      32,
-      36
-    ],
+    "available_spoke_holes": [32, 36],
     "axle_diameter_mm": 20,
     "axle_type": "20 mm through axle",
     "rotor_mount_reference": "Oversized Center Lock",
-    "weight_exclusions": [
-      "Quick release",
-      "Fork through axle"
-    ]
+    "weight_exclusions": ["Quick release", "Fork through axle"]
   },
   "weight_excludes_skewers": true
 }

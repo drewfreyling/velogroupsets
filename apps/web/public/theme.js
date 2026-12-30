@@ -3,9 +3,13 @@
   const key = 'velogroupsets-theme';
   const root = document.documentElement;
   const system = window.matchMedia('(prefers-color-scheme: dark)');
-  const valid = value => value === 'light' || value === 'dark' ? value : null;
+  const valid = (value) => (value === 'light' || value === 'dark' ? value : null);
   let preference = null;
-  try { preference = valid(window.localStorage.getItem(key)); } catch { /* Storage may be disabled. */ }
+  try {
+    preference = valid(window.localStorage.getItem(key));
+  } catch {
+    /* Storage may be disabled. */
+  }
 
   function apply() {
     const theme = preference || (system.matches ? 'dark' : 'light');
@@ -22,15 +26,21 @@
     apply();
     toggle.addEventListener('click', () => {
       preference = root.dataset.theme === 'dark' ? 'light' : 'dark';
-      try { window.localStorage.setItem(key, preference); } catch { /* Keep the in-page choice. */ }
+      try {
+        window.localStorage.setItem(key, preference);
+      } catch {
+        /* Keep the in-page choice. */
+      }
       apply();
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup, { once: true });
   else setup();
 
-  system.addEventListener('change', () => { if (!preference) apply(); });
-  window.addEventListener('storage', event => {
+  system.addEventListener('change', () => {
+    if (!preference) apply();
+  });
+  window.addEventListener('storage', (event) => {
     if (event.key === key || event.key === null) {
       preference = valid(event.newValue);
       apply();

@@ -3,9 +3,7 @@
   "slug": "b-210",
   "name": "Original Dura-Ace side-pull brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-original"
-  ],
+  "groupset_ids": ["shimano-dura-ace-original"],
   "type": "brake-calipers",
   "model_number": "B-210",
   "weight_g": null,

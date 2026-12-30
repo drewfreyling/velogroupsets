@@ -3,9 +3,7 @@
   "slug": "fh-6401",
   "name": "600 Ultegra seven-speed rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ultegra-6400"
-  ],
+  "groupset_ids": ["shimano-600-ultegra-6400"],
   "type": "rear-hub",
   "model_number": "FH-6401",
   "weight_g": null,

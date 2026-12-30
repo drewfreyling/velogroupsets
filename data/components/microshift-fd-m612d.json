@@ -3,9 +3,7 @@
   "slug": "fd-m612d",
   "name": "XLE double direct-mount front derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-xle-10"
-  ],
+  "groupset_ids": ["microshift-xle-10"],
   "type": "front-derailleur",
   "model_number": "FD-M612D",
   "weight_g": 142,
@@ -41,10 +39,7 @@
     "chainring_capacity_teeth": 14,
     "maximum_chainring_teeth": 44,
     "chainline_mm": 48.8,
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
+    "chainstay_angle_range_degrees": [66, 69],
     "minimum_large_chainring_teeth": 38
   }
 }

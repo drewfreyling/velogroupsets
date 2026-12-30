@@ -3,10 +3,7 @@
   "slug": "sp-ic",
   "name": "Icarus 325 mm steel seatpost",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-or-8-speed",
-    "campagnolo-icarus-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-or-8-speed", "campagnolo-icarus-8-speed"],
   "type": "seatpost",
   "model_number": "SP-IC",
   "weight_g": null,

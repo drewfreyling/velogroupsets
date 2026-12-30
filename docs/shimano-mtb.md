@@ -24,23 +24,23 @@ The category field describes the reference offering. Existing SRAM XPLR and Camp
 
 The [1994 manufacturer manual](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf) has matching PDF/printed page numbers:
 
-| Page | Added records and limits |
-| --- | --- |
-| 10 | RD-M900, 230 g, medium cage; ST-M900, 411 g per pair |
-| 16 | RD-M737-SGS, 235 g, and GS with unknown weight; ST-M737, 385 g per pair; FC-M737, 694 g at 175 mm and 42/32/22T |
-| 23 | RD-M560-SGS, 304 g, and GS with unknown weight; ST-M560, 387 g per pair; FC-M560, 701 g at 170 mm and 46/36/26T |
-| 29 | RD-MC30, 266 g, long cage; ST-MC30, 385 g per pair |
+| Page | Added records and limits                                                                                        |
+| ---- | --------------------------------------------------------------------------------------------------------------- |
+| 10   | RD-M900, 230 g, medium cage; ST-M900, 411 g per pair                                                            |
+| 16   | RD-M737-SGS, 235 g, and GS with unknown weight; ST-M737, 385 g per pair; FC-M737, 694 g at 175 mm and 42/32/22T |
+| 23   | RD-M560-SGS, 304 g, and GS with unknown weight; ST-M560, 387 g per pair; FC-M560, 701 g at 170 mm and 46/36/26T |
+| 29   | RD-MC30, 266 g, long cage; ST-MC30, 385 g per pair                                                              |
 
 A weight explicitly marked SGS is not copied to GS. RD-M900 and RD-MC30 keep their printed model numbers rather than invented cage suffixes. Crank weights exclude the separately listed bottom brackets. Hub weights with quick-release skewers are not published or converted by subtraction.
 
 The [2021 manufacturer manual](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf) also has matching PDF/printed numbers:
 
-| Page | Added rear derailleur references |
-| --- | --- |
-| 239 | XTR RD-M9100-GS/SGS, RD-M9120-SGS, RD-M9000-SGS; XT RD-M8100-SGS, RD-M8120-SGS, RD-M8000-GS/SGS |
-| 240 | SLX RD-M7100-SGS, RD-M7120-SGS, RD-M670-GS/SGS |
-| 241 | Deore RD-M6100-SGS, RD-M6000-GS/SGS, RD-M5100-SGS, RD-M610-GS; the selected table leaves weights blank; an older reference now supplies RD-M610-GS at 299 g, while the other four remain null |
-| 290 | GRX RD-RX810, RD-RX812 and RD-RX400; RX812 front-difference entry stays null because the table prints a dash |
+| Page | Added rear derailleur references                                                                                                                                                              |
+| ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 239  | XTR RD-M9100-GS/SGS, RD-M9120-SGS, RD-M9000-SGS; XT RD-M8100-SGS, RD-M8120-SGS, RD-M8000-GS/SGS                                                                                               |
+| 240  | SLX RD-M7100-SGS, RD-M7120-SGS, RD-M670-GS/SGS                                                                                                                                                |
+| 241  | Deore RD-M6100-SGS, RD-M6000-GS/SGS, RD-M5100-SGS, RD-M610-GS; the selected table leaves weights blank; an older reference now supplies RD-M610-GS at 299 g, while the other four remain null |
+| 290  | GRX RD-RX810, RD-RX812 and RD-RX400; RX812 front-difference entry stays null because the table prints a dash                                                                                  |
 
 Each rear derailleur records total capacity, maximum sprocket, minimum sprocket and front difference. For models with configuration-dependent limits, the record selects one documented configuration: RD-M9000-SGS and RD-M8000-SGS use 3×11, and RD-M8000-GS uses 2×11. Their larger single-chainring sprocket limits are not combined with triple/double front differences. Shimano’s smallest low-sprocket limit is different from the minimum top sprocket; the latter supplies `minimum_sprocket_teeth`.
 
@@ -48,12 +48,12 @@ Each rear derailleur records total capacity, maximum sprocket, minimum sprocket 
 
 The road tables from p. 42 onward resolve four previously null weights without overwriting contributor measurements:
 
-| Model | Reference weight | Page |
-| --- | --- | --- |
-| ST-7400 | 480 g, explicitly left/right pair | 42 |
-| FC-7410 | 589 g, 170 mm, 53/39T, without bottom bracket | 43 |
-| BB-7410 | 230 g, square taper, 103 mm spindle; shell/thread variant unspecified | 43 |
-| SL-6401 | 67 g, explicitly SL-6401-F*CAI eight-speed braze-on pair | 48 |
+| Model   | Reference weight                                                      | Page |
+| ------- | --------------------------------------------------------------------- | ---- |
+| ST-7400 | 480 g, explicitly left/right pair                                     | 42   |
+| FC-7410 | 589 g, 170 mm, 53/39T, without bottom bracket                         | 43   |
+| BB-7410 | 230 g, square taper, 103 mm spindle; shell/thread variant unspecified | 43   |
+| SL-6401 | 67 g, explicitly SL-6401-F*CAI eight-speed braze-on pair              | 48   |
 
 The earlier ST-7400 560 g figure without an explicit pair basis is not reused. Existing compliant road weights are retained even when a different edition supplies another reference. The 1994 front/rear hub figures with QR remain unsuitable for the project’s no-skewer convention. This review is not a claim that every road weight gap has been filled.
 

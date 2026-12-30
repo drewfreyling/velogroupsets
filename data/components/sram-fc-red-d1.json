@@ -3,9 +3,7 @@
   "slug": "fc-red-d1",
   "name": "RED eTap AXS crankset",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-red-etap-axs-d1"
-  ],
+  "groupset_ids": ["sram-red-etap-axs-d1"],
   "type": "crankset",
   "model_number": "FC-RED-D1",
   "weight_g": 574,
@@ -36,10 +34,7 @@
     "front_speeds": 2,
     "spindle_interfaces": "DUB, GXP",
     "crank_length_mm": 172.5,
-    "chainrings_teeth": [
-      48,
-      35
-    ],
+    "chainrings_teeth": [48, 35],
     "includes_bottom_bracket": false,
     "includes_power_meter": false,
     "weight_reference_spindle_interface": "DUB",

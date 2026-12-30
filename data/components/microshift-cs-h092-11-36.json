@@ -3,9 +3,7 @@
   "slug": "cs-h092-11-36",
   "name": "11–36T cassette",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-marvo-lt"
-  ],
+  "groupset_ids": ["microshift-marvo-lt"],
   "type": "cassette",
   "model_number": "CS-H092",
   "weight_g": 442,
@@ -30,17 +28,7 @@
   "specifications": {
     "rear_speeds": 9,
     "sprocket_range": "11–36T",
-    "sprockets_teeth": [
-      11,
-      13,
-      15,
-      18,
-      21,
-      24,
-      28,
-      32,
-      36
-    ],
+    "sprockets_teeth": [11, 13, 15, 18, 21, 24, 28, 32, 36],
     "finish": "Nickel plated"
   }
 }

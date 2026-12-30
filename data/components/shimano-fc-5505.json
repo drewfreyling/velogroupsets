@@ -3,9 +3,7 @@
   "slug": "fc-5505",
   "name": "105 triple crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5500"
-  ],
+  "groupset_ids": ["shimano-105-5500"],
   "type": "crankset",
   "model_number": "FC-5505",
   "weight_g": 745,
@@ -35,16 +33,9 @@
   "specifications": {
     "front_speeds": 3,
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      42,
-      30
-    ],
+    "chainrings_teeth": [52, 42, 30],
     "includes_bottom_bracket": false,
     "bottom_bracket_interface": "Octalink V1",
-    "bolt_circle_diameters_mm": [
-      130,
-      74
-    ]
+    "bolt_circle_diameters_mm": [130, 74]
   }
 }

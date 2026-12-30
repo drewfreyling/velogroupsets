@@ -3,9 +3,7 @@
   "slug": "fc-mc18",
   "name": "Alivio MC18 42/32/22T triple crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc18"
-  ],
+  "groupset_ids": ["shimano-alivio-mc18"],
   "type": "crankset",
   "model_number": "FC-MC18",
   "weight_g": null,
@@ -25,11 +23,7 @@
   "specifications": {
     "front_speeds": 3,
     "rear_speeds": 8,
-    "chainrings_teeth": [
-      42,
-      32,
-      22
-    ],
+    "chainrings_teeth": [42, 32, 22],
     "includes_bottom_bracket": false
   }
 }

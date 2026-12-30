@@ -3,9 +3,7 @@
   "slug": "ep12-re1ceps",
   "name": "Record EPS eleven-speed Ergopower control pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-eps-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-eps-11-speed"],
   "type": "shifters",
   "model_number": "EP12-RE1CEPS",
   "weight_g": 266,

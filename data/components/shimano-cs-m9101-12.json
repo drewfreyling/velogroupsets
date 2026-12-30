@@ -3,9 +3,7 @@
   "slug": "cs-m9101-12",
   "name": "XTR twelve-speed 10–51T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9100"
-  ],
+  "groupset_ids": ["shimano-xtr-m9100"],
   "type": "cassette",
   "model_number": "CS-M9101-12",
   "weight_g": 367,
@@ -40,20 +38,7 @@
   "specifications": {
     "rear_speeds": 12,
     "sprocket_range": "10–51T",
-    "sprockets_teeth": [
-      10,
-      12,
-      14,
-      16,
-      18,
-      21,
-      24,
-      28,
-      33,
-      39,
-      45,
-      51
-    ],
+    "sprockets_teeth": [10, 12, 14, 16, 18, 21, 24, 28, 33, 39, 45, 51],
     "freehub_interface": "MICRO SPLINE",
     "cassette_system": "HYPERGLIDE+",
     "chain_compatibility": "HG 12-speed",

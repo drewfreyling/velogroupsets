@@ -3,9 +3,7 @@
   "slug": "rd-a250",
   "name": "Exage Motion rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-motion"
-  ],
+  "groupset_ids": ["shimano-exage-motion"],
   "type": "rear-derailleur",
   "model_number": "RD-A250",
   "weight_g": null,

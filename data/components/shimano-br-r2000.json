@@ -3,9 +3,7 @@
   "slug": "br-r2000",
   "name": "Claris brake calipers (front and rear pair)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-claris-r2000"
-  ],
+  "groupset_ids": ["shimano-claris-r2000"],
   "type": "brake-calipers",
   "model_number": "BR-R2000",
   "weight_g": null,
@@ -39,25 +37,14 @@
     "standard_brake_pads": "R50T5",
     "lever_compatibility": "NEW SUPER SLR",
     "maximum_tyre_size": "28 mm",
-    "rim_width_range_mm": [
-      19,
-      26
-    ],
-    "optional_brake_pads": [
-      "R50T4"
-    ],
+    "rim_width_range_mm": [19, 26],
+    "optional_brake_pads": ["R50T4"],
     "cartridge_shoe_holder": false,
     "tyre_guide_bumpers": false,
     "caliper_quick_release_lever": true,
     "shoe_angle_adjustable": true,
     "spring_tension_adjustable": false,
-    "available_front_pivot_nut_lengths_mm": [
-      10.5,
-      12.5,
-      18,
-      27,
-      32
-    ],
+    "available_front_pivot_nut_lengths_mm": [10.5, 12.5, 18, 27, 32],
     "rear_pivot_nut_length_mm": 10.5
   }
 }

@@ -3,11 +3,7 @@
   "slug": "bb-mt500",
   "name": "MTB bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-m3100",
-    "shimano-acera-m3000",
-    "shimano-altus-m2000"
-  ],
+  "groupset_ids": ["shimano-alivio-m3100", "shimano-acera-m3000", "shimano-altus-m2000"],
   "type": "bottom-bracket",
   "model_number": "BB-MT500",
   "weight_g": null,
@@ -48,10 +44,7 @@
     "bottom_bracket_type": "Threaded",
     "compatible_crankset_construction": "2-piece",
     "interface": "HOLLOWTECH II",
-    "available_shell_widths_mm": [
-      68,
-      73
-    ],
+    "available_shell_widths_mm": [68, 73],
     "adapter_material": "Aluminum",
     "adapter_finish": "Anodized",
     "spacer_material": "Resin"

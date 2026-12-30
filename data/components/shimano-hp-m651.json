@@ -3,9 +3,7 @@
   "slug": "hp-m651",
   "name": "Deore DX threaded headset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-dx-m650"
-  ],
+  "groupset_ids": ["shimano-deore-dx-m650"],
   "type": "headset",
   "model_number": "HP-M651",
   "weight_g": 149,

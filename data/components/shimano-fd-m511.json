@@ -3,9 +3,7 @@
   "slug": "fd-m511",
   "name": "Deore triple front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510"
-  ],
+  "groupset_ids": ["shimano-deore-m510"],
   "type": "front-derailleur",
   "model_number": "FD-M511",
   "weight_g": null,
@@ -40,19 +38,12 @@
   "specifications": {
     "capacity_teeth": 22,
     "minimum_top_middle_difference_teeth": 12,
-    "largest_chainring_options_teeth": [
-      44,
-      46,
-      48
-    ],
+    "largest_chainring_options_teeth": [44, 46, 48],
     "front_speeds": 3,
     "rear_speeds": 9,
     "mounting_configuration_note": "Mount type and clamp diameter are not established by the selected table.",
     "maximum_front_difference_teeth": 22,
     "maximum_chainring_teeth": 48,
-    "available_chainlines_mm": [
-      47.5,
-      50
-    ]
+    "available_chainlines_mm": [47.5, 50]
   }
 }

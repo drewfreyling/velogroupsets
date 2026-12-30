@@ -3,9 +3,7 @@
   "slug": "rd12-re1eps",
   "name": "Record EPS eleven-speed rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-eps-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-eps-11-speed"],
   "type": "rear-derailleur",
   "model_number": "RD12-RE1EPS",
   "weight_g": 203,

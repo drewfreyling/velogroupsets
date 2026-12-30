@@ -3,9 +3,7 @@
   "slug": "st-m766",
   "name": "Deore XT hydraulic dual-control lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m760"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m760"],
   "type": "shifters",
   "model_number": "ST-M766",
   "weight_g": 480,

@@ -3,9 +3,7 @@
   "slug": "cs-08sp",
   "name": "Avanti eight-speed steel cassette",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-avanti-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-avanti-8-speed"],
   "type": "cassette",
   "model_number": "CS-08SP",
   "weight_g": 237,

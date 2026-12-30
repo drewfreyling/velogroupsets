@@ -6,16 +6,16 @@ This follow-up adds **12 component records**, including **nine manufacturer-list
 
 ## Headsets
 
-| Model | Listed group | Weight | Reference configuration | Page |
-| --- | --- | --- | --- | --- |
-| HP-6500 | 600 Ultegra 6400 | 108 g | Threaded cartridge headset, 37.6 mm stack | 49 |
-| HP-M740 | Deore XT M737 | 115 g | One-inch threaded cartridge headset, 37.6 mm stack | 17 |
-| HP-M741 | Deore XT M737 | 127 g | 1 1/8-inch threaded cartridge headset, 37.6 mm stack | 17 |
-| HP-M742 | Deore XT M737 | 143 g | 1 1/4-inch threaded cartridge headset, 39.9 mm stack | 17 |
-| HP-M563 | Deore LX M560, HyperDrive-C revision | 147 g | One-inch threaded cartridge headset, 37.6 mm stack | 21 |
-| HP-M564 | Deore LX M560, HyperDrive-C revision | Not listed | 1 1/8-inch threaded cartridge headset, 37.6 mm stack | 21 |
-| HP-MC30 | STX Special Edition MC31 | Not listed | One-inch threaded cartridge headset, 37.6 mm stack | 27 |
-| HP-MC31 | STX Special Edition MC31 | Not listed | 1 1/8-inch threaded cartridge headset, 37.6 mm stack | 27 |
+| Model   | Listed group                         | Weight     | Reference configuration                              | Page |
+| ------- | ------------------------------------ | ---------- | ---------------------------------------------------- | ---- |
+| HP-6500 | 600 Ultegra 6400                     | 108 g      | Threaded cartridge headset, 37.6 mm stack            | 49   |
+| HP-M740 | Deore XT M737                        | 115 g      | One-inch threaded cartridge headset, 37.6 mm stack   | 17   |
+| HP-M741 | Deore XT M737                        | 127 g      | 1 1/8-inch threaded cartridge headset, 37.6 mm stack | 17   |
+| HP-M742 | Deore XT M737                        | 143 g      | 1 1/4-inch threaded cartridge headset, 39.9 mm stack | 17   |
+| HP-M563 | Deore LX M560, HyperDrive-C revision | 147 g      | One-inch threaded cartridge headset, 37.6 mm stack   | 21   |
+| HP-M564 | Deore LX M560, HyperDrive-C revision | Not listed | 1 1/8-inch threaded cartridge headset, 37.6 mm stack | 21   |
+| HP-MC30 | STX Special Edition MC31             | Not listed | One-inch threaded cartridge headset, 37.6 mm stack   | 27   |
+| HP-MC31 | STX Special Edition MC31             | Not listed | 1 1/8-inch threaded cartridge headset, 37.6 mm stack | 27   |
 
 **HP-6500 belongs to the 600 Ultegra 6400 offering on this page.** Its model number does not establish membership of the later Ultegra 6500 groupset. HP-6400 is listed separately at 100 g and already exists in the catalogue.
 
@@ -27,12 +27,12 @@ The LX table assigns **147 g specifically to HP-M563**, not HP-M564. The STX Spe
 
 All four figures explicitly identify left/right pairs.
 
-| Model | Listed group | Weight | Inclusions and reference | Page |
-| --- | --- | --- | --- | --- |
-| PD-6500 | 600 Ultegra 6400 | 348 g | Complete SPD pedal pair; fixed and rotating cleats are described separately and no cleat weight is added | 49 |
-| PD-6402 | 600 Ultegra 6400 | 450 g | Clipless pedal pair; the separate 92 g cleat/hardware reference is excluded | 49 |
-| PD-M323 | Deore LX M560; STX Special Edition MC31 | 520 g | SPD-compatible pair, each with one SPD side and one conventional shoe side; cleat inclusion unspecified | 21; membership diagram on 27 |
-| PD-M350 | STX MC30 | 445 g | MTB platform pair, two-screw toe-clip mounts; accessory inclusion unspecified | 29 |
+| Model   | Listed group                            | Weight | Inclusions and reference                                                                                 | Page                         |
+| ------- | --------------------------------------- | ------ | -------------------------------------------------------------------------------------------------------- | ---------------------------- |
+| PD-6500 | 600 Ultegra 6400                        | 348 g  | Complete SPD pedal pair; fixed and rotating cleats are described separately and no cleat weight is added | 49                           |
+| PD-6402 | 600 Ultegra 6400                        | 450 g  | Clipless pedal pair; the separate 92 g cleat/hardware reference is excluded                              | 49                           |
+| PD-M323 | Deore LX M560; STX Special Edition MC31 | 520 g  | SPD-compatible pair, each with one SPD side and one conventional shoe side; cleat inclusion unspecified  | 21; membership diagram on 27 |
+| PD-M350 | STX MC30                                | 445 g  | MTB platform pair, two-screw toe-clip mounts; accessory inclusion unspecified                            | 29                           |
 
 The **PD-M350** model number on page 29 was checked on the scan: it is not PD-M550. The existing PD-M550 record is not overwritten or treated as a conflicting figure.
 

@@ -3,9 +3,7 @@
   "slug": "empire-11s-rd",
   "name": "EMPIRE eleven-speed rear derailleur",
   "manufacturer_id": "sensah",
-  "groupset_ids": [
-    "sensah-empire-11s"
-  ],
+  "groupset_ids": ["sensah-empire-11s"],
   "type": "rear-derailleur",
   "model_number": "EMPIRE 11S RD",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "sl-m315-8r",
   "name": "ESSA-compatible right-hand shift control",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-essa-u2000"
-  ],
+  "groupset_ids": ["shimano-essa-u2000"],
   "type": "shifters",
   "model_number": "SL-M315-8R",
   "weight_g": null,

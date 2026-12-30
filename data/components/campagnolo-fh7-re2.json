@@ -3,10 +3,7 @@
   "slug": "fh7-re2",
   "name": "Record rear freehub (32-hole)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-super-record-11-speed",
-    "campagnolo-record-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-super-record-11-speed", "campagnolo-record-11-speed"],
   "type": "rear-hub",
   "model_number": "FH7-RE2",
   "weight_g": 231,

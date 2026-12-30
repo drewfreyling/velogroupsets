@@ -3,9 +3,7 @@
   "slug": "br-m351",
   "name": "Exage 400LX cantilever brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-400lx-m400"
-  ],
+  "groupset_ids": ["shimano-exage-400lx-m400"],
   "type": "brake-calipers",
   "model_number": "BR-M351",
   "weight_g": null,

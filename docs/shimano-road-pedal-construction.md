@@ -2,13 +2,13 @@
 
 Reviewed on **24 December 2026** against original manufacturer specification tables and the PD-6620 family drawing. This pass fills **70 missing specification entries across five existing Shimano road-pedal records**, using established fields and unchanged schemas.
 
-| Model | Entries filled | Existing pedal-pair weight, unchanged |
-| --- | ---: | ---: |
-| [PD-7900](../data/components/shimano-pd-7900.json) | 13 | 248 g |
-| [PD-9000](../data/components/shimano-pd-9000.json) | 14 | 248 g |
-| [PD-6800](../data/components/shimano-pd-6800.json) | 13 | 260 g |
-| [PD-6620](../data/components/shimano-pd-6620.json) | 15 | 317 g |
-| [PD-6620-G](../data/components/shimano-pd-6620-g.json) | 15 | 317 g |
+| Model                                                  | Entries filled | Existing pedal-pair weight, unchanged |
+| ------------------------------------------------------ | -------------: | ------------------------------------: |
+| [PD-7900](../data/components/shimano-pd-7900.json)     |             13 |                                 248 g |
+| [PD-9000](../data/components/shimano-pd-9000.json)     |             14 |                                 248 g |
+| [PD-6800](../data/components/shimano-pd-6800.json)     |             13 |                                 260 g |
+| [PD-6620](../data/components/shimano-pd-6620.json)     |             15 |                                 317 g |
+| [PD-6620-G](../data/components/shimano-pd-6620-g.json) |             15 |                                 317 g |
 
 ## Dated manufacturer evidence
 

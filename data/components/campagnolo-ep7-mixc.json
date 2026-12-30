@@ -3,9 +3,7 @@
   "slug": "ep7-mixc",
   "name": "Mirage shifters pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-mirage-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-mirage-10-speed"],
   "type": "shifters",
   "model_number": "EP7-MIXC",
   "weight_g": 352,

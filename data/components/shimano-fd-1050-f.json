@@ -3,9 +3,7 @@
   "slug": "fd-1050-f",
   "name": "105 braze-on front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-1050"
-  ],
+  "groupset_ids": ["shimano-105-1050"],
   "type": "front-derailleur",
   "model_number": "FD-1050-F",
   "weight_g": null,

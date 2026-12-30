@@ -3,9 +3,7 @@
   "slug": "fc-m950",
   "name": "XTR crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m950"
-  ],
+  "groupset_ids": ["shimano-xtr-m950"],
   "type": "crankset",
   "model_number": "FC-M950",
   "weight_g": null,
@@ -33,9 +31,6 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      112,
-      68
-    ]
+    "bolt_circle_diameters_mm": [112, 68]
   }
 }

@@ -3,9 +3,7 @@
   "slug": "cs-29re",
   "name": "Record nine-speed MK2 cassette",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-9-speed"],
   "type": "cassette",
   "model_number": "CS-29RE",
   "weight_g": 182,

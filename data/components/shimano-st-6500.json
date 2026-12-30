@@ -3,9 +3,7 @@
   "slug": "st-6500",
   "name": "Ultegra nine-speed Dual Control lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6500"
-  ],
+  "groupset_ids": ["shimano-ultegra-6500"],
   "type": "shifters",
   "model_number": "ST-6500",
   "weight_g": 447,
@@ -30,9 +28,6 @@
   "specifications": {
     "rear_speeds": 9,
     "weight_basis": "Pair",
-    "available_front_speeds": [
-      2,
-      3
-    ]
+    "available_front_speeds": [2, 3]
   }
 }

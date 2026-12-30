@@ -3,9 +3,7 @@
   "slug": "bl-ad10",
   "name": "Adamas AX brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-adamas-ax"
-  ],
+  "groupset_ids": ["shimano-adamas-ax"],
   "type": "brake-levers",
   "model_number": "BL-AD10",
   "weight_g": null,

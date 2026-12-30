@@ -3,9 +3,7 @@
   "slug": "706-101",
   "name": "Chorus double crankset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-700"
-  ],
+  "groupset_ids": ["campagnolo-chorus-700"],
   "type": "crankset",
   "model_number": "706/101",
   "weight_g": null,

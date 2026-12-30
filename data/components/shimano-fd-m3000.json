@@ -3,9 +3,7 @@
   "slug": "fd-m3000",
   "name": "Acera front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-acera-m3000"
-  ],
+  "groupset_ids": ["shimano-acera-m3000"],
   "type": "front-derailleur",
   "model_number": "FD-M3000",
   "weight_g": null,

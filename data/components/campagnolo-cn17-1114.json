@@ -3,10 +3,7 @@
   "slug": "cn17-1114",
   "name": "Campagnolo 11 eleven-speed chain",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-potenza-11-speed",
-    "campagnolo-athena-triple-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-potenza-11-speed", "campagnolo-athena-triple-11-speed"],
   "type": "chain",
   "model_number": "CN17-1114",
   "weight_g": 240,

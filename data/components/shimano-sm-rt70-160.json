@@ -3,9 +3,7 @@
   "slug": "sm-rt70-160",
   "name": "SM-RT70 160 mm rotor",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m7100"
-  ],
+  "groupset_ids": ["shimano-slx-m7100"],
   "type": "disc-brake-rotor",
   "model_number": "SM-RT70",
   "weight_g": 133,

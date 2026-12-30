@@ -3,9 +3,7 @@
   "slug": "xg-1195",
   "name": "XG-1195 eleven-speed 10–42T cassette",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x01-11-speed"
-  ],
+  "groupset_ids": ["sram-x01-11-speed"],
   "type": "cassette",
   "model_number": "XG-1195",
   "weight_g": 268,

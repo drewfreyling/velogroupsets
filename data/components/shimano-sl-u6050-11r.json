@@ -3,9 +3,7 @@
   "slug": "sl-u6050-11r",
   "name": "CUES short-reach right-hand shift control",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-cues-u6000"
-  ],
+  "groupset_ids": ["shimano-cues-u6000"],
   "type": "shifters",
   "model_number": "SL-U6050-11R",
   "weight_g": null,

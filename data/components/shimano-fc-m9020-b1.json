@@ -3,10 +3,7 @@
   "slug": "fc-m9020-b1",
   "name": "XTR crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9000",
-    "shimano-xtr-di2-m9050"
-  ],
+  "groupset_ids": ["shimano-xtr-m9000", "shimano-xtr-di2-m9050"],
   "type": "crankset",
   "model_number": "FC-M9020-B1",
   "weight_g": 593,
@@ -50,9 +47,7 @@
   ],
   "specifications": {
     "crank_length_mm": 175,
-    "chainrings_teeth": [
-      30
-    ],
+    "chainrings_teeth": [30],
     "front_speeds": 1,
     "rear_speeds": 11,
     "includes_bottom_bracket": false,
@@ -60,14 +55,8 @@
     "chainline_mm": 53.4,
     "q_factor_mm": 174,
     "compatible_chain": "HG-X11",
-    "available_chainring_combinations": [
-      "30T",
-      "32T"
-    ],
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
+    "available_chainring_combinations": ["30T", "32T"],
+    "available_crank_lengths_mm": [170, 175],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "chainring_spider_arms": 4
   }

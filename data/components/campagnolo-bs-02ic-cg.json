@@ -3,10 +3,7 @@
   "slug": "bs-02ic-cg",
   "name": "Icarus Bullet control pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-or-8-speed",
-    "campagnolo-icarus-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-or-8-speed", "campagnolo-icarus-8-speed"],
   "type": "shifters",
   "model_number": "BS-02IC CG",
   "weight_g": null,

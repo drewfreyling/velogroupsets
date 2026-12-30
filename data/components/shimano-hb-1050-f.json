@@ -3,9 +3,7 @@
   "slug": "hb-1050-f",
   "name": "105 front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-1050"
-  ],
+  "groupset_ids": ["shimano-105-1050"],
   "type": "front-hub",
   "model_number": "HB-1050-F",
   "weight_g": null,

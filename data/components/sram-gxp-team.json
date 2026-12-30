@@ -3,10 +3,7 @@
   "slug": "gxp-team",
   "name": "GXP Team bottom bracket",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x0-10-speed",
-    "sram-x9-10-speed"
-  ],
+  "groupset_ids": ["sram-x0-10-speed", "sram-x9-10-speed"],
   "type": "bottom-bracket",
   "model_number": "GXP Team",
   "weight_g": 106,

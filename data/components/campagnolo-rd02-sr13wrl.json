@@ -3,9 +3,7 @@
   "slug": "rd02-sr13wrl",
   "name": "Super Record thirteen-speed wireless road rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-super-record-13-speed"
-  ],
+  "groupset_ids": ["campagnolo-super-record-13-speed"],
   "type": "rear-derailleur",
   "model_number": "RD02-SR13WRL",
   "weight_g": 286,

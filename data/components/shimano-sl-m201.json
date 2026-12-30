@@ -3,9 +3,7 @@
   "slug": "sl-m201",
   "name": "Exage LT 7-speed shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-lt-m320"
-  ],
+  "groupset_ids": ["shimano-exage-lt-m320"],
   "type": "shifters",
   "model_number": "SL-M201",
   "weight_g": 154,

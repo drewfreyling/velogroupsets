@@ -3,9 +3,7 @@
   "slug": "st-3300",
   "name": "Sora shift/brake control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sora-3300"
-  ],
+  "groupset_ids": ["shimano-sora-3300"],
   "type": "shifters",
   "model_number": "ST-3300",
   "weight_g": 445,

@@ -3,9 +3,7 @@
   "slug": "fd-m970",
   "name": "XTR front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m970"
-  ],
+  "groupset_ids": ["shimano-xtr-m970"],
   "type": "front-derailleur",
   "model_number": "FD-M970",
   "weight_g": null,

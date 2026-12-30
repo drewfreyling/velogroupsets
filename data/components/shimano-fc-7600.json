@@ -3,9 +3,7 @@
   "slug": "fc-7600",
   "name": "Dura-Ace crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-track"
-  ],
+  "groupset_ids": ["shimano-dura-ace-track"],
   "type": "crankset",
   "model_number": "FC-7600",
   "weight_g": 605,
@@ -39,9 +37,7 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      48
-    ],
+    "chainrings_teeth": [48],
     "includes_bottom_bracket": false,
     "chain_pitch_mm": 12.7,
     "bolt_circle_diameter_mm": 144

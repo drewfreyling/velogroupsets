@@ -6,33 +6,33 @@ Reviewed on 2 December 2026. This review adds 599 specification fields across 33
 
 The principal source is Shimano's [2025–2026 specifications v3.5](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf), dated 15 April 2026. PDF pages are three greater than the printed pages.
 
-| PDF page / printed page | Exact control columns reviewed |
-| --- | --- |
-| [101 / 98](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=101) | ST-RX825-L/R, ST-RX815-L/R |
+| PDF page / printed page                                                                                         | Exact control columns reviewed                                                                     |
+| --------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| [101 / 98](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=101)  | ST-RX825-L/R, ST-RX815-L/R                                                                         |
 | [104 / 101](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=104) | ST-RX820-L/R, ST-RX810-L/R; separately coded LA/dropper and LE controls do not replace these pairs |
-| [105 / 102](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=105) | ST-RX600-L/R |
-| [106 / 103](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=106) | ST-RX400-L/R |
-| [123 / 120](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=123) | ST-R9270-L/R, ST-R8170-L/R, ST-R7170-L/R |
-| [124 / 121](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=124) | ST-R9170-L/R, ST-R8070-L/R |
-| [125 / 122](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=125) | ST-R9250, ST-R8150, ST-R9150, ST-R9160, ST-R8050, ST-R8060 left/right columns |
-| [126 / 123](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=126) | ST-6870 and ST-6871 |
-| [131 / 128](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=131) | ST-R9120-L/R, ST-R8020-L/R, ST-R8025-L/R |
-| [132 / 129](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=132) | ST-R7120-L/R, ST-R7020-L/R, ST-R7025-L/R |
-| [133 / 130](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=133) | ST-R4020-L/R |
-| [135 / 132](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=135) | ST-R9100-L/R, ST-9001, ST-R8000-L/R, ST-6800 |
-| [136 / 133](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=136) | ST-R7000-L/R, ST-5800, ST-4700-L/R and the separately identified ST-4703-L |
-| [137 / 134](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=137) | ST-R3000-L/R and ST-R2000-L/R; triple ST-R3030-L/ST-R2030-L remain distinct codes |
+| [105 / 102](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=105) | ST-RX600-L/R                                                                                       |
+| [106 / 103](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=106) | ST-RX400-L/R                                                                                       |
+| [123 / 120](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=123) | ST-R9270-L/R, ST-R8170-L/R, ST-R7170-L/R                                                           |
+| [124 / 121](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=124) | ST-R9170-L/R, ST-R8070-L/R                                                                         |
+| [125 / 122](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=125) | ST-R9250, ST-R8150, ST-R9150, ST-R9160, ST-R8050, ST-R8060 left/right columns                      |
+| [126 / 123](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=126) | ST-6870 and ST-6871                                                                                |
+| [131 / 128](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=131) | ST-R9120-L/R, ST-R8020-L/R, ST-R8025-L/R                                                           |
+| [132 / 129](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=132) | ST-R7120-L/R, ST-R7020-L/R, ST-R7025-L/R                                                           |
+| [133 / 130](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=133) | ST-R4020-L/R                                                                                       |
+| [135 / 132](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=135) | ST-R9100-L/R, ST-9001, ST-R8000-L/R, ST-6800                                                       |
+| [136 / 133](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=136) | ST-R7000-L/R, ST-5800, ST-4700-L/R and the separately identified ST-4703-L                         |
+| [137 / 134](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=137) | ST-R3000-L/R and ST-R2000-L/R; triple ST-R3030-L/ST-R2030-L remain distinct codes                  |
 
 ST-3500 uses the [2017–2018 specifications v2.8, PDF page 138 / printed page 135](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=138), dated 6 February 2018: two front / nine rear speeds, optical gear display, spacer reach adjustment, 23.8–24.2 mm clamp and New Super SLR. The adjacent ST-3503 triple column is not substituted for this double pair.
 
 ## Additional weighted control pairs
 
-| Model | Configuration | Manufacturer average | Direct series evidence |
-| --- | --- | --- | --- |
-| ST-R7020 | 105 mechanical 2×11-speed hydraulic-disc pair | 610 g | [2025–2026 line-up, PDF p. 67](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=67): 105 R7000 |
-| ST-R7025 | 105 mechanical 2×11-speed hydraulic-disc pair, smaller-hand design | 619 g | [Same R7000 chart](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=67) |
-| ST-R8025 | Ultegra mechanical 2×11-speed hydraulic-disc pair, smaller-hand design | 568 g | [2025–2026 line-up, PDF p. 59](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=59): Ultegra R8000 |
-| ST-6871 | Ultegra Di2 2×11-speed TT/Triathlon pair, 19.0–22.5 mm handlebar inner diameter | 148 g | [2016–2017 line-up, PDF p. 54](https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=54): Ultegra Di2 6870 |
+| Model    | Configuration                                                                   | Manufacturer average | Direct series evidence                                                                                                                             |
+| -------- | ------------------------------------------------------------------------------- | -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ST-R7020 | 105 mechanical 2×11-speed hydraulic-disc pair                                   | 610 g                | [2025–2026 line-up, PDF p. 67](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=67): 105 R7000        |
+| ST-R7025 | 105 mechanical 2×11-speed hydraulic-disc pair, smaller-hand design              | 619 g                | [Same R7000 chart](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=67)                               |
+| ST-R8025 | Ultegra mechanical 2×11-speed hydraulic-disc pair, smaller-hand design          | 568 g                | [2025–2026 line-up, PDF p. 59](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=59): Ultegra R8000    |
+| ST-6871  | Ultegra Di2 2×11-speed TT/Triathlon pair, 19.0–22.5 mm handlebar inner diameter | 148 g                | [2016–2017 line-up, PDF p. 54](https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=54): Ultegra Di2 6870 |
 
 The weight cells explicitly say **/pair**. The hydraulic tables repeat the same pair figure beneath both side columns; those repeated figures are not added together. The ST-6871 table also explicitly identifies a pair mass. These are control-unit records; the recommended caliper and hose rows do not become complete brake-system weights. No hose length, caliper mass or rotor mass is invented for these references.
 

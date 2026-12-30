@@ -3,9 +3,7 @@
   "slug": "st-9001",
   "name": "Dura-Ace shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-9000"
-  ],
+  "groupset_ids": ["shimano-dura-ace-9000"],
   "type": "shifters",
   "model_number": "ST-9001",
   "weight_g": 365,
@@ -45,10 +43,7 @@
     "reach_adjustable": true,
     "brake_lever_material": "Carbon",
     "bracket_material": "CFRP",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "front_speeds": 2,
     "brake_actuation": "Cable",
     "brake_system": "SLR-EV",

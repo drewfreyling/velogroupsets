@@ -3,10 +3,7 @@
   "slug": "br15-redp",
   "name": "BR15-REDP front/rear caliper pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-11-speed",
-    "campagnolo-record-eps-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-11-speed", "campagnolo-record-eps-11-speed"],
   "type": "brake-calipers",
   "model_number": "BR15-REDP",
   "weight_g": 309,

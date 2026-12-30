@@ -3,9 +3,7 @@
   "slug": "br-mc16",
   "name": "Alivio MC16 front/rear cantilever brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc16"
-  ],
+  "groupset_ids": ["shimano-alivio-mc16"],
   "type": "brake-calipers",
   "model_number": "BR-MC16",
   "weight_g": null,

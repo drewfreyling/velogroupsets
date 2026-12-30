@@ -3,9 +3,7 @@
   "slug": "br-7210",
   "name": "Dura-Ace EX side-pull brake calipers",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ex-7200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ex-7200"],
   "type": "brake-calipers",
   "model_number": "BR-7210",
   "weight_g": null,
@@ -31,10 +29,7 @@
     "weight_basis": "Pair",
     "includes_brake_pads": true,
     "includes_mounting_bolts": true,
-    "reach_range_mm": [
-      43,
-      57
-    ]
+    "reach_range_mm": [43, 57]
   },
   "position_weights": {
     "front": {

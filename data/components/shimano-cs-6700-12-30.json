@@ -3,9 +3,7 @@
   "slug": "cs-6700-12-30",
   "name": "CS-6700 10-speed 12–30T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6700"
-  ],
+  "groupset_ids": ["shimano-ultegra-6700"],
   "type": "cassette",
   "model_number": "CS-6700",
   "weight_g": 275,
@@ -30,18 +28,7 @@
   "specifications": {
     "rear_speeds": 10,
     "sprocket_range": "12–30T",
-    "sprockets_teeth": [
-      12,
-      13,
-      14,
-      15,
-      17,
-      19,
-      21,
-      24,
-      27,
-      30
-    ],
+    "sprockets_teeth": [12, 13, 14, 15, 17, 19, 21, 24, 27, 30],
     "cassette_system": "HG",
     "manufacturer_product_code": "ICS670010230"
   }

@@ -3,9 +3,7 @@
   "slug": "fh-m290",
   "name": "Acera-X 7-speed rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-acera-x"
-  ],
+  "groupset_ids": ["shimano-acera-x"],
   "type": "rear-hub",
   "model_number": "FH-M290",
   "weight_g": null,
@@ -29,10 +27,7 @@
   ],
   "specifications": {
     "rear_speeds": 7,
-    "available_spoke_holes": [
-      32,
-      36
-    ]
+    "available_spoke_holes": [32, 36]
   },
   "weight_excludes_skewers": true
 }

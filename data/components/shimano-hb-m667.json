@@ -3,9 +3,7 @@
   "slug": "hb-m667",
   "name": "SLX 20 mm Center Lock front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m660"
-  ],
+  "groupset_ids": ["shimano-slx-m660"],
   "type": "front-hub",
   "model_number": "HB-M667",
   "weight_g": 225,
@@ -33,16 +31,9 @@
     "axle_type": "20 mm through axle",
     "rotor_mount": "Center Lock",
     "over_locknut_dimension_mm": 110,
-    "spoke_hole_options": [
-      32,
-      36
-    ],
+    "spoke_hole_options": [32, 36],
     "includes_rotor_lockring": false,
-    "weight_exclusions": [
-      "Quick release",
-      "Fork through axle",
-      "Disc brake rotor lock ring"
-    ],
+    "weight_exclusions": ["Quick release", "Fork through axle", "Disc brake rotor lock ring"],
     "weight_source_type": "Manufacturer-listed",
     "weight_reference_edition": "2009 Trade Sales Support Manual"
   },

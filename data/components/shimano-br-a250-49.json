@@ -3,9 +3,7 @@
   "slug": "br-a250-49",
   "name": "Exage brake calipers (front and rear pair)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-300ex"
-  ],
+  "groupset_ids": ["shimano-exage-300ex"],
   "type": "brake-calipers",
   "model_number": "BR-A250-49",
   "weight_g": 313,
@@ -31,10 +29,7 @@
     "weight_basis": "Pair",
     "brake_type": "SLR single pivot rim brake",
     "nominal_reach_mm": 49,
-    "reach_range_mm": [
-      39,
-      49
-    ],
+    "reach_range_mm": [39, 49],
     "includes_brake_pads": true,
     "includes_mounting_bolts": true
   }

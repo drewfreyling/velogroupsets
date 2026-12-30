@@ -3,9 +3,7 @@
   "slug": "sw-m8050",
   "name": "SW-M8050 control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-di2-m8050"
-  ],
+  "groupset_ids": ["shimano-deore-xt-di2-m8050"],
   "type": "shifters",
   "model_number": "SW-M8050",
   "weight_g": 186,

@@ -3,9 +3,7 @@
   "slug": "sw-m8250-ir",
   "name": "Deore XT Di2 right-hand wireless shift switch",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-di2-m8200"
-  ],
+  "groupset_ids": ["shimano-deore-xt-di2-m8200"],
   "type": "shifters",
   "model_number": "SW-M8250-IR",
   "weight_g": 97,

@@ -3,9 +3,7 @@
   "slug": "br-5810-rs",
   "name": "105 rear direct-mount brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5800"
-  ],
+  "groupset_ids": ["shimano-105-5800"],
   "type": "brake-calipers",
   "model_number": "BR-5810-RS",
   "weight_g": 175,
@@ -44,23 +42,14 @@
     "standard_brake_pads": "R55C4",
     "lever_compatibility": "SLR EV",
     "maximum_tyre_size": "28C",
-    "rim_width_range_mm": [
-      19,
-      26
-    ],
-    "optional_brake_pads": [
-      "R55C4 Carbon",
-      "R55C4-A Carbon"
-    ],
+    "rim_width_range_mm": [19, 26],
+    "optional_brake_pads": ["R55C4 Carbon", "R55C4-A Carbon"],
     "cartridge_shoe_holder": true,
     "tyre_guide_bumpers": true,
     "caliper_quick_release_lever": true,
     "shoe_angle_adjustable": true,
     "spring_tension_adjustable": null,
-    "rim_width_with_r55c4_a_carbon_mm": [
-      19,
-      28
-    ],
+    "rim_width_with_r55c4_a_carbon_mm": [19, 28],
     "rim_width_note": "The selected handbook limits the standard pad configuration to 19–26 mm; 19–28 mm applies with R55C4-A Carbon pads.",
     "reach_note": "The selected manufacturer table leaves reach unspecified.",
     "spring_tension_note": "The 2014–2015 handbook marks spring-tension adjustment available; the 2017–2018 handbook marks it unavailable. The reviewed sources do not establish a hardware revision, so the capability remains unresolved.",

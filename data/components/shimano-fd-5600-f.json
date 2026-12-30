@@ -3,9 +3,7 @@
   "slug": "fd-5600-f",
   "name": "105 ten-speed double front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5600"
-  ],
+  "groupset_ids": ["shimano-105-5600"],
   "type": "front-derailleur",
   "model_number": "FD-5600-F",
   "weight_g": 95,

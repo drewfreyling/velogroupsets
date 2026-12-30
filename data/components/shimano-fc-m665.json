@@ -3,9 +3,7 @@
   "slug": "fc-m665",
   "name": "SLX double crankset with bash guard",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m660"
-  ],
+  "groupset_ids": ["shimano-slx-m660"],
   "type": "crankset",
   "model_number": "FC-M665",
   "weight_g": 906,
@@ -29,10 +27,7 @@
   ],
   "specifications": {
     "crank_length_mm": 175,
-    "chainrings_teeth": [
-      36,
-      22
-    ],
+    "chainrings_teeth": [36, 22],
     "front_speeds": 2,
     "rear_speeds": 9,
     "includes_bottom_bracket": false,
@@ -42,13 +37,8 @@
     "bottom_bracket_model": "SM-BB70",
     "chainline_mm": 46.8,
     "includes_bash_guard": true,
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ],
-    "available_chainring_combinations": [
-      "36/22T"
-    ],
+    "bolt_circle_diameters_mm": [104, 64],
+    "available_chainring_combinations": ["36/22T"],
     "compatible_chain": "Super Narrow HG for 9-speed"
   }
 }

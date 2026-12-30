@@ -3,9 +3,7 @@
   "slug": "br-m770",
   "name": "Deore XT V-brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m770"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m770"],
   "type": "brake-calipers",
   "model_number": "BR-M770",
   "weight_g": 350,

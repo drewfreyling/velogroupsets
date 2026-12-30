@@ -59,10 +59,7 @@
   "specifications": {
     "interface": "HOLLOWTECH II",
     "bottom_bracket_type": "Threaded external cups",
-    "available_shell_widths_mm": [
-      68,
-      73
-    ],
+    "available_shell_widths_mm": [68, 73],
     "adapter_material": "Aluminum",
     "spacer_material": "Aluminum",
     "adapter_finish": "Anodized"

@@ -3,9 +3,7 @@
   "slug": "fc-xx-d1",
   "name": "XX Eagle Transmission crankset",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-xx-eagle-transmission"
-  ],
+  "groupset_ids": ["sram-xx-eagle-transmission"],
   "type": "crankset",
   "model_number": "FC-XX-D1",
   "weight_g": null,

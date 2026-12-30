@@ -3,9 +3,7 @@
   "slug": "rd-m615-sgs",
   "name": "Deore rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m610"
-  ],
+  "groupset_ids": ["shimano-deore-m610"],
   "type": "rear-derailleur",
   "model_number": "RD-M615-SGS",
   "weight_g": 339,

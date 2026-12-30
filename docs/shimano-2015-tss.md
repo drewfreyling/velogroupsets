@@ -4,25 +4,25 @@ Reviewed on **24 November 2026** from the [manufacturer-hosted 2015 TSS manual](
 
 This pass adds **18 components, all with qualified manufacturer weights**. It adds no groupsets and changes no existing component record, positive mass, canonical ID, model number or primary document. The catalogue now contains four manufacturers, **277 groupsets and 2,117 components**.
 
-| Range | Inventory before | Inventory after |
-| --- | --- | --- |
-| XTR M9000 | 4 | 9 |
-| XTR Di2 M9050 | 3 | 4 |
-| Deore XT M780 | 4 | 12 |
-| SLX M670 | 4 | 8 |
+| Range         | Inventory before | Inventory after |
+| ------------- | ---------------- | --------------- |
+| XTR M9000     | 4                | 9               |
+| XTR Di2 M9050 | 3                | 4               |
+| Deore XT M780 | 4                | 12              |
+| SLX M670      | 4                | 8               |
 
 ## Eight cage-specific rear references
 
 | Exact model | Weight | Total capacity printed in this source | PDF / printed page |
-| --- | --- | --- | --- |
-| RD-M9000-GS | 221 g | Not specified | 18 |
-| RD-M9050-GS | 289 g | Not specified | 22 |
-| RD-M781-GS | 234 g | 35T | 28 |
-| RD-M781-SGS | 238 g | 43T | 28 |
-| RD-M786-GS | 262 g | 35T | 28 |
-| RD-M786-SGS | 266 g | 43T | 28 |
-| RD-M675-GS | 306 g | 35T | 36 |
-| RD-M675-SGS | 313 g | 43T | 36 |
+| ----------- | ------ | ------------------------------------- | ------------------ |
+| RD-M9000-GS | 221 g  | Not specified                         | 18                 |
+| RD-M9050-GS | 289 g  | Not specified                         | 22                 |
+| RD-M781-GS  | 234 g  | 35T                                   | 28                 |
+| RD-M781-SGS | 238 g  | 43T                                   | 28                 |
+| RD-M786-GS  | 262 g  | 35T                                   | 28                 |
+| RD-M786-SGS | 266 g  | 43T                                   | 28                 |
+| RD-M675-GS  | 306 g  | 35T                                   | 36                 |
+| RD-M675-SGS | 313 g  | 43T                                   | 36                 |
 
 The [XT table, page 28](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2015_TSS_MANUAL.pdf#page=28), explicitly names **M781**, not M780. These new identities do not rename the existing RD-M780 or transfer its configuration. Likewise, SLX **M675 SHADOW RD+** remains separate from the existing **M670 SHADOW RD** records.
 
@@ -32,11 +32,11 @@ The existing **RD-M9050** record keeps its selected **295 g SGS** reference from
 
 ## Three complete shifter pairs
 
-| Exact model / mount | Pair weight | PDF / printed page |
-| --- | --- | --- |
-| SL-M9000-I, I-spec II | 205 g | 16 |
-| SL-M780-B-I, I-spec | 220 g | 26 |
-| SL-M670-B-I, I-spec | 237 g | 34 |
+| Exact model / mount   | Pair weight | PDF / printed page |
+| --------------------- | ----------- | ------------------ |
+| SL-M9000-I, I-spec II | 205 g       | 16                 |
+| SL-M780-B-I, I-spec   | 220 g       | 26                 |
+| SL-M670-B-I, I-spec   | 237 g       | 34                 |
 
 Each weight explicitly says **Pair** and names the corresponding mount variant. No single side is doubled. The I-spec suffixes are retained exactly, including the letter **I**; they are not numeric `1` model codes. The band-mounted SL-M9000 / M780 / M670 records and their known pair weights remain unchanged.
 
@@ -47,10 +47,10 @@ The 2015 **SW-M9050 128 g pair** figure does not overwrite its existing selected
 ## Three cassette configurations
 
 | Exact model | Weighed configuration | Weight | PDF / printed page |
-| --- | --- | --- | --- |
-| CS-M9000 | 11-speed 11–40T | 331 g | 18 |
-| CS-M771-10 | 10-speed 11–32T | 294 g | 28 |
-| CS-HG81-10 | 10-speed 11–32T | 317 g | 36 |
+| ----------- | --------------------- | ------ | ------------------ |
+| CS-M9000    | 11-speed 11–40T       | 331 g  | 18                 |
+| CS-M771-10  | 10-speed 11–32T       | 294 g  | 28                 |
+| CS-HG81-10  | 10-speed 11–32T       | 317 g  | 36                 |
 
 CS-M9000's complete printed sequence is **11/13/15/17/19/21/24/27/31/35/40T**. The other two tables name the weighed 11–32T reference separately from their available 11–34T and 11–36T options; those alternatives do not receive the selected mass. Unprinted individual tooth sequences are not invented. Cassette lockring inclusion follows the contribution convention.
 

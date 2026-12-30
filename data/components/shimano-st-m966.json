@@ -3,9 +3,7 @@
   "slug": "st-m966",
   "name": "XTR hydraulic dual-control lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m960"
-  ],
+  "groupset_ids": ["shimano-xtr-m960"],
   "type": "shifters",
   "model_number": "ST-M966",
   "weight_g": 442,

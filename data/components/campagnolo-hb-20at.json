@@ -3,9 +3,7 @@
   "slug": "hb-20at",
   "name": "Athena front hub",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-athena-8-speed"],
   "type": "front-hub",
   "model_number": "HB-20AT",
   "weight_g": null,

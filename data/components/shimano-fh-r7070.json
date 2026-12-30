@@ -3,9 +3,7 @@
   "slug": "fh-r7070",
   "name": "105 Center Lock disc rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-r7000"
-  ],
+  "groupset_ids": ["shimano-105-r7000"],
   "type": "rear-hub",
   "model_number": "FH-R7070",
   "weight_g": 361,
@@ -29,10 +27,7 @@
   ],
   "specifications": {
     "over_locknut_dimension_mm": 142,
-    "spoke_hole_options": [
-      32,
-      36
-    ],
+    "spoke_hole_options": [32, 36],
     "axle_type": "12 mm E-THRU",
     "brake_type": "Center Lock disc brake",
     "flange_distance_mm": 55.7,
@@ -41,18 +36,11 @@
     "flange_pitch_circle_diameter_right_mm": 45,
     "flange_outer_diameter_left_mm": 52.8,
     "flange_outer_diameter_right_mm": 53.8,
-    "available_rear_speeds": [
-      10,
-      11
-    ],
+    "available_rear_speeds": [10, 11],
     "rotor_mount": "Center Lock",
     "thru_axle_diameter_mm": 12,
     "rear_speed_note": "The 2021 manufacturer table permits 10-speed use with an additional spacer; no spacer thickness is inferred.",
-    "weight_exclusions": [
-      "Axle",
-      "Quick release",
-      "Lock ring"
-    ]
+    "weight_exclusions": ["Axle", "Quick release", "Lock ring"]
   },
   "weight_excludes_skewers": true
 }

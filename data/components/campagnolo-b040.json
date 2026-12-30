@@ -3,9 +3,7 @@
   "slug": "b040",
   "name": "Croce d’Aune double crankset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-croce-daune-b000"
-  ],
+  "groupset_ids": ["campagnolo-croce-daune-b000"],
   "type": "crankset",
   "model_number": "B040",
   "weight_g": null,

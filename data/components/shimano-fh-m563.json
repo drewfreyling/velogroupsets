@@ -3,9 +3,7 @@
   "slug": "fh-m563",
   "name": "FH-M563 rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m560"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m560"],
   "type": "rear-hub",
   "model_number": "FH-M563",
   "weight_g": null,
@@ -30,10 +28,7 @@
     "rear_speeds": 7,
     "chainline_mm": 45.7,
     "dish_distance_mm": 4.8,
-    "available_over_locknut_dimensions_mm": [
-      130,
-      135
-    ]
+    "available_over_locknut_dimensions_mm": [130, 135]
   },
   "weight_excludes_skewers": true
 }

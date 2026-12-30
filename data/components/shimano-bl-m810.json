@@ -3,9 +3,7 @@
   "slug": "bl-m810",
   "name": "Saint hydraulic brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m810"
-  ],
+  "groupset_ids": ["shimano-saint-m810"],
   "type": "brake-levers",
   "model_number": "BL-M810",
   "weight_g": 266,

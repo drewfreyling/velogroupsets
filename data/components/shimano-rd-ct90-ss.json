@@ -3,9 +3,7 @@
   "slug": "rd-ct90-ss",
   "name": "Altus C90 6-speed rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-c90"
-  ],
+  "groupset_ids": ["shimano-altus-c90"],
   "type": "rear-derailleur",
   "model_number": "RD-CT90-SS",
   "weight_g": null,

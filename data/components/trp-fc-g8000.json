@@ -3,9 +3,7 @@
   "slug": "fc-g8000",
   "name": "FC-G8000 crankset",
   "manufacturer_id": "trp",
-  "groupset_ids": [
-    "trp-vistar-gravel"
-  ],
+  "groupset_ids": ["trp-vistar-gravel"],
   "type": "crankset",
   "model_number": "FC-G8000",
   "weight_g": null,
@@ -31,19 +29,10 @@
     "front_speeds": 1,
     "rear_speeds": 12,
     "crank_arm_material": "Carbon fiber",
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      172.5,
-      175
-    ],
+    "available_crank_lengths_mm": [165, 170, 172.5, 175],
     "chainring_mount": "Direct mount",
     "chainline_mm": 49.7,
     "q_factor_mm": 151,
-    "available_chainring_combinations": [
-      "44T",
-      "46T",
-      "48T"
-    ]
+    "available_chainring_combinations": ["44T", "46T", "48T"]
   }
 }

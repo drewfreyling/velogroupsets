@@ -3,9 +3,7 @@
   "slug": "fh-6251",
   "name": "600 EX small-flange rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6200"
-  ],
+  "groupset_ids": ["shimano-600-ex-6200"],
   "type": "rear-hub",
   "model_number": "FH-6251",
   "weight_g": null,

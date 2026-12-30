@@ -3,9 +3,7 @@
   "slug": "cn-6701",
   "name": "Ultegra double ten-speed chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6700"
-  ],
+  "groupset_ids": ["shimano-ultegra-6700"],
   "type": "chain",
   "model_number": "CN-6701",
   "weight_g": 267,

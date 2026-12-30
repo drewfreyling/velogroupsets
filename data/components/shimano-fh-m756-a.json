@@ -3,9 +3,7 @@
   "slug": "fh-m756-a",
   "name": "Deore XT six-bolt rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m780"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m780"],
   "type": "rear-hub",
   "model_number": "FH-M756-A",
   "weight_g": 426,
@@ -36,28 +34,16 @@
   "specifications": {
     "axle_type": "Quick release",
     "over_locknut_dimension_mm": 135,
-    "available_spoke_holes": [
-      24,
-      32,
-      36
-    ],
+    "available_spoke_holes": [24, 32, 36],
     "spoke_hole_variant_note": "The 2022 table marks 32H and 36H in the main rows and separately notes that a 24H specification is available. None identifies the weighed drilling.",
-    "available_rear_speeds": [
-      8,
-      9,
-      10,
-      11
-    ],
+    "available_rear_speeds": [8, 9, 10, 11],
     "freehub_interface": "HG spline M (8/9/10-speed and MTB 11-speed)",
     "rotor_mount": "6-bolt",
     "flange_distance_mm": 57.1,
     "dish_mm": 6.8,
     "flange_pitch_circle_diameter_mm": 61,
     "flange_outer_diameter_mm": 70.6,
-    "quick_release_skewer_length_options_mm": [
-      168,
-      173
-    ],
+    "quick_release_skewer_length_options_mm": [168, 173],
     "axle_length_mm": 146,
     "axle_thread": "M10",
     "axle_material": "Steel",
@@ -72,14 +58,7 @@
     "internal_grease_sleeve": true,
     "cone_finish": "CBN",
     "quick_release_lever_material": "Aluminum",
-    "available_model_variants": [
-      "FH-M756-A-L (black)",
-      "FH-M756-A-S (silver)"
-    ],
-    "weight_exclusions": [
-      "Axle",
-      "Quick release",
-      "Lockring"
-    ]
+    "available_model_variants": ["FH-M756-A-L (black)", "FH-M756-A-S (silver)"],
+    "weight_exclusions": ["Axle", "Quick release", "Lockring"]
   }
 }

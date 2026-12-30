@@ -8,23 +8,23 @@ The original manufacturer dealer tables were visually inspected, including the m
 
 All six records below explicitly list **24T for Biopace HP** and **26T for round chainrings**. Their unconditional `maximum_front_difference_teeth` stays null. The shared display presents both labelled figures; existing weight and mounting references stay unchanged.
 
-| Record | Manufacturer table |
-| --- | --- |
-| [FD-M735](../data/components/shimano-fd-m735.json) | [1990 dealer manual, PDF p. 41 / printed p. 38](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1990_Dealer_Product_Manual.pdf#page=41) |
-| [FD-M650](../data/components/shimano-fd-m650.json) | [1990 dealer manual, PDF p. 47 / printed p. 44](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1990_Dealer_Product_Manual.pdf#page=47) |
-| [FD-M550](../data/components/shimano-fd-m550.json) | [1990 dealer manual, PDF p. 51 / printed p. 48](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1990_Dealer_Product_Manual.pdf#page=51) |
-| [FD-M301](../data/components/shimano-fd-m301.json) | [1992 dealer manual, PDF p. 35 / printed p. 32](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1992_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=35) |
-| [FD-AT10](../data/components/shimano-fd-at10.json) | [1993 dealer manual, PDF/printed p. 34](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=34) |
-| [FD-AT11, 1993 Altus A10](../data/components/shimano-fd-at11-1993.json) | Same explicitly shared 1993 front-derailleur row; not the earlier reused road code |
+| Record                                                                  | Manufacturer table                                                                                                                                                                                         |
+| ----------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [FD-M735](../data/components/shimano-fd-m735.json)                      | [1990 dealer manual, PDF p. 41 / printed p. 38](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1990_Dealer_Product_Manual.pdf#page=41)                                  |
+| [FD-M650](../data/components/shimano-fd-m650.json)                      | [1990 dealer manual, PDF p. 47 / printed p. 44](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1990_Dealer_Product_Manual.pdf#page=47)                                  |
+| [FD-M550](../data/components/shimano-fd-m550.json)                      | [1990 dealer manual, PDF p. 51 / printed p. 48](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1990_Dealer_Product_Manual.pdf#page=51)                                  |
+| [FD-M301](../data/components/shimano-fd-m301.json)                      | [1992 dealer manual, PDF p. 35 / printed p. 32](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1992_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=35) |
+| [FD-AT10](../data/components/shimano-fd-at10.json)                      | [1993 dealer manual, PDF/printed p. 34](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=34)        |
+| [FD-AT11, 1993 Altus A10](../data/components/shimano-fd-at11-1993.json) | Same explicitly shared 1993 front-derailleur row; not the earlier reused road code                                                                                                                         |
 
 The 1992 row names FD-M300-B, FD-M300 and pull-top FD-M301 together. Its capacity applies to that shared row, while its **135 g band-type** figure is not transferred to FD-M301. Similarly, the 1993 **138 g FD-AT10 band-type** figure does not identify which of the distinct band options was weighed, and does not establish an FD-AT11 weight. Both weights remain unknown.
 
 ## STX front limits
 
-| Record | Maximum top-to-low difference | Minimum top-to-middle difference | Top gear | Manufacturer table |
-| --- | ---: | ---: | --- | --- |
-| [FD-MC30](../data/components/shimano-fd-mc30.json) | 22T | 8T | 42T only | [1994 dealer manual, PDF/printed p. 29](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=29) |
-| [FD-MC31-CHT](../data/components/shimano-fd-mc31-cht.json) | 22T | 8T | 42T only | [1994 dealer manual, PDF/printed p. 26](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=26) |
+| Record                                                     | Maximum top-to-low difference | Minimum top-to-middle difference | Top gear | Manufacturer table                                                                                                                                                                                 |
+| ---------------------------------------------------------- | ----------------------------: | -------------------------------: | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [FD-MC30](../data/components/shimano-fd-mc30.json)         |                           22T |                               8T | 42T only | [1994 dealer manual, PDF/printed p. 29](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=29) |
+| [FD-MC31-CHT](../data/components/shimano-fd-mc31-cht.json) |                           22T |                               8T | 42T only | [1994 dealer manual, PDF/printed p. 26](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=26) |
 
 The Special Edition table names FD-MC31-CH and explicitly includes its top-route option. The existing manufacturer exploded view identifies that option as FD-MC31-CHT. The table's shared gearing limits are recorded; its **127 g bottom-route** weight is not transferred to CHT. MC30 also retains a null weight because its available band sizes do not select a weighed clamp configuration.
 

@@ -3,9 +3,7 @@
   "slug": "fc23-sr12",
   "name": "Super Record wireless crankset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-super-record-wireless-12-speed"
-  ],
+  "groupset_ids": ["campagnolo-super-record-wireless-12-speed"],
   "type": "crankset",
   "model_number": "FC23-SR12",
   "weight_g": 585,
@@ -37,10 +35,7 @@
     "chainring_options": "45/29T, 48/32T, 50/34T in the reviewed reference",
     "identity_note": "Original Super Record Wireless reference only; matching compatibility markings do not establish that Super Record S uses an identical complete assembly",
     "crank_length_mm": 172.5,
-    "chainrings_teeth": [
-      45,
-      29
-    ],
+    "chainrings_teeth": [45, 29],
     "front_speeds": 2,
     "includes_bottom_bracket": false,
     "includes_crank_bearings": true

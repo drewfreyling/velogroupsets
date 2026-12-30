@@ -6,41 +6,41 @@ Reviewed on **4 December 2026** across all **297 Shimano rear derailleur records
 
 Page numbers below are PDF pages. The original Shimano specification archives are dated by their filenames; the 2012 archive is the handbook dated 1 February 2011, 2013 is 2012–2013 v1.8, 2014 is 2014–2015 v2.0, 2017 is 2017–2018 v2.8 and 2025 is 2025–2026 v3.5. Table columns were checked against model and cage headers.
 
-| Existing record | Added information | Manufacturer reference |
-| --- | --- | --- |
-| [RD-7700](../data/components/shimano-rd-7700.json) | `rear_speeds` = 9 | [2005, PDF p. 98](https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=98) |
-| [RD-M2000](../data/components/shimano-rd-m2000.json) | `rear_speeds` = 9 | [2025, PDF p. 215](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=215) |
-| [RD-M3000](../data/components/shimano-rd-m3000.json) | `rear_speeds` = 9 | [2017, PDF p. 33](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=33) |
-| [RD-M310](../data/components/shimano-rd-m310.json) | `rear_speeds` = [7, 8] | [2013, PDF p. 9](https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=9) |
-| [RD-M3100](../data/components/shimano-rd-m3100.json) | `rear_speeds` = 9 | [2025, PDF p. 215](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=215) |
-| [RD-M340](../data/components/shimano-rd-m340.json) | `rear_speeds` = [7, 8] | [2008, PDF p. 5](https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=5) |
-| [RD-M360](../data/components/shimano-rd-m360.json) | `rear_speeds` = [7, 8] | [2017, PDF p. 34](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=34) |
-| [RD-M370](../data/components/shimano-rd-m370.json) | `rear_speeds` = 9 | [2025, PDF p. 216](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=216) |
-| [RD-M390](../data/components/shimano-rd-m390.json) | `rear_speeds` = 9 | [2014, PDF p. 25](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=25) |
-| [RD-M4000](../data/components/shimano-rd-m4000.json) | `rear_speeds` = 9 | [2017, PDF p. 33](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=33) |
-| [RD-M410](../data/components/shimano-rd-m410.json) | `rear_speeds` = [7, 8] | [2013, PDF p. 8](https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=8) |
-| [RD-M4120](../data/components/shimano-rd-m4120.json) | `rear_speeds` = [10, 11] | [2025, PDF p. 31](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=31) |
-| [RD-M580](../data/components/shimano-rd-m580.json) | `rear_speeds` = 9 | [2008, PDF p. 4](https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=4) |
-| [RD-M591](../data/components/shimano-rd-m591.json) | `rear_speeds` = 9 | [2017, PDF p. 33](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=33) |
-| [RD-M600](../data/components/shimano-rd-m600.json) | `rear_speeds` = 9 | [2006, PDF p. 3](https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=3) |
-| [RD-M760](../data/components/shimano-rd-m760.json) | `rear_speeds` = 9 | [2006, PDF p. 3](https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=3) |
-| [RD-M770](../data/components/shimano-rd-m770.json) | `rear_speeds` = 9 | [2013, PDF p. 5](https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=5) |
-| [RD-M780](../data/components/shimano-rd-m780.json) | `rear_speeds` = 10 | [2012, PDF p. 2](https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=2) |
-| [RD-M8050](../data/components/shimano-rd-m8050.json) | `rear_speeds` = 11 | [2025, PDF p. 9](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=9) |
-| [RD-M810](../data/components/shimano-rd-m810.json) | `rear_speeds` = 9 | [2011, PDF p. 2](https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=2) |
-| [RD-M820](../data/components/shimano-rd-m820.json) | `rear_speeds` = 10 | [2025, PDF p. 31](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=31) |
-| [RD-M9050](../data/components/shimano-rd-m9050.json) | `rear_speeds` = 11 | [2025, PDF p. 8](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=8) |
-| [RD-M960](../data/components/shimano-rd-m960.json) | `rear_speeds` = 9 | [2006, PDF p. 2](https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=2) |
-| [RD-M980](../data/components/shimano-rd-m980.json) | `rear_speeds` = 10 | [2012, PDF p. 2](https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=2) |
-| [RD-R7000-GS](../data/components/shimano-rd-r7000-gs.json) | `rear_speeds` = 11 | [2025, PDF p. 157](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=157) |
-| [RD-7970](../data/components/shimano-rd-7970.json) | `rear_speeds` = 10 | [2012, PDF p. 145](https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=145) |
-| [RD-2200](../data/components/shimano-rd-2200.json) | `cage` = "Smart Cage" | [2006, PDF p. 93](https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=93) |
-| [RD-A050](../data/components/shimano-rd-a050.json) | `cage` = "Smart Cage" | [2006, PDF p. 93](https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=93) |
-| [RD-M2000](../data/components/shimano-rd-m2000.json) | `cage` = "SGS" | [2017, PDF p. 33](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=33) |
-| [RD-R9150](../data/components/shimano-rd-r9150.json) | `cage` = "SS" | [2017, PDF p. 236](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=236) |
-| [RD-M810](../data/components/shimano-rd-m810.json) | `minimum_sprocket_teeth` = 11; `available_cage_codes` = ["SS", "GS"] | [2011, PDF p. 2](https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=2) |
-| [RD-M750](../data/components/shimano-rd-m750.json) | `available_cage_codes` = ["GS", "SGS"] | [2005, PDF p. 3](https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=3) |
-| [RD-M820](../data/components/shimano-rd-m820.json) | `front_speeds` = 1; `maximum_sprocket_options_teeth` = [28, 36] | [2025, PDF p. 31](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=31) |
+| Existing record                                            | Added information                                                    | Manufacturer reference                                                                                                    |
+| ---------------------------------------------------------- | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| [RD-7700](../data/components/shimano-rd-7700.json)         | `rear_speeds` = 9                                                    | [2005, PDF p. 98](https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=98)                    |
+| [RD-M2000](../data/components/shimano-rd-m2000.json)       | `rear_speeds` = 9                                                    | [2025, PDF p. 215](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=215)    |
+| [RD-M3000](../data/components/shimano-rd-m3000.json)       | `rear_speeds` = 9                                                    | [2017, PDF p. 33](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=33)      |
+| [RD-M310](../data/components/shimano-rd-m310.json)         | `rear_speeds` = [7, 8]                                               | [2013, PDF p. 9](https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=9) |
+| [RD-M3100](../data/components/shimano-rd-m3100.json)       | `rear_speeds` = 9                                                    | [2025, PDF p. 215](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=215)    |
+| [RD-M340](../data/components/shimano-rd-m340.json)         | `rear_speeds` = [7, 8]                                               | [2008, PDF p. 5](https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=5)                      |
+| [RD-M360](../data/components/shimano-rd-m360.json)         | `rear_speeds` = [7, 8]                                               | [2017, PDF p. 34](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=34)      |
+| [RD-M370](../data/components/shimano-rd-m370.json)         | `rear_speeds` = 9                                                    | [2025, PDF p. 216](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=216)    |
+| [RD-M390](../data/components/shimano-rd-m390.json)         | `rear_speeds` = 9                                                    | [2014, PDF p. 25](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=25)      |
+| [RD-M4000](../data/components/shimano-rd-m4000.json)       | `rear_speeds` = 9                                                    | [2017, PDF p. 33](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=33)      |
+| [RD-M410](../data/components/shimano-rd-m410.json)         | `rear_speeds` = [7, 8]                                               | [2013, PDF p. 8](https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=8) |
+| [RD-M4120](../data/components/shimano-rd-m4120.json)       | `rear_speeds` = [10, 11]                                             | [2025, PDF p. 31](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=31)      |
+| [RD-M580](../data/components/shimano-rd-m580.json)         | `rear_speeds` = 9                                                    | [2008, PDF p. 4](https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=4)                      |
+| [RD-M591](../data/components/shimano-rd-m591.json)         | `rear_speeds` = 9                                                    | [2017, PDF p. 33](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=33)      |
+| [RD-M600](../data/components/shimano-rd-m600.json)         | `rear_speeds` = 9                                                    | [2006, PDF p. 3](https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=3)                      |
+| [RD-M760](../data/components/shimano-rd-m760.json)         | `rear_speeds` = 9                                                    | [2006, PDF p. 3](https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=3)                      |
+| [RD-M770](../data/components/shimano-rd-m770.json)         | `rear_speeds` = 9                                                    | [2013, PDF p. 5](https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=5) |
+| [RD-M780](../data/components/shimano-rd-m780.json)         | `rear_speeds` = 10                                                   | [2012, PDF p. 2](https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=2)                      |
+| [RD-M8050](../data/components/shimano-rd-m8050.json)       | `rear_speeds` = 11                                                   | [2025, PDF p. 9](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=9)        |
+| [RD-M810](../data/components/shimano-rd-m810.json)         | `rear_speeds` = 9                                                    | [2011, PDF p. 2](https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=2)                      |
+| [RD-M820](../data/components/shimano-rd-m820.json)         | `rear_speeds` = 10                                                   | [2025, PDF p. 31](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=31)      |
+| [RD-M9050](../data/components/shimano-rd-m9050.json)       | `rear_speeds` = 11                                                   | [2025, PDF p. 8](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=8)        |
+| [RD-M960](../data/components/shimano-rd-m960.json)         | `rear_speeds` = 9                                                    | [2006, PDF p. 2](https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=2)                      |
+| [RD-M980](../data/components/shimano-rd-m980.json)         | `rear_speeds` = 10                                                   | [2012, PDF p. 2](https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=2)                      |
+| [RD-R7000-GS](../data/components/shimano-rd-r7000-gs.json) | `rear_speeds` = 11                                                   | [2025, PDF p. 157](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=157)    |
+| [RD-7970](../data/components/shimano-rd-7970.json)         | `rear_speeds` = 10                                                   | [2012, PDF p. 145](https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=145)                  |
+| [RD-2200](../data/components/shimano-rd-2200.json)         | `cage` = "Smart Cage"                                                | [2006, PDF p. 93](https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=93)                    |
+| [RD-A050](../data/components/shimano-rd-a050.json)         | `cage` = "Smart Cage"                                                | [2006, PDF p. 93](https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=93)                    |
+| [RD-M2000](../data/components/shimano-rd-m2000.json)       | `cage` = "SGS"                                                       | [2017, PDF p. 33](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=33)      |
+| [RD-R9150](../data/components/shimano-rd-r9150.json)       | `cage` = "SS"                                                        | [2017, PDF p. 236](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=236)    |
+| [RD-M810](../data/components/shimano-rd-m810.json)         | `minimum_sprocket_teeth` = 11; `available_cage_codes` = ["SS", "GS"] | [2011, PDF p. 2](https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=2)                      |
+| [RD-M750](../data/components/shimano-rd-m750.json)         | `available_cage_codes` = ["GS", "SGS"]                               | [2005, PDF p. 3](https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=3)                      |
+| [RD-M820](../data/components/shimano-rd-m820.json)         | `front_speeds` = 1; `maximum_sprocket_options_teeth` = [28, 36]      | [2025, PDF p. 31](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=31)      |
 
 The RD-M750 SGS alternative is also supported by [2005, PDF p. 4](https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=4). Seven/eight-speed and ten/eleven-speed references are arrays, retaining both published speeds. No cage code is inferred from capacity.
 
@@ -48,14 +48,14 @@ The RD-M750 SGS alternative is also supported by [2005, PDF p. 4](https://produc
 
 These counts describe absent scalar values, including deliberate blanks where a family or configuration has not been selected. They are not counts of wholly unsourced components.
 
-| Field | Before | After |
-| --- | ---: | ---: |
-| `rear_speeds` | 79 | 53 |
-| `cage` | 69 | 65 |
-| `total_capacity_teeth` | 18 | 18 |
-| `maximum_sprocket_teeth` | 13 | 13 |
-| `minimum_sprocket_teeth` | 44 | 43 |
-| `maximum_front_difference_teeth` | 30 | 30 |
+| Field                            | Before | After |
+| -------------------------------- | -----: | ----: |
+| `rear_speeds`                    |     79 |    53 |
+| `cage`                           |     69 |    65 |
+| `total_capacity_teeth`           |     18 |    18 |
+| `maximum_sprocket_teeth`         |     13 |    13 |
+| `minimum_sprocket_teeth`         |     44 |    43 |
+| `maximum_front_difference_teeth` |     30 |    30 |
 
 ### Conditional and family references
 

@@ -3,9 +3,7 @@
   "slug": "fd-11fav",
   "name": "Avanti double front derailleur, 28.6 mm clamp",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-avanti-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-avanti-8-speed"],
   "type": "front-derailleur",
   "model_number": "FD-11FAV",
   "weight_g": 116,

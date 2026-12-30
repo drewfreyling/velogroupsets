@@ -3,9 +3,7 @@
   "slug": "fh-7370-rear",
   "name": "Dura-Ace AX rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ax-7300"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ax-7300"],
   "type": "rear-hub",
   "model_number": "FH-7370",
   "weight_g": null,

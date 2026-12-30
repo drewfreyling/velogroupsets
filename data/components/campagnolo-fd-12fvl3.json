@@ -3,9 +3,7 @@
   "slug": "fd-12fvl3",
   "name": "Veloce Triple front derailleur, 32 mm clamp",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-veloce-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-veloce-8-speed"],
   "type": "front-derailleur",
   "model_number": "FD-12FVL3",
   "weight_g": 115,

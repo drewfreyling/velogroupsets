@@ -4,15 +4,15 @@ Reviewed on **26 December 2026**. The new `trp` manufacturer represents **TRP �
 
 ## Ranges
 
-| Range | Start year | Category | Components |
-| --- | ---: | --- | ---: |
-| [DH7](../data/groupsets/trp-dh7.json) | 2019 | MTB / downhill | 2 |
-| [TR12](../data/groupsets/trp-tr12.json) | 2020 | MTB | 2 |
-| [EVO 7 DH](../data/groupsets/trp-evo-7.json) | 2023 | MTB / downhill | 4 |
-| [EVO 12](../data/groupsets/trp-evo-12.json) | 2023 | MTB | 7 |
-| [E.A.S.I. A12](../data/groupsets/trp-easi-a12.json) | 2024 | MTB / e-MTB | 2 |
-| [VISTAR // Powershift Road](../data/groupsets/trp-vistar-road.json) | 2024 | Road | 4 |
-| [VISTAR // Powershift Gravel](../data/groupsets/trp-vistar-gravel.json) | 2024 | Gravel | 4 |
+| Range                                                                   | Start year | Category       | Components |
+| ----------------------------------------------------------------------- | ---------: | -------------- | ---------: |
+| [DH7](../data/groupsets/trp-dh7.json)                                   |       2019 | MTB / downhill |          2 |
+| [TR12](../data/groupsets/trp-tr12.json)                                 |       2020 | MTB            |          2 |
+| [EVO 7 DH](../data/groupsets/trp-evo-7.json)                            |       2023 | MTB / downhill |          4 |
+| [EVO 12](../data/groupsets/trp-evo-12.json)                             |       2023 | MTB            |          7 |
+| [E.A.S.I. A12](../data/groupsets/trp-easi-a12.json)                     |       2024 | MTB / e-MTB    |          2 |
+| [VISTAR // Powershift Road](../data/groupsets/trp-vistar-road.json)     |       2024 | Road           |          4 |
+| [VISTAR // Powershift Gravel](../data/groupsets/trp-vistar-gravel.json) |       2024 | Gravel         |          4 |
 
 These are sourced starter inventories. DH7/TR12 are the earlier drivetrain families, independently documented on Tektro Europe’s [DH7](https://tektro.eu/trp/featured_item/dh7/) and [TR12](https://tektro.eu/trp/featured_item/tr12/) manufacturer pages. Current [EVO 7](https://trpcycling.com/collections/evo-7), [EVO 12](https://trpcycling.com/collections/evo-12), [A12](https://trpcycling.com/pages/e-a-s-i-a12) and [VISTAR](https://trpcycling.com/pages/vistar-powershift) pages and their original manuals establish component identities and system membership. The road/gravel VISTAR groups share one control-pair record and one caliper record; their different rear derailleurs and crank geometry retain separate identities.
 
@@ -31,21 +31,21 @@ An unveiling year does not assert immediate retail availability or make a later 
 
 ## Weight references
 
-| Reference | Weight | Basis |
-| --- | ---: | --- |
-| DH7 rear derailleur | 272 g | One complete named model, Tektro Europe specification |
-| DH7 shifter | 120 g | One right-hand seven-speed control |
-| TR12 rear derailleur | 282 g | One complete named model, Tektro Europe specification |
-| TR12 shifter | 120 g | One right-hand twelve-speed control |
-| RD-M9070 | 292 g | Current EVO7 derailleur reference, 26T maximum |
-| EVO 7 shifter | 139 g | One right-hand control |
-| CS-M8070-7 | 240 g | Complete seven-sprocket 11–24T cassette |
-| RD-M9050-L | 300 g | Current EVO12 52T-maximum reference |
-| EVO 12 shifter | 125 g | One right-hand control |
-| CS-M9050-12 | 372 g | Complete twelve-sprocket 10–52T cassette |
-| EVO 12 chain | 234 g | Manufacturer-listed 126-link product reference; connector inclusion unspecified |
-| RD-C8000E | 361 g | Road derailleur including battery; separate 344 g battery-excluded figure retained in the description |
-| RD-G8000E | 378 g | Gravel derailleur including battery; separate 361 g battery-excluded figure retained in the description |
+| Reference            | Weight | Basis                                                                                                   |
+| -------------------- | -----: | ------------------------------------------------------------------------------------------------------- |
+| DH7 rear derailleur  |  272 g | One complete named model, Tektro Europe specification                                                   |
+| DH7 shifter          |  120 g | One right-hand seven-speed control                                                                      |
+| TR12 rear derailleur |  282 g | One complete named model, Tektro Europe specification                                                   |
+| TR12 shifter         |  120 g | One right-hand twelve-speed control                                                                     |
+| RD-M9070             |  292 g | Current EVO7 derailleur reference, 26T maximum                                                          |
+| EVO 7 shifter        |  139 g | One right-hand control                                                                                  |
+| CS-M8070-7           |  240 g | Complete seven-sprocket 11–24T cassette                                                                 |
+| RD-M9050-L           |  300 g | Current EVO12 52T-maximum reference                                                                     |
+| EVO 12 shifter       |  125 g | One right-hand control                                                                                  |
+| CS-M9050-12          |  372 g | Complete twelve-sprocket 10–52T cassette                                                                |
+| EVO 12 chain         |  234 g | Manufacturer-listed 126-link product reference; connector inclusion unspecified                         |
+| RD-C8000E            |  361 g | Road derailleur including battery; separate 344 g battery-excluded figure retained in the description   |
+| RD-G8000E            |  378 g | Gravel derailleur including battery; separate 361 g battery-excluded figure retained in the description |
 
 The EVO cassette installation manuals establish the actual **CS-M8070-7** and **CS-M9050-12** model codes; full tooth sequences and HG/MICRO SPLINE interfaces identify their different assemblies. Cassette lockring inclusion follows the existing contribution convention. The chain’s listed length is retained without scaling its weight or assuming a connector mass.
 

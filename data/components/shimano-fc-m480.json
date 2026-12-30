@@ -3,9 +3,7 @@
   "slug": "fc-m480",
   "name": "FC-M480 MTB crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510"
-  ],
+  "groupset_ids": ["shimano-deore-m510"],
   "type": "crankset",
   "model_number": "FC-M480",
   "weight_g": null,
@@ -35,14 +33,7 @@
   "specifications": {
     "bottom_bracket_interface": "Square taper",
     "includes_bottom_bracket": false,
-    "chainrings_teeth": [
-      44,
-      32,
-      22
-    ],
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ]
+    "chainrings_teeth": [44, 32, 22],
+    "bolt_circle_diameters_mm": [104, 64]
   }
 }

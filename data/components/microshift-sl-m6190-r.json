@@ -3,9 +3,7 @@
   "slug": "sl-m6190-r",
   "name": "ADVENT Quick Trigger right-hand shifter",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent"
-  ],
+  "groupset_ids": ["microshift-advent"],
   "type": "shifters",
   "model_number": "SL-M6190-R",
   "weight_g": 122,

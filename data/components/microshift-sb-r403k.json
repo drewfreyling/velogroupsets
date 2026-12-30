@@ -3,9 +3,7 @@
   "slug": "sb-r403k",
   "name": "Drop bar shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-r10"
-  ],
+  "groupset_ids": ["microshift-r10"],
   "type": "shifters",
   "model_number": "SB-R403K",
   "weight_g": 456,

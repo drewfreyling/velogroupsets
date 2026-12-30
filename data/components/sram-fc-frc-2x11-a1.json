@@ -3,9 +3,7 @@
   "slug": "fc-frc-2x11-a1",
   "name": "Force crankset",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-force-22"
-  ],
+  "groupset_ids": ["sram-force-22"],
   "type": "crankset",
   "model_number": "FC-FRC-2X11-A1",
   "weight_g": 697,
@@ -35,10 +33,7 @@
   "specifications": {
     "front_speeds": 2,
     "crank_length_mm": 172.5,
-    "chainrings_teeth": [
-      53,
-      39
-    ],
+    "chainrings_teeth": [53, 39],
     "includes_bottom_bracket": false,
     "includes_power_meter": false,
     "weight_reference_spindle_interface": "BB30",

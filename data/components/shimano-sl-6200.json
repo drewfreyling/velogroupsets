@@ -3,9 +3,7 @@
   "slug": "sl-6200",
   "name": "600 EX friction downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6200"
-  ],
+  "groupset_ids": ["shimano-600-ex-6200"],
   "type": "shifters",
   "model_number": "SL-6200",
   "weight_g": 58,

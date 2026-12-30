@@ -3,9 +3,7 @@
   "slug": "hb-7520-rear",
   "name": "Dura-Ace conventional-pitch track rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-track-7500"
-  ],
+  "groupset_ids": ["shimano-dura-ace-track-7500"],
   "type": "rear-hub",
   "model_number": "HB-7520",
   "weight_g": 313,
@@ -41,24 +39,14 @@
     "axle_type": "Solid, nut-fastened",
     "includes_lockring": true,
     "flange_type": "Large flange",
-    "spoke_hole_options": [
-      28,
-      32,
-      36
-    ],
+    "spoke_hole_options": [28, 32, 36],
     "hub_shell_material": "Anodized light alloy",
     "ball_race_finish": "Super polished",
     "bearing_type": "Loose balls",
     "bearing_ball_size": "1/4 inch",
     "axle_thread": "M10",
-    "available_over_locknut_dimensions_mm": [
-      110,
-      120
-    ],
-    "available_axle_lengths_mm": [
-      156,
-      164
-    ],
+    "available_over_locknut_dimensions_mm": [110, 120],
+    "available_axle_lengths_mm": [156, 164],
     "thread": "Fixed sprocket: 1.37 inch × 24 TPI; lockring: 1.29 inch × 24 TPI, left-hand",
     "specification_reference_note": "The exploded view pairs the 110 mm over-locknut assembly with a 156 mm M10 axle and the 120 mm assembly with a 164 mm M10 axle. The published 313 g weight does not identify which spacing or spoke-hole count was weighed."
   },

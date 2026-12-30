@@ -3,9 +3,7 @@
   "slug": "fd17-pob2b",
   "name": "Potenza eleven-speed front derailleur (braze-on)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-potenza-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-potenza-11-speed"],
   "type": "front-derailleur",
   "model_number": "FD17-POB2B",
   "weight_g": 94,

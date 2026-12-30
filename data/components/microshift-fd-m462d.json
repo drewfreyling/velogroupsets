@@ -3,9 +3,7 @@
   "slug": "fd-m462d",
   "name": "Marvo LT double direct-mount front derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-marvo-lt"
-  ],
+  "groupset_ids": ["microshift-marvo-lt"],
   "type": "front-derailleur",
   "model_number": "FD-M462D",
   "weight_g": 140,
@@ -41,10 +39,7 @@
     "maximum_chainring_teeth": 42,
     "minimum_large_chainring_teeth": 34,
     "chainline_mm": 48.8,
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
+    "chainstay_angle_range_degrees": [66, 69],
     "specification_reference_note": "The 2018 catalogue conflicts on FD-M462D routing: the FD-M462-B/D product block on printed page 29 says dual pull, while the exact FD-M462D technical column on printed page 36 says down pull. Routing remains unknown because no configuration difference is identified. The product block explicitly lists 140 g (D), confirming the older 2016–2017 direct-mount weight reference; the technical-table weight cell marked 140 g (B) is not used to select a direct-mount weight."
   }
 }

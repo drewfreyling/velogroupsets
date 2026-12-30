@@ -3,9 +3,7 @@
   "slug": "cs23-sr12",
   "name": "Super Record twelve-speed cassette",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-super-record-wireless-12-speed"
-  ],
+  "groupset_ids": ["campagnolo-super-record-wireless-12-speed"],
   "type": "cassette",
   "model_number": "CS23-SR12",
   "weight_g": 210,

@@ -3,9 +3,7 @@
   "slug": "rd-c8000e",
   "name": "VISTAR road electronic rear derailleur",
   "manufacturer_id": "trp",
-  "groupset_ids": [
-    "trp-vistar-road"
-  ],
+  "groupset_ids": ["trp-vistar-road"],
   "type": "rear-derailleur",
   "model_number": "RD-C8000E",
   "weight_g": 361,

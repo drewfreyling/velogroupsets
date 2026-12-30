@@ -3,9 +3,7 @@
   "slug": "br-m640",
   "name": "BR-M640 hydraulic disc-brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-zee-m640"
-  ],
+  "groupset_ids": ["shimano-zee-m640"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M640",
   "weight_g": null,

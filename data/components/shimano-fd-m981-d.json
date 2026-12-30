@@ -3,9 +3,7 @@
   "slug": "fd-m981-d",
   "name": "XTR direct-mount front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m980"
-  ],
+  "groupset_ids": ["shimano-xtr-m980"],
   "type": "front-derailleur",
   "model_number": "FD-M981-D",
   "weight_g": 143,

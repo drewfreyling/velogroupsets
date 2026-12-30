@@ -3,10 +3,7 @@
   "slug": "cs-m760",
   "name": "Saint / Deore XT 11–32T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m800",
-    "shimano-deore-xt-m760"
-  ],
+  "groupset_ids": ["shimano-saint-m800", "shimano-deore-xt-m760"],
   "type": "cassette",
   "model_number": "CS-M760",
   "weight_g": 264,

@@ -3,9 +3,7 @@
   "slug": "st-m600",
   "name": "Hone hydraulic dual-control lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-hone-m600"
-  ],
+  "groupset_ids": ["shimano-hone-m600"],
   "type": "shifters",
   "model_number": "ST-M600",
   "weight_g": 504,

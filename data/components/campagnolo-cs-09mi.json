@@ -3,9 +3,7 @@
   "slug": "cs-09mi",
   "name": "Mirage nine-speed steel cassette",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-mirage-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-mirage-9-speed"],
   "type": "cassette",
   "model_number": "CS-09MI",
   "weight_g": 237,

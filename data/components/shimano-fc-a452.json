@@ -3,9 +3,7 @@
   "slug": "fc-a452",
   "name": "Exage Sport optional non-front-SIS Biopace crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-sport"
-  ],
+  "groupset_ids": ["shimano-exage-sport"],
   "type": "crankset",
   "model_number": "FC-A452",
   "weight_g": null,

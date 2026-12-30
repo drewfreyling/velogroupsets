@@ -3,9 +3,7 @@
   "slug": "e-304",
   "name": "Titlist clamp front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-original"
-  ],
+  "groupset_ids": ["shimano-dura-ace-original"],
   "type": "front-derailleur",
   "model_number": "E-304",
   "weight_g": 140,

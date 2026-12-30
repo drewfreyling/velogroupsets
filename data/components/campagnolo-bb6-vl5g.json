@@ -3,10 +3,7 @@
   "slug": "bb6-vl5g",
   "name": "Veloce 115.5 mm BSC square-taper bottom bracket",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-race-triple-10-speed",
-    "campagnolo-champ-triple-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-race-triple-10-speed", "campagnolo-champ-triple-9-speed"],
   "type": "bottom-bracket",
   "model_number": "BB6-VL5G",
   "weight_g": null,

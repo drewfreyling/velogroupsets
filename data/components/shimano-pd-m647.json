@@ -3,10 +3,7 @@
   "slug": "pd-m647",
   "name": "SPD pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m820",
-    "shimano-zee-m640"
-  ],
+  "groupset_ids": ["shimano-saint-m820", "shimano-zee-m640"],
   "type": "pedals",
   "model_number": "PD-M647",
   "weight_g": 568,
@@ -57,9 +54,7 @@
     "sealed_mechanism": true,
     "cleat_retention_adjustable": true,
     "supplied_cleat_model": "SM-SH51",
-    "optional_cleat_models": [
-      "SM-SH56"
-    ],
+    "optional_cleat_models": ["SM-SH56"],
     "cartridge_axle": true,
     "body_finish": "Painted",
     "cage_material": "Resin",

@@ -3,9 +3,7 @@
   "slug": "rd-m531-sgs",
   "name": "Deore SGS rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m530"
-  ],
+  "groupset_ids": ["shimano-deore-m530"],
   "type": "rear-derailleur",
   "model_number": "RD-M531-SGS",
   "weight_g": null,

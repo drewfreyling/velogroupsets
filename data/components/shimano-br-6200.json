@@ -3,9 +3,7 @@
   "slug": "br-6200",
   "name": "600 EX brake calipers (CS-57)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6200"
-  ],
+  "groupset_ids": ["shimano-600-ex-6200"],
   "type": "brake-calipers",
   "model_number": "BR-6200",
   "weight_g": null,

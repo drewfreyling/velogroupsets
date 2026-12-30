@@ -3,11 +3,7 @@
   "slug": "cn-19re",
   "name": "Record nine-speed chain",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-9-speed",
-    "campagnolo-chorus-9-speed",
-    "campagnolo-athena-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-9-speed", "campagnolo-chorus-9-speed", "campagnolo-athena-9-speed"],
   "type": "chain",
   "model_number": "CN-19RE",
   "weight_g": 300,

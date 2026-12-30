@@ -3,10 +3,7 @@
   "slug": "fd-31fre",
   "name": "Record double front derailleur, 28.6 mm clamp",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-8-speed",
-    "campagnolo-record-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-8-speed", "campagnolo-record-9-speed"],
   "type": "front-derailleur",
   "model_number": "FD-31FRE",
   "weight_g": 98,

@@ -3,9 +3,7 @@
   "slug": "fc-a250",
   "name": "Exage Motion Biopace crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-motion"
-  ],
+  "groupset_ids": ["shimano-exage-motion"],
   "type": "crankset",
   "model_number": "FC-A250",
   "weight_g": null,

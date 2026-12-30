@@ -3,9 +3,7 @@
   "slug": "fh-m570",
   "name": "FH-M570 rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m570"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m570"],
   "type": "rear-hub",
   "model_number": "FH-M570",
   "weight_g": null,

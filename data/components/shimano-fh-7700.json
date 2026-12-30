@@ -3,9 +3,7 @@
   "slug": "fh-7700",
   "name": "Dura-Ace rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7700"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7700"],
   "type": "rear-hub",
   "model_number": "FH-7700",
   "weight_g": 312,
@@ -43,26 +41,11 @@
     "quick_release_lever_material": "Aluminum",
     "axle_type": "Quick release",
     "over_locknut_dimension_mm": 130,
-    "spoke_hole_options": [
-      20,
-      24,
-      28,
-      32,
-      36
-    ],
-    "aero_spoke_hole_options": [
-      12,
-      16,
-      20,
-      24,
-      28
-    ],
+    "spoke_hole_options": [20, 24, 28, 32, 36],
+    "aero_spoke_hole_options": [12, 16, 20, 24, 28],
     "spoke_hole_variant_note": "The main manufacturer spoke-hole rows list 20/24/28/32/36H. The separate aero-spoke row lists 12/16/20/24/28H, including the aero-only 12H and 16H options. These are availability options; the weighed drilling is not identified.",
     "flange_pitch_circle_diameter_mm": 44,
-    "available_rear_speeds": [
-      8,
-      9
-    ],
+    "available_rear_speeds": [8, 9],
     "flange_distance_mm": 58,
     "dish_mm": 7.9,
     "quick_release_skewer_length_mm": 163,

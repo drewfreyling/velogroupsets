@@ -2,12 +2,12 @@
 
 Reviewed on **29 December 2026**. Fills **four missing weights** and **two 36T maximum-sprocket limits** across four existing components. No components, memberships or schema fields are added. Totals remain **eight manufacturers, 361 groupsets and 3,195 components**.
 
-| Existing component | Weight | Manufacturer reference |
-| --- | ---: | --- |
-| [RD-X9-A1](../data/components/sram-x9-10-speed-rear-derailleur.json) | 204 g | Original non-clutch ten-speed **medium carbon/alloy cage**; 2013 PDF/printed page 43 |
-| [X9 Trigger pair](../data/components/sram-x9-10-speed-trigger-pair.json) | 230 g per pair | Original complete ten-speed left/right set; 2013 PDF/printed page 43; weighed double/triple front option unspecified |
-| [RD-X9-T2-A1](../data/components/sram-x9-10-speed-type-2-rear-derailleur.json) | 250 g | Original Type 2 **medium cage**; 2013 PDF/printed page 41, corroborated by the 2014 family page 19 |
-| [RD-X7-T2-A1](../data/components/sram-x7-10-speed-type-2-rear-derailleur.json) | 239 g | Original Type 2 **3K-carbon cage**; 2014 PDF/printed page 20; weighed cage length unspecified |
+| Existing component                                                             |         Weight | Manufacturer reference                                                                                               |
+| ------------------------------------------------------------------------------ | -------------: | -------------------------------------------------------------------------------------------------------------------- |
+| [RD-X9-A1](../data/components/sram-x9-10-speed-rear-derailleur.json)           |          204 g | Original non-clutch ten-speed **medium carbon/alloy cage**; 2013 PDF/printed page 43                                 |
+| [X9 Trigger pair](../data/components/sram-x9-10-speed-trigger-pair.json)       | 230 g per pair | Original complete ten-speed left/right set; 2013 PDF/printed page 43; weighed double/triple front option unspecified |
+| [RD-X9-T2-A1](../data/components/sram-x9-10-speed-type-2-rear-derailleur.json) |          250 g | Original Type 2 **medium cage**; 2013 PDF/printed page 41, corroborated by the 2014 family page 19                   |
+| [RD-X7-T2-A1](../data/components/sram-x7-10-speed-type-2-rear-derailleur.json) |          239 g | Original Type 2 **3K-carbon cage**; 2014 PDF/printed page 20; weighed cage length unspecified                        |
 
 ## Original manufacturer publications
 

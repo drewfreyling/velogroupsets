@@ -3,10 +3,7 @@
   "slug": "cn-09vl",
   "name": "Veloce nine-speed chain",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-veloce-9-speed",
-    "campagnolo-mirage-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-veloce-9-speed", "campagnolo-mirage-9-speed"],
   "type": "chain",
   "model_number": "CN-09VL",
   "weight_g": 300,

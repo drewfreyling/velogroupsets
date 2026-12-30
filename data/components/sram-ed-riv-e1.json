@@ -3,10 +3,7 @@
   "slug": "ed-riv-e1",
   "name": "Rival AXS shift/brake control pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-rival-axs-e1",
-    "sram-rival-xplr-axs-e1"
-  ],
+  "groupset_ids": ["sram-rival-axs-e1", "sram-rival-xplr-axs-e1"],
   "type": "shifters",
   "model_number": "ED-RIV-E1",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "fh-m530",
   "name": "Deore rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m530"
-  ],
+  "groupset_ids": ["shimano-deore-m530"],
   "type": "rear-hub",
   "model_number": "FH-M530",
   "weight_g": 380,
@@ -30,22 +28,13 @@
   "specifications": {
     "axle_type": "Quick release",
     "over_locknut_dimension_mm": 135,
-    "available_spoke_holes": [
-      32,
-      36
-    ],
+    "available_spoke_holes": [32, 36],
     "flange_pitch_circle_diameter_mm": 45,
-    "available_rear_speeds": [
-      8,
-      9
-    ],
+    "available_rear_speeds": [8, 9],
     "freehub_body_material": "Steel",
     "flange_distance_mm": 59.2,
     "dish_mm": 7.6,
-    "quick_release_skewer_length_options_mm": [
-      168,
-      173
-    ],
+    "quick_release_skewer_length_options_mm": [168, 173],
     "axle_length_mm": 146,
     "axle_thread": "M10",
     "axle_material": "Steel",
@@ -56,10 +45,7 @@
     "quick_release_lever_material": "Aluminum",
     "cone_finish": "CBN",
     "cup_finish": "CBN",
-    "available_model_variants": [
-      "FH-M530-L (black)",
-      "FH-M530-S (silver)"
-    ]
+    "available_model_variants": ["FH-M530-L (black)", "FH-M530-S (silver)"]
   },
   "weight_excludes_skewers": true
 }

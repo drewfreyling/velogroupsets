@@ -3,9 +3,7 @@
   "slug": "br-at20",
   "name": "Altus A20 cantilever brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-a20"
-  ],
+  "groupset_ids": ["shimano-altus-a20"],
   "type": "brake-calipers",
   "model_number": "BR-AT20",
   "weight_g": null,

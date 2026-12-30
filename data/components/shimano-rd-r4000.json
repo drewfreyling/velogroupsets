@@ -3,9 +3,7 @@
   "slug": "rd-r4000",
   "name": "Tiagra rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-r4000"
-  ],
+  "groupset_ids": ["shimano-tiagra-r4000"],
   "type": "rear-derailleur",
   "model_number": "RD-R4000",
   "weight_g": null,

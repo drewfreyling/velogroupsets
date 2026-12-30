@@ -3,9 +3,7 @@
   "slug": "x5-10-speed-trigger-pair",
   "name": "X5 ten-speed trigger control pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x5-10-speed"
-  ],
+  "groupset_ids": ["sram-x5-10-speed"],
   "type": "shifters",
   "model_number": "X5 Trigger",
   "weight_g": 250,
@@ -26,10 +24,7 @@
   "specifications": {
     "weight_basis": "Pair",
     "rear_speeds": 10,
-    "available_front_speeds": [
-      2,
-      3
-    ],
+    "available_front_speeds": [2, 3],
     "control_type": "Trigger",
     "cable_pull_ratio": "Exact Actuation"
   }

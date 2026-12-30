@@ -3,9 +3,7 @@
   "slug": "ep12-sr1ceps",
   "name": "Super Record EPS eleven-speed Ergopower control pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-super-record-eps-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-super-record-eps-11-speed"],
   "type": "shifters",
   "model_number": "EP12-SR1CEPS",
   "weight_g": 262,

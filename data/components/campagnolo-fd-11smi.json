@@ -3,9 +3,7 @@
   "slug": "fd-11smi",
   "name": "Mirage front derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-mirage-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-mirage-9-speed"],
   "type": "front-derailleur",
   "model_number": "FD-11SMI",
   "weight_g": 102,

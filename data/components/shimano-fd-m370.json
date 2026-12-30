@@ -3,9 +3,7 @@
   "slug": "fd-m370",
   "name": "Altus front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-m370"
-  ],
+  "groupset_ids": ["shimano-altus-m370"],
   "type": "front-derailleur",
   "model_number": "FD-M370",
   "weight_g": null,
@@ -46,9 +44,6 @@
     "swing_type": "Top swing",
     "cable_pull": "Dual pull",
     "maximum_chainring_teeth": 48,
-    "largest_chainring_options_teeth": [
-      44,
-      48
-    ]
+    "largest_chainring_options_teeth": [44, 48]
   }
 }

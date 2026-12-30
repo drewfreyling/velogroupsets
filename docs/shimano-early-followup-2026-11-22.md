@@ -6,13 +6,13 @@ The catalogue now contains **1,664 components across 262 groupsets**. Existing c
 
 ## New weights
 
-| Model | Weight | Reference configuration | Source |
-| --- | --- | --- | --- |
-| RD-7100 | 174 g | Complete Dura-Ace rear derailleur | 1981 PDF p. 38 / printed p. 28 |
-| FD-7100 | 110 g | Lower-inlet 1 1/8-inch clamp; exact conversion 28.575 mm | 1981 PDF p. 38 / printed p. 28 |
-| RD-6100 | 235 g | Original 600 short-cage derailleur; not its RD-6101 long-cage option | 1981 PDF p. 42 / printed p. 31; 1982 PDF p. 65 / printed p. 62 |
-| SL-BC10 | 160 g per pair | Explicitly published left/right bar-end pair with spiral balance springs | 1981 PDF p. 42 / printed p. 31; 1982 PDF p. 69 / printed p. 66 |
-| BB-SL32 | 325 g | Integer AX Octa Joint bottom-bracket parts, separately listed from crank/chainwheel and protector figures | 1982 PDF p. 87 / printed p. 84 |
+| Model   | Weight         | Reference configuration                                                                                   | Source                                                         |
+| ------- | -------------- | --------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
+| RD-7100 | 174 g          | Complete Dura-Ace rear derailleur                                                                         | 1981 PDF p. 38 / printed p. 28                                 |
+| FD-7100 | 110 g          | Lower-inlet 1 1/8-inch clamp; exact conversion 28.575 mm                                                  | 1981 PDF p. 38 / printed p. 28                                 |
+| RD-6100 | 235 g          | Original 600 short-cage derailleur; not its RD-6101 long-cage option                                      | 1981 PDF p. 42 / printed p. 31; 1982 PDF p. 65 / printed p. 62 |
+| SL-BC10 | 160 g per pair | Explicitly published left/right bar-end pair with spiral balance springs                                  | 1981 PDF p. 42 / printed p. 31; 1982 PDF p. 69 / printed p. 66 |
+| BB-SL32 | 325 g          | Integer AX Octa Joint bottom-bracket parts, separately listed from crank/chainwheel and protector figures | 1982 PDF p. 87 / printed p. 84                                 |
 
 BB-SL32 is **Octa Joint**, not square taper; its weighed spindle/shell variant is not selected in the source. It is not asserted to be BB-AX31, and the existing BB-AX31 weight stays null. FC-AX21 also remains unweighed: its chainwheel/protector references and multiple available crank lengths do not establish a complete weighed crankset configuration.
 
@@ -20,16 +20,16 @@ SL-BC10’s pair figure is explicit in both editions. The 1981 catalogue also id
 
 ## New component coverage
 
-| Existing range | Additions |
-| --- | --- |
-| Original Dura-Ace | RD-7100, FD-7100, FC-7110, BB-7200, HP-7100, HB-7120 front/rear |
-| Dura-Ace EX | PD-7200 pedal; originally withheld, now 173 g for one pedal following the owner's 29 November clarification |
-| Dura-Ace AX | FD-7322 oval C-tube front derailleur; SP-7322 oval E-tube seatpost |
-| Original Shimano 600 | RD-6100, RD-6101, SL-6100, SL-QB11, SL-BC10, HB-6120 front/rear and HB-6110 rear |
-| Shimano 600 AX | SP-6322 oval E-tube seatpost |
-| Adamas AX | SL-AD12 down-tube B type, SL-AD15 braze-on A type and SL-AD24 top-tube control pairs |
-| Altus-LT within the existing Altus/Selecta range | SL-AT12 stem control pair |
-| Shimano AX road/touring ensemble | BB-SL32, FD-AX10 and SL-AX10 |
+| Existing range                                   | Additions                                                                                                   |
+| ------------------------------------------------ | ----------------------------------------------------------------------------------------------------------- |
+| Original Dura-Ace                                | RD-7100, FD-7100, FC-7110, BB-7200, HP-7100, HB-7120 front/rear                                             |
+| Dura-Ace EX                                      | PD-7200 pedal; originally withheld, now 173 g for one pedal following the owner's 29 November clarification |
+| Dura-Ace AX                                      | FD-7322 oval C-tube front derailleur; SP-7322 oval E-tube seatpost                                          |
+| Original Shimano 600                             | RD-6100, RD-6101, SL-6100, SL-QB11, SL-BC10, HB-6120 front/rear and HB-6110 rear                            |
+| Shimano 600 AX                                   | SP-6322 oval E-tube seatpost                                                                                |
+| Adamas AX                                        | SL-AD12 down-tube B type, SL-AD15 braze-on A type and SL-AD24 top-tube control pairs                        |
+| Altus-LT within the existing Altus/Selecta range | SL-AT12 stem control pair                                                                                   |
+| Shimano AX road/touring ensemble                 | BB-SL32, FD-AX10 and SL-AX10                                                                                |
 
 The model number stays exactly as printed. Front/rear suffixes in internal hub IDs/slugs distinguish positions; they are not invented manufacturer model suffixes. No early/later code equivalence is assumed from matching appearance or mass.
 

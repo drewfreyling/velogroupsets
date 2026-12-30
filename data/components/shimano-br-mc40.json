@@ -3,9 +3,7 @@
   "slug": "br-mc40",
   "name": "STX RC V-brake front/rear pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-rc"
-  ],
+  "groupset_ids": ["shimano-stx-rc"],
   "type": "brake-calipers",
   "model_number": "BR-MC40",
   "weight_g": null,

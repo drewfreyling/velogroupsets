@@ -3,9 +3,7 @@
   "slug": "fc-m430",
   "name": "Alivio crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-m430"
-  ],
+  "groupset_ids": ["shimano-alivio-m430"],
   "type": "crankset",
   "model_number": "FC-M430",
   "weight_g": null,
@@ -33,17 +31,9 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ],
-    "available_chainring_combinations": [
-      "44/32/22T"
-    ],
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
+    "bolt_circle_diameters_mm": [104, 64],
+    "available_chainring_combinations": ["44/32/22T"],
+    "available_crank_lengths_mm": [170, 175],
     "chainline_mm": 50,
     "compatible_chain": "HG for 9-speed",
     "front_speeds": 3,

@@ -3,9 +3,7 @@
   "slug": "sl-5000",
   "name": "Santé shifters pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sante-5000"
-  ],
+  "groupset_ids": ["shimano-sante-5000"],
   "type": "shifters",
   "model_number": "SL-5000",
   "weight_g": 70,

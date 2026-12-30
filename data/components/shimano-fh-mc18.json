@@ -3,9 +3,7 @@
   "slug": "fh-mc18",
   "name": "Alivio FH-MC18 8-speed rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc18"
-  ],
+  "groupset_ids": ["shimano-alivio-mc18"],
   "type": "rear-hub",
   "model_number": "FH-MC18",
   "weight_g": null,
@@ -24,10 +22,7 @@
   ],
   "specifications": {
     "rear_speeds": 8,
-    "available_spoke_holes": [
-      32,
-      36
-    ]
+    "available_spoke_holes": [32, 36]
   },
   "weight_excludes_skewers": true
 }

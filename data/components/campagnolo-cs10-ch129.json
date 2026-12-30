@@ -3,10 +3,7 @@
   "slug": "cs10-ch129",
   "name": "Chorus eleven-speed cassette (12–29T)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-11-speed",
-    "campagnolo-chorus-eps-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-chorus-11-speed", "campagnolo-chorus-eps-11-speed"],
   "type": "cassette",
   "model_number": "CS10-CH129",
   "weight_g": null,

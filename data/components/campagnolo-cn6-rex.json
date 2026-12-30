@@ -3,9 +3,7 @@
   "slug": "cn6-rex",
   "name": "Record Ultra Narrow ten-speed chain",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-10-speed"],
   "type": "chain",
   "model_number": "CN6-REX",
   "weight_g": 242,

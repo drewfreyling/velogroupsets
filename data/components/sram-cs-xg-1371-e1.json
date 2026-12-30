@@ -3,9 +3,7 @@
   "slug": "cs-xg-1371-e1",
   "name": "Force XPLR AXS cassette",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-force-xplr-axs-e1"
-  ],
+  "groupset_ids": ["sram-force-xplr-axs-e1"],
   "type": "cassette",
   "model_number": "CS-XG-1371-E1",
   "weight_g": 346,

@@ -3,9 +3,7 @@
   "slug": "rd-1056",
   "name": "105 SC eight-speed rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-sc-1055"
-  ],
+  "groupset_ids": ["shimano-105-sc-1055"],
   "type": "rear-derailleur",
   "model_number": "RD-1056",
   "weight_g": 251,

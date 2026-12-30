@@ -3,9 +3,7 @@
   "slug": "cs-5700",
   "name": "105 ten-speed cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5700"
-  ],
+  "groupset_ids": ["shimano-105-5700"],
   "type": "cassette",
   "model_number": "CS-5700",
   "weight_g": 245,

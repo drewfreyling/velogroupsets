@@ -3,9 +3,7 @@
   "slug": "sp-m730",
   "name": "Deore XT chromoly seatpost",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m739"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m739"],
   "type": "seatpost",
   "model_number": "SP-M730",
   "weight_g": 296,
@@ -33,18 +31,8 @@
     "one_bolt_clamp": true,
     "easy_adjust": true,
     "special_easton_tubing": false,
-    "available_shaft_diameters_mm": [
-      26.4,
-      26.6,
-      26.8,
-      27,
-      27.2
-    ],
-    "available_lengths_mm": [
-      280,
-      330,
-      360
-    ],
+    "available_shaft_diameters_mm": [26.4, 26.6, 26.8, 27, 27.2],
+    "available_lengths_mm": [280, 330, 360],
     "shaft_size_reference_note": "The 1997 table restricts the 360 mm length to a 27.2 mm shaft. The 296 g reference is for 330 mm and does not identify its shaft diameter."
   }
 }

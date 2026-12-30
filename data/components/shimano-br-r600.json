@@ -3,9 +3,7 @@
   "slug": "br-r600",
   "name": "Ultegra 47–57 mm reach brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6500"
-  ],
+  "groupset_ids": ["shimano-ultegra-6500"],
   "type": "brake-calipers",
   "model_number": "BR-R600",
   "weight_g": 380,
@@ -56,14 +54,7 @@
     "gate_material": "Aluminum",
     "quick_release_lever_material": "Aluminum",
     "titanium_cable_fixing_bolt": false,
-    "optional_brake_pads": [
-      "R55C for carbon rim",
-      "R55C for ceramic rim"
-    ],
-    "available_pivot_nut_lengths_mm": [
-      10.5,
-      12.5,
-      18
-    ]
+    "optional_brake_pads": ["R55C for carbon rim", "R55C for ceramic rim"],
+    "available_pivot_nut_lengths_mm": [10.5, 12.5, 18]
   }
 }

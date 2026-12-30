@@ -3,9 +3,7 @@
   "slug": "fc-c8000",
   "name": "FC-C8000 crankset",
   "manufacturer_id": "trp",
-  "groupset_ids": [
-    "trp-vistar-road"
-  ],
+  "groupset_ids": ["trp-vistar-road"],
   "type": "crankset",
   "model_number": "FC-C8000",
   "weight_g": null,
@@ -31,18 +29,10 @@
     "front_speeds": 1,
     "rear_speeds": 12,
     "crank_arm_material": "Carbon fiber",
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      172.5,
-      175
-    ],
+    "available_crank_lengths_mm": [165, 170, 172.5, 175],
     "chainring_mount": "Direct mount",
     "chainline_mm": 45,
     "q_factor_mm": 146,
-    "available_chainring_combinations": [
-      "50T",
-      "52T"
-    ]
+    "available_chainring_combinations": ["50T", "52T"]
   }
 }

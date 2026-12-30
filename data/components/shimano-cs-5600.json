@@ -3,9 +3,7 @@
   "slug": "cs-5600",
   "name": "105 ten-speed cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5600"
-  ],
+  "groupset_ids": ["shimano-105-5600"],
   "type": "cassette",
   "model_number": "CS-5600",
   "weight_g": 219,

@@ -3,9 +3,7 @@
   "slug": "fh-7850",
   "name": "Dura-Ace rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7800"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7800"],
   "type": "rear-hub",
   "model_number": "FH-7850",
   "weight_g": 267,
@@ -40,28 +38,16 @@
   "weight_excludes_skewers": true,
   "specifications": {
     "over_locknut_dimension_mm": 130,
-    "spoke_hole_options": [
-      24,
-      28,
-      32,
-      36
-    ],
+    "spoke_hole_options": [24, 28, 32, 36],
     "flange_distance_mm": 58,
     "axle_type": "Quick release",
     "axle_length_mm": 141,
     "flange_pitch_circle_diameter_left_mm": 44,
     "flange_pitch_circle_diameter_right_mm": 45,
     "quick_release_skewer_length_mm": 163,
-    "available_rear_speeds": [
-      8,
-      9,
-      10
-    ],
+    "available_rear_speeds": [8, 9, 10],
     "dish_mm": 7.9,
-    "aero_spoke_hole_options": [
-      24,
-      28
-    ],
+    "aero_spoke_hole_options": [24, 28],
     "axle_material": "Aluminum",
     "sealed_hub": true,
     "hub_seal_type": "Labyrinth and Contact",

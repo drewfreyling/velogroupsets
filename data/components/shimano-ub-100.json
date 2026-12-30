@@ -3,9 +3,7 @@
   "slug": "ub-100",
   "name": "600 EX road headset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6200"
-  ],
+  "groupset_ids": ["shimano-600-ex-6200"],
   "type": "headset",
   "model_number": "UB-100",
   "weight_g": 150,

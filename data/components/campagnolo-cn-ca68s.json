@@ -3,10 +3,7 @@
   "slug": "cn-ca68s",
   "name": "Contax eight-speed chain",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-or-8-speed",
-    "campagnolo-icarus-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-or-8-speed", "campagnolo-icarus-8-speed"],
   "type": "chain",
   "model_number": "CN-CA68S",
   "weight_g": null,

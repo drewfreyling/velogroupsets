@@ -3,9 +3,7 @@
   "slug": "rd15-sr1",
   "name": "Super Record eleven-speed rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-super-record-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-super-record-11-speed"],
   "type": "rear-derailleur",
   "model_number": "RD15-SR1",
   "weight_g": 166,

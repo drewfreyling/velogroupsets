@@ -3,9 +3,7 @@
   "slug": "rd18-ceb1m",
   "name": "Centaur eleven-speed medium-cage rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-centaur-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-centaur-11-speed"],
   "type": "rear-derailleur",
   "model_number": "RD18-CEB1M",
   "weight_g": 230,

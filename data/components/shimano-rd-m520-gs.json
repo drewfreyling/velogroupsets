@@ -3,9 +3,7 @@
   "slug": "rd-m520-gs",
   "name": "Exage ES rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-es-m520"
-  ],
+  "groupset_ids": ["shimano-exage-es-m520"],
   "type": "rear-derailleur",
   "model_number": "RD-M520-GS",
   "weight_g": null,

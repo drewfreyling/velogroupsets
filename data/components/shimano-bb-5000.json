@@ -3,9 +3,7 @@
   "slug": "bb-5000",
   "name": "Santé bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sante-5000"
-  ],
+  "groupset_ids": ["shimano-sante-5000"],
   "type": "bottom-bracket",
   "model_number": "BB-5000",
   "weight_g": 295,
@@ -35,9 +33,6 @@
   "specifications": {
     "interface": "Square taper",
     "spindle_length_mm": 108,
-    "available_shell_widths_mm": [
-      68,
-      70
-    ]
+    "available_shell_widths_mm": [68, 70]
   }
 }

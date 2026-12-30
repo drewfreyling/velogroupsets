@@ -3,9 +3,7 @@
   "slug": "st-r7020",
   "name": "105 hydraulic shift/brake control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-r7000"
-  ],
+  "groupset_ids": ["shimano-105-r7000"],
   "type": "shifters",
   "model_number": "ST-R7020",
   "weight_g": 610,
@@ -34,24 +32,15 @@
     "reach_adjustable": true,
     "brake_lever_material": "Aluminum",
     "bracket_material": "Engineering composite",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "front_speeds": 2,
     "rear_speeds": 11,
     "brake_actuation": "Hydraulic",
     "brake_type": "Hydraulic disc",
     "brake_fluid": "Shimano mineral oil",
-    "brake_hose_options": [
-      "SM-BH90-JK-SSR",
-      "SM-BH90-J-SSR"
-    ],
+    "brake_hose_options": ["SM-BH90-JK-SSR", "SM-BH90-J-SSR"],
     "hose_joint": "Straight",
-    "recommended_caliper_models": [
-      "BR-R7070",
-      "BR-R7170"
-    ],
+    "recommended_caliper_models": ["BR-R7070", "BR-R7170"],
     "funnel_bleeding": true,
     "clamp_band_material": "Steel",
     "shift_outer_casing_lever": "OT-SP41",

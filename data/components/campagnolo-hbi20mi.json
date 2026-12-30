@@ -3,9 +3,7 @@
   "slug": "hbi20mi",
   "name": "Mirage front hub",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-mirage-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-mirage-8-speed"],
   "type": "front-hub",
   "model_number": "HBI20MI",
   "weight_g": null,

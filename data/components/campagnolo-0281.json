@@ -3,9 +3,7 @@
   "slug": "0281",
   "name": "Athena braze-on downtube shifter pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-d000a"
-  ],
+  "groupset_ids": ["campagnolo-athena-d000a"],
   "type": "shifters",
   "model_number": "0281",
   "weight_g": null,

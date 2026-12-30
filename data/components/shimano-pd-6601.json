@@ -3,9 +3,7 @@
   "slug": "pd-6601",
   "name": "PD-6601 SPD-R pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6500"
-  ],
+  "groupset_ids": ["shimano-ultegra-6500"],
   "type": "pedals",
   "model_number": "PD-6601",
   "weight_g": null,

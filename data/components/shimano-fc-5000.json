@@ -3,9 +3,7 @@
   "slug": "fc-5000",
   "name": "Santé crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sante-5000"
-  ],
+  "groupset_ids": ["shimano-sante-5000"],
   "type": "crankset",
   "model_number": "FC-5000",
   "weight_g": 689,
@@ -39,10 +37,7 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      42
-    ],
+    "chainrings_teeth": [52, 42],
     "includes_bottom_bracket": false,
     "chainring_profile": "Biopace",
     "front_speeds": 2,

@@ -3,11 +3,7 @@
   "slug": "pc-x1",
   "name": "PC-X1 eleven-speed chain",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x1-11-speed",
-    "sram-gx-11-speed",
-    "sram-gx-2x11"
-  ],
+  "groupset_ids": ["sram-x1-11-speed", "sram-gx-11-speed", "sram-gx-2x11"],
   "type": "chain",
   "model_number": "PC-X1",
   "weight_g": 258,

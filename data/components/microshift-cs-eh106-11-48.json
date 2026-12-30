@@ -3,9 +3,7 @@
   "slug": "cs-eh106-11-48",
   "name": "ADVENT MX 11–48T cassette",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent-mx-10"
-  ],
+  "groupset_ids": ["microshift-advent-mx-10"],
   "type": "cassette",
   "model_number": "CS-EH106",
   "weight_g": 682,
@@ -30,18 +28,7 @@
   "specifications": {
     "rear_speeds": 10,
     "sprocket_range": "11–48T",
-    "sprockets_teeth": [
-      11,
-      13,
-      15,
-      18,
-      21,
-      24,
-      28,
-      34,
-      40,
-      48
-    ],
+    "sprockets_teeth": [11, 13, 15, 18, 21, 24, 28, 34, 40, 48],
     "freehub_interface": "HG"
   }
 }

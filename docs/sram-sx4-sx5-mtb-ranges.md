@@ -2,10 +2,10 @@
 
 Reviewed on **30 December 2026**. Adds **two missing MTB groupsets, seven component configurations and four sourced weights**, using existing fields. Every earlier catalogue data file is preserved. Totals become **eight manufacturers, 369 groupsets and 3,253 components**.
 
-| Range | Recorded reference year | Starter inventory |
-| --- | ---: | --- |
-| [SX 5 nine-speed](../data/groupsets/sram-sx5-9-speed.json) | 2005 | Long and Medium rear derailleurs; indexed 3×9 Shorty twist-control pair |
-| [SX 4 eight-speed](../data/groupsets/sram-sx4-8-speed.json) | 2005 | Long and Medium rear derailleurs; indexed 3×8 Half Pipe twist and Uni-Lever trigger pairs |
+| Range                                                       | Recorded reference year | Starter inventory                                                                         |
+| ----------------------------------------------------------- | ----------------------: | ----------------------------------------------------------------------------------------- |
+| [SX 5 nine-speed](../data/groupsets/sram-sx5-9-speed.json)  |                    2005 | Long and Medium rear derailleurs; indexed 3×9 Shorty twist-control pair                   |
+| [SX 4 eight-speed](../data/groupsets/sram-sx4-8-speed.json) |                    2005 | Long and Medium rear derailleurs; indexed 3×8 Half Pipe twist and Uni-Lever trigger pairs |
 
 ## Manufacturer dates and range identities
 
@@ -20,19 +20,19 @@ Public model names remain **SX 5** and **SX 4**. The manual does not print indiv
 The [exact table, PDF p. 19 / printed p. 17](https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=19), gives every limit directly:
 
 | Family | Selected rear speeds | Other documented rear option | Long / Medium capacity | Largest / smallest sprocket | Maximum front difference |
-| --- | ---: | ---: | --- | --- | ---: |
-| SX 5 | 9 | 8 | 45T / 37T | 34T / 11T | 22T |
-| SX 4 | 8 | 7 | 45T / 37T | 34T / 11T | 22T |
+| ------ | -------------------: | ---------------------------: | ---------------------- | --------------------------- | -----------------------: |
+| SX 5   |                    9 |                            8 | 45T / 37T              | 34T / 11T                   |                      22T |
+| SX 4   |                    8 |                            7 | 45T / 37T              | 34T / 11T                   |                      22T |
 
 The manufacturer labels cages **Long** and **Medium**; no Shimano SS/GS codes are assigned. Both Long references explicitly weigh **309 g**, while both Medium cells say **N/A** and stay null. The later [MY2008 Rev. A table, released March 2007, PDF p. 25 / printed p. 23](https://nuxx.net/files/bicycle/sram/NewTechSpecifications_RoadMTB_MY08_RevA.pdf#page=25), still names SX 4 and repeats Long **309 g**, Medium **N/A**, the same limits and the same construction. Its separately named X5 column is not used as an SX 5 identity or weight reference.
 
 ## Complete control pairs and weights
 
-| Reference | Source columns | Pair weight |
-| --- | --- | ---: |
-| [SX 5 Shorty 3×9 twist pair](../data/components/sram-sx5-2005-3x9-twist-control-pair.json) | [PDF p. 22 / printed p. 20](https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=22): indexed triple-front and nine-speed rear; both N/A | Unknown |
-| [SX 4 Half Pipe 3×8 twist pair](../data/components/sram-sx4-2005-3x8-twist-control-pair.json) | [PDF p. 24 / printed p. 22](https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=24): front 87 g + eight-speed rear 87 g | **174 g, calculated** |
-| [SX 4 Uni-Lever 3×8 trigger pair](../data/components/sram-sx4-2005-3x8-trigger-control-pair.json) | [PDF p. 28 / printed p. 26](https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=28): front 130 g + eight-speed rear 130 g | **260 g, calculated** |
+| Reference                                                                                         | Source columns                                                                                                                                              |           Pair weight |
+| ------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------: |
+| [SX 5 Shorty 3×9 twist pair](../data/components/sram-sx5-2005-3x9-twist-control-pair.json)        | [PDF p. 22 / printed p. 20](https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=22): indexed triple-front and nine-speed rear; both N/A |               Unknown |
+| [SX 4 Half Pipe 3×8 twist pair](../data/components/sram-sx4-2005-3x8-twist-control-pair.json)     | [PDF p. 24 / printed p. 22](https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=24): front 87 g + eight-speed rear 87 g                 | **174 g, calculated** |
+| [SX 4 Uni-Lever 3×8 trigger pair](../data/components/sram-sx4-2005-3x8-trigger-control-pair.json) | [PDF p. 28 / printed p. 26](https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=28): front 130 g + eight-speed rear 130 g               | **260 g, calculated** |
 
 The two sums follow the existing [manufacturer side-weight rule](weights-guidelines.md#shifters). Each record retains `weight_method: "Sum of manufacturer side weights"`, both source model references, both side weights and the arithmetic. Front and rear columns identify the actual inputs; no unpositioned figure is assumed to be per side. The pair's public model number remains SX 4. Its distinct side references qualify that family name with the manufacturer's **Front / Index (3-speed)** and **Rear 1:1 Actuation Ratio (8-speed)** column labels; these are descriptive references, not invented numerical assembly codes. The calculated totals are not presented as directly printed pair weights.
 

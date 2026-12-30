@@ -3,9 +3,7 @@
   "slug": "fh-a450-6",
   "name": "Exage Sport six-speed Uniglide freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-sport"
-  ],
+  "groupset_ids": ["shimano-exage-sport"],
   "type": "rear-hub",
   "model_number": "FH-A450-6",
   "weight_g": null,

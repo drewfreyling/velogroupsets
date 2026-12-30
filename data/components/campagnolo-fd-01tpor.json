@@ -3,10 +3,7 @@
   "slug": "fd-01tpor",
   "name": "Record OR fixed-clamp top-pull front derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-or-8-speed",
-    "campagnolo-icarus-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-or-8-speed", "campagnolo-icarus-8-speed"],
   "type": "front-derailleur",
   "model_number": "FD-01TPOR",
   "weight_g": null,

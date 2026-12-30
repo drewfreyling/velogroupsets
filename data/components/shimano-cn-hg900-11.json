@@ -3,11 +3,7 @@
   "slug": "cn-hg900-11",
   "name": "XTR and Dura-Ace eleven-speed chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9000",
-    "shimano-dura-ace-9000",
-    "shimano-dura-ace-di2-9070"
-  ],
+  "groupset_ids": ["shimano-xtr-m9000", "shimano-dura-ace-9000", "shimano-dura-ace-di2-9070"],
   "type": "chain",
   "model_number": "CN-HG900-11",
   "weight_g": 247,

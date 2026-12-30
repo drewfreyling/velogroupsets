@@ -3,9 +3,7 @@
   "slug": "sl-6400-fcai",
   "name": "600 Ultegra downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ultegra-6400"
-  ],
+  "groupset_ids": ["shimano-600-ultegra-6400"],
   "type": "shifters",
   "model_number": "SL-6400-FCAI",
   "weight_g": 60,
@@ -23,10 +21,7 @@
     }
   ],
   "specifications": {
-    "rear_speeds": [
-      6,
-      7
-    ],
+    "rear_speeds": [6, 7],
     "mount": "Braze-on, Italian type (M5)",
     "weight_basis": "Pair"
   }

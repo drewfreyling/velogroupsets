@@ -2,15 +2,15 @@
 
 Reviewed on **25 December 2026** from original manufacturer specification tables. This pass fills **49 absent specification entries across seven existing records**, using only existing field names and schemas. All weights, existing capacity limits, cage codes, identities, memberships and primary documents remain unchanged.
 
-| Model | Minimum permitted largest sprocket | Construction | Compatible chain | Cage material |
-| --- | --- | --- | --- | --- |
-| [RD-9000](../data/components/shimano-rd-9000.json), existing SS reference | 23T | Double servo | LINKGLIDE, HG 11-speed | Carbon outer plate; CFRP inner plate |
-| [RD-6800-SS](../data/components/shimano-rd-6800-ss.json) | 23T | Double servo | LINKGLIDE, HG 11-speed | Aluminum, both plates |
-| [RD-6800-GS](../data/components/shimano-rd-6800-gs.json) | 28T | Double servo | LINKGLIDE, HG 11-speed | Aluminum, both plates |
-| [RD-5701-SS](../data/components/shimano-rd-5701-ss.json) | 25T | Double servo | HG 10-speed | Aluminum, both plates |
-| [RD-5701-GS](../data/components/shimano-rd-5701-gs.json) | 27T with a front double; 25T with a triple | Double servo | HG 10-speed | Aluminum, both plates |
-| [RD-R7100](../data/components/shimano-rd-r7100.json) | 34T | SHIMANO SHADOW RD | HG 12-speed | Aluminum, both plates |
-| [RD-R4000](../data/components/shimano-rd-r4000.json) | 36T | SHIMANO SHADOW RD | LINKGLIDE, HG 11-speed | Aluminum, both plates |
+| Model                                                                     | Minimum permitted largest sprocket         | Construction      | Compatible chain       | Cage material                        |
+| ------------------------------------------------------------------------- | ------------------------------------------ | ----------------- | ---------------------- | ------------------------------------ |
+| [RD-9000](../data/components/shimano-rd-9000.json), existing SS reference | 23T                                        | Double servo      | LINKGLIDE, HG 11-speed | Carbon outer plate; CFRP inner plate |
+| [RD-6800-SS](../data/components/shimano-rd-6800-ss.json)                  | 23T                                        | Double servo      | LINKGLIDE, HG 11-speed | Aluminum, both plates                |
+| [RD-6800-GS](../data/components/shimano-rd-6800-gs.json)                  | 28T                                        | Double servo      | LINKGLIDE, HG 11-speed | Aluminum, both plates                |
+| [RD-5701-SS](../data/components/shimano-rd-5701-ss.json)                  | 25T                                        | Double servo      | HG 10-speed            | Aluminum, both plates                |
+| [RD-5701-GS](../data/components/shimano-rd-5701-gs.json)                  | 27T with a front double; 25T with a triple | Double servo      | HG 10-speed            | Aluminum, both plates                |
+| [RD-R7100](../data/components/shimano-rd-r7100.json)                      | 34T                                        | SHIMANO SHADOW RD | HG 12-speed            | Aluminum, both plates                |
+| [RD-R4000](../data/components/shimano-rd-r4000.json)                      | 36T                                        | SHIMANO SHADOW RD | LINKGLIDE, HG 11-speed | Aluminum, both plates                |
 
 Every model gains seven entries: the four specification categories in the table, an affirmative **cable-adjuster** flag and separate **11T guide / tension pulley** counts. RD-5701-GS uses the existing conditional-variant field for its lower largest-sprocket limits, rather than an arbitrary scalar minimum.
 

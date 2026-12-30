@@ -3,9 +3,7 @@
   "slug": "1046",
   "name": "Record bottom bracket",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-original"
-  ],
+  "groupset_ids": ["campagnolo-record-original"],
   "type": "bottom-bracket",
   "model_number": "1046",
   "weight_g": null,

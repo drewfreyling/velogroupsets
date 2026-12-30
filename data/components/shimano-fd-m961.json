@@ -3,9 +3,7 @@
   "slug": "fd-m961",
   "name": "XTR 31.8 mm clamp front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m960"
-  ],
+  "groupset_ids": ["shimano-xtr-m960"],
   "type": "front-derailleur",
   "model_number": "FD-M961",
   "weight_g": 149,

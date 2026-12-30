@@ -3,9 +3,7 @@
   "slug": "fd-m901",
   "name": "XTR front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m900"
-  ],
+  "groupset_ids": ["shimano-xtr-m900"],
   "type": "front-derailleur",
   "model_number": "FD-M901",
   "weight_g": null,
@@ -41,19 +39,10 @@
     "minimum_front_difference_teeth": 8,
     "capacity_notes": "The 8–26T front difference is explicitly for round chainrings.",
     "maximum_chainring_teeth": 48,
-    "largest_chainring_options_teeth": [
-      46,
-      48
-    ],
+    "largest_chainring_options_teeth": [46, 48],
     "applicable_top_middle_difference_teeth": 10,
-    "stroke_range_mm": [
-      35,
-      55
-    ],
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
+    "stroke_range_mm": [35, 55],
+    "chainstay_angle_range_degrees": [66, 69],
     "return_spring_tension_adjustable": true,
     "compatible_chain": "Shimano narrow type"
   }

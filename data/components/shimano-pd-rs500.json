@@ -3,9 +3,7 @@
   "slug": "pd-rs500",
   "name": "PD-RS500 SPD-SL pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-r4000"
-  ],
+  "groupset_ids": ["shimano-tiagra-r4000"],
   "type": "pedals",
   "model_number": "PD-RS500",
   "weight_g": 320,
@@ -36,10 +34,7 @@
     "sealed_mechanism": true,
     "cleat_retention_adjustable": true,
     "supplied_cleat_model": "SM-SH11",
-    "optional_cleat_models": [
-      "SM-SH10",
-      "SM-SH12"
-    ],
+    "optional_cleat_models": ["SM-SH10", "SM-SH12"],
     "cartridge_axle": true,
     "stack_height_mm": 16.5,
     "pedal_center_mm": 53,

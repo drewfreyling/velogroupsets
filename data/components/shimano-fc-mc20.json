@@ -3,9 +3,7 @@
   "slug": "fc-mc20",
   "name": "Alivio crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc20"
-  ],
+  "groupset_ids": ["shimano-alivio-mc20"],
   "type": "crankset",
   "model_number": "FC-MC20",
   "weight_g": null,
@@ -33,9 +31,6 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ]
+    "bolt_circle_diameters_mm": [104, 64]
   }
 }

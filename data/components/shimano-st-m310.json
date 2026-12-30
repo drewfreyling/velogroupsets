@@ -3,9 +3,7 @@
   "slug": "st-m310",
   "name": "Altus combined shifter/brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-m310"
-  ],
+  "groupset_ids": ["shimano-altus-m310"],
   "type": "shifters",
   "model_number": "ST-M310",
   "weight_g": null,

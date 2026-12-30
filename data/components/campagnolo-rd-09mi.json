@@ -3,9 +3,7 @@
   "slug": "rd-09mi",
   "name": "Mirage rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-mirage-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-mirage-9-speed"],
   "type": "rear-derailleur",
   "model_number": "RD-09MI",
   "weight_g": 271,

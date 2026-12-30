@@ -3,9 +3,7 @@
   "slug": "pc-991-hp",
   "name": "PC-991 HP nine-speed chain",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x0-9-speed"
-  ],
+  "groupset_ids": ["sram-x0-9-speed"],
   "type": "chain",
   "model_number": "PC-991 HP",
   "weight_g": 279,

@@ -3,9 +3,7 @@
   "slug": "st-m560",
   "name": "Deore LX shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m560"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m560"],
   "type": "shifters",
   "model_number": "ST-M560",
   "weight_g": 387,

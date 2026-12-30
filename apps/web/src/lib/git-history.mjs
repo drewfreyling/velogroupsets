@@ -3,39 +3,61 @@ import { existsSync, readFileSync, mkdirSync, writeFileSync, renameSync } from '
 import { createHash, randomUUID } from 'node:crypto';
 import { join } from 'node:path';
 
-const scopes = ['data/manufacturers', 'data/groupsets', 'data/components',
-  'data/schemas/component-type.schema.json', 'apps/web/src/pages', 'apps/api/openapi.json'];
-const kindFor = path => /^data\/(manufacturers|groupsets|components)\/[^/]+\.json$/.exec(path)?.[1];
+const scopes = [
+  'data/manufacturers',
+  'data/groupsets',
+  'data/components',
+  'data/schemas/component-type.schema.json',
+  'apps/web/src/pages',
+  'apps/api/openapi.json',
+];
+const kindFor = (path) => /^data\/(manufacturers|groupsets|components)\/[^/]+\.json$/.exec(path)?.[1];
 export const latestDate = (...dates) => dates.filter(Boolean).sort().at(-1);
 // Index pages also change when a complete manufacturer/range is removed.
-export const catalogueChangeDate = history => latestDate(...[...history.files]
-  .filter(([path]) => path.startsWith('data/')).map(([, date]) => date));
+export const catalogueChangeDate = (history) =>
+  latestDate(...[...history.files].filter(([path]) => path.startsWith('data/')).map(([, date]) => date));
 
 // Runs only while generating static assets. Git, not the build clock, owns dates.
-export function readCatalogueHistory({ root = process.cwd(), allowDirty = !process.env.CI,
-  now = () => new Date(), cacheDirectory } = {}) {
-  const git = args => execFileSync('git', args, { cwd: root, encoding: 'utf8', maxBuffer: 128 * 1024 * 1024 });
+export function readCatalogueHistory({
+  root = process.cwd(),
+  allowDirty = !process.env.CI,
+  now = () => new Date(),
+  cacheDirectory,
+} = {}) {
+  const git = (args) =>
+    execFileSync('git', args, { cwd: root, encoding: 'utf8', maxBuffer: 128 * 1024 * 1024 });
   if (git(['rev-parse', '--is-shallow-repository']).trim() !== 'false') {
-    throw new Error('Catalogue dates require full Git history. Use checkout fetch-depth: 0 or git fetch --unshallow.');
+    throw new Error(
+      'Catalogue dates require full Git history. Use checkout fetch-depth: 0 or git fetch --unshallow.',
+    );
   }
   const dirty = [];
-  const status = git(['status', '--porcelain=v1', '-z', '--untracked-files=all', '--', ...scopes]).split('\0');
+  const status = git(['status', '--porcelain=v1', '-z', '--untracked-files=all', '--', ...scopes]).split(
+    '\0',
+  );
   for (let i = 0; i < status.length; i++) {
     const entry = status[i];
     if (!entry) continue;
-    const code = entry.slice(0, 2), path = entry.slice(3);
+    const code = entry.slice(0, 2),
+      path = entry.slice(3);
     if (/[RC]/.test(code)) {
       const previous = status[++i];
       if (code.includes('R')) dirty.push({ change: 'D', path: previous });
       dirty.push({ change: 'A', path });
     } else dirty.push({ change: code.includes('D') ? 'D' : 'M', path });
   }
-  if (!allowDirty && dirty.length) throw new Error('Commit catalogue and page changes before building in CI; last_modified must come from Git.');
+  if (!allowDirty && dirty.length)
+    throw new Error(
+      'Commit catalogue and page changes before building in CI; last_modified must come from Git.',
+    );
   const today = dirty.length ? now().toISOString().slice(0, 10) : undefined;
   let cachePath, cacheKey;
   if (cacheDirectory) {
     cachePath = join(cacheDirectory, 'catalogue-history.json');
-    const hash = createHash('sha256').update(git(['rev-parse', 'HEAD'])).update(JSON.stringify(status)).update(today || '');
+    const hash = createHash('sha256')
+      .update(git(['rev-parse', 'HEAD']))
+      .update(JSON.stringify(status))
+      .update(today || '');
     const implementation = join(root, 'apps/web/src/lib/git-history.mjs');
     if (existsSync(implementation)) hash.update(readFileSync(implementation));
     for (const { path } of dirty) {
@@ -47,17 +69,28 @@ export function readCatalogueHistory({ root = process.cwd(), allowDirty = !proce
       const cached = JSON.parse(readFileSync(cachePath, 'utf8'));
       if (cached.version === 1 && cached.key === cacheKey) {
         const keys = ['manufacturers', 'groupsets', 'components', 'files'];
-        if (keys.every(key => Array.isArray(cached.maps[key]))) {
-          return Object.fromEntries(keys.map(key => [key, new Map(cached.maps[key])]));
+        if (keys.every((key) => Array.isArray(cached.maps[key]))) {
+          return Object.fromEntries(keys.map((key) => [key, new Map(cached.maps[key])]));
         }
       }
-    } catch { /* Missing or invalid cache: regenerate from Git. */ }
+    } catch {
+      /* Missing or invalid cache: regenerate from Git. */
+    }
   }
   const result = { manufacturers: new Map(), groupsets: new Map(), components: new Map(), files: new Map() };
   const events = [];
   let commit, date;
-  const log = git(['log', '--first-parent', '--format=@@%H %cI', '--name-status', '--no-renames',
-    '--full-history', '--diff-merges=first-parent', '--', ...scopes]);
+  const log = git([
+    'log',
+    '--first-parent',
+    '--format=@@%H %cI',
+    '--name-status',
+    '--no-renames',
+    '--full-history',
+    '--diff-merges=first-parent',
+    '--',
+    ...scopes,
+  ]);
   for (const line of log.split('\n')) {
     if (line.startsWith('@@')) {
       const split = line.indexOf(' ');
@@ -78,10 +111,13 @@ export function readCatalogueHistory({ root = process.cwd(), allowDirty = !proce
     if (event.change !== 'A') refs.add(`${event.commit}^:${event.path}`);
   }
   for (const event of dirty) if (kindFor(event.path)) refs.add(`HEAD:${event.path}`);
-  const queries = [...refs], blobs = new Map();
+  const queries = [...refs],
+    blobs = new Map();
   if (queries.length) {
     const buffer = execFileSync('git', ['cat-file', '--batch'], {
-      cwd: root, input: queries.join('\n') + '\n', maxBuffer: 128 * 1024 * 1024,
+      cwd: root,
+      input: queries.join('\n') + '\n',
+      maxBuffer: 128 * 1024 * 1024,
     });
     let offset = 0;
     for (const ref of queries) {
@@ -97,7 +133,11 @@ export function readCatalogueHistory({ root = process.cwd(), allowDirty = !proce
       offset += size + 1;
       // Historical malformed records cannot supply parent membership evidence.
       // Their file dates remain available; current JSON is validated separately.
-      try { blobs.set(ref, JSON.parse(text)); } catch { /* historical invalid JSON */ }
+      try {
+        blobs.set(ref, JSON.parse(text));
+      } catch {
+        /* historical invalid JSON */
+      }
     }
   }
   const bump = (map, id, changed) => {
@@ -134,8 +174,14 @@ export function readCatalogueHistory({ root = process.cwd(), allowDirty = !proce
   if (cachePath) {
     mkdirSync(cacheDirectory, { recursive: true });
     const temporary = `${cachePath}.${process.pid}.${randomUUID()}.tmp`;
-    writeFileSync(temporary, JSON.stringify({ version: 1, key: cacheKey,
-      maps: Object.fromEntries(Object.entries(result).map(([key, map]) => [key, [...map]])) }));
+    writeFileSync(
+      temporary,
+      JSON.stringify({
+        version: 1,
+        key: cacheKey,
+        maps: Object.fromEntries(Object.entries(result).map(([key, map]) => [key, [...map]])),
+      }),
+    );
     renameSync(temporary, cachePath);
   }
   return result;

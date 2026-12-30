@@ -4,31 +4,31 @@ Reviewed on **24 November 2026** from the [manufacturer-hosted 2018 Trade Sales 
 
 This focused pass adds **17 components: seven with qualified manufacturer weights and ten with explicit unknown weights**. It also adds Deore membership and its documented range options to the existing CS-HG500-10 record, rather than duplicating that shared model. No groupsets are added. The catalogue now contains four manufacturers, **277 groupsets and 2,161 components**. Existing canonical IDs, model numbers, primary documents and positive masses are preserved.
 
-| Range | Inventory before | Inventory after |
-| --- | --- | --- |
-| Deore M6000 | 5 | 16 |
-| Dura-Ace R9100 | 9 | 13 |
-| Dura-Ace Di2 R9150 | 10 | 14 |
-| XTR M9000 | 9 | 10 |
-| Ultegra Di2 R8050 | 10 | 11 |
-| Saint M820 | 6 | 7 |
+| Range              | Inventory before | Inventory after |
+| ------------------ | ---------------- | --------------- |
+| Deore M6000        | 5                | 16              |
+| Dura-Ace R9100     | 9                | 13              |
+| Dura-Ace Di2 R9150 | 10               | 14              |
+| XTR M9000          | 9                | 10              |
+| Ultegra Di2 R8050  | 10               | 11              |
+| Saint M820         | 6                | 7               |
 
 Shared Dura-Ace cassette configurations have one identity each, with both explicitly supported range memberships.
 
 ## Deore M6000 inventory
 
-| Added model | Identified configuration | PDF / printed page |
-| --- | --- | --- |
-| FD-M6000-D | Triple-front ten-speed, D-type | 47 |
-| FD-M6000-E | Triple-front ten-speed, E-type | 47 |
-| FD-M6020-D | Double-front ten-speed, D-type | 48 |
-| FD-M6020-E | Double-front ten-speed, E-type | 48 |
-| FC-M6000-3 | Triple ten-speed, 40/30/22T | 49, 341 |
-| FC-M6000-B2 | Outboard-chainline double ten-speed, 36/26T | 49, 341 |
-| SM-BB52 | Threaded HOLLOWTECH II | 49, 345 |
-| BB-MT500-PA | Press-fit HOLLOWTECH II | 49, 345 |
-| SL-M6000-I | I-spec II left/right pair, double/triple ten-speed | 47 |
-| CS-HG50-10 | Ten-speed 11–36T | 50 |
+| Added model | Identified configuration                           | PDF / printed page |
+| ----------- | -------------------------------------------------- | ------------------ |
+| FD-M6000-D  | Triple-front ten-speed, D-type                     | 47                 |
+| FD-M6000-E  | Triple-front ten-speed, E-type                     | 47                 |
+| FD-M6020-D  | Double-front ten-speed, D-type                     | 48                 |
+| FD-M6020-E  | Double-front ten-speed, E-type                     | 48                 |
+| FC-M6000-3  | Triple ten-speed, 40/30/22T                        | 49, 341            |
+| FC-M6000-B2 | Outboard-chainline double ten-speed, 36/26T        | 49, 341            |
+| SM-BB52     | Threaded HOLLOWTECH II                             | 49, 345            |
+| BB-MT500-PA | Press-fit HOLLOWTECH II                            | 49, 345            |
+| SL-M6000-I  | I-spec II left/right pair, double/triple ten-speed | 47                 |
+| CS-HG50-10  | Ten-speed 11–36T                                   | 50                 |
 
 All ten new Deore weights remain **null**. Product pages establish identities, membership and available configurations, but do not print usable weights. The detailed crank table on page 341 and bottom-bracket table on page 345 also leave their weight entries blank. No neighbouring model's mass, comparative weight reduction or inferred average fills those gaps.
 
@@ -41,12 +41,12 @@ This is still a partial Deore inventory. Further band-mounted front options, con
 ## Five cassette weight references
 
 | Exact model | Weighed configuration | Weight | PDF / printed page |
-| --- | --- | --- | --- |
-| CS-R9100 | Eleven-speed 11–28T | 193 g | 145 |
-| CS-R9100 | Eleven-speed 11–30T | 211 g | 145 |
-| CS-R9100 | Eleven-speed 12–25T | 189 g | 145 |
-| CS-R9100 | Eleven-speed 12–28T | 205 g | 145 |
-| CS-M9001 | Eleven-speed 11–40T | 331 g | 17 |
+| ----------- | --------------------- | ------ | ------------------ |
+| CS-R9100    | Eleven-speed 11–28T   | 193 g  | 145                |
+| CS-R9100    | Eleven-speed 11–30T   | 211 g  | 145                |
+| CS-R9100    | Eleven-speed 12–25T   | 189 g  | 145                |
+| CS-R9100    | Eleven-speed 12–28T   | 205 g  | 145                |
+| CS-M9001    | Eleven-speed 11–40T   | 331 g  | 17                 |
 
 The [Dura-Ace cassette page, 145](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=145), explicitly associates each mass with its gearing. The existing CS-R9100 11–25T 175 g reference is preserved. Each new range has a separate stable configuration record. R9100 and R9150 memberships follow the existing shared cassette identity, corroborated by the R9150 lineup on page 150; they do not imply every rear-derailleur cage supports every cassette.
 

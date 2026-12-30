@@ -3,9 +3,7 @@
   "slug": "ep15-sr1c",
   "name": "Super Record eleven-speed Ergopower control pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-super-record-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-super-record-11-speed"],
   "type": "shifters",
   "model_number": "EP15-SR1C",
   "weight_g": 342,

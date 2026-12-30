@@ -3,9 +3,7 @@
   "slug": "srx-pro-11s-sl",
   "name": "SRX PRO 1x11 shift/brake control pair",
   "manufacturer_id": "sensah",
-  "groupset_ids": [
-    "sensah-srx-pro-11s"
-  ],
+  "groupset_ids": ["sensah-srx-pro-11s"],
   "type": "shifters",
   "model_number": "SRX PRO 11S SL",
   "weight_g": null,

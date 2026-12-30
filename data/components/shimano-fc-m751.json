@@ -3,9 +3,7 @@
   "slug": "fc-m751",
   "name": "Deore XT crankset (2000 reference)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m750"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m750"],
   "type": "crankset",
   "model_number": "FC-M751",
   "weight_g": 647,
@@ -29,17 +27,10 @@
   ],
   "specifications": {
     "crank_length_mm": 175,
-    "chainrings_teeth": [
-      44,
-      32,
-      22
-    ],
+    "chainrings_teeth": [44, 32, 22],
     "includes_bottom_bracket": false,
     "front_speeds": 3,
     "reference_edition": "2000 trade sales/support manual",
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ]
+    "bolt_circle_diameters_mm": [104, 64]
   }
 }

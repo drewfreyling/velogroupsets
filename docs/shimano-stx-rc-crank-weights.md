@@ -2,11 +2,11 @@
 
 Reviewed on **6 December 2026** from the original manufacturer [1995 dealer manual, PDF/printed page 16](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1995_Shimano_Dealer_Sales_Support_Manual.pdf#page=16) and [1997 dealer manual, PDF/printed page 32](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=32). The complete model columns and the separate crankset/bottom-bracket sections were visually reviewed. This fills **three existing null weights**; no manufacturer, groupset or component identities are added.
 
-| Existing model | Actual weighed reference | Weight | Manufacturer edition |
-| --- | --- | ---: | --- |
-| [FC-MC33](../data/components/shimano-fc-mc33.json) | 170 mm, 42/32/22T, crankset only | 764 g | 1995, page 16 |
-| [FC-MC36](../data/components/shimano-fc-mc36.json) | 170 mm, 42/32/22T, crankset only | 759 g | 1997, page 32 |
-| [FC-MC36-S](../data/components/shimano-fc-mc36-s.json) | 170 mm, 42/32/22T, crankset only | 759 g | 1997, page 32 |
+| Existing model                                         | Actual weighed reference         | Weight | Manufacturer edition |
+| ------------------------------------------------------ | -------------------------------- | -----: | -------------------- |
+| [FC-MC33](../data/components/shimano-fc-mc33.json)     | 170 mm, 42/32/22T, crankset only |  764 g | 1995, page 16        |
+| [FC-MC36](../data/components/shimano-fc-mc36.json)     | 170 mm, 42/32/22T, crankset only |  759 g | 1997, page 32        |
+| [FC-MC36-S](../data/components/shimano-fc-mc36-s.json) | 170 mm, 42/32/22T, crankset only |  759 g | 1997, page 32        |
 
 All three retain their existing **94/58 mm BCDs**, selected 170 mm arms and complete ring combinations. The 175 mm arm option does not inherit these masses. FC-MC36 and FC-MC36-S have their own explicitly printed **759 g (170 mm)** cells; one model's figure is not copied to the other.
 

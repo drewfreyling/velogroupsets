@@ -3,9 +3,7 @@
   "slug": "fd-at11",
   "name": "Altus ST clamp front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-selecta-road"
-  ],
+  "groupset_ids": ["shimano-altus-selecta-road"],
   "type": "front-derailleur",
   "model_number": "FD-AT11",
   "weight_g": 122,

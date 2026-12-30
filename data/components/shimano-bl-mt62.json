@@ -3,9 +3,7 @@
   "slug": "bl-mt62",
   "name": "Deore DX four-finger brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-dx-m650"
-  ],
+  "groupset_ids": ["shimano-deore-dx-m650"],
   "type": "brake-levers",
   "model_number": "BL-MT62",
   "weight_g": null,

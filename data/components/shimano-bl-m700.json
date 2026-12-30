@@ -3,9 +3,7 @@
   "slug": "bl-m700",
   "name": "Deore XT brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m700"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m700"],
   "type": "brake-levers",
   "model_number": "BL-M700",
   "weight_g": 356,

@@ -3,11 +3,7 @@
   "slug": "bb-m550",
   "name": "Square-taper bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-500lx-m500",
-    "shimano-exage-400lx-m400",
-    "shimano-exage-300lx-m300"
-  ],
+  "groupset_ids": ["shimano-exage-500lx-m500", "shimano-exage-400lx-m400", "shimano-exage-300lx-m300"],
   "type": "bottom-bracket",
   "model_number": "BB-M550",
   "weight_g": 339,
@@ -37,9 +33,6 @@
   "specifications": {
     "interface": "Square taper",
     "spindle_length_mm": 122.5,
-    "available_shell_widths_mm": [
-      68,
-      70
-    ]
+    "available_shell_widths_mm": [68, 70]
   }
 }

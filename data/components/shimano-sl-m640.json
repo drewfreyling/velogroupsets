@@ -3,9 +3,7 @@
   "slug": "sl-m640",
   "name": "SL-M640 right-hand trigger shifter",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-zee-m640"
-  ],
+  "groupset_ids": ["shimano-zee-m640"],
   "type": "shifters",
   "model_number": "SL-M640",
   "weight_g": 127,

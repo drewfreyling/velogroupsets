@@ -3,9 +3,7 @@
   "slug": "rd-apx-1e-d1",
   "name": "Apex XPLR AXS rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-apex-xplr-axs-d1"
-  ],
+  "groupset_ids": ["sram-apex-xplr-axs-d1"],
   "type": "rear-derailleur",
   "model_number": "RD-APX-1E-D1",
   "weight_g": 323,

@@ -12,24 +12,24 @@ Both ranges use **1993 as their first reviewed dated availability reference**, n
 
 The STI rear-drive sheet's M320 column says **“Exage LX”**, while the front/brake sheets and the complete dealer spread say **“Exage LT”**. This review uses the independently corroborated LT name and cites the inconsistent rear-drive heading explicitly; it does not create an additional LX range from that one column.
 
-| Range | Added identities |
-| --- | --- |
-| Exage ES M520 | RD-M520-GS / SGS, FD-M520 / FD-M521, FC-M520, ST-M520, BR-M520 / BR-M521, CS-HG70-7 E 12–28T, shared HP-R501 |
+| Range         | Added identities                                                                                                                      |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Exage ES M520 | RD-M520-GS / SGS, FD-M520 / FD-M521, FC-M520, ST-M520, BR-M520 / BR-M521, CS-HG70-7 E 12–28T, shared HP-R501                          |
 | Exage LT M320 | RD-M320-GS / SGS, FD-M320 / FD-M321, FC-M320, ST-M320, BR-M320 / BR-M321, SL-M201, BL-CT10, CS-HG50 M 13–28T, HB-RM50, shared HP-R501 |
 
 The unsuffixed **HB-RM50** in the LT table remains separate from the explicitly printed **HB-RM50-F** in ES. No source establishes a suffix alias in this pass, and the existing contributor's 139 g / 36-hole HB-RM50-F measurement is neither moved nor copied.
 
 ## Seven manufacturer-listed weights
 
-| Exact reference | Weight | Qualification |
-| --- | --- | --- |
-| RD-M520-SGS | 301 g | Dealer page 31 explicitly selects SGS; no GS mass is inferred |
-| RD-M320-SGS | 300 g | Dealer page 33 explicitly selects SGS; no GS mass is inferred |
-| FC-M520 | 706 g | Dealer page 31: 170 mm, 46/36/26T, with the bottom bracket listed separately |
-| FC-M320 | 877 g | Dealer page 33: 170 mm, 46/36/26T, with the bottom bracket listed separately |
-| ST-M520 | 395 g per pair | Dealer page 31 identifies a complete 3×7 combined-control set; matching front/rear STI sheets name the same exact model |
-| SL-M201 | 154 g per pair | Dealer page 33 explicitly prints “pair” for this seven-speed control |
-| CS-HG70-7 E | 309 g | Dealer page 31: seven speeds, 12/14/16/18/21/24/28T |
+| Exact reference | Weight         | Qualification                                                                                                           |
+| --------------- | -------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| RD-M520-SGS     | 301 g          | Dealer page 31 explicitly selects SGS; no GS mass is inferred                                                           |
+| RD-M320-SGS     | 300 g          | Dealer page 33 explicitly selects SGS; no GS mass is inferred                                                           |
+| FC-M520         | 706 g          | Dealer page 31: 170 mm, 46/36/26T, with the bottom bracket listed separately                                            |
+| FC-M320         | 877 g          | Dealer page 33: 170 mm, 46/36/26T, with the bottom bracket listed separately                                            |
+| ST-M520         | 395 g per pair | Dealer page 31 identifies a complete 3×7 combined-control set; matching front/rear STI sheets name the same exact model |
+| SL-M201         | 154 g per pair | Dealer page 33 explicitly prints “pair” for this seven-speed control                                                    |
+| CS-HG70-7 E     | 309 g          | Dealer page 31: seven speeds, 12/14/16/18/21/24/28T                                                                     |
 
 The scanned ST-M320 and CS-HG50 M masses remain insufficiently clear at close inspection; those two records retain unknown weights. Their model/configuration facts are legible, and no neighbouring mass is substituted.
 
@@ -42,9 +42,9 @@ Both cranks select **170 mm** while retaining the available 165/175 mm lengths. 
 For both M520 and M320, the [rear-drive sheet, PDF 13 / printed 12](https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=13), and matching dealer tables establish:
 
 | Cage | Total capacity | Largest sprocket | Smallest sprocket | Maximum front difference |
-| --- | --- | --- | --- | --- |
-| GS | 36T | 30T | 12T | 20T |
-| SGS | 38T | 32T | 12T | 20T |
+| ---- | -------------- | ---------------- | ----------------- | ------------------------ |
+| GS   | 36T            | 30T              | 12T               | 20T                      |
+| SGS  | 38T            | 32T              | 12T               | 20T                      |
 
 All four limits are transcribed directly; the dealer tables supply the front difference missing from the service summary. The GS and SGS assemblies keep distinct identities. Only the SGS records receive the explicitly assigned masses.
 

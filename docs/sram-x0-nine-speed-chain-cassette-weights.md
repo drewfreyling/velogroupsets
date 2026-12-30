@@ -2,11 +2,11 @@
 
 Reviewed on **29 December 2026**. Adds **three missing components with manufacturer-listed weights** to the existing X0 nine-speed inventory. No existing weight is replaced: every pre-existing curated data file remains unchanged. No groupsets or schema fields are added. Totals become **eight manufacturers, 361 groupsets and 3,198 components**.
 
-| New reference | Weight | Actual configuration |
-| --- | ---: | --- |
-| [PC-991 HP](../data/components/sram-pc-991-hp.json) | 279 g | Nine-speed **Hollow Pin** chain, **114 links** |
-| [PC-991 CS](../data/components/sram-pc-991-cs.json) | 294 g | Nine-speed **Cross Step** chain, **114 links** |
-| [PG-990](../data/components/sram-pg-990.json) | 272 g | Nine-speed **11–32T** cassette, steel sprockets and red anodized alloy spider |
+| New reference                                       | Weight | Actual configuration                                                          |
+| --------------------------------------------------- | -----: | ----------------------------------------------------------------------------- |
+| [PC-991 HP](../data/components/sram-pc-991-hp.json) |  279 g | Nine-speed **Hollow Pin** chain, **114 links**                                |
+| [PC-991 CS](../data/components/sram-pc-991-cs.json) |  294 g | Nine-speed **Cross Step** chain, **114 links**                                |
+| [PG-990](../data/components/sram-pg-990.json)       |  272 g | Nine-speed **11–32T** cassette, steel sprockets and red anodized alloy spider |
 
 ## Membership and numerical references
 

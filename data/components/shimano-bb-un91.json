@@ -3,9 +3,7 @@
   "slug": "bb-un91",
   "name": "XTR sealed square-taper bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m900"
-  ],
+  "groupset_ids": ["shimano-xtr-m900"],
   "type": "bottom-bracket",
   "model_number": "BB-UN91",
   "weight_g": null,
@@ -39,15 +37,8 @@
   ],
   "specifications": {
     "interface": "Square taper",
-    "available_spindle_lengths_mm": [
-      107,
-      113
-    ],
-    "available_shell_widths_mm": [
-      68,
-      70,
-      73
-    ],
+    "available_spindle_lengths_mm": [107, 113],
+    "available_shell_widths_mm": [68, 70, 73],
     "spindle_chainline_configurations": [
       "107 mm MM107 spindle: 47.5 mm chainline",
       "113 mm LL113 spindle: 50 mm chainline"

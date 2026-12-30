@@ -3,9 +3,7 @@
   "slug": "br-m8220",
   "name": "Hydraulic disc-brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-di2-m8200"
-  ],
+  "groupset_ids": ["shimano-deore-xt-di2-m8200"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M8220",
   "weight_g": null,

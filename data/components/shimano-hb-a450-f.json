@@ -3,9 +3,7 @@
   "slug": "hb-a450-f",
   "name": "Exage Sport front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-sport"
-  ],
+  "groupset_ids": ["shimano-exage-sport"],
   "type": "front-hub",
   "model_number": "HB-A450-F",
   "weight_g": null,

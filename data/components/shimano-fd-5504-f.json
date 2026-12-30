@@ -3,9 +3,7 @@
   "slug": "fd-5504-f",
   "name": "105 triple braze-on front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5500"
-  ],
+  "groupset_ids": ["shimano-105-5500"],
   "type": "front-derailleur",
   "model_number": "FD-5504-F",
   "weight_g": 89,

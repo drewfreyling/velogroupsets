@@ -4,12 +4,12 @@ This review fills **seven existing null specification values across four compone
 
 ## Limits filled
 
-| Existing record | Existing fields filled | Manufacturer source |
-| --- | --- | --- |
-| [RD-M330](../data/components/shimano-rd-m330.json) | Total capacity **39T**; largest rear sprocket **30T**; smallest rear sprocket **11T**; maximum front chainring difference **20T** | [SI-R610B, PDF p. 1](https://si.shimano.com/en/pdfs/si/R610B/SI-R610B-000-00-ENG.pdf#page=1), rear-derailleur specification table |
-| [RD-M730](../data/components/shimano-rd-m730.json) | Maximum front chainring difference **20T** | [SI-P-30, PDF p. 1](https://si.shimano.com/en/pdfs/si/P-30/SI-P-30-000-00-ENG.pdf#page=1), rear-derailleur capacity statement |
-| [RD-MT60](../data/components/shimano-rd-mt60.json) | Maximum front chainring difference **20T** | [SI-P-41, PDF p. 1](https://si.shimano.com/en/pdfs/si/P-41/SI-P-41-000-00-ENG.pdf#page=1), rear-derailleur capacity statement |
-| [FD-A451](../data/components/shimano-fd-a451.json) | Maximum front chainring difference **14T** | [SI-R-36, June 1988, PDF p. 1](https://si.shimano.com/en/pdfs/si/R-36/SI-R-36-000-00-ENG.pdf#page=1), explicit 3–14T front-gear-difference specification |
+| Existing record                                    | Existing fields filled                                                                                                            | Manufacturer source                                                                                                                                      |
+| -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [RD-M330](../data/components/shimano-rd-m330.json) | Total capacity **39T**; largest rear sprocket **30T**; smallest rear sprocket **11T**; maximum front chainring difference **20T** | [SI-R610B, PDF p. 1](https://si.shimano.com/en/pdfs/si/R610B/SI-R610B-000-00-ENG.pdf#page=1), rear-derailleur specification table                        |
+| [RD-M730](../data/components/shimano-rd-m730.json) | Maximum front chainring difference **20T**                                                                                        | [SI-P-30, PDF p. 1](https://si.shimano.com/en/pdfs/si/P-30/SI-P-30-000-00-ENG.pdf#page=1), rear-derailleur capacity statement                            |
+| [RD-MT60](../data/components/shimano-rd-mt60.json) | Maximum front chainring difference **20T**                                                                                        | [SI-P-41, PDF p. 1](https://si.shimano.com/en/pdfs/si/P-41/SI-P-41-000-00-ENG.pdf#page=1), rear-derailleur capacity statement                            |
+| [FD-A451](../data/components/shimano-fd-a451.json) | Maximum front chainring difference **14T**                                                                                        | [SI-R-36, June 1988, PDF p. 1](https://si.shimano.com/en/pdfs/si/R-36/SI-R-36-000-00-ENG.pdf#page=1), explicit 3–14T front-gear-difference specification |
 
 ## Model and configuration boundaries
 

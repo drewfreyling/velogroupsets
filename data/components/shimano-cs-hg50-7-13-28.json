@@ -3,12 +3,7 @@
   "slug": "cs-hg50-7-13-28",
   "name": "Exage LT 7-speed 13–28T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-lt-m320",
-    "shimano-altus-a10",
-    "shimano-altus-a20",
-    "shimano-altus-c10"
-  ],
+  "groupset_ids": ["shimano-exage-lt-m320", "shimano-altus-a10", "shimano-altus-a20", "shimano-altus-c10"],
   "type": "cassette",
   "model_number": "CS-HG50",
   "weight_g": null,
@@ -39,14 +34,6 @@
     "rear_speeds": 7,
     "sprocket_range": "13–28T",
     "cassette_group": "M",
-    "sprockets_teeth": [
-      13,
-      15,
-      17,
-      19,
-      21,
-      24,
-      28
-    ]
+    "sprockets_teeth": [13, 15, 17, 19, 21, 24, 28]
   }
 }

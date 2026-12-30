@@ -3,11 +3,7 @@
   "slug": "bb-cs11",
   "name": "Altus CT50 square-taper bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-ct50",
-    "shimano-altus-c10",
-    "shimano-altus-c20"
-  ],
+  "groupset_ids": ["shimano-altus-ct50", "shimano-altus-c10", "shimano-altus-c20"],
   "type": "bottom-bracket",
   "model_number": "BB-CS11",
   "weight_g": null,

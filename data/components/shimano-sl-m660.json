@@ -3,9 +3,7 @@
   "slug": "sl-m660",
   "name": "SLX 3×9 Rapidfire Plus shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m660"
-  ],
+  "groupset_ids": ["shimano-slx-m660"],
   "type": "shifters",
   "model_number": "SL-M660",
   "weight_g": 256,

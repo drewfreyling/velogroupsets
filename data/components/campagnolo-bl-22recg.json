@@ -3,10 +3,7 @@
   "slug": "bl-22recg",
   "name": "Record standalone brake lever pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-8-speed",
-    "campagnolo-record-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-8-speed", "campagnolo-record-9-speed"],
   "type": "brake-levers",
   "model_number": "BL-22RECG",
   "weight_g": null,

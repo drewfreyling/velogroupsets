@@ -3,9 +3,7 @@
   "slug": "rd-r3000-gs",
   "name": "Sora rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sora-r3000"
-  ],
+  "groupset_ids": ["shimano-sora-r3000"],
   "type": "rear-derailleur",
   "model_number": "RD-R3000-GS",
   "weight_g": null,

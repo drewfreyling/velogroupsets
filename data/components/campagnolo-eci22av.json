@@ -3,9 +3,7 @@
   "slug": "eci22av",
   "name": "Avanti 8-speed Ergopower lever pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-avanti-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-avanti-8-speed"],
   "type": "shifters",
   "model_number": "ECI22AV",
   "weight_g": null,

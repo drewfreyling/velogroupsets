@@ -3,9 +3,7 @@
   "slug": "705-000",
   "name": "Chorus pedal pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-700"
-  ],
+  "groupset_ids": ["campagnolo-chorus-700"],
   "type": "pedals",
   "model_number": "705/000",
   "weight_g": null,

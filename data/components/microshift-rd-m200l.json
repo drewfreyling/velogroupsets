@@ -3,9 +3,7 @@
   "slug": "rd-m200l",
   "name": "Estes long-cage rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-estes"
-  ],
+  "groupset_ids": ["microshift-estes"],
   "type": "rear-derailleur",
   "model_number": "RD-M200L",
   "weight_g": null,
@@ -24,11 +22,7 @@
   ],
   "specifications": {
     "cage": "Long",
-    "rear_speed_options": [
-      7,
-      8,
-      9
-    ],
+    "rear_speed_options": [7, 8, 9],
     "total_capacity_teeth": null,
     "maximum_sprocket_teeth": 32,
     "minimum_sprocket_teeth": null,

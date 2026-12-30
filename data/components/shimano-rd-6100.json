@@ -3,9 +3,7 @@
   "slug": "rd-6100",
   "name": "600 short-cage rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-original"
-  ],
+  "groupset_ids": ["shimano-600-original"],
   "type": "rear-derailleur",
   "model_number": "RD-6100",
   "weight_g": 235,

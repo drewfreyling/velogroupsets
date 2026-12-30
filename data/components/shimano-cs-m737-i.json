@@ -3,9 +3,7 @@
   "slug": "cs-m737-i",
   "name": "Eight-speed 11–28T IG-compatible cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m739"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m739"],
   "type": "cassette",
   "model_number": "CS-M737-I",
   "weight_g": 256,
@@ -30,16 +28,7 @@
   "specifications": {
     "rear_speeds": 8,
     "sprocket_range": "11–28T",
-    "sprockets_teeth": [
-      11,
-      12,
-      14,
-      16,
-      18,
-      21,
-      24,
-      28
-    ],
+    "sprockets_teeth": [11, 12, 14, 16, 18, 21, 24, 28],
     "cassette_group": "R",
     "chain_compatibility": "IG"
   }

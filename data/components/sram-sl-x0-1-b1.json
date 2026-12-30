@@ -3,9 +3,7 @@
   "slug": "sl-x0-1-b1",
   "name": "X01 Eagle right-hand trigger shifter",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x01-eagle"
-  ],
+  "groupset_ids": ["sram-x01-eagle"],
   "type": "shifters",
   "model_number": "SL-X0-1-B1",
   "weight_g": 143,

@@ -3,9 +3,7 @@
   "slug": "rd-m6250-sgs",
   "name": "Wireless Di2 rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-di2-m6200"
-  ],
+  "groupset_ids": ["shimano-deore-di2-m6200"],
   "type": "rear-derailleur",
   "model_number": "RD-M6250-SGS",
   "weight_g": null,

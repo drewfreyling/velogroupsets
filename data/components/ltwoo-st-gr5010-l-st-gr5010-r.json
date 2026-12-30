@@ -3,9 +3,7 @@
   "slug": "st-gr5010-l-st-gr5010-r",
   "name": "ST-GR5010-L / ST-GR5010-R shifter pair",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-gr7"
-  ],
+  "groupset_ids": ["ltwoo-gr7"],
   "type": "shifters",
   "model_number": "ST-GR5010-L / ST-GR5010-R",
   "weight_g": 475,

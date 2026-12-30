@@ -3,9 +3,7 @@
   "slug": "fd-m382b",
   "name": "Mezzo double clamp front derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-mezzo-8"
-  ],
+  "groupset_ids": ["microshift-mezzo-8"],
   "type": "front-derailleur",
   "model_number": "FD-M382B",
   "weight_g": 167,
@@ -36,10 +34,7 @@
     "capacity_reference_note": "The 2026 manufacturer model table prints capacity as 10–14T alongside a 34–38T top-chainring range, without assigning a capacity to a specific chainring combination. No single maximum front difference is selected.",
     "maximum_chainring_teeth": 38,
     "minimum_large_chainring_teeth": 34,
-    "chainstay_angle_range_degrees": [
-      64,
-      69
-    ],
+    "chainstay_angle_range_degrees": [64, 69],
     "chainline_mm": 48.8,
     "rear_speeds": 8
   }

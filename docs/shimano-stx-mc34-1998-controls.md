@@ -6,15 +6,15 @@ Reviewed on **22 November 2026** from original Shimano manufacturer dealer manua
 
 The [1997 product spread, page 40](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=40) explicitly names STX as an MTB group and illustrates MC34 components. The [specification table, page 44](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=44) supplies exact identities and configurations. The new range uses **1997 documented availability**, rather than an unsupported precise introduction date, and remains separate from MC30, MC31, MC32 and STX RC.
 
-| Type | New models |
-| --- | --- |
-| Rear derailleur | RD-MC34 |
-| Front derailleurs | FD-MC34, FD-MC34-E |
-| Controls | ST-MC34, SL-MC37 |
-| Cranksets | FC-MC34, FC-MC34-B |
-| Bottom brackets | BB-LP26, BB-LP26-E |
-| Hubs | FH-MC32-S, FH-R050, HB-MC32-S |
-| Brakes | BR-MC32-E, BL-MC16 |
+| Type              | New models                    |
+| ----------------- | ----------------------------- |
+| Rear derailleur   | RD-MC34                       |
+| Front derailleurs | FD-MC34, FD-MC34-E            |
+| Controls          | ST-MC34, SL-MC37              |
+| Cranksets         | FC-MC34, FC-MC34-B            |
+| Bottom brackets   | BB-LP26, BB-LP26-E            |
+| Hubs              | FH-MC32-S, FH-R050, HB-MC32-S |
+| Brakes            | BR-MC32-E, BL-MC16            |
 
 RD-MC34's table explicitly lists **7 speeds, 29T total capacity, 30T largest sprocket, 11T smallest sprocket and 20T maximum front difference**. These are the dealer table’s printed values. The subsequent [1997 STI review](shimano-1997-sti.md) finds a conflicting 37T total / 28T largest-sprocket reference in the original service sheet and withholds both disputed fields. The agreed 11T smallest sprocket and 20T front difference remain sourced; no limit is reconstructed from arithmetic.
 
@@ -28,14 +28,14 @@ Existing FD-MC32, ST-MC35, BB-UN52, BB-UN52-E, CS-IG60, HP-MC30 and HP-MC31 gain
 
 The [1998 dealer manual, page 32](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1998_Shimano_Dealer_Sales_Support_Manual.pdf#page=32) defines a **Rapidfire SL Lever Set**, with both triple front and eight-speed rear controls in each model column. Its assembly weights therefore describe complete left/right sets. Combined ST and standalone SL columns are read separately; no individual-side figure is doubled.
 
-| Model | Complete reference | Weight | Outcome |
-| --- | --- | --- | --- |
-| ST-M951 | XTR combined 3×8 shift/brake pair | 337 g | Added |
-| SL-M740 | Deore XT standalone 3×8 shifter pair | 260 g | Added |
-| SL-M739 | Deore XT standalone 3×8 shifter pair | 208 g | Existing null filled |
-| SL-M569 | Deore LX standalone 3×8 shifter pair | 249 g | Added |
-| SL-MC41 | STX RC standalone 3×8 shifter pair | 289 g | Added |
-| BL-M601 | Deore LX V-brake lever pair | 175 g | Added |
+| Model   | Complete reference                   | Weight | Outcome              |
+| ------- | ------------------------------------ | ------ | -------------------- |
+| ST-M951 | XTR combined 3×8 shift/brake pair    | 337 g  | Added                |
+| SL-M740 | Deore XT standalone 3×8 shifter pair | 260 g  | Added                |
+| SL-M739 | Deore XT standalone 3×8 shifter pair | 208 g  | Existing null filled |
+| SL-M569 | Deore LX standalone 3×8 shifter pair | 249 g  | Added                |
+| SL-MC41 | STX RC standalone 3×8 shifter pair   | 289 g  | Added                |
+| BL-M601 | Deore LX V-brake lever pair          | 175 g  | Added                |
 
 The BL-M601 weight row explicitly says **pair**. The standalone SL-M739 figure resolves the blank in the 1997 table without borrowing the already-known 358 g ST-M739 combined-control weight. Cable/housing inclusion is unspecified for these references. These are published assembly totals, not calculated side-weight sums.
 

@@ -3,10 +3,7 @@
   "slug": "cs9-sr115",
   "name": "Super Record eleven-speed cassette (11–25T)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-super-record-11-speed",
-    "campagnolo-super-record-eps-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-super-record-11-speed", "campagnolo-super-record-eps-11-speed"],
   "type": "cassette",
   "model_number": "CS9-SR115",
   "weight_g": 188,

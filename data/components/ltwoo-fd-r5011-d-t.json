@@ -3,9 +3,7 @@
   "slug": "fd-r5011-d-t",
   "name": "FD-R5011-D-T front derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-r9"
-  ],
+  "groupset_ids": ["ltwoo-r9"],
   "type": "front-derailleur",
   "model_number": "FD-R5011-D-T",
   "weight_g": 94,

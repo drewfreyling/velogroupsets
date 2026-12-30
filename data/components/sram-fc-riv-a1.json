@@ -3,9 +3,7 @@
   "slug": "fc-riv-a1",
   "name": "Rival crankset",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-rival-10-speed"
-  ],
+  "groupset_ids": ["sram-rival-10-speed"],
   "type": "crankset",
   "model_number": "FC-RIV-A1",
   "weight_g": null,

@@ -2,13 +2,13 @@
 
 Reviewed on **21 December 2026** against the original manufacturer dealer tables, service instructions and assembly drawings. Five omitted weighted model/configuration records expand the existing 105 5500 inventory. All existing catalogue data, positive weights, identities, memberships and schemas are preserved.
 
-| Model | Weight | Exact weighed reference and sourced limits |
-| --- | ---: | --- |
-| [RD-5501-SS](../data/components/shimano-rd-5501-ss.json) | 228 g | Nine-speed SS; 29T total capacity, 27T largest / 11T smallest sprocket, 14T maximum front difference |
-| [RD-5501-GS](../data/components/shimano-rd-5501-gs.json) | 231 g | Nine-speed GS; 37T total capacity, 27T largest / 11T smallest sprocket, 22T maximum front difference |
-| [FD-5501-F](../data/components/shimano-fd-5501-f.json) | 81 g | Braze-on double, nine rear speeds; 15T front difference, 56T largest chainring, 43.5 mm chainline |
-| [FD-5504-F](../data/components/shimano-fd-5504-f.json) | 89 g | Braze-on triple, nine rear speeds; 22T front difference, 52T largest chainring, 45 mm chainline |
-| [BR-R550](../data/components/shimano-br-r550.json) | 392 g | Complete front/rear cantilever brake pair, factory S70C pads and mounting bolts |
+| Model                                                    | Weight | Exact weighed reference and sourced limits                                                           |
+| -------------------------------------------------------- | -----: | ---------------------------------------------------------------------------------------------------- |
+| [RD-5501-SS](../data/components/shimano-rd-5501-ss.json) |  228 g | Nine-speed SS; 29T total capacity, 27T largest / 11T smallest sprocket, 14T maximum front difference |
+| [RD-5501-GS](../data/components/shimano-rd-5501-gs.json) |  231 g | Nine-speed GS; 37T total capacity, 27T largest / 11T smallest sprocket, 22T maximum front difference |
+| [FD-5501-F](../data/components/shimano-fd-5501-f.json)   |   81 g | Braze-on double, nine rear speeds; 15T front difference, 56T largest chainring, 43.5 mm chainline    |
+| [FD-5504-F](../data/components/shimano-fd-5504-f.json)   |   89 g | Braze-on triple, nine rear speeds; 22T front difference, 52T largest chainring, 45 mm chainline      |
+| [BR-R550](../data/components/shimano-br-r550.json)       |  392 g | Complete front/rear cantilever brake pair, factory S70C pads and mounting bolts                      |
 
 ## Exact dealer-table columns
 

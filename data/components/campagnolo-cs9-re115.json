@@ -3,10 +3,7 @@
   "slug": "cs9-re115",
   "name": "Record eleven-speed cassette (11–25T)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-11-speed",
-    "campagnolo-record-eps-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-11-speed", "campagnolo-record-eps-11-speed"],
   "type": "cassette",
   "model_number": "CS9-RE115",
   "weight_g": 211,

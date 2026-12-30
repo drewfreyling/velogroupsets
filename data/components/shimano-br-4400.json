@@ -3,9 +3,7 @@
   "slug": "br-4400",
   "name": "Tiagra brake calipers (front and rear pair)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4400"
-  ],
+  "groupset_ids": ["shimano-tiagra-4400"],
   "type": "brake-calipers",
   "model_number": "BR-4400",
   "weight_g": 355,

@@ -3,9 +3,7 @@
   "slug": "br-mc33-e",
   "name": "STX RC cantilever brake front/rear pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-rc"
-  ],
+  "groupset_ids": ["shimano-stx-rc"],
   "type": "brake-calipers",
   "model_number": "BR-MC33-E",
   "weight_g": null,

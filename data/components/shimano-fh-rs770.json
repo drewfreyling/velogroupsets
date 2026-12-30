@@ -3,10 +3,7 @@
   "slug": "fh-rs770",
   "name": "Ultegra rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-r8000",
-    "shimano-ultegra-di2-r8050"
-  ],
+  "groupset_ids": ["shimano-ultegra-r8000", "shimano-ultegra-di2-r8050"],
   "type": "rear-hub",
   "model_number": "FH-RS770",
   "weight_g": 302,
@@ -46,11 +43,7 @@
   "specifications": {
     "axle_type": "12 mm E-THRU",
     "over_locknut_dimension_mm": 142,
-    "spoke_hole_options": [
-      28,
-      32,
-      36
-    ],
+    "spoke_hole_options": [28, 32, 36],
     "brake_type": "Center Lock disc brake",
     "flange_distance_mm": 55.7,
     "flange_offset_mm": 7.5,
@@ -58,10 +51,7 @@
     "flange_pitch_circle_diameter_right_mm": 45,
     "flange_outer_diameter_left_mm": 52.8,
     "flange_outer_diameter_right_mm": 53.8,
-    "available_rear_speeds": [
-      10,
-      11
-    ],
+    "available_rear_speeds": [10, 11],
     "rotor_mount": "Center Lock",
     "thru_axle_diameter_mm": 12,
     "rear_speed_note": "The 2021 manufacturer table permits 10-speed use with an additional spacer; no spacer thickness is inferred."

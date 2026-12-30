@@ -3,9 +3,7 @@
   "slug": "cn-ttyp-xx-a1",
   "name": "XX Eagle Transmission Flattop chain",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-xx-eagle-transmission"
-  ],
+  "groupset_ids": ["sram-xx-eagle-transmission"],
   "type": "chain",
   "model_number": "CN-TTYP-XX-A1",
   "weight_g": 247,

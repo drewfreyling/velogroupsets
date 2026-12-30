@@ -3,10 +3,7 @@
   "slug": "sm-bb9000",
   "name": "Dura-Ace bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-9000",
-    "shimano-dura-ace-di2-9070"
-  ],
+  "groupset_ids": ["shimano-dura-ace-9000", "shimano-dura-ace-di2-9070"],
   "type": "bottom-bracket",
   "model_number": "SM-BB9000",
   "weight_g": 65,
@@ -31,10 +28,7 @@
   "specifications": {
     "interface": "HOLLOWTECH II",
     "bottom_bracket_type": "Threaded external cups",
-    "available_shell_widths_mm": [
-      68,
-      70
-    ],
+    "available_shell_widths_mm": [68, 70],
     "adapter_material": "Aluminum",
     "adapter_finish": "Anodized",
     "bearing_type": "Small ball bearings"

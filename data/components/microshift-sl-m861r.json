@@ -3,9 +3,7 @@
   "slug": "sl-m861r",
   "name": "XCD 11 right-hand Xpress+ shifter",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-xcd-11"
-  ],
+  "groupset_ids": ["microshift-xcd-11"],
   "type": "shifters",
   "model_number": "SL-M861R",
   "weight_g": 104,

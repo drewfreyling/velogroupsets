@@ -10,11 +10,11 @@ The [30 December period brake review](shimano-2005-2006-brake-weights.md) fills 
 
 The catalogue distinguishes three assemblies. Existing `brake-calipers` records and URLs remain unchanged for rim brakes. The new types are additive to the v1 API and use the shared component-type schema for search, groupset sections and API labels.
 
-| Type | Assembly | Required identity/configuration, including unknown weights |
-| --- | --- | --- |
-| `disc-brake-caliper` | Caliper only | `weight_basis`: `Single`, `Front`, `Rear` or `Pair`; `actuation`: `Hydraulic` or `Mechanical`; `mount`: `Post mount`, `Flat mount` or `International Standard`; `piston_count`: positive integer or null |
-| `disc-brake-rotor` | One rotor | `weight_basis: "Single"`; positive integer `diameter_mm`; `mount`: `Center Lock` or `6-bolt` |
-| `disc-brake-system` | One complete hydraulic brake | `weight_basis: "Single"`; `actuation: "Hydraulic"`; `position`: `Front` or `Rear`; non-empty `lever_model` and `caliper_model`; `lever_side`: `Left`, `Right` or null; `hose_model`, `hose_length_mm`, `includes_rotor` explicitly present, nullable when unresolved |
+| Type                 | Assembly                     | Required identity/configuration, including unknown weights                                                                                                                                                                                                           |
+| -------------------- | ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `disc-brake-caliper` | Caliper only                 | `weight_basis`: `Single`, `Front`, `Rear` or `Pair`; `actuation`: `Hydraulic` or `Mechanical`; `mount`: `Post mount`, `Flat mount` or `International Standard`; `piston_count`: positive integer or null                                                             |
+| `disc-brake-rotor`   | One rotor                    | `weight_basis: "Single"`; positive integer `diameter_mm`; `mount`: `Center Lock` or `6-bolt`                                                                                                                                                                         |
+| `disc-brake-system`  | One complete hydraulic brake | `weight_basis: "Single"`; `actuation: "Hydraulic"`; `position`: `Front` or `Rear`; non-empty `lever_model` and `caliper_model`; `lever_side`: `Left`, `Right` or null; `hose_model`, `hose_length_mm`, `includes_rotor` explicitly present, nullable when unresolved |
 
 Rotor diameters have distinct IDs/slugs, such as `shimano-rt-mt800-160` and `shimano-rt-mt800-180`, retaining the actual manufacturer model number `RT-MT800`. A shared rotor has one record with multiple documented groupset memberships. Calipers with no documented positional difference have one unpositioned `Single` record with an unknown weight. A sourced weight must identify a front, rear or pair reference, following the existing brake-weight rule. Distinct front/rear assemblies need distinct IDs and the actual manufacturer model code; do not invent a model suffix.
 

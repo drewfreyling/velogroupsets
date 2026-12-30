@@ -3,9 +3,7 @@
   "slug": "fc-ad22",
   "name": "Adamas AX double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-adamas-ax"
-  ],
+  "groupset_ids": ["shimano-adamas-ax"],
   "type": "crankset",
   "model_number": "FC-AD22",
   "weight_g": null,

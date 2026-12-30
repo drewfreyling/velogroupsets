@@ -3,9 +3,7 @@
   "slug": "fd-mc36",
   "name": "STX RC 8-speed front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-rc"
-  ],
+  "groupset_ids": ["shimano-stx-rc"],
   "type": "front-derailleur",
   "model_number": "FD-MC36",
   "weight_g": null,

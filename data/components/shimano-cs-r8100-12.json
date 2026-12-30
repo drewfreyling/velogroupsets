@@ -3,9 +3,7 @@
   "slug": "cs-r8100-12",
   "name": "Ultegra Di2 cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-di2-r8100"
-  ],
+  "groupset_ids": ["shimano-ultegra-di2-r8100"],
   "type": "cassette",
   "model_number": "CS-R8100-12",
   "weight_g": 291,
@@ -35,20 +33,7 @@
   "specifications": {
     "rear_speeds": 12,
     "sprocket_range": "11–30T",
-    "sprockets_teeth": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      19,
-      21,
-      24,
-      27,
-      30
-    ],
+    "sprockets_teeth": [11, 12, 13, 14, 15, 16, 17, 19, 21, 24, 27, 30],
     "cassette_system": "HYPERGLIDE+",
     "chain_compatibility": "HG 12-speed",
     "steel_sprocket_count": 12,

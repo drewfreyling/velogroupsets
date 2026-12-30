@@ -3,9 +3,7 @@
   "slug": "st-4400",
   "name": "Tiagra shift/brake control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4400"
-  ],
+  "groupset_ids": ["shimano-tiagra-4400"],
   "type": "shifters",
   "model_number": "ST-4400",
   "weight_g": 490,
@@ -40,10 +38,7 @@
   "specifications": {
     "rear_speeds": 9,
     "weight_basis": "Pair",
-    "available_front_speeds": [
-      2,
-      3
-    ],
+    "available_front_speeds": [2, 3],
     "control_type": "Dual control",
     "bracket_material": "Engineering Plastic",
     "brake_system": "Super SLR",

@@ -3,9 +3,7 @@
   "slug": "cs-hg30-6",
   "name": "Altus C90 6-speed 11–24T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-c90"
-  ],
+  "groupset_ids": ["shimano-altus-c90"],
   "type": "cassette",
   "model_number": "CS-HG30-6",
   "weight_g": null,

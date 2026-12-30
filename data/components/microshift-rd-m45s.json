@@ -3,9 +3,7 @@
   "slug": "rd-m45s",
   "name": "Mezzo rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-mezzo-8"
-  ],
+  "groupset_ids": ["microshift-mezzo-8"],
   "type": "rear-derailleur",
   "model_number": "RD-M45S",
   "weight_g": 308,
@@ -35,9 +33,6 @@
     "maximum_front_difference_teeth": null,
     "compatibility": "Shimano MTB / trekking; compatibility is separate from groupset membership",
     "cage": "Short",
-    "compatible_rear_speeds": [
-      8,
-      9
-    ]
+    "compatible_rear_speeds": [8, 9]
   }
 }

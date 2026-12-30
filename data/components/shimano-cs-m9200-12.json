@@ -3,9 +3,7 @@
   "slug": "cs-m9200-12",
   "name": "Twelve-speed 10–51T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-di2-m9200"
-  ],
+  "groupset_ids": ["shimano-xtr-di2-m9200"],
   "type": "cassette",
   "model_number": "CS-M9200-12",
   "weight_g": 369,
@@ -30,20 +28,7 @@
   "specifications": {
     "rear_speeds": 12,
     "sprocket_range": "10–51T",
-    "sprockets_teeth": [
-      10,
-      12,
-      14,
-      16,
-      18,
-      21,
-      24,
-      28,
-      33,
-      39,
-      45,
-      51
-    ],
+    "sprockets_teeth": [10, 12, 14, 16, 18, 21, 24, 28, 33, 39, 45, 51],
     "freehub_interface": "MICRO SPLINE",
     "cassette_system": "HYPERGLIDE+",
     "chain_compatibility": "HG 12-speed",

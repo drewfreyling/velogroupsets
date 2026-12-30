@@ -3,9 +3,7 @@
   "slug": "cs-h092-12-25",
   "name": "9-speed 12–25T cassette",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-r9"
-  ],
+  "groupset_ids": ["microshift-r9"],
   "type": "cassette",
   "model_number": "CS-H092",
   "weight_g": 276,
@@ -25,17 +23,7 @@
   "specifications": {
     "rear_speeds": 9,
     "sprocket_range": "12–25T",
-    "sprockets_teeth": [
-      12,
-      13,
-      14,
-      15,
-      17,
-      19,
-      21,
-      23,
-      25
-    ],
+    "sprockets_teeth": [12, 13, 14, 15, 17, 19, 21, 23, 25],
     "finish": "Nickel plated"
   }
 }

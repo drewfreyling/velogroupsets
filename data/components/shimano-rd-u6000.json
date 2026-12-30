@@ -3,9 +3,7 @@
   "slug": "rd-u6000",
   "name": "CUES rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-cues-u6000"
-  ],
+  "groupset_ids": ["shimano-cues-u6000"],
   "type": "rear-derailleur",
   "model_number": "RD-U6000",
   "weight_g": null,
@@ -45,10 +43,7 @@
     "tension_pulley_teeth": 13,
     "compatible_chain": "LINKGLIDE, HG 11-speed",
     "derailleur_technology": "SHIMANO SHADOW RD+",
-    "available_rear_speeds": [
-      10,
-      11
-    ],
+    "available_rear_speeds": [10, 11],
     "reference_configuration": "The 1×11 reference uses an 11–50T cassette. The same named derailleur also serves the documented 1×10 / 11–48T system; the maximum across its supported configurations is not a claim that every cassette works with every shifter."
   }
 }

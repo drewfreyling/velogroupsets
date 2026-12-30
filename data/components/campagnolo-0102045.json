@@ -3,9 +3,7 @@
   "slug": "0102045",
   "name": "Victory rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-victory-269"
-  ],
+  "groupset_ids": ["campagnolo-victory-269"],
   "type": "rear-derailleur",
   "model_number": "0102045",
   "weight_g": null,

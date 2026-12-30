@@ -3,9 +3,7 @@
   "slug": "rd-g7900m",
   "name": "Sword Black 1× rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-sword-black"
-  ],
+  "groupset_ids": ["microshift-sword-black"],
   "type": "rear-derailleur",
   "model_number": "RD-G7900M",
   "weight_g": 344,
@@ -24,10 +22,7 @@
   ],
   "specifications": {
     "front_speeds": 1,
-    "rear_speed_options": [
-      9,
-      10
-    ],
+    "rear_speed_options": [9, 10],
     "cage": "Medium",
     "total_capacity_teeth": 37,
     "maximum_sprocket_teeth": 48,

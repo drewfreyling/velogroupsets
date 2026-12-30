@@ -3,9 +3,7 @@
   "slug": "pd-m650",
   "name": "Deore DX pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-dx-m650"
-  ],
+  "groupset_ids": ["shimano-deore-dx-m650"],
   "type": "pedals",
   "model_number": "PD-M650",
   "weight_g": 385,

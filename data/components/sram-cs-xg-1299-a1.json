@@ -3,9 +3,7 @@
   "slug": "cs-xg-1299-a1",
   "name": "Eagle 10\u201350T cassette, gold",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-xx1-eagle"
-  ],
+  "groupset_ids": ["sram-xx1-eagle"],
   "type": "cassette",
   "model_number": "CS-XG-1299-A1",
   "weight_g": 357,
@@ -30,20 +28,7 @@
   "specifications": {
     "rear_speeds": 12,
     "sprocket_range": "10\u201350T",
-    "sprockets_teeth": [
-      10,
-      12,
-      14,
-      16,
-      18,
-      21,
-      24,
-      28,
-      32,
-      36,
-      42,
-      50
-    ],
+    "sprockets_teeth": [10, 12, 14, 16, 18, 21, 24, 28, 32, 36, 42, 50],
     "freehub_interface": "XD",
     "finish": "Gold",
     "drivetrain_configuration": "1x",

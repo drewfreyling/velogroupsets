@@ -3,11 +3,7 @@
   "slug": "br-r451",
   "name": "Long-reach brake caliper pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4600",
-    "shimano-sora-3500",
-    "shimano-claris-2400"
-  ],
+  "groupset_ids": ["shimano-tiagra-4600", "shimano-sora-3500", "shimano-claris-2400"],
   "type": "brake-calipers",
   "model_number": "BR-R451",
   "weight_g": null,
@@ -46,22 +42,14 @@
     "standard_brake_pads": "R50T2",
     "lever_compatibility": "SUPER SLR",
     "maximum_tyre_size": "32C",
-    "rim_width_range_mm": [
-      19,
-      26
-    ],
+    "rim_width_range_mm": [19, 26],
     "optional_brake_pads": [],
     "cartridge_shoe_holder": false,
     "tyre_guide_bumpers": false,
     "caliper_quick_release_lever": true,
     "shoe_angle_adjustable": true,
     "spring_tension_adjustable": false,
-    "available_front_pivot_nut_lengths_mm": [
-      10.5,
-      12.5,
-      18,
-      27
-    ],
+    "available_front_pivot_nut_lengths_mm": [10.5, 12.5, 18, 27],
     "rear_pivot_nut_length_mm": 10.5
   }
 }

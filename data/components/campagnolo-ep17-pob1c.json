@@ -3,9 +3,7 @@
   "slug": "ep17-pob1c",
   "name": "Potenza eleven-speed Ergopower control pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-potenza-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-potenza-11-speed"],
   "type": "shifters",
   "model_number": "EP17-POB1C",
   "weight_g": 370,

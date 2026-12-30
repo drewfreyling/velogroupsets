@@ -3,9 +3,7 @@
   "slug": "sl-t800-8w",
   "name": "SL-T800-8W shift controls",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-t3"
-  ],
+  "groupset_ids": ["ltwoo-t3"],
   "type": "shifters",
   "model_number": "SL-T800-8W",
   "weight_g": 126,

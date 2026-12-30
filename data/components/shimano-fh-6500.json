@@ -3,9 +3,7 @@
   "slug": "fh-6500",
   "name": "Ultegra nine-speed rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6500"
-  ],
+  "groupset_ids": ["shimano-ultegra-6500"],
   "type": "rear-hub",
   "model_number": "FH-6500",
   "weight_g": 346,

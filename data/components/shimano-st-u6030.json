@@ -3,9 +3,7 @@
   "slug": "st-u6030",
   "name": "CUES Drop Bar shifters pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-cues-drop-bar-u6030"
-  ],
+  "groupset_ids": ["shimano-cues-drop-bar-u6030"],
   "type": "shifters",
   "model_number": "ST-U6030",
   "weight_g": null,
@@ -31,17 +29,11 @@
     "weight_basis": "Pair",
     "rear_speed_options": "10 or 11; match the right-hand lever variant",
     "front_speeds": 2,
-    "rear_speeds": [
-      10,
-      11
-    ],
+    "rear_speeds": [10, 11],
     "control_type": "Dual control",
     "reach_adjustable": true,
     "bracket_material": "Engineering composite",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "shift_outer_casing_lever": "OT-SP41",
     "maximum_multiple_rear_shifts": 2,
     "left_model": "ST-U6030-L",

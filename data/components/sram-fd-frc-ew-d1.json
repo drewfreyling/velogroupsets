@@ -3,9 +3,7 @@
   "slug": "fd-frc-ew-d1",
   "name": "Force eTap AXS Wide front derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-force-etap-axs-d1"
-  ],
+  "groupset_ids": ["sram-force-etap-axs-d1"],
   "type": "front-derailleur",
   "model_number": "FD-FRC-EW-D1",
   "weight_g": 156,
@@ -46,9 +44,6 @@
     "front_derailleur_technology": "Road-Yaw",
     "chain_technology": "Road Flattop D1/E1",
     "shifting_protocol": "AXS",
-    "chainstay_angle_range_degrees": [
-      61,
-      66
-    ]
+    "chainstay_angle_range_degrees": [61, 66]
   }
 }

@@ -3,9 +3,7 @@
   "slug": "br-m352",
   "name": "Exage 400LX short-frame rear cantilever brake",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-400lx-m400"
-  ],
+  "groupset_ids": ["shimano-exage-400lx-m400"],
   "type": "brake-calipers",
   "model_number": "BR-M352",
   "weight_g": null,

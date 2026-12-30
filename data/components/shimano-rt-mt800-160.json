@@ -3,10 +3,7 @@
   "slug": "rt-mt800-160",
   "name": "RT-MT800 160 mm rotor",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8100",
-    "shimano-deore-xt-m8000"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8100", "shimano-deore-xt-m8000"],
   "type": "disc-brake-rotor",
   "model_number": "RT-MT800",
   "weight_g": 108,

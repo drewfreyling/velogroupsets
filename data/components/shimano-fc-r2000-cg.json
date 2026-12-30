@@ -3,9 +3,7 @@
   "slug": "fc-r2000-cg",
   "name": "Claris double crankset with chain guard",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-claris-r2000"
-  ],
+  "groupset_ids": ["shimano-claris-r2000"],
   "type": "crankset",
   "model_number": "FC-R2000-CG",
   "weight_g": null,
@@ -35,23 +33,14 @@
   "specifications": {
     "front_speeds": 2,
     "rear_speeds": 8,
-    "chainrings_teeth": [
-      50,
-      34
-    ],
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      175
-    ],
+    "chainrings_teeth": [50, 34],
+    "available_crank_lengths_mm": [165, 170, 175],
     "chainline_mm": 43.5,
     "q_factor_mm": 150,
     "compatible_chain": "HG 8-speed",
     "chainring_spider_arms": 4,
     "chain_guard_included": true,
     "bolt_circle_diameter_mm": 110,
-    "available_chainring_combinations": [
-      "50/34T"
-    ]
+    "available_chainring_combinations": ["50/34T"]
   }
 }

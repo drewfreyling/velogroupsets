@@ -3,10 +3,7 @@
   "slug": "pg-1030",
   "name": "PG-1030 ten-speed 11–36T cassette",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x5-10-speed",
-    "sram-gx-2x10"
-  ],
+  "groupset_ids": ["sram-x5-10-speed", "sram-gx-2x10"],
   "type": "cassette",
   "model_number": "PG-1030",
   "weight_g": 395,

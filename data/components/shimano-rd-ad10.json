@@ -3,9 +3,7 @@
   "slug": "rd-ad10",
   "name": "Adamas AX rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-adamas-ax"
-  ],
+  "groupset_ids": ["shimano-adamas-ax"],
   "type": "rear-derailleur",
   "model_number": "RD-AD10",
   "weight_g": 283,

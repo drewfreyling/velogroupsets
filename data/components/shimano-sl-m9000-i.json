@@ -3,9 +3,7 @@
   "slug": "sl-m9000-i",
   "name": "XTR I-spec II shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9000"
-  ],
+  "groupset_ids": ["shimano-xtr-m9000"],
   "type": "shifters",
   "model_number": "SL-M9000-I",
   "weight_g": 205,
@@ -25,11 +23,7 @@
   "specifications": {
     "weight_basis": "Pair",
     "rear_speeds": 11,
-    "available_front_speeds": [
-      1,
-      2,
-      3
-    ],
+    "available_front_speeds": [1, 2, 3],
     "mounting_system": "I-spec II"
   }
 }

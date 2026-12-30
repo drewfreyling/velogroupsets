@@ -3,9 +3,7 @@
   "slug": "cn-7901",
   "name": "Dura-Ace ten-speed chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7900"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7900"],
   "type": "chain",
   "model_number": "CN-7901",
   "weight_g": 252,

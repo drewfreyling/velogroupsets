@@ -3,9 +3,7 @@
   "slug": "fc-01csor",
   "name": "Record OR CD triple crankset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-or-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-or-8-speed"],
   "type": "crankset",
   "model_number": "FC-01CSOR",
   "weight_g": null,
@@ -21,10 +19,7 @@
   "specifications": {
     "front_speeds": 3,
     "rear_speeds": 8,
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
+    "available_crank_lengths_mm": [170, 175],
     "chainring_mount": "CD cassette-type system",
     "bcd_reference_note": "Manufacturer specifies a CD cassette-type ring system; no numeric BCD is provided in the reviewed plate.",
     "crank_arm_material": "Heat-forged aeronautical alloy",

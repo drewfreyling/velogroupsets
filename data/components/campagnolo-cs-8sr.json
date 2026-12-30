@@ -3,10 +3,7 @@
   "slug": "cs-8sr",
   "name": "Super Record aluminum eight-speed cassette",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-or-8-speed",
-    "campagnolo-icarus-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-or-8-speed", "campagnolo-icarus-8-speed"],
   "type": "cassette",
   "model_number": "CS-8SR",
   "weight_g": null,
@@ -27,16 +24,7 @@
   "specifications": {
     "rear_speeds": 8,
     "sprocket_range": "13–23T",
-    "sprockets_teeth": [
-      13,
-      14,
-      15,
-      16,
-      17,
-      19,
-      21,
-      23
-    ],
+    "sprockets_teeth": [13, 14, 15, 16, 17, 19, 21, 23],
     "material": "Aluminum-alloy sprockets",
     "available_sprocket_combinations": [
       "13/14/15/16/17/18/19/21T",

@@ -3,9 +3,7 @@
   "slug": "br-m560",
   "name": "Deore LX M-arm cantilever brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m560"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m560"],
   "type": "brake-calipers",
   "model_number": "BR-M560",
   "weight_g": 360,

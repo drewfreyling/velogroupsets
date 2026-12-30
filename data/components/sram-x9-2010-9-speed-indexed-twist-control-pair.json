@@ -3,9 +3,7 @@
   "slug": "x9-2010-9-speed-indexed-twist-control-pair",
   "name": "X-9 2010 Shorty indexed 3×9 twist-shifter pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x9-9-speed"
-  ],
+  "groupset_ids": ["sram-x9-9-speed"],
   "type": "shifters",
   "model_number": "X-9",
   "weight_g": 195,

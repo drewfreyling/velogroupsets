@@ -3,10 +3,7 @@
   "slug": "fc-11ra3",
   "name": "Racing Triple crankset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-racing-triple-9-speed",
-    "campagnolo-athena-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-racing-triple-9-speed", "campagnolo-athena-9-speed"],
   "type": "crankset",
   "model_number": "FC-11RA3",
   "weight_g": 735,
@@ -31,11 +28,7 @@
   "specifications": {
     "front_speeds": 3,
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      42,
-      30
-    ],
+    "chainrings_teeth": [52, 42, 30],
     "includes_bottom_bracket": false
   }
 }

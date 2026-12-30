@@ -3,9 +3,7 @@
   "slug": "fd-a050",
   "name": "Road front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-a050"
-  ],
+  "groupset_ids": ["shimano-a050"],
   "type": "front-derailleur",
   "model_number": "FD-A050",
   "weight_g": null,

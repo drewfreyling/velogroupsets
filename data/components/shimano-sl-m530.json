@@ -3,9 +3,7 @@
   "slug": "sl-m530",
   "name": "SL-M530 control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m530"
-  ],
+  "groupset_ids": ["shimano-deore-m530"],
   "type": "shifters",
   "model_number": "SL-M530",
   "weight_g": null,

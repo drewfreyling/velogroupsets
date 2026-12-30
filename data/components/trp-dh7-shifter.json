@@ -3,9 +3,7 @@
   "slug": "dh7-shifter",
   "name": "DH7 right-hand shifter",
   "manufacturer_id": "trp",
-  "groupset_ids": [
-    "trp-dh7"
-  ],
+  "groupset_ids": ["trp-dh7"],
   "type": "shifters",
   "model_number": "DH7",
   "weight_g": 120,

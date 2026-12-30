@@ -3,9 +3,7 @@
   "slug": "fc17-po062",
   "name": "Potenza eleven-speed 170 mm crankset (52/36T)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-potenza-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-potenza-11-speed"],
   "type": "crankset",
   "model_number": "FC17-PO062",
   "weight_g": null,
@@ -31,14 +29,8 @@
     "reference_edition": "2017 assembly-code table; not necessarily original launch equipment",
     "rear_speeds": 11,
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      36
-    ],
-    "bolt_circle_diameters_mm": [
-      145,
-      112
-    ],
+    "chainrings_teeth": [52, 36],
+    "bolt_circle_diameters_mm": [145, 112],
     "front_speeds": 2,
     "chainline_mm": 43.5
   }

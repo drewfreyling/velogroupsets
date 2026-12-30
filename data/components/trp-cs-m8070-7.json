@@ -3,9 +3,7 @@
   "slug": "cs-m8070-7",
   "name": "EVO 7 cassette",
   "manufacturer_id": "trp",
-  "groupset_ids": [
-    "trp-evo-7"
-  ],
+  "groupset_ids": ["trp-evo-7"],
   "type": "cassette",
   "model_number": "CS-M8070-7",
   "weight_g": 240,
@@ -30,15 +28,7 @@
   "specifications": {
     "rear_speeds": 7,
     "sprocket_range": "11–24T",
-    "sprockets_teeth": [
-      11,
-      13,
-      15,
-      17,
-      19,
-      21,
-      24
-    ],
+    "sprockets_teeth": [11, 13, 15, 17, 19, 21, 24],
     "freehub_interface": "HG"
   }
 }

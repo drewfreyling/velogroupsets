@@ -3,9 +3,7 @@
   "slug": "hb-m563",
   "name": "HB-M563 front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m560"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m560"],
   "type": "front-hub",
   "model_number": "HB-M563",
   "weight_g": null,

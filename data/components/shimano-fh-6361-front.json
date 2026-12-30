@@ -3,9 +3,7 @@
   "slug": "fh-6361-front",
   "name": "600 AX front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ax-6300"
-  ],
+  "groupset_ids": ["shimano-600-ax-6300"],
   "type": "front-hub",
   "model_number": "FH-6361",
   "weight_g": null,

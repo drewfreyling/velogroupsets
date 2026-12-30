@@ -4,13 +4,13 @@ Reviewed on **20 December 2026** against original manufacturer catalogues and Sh
 
 ## Added weights
 
-| Model | Weight | Reference configuration | Manufacturer publication |
-| --- | ---: | --- | --- |
-| [SL-7200](../data/components/shimano-sl-7200.json) | 57 g | Complete left/right friction downtube pair, band mount, 1⅛-inch / 28.575 mm clamp | [June 1984 catalogue, PDF p. 53 / printed p. 52](https://drive.google.com/file/d/1sLOMGjcPBzkKLw70IicwaOOS7qI4zAAn/view) |
-| [SL-7700](../data/components/shimano-sl-7700.json) | 76 g | Complete left/right braze-on downtube pair, nine-speed rear, double/triple front | [2009 TSS, PDF/printed p. 217](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=217) |
-| [SL-7800](../data/components/shimano-sl-7800.json) | 76 g | Complete left/right braze-on downtube pair, ten-speed rear, double/triple front | [2008 Trade Support Manual, PDF/printed p. 200](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=200) |
-| [SL-BS78](../data/components/shimano-sl-bs78.json) | 178 g | Complete left/right bar-end pair, ten-speed rear, double/triple front | Same 2008 page |
-| [FH-M805](../data/components/shimano-fh-m805.json) | 526 g | Saint rear freehub, 150 mm O.L.D., 12 mm through axle, eight/nine speeds; axle and quick release excluded | [2006 TSS, PDF/printed p. 186](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=186) |
+| Model                                              | Weight | Reference configuration                                                                                   | Manufacturer publication                                                                                                                                                  |
+| -------------------------------------------------- | -----: | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [SL-7200](../data/components/shimano-sl-7200.json) |   57 g | Complete left/right friction downtube pair, band mount, 1⅛-inch / 28.575 mm clamp                         | [June 1984 catalogue, PDF p. 53 / printed p. 52](https://drive.google.com/file/d/1sLOMGjcPBzkKLw70IicwaOOS7qI4zAAn/view)                                                  |
+| [SL-7700](../data/components/shimano-sl-7700.json) |   76 g | Complete left/right braze-on downtube pair, nine-speed rear, double/triple front                          | [2009 TSS, PDF/printed p. 217](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=217)            |
+| [SL-7800](../data/components/shimano-sl-7800.json) |   76 g | Complete left/right braze-on downtube pair, ten-speed rear, double/triple front                           | [2008 Trade Support Manual, PDF/printed p. 200](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=200) |
+| [SL-BS78](../data/components/shimano-sl-bs78.json) |  178 g | Complete left/right bar-end pair, ten-speed rear, double/triple front                                     | Same 2008 page                                                                                                                                                            |
+| [FH-M805](../data/components/shimano-fh-m805.json) |  526 g | Saint rear freehub, 150 mm O.L.D., 12 mm through axle, eight/nine speeds; axle and quick release excluded | [2006 TSS, PDF/printed p. 186](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=186)            |
 
 ## Shifter set references
 

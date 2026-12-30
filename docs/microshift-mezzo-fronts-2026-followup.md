@@ -6,12 +6,12 @@ This review uses the original [2026 manufacturer catalogue](https://www.microshi
 
 The exact model rows on **PDF spread 15 / printed page 25** establish the following references. Every listed weight identifies a **34.9 mm band clamp** and **dual-pull** routing.
 
-| Model | Rear speeds | Weight | Largest-chainring range | Chainstay angle |
-| --- | --- | ---: | --- | --- |
-| [FD-T382](../data/components/microshift-fd-t382.json) | 8 | 170 g | 44–48T | 63–68° |
-| [FD-M382B](../data/components/microshift-fd-m382b.json) | 8 | 167 g | 34–38T | 64–69° |
-| [FD-M282](../data/components/microshift-fd-m282.json) | 8 | 141 g | 34–38T | 64–69° |
-| [FD-T202](../data/components/microshift-fd-t202.json) | 7/8 | 140 g | 40–46T | 63–68° |
+| Model                                                   | Rear speeds | Weight | Largest-chainring range | Chainstay angle |
+| ------------------------------------------------------- | ----------- | -----: | ----------------------- | --------------- |
+| [FD-T382](../data/components/microshift-fd-t382.json)   | 8           |  170 g | 44–48T                  | 63–68°          |
+| [FD-M382B](../data/components/microshift-fd-m382b.json) | 8           |  167 g | 34–38T                  | 64–69°          |
+| [FD-M282](../data/components/microshift-fd-m282.json)   | 8           |  141 g | 34–38T                  | 64–69°          |
+| [FD-T202](../data/components/microshift-fd-t202.json)   | 7/8         |  140 g | 40–46T                  | 63–68°          |
 
 The catalogue explicitly places these models in Mezzo. Each supports an eight-speed configuration and joins the existing Mezzo 8 entry. FD-T202 retains its broader seven/eight-speed reference in `rear_speed_options`, without inventing another physical model. No direct-mount or reducer configuration is substituted for the weighed clamp model.
 

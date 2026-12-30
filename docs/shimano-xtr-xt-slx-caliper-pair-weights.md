@@ -2,12 +2,12 @@
 
 Reviewed on **30 December 2026**. Four missing hydraulic-caliper models gain manufacturer-listed front/rear pair weights. The existing schema is sufficient; all earlier catalogue data is preserved. Totals become **367 groupsets and 3,234 components**.
 
-| Component | Factory pad reference | Pair weight | Manufacturer weight source |
-| --- | --- | ---: | --- |
-| [BR-M985](../data/components/shimano-br-m985.json) | Resin, without radiator fins | 190 g | [2013–2014 specifications v1.8, PDF p. 35 / printed p. 32](https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=35) |
-| [BR-M987](../data/components/shimano-br-m987.json) | Resin, without radiator fins | 186 g | [2013–2014 specifications v1.8, PDF p. 35 / printed p. 32](https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=35) |
-| [BR-M785](../data/components/shimano-br-m785.json) | Resin, with radiator fins | 262 g | [2013–2014 specifications v1.8, PDF p. 35 / printed p. 32](https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=35) |
-| [BR-M666](../data/components/shimano-br-m666.json) | Resin, with radiator fins | 260 g | [2012 Trade Sales Manual, PDF/printed p. 251](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=251) |
+| Component                                          | Factory pad reference        | Pair weight | Manufacturer weight source                                                                                                                                                    |
+| -------------------------------------------------- | ---------------------------- | ----------: | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [BR-M985](../data/components/shimano-br-m985.json) | Resin, without radiator fins |       190 g | [2013–2014 specifications v1.8, PDF p. 35 / printed p. 32](https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=35)                 |
+| [BR-M987](../data/components/shimano-br-m987.json) | Resin, without radiator fins |       186 g | [2013–2014 specifications v1.8, PDF p. 35 / printed p. 32](https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=35)                 |
+| [BR-M785](../data/components/shimano-br-m785.json) | Resin, with radiator fins    |       262 g | [2013–2014 specifications v1.8, PDF p. 35 / printed p. 32](https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=35)                 |
+| [BR-M666](../data/components/shimano-br-m666.json) | Resin, with radiator fins    |       260 g | [2012 Trade Sales Manual, PDF/printed p. 251](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=251) |
 
 ## Weight configurations and editions
 

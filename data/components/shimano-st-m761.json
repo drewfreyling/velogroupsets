@@ -3,9 +3,7 @@
   "slug": "st-m761",
   "name": "Deore XT 3×9 combined shift/brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m760"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m760"],
   "type": "shifters",
   "model_number": "ST-M761",
   "weight_g": 440,

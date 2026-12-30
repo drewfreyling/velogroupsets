@@ -3,9 +3,7 @@
   "slug": "gx-2x10-high-direct-mount-front-derailleur",
   "name": "GX 2×10 high direct-mount front derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-gx-2x10"
-  ],
+  "groupset_ids": ["sram-gx-2x10"],
   "type": "front-derailleur",
   "model_number": "GX 10-speed",
   "weight_g": null,

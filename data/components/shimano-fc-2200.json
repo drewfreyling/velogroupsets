@@ -3,9 +3,7 @@
   "slug": "fc-2200",
   "name": "Road crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-2200"
-  ],
+  "groupset_ids": ["shimano-2200"],
   "type": "crankset",
   "model_number": "FC-2200",
   "weight_g": null,
@@ -35,10 +33,7 @@
   "specifications": {
     "rear_speeds": 8,
     "bolt_circle_diameter_mm": 130,
-    "available_chainring_combinations": [
-      "52/39T",
-      "50/39T"
-    ],
+    "available_chainring_combinations": ["52/39T", "50/39T"],
     "compatible_chain": "HG",
     "front_speeds": 2
   }

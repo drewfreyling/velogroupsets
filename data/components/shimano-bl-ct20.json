@@ -3,9 +3,7 @@
   "slug": "bl-ct20",
   "name": "Altus C20 standalone brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-c20"
-  ],
+  "groupset_ids": ["shimano-altus-c20"],
   "type": "brake-levers",
   "model_number": "BL-CT20",
   "weight_g": null,

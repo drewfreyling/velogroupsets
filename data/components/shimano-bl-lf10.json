@@ -3,9 +3,7 @@
   "slug": "bl-lf10",
   "name": "LF brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-standard-components-1982"
-  ],
+  "groupset_ids": ["shimano-standard-components-1982"],
   "type": "brake-levers",
   "model_number": "BL-LF10",
   "weight_g": 200,

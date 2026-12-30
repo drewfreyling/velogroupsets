@@ -3,9 +3,7 @@
   "slug": "cs-m771-10-11-32",
   "name": "Deore XT 10-speed 11–32T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m780"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m780"],
   "type": "cassette",
   "model_number": "CS-M771-10",
   "weight_g": 294,
@@ -36,17 +34,6 @@
     "lockring_material": "Aluminum",
     "aluminum_spider_count": 2,
     "freehub_interface": "HG spline M",
-    "sprockets_teeth": [
-      11,
-      12,
-      14,
-      16,
-      18,
-      20,
-      22,
-      25,
-      28,
-      32
-    ]
+    "sprockets_teeth": [11, 12, 14, 16, 18, 20, 22, 25, 28, 32]
   }
 }

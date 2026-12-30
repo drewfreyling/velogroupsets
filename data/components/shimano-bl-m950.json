@@ -3,9 +3,7 @@
   "slug": "bl-m950",
   "name": "XTR V-Brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m950"
-  ],
+  "groupset_ids": ["shimano-xtr-m950"],
   "type": "brake-levers",
   "model_number": "BL-M950",
   "weight_g": 166,

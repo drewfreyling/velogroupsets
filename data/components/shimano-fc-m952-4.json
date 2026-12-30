@@ -3,9 +3,7 @@
   "slug": "fc-m952-4",
   "name": "XTR four-arm triple crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m950"
-  ],
+  "groupset_ids": ["shimano-xtr-m950"],
   "type": "crankset",
   "model_number": "FC-M952-4",
   "weight_g": 685,
@@ -29,16 +27,9 @@
   ],
   "specifications": {
     "crank_length_mm": 175,
-    "chainrings_teeth": [
-      46,
-      34,
-      24
-    ],
+    "chainrings_teeth": [46, 34, 24],
     "includes_bottom_bracket": false,
-    "bolt_circle_diameters_mm": [
-      112,
-      68
-    ],
+    "bolt_circle_diameters_mm": [112, 68],
     "front_speeds": 3
   }
 }

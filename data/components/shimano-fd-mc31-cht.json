@@ -3,9 +3,7 @@
   "slug": "fd-mc31-cht",
   "name": "STX Special Edition front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-special-edition-mc31"
-  ],
+  "groupset_ids": ["shimano-stx-special-edition-mc31"],
   "type": "front-derailleur",
   "model_number": "FD-MC31-CHT",
   "weight_g": null,

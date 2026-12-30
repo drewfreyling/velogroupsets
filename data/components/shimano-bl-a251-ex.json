@@ -3,9 +3,7 @@
   "slug": "bl-a251-ex",
   "name": "Exage Motion brake lever pair with auxiliary extension levers",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-motion"
-  ],
+  "groupset_ids": ["shimano-exage-motion"],
   "type": "brake-levers",
   "model_number": "BL-A251-EX",
   "weight_g": null,

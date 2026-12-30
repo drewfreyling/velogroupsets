@@ -12,36 +12,36 @@ Dates identify documented introduction or availability, rather than an inferred 
 
 The group `model_number` fields identify the system/generation: 10-speed, 22, 11-speed, D1, D2 or E1. They are not invented complete-kit part numbers. Component `model_number` fields use the actual SRAM Model IDs. A SRAM aftermarket groupset kit can exclude cranks, cassette and bottom bracket; the catalogue describes the documented component range rather than promising the contents of a particular box.
 
-| Groupset | Start year | Date source |
-| --- | --- | --- |
-| Force 10-speed | 2006 | [SRAM company history: road launches in 2006/2007, Force CX1 in 2014, RED eTap in 2015 and AXS in 2019/2021](https://www.sram.com/en/company/about/history) |
-| Rival 10-speed | 2006 | [SRAM company history: road launches in 2006/2007, Force CX1 in 2014, RED eTap in 2015 and AXS in 2019/2021](https://www.sram.com/en/company/about/history) |
-| RED 10-speed | 2007 | [SRAM company history: road launches in 2006/2007, Force CX1 in 2014, RED eTap in 2015 and AXS in 2019/2021](https://www.sram.com/en/company/about/history) |
-| Apex 10-speed | 2010 | [SRAM Apex launch presentation, reported 16 April 2010; PG-1050 cassette](https://bicycleretailer.com/north-america/2010/04/16/sram-abuzz-over-2011-products) |
-| RED B1 (10-speed) | 2012 | [SRAM RED launch announcement, 1 February 2012](https://bicycleretailer.com/product-tech/2012/02/01/sram-releases-new-red-group-details) |
-| Force 22 | 2013 | [Cyclingnews launch report, 15 April 2013: SRAM RED 22 and Force 22](https://www.cyclingnews.com/features/sram-unveils-its-red-22-11-speed-hydraulic-mechanical-group/) |
-| RED 22 | 2013 | [Cyclingnews launch report, 15 April 2013: SRAM RED 22 and Force 22](https://www.cyclingnews.com/features/sram-unveils-its-red-22-11-speed-hydraulic-mechanical-group/) |
-| Force 1 11-speed | 2014 | [SRAM company history: road launches in 2006/2007, Force CX1 in 2014, RED eTap in 2015 and AXS in 2019/2021](https://www.sram.com/en/company/about/history) |
-| Rival 22 | 2014 | [Rival 22 launch report, 20 June 2014](https://www.cyclingweekly.com/news/product-news/sram-launches-11-speed-rival-22-drivetrain-127458) |
-| RED eTap 11-speed | 2015 | [SRAM company history: road launches in 2006/2007, Force CX1 in 2014, RED eTap in 2015 and AXS in 2019/2021](https://www.sram.com/en/company/about/history) |
-| Rival 1 11-speed | 2015 | [SRAM Force 1 and Rival 1 launch report, 1 May 2015; original CX1 launch in March 2014](https://www.triathlete.com/gear/bike/sram-now-offering-1x11-drivetrains-for-all-applications/?scope=anon) |
-| Apex 1 11-speed | 2016 | [SRAM Apex 1 launch report, 26 February 2016](https://www.bikeradar.com/news/sram-apex-1-brings-1x-road-to-affordable-level) |
-| Force eTap AXS D1 | 2019 | [SRAM Force eTap AXS launch report, 3 April 2019](https://www.cyclingnews.com/news/sram-launches-force-etap-axs-groupset/) |
-| RED eTap AXS D1 | 2019 | [SRAM company history: road launches in 2006/2007, Force CX1 in 2014, RED eTap in 2015 and AXS in 2019/2021](https://www.sram.com/en/company/about/history) |
-| Force XPLR eTap AXS D1 | 2021 | [Cyclingnews XPLR launch report, 10 August 2021: RED/Force/Rival rear derailleurs, shared controls and XG-1271/XG-1251 cassettes](https://www.cyclingnews.com/news/sram-zipp-and-rockshox-combine-to-create-xplr-a-new-gravel-component-range/) |
-| RED XPLR eTap AXS D1 | 2021 | [Cyclingnews XPLR launch report, 10 August 2021: RED/Force/Rival rear derailleurs, shared controls and XG-1271/XG-1251 cassettes](https://www.cyclingnews.com/news/sram-zipp-and-rockshox-combine-to-create-xplr-a-new-gravel-component-range/) |
-| Rival XPLR eTap AXS D1 | 2021 | [Cyclingnews XPLR launch report, 10 August 2021: RED/Force/Rival rear derailleurs, shared controls and XG-1271/XG-1251 cassettes](https://www.cyclingnews.com/news/sram-zipp-and-rockshox-combine-to-create-xplr-a-new-gravel-component-range/) |
-| Rival eTap AXS D1 | 2021 | [SRAM company history: road launches in 2006/2007, Force CX1 in 2014, RED eTap in 2015 and AXS in 2019/2021](https://www.sram.com/en/company/about/history) |
-| Apex XPLR D1 | 2023 | [Cyclingnews Apex launch report, 15 June 2023: 12-speed mechanical and AXS options](https://www.cyclingnews.com/news/sram-extends-12-speed-electronic-shifting-to-its-fourth-tier-axs-groupset/) |
-| Apex XPLR AXS D1 | 2023 | [Cyclingnews Apex launch report, 15 June 2023: 12-speed mechanical and AXS options](https://www.cyclingnews.com/news/sram-extends-12-speed-electronic-shifting-to-its-fourth-tier-axs-groupset/) |
-| Force AXS D2 | 2023 | [Cyclingnews Force AXS launch report, 1 March 2023](https://www.cyclingnews.com/news/sram-overhauls-force-with-new-look-new-shifters-and-an-integrated-power-meter/) |
-| Force XPLR AXS D2 | 2023 | [Cyclingnews Force AXS launch report, 1 March 2023](https://www.cyclingnews.com/news/sram-overhauls-force-with-new-look-new-shifters-and-an-integrated-power-meter/) |
-| RED AXS E1 | 2024 | [Cyclingnews RED AXS launch report, 15 May 2024](https://www.cyclingnews.com/news/new-sram-red-groupset-lightest-ever-with-faster-shifting-but-theres-one-thing-we-just-dont-understand/) |
-| RED XPLR AXS E1 | 2024 | [SRAM RED XPLR AXS product availability: 1 August 2024; XG-1391 cassette and shared RED AXS controls](https://support.sram.com/hc/en-us/articles/27120409998235-What-parts-are-available-with-the-SRAM-RED-XPLR-AXS-product-line-When-will-they-be-available) |
-| Force AXS E1 | 2025 | [SRAM Force AXS product availability: 17 June 2025](https://support.sram.com/hc/en-us/articles/36351108594331-What-parts-are-available-with-the-Force-AXS-product-line-When-will-they-be-available) |
-| Force XPLR AXS E1 | 2025 | [SRAM Force XPLR AXS product availability: 17 June 2025; XG-1371 cassette and shared Force AXS controls](https://support.sram.com/hc/en-us/articles/36350528178331-What-parts-are-available-with-the-Force-XPLR-AXS-product-line-When-will-they-be-available) |
-| Rival AXS E1 | 2025 | [SRAM Rival AXS product availability: 17 June 2025](https://support.sram.com/hc/en-us/articles/36350045647515-What-parts-are-available-with-the-Rival-AXS-product-line-When-will-they-be-available) |
-| Rival XPLR AXS E1 | 2025 | [SRAM Rival XPLR AXS product availability: 17 June 2025; XG-1351 cassette and shared Rival AXS controls](https://support.sram.com/hc/en-us/articles/36348635440155-What-parts-are-available-with-the-Rival-XPLR-AXS-product-line-When-will-they-be-available) |
+| Groupset               | Start year | Date source                                                                                                                                                                                                                                                   |
+| ---------------------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Force 10-speed         | 2006       | [SRAM company history: road launches in 2006/2007, Force CX1 in 2014, RED eTap in 2015 and AXS in 2019/2021](https://www.sram.com/en/company/about/history)                                                                                                   |
+| Rival 10-speed         | 2006       | [SRAM company history: road launches in 2006/2007, Force CX1 in 2014, RED eTap in 2015 and AXS in 2019/2021](https://www.sram.com/en/company/about/history)                                                                                                   |
+| RED 10-speed           | 2007       | [SRAM company history: road launches in 2006/2007, Force CX1 in 2014, RED eTap in 2015 and AXS in 2019/2021](https://www.sram.com/en/company/about/history)                                                                                                   |
+| Apex 10-speed          | 2010       | [SRAM Apex launch presentation, reported 16 April 2010; PG-1050 cassette](https://bicycleretailer.com/north-america/2010/04/16/sram-abuzz-over-2011-products)                                                                                                 |
+| RED B1 (10-speed)      | 2012       | [SRAM RED launch announcement, 1 February 2012](https://bicycleretailer.com/product-tech/2012/02/01/sram-releases-new-red-group-details)                                                                                                                      |
+| Force 22               | 2013       | [Cyclingnews launch report, 15 April 2013: SRAM RED 22 and Force 22](https://www.cyclingnews.com/features/sram-unveils-its-red-22-11-speed-hydraulic-mechanical-group/)                                                                                       |
+| RED 22                 | 2013       | [Cyclingnews launch report, 15 April 2013: SRAM RED 22 and Force 22](https://www.cyclingnews.com/features/sram-unveils-its-red-22-11-speed-hydraulic-mechanical-group/)                                                                                       |
+| Force 1 11-speed       | 2014       | [SRAM company history: road launches in 2006/2007, Force CX1 in 2014, RED eTap in 2015 and AXS in 2019/2021](https://www.sram.com/en/company/about/history)                                                                                                   |
+| Rival 22               | 2014       | [Rival 22 launch report, 20 June 2014](https://www.cyclingweekly.com/news/product-news/sram-launches-11-speed-rival-22-drivetrain-127458)                                                                                                                     |
+| RED eTap 11-speed      | 2015       | [SRAM company history: road launches in 2006/2007, Force CX1 in 2014, RED eTap in 2015 and AXS in 2019/2021](https://www.sram.com/en/company/about/history)                                                                                                   |
+| Rival 1 11-speed       | 2015       | [SRAM Force 1 and Rival 1 launch report, 1 May 2015; original CX1 launch in March 2014](https://www.triathlete.com/gear/bike/sram-now-offering-1x11-drivetrains-for-all-applications/?scope=anon)                                                             |
+| Apex 1 11-speed        | 2016       | [SRAM Apex 1 launch report, 26 February 2016](https://www.bikeradar.com/news/sram-apex-1-brings-1x-road-to-affordable-level)                                                                                                                                  |
+| Force eTap AXS D1      | 2019       | [SRAM Force eTap AXS launch report, 3 April 2019](https://www.cyclingnews.com/news/sram-launches-force-etap-axs-groupset/)                                                                                                                                    |
+| RED eTap AXS D1        | 2019       | [SRAM company history: road launches in 2006/2007, Force CX1 in 2014, RED eTap in 2015 and AXS in 2019/2021](https://www.sram.com/en/company/about/history)                                                                                                   |
+| Force XPLR eTap AXS D1 | 2021       | [Cyclingnews XPLR launch report, 10 August 2021: RED/Force/Rival rear derailleurs, shared controls and XG-1271/XG-1251 cassettes](https://www.cyclingnews.com/news/sram-zipp-and-rockshox-combine-to-create-xplr-a-new-gravel-component-range/)               |
+| RED XPLR eTap AXS D1   | 2021       | [Cyclingnews XPLR launch report, 10 August 2021: RED/Force/Rival rear derailleurs, shared controls and XG-1271/XG-1251 cassettes](https://www.cyclingnews.com/news/sram-zipp-and-rockshox-combine-to-create-xplr-a-new-gravel-component-range/)               |
+| Rival XPLR eTap AXS D1 | 2021       | [Cyclingnews XPLR launch report, 10 August 2021: RED/Force/Rival rear derailleurs, shared controls and XG-1271/XG-1251 cassettes](https://www.cyclingnews.com/news/sram-zipp-and-rockshox-combine-to-create-xplr-a-new-gravel-component-range/)               |
+| Rival eTap AXS D1      | 2021       | [SRAM company history: road launches in 2006/2007, Force CX1 in 2014, RED eTap in 2015 and AXS in 2019/2021](https://www.sram.com/en/company/about/history)                                                                                                   |
+| Apex XPLR D1           | 2023       | [Cyclingnews Apex launch report, 15 June 2023: 12-speed mechanical and AXS options](https://www.cyclingnews.com/news/sram-extends-12-speed-electronic-shifting-to-its-fourth-tier-axs-groupset/)                                                              |
+| Apex XPLR AXS D1       | 2023       | [Cyclingnews Apex launch report, 15 June 2023: 12-speed mechanical and AXS options](https://www.cyclingnews.com/news/sram-extends-12-speed-electronic-shifting-to-its-fourth-tier-axs-groupset/)                                                              |
+| Force AXS D2           | 2023       | [Cyclingnews Force AXS launch report, 1 March 2023](https://www.cyclingnews.com/news/sram-overhauls-force-with-new-look-new-shifters-and-an-integrated-power-meter/)                                                                                          |
+| Force XPLR AXS D2      | 2023       | [Cyclingnews Force AXS launch report, 1 March 2023](https://www.cyclingnews.com/news/sram-overhauls-force-with-new-look-new-shifters-and-an-integrated-power-meter/)                                                                                          |
+| RED AXS E1             | 2024       | [Cyclingnews RED AXS launch report, 15 May 2024](https://www.cyclingnews.com/news/new-sram-red-groupset-lightest-ever-with-faster-shifting-but-theres-one-thing-we-just-dont-understand/)                                                                     |
+| RED XPLR AXS E1        | 2024       | [SRAM RED XPLR AXS product availability: 1 August 2024; XG-1391 cassette and shared RED AXS controls](https://support.sram.com/hc/en-us/articles/27120409998235-What-parts-are-available-with-the-SRAM-RED-XPLR-AXS-product-line-When-will-they-be-available) |
+| Force AXS E1           | 2025       | [SRAM Force AXS product availability: 17 June 2025](https://support.sram.com/hc/en-us/articles/36351108594331-What-parts-are-available-with-the-Force-AXS-product-line-When-will-they-be-available)                                                           |
+| Force XPLR AXS E1      | 2025       | [SRAM Force XPLR AXS product availability: 17 June 2025; XG-1371 cassette and shared Force AXS controls](https://support.sram.com/hc/en-us/articles/36350528178331-What-parts-are-available-with-the-Force-XPLR-AXS-product-line-When-will-they-be-available) |
+| Rival AXS E1           | 2025       | [SRAM Rival AXS product availability: 17 June 2025](https://support.sram.com/hc/en-us/articles/36350045647515-What-parts-are-available-with-the-Rival-AXS-product-line-When-will-they-be-available)                                                           |
+| Rival XPLR AXS E1      | 2025       | [SRAM Rival XPLR AXS product availability: 17 June 2025; XG-1351 cassette and shared Rival AXS controls](https://support.sram.com/hc/en-us/articles/36348635440155-What-parts-are-available-with-the-Rival-XPLR-AXS-product-line-When-will-they-be-available) |
 
 The original publications and contemporary launch reports establish the dates; current manufacturer service pages identify the exact component Model IDs used here. A family’s start year does not date every later reference part to that year. For example, the original RED family starts in 2007, but its RD-RED-A1 reference comes from the manufacturer’s later 2008–2011 parts listing. Force’s B1 controls, RED 22 C2 components, later 36T road AXS derailleurs and expanded cassette options likewise must not all be described as original launch equipment.
 
@@ -60,14 +60,14 @@ The manufacturer service pages and technical documents are hosted on `sram.com` 
 
 **72 weights** now have references under the [contribution guidelines](weights-guidelines.md): the six manufacturer-listed control/cassette references below, 27 additions in the [rear-derailleur review](sram-rear-derailleur-weights.md), and 39 additions in the [other component review](sram-component-weights.md). The derailleur review distinguishes manufacturer claims, retailer specifications and independent samples.
 
-| Component | Reference configuration | Weight |
-| --- | --- | --- |
-| SB-FRC-B1 | Force ten-speed left/right mechanical control pair | 302 g |
-| SB-APX-A1 | Apex ten-speed left/right mechanical control pair | 344 g |
-| SB-RED-B1 | RED B1 ten-speed left/right mechanical control pair | 280 g |
-| SB-RIV-B1 | Rival 22 left/right mechanical control pair | 332 g |
-| CS-XG-1290-E1 | Twelve-speed, 10–28T cassette | 180 g |
-| CS-XG-1391-E1 | Thirteen-speed XPLR, 10–46T cassette | 288 g |
+| Component     | Reference configuration                             | Weight |
+| ------------- | --------------------------------------------------- | ------ |
+| SB-FRC-B1     | Force ten-speed left/right mechanical control pair  | 302 g  |
+| SB-APX-A1     | Apex ten-speed left/right mechanical control pair   | 344 g  |
+| SB-RED-B1     | RED B1 ten-speed left/right mechanical control pair | 280 g  |
+| SB-RIV-B1     | Rival 22 left/right mechanical control pair         | 332 g  |
+| CS-XG-1290-E1 | Twelve-speed, 10–28T cassette                       | 180 g  |
+| CS-XG-1391-E1 | Thirteen-speed XPLR, 10–46T cassette                | 288 g  |
 
 Cable/housing inclusion is not stated for those mechanical control pair figures. Cassette lockring inclusion follows the project’s convention. Other sprocket options remain model options; the reference weight is not applied to every tooth range.
 

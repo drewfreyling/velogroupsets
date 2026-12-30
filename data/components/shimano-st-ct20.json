@@ -3,9 +3,7 @@
   "slug": "st-ct20",
   "name": "Altus C20 uni-lever shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-c20"
-  ],
+  "groupset_ids": ["shimano-altus-c20"],
   "type": "shifters",
   "model_number": "ST-CT20",
   "weight_g": null,

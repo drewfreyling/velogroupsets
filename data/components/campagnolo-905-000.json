@@ -3,9 +3,7 @@
   "slug": "905-000",
   "name": "Triomphe pedal pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-triomphe-267"
-  ],
+  "groupset_ids": ["campagnolo-triomphe-267"],
   "type": "pedals",
   "model_number": "905/000",
   "weight_g": null,

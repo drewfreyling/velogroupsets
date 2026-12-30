@@ -3,9 +3,7 @@
   "slug": "fd-m661",
   "name": "SLX clamp-mounted front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m660"
-  ],
+  "groupset_ids": ["shimano-slx-m660"],
   "type": "front-derailleur",
   "model_number": "FD-M661",
   "weight_g": 158,
@@ -52,10 +50,7 @@
     "chainline_mm": 50,
     "maximum_chainring_teeth": 44,
     "chain_compatibility": "HG 9-speed",
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
+    "chainstay_angle_range_degrees": [66, 69],
     "minimum_large_chainring_teeth": 44,
     "cage_material": "Steel",
     "bracket_material": "Aluminum",

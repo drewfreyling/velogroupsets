@@ -16,21 +16,21 @@ The tables do not identify the spoke-hole count used for each average. Each desc
 
 ## Newly listed rear hubs
 
-| Model | Reference fit | Spoke-hole options | Freehub spline | Manufacturer average |
-| --- | --- | --- | --- | --- |
-| FH-M9111 | 142 × 12 mm E-THRU | 28 / 32 | MICRO SPLINE | 237 g |
-| FH-M9111-B | 148 × 12 mm E-THRU | 28 / 32 | MICRO SPLINE | 238 g |
-| FH-M9111-BS | 148 × 12 mm E-THRU, straight pull | 28 | MICRO SPLINE | 241 g |
-| FH-M8110 | 142 × 12 mm E-THRU | 28 / 32 / 36 | MICRO SPLINE | 305 g |
-| FH-M8110-B | 148 × 12 mm E-THRU | 28 / 32 / 36 | MICRO SPLINE | 307 g |
-| FH-M8110-BS | 148 × 12 mm E-THRU, straight pull | 28 | MICRO SPLINE | 306 g |
-| FH-M8130-B | 157 × 12 mm E-THRU | 28 / 32 | MICRO SPLINE | 310 g |
-| FH-M8000 | 135 mm O.L.D., quick release | 32 | HG spline M | 331 g |
-| FH-M8010 | 142 × 12 mm E-THRU | 32 / 36 | HG spline M | 359 g |
-| FH-M8010-B | 148 × 12 mm E-THRU | 32 | HG spline M | 367 g |
-| FH-M7110 | 142 × 12 mm E-THRU | 28 / 32 / 36 | MICRO SPLINE | 350 g |
-| FH-M7110-B | 148 × 12 mm E-THRU | 28 / 32 / 36 | MICRO SPLINE | 354 g |
-| FH-M7130-B | 157 × 12 mm E-THRU | 28 / 32 | MICRO SPLINE | 359 g |
+| Model       | Reference fit                     | Spoke-hole options | Freehub spline | Manufacturer average |
+| ----------- | --------------------------------- | ------------------ | -------------- | -------------------- |
+| FH-M9111    | 142 × 12 mm E-THRU                | 28 / 32            | MICRO SPLINE   | 237 g                |
+| FH-M9111-B  | 148 × 12 mm E-THRU                | 28 / 32            | MICRO SPLINE   | 238 g                |
+| FH-M9111-BS | 148 × 12 mm E-THRU, straight pull | 28                 | MICRO SPLINE   | 241 g                |
+| FH-M8110    | 142 × 12 mm E-THRU                | 28 / 32 / 36       | MICRO SPLINE   | 305 g                |
+| FH-M8110-B  | 148 × 12 mm E-THRU                | 28 / 32 / 36       | MICRO SPLINE   | 307 g                |
+| FH-M8110-BS | 148 × 12 mm E-THRU, straight pull | 28                 | MICRO SPLINE   | 306 g                |
+| FH-M8130-B  | 157 × 12 mm E-THRU                | 28 / 32            | MICRO SPLINE   | 310 g                |
+| FH-M8000    | 135 mm O.L.D., quick release      | 32                 | HG spline M    | 331 g                |
+| FH-M8010    | 142 × 12 mm E-THRU                | 32 / 36            | HG spline M    | 359 g                |
+| FH-M8010-B  | 148 × 12 mm E-THRU                | 32                 | HG spline M    | 367 g                |
+| FH-M7110    | 142 × 12 mm E-THRU                | 28 / 32 / 36       | MICRO SPLINE   | 350 g                |
+| FH-M7110-B  | 148 × 12 mm E-THRU                | 28 / 32 / 36       | MICRO SPLINE   | 354 g                |
+| FH-M7130-B  | 157 × 12 mm E-THRU                | 28 / 32            | MICRO SPLINE   | 359 g                |
 
 Direct group membership comes from the exact hub names in the manufacturer's line-up charts:
 

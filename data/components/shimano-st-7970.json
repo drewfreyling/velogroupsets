@@ -3,9 +3,7 @@
   "slug": "st-7970",
   "name": "Dura-Ace shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-di2-7970"
-  ],
+  "groupset_ids": ["shimano-dura-ace-di2-7970"],
   "type": "shifters",
   "model_number": "ST-7970",
   "weight_g": 255,
