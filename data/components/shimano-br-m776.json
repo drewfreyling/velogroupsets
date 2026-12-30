@@ -1,0 +1,46 @@
+{
+  "id": "shimano-br-m776",
+  "slug": "br-m776",
+  "name": "Deore XT banjo-hose hydraulic disc-brake caliper pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-xt-m770"],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-M776",
+  "weight_g": 223,
+  "weight_description": "Manufacturer-listed 223 g for the complete front/rear BR-M776 Deore XT hydraulic caliper pair with factory brake pads and fixing bolts. The 2009 Trade Sales Support Manual (PDF/printed p. 206) explicitly includes BR-M776 in the shared BR-M775/BR-M776 223g (F&R) weight cell under Average Weight (w/fixing bolts). Its model-specific footnote identifies BR-M776 as the banjo-joint version using SM-BH63 hose, a documented physical difference from BR-M775. The weight heading’s footnote says International standard; adapter inclusion and sizes are not separately itemised, so the post-mount caliper reference is not asserted to be adapter-free. The factory drawings show A01S resin and M06 metal pad options, but the weight row does not select the weighed compound. Levers, hoses and rotors remain separate assemblies. No estimated front/rear split or hydraulic-system total is used.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/BR-M776-F-2774/EV-BR-M776-F-2774A.pdf",
+    "title": "Shimano EV-BR-M776-F-2774A: exact BR-M776 factory assembly and replacement parts, independently of the weight reference"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BR-M776-F-2774/EV-BR-M776-F-2774A.pdf",
+      "title": "Shimano EV-BR-M776-F-2774A: exact BR-M776 factory assembly and replacement parts, independently of the weight reference"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BR-M776-R-2775/EV-BR-M776-R-2775A.pdf",
+      "title": "Shimano EV-BR-M776-R-2775A: exact BR-M776 factory assembly and replacement parts, independently of the weight reference"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=206",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed p. 206: Deore XT BL-M775 128 g explicitly under Average Weight (pair); shared BR-M775/BR-M776 cell 223 g F&R under the caliper with-fixing-bolts heading; International standard weight footnote and BR-M776-specific banjo-joint / SM-BH63 hose footnote"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Hydraulic",
+    "fluid_type": "SHIMANO mineral oil",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2009 Trade Sales Support Manual",
+    "mount": "Post mount",
+    "piston_count": 2,
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "includes_lever": false,
+    "includes_hose": false,
+    "includes_rotor": false,
+    "recommended_lever_model": "ST-M775 / BL-M775",
+    "pad_reference": "Factory A01S resin / M06 metal options; weighed compound unspecified",
+    "specification_reference_note": "BR-M776 has a banjo hose joint and uses SM-BH63 according to its exact-model footnote and factory drawing; the hose is separate from this caliper-pair weight."
+  }
+}

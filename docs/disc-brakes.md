@@ -1,5 +1,7 @@
 # Disc brakes
 
+The [XT follow-up](shimano-xtr-xt-control-caliper-weights.md#xt-follow-up) adds BR-M776 at **223 g per front/rear caliper pair**, preserving its distinct banjo hose joint and the manufacturer's mounting-reference qualification. The standalone BL-M775 hydraulic lever pair uses the manufacturer's explicitly printed **128 g** pair figure. These remain separate from hoses, rotors and complete hydraulic systems.
+
 The [XTR / XT control and caliper review](shimano-xtr-xt-control-caliper-weights.md) adds BR-M975P at **221 g** and BR-M775 at **223 g**, both explicit front/rear caliper pairs with factory pads and fixing bolts. Its separate ST-M975 control pair is **442 g**, and the revised BL-M975A brake-lever pair is **194 g**. Mounting-footnote and pad/adapter limitations remain explicit; earlier model records are preserved.
 
 The [Deore / SLX brake review](shimano-deore-slx-brake-pair-weights.md) adds **BR-M675 at 264 g**, **BR-M615 at 285 g** and **BR-M665 at 300 g** as front/rear caliper pairs with resin pads and fixing hardware. BR-M665 explicitly excludes adapters; the other two weight rows leave adapter allowance unspecified. The separately catalogued **BL-M665 lever pair is 262 g**.

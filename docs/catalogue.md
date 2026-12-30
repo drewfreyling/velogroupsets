@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [XT brake follow-up](shimano-xtr-xt-control-caliper-weights.md#xt-follow-up) adds BL-M775 at the explicitly printed **128 g per lever pair** and BR-M776 at **223 g per front/rear caliper pair**. The banjo-hose caliper variant and source hardware qualifications remain explicit. Two missing models bring the catalogue to 3,259 components; existing data and schemas are preserved.
+
 The [XTR / XT control and caliper review](shimano-xtr-xt-control-caliper-weights.md) adds ST-M975 at 442 g, BL-M975A at 194 g, BR-M975P at 221 g and BR-M775 at 223 g, each an explicitly published complete pair. Distinct model revisions, caliper mounting references and unspecified pad/adapter allowances are preserved. Four missing records bring the catalogue to 3,257 components without schema changes.
 
 The [Dura-Ace Track 7500 audit](dura-ace-7500-audit.md) fills 39 missing crank, bottom-bracket and hub specification entries across four existing records. It confirms the five-record inventory and existing hub weights, and documents the missing SS-7500 fixed sprockets and fork ends that the current component types cannot represent. Weights, identities and schemas are preserved.
