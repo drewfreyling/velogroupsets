@@ -3,9 +3,7 @@
   "slug": "st-m750",
   "name": "Rapidfire combined shift/brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m750"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m750"],
   "type": "shifters",
   "model_number": "ST-M750",
   "weight_g": 410,

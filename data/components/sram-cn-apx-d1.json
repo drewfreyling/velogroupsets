@@ -3,9 +3,7 @@
   "slug": "cn-apx-d1",
   "name": "Apex Flattop chain",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-apex-xplr-d1"
-  ],
+  "groupset_ids": ["sram-apex-xplr-d1"],
   "type": "chain",
   "model_number": "CN-APX-D1",
   "weight_g": null,

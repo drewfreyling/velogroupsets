@@ -3,9 +3,7 @@
   "slug": "rd-m78l",
   "name": "XCD 11 rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-xcd-11"
-  ],
+  "groupset_ids": ["microshift-xcd-11"],
   "type": "rear-derailleur",
   "model_number": "RD-M78L",
   "weight_g": 206,
@@ -41,10 +39,7 @@
     "compatibility": "Shimano MTB / trekking; compatibility is separate from groupset membership",
     "minimum_largest_sprocket_teeth": 36,
     "cage": "Long",
-    "compatible_rear_speeds": [
-      10,
-      11
-    ],
+    "compatible_rear_speeds": [10, 11],
     "front_speeds": 1,
     "front_speed_reference_note": "The exact RD-M78L product heading in the 2018 catalogue, printed page 25, explicitly identifies 1×11. These front-speed configurations apply to that published rear-speed configuration, not every separately recorded rear-speed option or chainring/cassette combination. No front-chainring tooth difference is inferred."
   }

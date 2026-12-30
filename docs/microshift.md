@@ -8,29 +8,29 @@ The publication's index explicitly labels it **2016–2017**, and its opening pa
 
 ## Ranges
 
-| Category | Range | Main printed pages |
-| --- | --- | --- |
-| Road | Arsis 11 | 4–5 |
-| Road | Centos 11 | 4, 6 |
-| Road | Centos 10 | 2, 4, 7 |
-| Road | R10 | 4, 8 |
-| Road | R9 | 4, 9 |
-| Road | R8 | 4, 10 |
-| MTB | XCD 11 | 1, 17 |
-| MTB | XCD 10 | 18 |
-| MTB | XLE 10 | 1, 19 |
-| MTB | Marvo LT | 20 |
-| MTB | Mezzo 8 | 20 |
+| Category | Range     | Main printed pages |
+| -------- | --------- | ------------------ |
+| Road     | Arsis 11  | 4–5                |
+| Road     | Centos 11 | 4, 6               |
+| Road     | Centos 10 | 2, 4, 7            |
+| Road     | R10       | 4, 8               |
+| Road     | R9        | 4, 9               |
+| Road     | R8        | 4, 10              |
+| MTB      | XCD 11    | 1, 17              |
+| MTB      | XCD 10    | 18                 |
+| MTB      | XLE 10    | 1, 19              |
+| MTB      | Marvo LT  | 20                 |
+| MTB      | Mezzo 8   | 20                 |
 
 These are **11 catalogue offerings and 87 component records**. Family labels identify groupsets where no separate numeric series code is published. The R10/R9/R8 display names use “Road” with the manufacturer's model label; all component links use their actual model numbers.
 
-| Component type | Records | Known weights | Unknown weights |
-| --- | --- | --- | --- |
-| Rear derailleurs | 21 | 21 | 0 |
-| Front derailleurs | 29 | 20 | 9 |
-| Shifter pairs | 30 | 27 | 3 |
-| Cassettes | 7 | 7 | 0 |
-| Total | 87 | 75 | 12 |
+| Component type    | Records | Known weights | Unknown weights |
+| ----------------- | ------- | ------------- | --------------- |
+| Rear derailleurs  | 21      | 21            | 0               |
+| Front derailleurs | 29      | 20            | 9               |
+| Shifter pairs     | 30      | 27            | 3               |
+| Cassettes         | 7       | 7             | 0               |
+| Total             | 87      | 75            | 12              |
 
 Coverage in this first review follows this edition. The later [modern range review](modern-mtb-gravel.md) adds ADVENT X, Acolyte and Sword. ADVENT was outside those two reviews; it is now included in the later ADVENT/Super Short follow-up. City/utility and non-group parts without an explicit association to an imported range remain outside this pass. The catalogue does not establish microSHIFT cranksets, bottom brackets, hubs, calipers or other unlisted categories for these offerings.
 
@@ -49,13 +49,13 @@ Use the [weight guidelines](weights-guidelines.md). These weights are manufactur
 
 The detailed technical table is the selected numerical reference where the same exact model has a different photo-caption figure. Both are manufacturer claims; the catalogue does not average them or turn either into a measured weight.
 
-| Model | Product-page figure | Selected technical-table figure |
-| --- | --- | --- |
-| RD-R55S | 193 g, printed p. 7 | 195 g, printed p. 24 |
-| RD-R42S | 288 g, printed p. 9 | 265 g, printed p. 24; RD-R42 is separately 288 g |
-| FD-R730F | 117 g, printed p. 8 | 119 g for the F mount, printed p. 22 |
-| CS-G110, 11–40T | 435 g, printed p. 17 | 434.5 g, printed p. 26 |
-| CS-G110, 11–42T | 442 g, printed p. 17 | 441.5 g, printed p. 26 |
+| Model           | Product-page figure  | Selected technical-table figure                  |
+| --------------- | -------------------- | ------------------------------------------------ |
+| RD-R55S         | 193 g, printed p. 7  | 195 g, printed p. 24                             |
+| RD-R42S         | 288 g, printed p. 9  | 265 g, printed p. 24; RD-R42 is separately 288 g |
+| FD-R730F        | 117 g, printed p. 8  | 119 g for the F mount, printed p. 22             |
+| CS-G110, 11–40T | 435 g, printed p. 17 | 434.5 g, printed p. 26                           |
+| CS-G110, 11–42T | 442 g, printed p. 17 | 441.5 g, printed p. 26                           |
 
 **RD-M46S** is explicitly named with 307 g and 35T capacity on printed p. 20. The option row on printed p. 25 instead names **RD-M48S**, with a 39T capacity spanning that part of the table. These identities are not silently merged: RD-M46S uses p. 20, its smallest-sprocket limit remains null, and no RD-M48S record is inferred. RD-M62L's product prose calls it a short cage despite its model suffix; its cage classification is omitted rather than inferred from the letter L. Its 285 g, 42T largest sprocket and 47T capacity come from the exact technical-table column.
 
@@ -65,12 +65,12 @@ Earlier launch dates, additional mount-specific masses and later catalogue gener
 
 Reviewed on **29 November 2026**. The manufacturer's product specifications give separate **F (braze-on)** and **B (band-clamp)** weights for four existing R8/R9 models. These explicit F figures fill gaps left by the 2016–2017 technical table, whose selected weight entries belong to the B mount.
 
-| Existing component | Reference configuration | Braze-on weight | Manufacturer source |
-| --- | --- | ---: | --- |
-| [FD-R252F](../data/components/microshift-fd-r252f.json) | R8, 2×8, braze-on, without clamp adapter | 100 g | [R8 double specifications](https://www.microshift.com/models/fd-r252/) |
-| [FD-R253F](../data/components/microshift-fd-r253f.json) | R8, 3×8, braze-on, without clamp adapter | 116 g | [R8 triple specifications](https://www.microshift.com/models/fd-r253/) |
-| [FD-R352F](../data/components/microshift-fd-r352f.json) | R9, 2×9, braze-on, without clamp adapter | 100 g | [R9 double specifications](https://www.microshift.com/models/fd-r352/) |
-| [FD-R353F](../data/components/microshift-fd-r353f.json) | R9, 3×9, braze-on, without clamp adapter | 115 g | [R9 triple specifications](https://www.microshift.com/models/fd-r353/) |
+| Existing component                                      | Reference configuration                  | Braze-on weight | Manufacturer source                                                    |
+| ------------------------------------------------------- | ---------------------------------------- | --------------: | ---------------------------------------------------------------------- |
+| [FD-R252F](../data/components/microshift-fd-r252f.json) | R8, 2×8, braze-on, without clamp adapter |           100 g | [R8 double specifications](https://www.microshift.com/models/fd-r252/) |
+| [FD-R253F](../data/components/microshift-fd-r253f.json) | R8, 3×8, braze-on, without clamp adapter |           116 g | [R8 triple specifications](https://www.microshift.com/models/fd-r253/) |
+| [FD-R352F](../data/components/microshift-fd-r352f.json) | R9, 2×9, braze-on, without clamp adapter |           100 g | [R9 double specifications](https://www.microshift.com/models/fd-r352/) |
+| [FD-R353F](../data/components/microshift-fd-r353f.json) | R9, 3×9, braze-on, without clamp adapter |           115 g | [R9 triple specifications](https://www.microshift.com/models/fd-r353/) |
 
 The corresponding B figures are 126, 141, 125 and 140 g, respectively. They agree with the existing clamp references and are not used to calculate the braze-on weights. No clamp or adapter mass is estimated. These are manufacturer-listed reference figures, not contributor measurements.
 
@@ -80,12 +80,12 @@ The product pages use F/B suffixes in their mounting rows and sometimes an extra
 
 Reviewed on **29 November 2026** against the original manufacturer-hosted [2025 catalogue](https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf). Its component rows explicitly pair each B model with a **34.9 mm clamp** reference and its own weight. These fill four existing gaps left by the 2016–2017 technical table, whose selected mass figures identify the F mount.
 
-| Existing component | Manufacturer reference | Weight | PDF / printed page |
-| --- | --- | ---: | --- |
-| [FD-R58B](../data/components/microshift-fd-r58b.json) | Centos 11, 2×11, 34.9 mm clamp, FD-R58-B-BK black reference | 119 g | [22 / 40](https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=22) |
-| [FD-R552B](../data/components/microshift-fd-r552b.json) | Centos 10, 2×10, 34.9 mm clamp, FD-R552-B | 119 g | [23 / 41](https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=23) |
-| [FD-R730B](../data/components/microshift-fd-r730b.json) | R10, 3×10, 34.9 mm clamp, FD-R730-B-BK black reference | 144 g | [24 / 44](https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=24) |
-| [FD-R732B](../data/components/microshift-fd-r732b.json) | R10, 3×10, 34.9 mm clamp, FD-R732-B-BK black reference | 142 g | Same page |
+| Existing component                                      | Manufacturer reference                                      | Weight | PDF / printed page                                                                                            |
+| ------------------------------------------------------- | ----------------------------------------------------------- | -----: | ------------------------------------------------------------------------------------------------------------- |
+| [FD-R58B](../data/components/microshift-fd-r58b.json)   | Centos 11, 2×11, 34.9 mm clamp, FD-R58-B-BK black reference |  119 g | [22 / 40](https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=22) |
+| [FD-R552B](../data/components/microshift-fd-r552b.json) | Centos 10, 2×10, 34.9 mm clamp, FD-R552-B                   |  119 g | [23 / 41](https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=23) |
+| [FD-R730B](../data/components/microshift-fd-r730b.json) | R10, 3×10, 34.9 mm clamp, FD-R730-B-BK black reference      |  144 g | [24 / 44](https://www.microshift.com/wp-content/uploads/2024/09/Microshift-2025-Catalog-20240911.pdf#page=24) |
+| [FD-R732B](../data/components/microshift-fd-r732b.json) | R10, 3×10, 34.9 mm clamp, FD-R732-B-BK black reference      |  142 g | Same page                                                                                                     |
 
 The source was checked visually as well as through its text. The PDF stores two printed pages per landscape page; its page anchors therefore differ from the printed page numbers. The selected rows identify a 34.9 mm reference directly, rather than listing several alternative clamp sizes against an unqualified weight. No 31.8 mm reducer configuration, optional-adapter mass or subtraction is inferred. FD-R552-B's row does not state a weighed finish, so that detail remains unspecified.
 

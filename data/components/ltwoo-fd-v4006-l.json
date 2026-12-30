@@ -3,9 +3,7 @@
   "slug": "fd-v4006-l",
   "name": "FD-V4006-L front derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-a1"
-  ],
+  "groupset_ids": ["ltwoo-a1"],
   "type": "front-derailleur",
   "model_number": "FD-V4006-L",
   "weight_g": null,

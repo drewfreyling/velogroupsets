@@ -3,9 +3,7 @@
   "slug": "fc-4650",
   "name": "Tiagra crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4600"
-  ],
+  "groupset_ids": ["shimano-tiagra-4600"],
   "type": "crankset",
   "model_number": "FC-4650",
   "weight_g": null,
@@ -45,30 +43,17 @@
   "specifications": {
     "rear_speeds": 10,
     "bolt_circle_diameter_mm": 110,
-    "available_chainring_combinations": [
-      "50/34T"
-    ],
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      172.5,
-      175
-    ],
+    "available_chainring_combinations": ["50/34T"],
+    "available_crank_lengths_mm": [165, 170, 172.5, 175],
     "chainline_mm": 43.5,
     "compatible_chain": "HG 10-speed",
     "front_speeds": 2,
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      50,
-      34
-    ],
+    "chainrings_teeth": [50, 34],
     "includes_bottom_bracket": false,
     "bottom_bracket_interface": "HOLLOWTECH II",
     "bottom_bracket_model": "SM-BB4600",
-    "compatible_bottom_brackets": [
-      "SM-BB4600",
-      "SM-BB71-41B"
-    ],
+    "compatible_bottom_brackets": ["SM-BB4600", "SM-BB71-41B"],
     "crankset_construction": "2-piece",
     "crank_arm_material": "Aluminum",
     "crank_arm_finish": "Anodized",

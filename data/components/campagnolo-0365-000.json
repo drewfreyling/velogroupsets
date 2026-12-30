@@ -3,9 +3,7 @@
   "slug": "0365-000",
   "name": "Triomphe double crankset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-triomphe-267"
-  ],
+  "groupset_ids": ["campagnolo-triomphe-267"],
   "type": "crankset",
   "model_number": "0365/000",
   "weight_g": null,

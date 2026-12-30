@@ -3,9 +3,7 @@
   "slug": "sl-ex1-a1",
   "name": "EX1 eight-speed right-hand trigger shifter",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-ex1-8-speed"
-  ],
+  "groupset_ids": ["sram-ex1-8-speed"],
   "type": "shifters",
   "model_number": "SL-EX1-A1",
   "weight_g": 122,

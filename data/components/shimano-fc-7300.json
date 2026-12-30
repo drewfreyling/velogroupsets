@@ -3,9 +3,7 @@
   "slug": "fc-7300",
   "name": "Dura-Ace AX crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ax-7300"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ax-7300"],
   "type": "crankset",
   "model_number": "FC-7300",
   "weight_g": 653,
@@ -34,10 +32,7 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      42
-    ],
+    "chainrings_teeth": [52, 42],
     "includes_bottom_bracket": false,
     "weight_method": "Manufacturer assembly minus bottom bracket",
     "assembly_weight_g": 909,

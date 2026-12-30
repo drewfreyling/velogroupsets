@@ -3,9 +3,7 @@
   "slug": "bl-m730",
   "name": "Deore XT brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m730"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m730"],
   "type": "brake-levers",
   "model_number": "BL-M730",
   "weight_g": 317,

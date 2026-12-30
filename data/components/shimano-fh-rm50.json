@@ -3,9 +3,7 @@
   "slug": "fh-rm50",
   "name": "Exage Motion six-speed Uniglide freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-motion"
-  ],
+  "groupset_ids": ["shimano-exage-motion"],
   "type": "rear-hub",
   "model_number": "FH-RM50",
   "weight_g": null,

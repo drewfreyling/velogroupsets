@@ -3,10 +3,7 @@
   "slug": "cn-hg93",
   "name": "Deore XT and Saint nine-speed chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m770",
-    "shimano-saint-m800"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m770", "shimano-saint-m800"],
   "type": "chain",
   "model_number": "CN-HG93",
   "weight_g": 299,

@@ -3,9 +3,7 @@
   "slug": "rd-a1211",
   "name": "RD-A1211 rear derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-ax"
-  ],
+  "groupset_ids": ["ltwoo-ax"],
   "type": "rear-derailleur",
   "model_number": "RD-A1211",
   "weight_g": 285,

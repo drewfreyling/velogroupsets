@@ -3,9 +3,7 @@
   "slug": "cs-5000-12-21",
   "name": "Santé seven-speed 12–21T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sante-5000"
-  ],
+  "groupset_ids": ["shimano-sante-5000"],
   "type": "cassette",
   "model_number": "CS-5000",
   "weight_g": 233,

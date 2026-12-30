@@ -3,9 +3,7 @@
   "slug": "sl-a105-ba",
   "name": "105 Golden Arrow band-mounted downtube lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-golden-arrow"
-  ],
+  "groupset_ids": ["shimano-105-golden-arrow"],
   "type": "shifters",
   "model_number": "SL-A105-BA",
   "weight_g": 63,

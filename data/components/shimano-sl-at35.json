@@ -3,9 +3,7 @@
   "slug": "sl-at35",
   "name": "Altus shifters pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-ax-road"
-  ],
+  "groupset_ids": ["shimano-altus-ax-road"],
   "type": "shifters",
   "model_number": "SL-AT35",
   "weight_g": null,

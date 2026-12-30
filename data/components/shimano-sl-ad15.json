@@ -3,9 +3,7 @@
   "slug": "sl-ad15",
   "name": "Adamas AX braze-on down tube, a type shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-adamas-ax"
-  ],
+  "groupset_ids": ["shimano-adamas-ax"],
   "type": "shifters",
   "model_number": "SL-AD15",
   "weight_g": null,

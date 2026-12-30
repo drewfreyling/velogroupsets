@@ -3,9 +3,7 @@
   "slug": "fc-m6120-1",
   "name": "MTB crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-di2-m6200"
-  ],
+  "groupset_ids": ["shimano-deore-di2-m6200"],
   "type": "crankset",
   "model_number": "FC-M6120-1",
   "weight_g": null,
@@ -31,10 +29,7 @@
     "front_speeds": 1,
     "rear_speeds": 12,
     "chainline_mm": 55,
-    "available_chainring_combinations": [
-      "30T",
-      "32T"
-    ],
+    "available_chainring_combinations": ["30T", "32T"],
     "compatible_chain": "HG 12-speed",
     "includes_bottom_bracket": false,
     "chainring_mount": "Direct mount",

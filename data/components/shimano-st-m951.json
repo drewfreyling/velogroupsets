@@ -3,9 +3,7 @@
   "slug": "st-m951",
   "name": "ST-M951 3×8 combined shift/brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m950"
-  ],
+  "groupset_ids": ["shimano-xtr-m950"],
   "type": "shifters",
   "model_number": "ST-M951",
   "weight_g": 337,

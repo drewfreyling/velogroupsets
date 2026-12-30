@@ -3,9 +3,7 @@
   "slug": "fd-m390",
   "name": "Acera front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-acera-m390"
-  ],
+  "groupset_ids": ["shimano-acera-m390"],
   "type": "front-derailleur",
   "model_number": "FD-M390",
   "weight_g": null,

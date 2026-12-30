@@ -3,9 +3,7 @@
   "slug": "cs-r7000-11-32",
   "name": "105 11-speed 11–32T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-r7000"
-  ],
+  "groupset_ids": ["shimano-105-r7000"],
   "type": "cassette",
   "sources": [
     {
@@ -36,18 +34,6 @@
     "freehub_interface": "HG spline L",
     "rear_speeds": 11,
     "sprocket_range": "11–32T",
-    "sprockets_teeth": [
-      11,
-      12,
-      13,
-      14,
-      16,
-      18,
-      20,
-      22,
-      25,
-      28,
-      32
-    ]
+    "sprockets_teeth": [11, 12, 13, 14, 16, 18, 20, 22, 25, 28, 32]
   }
 }

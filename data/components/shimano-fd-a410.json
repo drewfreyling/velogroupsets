@@ -3,9 +3,7 @@
   "slug": "fd-a410",
   "name": "RSX seven-speed front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rsx"
-  ],
+  "groupset_ids": ["shimano-rsx"],
   "type": "front-derailleur",
   "model_number": "FD-A410",
   "weight_g": null,

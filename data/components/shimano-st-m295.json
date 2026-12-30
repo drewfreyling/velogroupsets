@@ -3,9 +3,7 @@
   "slug": "st-m295",
   "name": "Acera-X 3×7 combined shift/brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-acera-x"
-  ],
+  "groupset_ids": ["shimano-acera-x"],
   "type": "shifters",
   "model_number": "ST-M295",
   "weight_g": null,

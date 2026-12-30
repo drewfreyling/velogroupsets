@@ -3,9 +3,7 @@
   "slug": "st-mc30",
   "name": "STX shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-mc30"
-  ],
+  "groupset_ids": ["shimano-stx-mc30"],
   "type": "shifters",
   "model_number": "ST-MC30",
   "weight_g": 385,

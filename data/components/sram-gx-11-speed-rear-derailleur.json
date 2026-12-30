@@ -3,9 +3,7 @@
   "slug": "gx-11-speed-rear-derailleur",
   "name": "GX eleven-speed rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-gx-11-speed"
-  ],
+  "groupset_ids": ["sram-gx-11-speed"],
   "type": "rear-derailleur",
   "model_number": "GX X-HORIZON",
   "weight_g": 265,

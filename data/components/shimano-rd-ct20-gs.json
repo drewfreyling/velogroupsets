@@ -3,9 +3,7 @@
   "slug": "rd-ct20-gs",
   "name": "Altus C20 rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-c20"
-  ],
+  "groupset_ids": ["shimano-altus-c20"],
   "type": "rear-derailleur",
   "model_number": "RD-CT20-GS",
   "weight_g": null,

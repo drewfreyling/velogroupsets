@@ -3,10 +3,7 @@
   "slug": "cn-m9100",
   "name": "XTR M9100 chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9100",
-    "shimano-xtr-di2-m9200"
-  ],
+  "groupset_ids": ["shimano-xtr-m9100", "shimano-xtr-di2-m9200"],
   "type": "chain",
   "model_number": "CN-M9100",
   "weight_g": 242,

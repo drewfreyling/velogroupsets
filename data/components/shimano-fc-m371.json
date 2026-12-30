@@ -3,9 +3,7 @@
   "slug": "fc-m371",
   "name": "MTB crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-m2000"
-  ],
+  "groupset_ids": ["shimano-altus-m2000"],
   "type": "crankset",
   "model_number": "FC-M371",
   "weight_g": null,
@@ -30,13 +28,7 @@
   "specifications": {
     "front_speeds": 3,
     "rear_speeds": 9,
-    "available_chainring_combinations": [
-      "44/32/22T",
-      "48/36/26T"
-    ],
-    "chain_guard_options": [
-      "With",
-      "Without"
-    ]
+    "available_chainring_combinations": ["44/32/22T", "48/36/26T"],
+    "chain_guard_options": ["With", "Without"]
   }
 }

@@ -3,9 +3,7 @@
   "slug": "0304",
   "name": "Nuovo Gran Sport crankset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-nuovo-gran-sport"
-  ],
+  "groupset_ids": ["campagnolo-nuovo-gran-sport"],
   "type": "crankset",
   "model_number": "0304",
   "weight_g": null,

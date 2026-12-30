@@ -3,9 +3,7 @@
   "slug": "r7-rd",
   "name": "R7 seven-speed medium-cage rear derailleur",
   "manufacturer_id": "sensah",
-  "groupset_ids": [
-    "sensah-r7"
-  ],
+  "groupset_ids": ["sensah-r7"],
   "type": "rear-derailleur",
   "model_number": "SENSAH R7 RD",
   "weight_g": 230,

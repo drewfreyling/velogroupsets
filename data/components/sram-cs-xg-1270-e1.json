@@ -3,9 +3,7 @@
   "slug": "cs-xg-1270-e1",
   "name": "Force AXS cassette",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-force-axs-e1"
-  ],
+  "groupset_ids": ["sram-force-axs-e1"],
   "type": "cassette",
   "model_number": "CS-XG-1270-E1",
   "weight_g": 250,

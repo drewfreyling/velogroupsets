@@ -3,10 +3,7 @@
   "slug": "fc-u6000-1",
   "name": "CUES single-chainring crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-cues-u6000",
-    "shimano-cues-u4000"
-  ],
+  "groupset_ids": ["shimano-cues-u6000", "shimano-cues-u4000"],
   "type": "crankset",
   "model_number": "FC-U6000-1",
   "weight_g": null,
@@ -41,30 +38,14 @@
   "specifications": {
     "front_speeds": 1,
     "rear_speeds": 11,
-    "available_rear_speeds": [
-      9,
-      10,
-      11
-    ],
-    "available_chainring_combinations": [
-      "30T",
-      "32T",
-      "40T",
-      "42T"
-    ],
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      175
-    ],
+    "available_rear_speeds": [9, 10, 11],
+    "available_chainring_combinations": ["30T", "32T", "40T", "42T"],
+    "available_crank_lengths_mm": [165, 170, 175],
     "chainring_spider_arms": 4,
     "q_factor_mm": 180,
     "compatible_chain": "LINKGLIDE, HG 11-speed",
     "crank_arm_material": "Aluminum",
     "chainring_configuration_note": "Alternative configurations: 96 mm BCD for 30/32T and 110 mm for 40/42T; these are not two bolt circles on one chainring. Chainline is 50 mm for 40/42T, 52 or 55 mm for 30/32T. The 165 mm option is restricted to the 55 mm chainline. Two-piece construction; no HOLLOWTECH II designation is inferred.",
-    "bolt_circle_diameters_mm": [
-      96,
-      110
-    ]
+    "bolt_circle_diameters_mm": [96, 110]
   }
 }

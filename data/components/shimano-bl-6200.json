@@ -3,9 +3,7 @@
   "slug": "bl-6200",
   "name": "600 EX brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6200"
-  ],
+  "groupset_ids": ["shimano-600-ex-6200"],
   "type": "brake-levers",
   "model_number": "BL-6200",
   "weight_g": 209,

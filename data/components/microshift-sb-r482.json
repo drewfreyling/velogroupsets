@@ -3,9 +3,7 @@
   "slug": "sb-r482",
   "name": "Drop bar shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-r8"
-  ],
+  "groupset_ids": ["microshift-r8"],
   "type": "shifters",
   "model_number": "SB-R482",
   "weight_g": 430,

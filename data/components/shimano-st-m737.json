@@ -3,9 +3,7 @@
   "slug": "st-m737",
   "name": "Deore XT shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m737"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m737"],
   "type": "shifters",
   "model_number": "ST-M737",
   "weight_g": 385,

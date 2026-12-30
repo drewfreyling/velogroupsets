@@ -3,9 +3,7 @@
   "slug": "sl-7700",
   "name": "Dura-Ace shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7700"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7700"],
   "type": "shifters",
   "model_number": "SL-7700",
   "weight_g": 76,
@@ -44,10 +42,7 @@
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "front_speeds": [
-      2,
-      3
-    ],
+    "front_speeds": [2, 3],
     "rear_speeds": 9,
     "control_type": "Down tube shifter",
     "shift_outer_casing_lever": "OT-SP41",

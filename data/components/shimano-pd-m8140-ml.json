@@ -3,9 +3,7 @@
   "slug": "pd-m8140-ml",
   "name": "Deore XT ML flat pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8100"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8100"],
   "type": "pedals",
   "model_number": "PD-M8140",
   "weight_g": 505,
@@ -36,16 +34,10 @@
     "weight_basis": "Pair",
     "pedal_system": "Flat pedal",
     "platform_size": "ML",
-    "platform_dimensions_mm": [
-      110,
-      115
-    ],
+    "platform_dimensions_mm": [110, 115],
     "platform_shape": "Concave",
     "pins_per_side": 10,
-    "pin_length_options": [
-      "Long",
-      "Short"
-    ],
+    "pin_length_options": ["Long", "Short"],
     "axle_material": "Chromoly steel",
     "body_material": "Aluminum",
     "body_finish": "Painted",

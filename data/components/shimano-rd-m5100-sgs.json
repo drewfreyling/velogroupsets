@@ -3,9 +3,7 @@
   "slug": "rd-m5100-sgs",
   "name": "Deore rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m5100"
-  ],
+  "groupset_ids": ["shimano-deore-m5100"],
   "type": "rear-derailleur",
   "model_number": "RD-M5100-SGS",
   "weight_g": null,

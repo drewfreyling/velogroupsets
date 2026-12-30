@@ -3,9 +3,7 @@
   "slug": "rd15-ch1eps",
   "name": "Chorus EPS eleven-speed rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-eps-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-chorus-eps-11-speed"],
   "type": "rear-derailleur",
   "model_number": "RD15-CH1EPS",
   "weight_g": 225,

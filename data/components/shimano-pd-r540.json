@@ -3,10 +3,7 @@
   "slug": "pd-r540",
   "name": "SPD-SL pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4700",
-    "shimano-sora-r3000"
-  ],
+  "groupset_ids": ["shimano-tiagra-4700", "shimano-sora-r3000"],
   "type": "pedals",
   "model_number": "PD-R540",
   "weight_g": 330,
@@ -57,10 +54,7 @@
     "sealed_mechanism": true,
     "cleat_retention_adjustable": true,
     "supplied_cleat_model": "SM-SH11",
-    "optional_cleat_models": [
-      "SM-SH10",
-      "SM-SH12"
-    ],
+    "optional_cleat_models": ["SM-SH10", "SM-SH12"],
     "cartridge_axle": true,
     "road_clearance_degrees": 34,
     "body_cover_material": "Resin"

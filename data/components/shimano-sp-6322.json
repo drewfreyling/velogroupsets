@@ -3,9 +3,7 @@
   "slug": "sp-6322",
   "name": "600 AX oval E-tube seatpost",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ax-6300"
-  ],
+  "groupset_ids": ["shimano-600-ax-6300"],
   "type": "seatpost",
   "model_number": "SP-6322",
   "weight_g": null,
@@ -25,10 +23,7 @@
   ],
   "specifications": {
     "tube_profile": "Oval E",
-    "tube_dimensions_mm": [
-      18.5,
-      29
-    ],
+    "tube_dimensions_mm": [18.5, 29],
     "material": "Light alloy",
     "release_mechanism": "Hexagon release",
     "aerodynamic_profile": true

@@ -6,15 +6,15 @@ Reviewed on **6 December 2026** against the original **1999 Campagnolo “Techno
 
 ## Qualified weights
 
-| Model | Weight | Manufacturer reference | PDF spread |
-| --- | ---: | --- | --- |
-| [FC-21RE](../data/components/campagnolo-fc-21re.json) | 632 g | Record double crankset, 170 mm, 52/39T; listed 7075-alloy crank fixing bolts and nuts | [30, Record table](https://www.bikecatalogs.com/download/2350#page=30) |
-| [FC-21CH](../data/components/campagnolo-fc-21ch.json) | 667 g | Chorus double crankset, 170 mm, 52/39T | [30, Chorus table](https://www.bikecatalogs.com/download/2350#page=30) |
-| [FC-21AT](../data/components/campagnolo-fc-21at.json) | 650 g | Athena double crankset, 170 mm, 52/39T | [31, Athena table](https://www.bikecatalogs.com/download/2350#page=31) |
-| [FD-41SVL](../data/components/campagnolo-fd-41svl.json) | 93 g | Veloce nine-speed double, braze-on mount | [31, Veloce table](https://www.bikecatalogs.com/download/2350#page=31) |
-| [RD-09MI](../data/components/campagnolo-rd-09mi.json) | 271 g | Mirage nine-speed standard rear derailleur | [32, Mirage table](https://www.bikecatalogs.com/download/2350#page=32) |
-| [FD-11SMI](../data/components/campagnolo-fd-11smi.json) | 102 g | Mirage nine-speed double, braze-on mount | [32, Mirage table](https://www.bikecatalogs.com/download/2350#page=32) |
-| [EC-09MICG](../data/components/campagnolo-ec-09micg.json) | 400 g | Complete left/right Ergopower pair, including cables and casings; excludes brake-housing ferrules | [32, Mirage table](https://www.bikecatalogs.com/download/2350#page=32) |
+| Model                                                     | Weight | Manufacturer reference                                                                            | PDF spread                                                             |
+| --------------------------------------------------------- | -----: | ------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| [FC-21RE](../data/components/campagnolo-fc-21re.json)     |  632 g | Record double crankset, 170 mm, 52/39T; listed 7075-alloy crank fixing bolts and nuts             | [30, Record table](https://www.bikecatalogs.com/download/2350#page=30) |
+| [FC-21CH](../data/components/campagnolo-fc-21ch.json)     |  667 g | Chorus double crankset, 170 mm, 52/39T                                                            | [30, Chorus table](https://www.bikecatalogs.com/download/2350#page=30) |
+| [FC-21AT](../data/components/campagnolo-fc-21at.json)     |  650 g | Athena double crankset, 170 mm, 52/39T                                                            | [31, Athena table](https://www.bikecatalogs.com/download/2350#page=31) |
+| [FD-41SVL](../data/components/campagnolo-fd-41svl.json)   |   93 g | Veloce nine-speed double, braze-on mount                                                          | [31, Veloce table](https://www.bikecatalogs.com/download/2350#page=31) |
+| [RD-09MI](../data/components/campagnolo-rd-09mi.json)     |  271 g | Mirage nine-speed standard rear derailleur                                                        | [32, Mirage table](https://www.bikecatalogs.com/download/2350#page=32) |
+| [FD-11SMI](../data/components/campagnolo-fd-11smi.json)   |  102 g | Mirage nine-speed double, braze-on mount                                                          | [32, Mirage table](https://www.bikecatalogs.com/download/2350#page=32) |
+| [EC-09MICG](../data/components/campagnolo-ec-09micg.json) |  400 g | Complete left/right Ergopower pair, including cables and casings; excludes brake-housing ferrules | [32, Mirage table](https://www.bikecatalogs.com/download/2350#page=32) |
 
 The crankset tables' starred nominal-weight footnotes select **170 mm arms and 39/52T rings**. Available crank lengths and ring combinations are separate from that weighed reference. Each FC assembly is a crankset alone: the catalogue lists its bottom bracket separately under a distinct BB code, and the existing manufacturer spare-parts plates identify the complete crankset without a bottom bracket. No bottom-bracket mass is subtracted. The FC-21RE fixing bolts and nuts are explicitly listed in its reference description; the other two records do not inherit that material claim.
 

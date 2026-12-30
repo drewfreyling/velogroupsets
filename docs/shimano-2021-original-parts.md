@@ -8,19 +8,19 @@ This pass adds **11 weighed cassette configurations**, corrects **one existing c
 
 Every record identifies its exact sprocket count, full tooth sequence, range and manufacturer product code. Lockring inclusion follows the [cassette convention](weights-guidelines.md#cassettes). Other tooth ranges do not inherit these weights.
 
-| Model | Gearing | Weight | Selected dated manufacturer reference |
-| --- | --- | ---: | --- |
-| CS-M7000 | 11-speed 11–40T | 450 g | 2022–2023 handbook, PDF 77 / printed 74 |
-| CS-M7000 | 11-speed 11–42T | 476 g | Same |
-| CS-M7000 | 11-speed 11–46T | 482 g | Same |
-| CS-M770 | 9-speed 11–32T | 264 g | Original Parts, PDF spread 32 / printed 60 |
-| CS-M770 | 9-speed 11–34T | 300 g | Same |
-| CS-HG81-10 | 10-speed 11–34T | 351 g | Original Parts, PDF spread 31 / printed 59 |
-| CS-HG81-10 | 10-speed 11–36T | 369 g | Same |
-| CS-7900 | 10-speed 11–28T | 187 g | Original Parts, PDF spread 31 / printed 58 |
-| CS-6700 | 10-speed 11–28T | 242 g | 2025–2026 handbook, PDF 174 / printed 171 |
-| CS-6700 | 10-speed 12–30T | 275 g | Same |
-| CS-5700 | 10-speed 11–28T | 255 g | 2022–2023 handbook, PDF 184 / printed 181 |
+| Model      | Gearing         | Weight | Selected dated manufacturer reference      |
+| ---------- | --------------- | -----: | ------------------------------------------ |
+| CS-M7000   | 11-speed 11–40T |  450 g | 2022–2023 handbook, PDF 77 / printed 74    |
+| CS-M7000   | 11-speed 11–42T |  476 g | Same                                       |
+| CS-M7000   | 11-speed 11–46T |  482 g | Same                                       |
+| CS-M770    | 9-speed 11–32T  |  264 g | Original Parts, PDF spread 32 / printed 60 |
+| CS-M770    | 9-speed 11–34T  |  300 g | Same                                       |
+| CS-HG81-10 | 10-speed 11–34T |  351 g | Original Parts, PDF spread 31 / printed 59 |
+| CS-HG81-10 | 10-speed 11–36T |  369 g | Same                                       |
+| CS-7900    | 10-speed 11–28T |  187 g | Original Parts, PDF spread 31 / printed 58 |
+| CS-6700    | 10-speed 11–28T |  242 g | 2025–2026 handbook, PDF 174 / printed 171  |
+| CS-6700    | 10-speed 12–30T |  275 g | Same                                       |
+| CS-5700    | 10-speed 11–28T |  255 g | 2022–2023 handbook, PDF 184 / printed 181  |
 
 The Original Parts table supplies the same weights for all rows except CS-6700 12–30T: it lists that gearing and its product code, but its merged weight cell explicitly names only the **11–28T** reference. The separate **275 g 12–30T** figure comes from the newer handbook, not a transfer of the 242 g weight. Similarly, CS-7900's **187 g** and CS-5700's **255 g** cells explicitly qualify **11–28T**, even though each cell spans several printed gearing rows.
 
@@ -33,11 +33,11 @@ The [2022–2023 handbook v3.5](https://productinfo.shimano.com/pdfs/product/arc
 The Original Parts publication has older figures for four existing twelve-speed references. Their newer selected weights remain unchanged, with both editions named in the descriptions:
 
 | Exact model/configuration | Original Parts figure | Retained newer figure |
-| --- | ---: | ---: |
-| CS-M8100-12, 10–45T | 440 g | 461 g |
-| CS-M8100-12, 10–51T | 450 g | 470 g |
-| CS-M7100-12, 10–45T | 520 g | 513 g |
-| CS-M7100-12, 10–51T | 540 g | 534 g |
+| ------------------------- | --------------------: | --------------------: |
+| CS-M8100-12, 10–45T       |                 440 g |                 461 g |
+| CS-M8100-12, 10–51T       |                 450 g |                 470 g |
+| CS-M7100-12, 10–45T       |                 520 g |                 513 g |
+| CS-M7100-12, 10–51T       |                 540 g |                 534 g |
 
 The retained figures appear in the 15 April 2026 handbook, PDF page 63 / printed page 60. Similar model numbers are not treated as identical models: CS-M9100-12 and CS-M9101-12 remain distinct.
 

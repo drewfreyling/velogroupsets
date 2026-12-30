@@ -3,9 +3,7 @@
   "slug": "bl-m7100",
   "name": "MTB hydraulic brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m7100"
-  ],
+  "groupset_ids": ["shimano-slx-m7100"],
   "type": "brake-levers",
   "model_number": "BL-M7100",
   "weight_g": null,
@@ -45,10 +43,6 @@
     "shifter_rotation_adjustment_degrees": 20,
     "fluid_type": "SHIMANO mineral oil",
     "funnel_bleeding": true,
-    "recommended_caliper_models": [
-      "BR-M7100",
-      "BR-M7110-R",
-      "BR-M7120"
-    ]
+    "recommended_caliper_models": ["BR-M7100", "BR-M7110-R", "BR-M7120"]
   }
 }

@@ -3,9 +3,7 @@
   "slug": "bl-02ortb-cg",
   "name": "Record OR brake-lever pair for thumb-shifter controls",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-or-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-or-8-speed"],
   "type": "brake-levers",
   "model_number": "BL-02ORTB CG",
   "weight_g": null,

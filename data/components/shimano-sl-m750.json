@@ -3,9 +3,7 @@
   "slug": "sl-m750",
   "name": "SL-M750 control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m750"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m750"],
   "type": "shifters",
   "model_number": "SL-M750",
   "weight_g": 248,

@@ -3,10 +3,7 @@
   "slug": "cs-h093-11-42",
   "name": "11–42T cassette",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent",
-    "microshift-sword-black"
-  ],
+  "groupset_ids": ["microshift-advent", "microshift-sword-black"],
   "type": "cassette",
   "model_number": "CS-H093",
   "weight_g": 530,
@@ -31,17 +28,7 @@
   "specifications": {
     "rear_speeds": 9,
     "sprocket_range": "11–42T",
-    "sprockets_teeth": [
-      11,
-      13,
-      15,
-      18,
-      21,
-      24,
-      28,
-      34,
-      42
-    ],
+    "sprockets_teeth": [11, 13, 15, 18, 21, 24, 28, 34, 42],
     "finish": "ED Black"
   }
 }

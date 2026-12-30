@@ -3,9 +3,7 @@
   "slug": "rd-gr5010",
   "name": "RD-GR5010 rear derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-gr7"
-  ],
+  "groupset_ids": ["ltwoo-gr7"],
   "type": "rear-derailleur",
   "model_number": "RD-GR5010",
   "weight_g": 340,

@@ -3,9 +3,7 @@
   "slug": "sp-6300",
   "name": "600 AX round a seatpost",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ax-6300"
-  ],
+  "groupset_ids": ["shimano-600-ax-6300"],
   "type": "seatpost",
   "model_number": "SP-6300",
   "weight_g": 268,
@@ -37,16 +35,7 @@
     "profile": "Round A",
     "material": "Light alloy",
     "release_mechanism": "Hexagon release",
-    "available_shaft_diameters_mm": [
-      25.4,
-      26,
-      26.2,
-      26.4,
-      26.6,
-      26.8,
-      27,
-      27.2
-    ],
+    "available_shaft_diameters_mm": [25.4, 26, 26.2, 26.4, 26.6, 26.8, 27, 27.2],
     "saddle_clamp": "Single fixing bolt with a separate spring-loaded M4 saddle-angle adjustment screw"
   }
 }

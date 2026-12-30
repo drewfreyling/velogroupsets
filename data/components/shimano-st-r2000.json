@@ -3,9 +3,7 @@
   "slug": "st-r2000",
   "name": "Claris shift/brake control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-claris-r2000"
-  ],
+  "groupset_ids": ["shimano-claris-r2000"],
   "type": "shifters",
   "model_number": "ST-R2000",
   "weight_g": null,
@@ -50,10 +48,7 @@
     "reach_adjustable": true,
     "brake_lever_material": "Aluminum",
     "bracket_material": "GFRP",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "front_speeds": 2,
     "brake_actuation": "Cable",
     "brake_system": "New Super SLR",

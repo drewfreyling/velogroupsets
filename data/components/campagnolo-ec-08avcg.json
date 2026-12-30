@@ -3,9 +3,7 @@
   "slug": "ec-08avcg",
   "name": "Avanti eight-speed Ergopower control pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-avanti-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-avanti-8-speed"],
   "type": "shifters",
   "model_number": "EC-08AVCG",
   "weight_g": 466,

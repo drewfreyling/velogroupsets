@@ -3,9 +3,7 @@
   "slug": "sl-6207-ba",
   "name": "600 EX friction downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6207"
-  ],
+  "groupset_ids": ["shimano-600-ex-6207"],
   "type": "shifters",
   "model_number": "SL-6207-BA",
   "weight_g": 63,

@@ -3,9 +3,7 @@
   "slug": "bb-mt60",
   "name": "Shimano MTB square-taper bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-dx-m650"
-  ],
+  "groupset_ids": ["shimano-deore-dx-m650"],
   "type": "bottom-bracket",
   "model_number": "BB-MT60",
   "weight_g": 320,

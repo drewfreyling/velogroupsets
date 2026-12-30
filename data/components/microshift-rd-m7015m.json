@@ -3,10 +3,7 @@
   "slug": "rd-m7015m",
   "name": "ADVENT MX Pro rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent-mx-10",
-    "microshift-advent-mx-11"
-  ],
+  "groupset_ids": ["microshift-advent-mx-10", "microshift-advent-mx-11"],
   "type": "rear-derailleur",
   "model_number": "RD-M7015M",
   "weight_g": 358,
@@ -36,10 +33,7 @@
   "specifications": {
     "cage": "Medium",
     "front_speeds": 1,
-    "rear_speed_options": [
-      10,
-      11
-    ],
+    "rear_speed_options": [10, 11],
     "total_capacity_teeth": 39,
     "maximum_sprocket_teeth": 50,
     "minimum_sprocket_teeth": null,

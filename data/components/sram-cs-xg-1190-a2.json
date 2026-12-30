@@ -3,9 +3,7 @@
   "slug": "cs-xg-1190-a2",
   "name": "RED cassette",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-red-22"
-  ],
+  "groupset_ids": ["sram-red-22"],
   "type": "cassette",
   "model_number": "CS-XG-1190-A2",
   "weight_g": 151,

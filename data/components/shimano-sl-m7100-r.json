@@ -3,9 +3,7 @@
   "slug": "sl-m7100-r",
   "name": "SL-M7100-R right-hand trigger shifter",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m7100"
-  ],
+  "groupset_ids": ["shimano-slx-m7100"],
   "type": "shifters",
   "model_number": "SL-M7100-R",
   "weight_g": 117,

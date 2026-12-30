@@ -3,10 +3,7 @@
   "slug": "fd-rx820",
   "name": "GRX braze-on front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-rx820",
-    "shimano-grx-rx610"
-  ],
+  "groupset_ids": ["shimano-grx-rx820", "shimano-grx-rx610"],
   "type": "front-derailleur",
   "model_number": "FD-RX820",
   "weight_g": 96,
@@ -52,10 +49,7 @@
     "maximum_chainring_teeth": 48,
     "compatible_chain": "HG 12-speed",
     "swing_type": "Down swing",
-    "chainstay_angle_range_degrees": [
-      63,
-      66
-    ],
+    "chainstay_angle_range_degrees": [63, 66],
     "minimum_large_chainring_teeth": 46,
     "cage_material": "Steel",
     "cable_adjuster": true,

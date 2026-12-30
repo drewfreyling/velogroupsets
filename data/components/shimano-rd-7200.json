@@ -3,9 +3,7 @@
   "slug": "rd-7200",
   "name": "Dura-Ace rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ex-7200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ex-7200"],
   "type": "rear-derailleur",
   "model_number": "RD-7200",
   "weight_g": 175,

@@ -3,9 +3,7 @@
   "slug": "rd-5000",
   "name": "Santé rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sante-5000"
-  ],
+  "groupset_ids": ["shimano-sante-5000"],
   "type": "rear-derailleur",
   "model_number": "RD-5000",
   "weight_g": null,

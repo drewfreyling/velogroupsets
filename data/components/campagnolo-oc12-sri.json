@@ -3,10 +3,7 @@
   "slug": "oc12-sri",
   "name": "Super Record Ultra-Torque bottom-bracket cups (Italian thread)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-super-record-11-speed",
-    "campagnolo-super-record-eps-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-super-record-11-speed", "campagnolo-super-record-eps-11-speed"],
   "type": "bottom-bracket",
   "model_number": "OC12-SRI",
   "weight_g": null,

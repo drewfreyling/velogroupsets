@@ -3,9 +3,7 @@
   "slug": "fc-mt60-sg",
   "name": "Deore DX SG triple crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-dx-m650"
-  ],
+  "groupset_ids": ["shimano-deore-dx-m650"],
   "type": "crankset",
   "model_number": "FC-MT60-SG",
   "weight_g": 740,
@@ -29,16 +27,9 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      48,
-      38,
-      28
-    ],
+    "chainrings_teeth": [48, 38, 28],
     "front_speeds": 3,
     "includes_bottom_bracket": false,
-    "bolt_circle_diameters_mm": [
-      110,
-      74
-    ]
+    "bolt_circle_diameters_mm": [110, 74]
   }
 }

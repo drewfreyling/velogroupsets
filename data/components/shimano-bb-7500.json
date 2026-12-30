@@ -48,23 +48,10 @@
   "specifications": {
     "interface": "Square taper",
     "bearing_type": "Retained balls",
-    "available_spindle_lengths_mm": [
-      107,
-      109
-    ],
-    "available_shell_widths_mm": [
-      68,
-      70
-    ],
-    "available_spindle_shell_configurations": [
-      "107 mm spindle; 68 mm shell",
-      "109 mm spindle; 70 mm shell"
-    ],
-    "available_threads": [
-      "English 1.37 inch × 24 TPI",
-      "French 35 × 1.0 mm",
-      "Italian 36 mm × 24 TPI"
-    ],
+    "available_spindle_lengths_mm": [107, 109],
+    "available_shell_widths_mm": [68, 70],
+    "available_spindle_shell_configurations": ["107 mm spindle; 68 mm shell", "109 mm spindle; 70 mm shell"],
+    "available_threads": ["English 1.37 inch × 24 TPI", "French 35 × 1.0 mm", "Italian 36 mm × 24 TPI"],
     "ball_race_finish": "Super polished (catalogue option)",
     "spindle_reference_note": "The FC-7500 / BB-7500 catalogue diagram pairs the 107 mm spindle with a 68 mm shell and the 109 mm spindle with a 70 mm shell. These are available fittings, not an identification of the spindle used for the separately published 256 g BB-parts figure."
   }

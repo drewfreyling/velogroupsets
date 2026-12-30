@@ -3,9 +3,7 @@
   "slug": "pd-1056",
   "name": "105 SC clipless pedals",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-sc-1055"
-  ],
+  "groupset_ids": ["shimano-105-sc-1055"],
   "type": "pedals",
   "model_number": "PD-1056",
   "weight_g": 460,

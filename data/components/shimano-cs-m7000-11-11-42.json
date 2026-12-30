@@ -3,9 +3,7 @@
   "slug": "cs-m7000-11-11-42",
   "name": "SLX 11-speed 11–42T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m7000"
-  ],
+  "groupset_ids": ["shimano-slx-m7000"],
   "type": "cassette",
   "model_number": "CS-M7000-11",
   "weight_g": 476,
@@ -39,18 +37,6 @@
     "lockring_material": "Steel",
     "finish": "Shot-Ni steel sprockets; anodized aluminum spider; plated steel lockring",
     "cassette_group": "bt",
-    "sprockets_teeth": [
-      11,
-      13,
-      15,
-      17,
-      19,
-      21,
-      24,
-      28,
-      32,
-      37,
-      42
-    ]
+    "sprockets_teeth": [11, 13, 15, 17, 19, 21, 24, 28, 32, 37, 42]
   }
 }

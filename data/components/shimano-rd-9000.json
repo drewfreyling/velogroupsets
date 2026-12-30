@@ -3,9 +3,7 @@
   "slug": "rd-9000",
   "name": "Dura-Ace rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-9000"
-  ],
+  "groupset_ids": ["shimano-dura-ace-9000"],
   "type": "rear-derailleur",
   "model_number": "RD-9000",
   "weight_g": 158,

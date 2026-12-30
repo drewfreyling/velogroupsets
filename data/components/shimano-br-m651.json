@@ -3,9 +3,7 @@
   "slug": "br-m651",
   "name": "Deore DX cantilever brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-dx-m650"
-  ],
+  "groupset_ids": ["shimano-deore-dx-m650"],
   "type": "brake-calipers",
   "model_number": "BR-M651",
   "weight_g": null,

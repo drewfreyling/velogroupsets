@@ -3,9 +3,7 @@
   "slug": "bs-t09",
   "name": "Bar end shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-r9"
-  ],
+  "groupset_ids": ["microshift-r9"],
   "type": "shifters",
   "model_number": "BS-T09",
   "weight_g": 163,
@@ -28,9 +26,6 @@
     "handlebar_type": "Bar end",
     "front_shifting": "Friction for double or triple chainrings",
     "right_shifter_mode": "Index / Friction",
-    "available_front_speeds": [
-      2,
-      3
-    ]
+    "available_front_speeds": [2, 3]
   }
 }

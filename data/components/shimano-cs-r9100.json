@@ -3,10 +3,7 @@
   "slug": "cs-r9100",
   "name": "Dura-Ace cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-r9100",
-    "shimano-dura-ace-di2-r9150"
-  ],
+  "groupset_ids": ["shimano-dura-ace-r9100", "shimano-dura-ace-di2-r9150"],
   "type": "cassette",
   "model_number": "CS-R9100",
   "weight_g": 175,
@@ -36,19 +33,7 @@
   "specifications": {
     "rear_speeds": 11,
     "sprocket_range": "11–25T",
-    "sprockets_teeth": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      19,
-      21,
-      23,
-      25
-    ],
+    "sprockets_teeth": [11, 12, 13, 14, 15, 16, 17, 19, 21, 23, 25],
     "cassette_system": "HG-EV",
     "chain_compatibility": "LINKGLIDE, HG 11-speed",
     "steel_sprocket_count": 6,

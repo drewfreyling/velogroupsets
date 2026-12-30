@@ -3,9 +3,7 @@
   "slug": "ep02-xe09",
   "name": "Xenon shifters pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-xenon-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-xenon-9-speed"],
   "type": "shifters",
   "model_number": "EP02-XE09",
   "weight_g": 406,

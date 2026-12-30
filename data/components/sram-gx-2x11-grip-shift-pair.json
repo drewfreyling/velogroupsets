@@ -3,9 +3,7 @@
   "slug": "gx-2x11-grip-shift-pair",
   "name": "GX 2×11 Grip Shift pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-gx-2x11"
-  ],
+  "groupset_ids": ["sram-gx-2x11"],
   "type": "shifters",
   "model_number": "GX 2x11 X-ACTUATION Grip Shift",
   "weight_g": 286,

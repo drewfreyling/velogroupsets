@@ -3,9 +3,7 @@
   "slug": "bb-03cart",
   "name": "CART 111 bottom bracket — English BC 1.37×24 TPI",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-icarus-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-icarus-8-speed"],
   "type": "bottom-bracket",
   "model_number": "BB-03CART",
   "weight_g": null,

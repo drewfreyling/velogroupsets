@@ -3,9 +3,7 @@
   "slug": "fd-6300",
   "name": "600 AX front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ax-6300"
-  ],
+  "groupset_ids": ["shimano-600-ax-6300"],
   "type": "front-derailleur",
   "model_number": "FD-6300",
   "weight_g": 107,

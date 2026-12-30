@@ -3,9 +3,7 @@
   "slug": "cs-xs-1299-a1",
   "name": "Eagle T-Type cassette",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-xx-sl-eagle-transmission"
-  ],
+  "groupset_ids": ["sram-xx-sl-eagle-transmission"],
   "type": "cassette",
   "model_number": "CS-XS-1299-A1",
   "weight_g": 350,

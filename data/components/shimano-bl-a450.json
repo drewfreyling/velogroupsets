@@ -3,9 +3,7 @@
   "slug": "bl-a450",
   "name": "Exage Sport brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-sport"
-  ],
+  "groupset_ids": ["shimano-exage-sport"],
   "type": "brake-levers",
   "model_number": "BL-A450",
   "weight_g": null,

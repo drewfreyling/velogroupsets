@@ -3,9 +3,7 @@
   "slug": "sw-m6250-r",
   "name": "Deore Di2 right-hand wireless shift switch",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-di2-m6200"
-  ],
+  "groupset_ids": ["shimano-deore-di2-m6200"],
   "type": "shifters",
   "model_number": "SW-M6250-R",
   "weight_g": null,

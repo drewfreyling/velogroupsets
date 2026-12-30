@@ -3,9 +3,7 @@
   "slug": "st-2300",
   "name": "Road shift/brake control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-2300"
-  ],
+  "groupset_ids": ["shimano-2300"],
   "type": "shifters",
   "model_number": "ST-2300",
   "weight_g": null,

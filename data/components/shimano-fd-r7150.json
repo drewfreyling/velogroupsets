@@ -3,9 +3,7 @@
   "slug": "fd-r7150",
   "name": "105 twelve-speed Di2 front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-di2-r7100"
-  ],
+  "groupset_ids": ["shimano-105-di2-r7100"],
   "type": "front-derailleur",
   "model_number": "FD-R7150",
   "weight_g": 142,
@@ -47,10 +45,7 @@
     "maximum_chainring_teeth": 52,
     "compatible_chain": "HG 12-speed",
     "swing_type": "Down swing",
-    "chainstay_angle_range_degrees": [
-      61,
-      66
-    ],
+    "chainstay_angle_range_degrees": [61, 66],
     "minimum_large_chainring_teeth": 50,
     "cage_material": "Steel",
     "bracket_material": "Aluminum",

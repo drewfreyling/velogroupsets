@@ -6,12 +6,12 @@ External component indexes were used to discover documents. Each adopted fact wa
 
 ## Weights
 
-| Component | Weight | Manufacturer reference |
-| --- | --- | --- |
-| [RD20-CH12](../data/components/campagnolo-rd20-ch12.json) | 220 g | [Campagnolo Chorus twelve-speed mechanical rear derailleur](https://www.campagnolo.com/us-en/chorus-12-speed-rear-derailleur/CRDCHORUS12S.html), Specifications → Weight |
-| [RD18-CEB1M](../data/components/campagnolo-rd18-ceb1m.json) | 230 g | [Campagnolo Centaur eleven-speed medium-cage rear derailleur](https://www.campagnolo.com/us-en/centaur-rear-derailleur/CRDCENTAURBLACK11S.html), Specifications → Weight |
-| [ST-R9120](../data/components/shimano-st-r9120.json) | 505 g / pair | [Shimano 2017 trade sales/support manual, printed/PDF p. 335](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2017_TRADE_SALES_SUPPORT_MANUAL.pdf#page=335), Average weight: **505g/pair**, repeated under both left/right columns |
-| [ST-R9170](../data/components/shimano-st-r9170.json) | 320 g / pair | [Shimano 2020 trade sales/support manual, printed/PDF p. 132](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2020_TRADE_SALES_SUPPORT_MANUAL.pdf#page=132), ST-R9170 product entry: **320 g (Pair)** |
+| Component                                                   | Weight       | Manufacturer reference                                                                                                                                                                                                                         |
+| ----------------------------------------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [RD20-CH12](../data/components/campagnolo-rd20-ch12.json)   | 220 g        | [Campagnolo Chorus twelve-speed mechanical rear derailleur](https://www.campagnolo.com/us-en/chorus-12-speed-rear-derailleur/CRDCHORUS12S.html), Specifications → Weight                                                                       |
+| [RD18-CEB1M](../data/components/campagnolo-rd18-ceb1m.json) | 230 g        | [Campagnolo Centaur eleven-speed medium-cage rear derailleur](https://www.campagnolo.com/us-en/centaur-rear-derailleur/CRDCENTAURBLACK11S.html), Specifications → Weight                                                                       |
+| [ST-R9120](../data/components/shimano-st-r9120.json)        | 505 g / pair | [Shimano 2017 trade sales/support manual, printed/PDF p. 335](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2017_TRADE_SALES_SUPPORT_MANUAL.pdf#page=335), Average weight: **505g/pair**, repeated under both left/right columns |
+| [ST-R9170](../data/components/shimano-st-r9170.json)        | 320 g / pair | [Shimano 2020 trade sales/support manual, printed/PDF p. 132](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2020_TRADE_SALES_SUPPORT_MANUAL.pdf#page=132), ST-R9170 product entry: **320 g (Pair)**                              |
 
 These are manufacturer-listed reference weights, not contributor measurements.
 
@@ -21,13 +21,13 @@ The Shimano references are complete left/right control pairs, excluding separate
 
 The exact-model product pages explicitly support cassettes with **10T smallest sprockets**. That fills the previously null smallest-sprocket field for these models. It does not establish total capacity or maximum front chainring difference by arithmetic.
 
-| Models | Manufacturer compatibility statement |
-| --- | --- |
-| [RD-RED-E-E1](https://www.sram.com/en/sram/models/rd-red-e-e1), [RD-FRC-E-E1](https://www.sram.com/en/sram/models/rd-frc-e-e1), [RD-RIV-E-E1](https://www.sram.com/en/sram/models/rd-riv-e-e1) | 10–28T through 10–36T cassettes |
-| [RD-RIV-E-D1](https://www.sram.com/en/sram/models/rd-riv-e-d1) | 10–28T, 10–30T, 10–33T and 10–36T cassettes |
-| [RD-RED1-E-D1](https://www.sram.com/en/sram/models/rd-red1-e-d1), [RD-RIV1-E-D1](https://www.sram.com/en/sram/models/rd-riv1-e-d1), [RD-FRC-1E-D2](https://www.sram.com/en/sram/models/rd-frc-1e-d2) | 1x with 10–44T XPLR and 10–36T cassettes |
-| [RD-APX-1E-D1](https://www.sram.com/en/sram/models/rd-apx-1e-d1) | 1x with 11–44T XPLR, 10–44T XPLR and 10–36T cassettes; the 11T option is not a minimum restriction |
-| [RD-RED-1E-E1](https://www.sram.com/en/sram/models/rd-red-1e-e1), [RD-FRC-1E-E1](https://www.sram.com/en/sram/models/rd-frc-1e-e1), [RD-RIV-1E-E1](https://www.sram.com/en/sram/models/rd-riv-1e-e1) | 1x with a 10–46T thirteen-speed XPLR cassette |
+| Models                                                                                                                                                                                               | Manufacturer compatibility statement                                                               |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| [RD-RED-E-E1](https://www.sram.com/en/sram/models/rd-red-e-e1), [RD-FRC-E-E1](https://www.sram.com/en/sram/models/rd-frc-e-e1), [RD-RIV-E-E1](https://www.sram.com/en/sram/models/rd-riv-e-e1)       | 10–28T through 10–36T cassettes                                                                    |
+| [RD-RIV-E-D1](https://www.sram.com/en/sram/models/rd-riv-e-d1)                                                                                                                                       | 10–28T, 10–30T, 10–33T and 10–36T cassettes                                                        |
+| [RD-RED1-E-D1](https://www.sram.com/en/sram/models/rd-red1-e-d1), [RD-RIV1-E-D1](https://www.sram.com/en/sram/models/rd-riv1-e-d1), [RD-FRC-1E-D2](https://www.sram.com/en/sram/models/rd-frc-1e-d2) | 1x with 10–44T XPLR and 10–36T cassettes                                                           |
+| [RD-APX-1E-D1](https://www.sram.com/en/sram/models/rd-apx-1e-d1)                                                                                                                                     | 1x with 11–44T XPLR, 10–44T XPLR and 10–36T cassettes; the 11T option is not a minimum restriction |
+| [RD-RED-1E-E1](https://www.sram.com/en/sram/models/rd-red-1e-e1), [RD-FRC-1E-E1](https://www.sram.com/en/sram/models/rd-frc-1e-e1), [RD-RIV-1E-E1](https://www.sram.com/en/sram/models/rd-riv-1e-e1) | 1x with a 10–46T thirteen-speed XPLR cassette                                                      |
 
 Two support articles independently establish **39T total capacity**:
 
@@ -40,11 +40,11 @@ Existing largest-sprocket limits remain unchanged. The minimum size of the **lar
 
 The original [Campagnolo 1998 technical specifications](https://www.campyonly.com/images/catalogs/1998/1998_tech_specs.pdf), **printed p. 8 / PDF p. 10**, explicitly identify these exact item codes:
 
-| Component | Matching bottom-bracket spindle | Nominal chainline |
-| --- | --- | --- |
-| [FC-21RE](../data/components/campagnolo-fc-21re.json) | 102 mm | 43.5 mm |
-| [FC-21CH](../data/components/campagnolo-fc-21ch.json) | 102 mm | 43.5 mm |
-| [FC-21AT](../data/components/campagnolo-fc-21at.json) | 111 mm | 43.5 mm |
+| Component                                             | Matching bottom-bracket spindle | Nominal chainline |
+| ----------------------------------------------------- | ------------------------------- | ----------------- |
+| [FC-21RE](../data/components/campagnolo-fc-21re.json) | 102 mm                          | 43.5 mm           |
+| [FC-21CH](../data/components/campagnolo-fc-21ch.json) | 102 mm                          | 43.5 mm           |
+| [FC-21AT](../data/components/campagnolo-fc-21at.json) | 111 mm                          | 43.5 mm           |
 
 The spindle figure describes the matching bottom bracket, not a spindle included in the crankset. This original manufacturer scan is a supplementary citation; it does not change the approved archive rules for primary technical documents.
 

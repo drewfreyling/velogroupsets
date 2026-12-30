@@ -3,9 +3,7 @@
   "slug": "reflex-8s-rd-aluminum",
   "name": "REFLEX 8S RD aluminum-body rear derailleur",
   "manufacturer_id": "sensah",
-  "groupset_ids": [
-    "sensah-reflex-8s"
-  ],
+  "groupset_ids": ["sensah-reflex-8s"],
   "type": "rear-derailleur",
   "model_number": "REFLEX 8S RD",
   "weight_g": 260,

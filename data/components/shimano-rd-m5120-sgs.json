@@ -3,10 +3,7 @@
   "slug": "rd-m5120-sgs",
   "name": "Deore rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m5100",
-    "shimano-deore-m4100"
-  ],
+  "groupset_ids": ["shimano-deore-m5100", "shimano-deore-m4100"],
   "type": "rear-derailleur",
   "model_number": "RD-M5120-SGS",
   "weight_g": null,
@@ -45,10 +42,7 @@
   ],
   "specifications": {
     "cage": "SGS",
-    "rear_speeds": [
-      10,
-      11
-    ],
+    "rear_speeds": [10, 11],
     "front_speeds": 2,
     "total_capacity_teeth": 41,
     "maximum_sprocket_teeth": 42,

@@ -3,11 +3,7 @@
   "slug": "cs-xg-1271-d1",
   "name": "RED XPLR eTap AXS cassette",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-red-xplr-etap-axs-d1",
-    "sram-force-xplr-etap-axs-d1",
-    "sram-force-xplr-axs-d2"
-  ],
+  "groupset_ids": ["sram-red-xplr-etap-axs-d1", "sram-force-xplr-etap-axs-d1", "sram-force-xplr-axs-d2"],
   "type": "cassette",
   "model_number": "CS-XG-1271-D1",
   "weight_g": 373,

@@ -3,9 +3,7 @@
   "slug": "hb-m960",
   "name": "XTR front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m960"
-  ],
+  "groupset_ids": ["shimano-xtr-m960"],
   "type": "front-hub",
   "model_number": "HB-M960",
   "weight_g": 137,
@@ -30,11 +28,7 @@
   "specifications": {
     "axle_type": "Quick release",
     "over_locknut_dimension_mm": 100,
-    "available_spoke_holes": [
-      28,
-      32,
-      36
-    ],
+    "available_spoke_holes": [28, 32, 36],
     "flange_pitch_circle_diameter_mm": 38,
     "flange_distance_mm": 71.6,
     "quick_release_skewer_length_mm": 133,

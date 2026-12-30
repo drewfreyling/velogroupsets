@@ -3,9 +3,7 @@
   "slug": "st-r8070",
   "name": "Ultegra Di2 shift/brake control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-di2-r8050"
-  ],
+  "groupset_ids": ["shimano-ultegra-di2-r8050"],
   "type": "shifters",
   "model_number": "ST-R8070",
   "weight_g": 360,
@@ -60,10 +58,7 @@
     "reach_adjustable": true,
     "brake_lever_material": "Aluminum",
     "bracket_material": "CFRP",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "di2_wired_shifting": true,
     "di2_wireless_shifting": false,
     "etube_firmware_update": true,
@@ -76,13 +71,9 @@
     "brake_actuation": "Hydraulic",
     "brake_type": "Hydraulic disc",
     "brake_fluid": "Shimano mineral oil",
-    "brake_hose_options": [
-      "SM-BH90-JK-SSR"
-    ],
+    "brake_hose_options": ["SM-BH90-JK-SSR"],
     "hose_joint": "Straight",
-    "recommended_caliper_models": [
-      "BR-R8070"
-    ],
+    "recommended_caliper_models": ["BR-R8070"],
     "funnel_bleeding": true,
     "free_stroke_adjustable": true,
     "front_speeds": 2,

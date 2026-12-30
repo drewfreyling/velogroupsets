@@ -3,9 +3,7 @@
   "slug": "rd-apx-1-d1",
   "name": "Apex XPLR rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-apex-xplr-d1"
-  ],
+  "groupset_ids": ["sram-apex-xplr-d1"],
   "type": "rear-derailleur",
   "model_number": "RD-APX-1-D1",
   "weight_g": null,

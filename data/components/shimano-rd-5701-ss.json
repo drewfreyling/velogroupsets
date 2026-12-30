@@ -3,9 +3,7 @@
   "slug": "rd-5701-ss",
   "name": "105 SS rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5700"
-  ],
+  "groupset_ids": ["shimano-105-5700"],
   "type": "rear-derailleur",
   "model_number": "RD-5701-SS",
   "weight_g": 230,

@@ -3,10 +3,7 @@
   "slug": "1049",
   "name": "Record crankset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-original",
-    "campagnolo-nuovo-record-original"
-  ],
+  "groupset_ids": ["campagnolo-record-original", "campagnolo-nuovo-record-original"],
   "type": "crankset",
   "model_number": "1049",
   "weight_g": null,

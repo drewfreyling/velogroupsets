@@ -3,9 +3,7 @@
   "slug": "sl-m7005-r",
   "name": "ADVENT MX 1×10 right trigger shifter",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent-mx-10"
-  ],
+  "groupset_ids": ["microshift-advent-mx-10"],
   "type": "shifters",
   "model_number": "SL-M7005-R",
   "weight_g": 117,

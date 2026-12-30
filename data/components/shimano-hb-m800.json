@@ -3,9 +3,7 @@
   "slug": "hb-m800",
   "name": "Saint front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m800"
-  ],
+  "groupset_ids": ["shimano-saint-m800"],
   "type": "front-hub",
   "model_number": "HB-M800",
   "weight_g": null,
@@ -23,10 +21,7 @@
     }
   ],
   "specifications": {
-    "available_spoke_holes": [
-      32,
-      36
-    ]
+    "available_spoke_holes": [32, 36]
   },
   "weight_excludes_skewers": true
 }

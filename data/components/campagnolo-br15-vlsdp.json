@@ -3,9 +3,7 @@
   "slug": "br15-vlsdp",
   "name": "BR15-VLSDP front/rear caliper pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-veloce-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-veloce-10-speed"],
   "type": "brake-calipers",
   "model_number": "BR15-VLSDP",
   "weight_g": null,

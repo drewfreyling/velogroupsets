@@ -3,9 +3,7 @@
   "slug": "br02-vl",
   "name": "Veloce front/rear brake caliper pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-veloce-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-veloce-9-speed"],
   "type": "brake-calipers",
   "model_number": "BR02-VL",
   "weight_g": 368,
@@ -32,10 +30,7 @@
     "includes_brake_pads": true,
     "includes_mounting_bolts": true,
     "brake_type": "Dual-pivot rim brake",
-    "reach_range_mm": [
-      39,
-      50
-    ],
+    "reach_range_mm": [39, 50],
     "weight_reference_configuration": "Complete front and rear caliper pair with factory pads and mounting bolts"
   }
 }

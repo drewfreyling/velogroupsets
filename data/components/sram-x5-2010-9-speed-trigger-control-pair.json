@@ -3,9 +3,7 @@
   "slug": "x5-2010-9-speed-trigger-control-pair",
   "name": "X-5 2010 3×9 trigger-shifter pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x5-9-speed"
-  ],
+  "groupset_ids": ["sram-x5-9-speed"],
   "type": "shifters",
   "model_number": "X-5",
   "weight_g": 260,

@@ -3,9 +3,7 @@
   "slug": "st-2400",
   "name": "Claris shift/brake control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-claris-2400"
-  ],
+  "groupset_ids": ["shimano-claris-2400"],
   "type": "shifters",
   "model_number": "ST-2400",
   "weight_g": null,
@@ -34,10 +32,7 @@
     "control_type": "Dual control",
     "bracket_material": "GFRP",
     "brake_system": "New Super SLR",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "brake_lever_material": "Aluminum",
     "shift_outer_casing_lever": "OT-SP41",
     "optical_gear_display": true,

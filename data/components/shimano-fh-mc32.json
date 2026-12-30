@@ -3,9 +3,7 @@
   "slug": "fh-mc32",
   "name": "STX MC32 7-speed rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-mc32"
-  ],
+  "groupset_ids": ["shimano-stx-mc32"],
   "type": "rear-hub",
   "model_number": "FH-MC32",
   "weight_g": null,
@@ -24,10 +22,7 @@
   ],
   "specifications": {
     "rear_speeds": 7,
-    "axle_type_options": [
-      "Quick release",
-      "Bolt-on"
-    ]
+    "axle_type_options": ["Quick release", "Bolt-on"]
   },
   "weight_excludes_skewers": true
 }

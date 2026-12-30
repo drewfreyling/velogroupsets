@@ -3,9 +3,7 @@
   "slug": "ep7-xexc",
   "name": "Xenon shifters pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-xenon-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-xenon-10-speed"],
   "type": "shifters",
   "model_number": "EP7-XEXC",
   "weight_g": 363,

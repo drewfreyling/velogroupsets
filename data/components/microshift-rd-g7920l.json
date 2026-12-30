@@ -3,9 +3,7 @@
   "slug": "rd-g7920l",
   "name": "Sword Black 2× rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-sword-black"
-  ],
+  "groupset_ids": ["microshift-sword-black"],
   "type": "rear-derailleur",
   "model_number": "RD-G7920L",
   "weight_g": 348,
@@ -24,10 +22,7 @@
   ],
   "specifications": {
     "front_speeds": 2,
-    "rear_speed_options": [
-      9,
-      10
-    ],
+    "rear_speed_options": [9, 10],
     "cage": "Long",
     "total_capacity_teeth": 45,
     "maximum_sprocket_teeth": 38,

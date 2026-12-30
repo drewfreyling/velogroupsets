@@ -3,9 +3,7 @@
   "slug": "ec-09micg",
   "name": "Mirage shifters pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-mirage-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-mirage-9-speed"],
   "type": "shifters",
   "model_number": "EC-09MICG",
   "weight_g": 400,

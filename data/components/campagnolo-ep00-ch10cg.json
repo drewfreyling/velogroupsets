@@ -3,9 +3,7 @@
   "slug": "ep00-ch10cg",
   "name": "Chorus shifters pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-chorus-10-speed"],
   "type": "shifters",
   "model_number": "EP00-CH10CG",
   "weight_g": 365,

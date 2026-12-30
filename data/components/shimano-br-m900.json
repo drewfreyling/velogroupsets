@@ -3,9 +3,7 @@
   "slug": "br-m900",
   "name": "XTR cantilever brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m900"
-  ],
+  "groupset_ids": ["shimano-xtr-m900"],
   "type": "brake-calipers",
   "model_number": "BR-M900",
   "weight_g": 340,

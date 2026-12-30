@@ -3,9 +3,7 @@
   "slug": "x0-10-speed-clutch-rear-derailleur",
   "name": "X0 ten-speed clutch rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x0-10-speed"
-  ],
+  "groupset_ids": ["sram-x0-10-speed"],
   "type": "rear-derailleur",
   "model_number": "X0",
   "weight_g": 235,
@@ -34,15 +32,8 @@
   ],
   "specifications": {
     "rear_speeds": 10,
-    "available_front_speeds": [
-      2,
-      3
-    ],
-    "cage_variants": [
-      "Short",
-      "Medium",
-      "Long"
-    ],
+    "available_front_speeds": [2, 3],
+    "cage_variants": ["Short", "Medium", "Long"],
     "clutch": true,
     "cable_pull_ratio": "Exact Actuation",
     "total_capacity_teeth": null,

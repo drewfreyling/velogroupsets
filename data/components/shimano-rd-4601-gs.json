@@ -3,9 +3,7 @@
   "slug": "rd-4601-gs",
   "name": "Tiagra rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4600"
-  ],
+  "groupset_ids": ["shimano-tiagra-4600"],
   "type": "rear-derailleur",
   "model_number": "RD-4601-GS",
   "weight_g": null,

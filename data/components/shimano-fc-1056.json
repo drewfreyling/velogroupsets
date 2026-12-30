@@ -3,9 +3,7 @@
   "slug": "fc-1056",
   "name": "105 SC crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-sc-1055"
-  ],
+  "groupset_ids": ["shimano-105-sc-1055"],
   "type": "crankset",
   "model_number": "FC-1056",
   "weight_g": null,
@@ -35,32 +33,15 @@
   "specifications": {
     "bolt_circle_diameter_mm": 130,
     "front_speeds": 2,
-    "available_crank_lengths_mm": [
-      162.5,
-      165,
-      167.5,
-      170,
-      172.5,
-      175
-    ],
-    "available_chainring_combinations": [
-      "52/42T",
-      "53/42T",
-      "53/39T"
-    ],
+    "available_crank_lengths_mm": [162.5, 165, 167.5, 170, 172.5, 175],
+    "available_chainring_combinations": ["52/42T", "53/42T", "53/39T"],
     "includes_bottom_bracket": false,
     "chainline_mm": 43.5,
     "recommended_spindle_length_mm": 107,
-    "compatible_bottom_brackets": [
-      "BB-UN71",
-      "BB-UN51"
-    ],
+    "compatible_bottom_brackets": ["BB-UN71", "BB-UN51"],
     "pedal_thread": "BC 9/16 × 20 TPI",
     "material": "Light alloy and steel",
     "compatible_chain": "Shimano HG or UG narrow chain",
-    "available_shell_widths_mm": [
-      68,
-      70
-    ]
+    "available_shell_widths_mm": [68, 70]
   }
 }

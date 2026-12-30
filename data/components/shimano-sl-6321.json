@@ -3,9 +3,7 @@
   "slug": "sl-6321",
   "name": "600 AX braze-on b, oval e tube downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ax-6300"
-  ],
+  "groupset_ids": ["shimano-600-ax-6300"],
   "type": "shifters",
   "model_number": "SL-6321",
   "weight_g": 63,

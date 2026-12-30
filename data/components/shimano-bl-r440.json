@@ -3,9 +3,7 @@
   "slug": "bl-r440",
   "name": "Tiagra flat-bar brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4400"
-  ],
+  "groupset_ids": ["shimano-tiagra-4400"],
   "type": "brake-levers",
   "model_number": "BL-R440",
   "weight_g": 175,
@@ -39,11 +37,7 @@
     "bracket_material": "Aluminum",
     "reach_adjustable": true,
     "lever_length_fingers": 2.5,
-    "compatible_brake_types": [
-      "Caliper",
-      "Cantilever",
-      "Roller brake"
-    ],
+    "compatible_brake_types": ["Caliper", "Cantilever", "Roller brake"],
     "cable_adjuster": true,
     "reach_adjustment_type": "Screw"
   }

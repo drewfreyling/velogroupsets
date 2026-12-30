@@ -3,9 +3,7 @@
   "slug": "fd15-sr2beps",
   "name": "Super Record EPS eleven-speed front derailleur (braze-on)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-super-record-eps-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-super-record-eps-11-speed"],
   "type": "front-derailleur",
   "model_number": "FD15-SR2BEPS",
   "weight_g": 127,

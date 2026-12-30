@@ -3,9 +3,7 @@
   "slug": "sl-m9295-r",
   "name": "ADVENT Trail Trigger Pro right-hand shifter",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent"
-  ],
+  "groupset_ids": ["microshift-advent"],
   "type": "shifters",
   "model_number": "SL-M9295-R",
   "weight_g": 120,

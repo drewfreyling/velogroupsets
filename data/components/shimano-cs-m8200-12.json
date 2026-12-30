@@ -64,20 +64,7 @@
   "specifications": {
     "rear_speeds": 12,
     "sprocket_range": "10–51T",
-    "sprockets_teeth": [
-      10,
-      12,
-      14,
-      16,
-      18,
-      21,
-      24,
-      28,
-      33,
-      39,
-      45,
-      51
-    ],
+    "sprockets_teeth": [10, 12, 14, 16, 18, 21, 24, 28, 33, 39, 45, 51],
     "freehub_interface": "MICRO SPLINE",
     "cassette_system": "HYPERGLIDE+",
     "chain_compatibility": "HG 12-speed",

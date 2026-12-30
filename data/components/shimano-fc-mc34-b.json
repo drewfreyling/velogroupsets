@@ -3,9 +3,7 @@
   "slug": "fc-mc34-b",
   "name": "STX MC34-B triple crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-mc34"
-  ],
+  "groupset_ids": ["shimano-stx-mc34"],
   "type": "crankset",
   "model_number": "FC-MC34-B",
   "weight_g": null,
@@ -29,15 +27,8 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      42,
-      32,
-      22
-    ],
+    "chainrings_teeth": [42, 32, 22],
     "includes_bottom_bracket": false,
-    "bolt_circle_diameters_mm": [
-      94,
-      58
-    ]
+    "bolt_circle_diameters_mm": [94, 58]
   }
 }

@@ -3,9 +3,7 @@
   "slug": "xg-1099",
   "name": "XG-1099 ten-speed 11–36T cassette",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-xx-10-speed"
-  ],
+  "groupset_ids": ["sram-xx-10-speed"],
   "type": "cassette",
   "model_number": "XG-1099",
   "weight_g": 208,
@@ -26,10 +24,7 @@
   "specifications": {
     "rear_speeds": 10,
     "sprocket_range": "11–36T",
-    "available_sprocket_ranges": [
-      "11–32T",
-      "11–36T"
-    ],
+    "available_sprocket_ranges": ["11–32T", "11–36T"],
     "construction": "X-DOME",
     "lockring_material": "AL-7075-T6"
   }

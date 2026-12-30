@@ -3,9 +3,7 @@
   "slug": "fc-g7000-40",
   "name": "Sword crankset",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-sword"
-  ],
+  "groupset_ids": ["microshift-sword"],
   "type": "crankset",
   "model_number": "FC-G7000-40",
   "weight_g": null,
@@ -25,9 +23,7 @@
   "specifications": {
     "front_speeds": 1,
     "rear_speeds": 10,
-    "chainrings_teeth": [
-      40
-    ],
+    "chainrings_teeth": [40],
     "interface": "24 mm",
     "bolt_circle_diameter_mm": 110,
     "chainring_mount": "Asymmetric bolt pattern"

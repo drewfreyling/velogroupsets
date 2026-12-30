@@ -3,9 +3,7 @@
   "slug": "rd-u4000",
   "name": "CUES rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-cues-u4000"
-  ],
+  "groupset_ids": ["shimano-cues-u4000"],
   "type": "rear-derailleur",
   "model_number": "RD-U4000",
   "weight_g": null,

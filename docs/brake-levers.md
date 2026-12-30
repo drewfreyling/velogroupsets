@@ -4,24 +4,24 @@ Standalone brake levers have their own **Brake Levers** category. Integrated ST 
 
 ## Documented groupset membership
 
-| Groupset | Standalone models | Membership source |
-| --- | --- | --- |
-| Exage Sport | BL-A450, BL-A451, BL-A452, BL-A453 | August 1988 Exage brochure, page 10 |
-| Exage Motion | BL-A251, BL-A251-EX | Same brochure, page 10 |
-| Exage 300EX | BL-A251 | 1990 dealer manual, page 34 |
-| Exage 400EX | BL-A351 | Same manual, page 33 |
-| Exage 500EX | BL-A500 | Same manual, page 32 |
-| RX100 A550 | BL-A550 | Same manual, page 28 |
-| RSX A410/A416 | BL-A410 | July 1994 catalogue, page 53; original A410 equipment |
-| 105 1050 | BL-1050, BL-1051, BL-1052 | December 1987 catalogue, scan 23 |
-| 105 SC 1055 | BL-1055 | 1990 dealer manual, page 24 |
-| 600 Ultegra 6400 | BL-6400, BL-6401, BL-6402; later BL-6403 | Same manual, page 20; July 1994 catalogue, page 52 |
-| Dura-Ace EX 7200 | BL-7200 | Manufacturer exploded view identifying Dura-Ace EX |
-| Dura-Ace AX 7300 | BL-7300 | Manufacturer exploded view and 1982 catalogue, printed page 16 |
-| Dura-Ace 7400 | BL-7400, BL-7401; later BL-7402 | December 1987 catalogue, scan 11; July 1994 catalogue, page 52 |
-| Dura-Ace 7800, Ultegra 6600, 105 5600 | BL-R600 | Manufacturer 2007 line-up, PDF pages 20–22 |
-| Dura-Ace 7900 mechanical | BL-TT79 | Manufacturer 2011 line-up, PDF page 23 |
-| Campagnolo Record 8- and 9-speed | BL-22RECG | Manufacturer 1997 spare-parts catalogue, page 54 |
+| Groupset                              | Standalone models                        | Membership source                                              |
+| ------------------------------------- | ---------------------------------------- | -------------------------------------------------------------- |
+| Exage Sport                           | BL-A450, BL-A451, BL-A452, BL-A453       | August 1988 Exage brochure, page 10                            |
+| Exage Motion                          | BL-A251, BL-A251-EX                      | Same brochure, page 10                                         |
+| Exage 300EX                           | BL-A251                                  | 1990 dealer manual, page 34                                    |
+| Exage 400EX                           | BL-A351                                  | Same manual, page 33                                           |
+| Exage 500EX                           | BL-A500                                  | Same manual, page 32                                           |
+| RX100 A550                            | BL-A550                                  | Same manual, page 28                                           |
+| RSX A410/A416                         | BL-A410                                  | July 1994 catalogue, page 53; original A410 equipment          |
+| 105 1050                              | BL-1050, BL-1051, BL-1052                | December 1987 catalogue, scan 23                               |
+| 105 SC 1055                           | BL-1055                                  | 1990 dealer manual, page 24                                    |
+| 600 Ultegra 6400                      | BL-6400, BL-6401, BL-6402; later BL-6403 | Same manual, page 20; July 1994 catalogue, page 52             |
+| Dura-Ace EX 7200                      | BL-7200                                  | Manufacturer exploded view identifying Dura-Ace EX             |
+| Dura-Ace AX 7300                      | BL-7300                                  | Manufacturer exploded view and 1982 catalogue, printed page 16 |
+| Dura-Ace 7400                         | BL-7400, BL-7401; later BL-7402          | December 1987 catalogue, scan 11; July 1994 catalogue, page 52 |
+| Dura-Ace 7800, Ultegra 6600, 105 5600 | BL-R600                                  | Manufacturer 2007 line-up, PDF pages 20–22                     |
+| Dura-Ace 7900 mechanical              | BL-TT79                                  | Manufacturer 2011 line-up, PDF page 23                         |
+| Campagnolo Record 8- and 9-speed      | BL-22RECG                                | Manufacturer 1997 spare-parts catalogue, page 54               |
 
 Each component record links to the exact source page and to a Shimano-hosted technical document or the [approved Campagnolo archive](campagnolo-record.md#approved-archived-manufacturer-documents). Original Shimano catalogues preserved by Disraeli Gears establish membership and specifications; they do not replace the required manufacturer-hosted technical document.
 

@@ -14,13 +14,13 @@ The 1981 start year remains an availability reference. A date on a replacement-p
 
 ## Supported inventory and filled details
 
-| Existing record | Details added or confirmed |
-| --- | --- |
-| FC-7500 | Single front speed; cotterless anodized light-alloy construction; 165/170/175 mm standard arms and 167.5/172.5 mm by request; 45–52T complete-crank options; 1/2 × 1/8-inch chain; BC 9/16-inch × 20 TPI pedal thread; BB-7500 fitting reference |
-| BB-7500 | Retained balls; 107 mm spindle with 68 mm shell or 109 mm spindle with 70 mm shell; English 1.37-inch × 24 TPI, French 35 × 1.0 mm and Italian 36 mm × 24 TPI cup options; optional super-polished ball race |
-| HP-7500 | Existing chromium-bearing-steel main parts, polished races, loose 5/32-inch balls and English/French thread alternatives confirmed; no additional dimensions established |
-| HB-7520 front | Large flange, anodized light-alloy shell, super-polished races, 28/32/36-hole options, loose 3/16-inch balls and M9 × 142 mm axle; existing 100 mm spacing and 240 g weight retained |
-| HB-7520 rear | Corresponding construction and spoke options; loose 1/4-inch balls; 110 mm spacing with M10 × 156 mm axle or 120 mm with M10 × 164 mm axle; 1.37-inch × 24 TPI sprocket thread and left-hand 1.29-inch × 24 TPI lockring thread; existing 313 g including lockring retained |
+| Existing record | Details added or confirmed                                                                                                                                                                                                                                                  |
+| --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| FC-7500         | Single front speed; cotterless anodized light-alloy construction; 165/170/175 mm standard arms and 167.5/172.5 mm by request; 45–52T complete-crank options; 1/2 × 1/8-inch chain; BC 9/16-inch × 20 TPI pedal thread; BB-7500 fitting reference                            |
+| BB-7500         | Retained balls; 107 mm spindle with 68 mm shell or 109 mm spindle with 70 mm shell; English 1.37-inch × 24 TPI, French 35 × 1.0 mm and Italian 36 mm × 24 TPI cup options; optional super-polished ball race                                                                |
+| HP-7500         | Existing chromium-bearing-steel main parts, polished races, loose 5/32-inch balls and English/French thread alternatives confirmed; no additional dimensions established                                                                                                    |
+| HB-7520 front   | Large flange, anodized light-alloy shell, super-polished races, 28/32/36-hole options, loose 3/16-inch balls and M9 × 142 mm axle; existing 100 mm spacing and 240 g weight retained                                                                                        |
+| HB-7520 rear    | Corresponding construction and spoke options; loose 1/4-inch balls; 110 mm spacing with M10 × 156 mm axle or 120 mm with M10 × 164 mm axle; 1.37-inch × 24 TPI sprocket thread and left-hand 1.29-inch × 24 TPI lockring thread; existing 313 g including lockring retained |
 
 There are **five component records**: front and rear HB-7520 assemblies have separate position identities, while BB-7500 is one shared record across four documented Dura-Ace ranges. No existing identity is duplicated. Available drilling, spacing and axle options do not identify the configurations used for the hub weights.
 
@@ -32,12 +32,12 @@ The FC-7500 service table separately lists A-type rings from 44–55T and B-type
 
 Both original catalogues specify a 1/2 × 1/8-inch chain and 1.37-inch × 24 TPI hub thread. The manufacturer's table distinguishes light-alloy and chromium-molybdenum-steel versions:
 
-| Teeth | Light alloy | Steel |
-| --- | --- | --- |
-| 13T | 11.0 g | 30.1 g |
-| 14T | 13.5 g | 38.0 g |
-| 15T | 15.7 g | 47.3 g |
-| 16T | 18.0 g | 53.5 g |
+| Teeth | Light alloy | Steel  |
+| ----- | ----------- | ------ |
+| 13T   | 11.0 g      | 30.1 g |
+| 14T   | 13.5 g      | 38.0 g |
+| 15T   | 15.7 g      | 47.3 g |
+| 16T   | 18.0 g      | 53.5 g |
 
 The 1981 ensemble also lists **FE-SF10 / FE-UF10 fork ends**. Frame fittings, like the tools on the 1982 pages, are outside the existing component types. No structured record is added for either category.
 

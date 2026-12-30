@@ -3,9 +3,7 @@
   "slug": "fd-r7100-f",
   "name": "105 twelve-speed mechanical front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-r7100"
-  ],
+  "groupset_ids": ["shimano-105-r7100"],
   "type": "front-derailleur",
   "model_number": "FD-R7100-F",
   "weight_g": 96,

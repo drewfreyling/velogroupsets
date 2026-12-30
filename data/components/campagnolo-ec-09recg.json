@@ -3,9 +3,7 @@
   "slug": "ec-09recg",
   "name": "Record nine-speed Ergopower lever pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-9-speed"],
   "type": "shifters",
   "model_number": "EC-09RECG",
   "weight_g": null,

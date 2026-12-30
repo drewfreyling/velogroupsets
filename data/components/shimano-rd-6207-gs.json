@@ -3,9 +3,7 @@
   "slug": "rd-6207-gs",
   "name": "600 EX long-cage rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6207"
-  ],
+  "groupset_ids": ["shimano-600-ex-6207"],
   "type": "rear-derailleur",
   "model_number": "RD-6207-GS",
   "weight_g": 217,

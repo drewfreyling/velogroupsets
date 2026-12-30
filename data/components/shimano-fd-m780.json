@@ -3,9 +3,7 @@
   "slug": "fd-m780",
   "name": "Deore XT front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m780"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m780"],
   "type": "front-derailleur",
   "model_number": "FD-M780",
   "weight_g": 153,

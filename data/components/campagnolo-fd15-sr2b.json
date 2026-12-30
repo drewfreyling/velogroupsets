@@ -3,9 +3,7 @@
   "slug": "fd15-sr2b",
   "name": "Super Record eleven-speed front derailleur (braze-on)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-super-record-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-super-record-11-speed"],
   "type": "front-derailleur",
   "model_number": "FD15-SR2B",
   "weight_g": 71,

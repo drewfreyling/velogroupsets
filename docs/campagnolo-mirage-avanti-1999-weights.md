@@ -4,17 +4,17 @@ Reviewed on **21 December 2026** against the original manufacturer product and s
 
 ## Added weights
 
-| Model | Weight | Reference configuration | Groupset |
-| --- | ---: | --- | --- |
-| [FC-21MI](../data/components/campagnolo-fc-21mi.json) | 691 g | 170 mm, 53/39T; excludes bottom bracket | Mirage nine-speed |
-| [FC-21MI3](../data/components/campagnolo-fc-21mi3.json) | 728 g | 170 mm, 52/42/32T; excludes bottom bracket | Mirage nine-speed and Avanti eight-speed |
-| [FC-31AV](../data/components/campagnolo-fc-31av.json) | 730 g | 170 mm, 53/39T; excludes bottom bracket | Avanti eight-speed |
-| [RD-09MI3](../data/components/campagnolo-rd-09mi3.json) | 289 g | Nine-speed triple; 37T total capacity, 28T largest sprocket | Mirage nine-speed |
-| [RD-08AV](../data/components/campagnolo-rd-08av.json) | 278 g | Eight-speed; 26T total capacity, 28T largest sprocket | Avanti eight-speed |
-| [RD-08AV3](../data/components/campagnolo-rd-08av3.json) | 297 g | Eight-speed triple; 37T total capacity, 28T largest sprocket | Avanti eight-speed |
-| [FD-11SMI3](../data/components/campagnolo-fd-11smi3.json) | 119 g | Braze-on triple without clamp adapter; 22T capacity, 52T largest chainring | Mirage nine-speed and Avanti eight-speed |
-| [BR-22MI](../data/components/campagnolo-br-22mi.json) | 390 g | Complete front/rear dual-pivot pair, factory pads and mounting bolts; 39–50 mm reach | Mirage nine-speed |
-| [BR-32AV](../data/components/campagnolo-br-32av.json) | 375 g | Complete front/rear dual-pivot pair, factory pads and mounting bolts; 39–50 mm reach | Avanti eight-speed |
+| Model                                                     | Weight | Reference configuration                                                              | Groupset                                 |
+| --------------------------------------------------------- | -----: | ------------------------------------------------------------------------------------ | ---------------------------------------- |
+| [FC-21MI](../data/components/campagnolo-fc-21mi.json)     |  691 g | 170 mm, 53/39T; excludes bottom bracket                                              | Mirage nine-speed                        |
+| [FC-21MI3](../data/components/campagnolo-fc-21mi3.json)   |  728 g | 170 mm, 52/42/32T; excludes bottom bracket                                           | Mirage nine-speed and Avanti eight-speed |
+| [FC-31AV](../data/components/campagnolo-fc-31av.json)     |  730 g | 170 mm, 53/39T; excludes bottom bracket                                              | Avanti eight-speed                       |
+| [RD-09MI3](../data/components/campagnolo-rd-09mi3.json)   |  289 g | Nine-speed triple; 37T total capacity, 28T largest sprocket                          | Mirage nine-speed                        |
+| [RD-08AV](../data/components/campagnolo-rd-08av.json)     |  278 g | Eight-speed; 26T total capacity, 28T largest sprocket                                | Avanti eight-speed                       |
+| [RD-08AV3](../data/components/campagnolo-rd-08av3.json)   |  297 g | Eight-speed triple; 37T total capacity, 28T largest sprocket                         | Avanti eight-speed                       |
+| [FD-11SMI3](../data/components/campagnolo-fd-11smi3.json) |  119 g | Braze-on triple without clamp adapter; 22T capacity, 52T largest chainring           | Mirage nine-speed and Avanti eight-speed |
+| [BR-22MI](../data/components/campagnolo-br-22mi.json)     |  390 g | Complete front/rear dual-pivot pair, factory pads and mounting bolts; 39–50 mm reach | Mirage nine-speed                        |
+| [BR-32AV](../data/components/campagnolo-br-32av.json)     |  375 g | Complete front/rear dual-pivot pair, factory pads and mounting bolts; 39–50 mm reach | Avanti eight-speed                       |
 
 The original [1999 Technology and Emotion catalogue, PDF spread 32](https://www.bikecatalogs.com/download/2350#page=32), prints the exact codes, weights, group memberships and limits. Both tables explicitly list **FC-21MI3** and **FD-11SMI3**: each has one canonical record shared across the two groupsets. No Avanti-specific replacement code is invented. Older FCI11MI, FCI01AV and RDI11AV records remain separate; model-code similarity does not establish a revision equivalence. Groupset start years are preserved.
 

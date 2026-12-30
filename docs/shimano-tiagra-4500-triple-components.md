@@ -4,9 +4,9 @@ Reviewed on **24 December 2026** from original manufacturer line-ups, specificat
 
 The [2008 Tiagra line-up, PDF p. 24 / printed p. 23](https://productinfo.shimano.com/pdfs/product/archive/2008_LINE-UP_CHART.pdf#page=24) explicitly places both models in the triple drivetrain with ST-4500, RD-4500-GS and the already-catalogued SM-FC4500 cup unit. Membership is sourced independently from compatibility.
 
-| Model | Documented reference | Weight |
-| --- | --- | --- |
-| [FD-4503](../data/components/shimano-fd-4503.json) | 3×9-speed, 20T front difference/capacity, 50T maximum chainring, 45 mm chainline, clamp/braze-on mounting alternatives | Not yet sourced |
+| Model                                              | Documented reference                                                                                                                    | Weight          |
+| -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | --------------- |
+| [FD-4503](../data/components/shimano-fd-4503.json) | 3×9-speed, 20T front difference/capacity, 50T maximum chainring, 45 mm chainline, clamp/braze-on mounting alternatives                  | Not yet sourced |
 | [FC-4503](../data/components/shimano-fc-4503.json) | 50/39/30T triple, 130/74 mm BCDs, 165/170/175 mm arm choices, 45 mm chainline, two-piece solid construction and SM-FC4500 external cups | Not yet sourced |
 
 ## Front derailleur

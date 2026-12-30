@@ -3,9 +3,7 @@
   "slug": "fd-m4000",
   "name": "Alivio front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-m4000"
-  ],
+  "groupset_ids": ["shimano-alivio-m4000"],
   "type": "front-derailleur",
   "model_number": "FD-M4000",
   "weight_g": null,

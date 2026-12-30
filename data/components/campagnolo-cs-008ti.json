@@ -3,9 +3,7 @@
   "slug": "cs-008ti",
   "name": "Record eight-speed titanium cassette",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-8-speed"],
   "type": "cassette",
   "model_number": "CS-008TI",
   "weight_g": null,

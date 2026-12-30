@@ -3,9 +3,7 @@
   "slug": "rd-l512-sgs",
   "name": "Light Action original SGS rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-light-action"
-  ],
+  "groupset_ids": ["shimano-light-action"],
   "type": "rear-derailleur",
   "model_number": "RD-L512-SGS",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "cn-5701",
   "name": "105 double ten-speed chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5700"
-  ],
+  "groupset_ids": ["shimano-105-5700"],
   "type": "chain",
   "model_number": "CN-5701",
   "weight_g": 267,

@@ -3,9 +3,7 @@
   "slug": "st-m060",
   "name": "Deore LX Rapidfire combined shift/brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m550"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m550"],
   "type": "shifters",
   "model_number": "ST-M060",
   "weight_g": 326,

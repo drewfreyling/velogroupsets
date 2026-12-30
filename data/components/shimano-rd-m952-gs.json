@@ -3,10 +3,7 @@
   "slug": "rd-m952-gs",
   "name": "XTR nine-speed GS rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m950",
-    "shimano-xtr-m960"
-  ],
+  "groupset_ids": ["shimano-xtr-m950", "shimano-xtr-m960"],
   "type": "rear-derailleur",
   "model_number": "RD-M952-GS",
   "weight_g": 207,

@@ -3,9 +3,7 @@
   "slug": "ekar-gt-rear-derailleur",
   "name": "Ekar GT rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-ekar-gt-13-speed"
-  ],
+  "groupset_ids": ["campagnolo-ekar-gt-13-speed"],
   "type": "rear-derailleur",
   "model_number": "Ekar GT",
   "weight_g": 310,

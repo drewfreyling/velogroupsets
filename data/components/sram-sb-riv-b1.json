@@ -3,9 +3,7 @@
   "slug": "sb-riv-b1",
   "name": "Rival shift/brake control pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-rival-22"
-  ],
+  "groupset_ids": ["sram-rival-22"],
   "type": "shifters",
   "model_number": "SB-RIV-B1",
   "weight_g": 332,

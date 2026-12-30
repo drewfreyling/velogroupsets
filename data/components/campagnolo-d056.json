@@ -3,9 +3,7 @@
   "slug": "d056",
   "name": "Athena Compact standalone brake-lever pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-d000a"
-  ],
+  "groupset_ids": ["campagnolo-athena-d000a"],
   "type": "brake-levers",
   "model_number": "D056",
   "weight_g": null,

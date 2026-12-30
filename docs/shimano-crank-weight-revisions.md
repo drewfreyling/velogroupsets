@@ -2,12 +2,12 @@
 
 Reviewed on **28 November 2026**. Four additional model-specific cranksets have qualified weights in Shimano’s **2025–2026 specifications v3.5**, dated 15 April 2026. Existing component identities, positive weights and primary documents remain unchanged.
 
-| Component | Weighed configuration | Weight | BCD / mount | Weight reference |
-| --- | --- | ---: | --- | --- |
-| [FC-M8000-B1](../data/components/shimano-fc-m8000-b1.json) | 170 mm, 30T, excludes bottom bracket | 669 g | 96 mm | [PDF 52 / printed 49](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=52) |
-| [FC-M9125-1](../data/components/shimano-fc-m9125-1.json) | 170 mm, 32T, excludes bottom bracket | 578 g | Direct mount | [PDF 49 / printed 46](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=49) |
-| [FC-R8100-P](../data/components/shimano-fc-r8100-p.json) | 170 mm, 50/34T, integrated power meter, excludes bottom bracket | 758 g | 110 mm | [PDF 170 / printed 167](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=170) |
-| [FC-R9200-PX](../data/components/shimano-fc-r9200-px.json) | 170 mm, 50/34T, integrated power meter, excludes bottom bracket | 745 g | 110 mm | Same table |
+| Component                                                  | Weighed configuration                                           | Weight | BCD / mount  | Weight reference                                                                                                            |
+| ---------------------------------------------------------- | --------------------------------------------------------------- | -----: | ------------ | --------------------------------------------------------------------------------------------------------------------------- |
+| [FC-M8000-B1](../data/components/shimano-fc-m8000-b1.json) | 170 mm, 30T, excludes bottom bracket                            |  669 g | 96 mm        | [PDF 52 / printed 49](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=52)    |
+| [FC-M9125-1](../data/components/shimano-fc-m9125-1.json)   | 170 mm, 32T, excludes bottom bracket                            |  578 g | Direct mount | [PDF 49 / printed 46](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=49)    |
+| [FC-R8100-P](../data/components/shimano-fc-r8100-p.json)   | 170 mm, 50/34T, integrated power meter, excludes bottom bracket |  758 g | 110 mm       | [PDF 170 / printed 167](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=170) |
+| [FC-R9200-PX](../data/components/shimano-fc-r9200-px.json) | 170 mm, 50/34T, integrated power meter, excludes bottom bracket |  745 g | 110 mm       | Same table                                                                                                                  |
 
 All three weight-row headings explicitly specify **170 mm, w/o bottom bracket**. The selected chainring combinations appear alongside their masses. These are actual manufacturer reference configurations under the [crankset guidelines](weights-guidelines.md#cranksets); no crank-length conversion, bottom-bracket subtraction or battery deduction is used. Other arm lengths and chainring options do not inherit these weights.
 

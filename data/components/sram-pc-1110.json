@@ -3,9 +3,7 @@
   "slug": "pc-1110",
   "name": "PC-1110 eleven-speed chain",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-nx-11-speed"
-  ],
+  "groupset_ids": ["sram-nx-11-speed"],
   "type": "chain",
   "model_number": "PC-1110",
   "weight_g": 259,

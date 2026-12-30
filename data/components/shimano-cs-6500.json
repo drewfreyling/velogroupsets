@@ -3,9 +3,7 @@
   "slug": "cs-6500",
   "name": "Ultegra nine-speed cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6500"
-  ],
+  "groupset_ids": ["shimano-ultegra-6500"],
   "type": "cassette",
   "model_number": "CS-6500",
   "weight_g": 203,

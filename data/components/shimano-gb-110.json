@@ -3,9 +3,7 @@
   "slug": "gb-110",
   "name": "Dura-Ace EX bottom-bracket set",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ex-7200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ex-7200"],
   "type": "bottom-bracket",
   "model_number": "GB-110",
   "weight_g": null,

@@ -3,10 +3,7 @@
   "slug": "sp01-da272",
   "name": "Daytona 27.2 mm seatpost",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-daytona-9-speed",
-    "campagnolo-daytona-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-daytona-9-speed", "campagnolo-daytona-10-speed"],
   "type": "seatpost",
   "model_number": "SP01-DA272",
   "weight_g": 230,

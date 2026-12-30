@@ -3,9 +3,7 @@
   "slug": "fc-7000",
   "name": "Dura-Ace crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-10-7000"
-  ],
+  "groupset_ids": ["shimano-dura-ace-10-7000"],
   "type": "crankset",
   "model_number": "FC-7000",
   "weight_g": null,

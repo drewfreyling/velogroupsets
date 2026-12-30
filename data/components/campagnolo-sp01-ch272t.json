@@ -3,10 +3,7 @@
   "slug": "sp01-ch272t",
   "name": "Chorus 27.2 mm seatpost",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-9-speed",
-    "campagnolo-chorus-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-chorus-9-speed", "campagnolo-chorus-10-speed"],
   "type": "seatpost",
   "model_number": "SP01-CH272T",
   "weight_g": 195,

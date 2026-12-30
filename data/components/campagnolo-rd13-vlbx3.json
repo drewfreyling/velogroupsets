@@ -3,9 +3,7 @@
   "slug": "rd13-vlbx3",
   "name": "Veloce Triple rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-veloce-triple-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-veloce-triple-10-speed"],
   "type": "rear-derailleur",
   "model_number": "RD13-VLBX3",
   "weight_g": 238,

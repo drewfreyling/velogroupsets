@@ -3,10 +3,7 @@
   "slug": "fc-m6100-1",
   "name": "Deore crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m6100",
-    "shimano-deore-di2-m6200"
-  ],
+  "groupset_ids": ["shimano-deore-m6100", "shimano-deore-di2-m6200"],
   "type": "crankset",
   "model_number": "FC-M6100-1",
   "weight_g": null,
@@ -54,25 +51,15 @@
     "q_factor_mm": 172,
     "compatible_chain": "HG+ 12-speed",
     "rear_speeds": 12,
-    "available_chainring_combinations": [
-      "30T",
-      "32T"
-    ],
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      175
-    ],
+    "available_chainring_combinations": ["30T", "32T"],
+    "available_crank_lengths_mm": [165, 170, 175],
     "chainring_spider_arms": 4,
     "front_speeds": 1,
     "crankset_construction": "2-piece",
     "crank_arm_material": "Aluminum",
     "crank_arm_finish": "Anodized",
     "chainring_material": "Steel teeth, GFRP body and aluminum arm",
-    "compatible_bottom_brackets": [
-      "BB-MT501",
-      "BB-MT500-PA"
-    ],
+    "compatible_bottom_brackets": ["BB-MT501", "BB-MT500-PA"],
     "includes_chain_guard": false
   }
 }

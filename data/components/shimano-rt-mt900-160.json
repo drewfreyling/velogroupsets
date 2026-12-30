@@ -3,9 +3,7 @@
   "slug": "rt-mt900-160",
   "name": "RT-MT900 160 mm rotor",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9100"
-  ],
+  "groupset_ids": ["shimano-xtr-m9100"],
   "type": "disc-brake-rotor",
   "model_number": "RT-MT900",
   "weight_g": 108,

@@ -3,9 +3,7 @@
   "slug": "fd-m611-d",
   "name": "Deore direct-mount front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m610"
-  ],
+  "groupset_ids": ["shimano-deore-m610"],
   "type": "front-derailleur",
   "model_number": "FD-M611-D",
   "weight_g": 146,
@@ -56,14 +54,8 @@
     "cage_material": "Steel",
     "bracket_material": "Aluminum",
     "chain_compatibility": "HG-X 10-speed",
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
+    "chainstay_angle_range_degrees": [66, 69],
     "applicable_top_middle_difference_teeth": 10,
-    "available_cable_routes": [
-      "Dual pull",
-      "Top pull exclusive"
-    ]
+    "available_cable_routes": ["Dual pull", "Top pull exclusive"]
   }
 }

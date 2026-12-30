@@ -2,10 +2,10 @@
 
 Reviewed on **4 December 2026**. This pass fills two existing unknown weights from the original [SRAM 2016 catalogue, PDF/printed page 50](https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=50). The manufacturer PDF is preserved by a distributor. Its native table and rendered page were reviewed. The [earlier SRAM 22 booklet, PDF/printed page 42](https://www.cykelportalen.dk/wp-content/uploads/SRAM-22-Booklet-April-2014-Web-version.pdf#page=42) prints the same two reference figures.
 
-| Existing model | Weight | Actual reference |
-| --- | --- | --- |
-| [FC-RED-C2](../data/components/sram-fc-red-c2.json) | 557 g | 172.5 mm, 53/39T, BB30, non-power crankset; explicitly without the bottom bracket |
-| [RB-RED-B1](../data/components/sram-rb-red-b1.json) | 240 g | Complete front/rear RED 22 AeroLink mechanical rim-brake pair, with SwissStop pads, pad holders and mounting hardware |
+| Existing model                                      | Weight | Actual reference                                                                                                      |
+| --------------------------------------------------- | ------ | --------------------------------------------------------------------------------------------------------------------- |
+| [FC-RED-C2](../data/components/sram-fc-red-c2.json) | 557 g  | 172.5 mm, 53/39T, BB30, non-power crankset; explicitly without the bottom bracket                                     |
+| [RB-RED-B1](../data/components/sram-rb-red-b1.json) | 240 g  | Complete front/rear RED 22 AeroLink mechanical rim-brake pair, with SwissStop pads, pad holders and mounting hardware |
 
 ## Configuration and identity
 

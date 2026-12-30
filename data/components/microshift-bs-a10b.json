@@ -3,9 +3,7 @@
   "slug": "bs-a10b",
   "name": "Bar end shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-centos-10"
-  ],
+  "groupset_ids": ["microshift-centos-10"],
   "type": "shifters",
   "model_number": "BS-A10B",
   "weight_g": 140,

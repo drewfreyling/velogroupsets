@@ -3,9 +3,7 @@
   "slug": "fc-frc-1w-d1",
   "name": "Force XPLR eTap AXS crankset",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-force-xplr-etap-axs-d1"
-  ],
+  "groupset_ids": ["sram-force-xplr-etap-axs-d1"],
   "type": "crankset",
   "model_number": "FC-FRC-1W-D1",
   "weight_g": null,

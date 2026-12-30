@@ -3,9 +3,7 @@
   "slug": "st-r7120",
   "name": "105 twelve-speed mechanical hydraulic Dual Control lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-r7100"
-  ],
+  "groupset_ids": ["shimano-105-r7100"],
   "type": "shifters",
   "model_number": "ST-R7120",
   "weight_g": 612,
@@ -47,20 +45,12 @@
     "reach_adjustable": true,
     "brake_lever_material": "Aluminum",
     "bracket_material": "Engineering composite",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "brake_actuation": "Hydraulic",
     "brake_fluid": "Shimano mineral oil",
-    "brake_hose_options": [
-      "SM-BH90-JK-SSR",
-      "SM-BH90-J-SSR"
-    ],
+    "brake_hose_options": ["SM-BH90-JK-SSR", "SM-BH90-J-SSR"],
     "hose_joint": "Straight",
-    "recommended_caliper_models": [
-      "BR-R7170"
-    ],
+    "recommended_caliper_models": ["BR-R7170"],
     "funnel_bleeding": true,
     "clamp_band_material": "Steel",
     "shift_outer_casing_lever": "OT-SP41",

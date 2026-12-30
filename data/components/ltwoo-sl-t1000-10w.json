@@ -3,9 +3,7 @@
   "slug": "sl-t1000-10w",
   "name": "SL-T1000-10W shift controls",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-t7"
-  ],
+  "groupset_ids": ["ltwoo-t7"],
   "type": "shifters",
   "model_number": "SL-T1000-10W",
   "weight_g": 126,

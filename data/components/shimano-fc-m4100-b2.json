@@ -3,9 +3,7 @@
   "slug": "fc-m4100-b2",
   "name": "Deore double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m4100"
-  ],
+  "groupset_ids": ["shimano-deore-m4100"],
   "type": "crankset",
   "model_number": "FC-M4100-B2",
   "weight_g": null,
@@ -40,25 +38,14 @@
   "specifications": {
     "front_speeds": 2,
     "rear_speeds": 10,
-    "chainrings_teeth": [
-      36,
-      26
-    ],
+    "chainrings_teeth": [36, 26],
     "includes_bottom_bracket": false,
-    "bolt_circle_diameters_mm": [
-      96,
-      64
-    ],
+    "bolt_circle_diameters_mm": [96, 64],
     "chainline_mm": 51.8,
     "q_factor_mm": 178.5,
     "compatible_chain": "HG-X 10-speed",
-    "available_chainring_combinations": [
-      "36/26T"
-    ],
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
+    "available_chainring_combinations": ["36/26T"],
+    "available_crank_lengths_mm": [170, 175],
     "chainring_spider_arms": 4
   }
 }

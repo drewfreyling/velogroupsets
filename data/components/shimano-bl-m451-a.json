@@ -3,9 +3,7 @@
   "slug": "bl-m451-a",
   "name": "Exage 500LX four-finger brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-500lx-m500"
-  ],
+  "groupset_ids": ["shimano-exage-500lx-m500"],
   "type": "brake-levers",
   "model_number": "BL-M451-A",
   "weight_g": 340,

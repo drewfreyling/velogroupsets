@@ -6,12 +6,12 @@ This pass fills **four existing null `specifications.piston_count` values**. Eac
 
 The [manufacturer-hosted 2005 specification archive](https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf) contains the following model-specific columns. The printed table date is **1 March 2004**; the archive filename is not substituted for that publication date. PDF and printed page numbers agree for these tables.
 
-| Existing record | Filled piston count | Exact manufacturer column |
-| --- | ---: | --- |
-| [BR-M966](../data/components/shimano-br-m966.json) | 2 | [Page 42](https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=42), XTR BR-M966, explicitly Opposed 2-Piston; front-only post mount |
-| [BR-M555](../data/components/shimano-br-m555.json) | 2 | [Page 43](https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=43), Deore BR-M555, explicitly Opposed 2-Piston; International Standard |
-| [BR-M555-M](../data/components/shimano-br-m555-m.json) | 2 | [Page 43](https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=43), separate BR-M555-M column, explicitly Opposed 2-Piston; front-only Manitou post mount |
-| [BR-M525](../data/components/shimano-br-m525.json) | 2 | [Page 44](https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=44), exact BR-M525 hydraulic column, explicitly Opposed 2-Piston |
+| Existing record                                        | Filled piston count | Exact manufacturer column                                                                                                                                                             |
+| ------------------------------------------------------ | ------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [BR-M966](../data/components/shimano-br-m966.json)     |                   2 | [Page 42](https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=42), XTR BR-M966, explicitly Opposed 2-Piston; front-only post mount                       |
+| [BR-M555](../data/components/shimano-br-m555.json)     |                   2 | [Page 43](https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=43), Deore BR-M555, explicitly Opposed 2-Piston; International Standard                    |
+| [BR-M555-M](../data/components/shimano-br-m555-m.json) |                   2 | [Page 43](https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=43), separate BR-M555-M column, explicitly Opposed 2-Piston; front-only Manitou post mount |
+| [BR-M525](../data/components/shimano-br-m525.json)     |                   2 | [Page 44](https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=44), exact BR-M525 hydraulic column, explicitly Opposed 2-Piston                           |
 
 BR-M555-M is a separately identified hydraulic model; the suffix is not interpreted as mechanical actuation. BR-M525's recorded International Standard reference is retained alongside the source's front post-mount alternative. No mounting-option fields are added.
 

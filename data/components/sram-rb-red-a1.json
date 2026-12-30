@@ -3,9 +3,7 @@
   "slug": "rb-red-a1",
   "name": "RED brake calipers pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-red-10-speed"
-  ],
+  "groupset_ids": ["sram-red-10-speed"],
   "type": "brake-calipers",
   "model_number": "RB-RED-A1",
   "weight_g": 265,

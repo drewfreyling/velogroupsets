@@ -3,9 +3,7 @@
   "slug": "ec-19atcg",
   "name": "Athena nine-speed Ergopower control pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-athena-9-speed"],
   "type": "shifters",
   "model_number": "EC-19ATCG",
   "weight_g": 378,

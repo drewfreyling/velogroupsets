@@ -3,9 +3,7 @@
   "slug": "br-1055-57",
   "name": "105 SC brake calipers (front and rear pair)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-sc-1055"
-  ],
+  "groupset_ids": ["shimano-105-sc-1055"],
   "type": "brake-calipers",
   "model_number": "BR-1055-57",
   "weight_g": null,
@@ -31,10 +29,7 @@
     "weight_basis": "Pair",
     "brake_type": "Super SLR dual pivot rim brake",
     "nominal_reach_mm": 57,
-    "reach_range_mm": [
-      47,
-      58
-    ],
+    "reach_range_mm": [47, 58],
     "reach_note": "57-type means 57 mm nominal reach. Shimano EV-BR-1055-1031A explicitly gives an actual adjustment range of 47–58 mm; the type number is not the adjustment-range maximum."
   }
 }

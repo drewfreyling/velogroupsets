@@ -3,9 +3,7 @@
   "slug": "sl-4703",
   "name": "Tiagra 3×10 rapidfire plus control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4700"
-  ],
+  "groupset_ids": ["shimano-tiagra-4700"],
   "type": "shifters",
   "model_number": "SL-4703",
   "weight_g": null,

@@ -2,11 +2,11 @@
 
 Reviewed on **30 December 2026**. Three missing model records gain qualified manufacturer-listed weights using existing fields. All previous catalogue data remains unchanged. The catalogue contains **367 groupsets and 3,230 components**.
 
-| Component | Weight reference | Weight | Manufacturer weight source |
-| --- | --- | ---: | --- |
-| [BR-M770](../data/components/shimano-br-m770.json) | Complete factory V-brake pair; pair basis inferred, with shoes and mounting bolts | 350 g | [2008 Trade Support Manual, PDF/printed p. 192](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=192) |
-| [BR-M535](../data/components/shimano-br-m535.json) | Front hydraulic caliper, factory pads, fixing bolts and International Standard adapter | 180 g | [2008 manual, PDF/printed p. 193](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=193), with the weight footnote on p. 192 |
-| [SM-RT61](../data/components/shimano-sm-rt61-160.json) | Single 160 mm six-bolt rotor, including fixing bolts | 160 g | [2008 manual, PDF/printed p. 193](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=193) |
+| Component                                              | Weight reference                                                                       | Weight | Manufacturer weight source                                                                                                                                                                      |
+| ------------------------------------------------------ | -------------------------------------------------------------------------------------- | -----: | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [BR-M770](../data/components/shimano-br-m770.json)     | Complete factory V-brake pair; pair basis inferred, with shoes and mounting bolts      |  350 g | [2008 Trade Support Manual, PDF/printed p. 192](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=192)                       |
+| [BR-M535](../data/components/shimano-br-m535.json)     | Front hydraulic caliper, factory pads, fixing bolts and International Standard adapter |  180 g | [2008 manual, PDF/printed p. 193](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=193), with the weight footnote on p. 192 |
+| [SM-RT61](../data/components/shimano-sm-rt61-160.json) | Single 160 mm six-bolt rotor, including fixing bolts                                   |  160 g | [2008 manual, PDF/printed p. 193](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=193)                                     |
 
 ## BR-M770 pair interpretation
 

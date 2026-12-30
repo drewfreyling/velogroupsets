@@ -3,9 +3,7 @@
   "slug": "306-101",
   "name": "C-Record double crankset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-c-record-180"
-  ],
+  "groupset_ids": ["campagnolo-c-record-180"],
   "type": "crankset",
   "model_number": "306/101",
   "weight_g": null,

@@ -3,10 +3,7 @@
   "slug": "cs-m580-11-34",
   "name": "Hone / Deore LX 11–34T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-hone-m600",
-    "shimano-deore-lx-m580"
-  ],
+  "groupset_ids": ["shimano-hone-m600", "shimano-deore-lx-m580"],
   "type": "cassette",
   "model_number": "CS-M580",
   "weight_g": 390,

@@ -3,9 +3,7 @@
   "slug": "fh-7271",
   "name": "Dura-Ace EX direction-system rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ex-7200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ex-7200"],
   "type": "rear-hub",
   "model_number": "FH-7271",
   "weight_g": 336,

@@ -3,9 +3,7 @@
   "slug": "br-6208-57",
   "name": "600 EX 57 mm front/rear caliper pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6207"
-  ],
+  "groupset_ids": ["shimano-600-ex-6207"],
   "type": "brake-calipers",
   "model_number": "BR-6208-57",
   "weight_g": 332,

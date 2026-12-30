@@ -3,9 +3,7 @@
   "slug": "3331",
   "name": "Nuovo Gran Sport bottom bracket",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-nuovo-gran-sport"
-  ],
+  "groupset_ids": ["campagnolo-nuovo-gran-sport"],
   "type": "bottom-bracket",
   "model_number": "3331",
   "weight_g": null,

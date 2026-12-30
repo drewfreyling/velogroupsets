@@ -3,9 +3,7 @@
   "slug": "hb-m758",
   "name": "Deore XT 15 mm six-bolt front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m770"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m770"],
   "type": "front-hub",
   "model_number": "HB-M758",
   "weight_g": 205,
@@ -29,14 +27,8 @@
     "axle_type": "15 mm through axle",
     "rotor_mount": "6-bolt",
     "over_locknut_dimension_mm": 100,
-    "spoke_hole_options": [
-      32,
-      36
-    ],
-    "weight_exclusions": [
-      "Quick release",
-      "Fork through axle"
-    ],
+    "spoke_hole_options": [32, 36],
+    "weight_exclusions": ["Quick release", "Fork through axle"],
     "weight_source_type": "Manufacturer-listed",
     "weight_reference_edition": "2009 Trade Sales Support Manual"
   },

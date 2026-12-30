@@ -3,9 +3,7 @@
   "slug": "fd-m773",
   "name": "Deore XT clamp-mounted front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m770"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m770"],
   "type": "front-derailleur",
   "model_number": "FD-M773",
   "weight_g": 174,
@@ -46,9 +44,6 @@
     "maximum_front_difference_teeth": 22,
     "chainline_mm": 50,
     "maximum_chainring_teeth": 48,
-    "largest_chainring_options_teeth": [
-      44,
-      48
-    ]
+    "largest_chainring_options_teeth": [44, 48]
   }
 }

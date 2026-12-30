@@ -3,9 +3,7 @@
   "slug": "hp-5501",
   "name": "105 threaded cartridge headset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5600"
-  ],
+  "groupset_ids": ["shimano-105-5600"],
   "type": "headset",
   "model_number": "HP-5501",
   "weight_g": 106,
@@ -32,10 +30,7 @@
     "stack_height_mm": 37.6,
     "steerer_diameter_inches": 1,
     "sealed_cartridge_bearings": true,
-    "available_headset_standards": [
-      "English",
-      "JIS"
-    ],
+    "available_headset_standards": ["English", "JIS"],
     "locknut_material": "Aluminum",
     "locknut_finish": "Anodized",
     "cup_material": "Aluminum",

@@ -3,9 +3,7 @@
   "slug": "fd-m661-d",
   "name": "SLX direct-mount front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m660"
-  ],
+  "groupset_ids": ["shimano-slx-m660"],
   "type": "front-derailleur",
   "model_number": "FD-M661-D",
   "weight_g": 150,

@@ -2,18 +2,18 @@
 
 Reviewed on **26 December 2026** from Shimano's original manufacturer tables. This pass fills **52 absent specification entries across ten existing records**, using existing field names and schemas.
 
-| Existing record | Minimum supported large chainring | Chainstay-angle range | Chain-guide material | Entries added |
-| --- | --- | --- | --- | --- |
-| [FD-M785](../data/components/shimano-fd-m785.json) | 38T | 66–69°, already recorded | Steel | 3 |
-| [FD-M785-E2](../data/components/shimano-fd-m785-e2.json) | 38T | 66–69° | Steel | 6 |
-| [FD-M786](../data/components/shimano-fd-m786.json) | 38T | 66–69°, already recorded | Steel | 3 |
-| [FD-M786-D](../data/components/shimano-fd-m786-d.json) | 38T | 66–69°, already recorded | Steel | 3 |
-| [FD-M770](../data/components/shimano-fd-m770.json) | 44T | 66–69°, already recorded | Steel | 3 |
-| [FD-M771](../data/components/shimano-fd-m771.json) | 44T | 66–69° | Steel | 7 |
-| [FD-M771-D](../data/components/shimano-fd-m771-d.json) | 44T | 66–69° | Steel | 6 |
-| [FD-M772A](../data/components/shimano-fd-m772a.json) | 44T | **63–66°** | Steel | 6 |
-| [FD-M660](../data/components/shimano-fd-m660.json) | 44T | 66–69° | Steel | 8 |
-| [FD-M661](../data/components/shimano-fd-m661.json) | 44T | 66–69° | Steel | 7 |
+| Existing record                                          | Minimum supported large chainring | Chainstay-angle range    | Chain-guide material | Entries added |
+| -------------------------------------------------------- | --------------------------------- | ------------------------ | -------------------- | ------------- |
+| [FD-M785](../data/components/shimano-fd-m785.json)       | 38T                               | 66–69°, already recorded | Steel                | 3             |
+| [FD-M785-E2](../data/components/shimano-fd-m785-e2.json) | 38T                               | 66–69°                   | Steel                | 6             |
+| [FD-M786](../data/components/shimano-fd-m786.json)       | 38T                               | 66–69°, already recorded | Steel                | 3             |
+| [FD-M786-D](../data/components/shimano-fd-m786-d.json)   | 38T                               | 66–69°, already recorded | Steel                | 3             |
+| [FD-M770](../data/components/shimano-fd-m770.json)       | 44T                               | 66–69°, already recorded | Steel                | 3             |
+| [FD-M771](../data/components/shimano-fd-m771.json)       | 44T                               | 66–69°                   | Steel                | 7             |
+| [FD-M771-D](../data/components/shimano-fd-m771-d.json)   | 44T                               | 66–69°                   | Steel                | 6             |
+| [FD-M772A](../data/components/shimano-fd-m772a.json)     | 44T                               | **63–66°**               | Steel                | 6             |
+| [FD-M660](../data/components/shimano-fd-m660.json)       | 44T                               | 66–69°                   | Steel                | 8             |
+| [FD-M661](../data/components/shimano-fd-m661.json)       | 44T                               | 66–69°                   | Steel                | 7             |
 
 ## Manufacturer evidence
 

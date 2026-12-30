@@ -3,9 +3,7 @@
   "slug": "rd-5501-ss",
   "name": "105 nine-speed short-cage rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5500"
-  ],
+  "groupset_ids": ["shimano-105-5500"],
   "type": "rear-derailleur",
   "model_number": "RD-5501-SS",
   "weight_g": 228,

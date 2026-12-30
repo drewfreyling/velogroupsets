@@ -3,9 +3,7 @@
   "slug": "x4-2010-3x8-trigger-pair",
   "name": "X-4 3×8 trigger-shifter pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x4-8-speed"
-  ],
+  "groupset_ids": ["sram-x4-8-speed"],
   "type": "shifters",
   "model_number": "X-4",
   "weight_g": 265,
@@ -36,10 +34,7 @@
     "gear_indicator": "Window",
     "cable_adjuster": "Indexing",
     "body_material": "Composite",
-    "handlebar_clamp_diameter_range_mm": [
-      22.1,
-      22.3
-    ],
+    "handlebar_clamp_diameter_range_mm": [22.1, 22.3],
     "weight_source_type": "Manufacturer-listed",
     "control_assembly": "Complete left/right indexed triple-front and 8-speed rear controls. The manual calls the cables Standard without identifying their material; compatibility with other front derailleurs does not establish additional groupset membership."
   }

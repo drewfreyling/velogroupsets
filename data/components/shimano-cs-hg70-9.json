@@ -3,9 +3,7 @@
   "slug": "cs-hg70-9",
   "name": "105 nine-speed cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5500"
-  ],
+  "groupset_ids": ["shimano-105-5500"],
   "type": "cassette",
   "model_number": "CS-HG70-9",
   "weight_g": 236,

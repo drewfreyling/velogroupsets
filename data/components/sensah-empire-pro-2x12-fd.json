@@ -3,9 +3,7 @@
   "slug": "empire-pro-2x12-fd",
   "name": "EMPIRE PRO double front derailleur",
   "manufacturer_id": "sensah",
-  "groupset_ids": [
-    "sensah-empire-pro-12s"
-  ],
+  "groupset_ids": ["sensah-empire-pro-12s"],
   "type": "front-derailleur",
   "model_number": "EMPIRE PRO 2X12 FD",
   "weight_g": null,

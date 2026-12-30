@@ -3,9 +3,7 @@
   "slug": "sl-ct20",
   "name": "Altus C20 thumb shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-c20"
-  ],
+  "groupset_ids": ["shimano-altus-c20"],
   "type": "shifters",
   "model_number": "SL-CT20",
   "weight_g": null,

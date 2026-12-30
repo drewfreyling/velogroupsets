@@ -3,9 +3,7 @@
   "slug": "br-m665",
   "name": "SLX hydraulic disc-brake caliper pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m660"
-  ],
+  "groupset_ids": ["shimano-slx-m660"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M665",
   "weight_g": 300,

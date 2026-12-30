@@ -3,9 +3,7 @@
   "slug": "cn-hg72",
   "name": "105 nine-speed chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5500"
-  ],
+  "groupset_ids": ["shimano-105-5500"],
   "type": "chain",
   "model_number": "CN-HG72",
   "weight_g": 304,

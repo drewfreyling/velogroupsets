@@ -3,9 +3,7 @@
   "slug": "rd-m739",
   "name": "Deore XT rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m739"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m739"],
   "type": "rear-derailleur",
   "model_number": "RD-M739",
   "weight_g": null,

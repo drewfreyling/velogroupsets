@@ -3,9 +3,7 @@
   "slug": "sl-m851-2",
   "name": "XLE Xpress Plus shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-xle-11"
-  ],
+  "groupset_ids": ["microshift-xle-11"],
   "type": "shifters",
   "model_number": "SL-M851-2",
   "weight_g": 225,

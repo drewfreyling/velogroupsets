@@ -3,9 +3,7 @@
   "slug": "rd-r8000-ss",
   "name": "Ultegra eleven-speed rear derailleur (SS)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-r8000"
-  ],
+  "groupset_ids": ["shimano-ultegra-r8000"],
   "type": "rear-derailleur",
   "model_number": "RD-R8000-SS",
   "weight_g": 200,

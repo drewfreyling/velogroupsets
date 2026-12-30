@@ -3,9 +3,7 @@
   "slug": "fc-a450",
   "name": "Exage Sport front-SIS Biopace crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-sport"
-  ],
+  "groupset_ids": ["shimano-exage-sport"],
   "type": "crankset",
   "model_number": "FC-A450",
   "weight_g": null,

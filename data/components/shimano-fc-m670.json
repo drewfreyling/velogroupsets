@@ -3,9 +3,7 @@
   "slug": "fc-m670",
   "name": "FC-M670 crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m670"
-  ],
+  "groupset_ids": ["shimano-slx-m670"],
   "type": "crankset",
   "model_number": "FC-M670",
   "weight_g": null,
@@ -33,14 +31,8 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ],
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
+    "bolt_circle_diameters_mm": [104, 64],
+    "available_crank_lengths_mm": [170, 175],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "chainline_mm": 50,
     "compatible_chain": "HG-X 10-speed",

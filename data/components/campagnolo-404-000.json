@@ -3,9 +3,7 @@
   "slug": "404-000",
   "name": "Victory threaded headset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-victory-269"
-  ],
+  "groupset_ids": ["campagnolo-victory-269"],
   "type": "headset",
   "model_number": "404/000",
   "weight_g": null,

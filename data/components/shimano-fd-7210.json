@@ -3,9 +3,7 @@
   "slug": "fd-7210",
   "name": "Dura-Ace front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ex-7200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ex-7200"],
   "type": "front-derailleur",
   "model_number": "FD-7210",
   "weight_g": null,

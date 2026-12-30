@@ -3,9 +3,7 @@
   "slug": "ec-gx-axs-a1",
   "name": "EC-GX-AXS-A1 Eagle AXS rear-shift controller",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-gx-eagle-axs"
-  ],
+  "groupset_ids": ["sram-gx-eagle-axs"],
   "type": "shifters",
   "model_number": "EC-GX-AXS-A1",
   "weight_g": null,

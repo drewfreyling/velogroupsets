@@ -3,9 +3,7 @@
   "slug": "fd-m22",
   "name": "Mezzo front derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-mezzo-8"
-  ],
+  "groupset_ids": ["microshift-mezzo-8"],
   "type": "front-derailleur",
   "model_number": "FD-M22",
   "weight_g": 152,
@@ -46,14 +44,8 @@
     "chainring_capacity_teeth": 20,
     "maximum_chainring_teeth": 48,
     "maximum_front_difference_teeth": 20,
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
-    "available_chainlines_mm": [
-      47.5,
-      50
-    ],
+    "chainstay_angle_range_degrees": [66, 69],
+    "available_chainlines_mm": [47.5, 50],
     "chainline_reference_note": "The 2016–2017 manufacturer table prints 50.0/47.5 mm for this model without assigning one value to a particular frame or crankset configuration."
   }
 }

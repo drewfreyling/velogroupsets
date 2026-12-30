@@ -3,9 +3,7 @@
   "slug": "b620-l",
   "name": "Croce d’Aune pedal pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-croce-daune-b000"
-  ],
+  "groupset_ids": ["campagnolo-croce-daune-b000"],
   "type": "pedals",
   "model_number": "B620-L",
   "weight_g": null,

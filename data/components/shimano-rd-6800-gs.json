@@ -3,9 +3,7 @@
   "slug": "rd-6800-gs",
   "name": "Ultegra eleven-speed rear derailleur (GS)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6800"
-  ],
+  "groupset_ids": ["shimano-ultegra-6800"],
   "type": "rear-derailleur",
   "model_number": "RD-6800-GS",
   "weight_g": 207,

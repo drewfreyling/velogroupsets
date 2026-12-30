@@ -3,9 +3,7 @@
   "slug": "fh-m760",
   "name": "Deore XT rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m760"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m760"],
   "type": "rear-hub",
   "model_number": "FH-M760",
   "weight_g": 370,
@@ -30,16 +28,10 @@
   "specifications": {
     "axle_type": "Quick release",
     "over_locknut_dimension_mm": 135,
-    "available_spoke_holes": [
-      32,
-      36
-    ],
+    "available_spoke_holes": [32, 36],
     "flange_distance_mm": 59.3,
     "dish_mm": 7.9,
-    "available_rear_speeds": [
-      8,
-      9
-    ],
+    "available_rear_speeds": [8, 9],
     "freehub_body_material": "Steel",
     "hub_shell_material": "Aluminum",
     "hub_shell_finish": "Anodized",
@@ -49,14 +41,8 @@
     "sealed_freehub_body": true,
     "flange_pitch_circle_diameter_mm": 45,
     "axle_thread": "M10",
-    "quick_release_skewer_length_options_mm": [
-      168,
-      173
-    ],
-    "available_model_variants": [
-      "FH-M760-L (black)",
-      "FH-M760-S (silver)"
-    ],
+    "quick_release_skewer_length_options_mm": [168, 173],
+    "available_model_variants": ["FH-M760-L (black)", "FH-M760-S (silver)"],
     "spoke_hole_variant_note": "32H and 36H are listed for both FH-M760-L (black) and FH-M760-S (silver). The additional 40H option belongs only to FH-M760-S."
   },
   "weight_excludes_skewers": true

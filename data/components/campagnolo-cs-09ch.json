@@ -3,9 +3,7 @@
   "slug": "cs-09ch",
   "name": "Chorus nine-speed MK2 steel cassette",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-chorus-9-speed"],
   "type": "cassette",
   "model_number": "CS-09CH",
   "weight_g": 197,

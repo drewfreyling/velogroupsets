@@ -3,10 +3,7 @@
   "slug": "ed-riv-d1",
   "name": "Rival eTap AXS shift/brake control pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-rival-etap-axs-d1",
-    "sram-rival-xplr-etap-axs-d1"
-  ],
+  "groupset_ids": ["sram-rival-etap-axs-d1", "sram-rival-xplr-etap-axs-d1"],
   "type": "shifters",
   "model_number": "ED-RIV-D1",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "x0-10-speed-trigger-pair",
   "name": "X0 ten-speed trigger control pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x0-10-speed"
-  ],
+  "groupset_ids": ["sram-x0-10-speed"],
   "type": "shifters",
   "model_number": "X0 Trigger",
   "weight_g": 232,
@@ -23,9 +21,6 @@
     "rear_speeds": 10,
     "control_type": "Trigger",
     "cable_pull_ratio": "Exact Actuation",
-    "available_front_speeds": [
-      2,
-      3
-    ]
+    "available_front_speeds": [2, 3]
   }
 }

@@ -3,9 +3,7 @@
   "slug": "sl-at11",
   "name": "Altus stem clamp friction shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-selecta-road"
-  ],
+  "groupset_ids": ["shimano-altus-selecta-road"],
   "type": "shifters",
   "model_number": "SL-AT11",
   "weight_g": 93,

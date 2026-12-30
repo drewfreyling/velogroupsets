@@ -2,18 +2,18 @@
 
 Reviewed on **25 December 2026** from Shimano's original manufacturer tables. This pass fills **68 absent specification entries across ten existing records** and corrects RD-M5120-SGS's conditional sprocket note. It uses existing field names and schemas.
 
-| Existing record | Minimum largest sprocket | Cage plates, outer / inner | Construction | Bracket material | Entries added |
-| --- | --- | --- | --- | --- | --- |
-| [RD-M5120-SGS](../data/components/shimano-rd-m5120-sgs.json) | 42T, already recorded | Steel / steel | SHIMANO SHADOW RD+, already recorded | Steel | 4 |
-| [RD-M4120](../data/components/shimano-rd-m4120.json), existing SGS reference | 42T | Steel / steel | SHIMANO SHADOW RD | Steel | 7 |
-| [RD-M820](../data/components/shimano-rd-m820.json), existing SS reference | 23T | Aluminum / aluminum | SHIMANO SHADOW RD+ | Aluminum | 8 |
-| [RD-M7000-10-SGS](../data/components/shimano-rd-m7000-10-sgs.json) | 32T | Steel / aluminum | SHIMANO SHADOW RD+ | Steel | 7 |
-| [RD-M670-GS](../data/components/shimano-rd-m670-gs.json) | 32T | Steel / aluminum | SHIMANO SHADOW RD | Steel | 7 |
-| [RD-M670-SGS](../data/components/shimano-rd-m670-sgs.json) | 32T | Steel / aluminum | SHIMANO SHADOW RD | Steel | 7 |
-| [RD-M6000-GS](../data/components/shimano-rd-m6000-gs.json) | 42T | Steel / steel | SHIMANO SHADOW RD+ | Steel | 7 |
-| [RD-M6000-SGS](../data/components/shimano-rd-m6000-sgs.json) | 32T | Steel / steel | SHIMANO SHADOW RD+ | Steel | 7 |
-| [RD-M610-GS](../data/components/shimano-rd-m610-gs.json) | 32T | Steel / steel | SHIMANO SHADOW RD | Steel | 7 |
-| [RD-M610-SGS](../data/components/shimano-rd-m610-sgs.json) | 32T | Steel / steel | SHIMANO SHADOW RD | Steel | 7 |
+| Existing record                                                              | Minimum largest sprocket | Cage plates, outer / inner | Construction                         | Bracket material | Entries added |
+| ---------------------------------------------------------------------------- | ------------------------ | -------------------------- | ------------------------------------ | ---------------- | ------------- |
+| [RD-M5120-SGS](../data/components/shimano-rd-m5120-sgs.json)                 | 42T, already recorded    | Steel / steel              | SHIMANO SHADOW RD+, already recorded | Steel            | 4             |
+| [RD-M4120](../data/components/shimano-rd-m4120.json), existing SGS reference | 42T                      | Steel / steel              | SHIMANO SHADOW RD                    | Steel            | 7             |
+| [RD-M820](../data/components/shimano-rd-m820.json), existing SS reference    | 23T                      | Aluminum / aluminum        | SHIMANO SHADOW RD+                   | Aluminum         | 8             |
+| [RD-M7000-10-SGS](../data/components/shimano-rd-m7000-10-sgs.json)           | 32T                      | Steel / aluminum           | SHIMANO SHADOW RD+                   | Steel            | 7             |
+| [RD-M670-GS](../data/components/shimano-rd-m670-gs.json)                     | 32T                      | Steel / aluminum           | SHIMANO SHADOW RD                    | Steel            | 7             |
+| [RD-M670-SGS](../data/components/shimano-rd-m670-sgs.json)                   | 32T                      | Steel / aluminum           | SHIMANO SHADOW RD                    | Steel            | 7             |
+| [RD-M6000-GS](../data/components/shimano-rd-m6000-gs.json)                   | 42T                      | Steel / steel              | SHIMANO SHADOW RD+                   | Steel            | 7             |
+| [RD-M6000-SGS](../data/components/shimano-rd-m6000-sgs.json)                 | 32T                      | Steel / steel              | SHIMANO SHADOW RD+                   | Steel            | 7             |
+| [RD-M610-GS](../data/components/shimano-rd-m610-gs.json)                     | 32T                      | Steel / steel              | SHIMANO SHADOW RD                    | Steel            | 7             |
+| [RD-M610-SGS](../data/components/shimano-rd-m610-sgs.json)                   | 32T                      | Steel / steel              | SHIMANO SHADOW RD                    | Steel            | 7             |
 
 All ten records gain **11T guide and tension pulleys**. Nine gain the exact compatible-chain entry: **HG-X11 11-speed, HG-X 10-speed** for RD-M4120, **HG-X 10-speed** for the remaining eight. RD-M5120-SGS already has its matching eleven/ten-speed chain entry. Saint also gains the table's explicit **sealed tension-pulley bearing**; its guide-bearing cell is a dash, so no guide-bearing type is inferred. The other nine models' bearing types remain unknown.
 

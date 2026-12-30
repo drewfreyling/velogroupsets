@@ -3,9 +3,7 @@
   "slug": "br-r8100",
   "name": "Ultegra brake calipers",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-di2-r8100"
-  ],
+  "groupset_ids": ["shimano-ultegra-di2-r8100"],
   "type": "brake-calipers",
   "model_number": "BR-R8100",
   "weight_g": null,

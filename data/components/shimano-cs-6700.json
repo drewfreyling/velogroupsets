@@ -3,10 +3,7 @@
   "slug": "cs-6700",
   "name": "Ultegra ten-speed cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6700",
-    "shimano-ultegra-di2-6770"
-  ],
+  "groupset_ids": ["shimano-ultegra-6700", "shimano-ultegra-di2-6770"],
   "type": "cassette",
   "model_number": "CS-6700",
   "weight_g": 209,

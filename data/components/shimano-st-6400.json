@@ -3,9 +3,7 @@
   "slug": "st-6400",
   "name": "600 Ultegra eight-speed Dual Control lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ultegra-6400"
-  ],
+  "groupset_ids": ["shimano-600-ultegra-6400"],
   "type": "shifters",
   "model_number": "ST-6400",
   "weight_g": 542,

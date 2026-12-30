@@ -3,9 +3,7 @@
   "slug": "br-m987",
   "name": "XTR post-mount hydraulic disc-brake caliper pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m980"
-  ],
+  "groupset_ids": ["shimano-xtr-m980"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M987",
   "weight_g": 186,

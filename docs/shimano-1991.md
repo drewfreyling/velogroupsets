@@ -4,13 +4,13 @@ The [1991 Shimano dealer catalogue scan hosted by Vintage Cannondale](https://vi
 
 ## Added reference weights
 
-| Component | Weight | Source and weighed configuration |
-| --- | --- | --- |
-| FC-7402 | 643 g | Printed p. 20 / PDF p. 23 identifies **FC-7402-SG**, 170 mm, 52/42T. The BB-7400 is listed separately at 292 g. This resolves the older scan’s standard/Biopace ambiguity for the selected SG reference. |
-| BL-6403 | 272 g | Printed p. 29 / PDF p. 32 explicitly says **Pair**; aero levers, 23.8–24.2 mm clamp, 84 mm stroke. |
-| HB-7600-F | 241 g | Printed p. 26 / PDF p. 29: large-flange front track hub, 100 mm over locknuts. The catalogue specifies hollow axles and shows hub nuts; Shimano’s front-hub exploded view confirms nut fastening, with no quick-release skewer. The spoke-hole reference is not identified. |
-| HB-7600-R | 313 g | Same page: large-flange rear track hub, 120 mm over locknuts, including lockring; sprocket listed separately. It is nut-fastened, without a quick-release skewer. The spoke-hole reference is not identified. |
-| HP-7600 | 90 g | Same page: track headset, 19.5 mm upper-cone and 11.5 mm lower-cone height; weighed thread variant unspecified. New component record, with its Shimano-hosted exploded view. |
+| Component | Weight | Source and weighed configuration                                                                                                                                                                                                                                            |
+| --------- | ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| FC-7402   | 643 g  | Printed p. 20 / PDF p. 23 identifies **FC-7402-SG**, 170 mm, 52/42T. The BB-7400 is listed separately at 292 g. This resolves the older scan’s standard/Biopace ambiguity for the selected SG reference.                                                                    |
+| BL-6403   | 272 g  | Printed p. 29 / PDF p. 32 explicitly says **Pair**; aero levers, 23.8–24.2 mm clamp, 84 mm stroke.                                                                                                                                                                          |
+| HB-7600-F | 241 g  | Printed p. 26 / PDF p. 29: large-flange front track hub, 100 mm over locknuts. The catalogue specifies hollow axles and shows hub nuts; Shimano’s front-hub exploded view confirms nut fastening, with no quick-release skewer. The spoke-hole reference is not identified. |
+| HB-7600-R | 313 g  | Same page: large-flange rear track hub, 120 mm over locknuts, including lockring; sprocket listed separately. It is nut-fastened, without a quick-release skewer. The spoke-hole reference is not identified.                                                               |
+| HP-7600   | 90 g   | Same page: track headset, 19.5 mm upper-cone and 11.5 mm lower-cone height; weighed thread variant unspecified. New component record, with its Shimano-hosted exploded view.                                                                                                |
 
 The nut-fastened track hubs differ from quick-release road hubs: no skewer weight was deducted. The 1991 hollow-axle reference is stated explicitly rather than describing every HB-7600 revision as solid-axle. Other HB-7710 weights remain unsourced.
 

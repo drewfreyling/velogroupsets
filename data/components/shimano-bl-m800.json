@@ -3,9 +3,7 @@
   "slug": "bl-m800",
   "name": "Saint hydraulic brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m800"
-  ],
+  "groupset_ids": ["shimano-saint-m800"],
   "type": "brake-levers",
   "model_number": "BL-M800",
   "weight_g": 248,

@@ -3,9 +3,7 @@
   "slug": "fc-m330",
   "name": "Acera crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-acera-m300"
-  ],
+  "groupset_ids": ["shimano-acera-m300"],
   "type": "crankset",
   "model_number": "FC-M330",
   "weight_g": null,

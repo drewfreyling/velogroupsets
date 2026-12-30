@@ -3,9 +3,7 @@
   "slug": "903-100",
   "name": "Triomphe bottom bracket",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-triomphe-267"
-  ],
+  "groupset_ids": ["campagnolo-triomphe-267"],
   "type": "bottom-bracket",
   "model_number": "903/100",
   "weight_g": null,

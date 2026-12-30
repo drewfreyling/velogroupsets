@@ -2,17 +2,17 @@
 
 Reviewed on **24 December 2026** against original manufacturer specification tables. This pass fills **99 missing specification entries across nine existing Shimano road hubs**, using established fields and unchanged schemas.
 
-| Model | Entries filled | Existing without-QR weight, unchanged | Specification edition / PDF page |
-| --- | ---: | ---: | --- |
-| [FH-7700](../data/components/shimano-fh-7700.json) | 20 | 312 g | 2006 / 115 |
-| [FH-4400](../data/components/shimano-fh-4400.json) | 17 | 362 g | 2006 / 115 |
-| [HB-4400](../data/components/shimano-hb-4400.json) | 15 | 146 g | 2006 / 118 |
-| [FH-6600](../data/components/shimano-fh-6600.json) | 8 | 347 g | 2008 / 124 |
-| [FH-5600](../data/components/shimano-fh-5600.json) | 8 | 353 g | 2008 / 124 |
-| [HB-7800](../data/components/shimano-hb-7800.json) | 8 | 129 g | 2008 / 126 |
-| [HB-6600](../data/components/shimano-hb-6600.json) | 8 | 140 g | 2008 / 126 |
-| [HB-5600](../data/components/shimano-hb-5600.json) | 8 | 150 g | 2008 / 127 |
-| [HB-3300](../data/components/shimano-hb-3300.json) | 7 | 141 g | 2008 / 127 |
+| Model                                              | Entries filled | Existing without-QR weight, unchanged | Specification edition / PDF page |
+| -------------------------------------------------- | -------------: | ------------------------------------: | -------------------------------- |
+| [FH-7700](../data/components/shimano-fh-7700.json) |             20 |                                 312 g | 2006 / 115                       |
+| [FH-4400](../data/components/shimano-fh-4400.json) |             17 |                                 362 g | 2006 / 115                       |
+| [HB-4400](../data/components/shimano-hb-4400.json) |             15 |                                 146 g | 2006 / 118                       |
+| [FH-6600](../data/components/shimano-fh-6600.json) |              8 |                                 347 g | 2008 / 124                       |
+| [FH-5600](../data/components/shimano-fh-5600.json) |              8 |                                 353 g | 2008 / 124                       |
+| [HB-7800](../data/components/shimano-hb-7800.json) |              8 |                                 129 g | 2008 / 126                       |
+| [HB-6600](../data/components/shimano-hb-6600.json) |              8 |                                 140 g | 2008 / 126                       |
+| [HB-5600](../data/components/shimano-hb-5600.json) |              8 |                                 150 g | 2008 / 127                       |
+| [HB-3300](../data/components/shimano-hb-3300.json) |              7 |                                 141 g | 2008 / 127                       |
 
 ## Manufacturer evidence
 

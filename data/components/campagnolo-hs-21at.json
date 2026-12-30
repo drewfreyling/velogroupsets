@@ -3,9 +3,7 @@
   "slug": "hs-21at",
   "name": "Athena threaded headset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-athena-9-speed"],
   "type": "headset",
   "model_number": "HS-21AT",
   "weight_g": 109,

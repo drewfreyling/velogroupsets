@@ -3,9 +3,7 @@
   "slug": "bl-6209",
   "name": "600 EX aero brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6207"
-  ],
+  "groupset_ids": ["shimano-600-ex-6207"],
   "type": "brake-levers",
   "model_number": "BL-6209",
   "weight_g": 238,

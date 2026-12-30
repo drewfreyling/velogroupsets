@@ -3,9 +3,7 @@
   "slug": "rd01-re209",
   "name": "Record 9-speed rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-9-speed"],
   "type": "rear-derailleur",
   "model_number": "RD01-RE209",
   "weight_g": 190,

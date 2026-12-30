@@ -3,9 +3,7 @@
   "slug": "bl-4700",
   "name": "Tiagra flat-bar brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4700"
-  ],
+  "groupset_ids": ["shimano-tiagra-4700"],
   "type": "brake-levers",
   "model_number": "BL-4700",
   "weight_g": null,
@@ -24,11 +22,6 @@
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "compatible_brake_types": [
-      "V-brake",
-      "Mechanical disc",
-      "Caliper",
-      "Cantilever"
-    ]
+    "compatible_brake_types": ["V-brake", "Mechanical disc", "Caliper", "Cantilever"]
   }
 }

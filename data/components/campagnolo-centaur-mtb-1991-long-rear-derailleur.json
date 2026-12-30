@@ -3,9 +3,7 @@
   "slug": "centaur-mtb-1991-long-rear-derailleur",
   "name": "Centaur 1991 MTB long-cage rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-centaur-mtb-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-centaur-mtb-8-speed"],
   "type": "rear-derailleur",
   "model_number": "Centaur",
   "weight_g": null,

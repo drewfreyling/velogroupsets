@@ -3,9 +3,7 @@
   "slug": "rd-m900",
   "name": "XTR rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m900"
-  ],
+  "groupset_ids": ["shimano-xtr-m900"],
   "type": "rear-derailleur",
   "model_number": "RD-M900",
   "weight_g": 230,

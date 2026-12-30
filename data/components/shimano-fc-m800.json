@@ -3,9 +3,7 @@
   "slug": "fc-m800",
   "name": "Saint crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m800"
-  ],
+  "groupset_ids": ["shimano-saint-m800"],
   "type": "crankset",
   "model_number": "FC-M800",
   "weight_g": null,
@@ -28,9 +26,6 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ]
+    "bolt_circle_diameters_mm": [104, 64]
   }
 }

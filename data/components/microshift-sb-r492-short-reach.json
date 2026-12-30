@@ -3,9 +3,7 @@
   "slug": "sb-r492-short-reach",
   "name": "R9 short-reach 2×9 shift/brake control pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-r9"
-  ],
+  "groupset_ids": ["microshift-r9"],
   "type": "shifters",
   "model_number": "SB-R492(S)-L-BK / SB-R490(S)-R-BK",
   "weight_g": 456,

@@ -3,9 +3,7 @@
   "slug": "rd-m735-ss",
   "name": "Deore XT rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m735"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m735"],
   "type": "rear-derailleur",
   "model_number": "RD-M735-SS",
   "weight_g": 250,
@@ -24,10 +22,7 @@
   ],
   "specifications": {
     "cage": "SS",
-    "rear_speeds": [
-      6,
-      7
-    ],
+    "rear_speeds": [6, 7],
     "total_capacity_teeth": 28,
     "maximum_sprocket_teeth": 28,
     "minimum_sprocket_teeth": 12,

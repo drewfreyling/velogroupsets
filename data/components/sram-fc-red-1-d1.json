@@ -3,9 +3,7 @@
   "slug": "fc-red-1-d1",
   "name": "RED XPLR eTap AXS crankset",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-red-xplr-etap-axs-d1"
-  ],
+  "groupset_ids": ["sram-red-xplr-etap-axs-d1"],
   "type": "crankset",
   "model_number": "FC-RED-1-D1",
   "weight_g": null,

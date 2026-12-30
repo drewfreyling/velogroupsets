@@ -3,9 +3,7 @@
   "slug": "fc-m820",
   "name": "Saint crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m820"
-  ],
+  "groupset_ids": ["shimano-saint-m820"],
   "type": "crankset",
   "model_number": "FC-M820",
   "weight_g": 814,
@@ -44,9 +42,7 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      34
-    ],
+    "chainrings_teeth": [34],
     "front_speeds": 1,
     "includes_bottom_bracket": false,
     "reference_model": "FC-M820",
@@ -55,16 +51,8 @@
     "q_factor_mm": 178,
     "compatible_chain": "HG-X 10-speed",
     "rear_speeds": 10,
-    "available_chainring_combinations": [
-      "34T",
-      "36T",
-      "38T"
-    ],
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      175
-    ],
+    "available_chainring_combinations": ["34T", "36T", "38T"],
+    "available_crank_lengths_mm": [165, 170, 175],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "chainring_spider_arms": 4
   }

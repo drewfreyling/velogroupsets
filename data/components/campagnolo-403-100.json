@@ -3,9 +3,7 @@
   "slug": "403-100",
   "name": "Victory bottom bracket",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-victory-269"
-  ],
+  "groupset_ids": ["campagnolo-victory-269"],
   "type": "bottom-bracket",
   "model_number": "403/100",
   "weight_g": null,

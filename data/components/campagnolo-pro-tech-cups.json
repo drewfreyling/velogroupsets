@@ -3,10 +3,7 @@
   "slug": "pro-tech-cups",
   "name": "Ekar / Ekar GT Pro-Tech bottom-bracket cups",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-ekar-13-speed",
-    "campagnolo-ekar-gt-13-speed"
-  ],
+  "groupset_ids": ["campagnolo-ekar-13-speed", "campagnolo-ekar-gt-13-speed"],
   "type": "bottom-bracket",
   "model_number": "Pro-Tech",
   "weight_g": 50,

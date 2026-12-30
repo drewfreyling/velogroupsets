@@ -3,10 +3,7 @@
   "slug": "fc-m8200",
   "name": "Deore XT single-ring crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8100",
-    "shimano-deore-xt-di2-m8200"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8100", "shimano-deore-xt-di2-m8200"],
   "type": "crankset",
   "model_number": "FC-M8200",
   "weight_g": 582,
@@ -45,27 +42,14 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      30
-    ],
+    "chainrings_teeth": [30],
     "includes_bottom_bracket": false,
     "front_speeds": 1,
     "rear_speeds": 12,
     "chainring_mount": "Direct mount",
     "chain_line_mm": 55,
-    "available_chainring_combinations": [
-      "28T",
-      "30T",
-      "32T",
-      "34T",
-      "36T"
-    ],
-    "available_crank_lengths_mm": [
-      160,
-      165,
-      170,
-      175
-    ],
+    "available_chainring_combinations": ["28T", "30T", "32T", "34T", "36T"],
+    "available_crank_lengths_mm": [160, 165, 170, 175],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "compatible_chain": "HG 12-speed",
     "q_factor_mm": 176

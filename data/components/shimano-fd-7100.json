@@ -3,9 +3,7 @@
   "slug": "fd-7100",
   "name": "Dura-Ace clamp front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-original"
-  ],
+  "groupset_ids": ["shimano-dura-ace-original"],
   "type": "front-derailleur",
   "model_number": "FD-7100",
   "weight_g": 110,

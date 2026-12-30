@@ -3,9 +3,7 @@
   "slug": "sb-riv-a1",
   "name": "Rival shift/brake control pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-rival-10-speed"
-  ],
+  "groupset_ids": ["sram-rival-10-speed"],
   "type": "shifters",
   "model_number": "SB-RIV-A1",
   "weight_g": 320,

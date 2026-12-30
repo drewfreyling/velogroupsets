@@ -3,9 +3,7 @@
   "slug": "st-4700",
   "name": "Tiagra shift/brake control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4700"
-  ],
+  "groupset_ids": ["shimano-tiagra-4700"],
   "type": "shifters",
   "model_number": "ST-4700",
   "weight_g": null,
@@ -56,10 +54,7 @@
     "reach_adjustable": true,
     "brake_lever_material": "Aluminum",
     "bracket_material": "GFRP",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "brake_actuation": "Cable",
     "brake_system": "SLR-EV",
     "reach_adjustment_type": "Screw",

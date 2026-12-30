@@ -2,13 +2,13 @@
 
 Reviewed on **24 December 2026** against original Shimano service sheets, factory exploded views and dealer tables. This follow-up fills **39 previously absent specification entries across five existing bottom-bracket records**, using established fields and unchanged schemas. Existing weights, reference descriptions, identities and groupset memberships remain unchanged.
 
-| Model | Entries filled | Existing weight, unchanged |
-| --- | ---: | ---: |
-| [BB-M950](../data/components/shimano-bb-m950.json) | 10 | 185 g |
-| [BB-M952](../data/components/shimano-bb-m952.json) | 8 | 213 g |
-| [BB-ES70](../data/components/shimano-bb-es70.json) | 8 | 255 g |
-| [BB-ES70-E](../data/components/shimano-bb-es70-e.json) | 6 | 255 g |
-| [BB-7710](../data/components/shimano-bb-7710.json) | 7 | 244 g |
+| Model                                                  | Entries filled | Existing weight, unchanged |
+| ------------------------------------------------------ | -------------: | -------------------------: |
+| [BB-M950](../data/components/shimano-bb-m950.json)     |             10 |                      185 g |
+| [BB-M952](../data/components/shimano-bb-m952.json)     |              8 |                      213 g |
+| [BB-ES70](../data/components/shimano-bb-es70.json)     |              8 |                      255 g |
+| [BB-ES70-E](../data/components/shimano-bb-es70-e.json) |              6 |                      255 g |
+| [BB-7710](../data/components/shimano-bb-7710.json)     |              7 |                      244 g |
 
 ## XTR construction and conditional fitting
 
@@ -16,14 +16,14 @@ The [2000 Trade Sales Support Manual, PDF page 22 / printed page 20](https://na.
 
 The [September 1997 BB-M950 SI-BB95C instructions](https://si.shimano.com/en/pdfs/si/BB95C/SI-BB95C-000-00-ENG.pdf) and [January 1999 BB-M952 SI-1TL0A instructions](https://si.shimano.com/en/pdfs/si/1TL0A/SI-1TL0A-000-00-ENG_FRA.pdf) each document six configurations with their matching FC-M950 or FC-M952 crankset:
 
-| Spindle | Shell | Front derailleur | Left spacer | Right spacer or bracket |
-| --- | --- | --- | --- | --- |
-| 112.5 mm | 68 mm BSA | Band type | 2.5 mm | 2.5 mm spacer |
-| 112.5 mm | 73 mm BSA | Band type | None | None |
-| 116 mm | 68 mm BSA | Band type | 3.5 mm | 3.5 mm spacer |
-| 116 mm | 73 mm BSA | Band type | 1.0 mm | 1.0 mm spacer |
-| 112.5 mm | 68 mm BSA | Matching E-type bracket | 2.5 mm | 2.5 mm derailleur bracket |
-| 116 mm | 73 mm BSA | Matching E-type bracket | None | 2.5 mm derailleur bracket |
+| Spindle  | Shell     | Front derailleur        | Left spacer | Right spacer or bracket   |
+| -------- | --------- | ----------------------- | ----------- | ------------------------- |
+| 112.5 mm | 68 mm BSA | Band type               | 2.5 mm      | 2.5 mm spacer             |
+| 112.5 mm | 73 mm BSA | Band type               | None        | None                      |
+| 116 mm   | 68 mm BSA | Band type               | 3.5 mm      | 3.5 mm spacer             |
+| 116 mm   | 73 mm BSA | Band type               | 1.0 mm      | 1.0 mm spacer             |
+| 112.5 mm | 68 mm BSA | Matching E-type bracket | 2.5 mm      | 2.5 mm derailleur bracket |
+| 116 mm   | 73 mm BSA | Matching E-type bracket | None        | 2.5 mm derailleur bracket |
 
 The 112.5 mm references use a **47.5 mm chainline**; the 116 mm references use **50 mm**. Existing `available_spindle_shell_configurations` retains each mounting and spacer condition, and `spindle_chainline_configurations` records the options without selecting an actual weighed spindle or chainline.
 

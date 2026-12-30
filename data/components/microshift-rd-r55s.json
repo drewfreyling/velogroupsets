@@ -3,9 +3,7 @@
   "slug": "rd-r55s",
   "name": "Centos rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-centos-10"
-  ],
+  "groupset_ids": ["microshift-centos-10"],
   "type": "rear-derailleur",
   "model_number": "RD-R55S",
   "weight_g": 194,

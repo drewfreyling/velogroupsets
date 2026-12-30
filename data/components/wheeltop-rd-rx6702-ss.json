@@ -3,9 +3,7 @@
   "slug": "rd-rx6702-ss",
   "name": "RD-RX6702-SS rear derailleur",
   "manufacturer_id": "wheeltop",
-  "groupset_ids": [
-    "wheeltop-eds-gex"
-  ],
+  "groupset_ids": ["wheeltop-eds-gex"],
   "type": "rear-derailleur",
   "model_number": "RD-RX6702-SS",
   "weight_g": 397,
@@ -25,16 +23,7 @@
     "maximum_front_difference_teeth": null,
     "cage": "SS",
     "front_speeds": 1,
-    "rear_speeds": [
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
-    ],
+    "rear_speeds": [7, 8, 9, 10, 11, 12, 13, 14],
     "actuation": "Wireless electronic"
   }
 }

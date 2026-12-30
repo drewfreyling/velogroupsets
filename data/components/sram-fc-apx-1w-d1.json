@@ -3,10 +3,7 @@
   "slug": "fc-apx-1w-d1",
   "name": "Apex XPLR crankset",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-apex-xplr-d1",
-    "sram-apex-xplr-axs-d1"
-  ],
+  "groupset_ids": ["sram-apex-xplr-d1", "sram-apex-xplr-axs-d1"],
   "type": "crankset",
   "model_number": "FC-APX-1W-D1",
   "weight_g": null,

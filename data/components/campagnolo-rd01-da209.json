@@ -3,9 +3,7 @@
   "slug": "rd01-da209",
   "name": "Daytona 9-speed rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-daytona-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-daytona-9-speed"],
   "type": "rear-derailleur",
   "model_number": "RD01-DA209",
   "weight_g": 223,

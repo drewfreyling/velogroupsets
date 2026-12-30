@@ -3,9 +3,7 @@
   "slug": "rd-m6205am-b",
   "name": "ADVENT X 1× rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent-x"
-  ],
+  "groupset_ids": ["microshift-advent-x"],
   "type": "rear-derailleur",
   "model_number": "RD-M6205AM-B",
   "weight_g": 302,

@@ -3,9 +3,7 @@
   "slug": "sl-m740",
   "name": "SL-M740 3×8 standalone shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m739"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m739"],
   "type": "shifters",
   "model_number": "SL-M740",
   "weight_g": 260,

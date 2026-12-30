@@ -3,9 +3,7 @@
   "slug": "sx4-2005-3x8-twist-control-pair",
   "name": "SX 4 indexed 3×8 twist-control pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-sx4-8-speed"
-  ],
+  "groupset_ids": ["sram-sx4-8-speed"],
   "type": "shifters",
   "model_number": "SX 4",
   "weight_g": 174,

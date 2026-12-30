@@ -60,25 +60,9 @@
     "interface": "Square taper",
     "bottom_bracket_type": "Cartridge",
     "adapter_material": "Aluminum",
-    "assembly_options": [
-      "Standard",
-      "E-type",
-      "Chain case"
-    ],
-    "available_shell_widths_mm": [
-      68,
-      73
-    ],
-    "available_spindle_lengths_mm": [
-      107,
-      110,
-      113,
-      115,
-      117.5,
-      118,
-      122.5,
-      127.5
-    ],
+    "assembly_options": ["Standard", "E-type", "Chain case"],
+    "available_shell_widths_mm": [68, 73],
+    "available_spindle_lengths_mm": [107, 110, 113, 115, 117.5, 118, 122.5, 127.5],
     "available_spindle_shell_configurations": [
       "68 mm shell: 107, 110, 113, 115, 117.5, 118, 122.5 or 127.5 mm spindle; standard/E-type/chain-case options differ",
       "73 mm shell: 113, 118 or 122.5 mm spindle; 122.5 mm D-NL and LL123 references have distinct product codes"

@@ -3,9 +3,7 @@
   "slug": "bl-1055",
   "name": "105 SC aero brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-sc-1055"
-  ],
+  "groupset_ids": ["shimano-105-sc-1055"],
   "type": "brake-levers",
   "model_number": "BL-1055",
   "weight_g": 252,
@@ -29,10 +27,7 @@
   ],
   "specifications": {
     "lever_style": "Aero",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "lever_stroke_mm": 84,
     "brake_system": "Super SLR",
     "compatibility_notes": "The 1989 dealer manual specifies BL-1055 with BR-1055 brakes and Shimano SLR outer cable as a set.",

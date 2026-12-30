@@ -3,9 +3,7 @@
   "slug": "rd-r2000-ss",
   "name": "Claris rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-claris-r2000"
-  ],
+  "groupset_ids": ["shimano-claris-r2000"],
   "type": "rear-derailleur",
   "model_number": "RD-R2000-SS",
   "weight_g": null,

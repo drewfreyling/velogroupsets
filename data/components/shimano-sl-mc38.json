@@ -3,9 +3,7 @@
   "slug": "sl-mc38",
   "name": "STX RC 8-speed standalone shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-rc"
-  ],
+  "groupset_ids": ["shimano-stx-rc"],
   "type": "shifters",
   "model_number": "SL-MC38",
   "weight_g": null,

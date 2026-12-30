@@ -6,8 +6,14 @@ import tseslint from 'typescript-eslint';
 
 export default defineConfig([
   globalIgnores([
-    '**/node_modules/**', '**/dist/**', '**/.astro/**', '**/.wrangler/**',
-    '**/.cache/**', 'coverage/**', 'playwright-report/**', 'test-results/**',
+    '**/node_modules/**',
+    '**/dist/**',
+    '**/.astro/**',
+    '**/.wrangler/**',
+    '**/.cache/**',
+    'coverage/**',
+    'playwright-report/**',
+    'test-results/**',
     'apps/api/generated/**',
   ]),
   {
@@ -25,7 +31,10 @@ export default defineConfig([
     rules: {
       // Cloudflare bindings and DOM adapters currently have explicit dynamic types.
       '@typescript-eslint/no-explicit-any': 'off',
-      '@typescript-eslint/no-unused-vars': ['error', { args: 'none', caughtErrors: 'none', varsIgnorePattern: '^_' }],
+      '@typescript-eslint/no-unused-vars': [
+        'error',
+        { args: 'none', caughtErrors: 'none', varsIgnorePattern: '^_' },
+      ],
     },
   },
   ...astro.configs.recommended,
@@ -34,7 +43,13 @@ export default defineConfig([
     languageOptions: { parserOptions: { parser: tseslint.parser, tsconfigRootDir: import.meta.dirname } },
   },
   {
-    files: ['apps/web/public/**/*.js', 'apps/web/src/scripts/**/*.ts', '**/*.astro/*.js', '**/*.astro/*.ts', 'tests/browser/**/*.mjs'],
+    files: [
+      'apps/web/public/**/*.js',
+      'apps/web/src/scripts/**/*.ts',
+      '**/*.astro/*.js',
+      '**/*.astro/*.ts',
+      'tests/browser/**/*.mjs',
+    ],
     languageOptions: { globals: globals.browser },
   },
   {

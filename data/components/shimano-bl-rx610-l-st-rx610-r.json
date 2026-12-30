@@ -3,9 +3,7 @@
   "slug": "bl-rx610-l-st-rx610-r",
   "name": "GRX mechanical shift/brake control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-rx610"
-  ],
+  "groupset_ids": ["shimano-grx-rx610"],
   "type": "shifters",
   "model_number": "BL-RX610-L / ST-RX610-R",
   "weight_g": 543,

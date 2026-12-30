@@ -3,9 +3,7 @@
   "slug": "ea-200",
   "name": "Dura-Ace EX clamp front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ex-7200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ex-7200"],
   "type": "front-derailleur",
   "model_number": "EA-200",
   "weight_g": 102,

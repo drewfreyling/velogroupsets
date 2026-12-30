@@ -3,9 +3,7 @@
   "slug": "rd-a551-ss",
   "name": "RX100 eight-speed short-cage rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rx100-a550"
-  ],
+  "groupset_ids": ["shimano-rx100-a550"],
   "type": "rear-derailleur",
   "model_number": "RD-A551-SS",
   "weight_g": 273,

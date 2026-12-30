@@ -2,10 +2,10 @@
 
 Reviewed on **30 December 2026**. Adds **two missing MTB groupsets, nine component records and seven manufacturer-listed weights**, using existing fields and schemas. One front derailleur is shared between the two inventories. Every pre-existing catalogue data file remains unchanged. Totals become **eight manufacturers, 363 groupsets and 3,207 components**.
 
-| Range | Recorded reference year | Listed components |
-| --- | ---: | ---: |
-| [X4 eight-speed](../data/groupsets/sram-x4-8-speed.json) | 2010 | 5 |
-| [X3 seven-speed](../data/groupsets/sram-x3-7-speed.json) | 2010 | 5 |
+| Range                                                    | Recorded reference year | Listed components |
+| -------------------------------------------------------- | ----------------------: | ----------------: |
+| [X4 eight-speed](../data/groupsets/sram-x4-8-speed.json) |                    2010 |                 5 |
+| [X3 seven-speed](../data/groupsets/sram-x3-7-speed.json) |                    2010 |                 5 |
 
 Each starter inventory contains long- and medium-cage rear derailleurs, a complete triple-front trigger pair, the explicitly named crankset and the shared 3.0 high-clamp front derailleur. Named models, rather than general compatibility, establish membership.
 
@@ -21,15 +21,15 @@ Public model names remain **X-4**, **X-3**, **3.0**, **S600 3.1** and **S200 3.0
 
 ## Weights and exact configurations
 
-| Component | Manufacturer-listed weight | Reference |
-| --- | ---: | --- |
-| [X-4 long rear derailleur](../data/components/sram-x4-2010-8-speed-long-rear-derailleur.json) | 280 g | Exact **Long** column; selected eight-speed configuration |
-| [X-4 medium rear derailleur](../data/components/sram-x4-2010-8-speed-medium-rear-derailleur.json) | 270 g | Exact **Medium** column; selected eight-speed configuration |
-| [X-3 long rear derailleur](../data/components/sram-x3-2010-7-speed-long-rear-derailleur.json) | 210 g | Exact **Long** column; selected seven-speed configuration |
-| [X-3 medium rear derailleur](../data/components/sram-x3-2010-7-speed-medium-rear-derailleur.json) | 204 g | Exact **Medium** column; selected seven-speed configuration |
-| [X-4 trigger pair](../data/components/sram-x4-2010-3x8-trigger-pair.json) | 265 g per pair | Complete indexed **3×8** left/right controls |
-| [X-3 trigger pair](../data/components/sram-x3-2010-3x7-trigger-pair.json) | 262 g per pair | Complete indexed **3×7** left/right controls |
-| [S200 3.0 crankset](../data/components/sram-s200-3-0.json) | 882 g | **175 mm**, **42/32/22T**, explicitly **No BB** |
+| Component                                                                                         | Manufacturer-listed weight | Reference                                                   |
+| ------------------------------------------------------------------------------------------------- | -------------------------: | ----------------------------------------------------------- |
+| [X-4 long rear derailleur](../data/components/sram-x4-2010-8-speed-long-rear-derailleur.json)     |                      280 g | Exact **Long** column; selected eight-speed configuration   |
+| [X-4 medium rear derailleur](../data/components/sram-x4-2010-8-speed-medium-rear-derailleur.json) |                      270 g | Exact **Medium** column; selected eight-speed configuration |
+| [X-3 long rear derailleur](../data/components/sram-x3-2010-7-speed-long-rear-derailleur.json)     |                      210 g | Exact **Long** column; selected seven-speed configuration   |
+| [X-3 medium rear derailleur](../data/components/sram-x3-2010-7-speed-medium-rear-derailleur.json) |                      204 g | Exact **Medium** column; selected seven-speed configuration |
+| [X-4 trigger pair](../data/components/sram-x4-2010-3x8-trigger-pair.json)                         |             265 g per pair | Complete indexed **3×8** left/right controls                |
+| [X-3 trigger pair](../data/components/sram-x3-2010-3x7-trigger-pair.json)                         |             262 g per pair | Complete indexed **3×7** left/right controls                |
+| [S200 3.0 crankset](../data/components/sram-s200-3-0.json)                                        |                      882 g | **175 mm**, **42/32/22T**, explicitly **No BB**             |
 
 All seven numerical references are printed directly in the 2011 table. Pair weights are explicitly labelled **per pair**; they are not doubled or calculated from individual controls. The 2010 manual independently identifies both indexed front/rear units, speeds, Impulse release, window indicators and actual 22.1–22.3 mm handlebar clamp range. The source calls their cables Standard without naming a material. Cable/housing inclusion in the published weights remains unspecified.
 

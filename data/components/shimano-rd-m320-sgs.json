@@ -3,9 +3,7 @@
   "slug": "rd-m320-sgs",
   "name": "Exage LT rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-lt-m320"
-  ],
+  "groupset_ids": ["shimano-exage-lt-m320"],
   "type": "rear-derailleur",
   "model_number": "RD-M320-SGS",
   "weight_g": 300,

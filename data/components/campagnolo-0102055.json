@@ -3,9 +3,7 @@
   "slug": "0102055",
   "name": "Triomphe rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-triomphe-267"
-  ],
+  "groupset_ids": ["campagnolo-triomphe-267"],
   "type": "rear-derailleur",
   "model_number": "0102055",
   "weight_g": null,

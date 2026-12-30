@@ -3,9 +3,7 @@
   "slug": "3800",
   "name": "Nuovo Gran Sport seatpost",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-nuovo-gran-sport"
-  ],
+  "groupset_ids": ["campagnolo-nuovo-gran-sport"],
   "type": "seatpost",
   "model_number": "3800",
   "weight_g": null,

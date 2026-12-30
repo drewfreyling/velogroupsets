@@ -2,11 +2,11 @@
 
 Reviewed on **30 December 2026**. Fills **two existing unknown weights** and adds the missing **NX eleven-speed Grip Shift control with its weight**. Existing fields and schemas are used throughout. No existing identities, memberships, populated specifications, primary documents or earlier citations are replaced. Totals become **eight manufacturers, 367 groupsets and 3,224 components**.
 
-| Component | Weight | Actual reference |
-| --- | ---: | --- |
-| [NX eleven-speed Trigger](../data/components/sram-nx-11-speed-trigger.json) | **142 g** | One right-hand rear trigger for the original **1×11 NX** system |
-| [NX eleven-speed Grip Shift](../data/components/sram-nx-11-speed-grip-shift.json) | **144 g** | One right-hand rear twist control for the same original **1×11 NX** group |
-| [FD-RED-B1](../data/components/sram-fd-red-b1.json) | **74 g** | Ten-speed **RED Yaw, braze-on**, without the separately listed chain spotter |
+| Component                                                                         |    Weight | Actual reference                                                             |
+| --------------------------------------------------------------------------------- | --------: | ---------------------------------------------------------------------------- |
+| [NX eleven-speed Trigger](../data/components/sram-nx-11-speed-trigger.json)       | **142 g** | One right-hand rear trigger for the original **1×11 NX** system              |
+| [NX eleven-speed Grip Shift](../data/components/sram-nx-11-speed-grip-shift.json) | **144 g** | One right-hand rear twist control for the same original **1×11 NX** group    |
+| [FD-RED-B1](../data/components/sram-fd-red-b1.json)                               |  **74 g** | Ten-speed **RED Yaw, braze-on**, without the separately listed chain spotter |
 
 ## NX dealer reference
 

@@ -3,9 +3,7 @@
   "slug": "rd-m400-gs",
   "name": "Exage 400LX rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-400lx-m400"
-  ],
+  "groupset_ids": ["shimano-exage-400lx-m400"],
   "type": "rear-derailleur",
   "model_number": "RD-M400-GS",
   "weight_g": 318,
@@ -29,10 +27,7 @@
   ],
   "specifications": {
     "cage": "GS",
-    "available_rear_speeds": [
-      6,
-      7
-    ],
+    "available_rear_speeds": [6, 7],
     "rear_speeds": 7,
     "total_capacity_teeth": 36,
     "maximum_sprocket_teeth": 30,

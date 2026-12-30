@@ -3,10 +3,7 @@
   "slug": "br17-pobdp",
   "name": "BR17-POBDP front/rear caliper pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-potenza-11-speed",
-    "campagnolo-athena-triple-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-potenza-11-speed", "campagnolo-athena-triple-11-speed"],
   "type": "brake-calipers",
   "model_number": "BR17-POBDP",
   "weight_g": null,

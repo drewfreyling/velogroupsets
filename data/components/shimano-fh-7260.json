@@ -3,9 +3,7 @@
   "slug": "fh-7260",
   "name": "Dura-Ace EX small-flange rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ex-7200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ex-7200"],
   "type": "rear-hub",
   "model_number": "FH-7260",
   "weight_g": null,

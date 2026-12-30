@@ -3,9 +3,7 @@
   "slug": "st-ct15",
   "name": "Altus C10 rapidfire plus control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-c10"
-  ],
+  "groupset_ids": ["shimano-altus-c10"],
   "type": "shifters",
   "model_number": "ST-CT15",
   "weight_g": null,

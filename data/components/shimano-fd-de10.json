@@ -3,9 +3,7 @@
   "slug": "fd-de10",
   "name": "Deore touring clamp front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-touring-de10"
-  ],
+  "groupset_ids": ["shimano-deore-touring-de10"],
   "type": "front-derailleur",
   "model_number": "FD-DE10",
   "weight_g": 121,

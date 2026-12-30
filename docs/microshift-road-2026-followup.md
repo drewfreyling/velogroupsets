@@ -10,14 +10,14 @@ The original [2026 manufacturer catalogue](https://www.microshift.com/wp-content
 
 **PDF spread 26 / printed page 47** lists the R10 controls; **PDF spread 27 / printed page 49** lists R9. Their rows explicitly describe plural shifters, a 2/3× rear-speed configuration, right shifting mode and left friction operation under each complete model code.
 
-| Model | Range | Controls | Right mode | Complete pair weight |
-| --- | --- | --- | --- | ---: |
-| [BS-T10](../data/components/microshift-bs-t10.json) | R10 | Bar end | Index / Friction | 141 g |
-| [SL-T10](../data/components/microshift-sl-t10.json) | R10 | Flat bar thumb | Index / Friction | 112 g |
-| [SL-A10](../data/components/microshift-sl-a10.json) | R10 | Flat bar thumb | Index | 111 g |
-| [BS-T09](../data/components/microshift-bs-t09.json) | R9 | Bar end | Index / Friction | 163 g |
-| [SL-T09](../data/components/microshift-sl-t09.json) | R9 | Flat bar thumb | Index / Friction | 141 g |
-| [SL-A09](../data/components/microshift-sl-a09.json) | R9 | Flat bar thumb | Index | 140 g |
+| Model                                               | Range | Controls       | Right mode       | Complete pair weight |
+| --------------------------------------------------- | ----- | -------------- | ---------------- | -------------------: |
+| [BS-T10](../data/components/microshift-bs-t10.json) | R10   | Bar end        | Index / Friction |                141 g |
+| [SL-T10](../data/components/microshift-sl-t10.json) | R10   | Flat bar thumb | Index / Friction |                112 g |
+| [SL-A10](../data/components/microshift-sl-a10.json) | R10   | Flat bar thumb | Index            |                111 g |
+| [BS-T09](../data/components/microshift-bs-t09.json) | R9    | Bar end        | Index / Friction |                163 g |
+| [SL-T09](../data/components/microshift-sl-t09.json) | R9    | Flat bar thumb | Index / Friction |                141 g |
+| [SL-A09](../data/components/microshift-sl-a09.json) | R9    | Flat bar thumb | Index            |                140 g |
 
 All six use the manufacturer's per-model left/right set figure directly under the [shifter weight guidelines](weights-guidelines.md#shifters). These are not individual-side weights to double. The front control is friction for double or triple chainrings; `available_front_speeds` records both documented configurations without choosing a single front-speed count. Cable and housing inclusion remains unspecified.
 
@@ -27,13 +27,13 @@ The non-B R10 codes above are distinct from the nearby BS-T10B, SL-T10B and SL-A
 
 **PDF spread 26 / printed page 48** supplies the R10 CS-H100 table. **PDF spread 27 / printed page 50** supplies the R9 CS-H092 table. Each added cassette preserves its complete tooth sequence and the finish printed in its own row.
 
-| Model | Range | Sprockets | Weight |
-| --- | --- | --- | ---: |
-| [CS-H100 11–28T](../data/components/microshift-cs-h100-11-28.json) | R10 | 11/12/13/14/15/17/19/21/24/28 | 289 g |
-| [CS-H100 11–25T](../data/components/microshift-cs-h100-11-25.json) | R10 | 11/12/13/14/15/17/19/21/23/25 | 274 g |
-| [CS-H092 11–28T](../data/components/microshift-cs-h092-11-28.json) | R9 | 11/12/13/15/17/19/21/24/28 | 276 g |
-| [CS-H092 12–25T](../data/components/microshift-cs-h092-12-25.json) | R9 | 12/13/14/15/17/19/21/23/25 | 276 g |
-| [CS-H092 11–25T](../data/components/microshift-cs-h092-11-25.json) | R9 | 11/12/13/15/17/19/21/23/25 | 273 g |
+| Model                                                              | Range | Sprockets                     | Weight |
+| ------------------------------------------------------------------ | ----- | ----------------------------- | -----: |
+| [CS-H100 11–28T](../data/components/microshift-cs-h100-11-28.json) | R10   | 11/12/13/14/15/17/19/21/24/28 |  289 g |
+| [CS-H100 11–25T](../data/components/microshift-cs-h100-11-25.json) | R10   | 11/12/13/14/15/17/19/21/23/25 |  274 g |
+| [CS-H092 11–28T](../data/components/microshift-cs-h092-11-28.json) | R9    | 11/12/13/15/17/19/21/24/28    |  276 g |
+| [CS-H092 12–25T](../data/components/microshift-cs-h092-12-25.json) | R9    | 12/13/14/15/17/19/21/23/25    |  276 g |
+| [CS-H092 11–25T](../data/components/microshift-cs-h092-11-25.json) | R9    | 11/12/13/15/17/19/21/23/25    |  273 g |
 
 CS-H100 is chrome plated; CS-H092 is nickel plated. Lockring inclusion follows the existing cassette convention. No unstated freehub-interface or lockring-material details are copied from other configurations.
 

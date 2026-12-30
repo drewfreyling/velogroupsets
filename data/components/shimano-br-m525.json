@@ -3,9 +3,7 @@
   "slug": "br-m525",
   "name": "BR-M525 hydraulic disc-brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510"
-  ],
+  "groupset_ids": ["shimano-deore-m510"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M525",
   "weight_g": 219,

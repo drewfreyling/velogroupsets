@@ -3,9 +3,7 @@
   "slug": "br-m9100",
   "name": "BR-M9100 hydraulic disc-brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9100"
-  ],
+  "groupset_ids": ["shimano-xtr-m9100"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M9100",
   "weight_g": null,

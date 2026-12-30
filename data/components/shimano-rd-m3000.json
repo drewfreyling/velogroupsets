@@ -3,9 +3,7 @@
   "slug": "rd-m3000",
   "name": "Acera rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-acera-m3000"
-  ],
+  "groupset_ids": ["shimano-acera-m3000"],
   "type": "rear-derailleur",
   "model_number": "RD-M3000",
   "weight_g": null,

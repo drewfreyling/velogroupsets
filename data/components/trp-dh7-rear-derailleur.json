@@ -3,9 +3,7 @@
   "slug": "dh7-rear-derailleur",
   "name": "DH7 rear derailleur",
   "manufacturer_id": "trp",
-  "groupset_ids": [
-    "trp-dh7"
-  ],
+  "groupset_ids": ["trp-dh7"],
   "type": "rear-derailleur",
   "model_number": "DH7",
   "weight_g": 272,

@@ -3,9 +3,7 @@
   "slug": "hb-mn72-qr-rear",
   "name": "Deore XT quick-release rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m700"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m700"],
   "type": "rear-hub",
   "model_number": "HB-MN72-QR",
   "weight_g": null,

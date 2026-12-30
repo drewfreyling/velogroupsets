@@ -14,16 +14,16 @@ Other new components retain their actual public catalogue designations. Unverifi
 
 The [GX 2×11 groupset](../data/groupsets/sram-gx-2x11.json) uses dedicated **X-Actuation** double-chainring derailleurs and paired controls. Its rear derailleur is distinct from the existing single-chainring GX X-HORIZON assembly.
 
-| Component | Recorded reference | Weight |
-| --- | --- | ---: |
-| [RD-GX-11-A1](../data/components/sram-gx-2x11-long-rear-derailleur.json) | Long cage, Roller Bearing Clutch; explicit **42T maximum sprocket** | **289 g** |
-| [GX eleven-speed front derailleur](../data/components/sram-gx-2x11-high-direct-mount-front-derailleur.json) | Selected high direct-mount 2×11 assembly | Unknown |
-| [GX-1400 2x11 X-GLIDE](../data/components/sram-gx-1400-2x11-crankset.json) | Hollow-forged double crank, 170/175 mm, 36/24T, GXP/BB30 | Unknown |
-| [GX 2×11 Trigger pair](../data/components/sram-gx-2x11-trigger-pair.json) | Complete front/rear trigger pair; explicitly **per pair** | **242 g** |
-| [GX 2×11 Grip Shift pair](../data/components/sram-gx-2x11-grip-shift-pair.json) | Complete front/rear set, including clamps, cable and JAWS lock-on grips | **286 g** |
-| [XG-1150](../data/components/sram-xg-1150.json) | Shared eleven-speed 10–42T cassette | 394 g, preserved |
-| [PC-X1](../data/components/sram-pc-x1.json) | Shared eleven-speed chain, 114 links | 258 g, preserved |
-| [PC-1130](../data/components/sram-pc-1130.json) | Shared eleven-speed chain, 114-link reference | Unknown, preserved |
+| Component                                                                                                   | Recorded reference                                                      |             Weight |
+| ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | -----------------: |
+| [RD-GX-11-A1](../data/components/sram-gx-2x11-long-rear-derailleur.json)                                    | Long cage, Roller Bearing Clutch; explicit **42T maximum sprocket**     |          **289 g** |
+| [GX eleven-speed front derailleur](../data/components/sram-gx-2x11-high-direct-mount-front-derailleur.json) | Selected high direct-mount 2×11 assembly                                |            Unknown |
+| [GX-1400 2x11 X-GLIDE](../data/components/sram-gx-1400-2x11-crankset.json)                                  | Hollow-forged double crank, 170/175 mm, 36/24T, GXP/BB30                |            Unknown |
+| [GX 2×11 Trigger pair](../data/components/sram-gx-2x11-trigger-pair.json)                                   | Complete front/rear trigger pair; explicitly **per pair**               |          **242 g** |
+| [GX 2×11 Grip Shift pair](../data/components/sram-gx-2x11-grip-shift-pair.json)                             | Complete front/rear set, including clamps, cable and JAWS lock-on grips |          **286 g** |
+| [XG-1150](../data/components/sram-xg-1150.json)                                                             | Shared eleven-speed 10–42T cassette                                     |   394 g, preserved |
+| [PC-X1](../data/components/sram-pc-x1.json)                                                                 | Shared eleven-speed chain, 114 links                                    |   258 g, preserved |
+| [PC-1130](../data/components/sram-pc-1130.json)                                                             | Shared eleven-speed chain, 114-link reference                           | Unknown, preserved |
 
 Range page **85** and table **143** both establish the **289 g Long** rear reference. Table 143 inconsistently calls the other cage **Medium** in its variants row and **Short** beside its **286 g** figure; range page 85 also calls that figure Short. This batch adds only the concordant Long assembly. It does not assign 286 g to Medium or decide that the two cage names are interchangeable.
 
@@ -35,16 +35,16 @@ The Grip Shift figure qualifies under the existing [catalogued left/right set ru
 
 The [GX 2×10 groupset](../data/groupsets/sram-gx-2x10.json) uses dedicated **Exact Actuation** derailleurs and a trigger pair. An eleven-speed X-Actuation control or derailleur is not substituted, and no unverified 2×10 Grip Shift set is added.
 
-| Component | Recorded reference | Weight |
-| --- | --- | ---: |
-| [RD-GX-T21-A1](../data/components/sram-gx-2x10-long-rear-derailleur.json) | Long cage with Roller Bearing Clutch; explicit **36T maximum sprocket** | **302 g** |
-| [GX ten-speed front derailleur](../data/components/sram-gx-2x10-high-direct-mount-front-derailleur.json) | Selected high direct-mount 2×10 assembly | Unknown |
-| [GX-1200 2x10 X-GLIDE](../data/components/sram-gx-1200-2x10-crankset.json) | 170/175 mm; **34/22T, 36/22T and 38/24T options on one record**; GXP/BB30 | Unknown |
-| [GX 2×10 Trigger pair](../data/components/sram-gx-2x10-trigger-pair.json) | Complete front/rear trigger pair; explicitly **per pair** | **246 g** |
-| [CS-PG-1050-A1 / PG-1050](../data/components/sram-cs-pg-1050-a1.json) | Shared ten-speed cassette, selected 11–32T reference | 299 g, preserved |
-| [PG-1030](../data/components/sram-pg-1030.json) | Shared ten-speed 11–36T cassette | 395 g, preserved |
-| [PC-1051](../data/components/sram-pc-1051.json) | Shared ten-speed chain, 114 links | 272 g, preserved |
-| [PC-1031](../data/components/sram-pc-1031.json) | Shared ten-speed chain, 114-link reference | Unknown, preserved |
+| Component                                                                                                | Recorded reference                                                        |             Weight |
+| -------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- | -----------------: |
+| [RD-GX-T21-A1](../data/components/sram-gx-2x10-long-rear-derailleur.json)                                | Long cage with Roller Bearing Clutch; explicit **36T maximum sprocket**   |          **302 g** |
+| [GX ten-speed front derailleur](../data/components/sram-gx-2x10-high-direct-mount-front-derailleur.json) | Selected high direct-mount 2×10 assembly                                  |            Unknown |
+| [GX-1200 2x10 X-GLIDE](../data/components/sram-gx-1200-2x10-crankset.json)                               | 170/175 mm; **34/22T, 36/22T and 38/24T options on one record**; GXP/BB30 |            Unknown |
+| [GX 2×10 Trigger pair](../data/components/sram-gx-2x10-trigger-pair.json)                                | Complete front/rear trigger pair; explicitly **per pair**                 |          **246 g** |
+| [CS-PG-1050-A1 / PG-1050](../data/components/sram-cs-pg-1050-a1.json)                                    | Shared ten-speed cassette, selected 11–32T reference                      |   299 g, preserved |
+| [PG-1030](../data/components/sram-pg-1030.json)                                                          | Shared ten-speed 11–36T cassette                                          |   395 g, preserved |
+| [PC-1051](../data/components/sram-pc-1051.json)                                                          | Shared ten-speed chain, 114 links                                         |   272 g, preserved |
+| [PC-1031](../data/components/sram-pc-1031.json)                                                          | Shared ten-speed chain, 114-link reference                                | Unknown, preserved |
 
 Range page **86** explicitly identifies these two cassette and two chain models. Table **144** instead calls the 299 g cassette **PG-1150** and labels **PC-X1 / PC-1130** ten-speed. Those contradictory summary headings are not silently corrected into new identities or used to add eleven-speed chains to the ten-speed group. Existing canonical records and the unambiguous range-page inventory are reused. The table explicitly supports **up to a 36-tooth cog** for the rear derailleur; the other three limits remain unknown.
 

@@ -3,9 +3,7 @@
   "slug": "bb-04carttbs",
   "name": "Record cartridge TBS bottom bracket — English BC 1.37×24 TPI",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-or-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-or-8-speed"],
   "type": "bottom-bracket",
   "model_number": "BB-04CARTTBS",
   "weight_g": null,

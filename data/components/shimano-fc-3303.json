@@ -3,9 +3,7 @@
   "slug": "fc-3303",
   "name": "Sora 52/42/30T triple crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sora-3300"
-  ],
+  "groupset_ids": ["shimano-sora-3300"],
   "type": "crankset",
   "model_number": "FC-3303",
   "weight_g": null,
@@ -35,19 +33,10 @@
   "specifications": {
     "front_speeds": 3,
     "rear_speeds": 8,
-    "chainrings_teeth": [
-      52,
-      42,
-      30
-    ],
-    "bolt_circle_diameters_mm": [
-      130,
-      74
-    ],
+    "chainrings_teeth": [52, 42, 30],
+    "bolt_circle_diameters_mm": [130, 74],
     "includes_bottom_bracket": false,
-    "available_chainring_combinations": [
-      "52/42/30T"
-    ],
+    "available_chainring_combinations": ["52/42/30T"],
     "compatible_chain": "HG"
   }
 }

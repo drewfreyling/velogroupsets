@@ -3,9 +3,7 @@
   "slug": "fd15-re2b",
   "name": "Record eleven-speed front derailleur (braze-on)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-11-speed"],
   "type": "front-derailleur",
   "model_number": "FD15-RE2B",
   "weight_g": 75,

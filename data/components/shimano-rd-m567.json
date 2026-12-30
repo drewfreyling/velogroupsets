@@ -3,9 +3,7 @@
   "slug": "rd-m567",
   "name": "Deore LX SGS 8-speed rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m560"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m560"],
   "type": "rear-derailleur",
   "model_number": "RD-M567",
   "weight_g": null,

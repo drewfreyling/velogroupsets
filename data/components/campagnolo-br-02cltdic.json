@@ -3,9 +3,7 @@
   "slug": "br-02cltdic",
   "name": "Icarus cantilever brake model",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-icarus-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-icarus-8-speed"],
   "type": "brake-calipers",
   "model_number": "BR-02CLTDIC",
   "weight_g": null,

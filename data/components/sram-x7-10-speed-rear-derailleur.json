@@ -3,9 +3,7 @@
   "slug": "x7-10-speed-rear-derailleur",
   "name": "X7 ten-speed rear derailleur without clutch",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x7-10-speed"
-  ],
+  "groupset_ids": ["sram-x7-10-speed"],
   "type": "rear-derailleur",
   "model_number": "RD-X7-A1",
   "weight_g": 239,
@@ -40,10 +38,7 @@
     "maximum_sprocket_teeth": 36,
     "minimum_sprocket_teeth": null,
     "maximum_front_difference_teeth": null,
-    "available_front_speeds": [
-      2,
-      3
-    ],
+    "available_front_speeds": [2, 3],
     "cage": "Long",
     "cage_material": "3K carbon cage",
     "weight_reference_cage": "Long",

@@ -3,10 +3,7 @@
   "slug": "cn-hg901-11",
   "name": "Dura-Ace and XTR chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-r9100",
-    "shimano-xtr-m9000"
-  ],
+  "groupset_ids": ["shimano-dura-ace-r9100", "shimano-xtr-m9000"],
   "type": "chain",
   "model_number": "CN-HG901-11",
   "weight_g": 247,

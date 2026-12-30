@@ -3,9 +3,7 @@
   "slug": "fh-7402",
   "name": "Dura-Ace eight-speed rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7400"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7400"],
   "type": "rear-hub",
   "model_number": "FH-7402",
   "weight_g": null,
@@ -40,11 +38,7 @@
   "specifications": {
     "rear_speeds": 8,
     "over_locknut_dimension_mm": 130,
-    "available_spoke_hole_counts": [
-      28,
-      32,
-      36
-    ]
+    "available_spoke_hole_counts": [28, 32, 36]
   },
   "weight_excludes_skewers": true
 }

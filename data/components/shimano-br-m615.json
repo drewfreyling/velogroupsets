@@ -3,9 +3,7 @@
   "slug": "br-m615",
   "name": "Deore hydraulic disc-brake caliper pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m610"
-  ],
+  "groupset_ids": ["shimano-deore-m610"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M615",
   "weight_g": 285,

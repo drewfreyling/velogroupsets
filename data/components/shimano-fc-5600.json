@@ -3,9 +3,7 @@
   "slug": "fc-5600",
   "name": "105 ten-speed double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5600"
-  ],
+  "groupset_ids": ["shimano-105-5600"],
   "type": "crankset",
   "model_number": "FC-5600",
   "weight_g": null,
@@ -34,17 +32,10 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      39
-    ],
+    "chainrings_teeth": [52, 39],
     "rear_speeds": 10,
     "bolt_circle_diameter_mm": 130,
-    "available_chainring_combinations": [
-      "52/39T",
-      "53/39T",
-      "50/39T"
-    ],
+    "available_chainring_combinations": ["52/39T", "53/39T", "50/39T"],
     "compatible_chain": "Super Narrow HG for 10-speed",
     "front_speeds": 2
   }

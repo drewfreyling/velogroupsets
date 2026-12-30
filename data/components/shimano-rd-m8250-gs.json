@@ -3,9 +3,7 @@
   "slug": "rd-m8250-gs",
   "name": "Wireless Di2 rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-di2-m8200"
-  ],
+  "groupset_ids": ["shimano-deore-xt-di2-m8200"],
   "type": "rear-derailleur",
   "model_number": "RD-M8250-GS",
   "weight_g": 446,

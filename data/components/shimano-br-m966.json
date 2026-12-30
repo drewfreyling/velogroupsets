@@ -3,9 +3,7 @@
   "slug": "br-m966",
   "name": "BR-M966 hydraulic disc-brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m960"
-  ],
+  "groupset_ids": ["shimano-xtr-m960"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M966",
   "weight_g": 104,

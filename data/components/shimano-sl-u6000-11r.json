@@ -3,9 +3,7 @@
   "slug": "sl-u6000-11r",
   "name": "CUES right-hand shift control",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-cues-u6000"
-  ],
+  "groupset_ids": ["shimano-cues-u6000"],
   "type": "shifters",
   "model_number": "SL-U6000-11R",
   "weight_g": null,

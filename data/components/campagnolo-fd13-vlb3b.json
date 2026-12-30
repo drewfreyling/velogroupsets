@@ -3,9 +3,7 @@
   "slug": "fd13-vlb3b",
   "name": "Veloce Triple front derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-veloce-triple-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-veloce-triple-10-speed"],
   "type": "front-derailleur",
   "model_number": "FD13-VLB3B",
   "weight_g": null,

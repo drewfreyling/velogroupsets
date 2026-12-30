@@ -3,9 +3,7 @@
   "slug": "br-6400-57",
   "name": "600 Ultegra brake calipers (front and rear pair)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ultegra-6400"
-  ],
+  "groupset_ids": ["shimano-600-ultegra-6400"],
   "type": "brake-calipers",
   "model_number": "BR-6400-57",
   "weight_g": null,

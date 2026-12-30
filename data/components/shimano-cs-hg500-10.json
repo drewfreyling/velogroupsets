@@ -3,10 +3,7 @@
   "slug": "cs-hg500-10",
   "name": "HG500 10-speed cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4700",
-    "shimano-deore-m6000"
-  ],
+  "groupset_ids": ["shimano-tiagra-4700", "shimano-deore-m6000"],
   "type": "cassette",
   "model_number": "CS-HG500-10",
   "weight_g": null,
@@ -40,13 +37,7 @@
   ],
   "specifications": {
     "rear_speeds": 10,
-    "available_sprocket_ranges": [
-      "11–25T",
-      "12–28T",
-      "11–32T",
-      "11–34T",
-      "11–42T"
-    ],
+    "available_sprocket_ranges": ["11–25T", "12–28T", "11–32T", "11–34T", "11–42T"],
     "reference_configuration": "Model-wide options; the Deore page explicitly lists 11–32T, 11–34T and 11–42T. Availability does not establish compatibility with every member groupset derailleur.",
     "cassette_system": "HG",
     "chain_compatibility": "HG-X 10-speed, HG 10-speed",

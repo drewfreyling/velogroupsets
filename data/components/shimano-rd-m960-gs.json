@@ -3,9 +3,7 @@
   "slug": "rd-m960-gs",
   "name": "XTR GS rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m960"
-  ],
+  "groupset_ids": ["shimano-xtr-m960"],
   "type": "rear-derailleur",
   "model_number": "RD-M960-GS",
   "weight_g": 198,

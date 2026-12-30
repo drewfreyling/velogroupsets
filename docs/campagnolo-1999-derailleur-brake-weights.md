@@ -4,20 +4,20 @@ Reviewed on **20 December 2026** against the original 1998 technical specificati
 
 ## Added weights
 
-| Model | Weight | Configuration | Weight source |
-| --- | ---: | --- | --- |
-| [RD-19RE](../data/components/campagnolo-rd-19re.json) | 226 g | Record nine-speed, short cage | 1999 product PDF spread 30 |
-| [RD-19CH](../data/components/campagnolo-rd-19ch.json) | 243 g | Chorus nine-speed, short cage | 1999 product PDF spread 30 |
-| [RD-09VL3](../data/components/campagnolo-rd-09vl3.json) | 268 g | Veloce Triple nine-speed, long cage | 1999 product PDF spread 31 |
-| [FD-21SVL3](../data/components/campagnolo-fd-21svl3.json) | 99 g | Veloce Triple, braze-on without clamp adapter | 1999 product PDF spread 31 |
-| [FD-21FVL3](../data/components/campagnolo-fd-21fvl3.json) | 114 g | Veloce Triple, actual 28.6 mm clamp | 1998 technical PDF 16 / printed 14 |
-| [FD-22FVL3](../data/components/campagnolo-fd-22fvl3.json) | 115 g | Veloce Triple, actual 32 mm clamp | 1998 technical PDF 16 / printed 14 |
-| [BR-44RE](../data/components/campagnolo-br-44re.json) | 388 g | Record complete front/rear dual-pivot caliper pair | 1999 product PDF spread 30 |
-| [BR-52CH](../data/components/campagnolo-br-52ch.json) | 380 g | Chorus complete front/rear dual-pivot caliper pair | 1999 product PDF spread 30 |
-| [BR-42AT](../data/components/campagnolo-br-42at.json) | 380 g | Athena complete front/rear dual-pivot caliper pair | 1999 product PDF spread 31 |
-| [BR-32VL](../data/components/campagnolo-br-32vl.json) | 390 g | Veloce complete front/rear dual-pivot caliper pair | 1999 product PDF spread 31 |
+| Model                                                     | Weight | Configuration                                      | Weight source                      |
+| --------------------------------------------------------- | -----: | -------------------------------------------------- | ---------------------------------- |
+| [RD-19RE](../data/components/campagnolo-rd-19re.json)     |  226 g | Record nine-speed, short cage                      | 1999 product PDF spread 30         |
+| [RD-19CH](../data/components/campagnolo-rd-19ch.json)     |  243 g | Chorus nine-speed, short cage                      | 1999 product PDF spread 30         |
+| [RD-09VL3](../data/components/campagnolo-rd-09vl3.json)   |  268 g | Veloce Triple nine-speed, long cage                | 1999 product PDF spread 31         |
+| [FD-21SVL3](../data/components/campagnolo-fd-21svl3.json) |   99 g | Veloce Triple, braze-on without clamp adapter      | 1999 product PDF spread 31         |
+| [FD-21FVL3](../data/components/campagnolo-fd-21fvl3.json) |  114 g | Veloce Triple, actual 28.6 mm clamp                | 1998 technical PDF 16 / printed 14 |
+| [FD-22FVL3](../data/components/campagnolo-fd-22fvl3.json) |  115 g | Veloce Triple, actual 32 mm clamp                  | 1998 technical PDF 16 / printed 14 |
+| [BR-44RE](../data/components/campagnolo-br-44re.json)     |  388 g | Record complete front/rear dual-pivot caliper pair | 1999 product PDF spread 30         |
+| [BR-52CH](../data/components/campagnolo-br-52ch.json)     |  380 g | Chorus complete front/rear dual-pivot caliper pair | 1999 product PDF spread 30         |
+| [BR-42AT](../data/components/campagnolo-br-42at.json)     |  380 g | Athena complete front/rear dual-pivot caliper pair | 1999 product PDF spread 31         |
+| [BR-32VL](../data/components/campagnolo-br-32vl.json)     |  390 g | Veloce complete front/rear dual-pivot caliper pair | 1999 product PDF spread 31         |
 
-The original *1999 Technology and Emotion* manufacturer catalogue, [Record/Chorus spread 30](https://www.bikecatalogs.com/download/2350#page=30) and [Athena/Veloce spread 31](https://www.bikecatalogs.com/download/2350#page=31), prints each model code beside its weight and group. No older/newer manufacturer code is treated as an alias. Membership follows these group tables and the matching factory plates; groupset start years are preserved.
+The original _1999 Technology and Emotion_ manufacturer catalogue, [Record/Chorus spread 30](https://www.bikecatalogs.com/download/2350#page=30) and [Athena/Veloce spread 31](https://www.bikecatalogs.com/download/2350#page=31), prints each model code beside its weight and group. No older/newer manufacturer code is treated as an alias. Membership follows these group tables and the matching factory plates; groupset start years are preserved.
 
 ## Derailleur references and limits
 

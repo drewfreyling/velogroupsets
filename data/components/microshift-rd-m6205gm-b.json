@@ -3,9 +3,7 @@
   "slug": "rd-m6205gm-b",
   "name": "ADVENT X steel-cage clutch rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent-x"
-  ],
+  "groupset_ids": ["microshift-advent-x"],
   "type": "rear-derailleur",
   "model_number": "RD-M6205GM-B",
   "weight_g": 377,
@@ -29,9 +27,7 @@
   ],
   "specifications": {
     "clutch": true,
-    "available_rear_speeds": [
-      10
-    ],
+    "available_rear_speeds": [10],
     "total_capacity_teeth": 37,
     "maximum_sprocket_teeth": 48,
     "minimum_sprocket_teeth": null,

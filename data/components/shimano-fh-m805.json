@@ -3,9 +3,7 @@
   "slug": "fh-m805",
   "name": "Saint rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m800"
-  ],
+  "groupset_ids": ["shimano-saint-m800"],
   "type": "rear-hub",
   "model_number": "FH-M805",
   "weight_g": 526,
@@ -29,21 +27,12 @@
   ],
   "specifications": {
     "rear_speeds": 9,
-    "available_rear_speeds": [
-      8,
-      9
-    ],
-    "available_spoke_holes": [
-      32,
-      36
-    ],
+    "available_rear_speeds": [8, 9],
+    "available_spoke_holes": [32, 36],
     "over_locknut_dimension_mm": 150,
     "axle_diameter_mm": 12,
     "axle_type": "12 mm through axle",
-    "weight_exclusions": [
-      "Axle",
-      "Quick release"
-    ]
+    "weight_exclusions": ["Axle", "Quick release"]
   },
   "weight_excludes_skewers": true
 }

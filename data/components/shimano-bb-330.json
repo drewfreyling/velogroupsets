@@ -3,9 +3,7 @@
   "slug": "bb-330",
   "name": "600 EX side-pull brake",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6200"
-  ],
+  "groupset_ids": ["shimano-600-ex-6200"],
   "type": "brake-calipers",
   "model_number": "BB-330",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "sl-a500-fcai",
   "name": "Exage 500EX braze-on downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-500ex"
-  ],
+  "groupset_ids": ["shimano-exage-500ex"],
   "type": "shifters",
   "model_number": "SL-A500-FCAI",
   "weight_g": 76,
@@ -18,10 +16,7 @@
   "specifications": {
     "rear_speeds": 7,
     "mount": "Braze-on, Italian type (M5)",
-    "shifting_modes": [
-      "SIS",
-      "Friction"
-    ],
+    "shifting_modes": ["SIS", "Friction"],
     "weight_basis": "Pair"
   },
   "sources": [

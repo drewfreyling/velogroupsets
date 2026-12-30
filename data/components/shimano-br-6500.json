@@ -3,9 +3,7 @@
   "slug": "br-6500",
   "name": "Ultegra brake calipers (front and rear pair)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6500"
-  ],
+  "groupset_ids": ["shimano-ultegra-6500"],
   "type": "brake-calipers",
   "model_number": "BR-6500",
   "weight_g": 334.5,

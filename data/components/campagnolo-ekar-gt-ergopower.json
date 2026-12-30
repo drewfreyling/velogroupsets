@@ -3,9 +3,7 @@
   "slug": "ekar-gt-ergopower",
   "name": "Ekar GT left/right shift-brake controls",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-ekar-gt-13-speed"
-  ],
+  "groupset_ids": ["campagnolo-ekar-gt-13-speed"],
   "type": "shifters",
   "model_number": "Ekar GT Ergopower",
   "weight_g": 400,

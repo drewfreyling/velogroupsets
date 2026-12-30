@@ -3,9 +3,7 @@
   "slug": "br-m800",
   "name": "Saint hydraulic disc brake caliper pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m800"
-  ],
+  "groupset_ids": ["shimano-saint-m800"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M800",
   "weight_g": 380,

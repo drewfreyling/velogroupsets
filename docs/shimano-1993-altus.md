@@ -8,27 +8,27 @@ This pass adds **four MTB groupsets, 34 component identities and eight qualified
 
 STI PDF page **5 / printed 4** lists all four ranges under MTB. Front-drive PDF **10 / printed 9** explicitly names A10/A20/C10; PDF **25 / printed 24** separately names C20. Dealer pages **34–37** independently identify the inventories. Each start year is **1993 dated availability**, not a claimed introduction year.
 
-| Range | Catalogue inventory after this pass | Dealer page |
-| --- | --- | --- |
-| Altus A10 | 15 components | 34 |
-| Altus A20 | 13 components | 35 |
-| Altus C10 | 15 components | 36 |
-| Altus C20 | 9 components | 37 |
+| Range     | Catalogue inventory after this pass | Dealer page |
+| --------- | ----------------------------------- | ----------- |
+| Altus A10 | 15 components                       | 34          |
+| Altus A20 | 13 components                       | 35          |
+| Altus C10 | 15 components                       | 36          |
+| Altus C20 | 9 components                        | 37          |
 
 A10/A20/C10 are seven-speed; C20 is six-speed. Membership follows the named manufacturer combinations and dealer spreads. No pedal, hub, freewheel or other category is presumed to exist solely because another range uses it.
 
 ## Eight qualified weights
 
-| Exact reference | Weight | Configuration / source |
-| --- | --- | --- |
-| RD-AT10-SGS | 307 g | Explicit SGS reference, dealer 34 |
-| RD-AT20-SGS | 307 g | Explicit SGS reference, dealer 35 |
-| RD-CT10-SGS | 307 g | Explicit SGS reference, dealer 36 |
-| FD-AT20, 1993 A20 assembly | 158 g | One documented 28.0–28.6 mm clamp band range, dealer 35 |
-| FD-CT10 | 160 g | One documented 28.0–28.6 mm clamp band range, dealer 36 |
-| FC-AT10 | 875 g | 170 mm, 46/36/26T, bottom bracket separate, dealer 34 |
-| FC-AT20 | 964 g | 170 mm, 48/38/28T, bottom bracket separate, dealer 35 |
-| FC-CT10 | 930 g | 170 mm, 48/38/28T, bottom bracket separate, dealer 36 |
+| Exact reference            | Weight | Configuration / source                                  |
+| -------------------------- | ------ | ------------------------------------------------------- |
+| RD-AT10-SGS                | 307 g  | Explicit SGS reference, dealer 34                       |
+| RD-AT20-SGS                | 307 g  | Explicit SGS reference, dealer 35                       |
+| RD-CT10-SGS                | 307 g  | Explicit SGS reference, dealer 36                       |
+| FD-AT20, 1993 A20 assembly | 158 g  | One documented 28.0–28.6 mm clamp band range, dealer 35 |
+| FD-CT10                    | 160 g  | One documented 28.0–28.6 mm clamp band range, dealer 36 |
+| FC-AT10                    | 875 g  | 170 mm, 46/36/26T, bottom bracket separate, dealer 34   |
+| FC-AT20                    | 964 g  | 170 mm, 48/38/28T, bottom bracket separate, dealer 35   |
+| FC-CT10                    | 930 g  | 170 mm, 48/38/28T, bottom bracket separate, dealer 36   |
 
 GS rear masses are not copied from SGS. The A20 and C10 front weights identify the only band range printed for those weighed models; this is a documented single band range, not a list of separate available clamps. FD-AT10's 138 g band figure does not choose between its 28.0–28.6 and 31.8 mm options, so its mass remains null. Top-route/C variants do not inherit normal-model figures.
 
@@ -50,11 +50,11 @@ No alias or shared identity is inferred merely from a reused code.
 
 ## Direct rear limits and assembly distinctions
 
-| Assembly | Total capacity | Largest sprocket | Smallest sprocket | Maximum front difference |
-| --- | --- | --- | --- | --- |
-| RD-AT10 / AT20 / CT10, GS | 36T | 30T | 12T | 20T |
-| RD-AT10 / AT20 / CT10, SGS | 38T | 32T | 12T | 20T |
-| RD-CT20-GS | 34T | 28T | 14T | 20T |
+| Assembly                   | Total capacity | Largest sprocket | Smallest sprocket | Maximum front difference |
+| -------------------------- | -------------- | ---------------- | ----------------- | ------------------------ |
+| RD-AT10 / AT20 / CT10, GS  | 36T            | 30T              | 12T               | 20T                      |
+| RD-AT10 / AT20 / CT10, SGS | 38T            | 32T              | 12T               | 20T                      |
+| RD-CT20-GS                 | 34T            | 28T              | 14T               | 20T                      |
 
 These limits are printed directly in the STI rear sheet, PDF **13 / printed 12**, and the matching dealer columns. The dealer pages supply the front-difference values. No limit is inferred from cage length or cassette arithmetic.
 

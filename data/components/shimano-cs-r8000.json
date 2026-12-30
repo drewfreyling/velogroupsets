@@ -3,10 +3,7 @@
   "slug": "cs-r8000",
   "name": "Ultegra eleven-speed cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-r8000",
-    "shimano-ultegra-di2-r8050"
-  ],
+  "groupset_ids": ["shimano-ultegra-r8000", "shimano-ultegra-di2-r8050"],
   "type": "cassette",
   "model_number": "CS-R8000",
   "weight_g": 232,
@@ -41,19 +38,7 @@
   "specifications": {
     "rear_speeds": 11,
     "sprocket_range": "11–25T",
-    "sprockets_teeth": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      19,
-      21,
-      23,
-      25
-    ],
+    "sprockets_teeth": [11, 12, 13, 14, 15, 16, 17, 19, 21, 23, 25],
     "cassette_system": "HG-EV",
     "chain_compatibility": "LINKGLIDE, HG 11-speed",
     "steel_sprocket_count": 11,

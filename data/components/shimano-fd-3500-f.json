@@ -3,9 +3,7 @@
   "slug": "fd-3500-f",
   "name": "Sora front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sora-3500"
-  ],
+  "groupset_ids": ["shimano-sora-3500"],
   "type": "front-derailleur",
   "model_number": "FD-3500-F",
   "weight_g": null,

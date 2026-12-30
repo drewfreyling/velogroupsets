@@ -6,14 +6,14 @@ This targeted pass adds **six components** and enriches **four existing records*
 
 ## New components
 
-| Model | Reference | Source |
-| --- | --- | --- |
-| BB-7703 | Dura-Ace triple bottom bracket | PDF 122 / printed 120: explicitly listed in the named Dura-Ace triple front-drive table |
-| BR-R600 | Ultegra front/rear brake-pair reference, 47–57 mm reach | PDF 82 / printed 80: exact model, CS-57 type and R55C +1 brake shoes |
-| PD-6601 | Ultegra left/right SPD-R pedal pair | PDF 127 / printed 125: exact model and left/right pedal installation |
-| PD-5500 | 105 left/right SPD-R pedal pair | Same service sheet, separately named model |
-| BR-M515 | Deore cable-actuated disc caliper, post-mount reference | PDF 95–97 / printed 93–95: exact model, cable operation, adapter and post-type fork installation |
-| SM-RT60 | Deore 160 mm six-bolt rotor | PDF 95 / printed 93: explicitly named rotor installation and six numbered fixing bolts; 2003 STI PDF 56 / printed 55 supplies 160 mm and named Deore association |
+| Model   | Reference                                               | Source                                                                                                                                                           |
+| ------- | ------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| BB-7703 | Dura-Ace triple bottom bracket                          | PDF 122 / printed 120: explicitly listed in the named Dura-Ace triple front-drive table                                                                          |
+| BR-R600 | Ultegra front/rear brake-pair reference, 47–57 mm reach | PDF 82 / printed 80: exact model, CS-57 type and R55C +1 brake shoes                                                                                             |
+| PD-6601 | Ultegra left/right SPD-R pedal pair                     | PDF 127 / printed 125: exact model and left/right pedal installation                                                                                             |
+| PD-5500 | 105 left/right SPD-R pedal pair                         | Same service sheet, separately named model                                                                                                                       |
+| BR-M515 | Deore cable-actuated disc caliper, post-mount reference | PDF 95–97 / printed 93–95: exact model, cable operation, adapter and post-type fork installation                                                                 |
+| SM-RT60 | Deore 160 mm six-bolt rotor                             | PDF 95 / printed 93: explicitly named rotor installation and six numbered fixing bolts; 2003 STI PDF 56 / printed 55 supplies 160 mm and named Deore association |
 
 The [manufacturer's discontinued-products index](https://bike.shimano.com/en-AU/products/discontinued.html) explicitly classifies BB-7703 as Dura-Ace, BR-R600 and PD-6601 as Ultegra, PD-5500 as 105, and BR-M515 as Deore. Those classifications and the period service sheets support catalogue-era associations; recommended lever compatibility alone is not used as proof of group membership. BR-R600's compatibility with Dura-Ace and 105 levers does not add it to those groupsets.
 
@@ -27,12 +27,12 @@ The explicit SM-RT60 diagram resolves a lead left by the [2003 review](shimano-2
 
 ## Existing Dura-Ace triple specifications
 
-| Model | Added facts | Source |
-| --- | --- | --- |
-| FD-7703 | Triple front / nine rear speeds; 23T front capacity, 14T minimum top/middle difference, 45 mm chainline | PDF 122 / printed 120; PDF 135 / printed 133 explicitly identifies nine rear gears |
-| ST-7703 | Complete 3×9 pair configuration | Same named triple drivetrain tables; existing pair basis retained |
-| RD-7700-GS | Nine rear speeds | PDF 135 / printed 133; existing cage, four limits and weight retained |
-| FC-7703 | 130/90 mm bolt circles; available 165, 167.5, 170, 172.5, 175, 177.5 and 180 mm arms | PDF 120 / printed 118; existing 170 mm 53/39/30T weighed reference retained |
+| Model      | Added facts                                                                                             | Source                                                                             |
+| ---------- | ------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| FD-7703    | Triple front / nine rear speeds; 23T front capacity, 14T minimum top/middle difference, 45 mm chainline | PDF 122 / printed 120; PDF 135 / printed 133 explicitly identifies nine rear gears |
+| ST-7703    | Complete 3×9 pair configuration                                                                         | Same named triple drivetrain tables; existing pair basis retained                  |
+| RD-7700-GS | Nine rear speeds                                                                                        | PDF 135 / printed 133; existing cage, four limits and weight retained              |
+| FC-7703    | 130/90 mm bolt circles; available 165, 167.5, 170, 172.5, 175, 177.5 and 180 mm arms                    | PDF 120 / printed 118; existing 170 mm 53/39/30T weighed reference retained        |
 
 The existing FD-7703 record already identifies the braze-on weight reference. The service sheet's alternative clamp diameters are not attached to that measured braze-on assembly. Available crank lengths do not change the existing weighed length.
 

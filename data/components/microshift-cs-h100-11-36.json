@@ -3,9 +3,7 @@
   "slug": "cs-h100-11-36",
   "name": "10-speed 11–36T cassette",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-xle-10"
-  ],
+  "groupset_ids": ["microshift-xle-10"],
   "type": "cassette",
   "model_number": "CS-H100",
   "weight_g": 446,
@@ -30,18 +28,7 @@
   "specifications": {
     "rear_speeds": 10,
     "sprocket_range": "11–36T",
-    "sprockets_teeth": [
-      11,
-      13,
-      15,
-      17,
-      19,
-      21,
-      24,
-      28,
-      32,
-      36
-    ],
+    "sprockets_teeth": [11, 13, 15, 17, 19, 21, 24, 28, 32, 36],
     "lockring_material": "Steel",
     "hub_compatibility": "Standard HG cassette freehub"
   }

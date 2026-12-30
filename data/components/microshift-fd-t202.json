@@ -3,9 +3,7 @@
   "slug": "fd-t202",
   "name": "Mezzo double clamp front derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-mezzo-8"
-  ],
+  "groupset_ids": ["microshift-mezzo-8"],
   "type": "front-derailleur",
   "model_number": "FD-T202",
   "weight_g": 140,
@@ -36,14 +34,8 @@
     "capacity_reference_note": "The same 2026 manufacturer catalogue prints 8–16T capacity in the exact FD-T202 model table (printed page 25) but 8–12T in its directory (printed page 79). The discrepancy remains unresolved; no single maximum front difference is selected.",
     "maximum_chainring_teeth": 46,
     "minimum_large_chainring_teeth": 40,
-    "chainstay_angle_range_degrees": [
-      63,
-      68
-    ],
+    "chainstay_angle_range_degrees": [63, 68],
     "chainline_mm": 48.8,
-    "rear_speed_options": [
-      7,
-      8
-    ]
+    "rear_speed_options": [7, 8]
   }
 }

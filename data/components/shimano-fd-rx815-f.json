@@ -3,9 +3,7 @@
   "slug": "fd-rx815-f",
   "name": "GRX braze-on front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-di2-rx815"
-  ],
+  "groupset_ids": ["shimano-grx-di2-rx815"],
   "type": "front-derailleur",
   "model_number": "FD-RX815-F",
   "weight_g": 135,
@@ -57,10 +55,7 @@
     "maximum_chainring_teeth": 48,
     "compatible_chain": "LINKGLIDE, HG 11-speed",
     "swing_type": "Down swing",
-    "chainstay_angle_range_degrees": [
-      61,
-      66
-    ],
+    "chainstay_angle_range_degrees": [61, 66],
     "minimum_large_chainring_teeth": 46,
     "cage_material": "Steel",
     "etube_firmware_update": true

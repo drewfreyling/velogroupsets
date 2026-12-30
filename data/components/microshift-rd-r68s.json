@@ -3,9 +3,7 @@
   "slug": "rd-r68s",
   "name": "Arsis rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-arsis-11"
-  ],
+  "groupset_ids": ["microshift-arsis-11"],
   "type": "rear-derailleur",
   "model_number": "RD-R68S",
   "weight_g": 197,

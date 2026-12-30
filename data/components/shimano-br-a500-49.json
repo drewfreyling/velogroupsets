@@ -3,9 +3,7 @@
   "slug": "br-a500-49",
   "name": "Exage 500EX brake calipers (front and rear pair)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-500ex"
-  ],
+  "groupset_ids": ["shimano-exage-500ex"],
   "type": "brake-calipers",
   "model_number": "BR-A500-49",
   "weight_g": 326,
@@ -31,10 +29,7 @@
     "weight_basis": "Pair",
     "brake_type": "Super SLR dual pivot rim brake",
     "nominal_reach_mm": 49,
-    "reach_range_mm": [
-      39,
-      50
-    ],
+    "reach_range_mm": [39, 50],
     "includes_brake_pads": true,
     "includes_mounting_bolts": true
   }

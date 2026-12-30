@@ -4,23 +4,23 @@ The [X0 chain/cassette follow-up](sram-x0-nine-speed-chain-cassette-weights.md) 
 
 Reviewed on **29 December 2026**. Adds **X0, X9, X7 and X5 nine-speed MTB ranges**, with **16 component references**: nine rear derailleurs, four trigger-shifter pairs and three indexed twist-shifter pairs. The catalogue now contains **eight manufacturers, 361 groupsets and 3,195 components**. Every pre-existing data record, identity, weight and membership is preserved; no fields, types or schemas change.
 
-| Range | Recorded reference year | Component references |
-| --- | ---: | ---: |
-| [X0 9-speed](../data/groupsets/sram-x0-9-speed.json) | 2010 | 5 |
-| [X9 9-speed](../data/groupsets/sram-x9-9-speed.json) | 2010 | 4 |
-| [X7 9-speed](../data/groupsets/sram-x7-9-speed.json) | 2010 | 4 |
-| [X5 9-speed](../data/groupsets/sram-x5-9-speed.json) | 2010 | 3 |
+| Range                                                | Recorded reference year | Component references |
+| ---------------------------------------------------- | ----------------------: | -------------------: |
+| [X0 9-speed](../data/groupsets/sram-x0-9-speed.json) |                    2010 |                    5 |
+| [X9 9-speed](../data/groupsets/sram-x9-9-speed.json) |                    2010 |                    4 |
+| [X7 9-speed](../data/groupsets/sram-x7-9-speed.json) |                    2010 |                    4 |
+| [X5 9-speed](../data/groupsets/sram-x5-9-speed.json) |                    2010 |                    3 |
 
 ## Source and generation boundaries
 
 The original **[SRAM 2010 Technical Manual, English edition, GEN.0000000001482](https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf)** supplies the component-family identities and technical tables. The relevant pages were rendered from the preserved original manufacturer PDF already used in earlier catalogue reviews and visually checked. The current manufacturer endpoint returned HTTP 403 on this review date; no fresh successful download or retrieval date is claimed. PDF and printed page numbers match for the technical tables below, whose footers identify the 2010 publication.
 
-| Original page | Manufacturer evidence |
-| --- | --- |
+| Original page                                                                                                                      | Manufacturer evidence                                                                                                                                         |
+| ---------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [40](https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=40) | X.0, X-9, X-7 and X-5 eight/nine-speed SRAM 1:1 rear-derailleur families, individual cage capacities, sprocket/front-difference limits, materials and pulleys |
-| [52](https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=52) | X.0/X-9 indexed triple-front and nine-speed rear trigger controls, Zero Loss technology and cable details |
-| [54](https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=54) | X-7/X-5 indexed triple-front and nine-speed rear trigger controls, Impulse technology and indicator/adjuster differences |
-| [57](https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=57) | X.0/X-9/X-7 Shorty twist-control families, distinct indexed/micro-adjust front options and nine-/eight-speed rear options |
+| [52](https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=52) | X.0/X-9 indexed triple-front and nine-speed rear trigger controls, Zero Loss technology and cable details                                                     |
+| [54](https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=54) | X-7/X-5 indexed triple-front and nine-speed rear trigger controls, Impulse technology and indicator/adjuster differences                                      |
+| [57](https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=57) | X.0/X-9/X-7 Shorty twist-control families, distinct indexed/micro-adjust front options and nine-/eight-speed rear options                                     |
 
 The recorded **2010** year identifies the actual dated reference edition, **not the first introduction** of these earlier families. Their precise first-release dates remain open. These nine-speed references are separate from the existing ten-speed Exact Actuation ranges and later Eagle/Transmission systems; no later assembly code or weight is substituted.
 
@@ -28,12 +28,12 @@ The component `model_number` values retain the source’s actual public family n
 
 ## Rear-derailleur capacities
 
-| Published model | Cages catalogued here | Total capacity | Largest sprocket | Smallest sprocket | Maximum front difference |
-| --- | --- | --- | ---: | ---: | ---: |
-| X.0 | Long / Medium / Short | 45T / 37T / 30T | 34T | 11T | 22T |
-| X-9 | Long / Medium | 45T / 37T | 34T | 11T | 22T |
-| X-7 | Long / Medium | 45T / 37T | 34T | 11T | 22T |
-| X-5 | Long / Medium | 45T / 37T | 34T | 11T | 22T |
+| Published model | Cages catalogued here | Total capacity  | Largest sprocket | Smallest sprocket | Maximum front difference |
+| --------------- | --------------------- | --------------- | ---------------: | ----------------: | -----------------------: |
+| X.0             | Long / Medium / Short | 45T / 37T / 30T |              34T |               11T |                      22T |
+| X-9             | Long / Medium         | 45T / 37T       |              34T |               11T |                      22T |
+| X-7             | Long / Medium         | 45T / 37T       |              34T |               11T |                      22T |
+| X-5             | Long / Medium         | 45T / 37T       |              34T |               11T |                      22T |
 
 All four required limits come directly from the manufacturer table, including the rows shared across model columns. They are not calculated from gearing or inferred from cage length. Long/Medium/Short are SRAM’s published labels; no Shimano SS/GS codes are invented. Each physically distinct cage has its own reference record.
 

@@ -3,9 +3,7 @@
   "slug": "fd-a105",
   "name": "105 Golden Arrow double front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-golden-arrow"
-  ],
+  "groupset_ids": ["shimano-105-golden-arrow"],
   "type": "front-derailleur",
   "model_number": "FD-A105",
   "weight_g": 115,

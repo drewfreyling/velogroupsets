@@ -3,9 +3,7 @@
   "slug": "rd-5001-ss",
   "name": "Santé rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sante-5000"
-  ],
+  "groupset_ids": ["shimano-sante-5000"],
   "type": "rear-derailleur",
   "model_number": "RD-5001-SS",
   "weight_g": 191,
@@ -34,10 +32,7 @@
   ],
   "specifications": {
     "cage": "SS",
-    "rear_speeds": [
-      6,
-      7
-    ],
+    "rear_speeds": [6, 7],
     "total_capacity_teeth": 24,
     "maximum_sprocket_teeth": 24,
     "minimum_sprocket_teeth": 12,

@@ -3,9 +3,7 @@
   "slug": "br-a550-49",
   "name": "RX100 brake calipers (front and rear pair)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rx100-a550"
-  ],
+  "groupset_ids": ["shimano-rx100-a550"],
   "type": "brake-calipers",
   "model_number": "BR-A550-49",
   "weight_g": 348,
@@ -31,10 +29,7 @@
     "weight_basis": "Pair",
     "brake_type": "Super SLR dual pivot rim brake",
     "nominal_reach_mm": 49,
-    "reach_range_mm": [
-      39,
-      50
-    ],
+    "reach_range_mm": [39, 50],
     "includes_brake_pads": true,
     "includes_mounting_bolts": true
   }

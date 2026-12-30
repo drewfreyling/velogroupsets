@@ -3,9 +3,7 @@
   "slug": "cs-09reti",
   "name": "Record nine-speed titanium cassette",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-9-speed"],
   "type": "cassette",
   "model_number": "CS-09RETI",
   "weight_g": null,

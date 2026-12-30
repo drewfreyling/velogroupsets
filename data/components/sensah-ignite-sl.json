@@ -3,9 +3,7 @@
   "slug": "ignite-sl",
   "name": "IGNITE 2x9 shift/brake control pair",
   "manufacturer_id": "sensah",
-  "groupset_ids": [
-    "sensah-ignite-9s"
-  ],
+  "groupset_ids": ["sensah-ignite-9s"],
   "type": "shifters",
   "model_number": "IGNITE 1X9/2X9S SL",
   "weight_g": null,

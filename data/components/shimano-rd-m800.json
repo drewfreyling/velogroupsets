@@ -3,9 +3,7 @@
   "slug": "rd-m800",
   "name": "Saint rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m800"
-  ],
+  "groupset_ids": ["shimano-saint-m800"],
   "type": "rear-derailleur",
   "model_number": "RD-M800",
   "weight_g": 395,

@@ -3,11 +3,7 @@
   "slug": "cs-hg710-12",
   "name": "Twelve-speed 11–36T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-rx610",
-    "shimano-grx-di2-rx825",
-    "shimano-grx-rx820"
-  ],
+  "groupset_ids": ["shimano-grx-rx610", "shimano-grx-di2-rx825", "shimano-grx-rx820"],
   "type": "cassette",
   "model_number": "CS-HG710-12",
   "weight_g": 391,
@@ -52,20 +48,7 @@
   "specifications": {
     "rear_speeds": 12,
     "sprocket_range": "11–36T",
-    "sprockets_teeth": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      17,
-      19,
-      21,
-      24,
-      28,
-      32,
-      36
-    ],
+    "sprockets_teeth": [11, 12, 13, 14, 15, 17, 19, 21, 24, 28, 32, 36],
     "freehub_interface": "HG spline L2 / HG spline L",
     "cassette_system": "HYPERGLIDE",
     "chain_compatibility": "HG 12-speed",

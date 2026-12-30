@@ -3,9 +3,7 @@
   "slug": "sb-r400s-l-bk-sb-r480s-r-bk",
   "name": "R8 short reach 1×8 shift/brake control pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-r8"
-  ],
+  "groupset_ids": ["microshift-r8"],
   "type": "shifters",
   "model_number": "SB-R400(S)-L-BK / SB-R480(S)-R-BK",
   "weight_g": 390,

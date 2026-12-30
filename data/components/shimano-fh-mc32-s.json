@@ -3,9 +3,7 @@
   "slug": "fh-mc32-s",
   "name": "STX MC34 7-speed rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-mc34"
-  ],
+  "groupset_ids": ["shimano-stx-mc34"],
   "type": "rear-hub",
   "model_number": "FH-MC32-S",
   "weight_g": null,
@@ -24,14 +22,8 @@
   ],
   "specifications": {
     "rear_speeds": 7,
-    "available_spoke_holes": [
-      32,
-      36
-    ],
-    "available_over_locknut_dimensions_mm": [
-      130,
-      135
-    ]
+    "available_spoke_holes": [32, 36],
+    "available_over_locknut_dimensions_mm": [130, 135]
   },
   "weight_excludes_skewers": true
 }

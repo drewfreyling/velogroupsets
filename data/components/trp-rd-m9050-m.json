@@ -3,9 +3,7 @@
   "slug": "rd-m9050-m",
   "name": "EVO12 rear derailleur",
   "manufacturer_id": "trp",
-  "groupset_ids": [
-    "trp-evo-12"
-  ],
+  "groupset_ids": ["trp-evo-12"],
   "type": "rear-derailleur",
   "model_number": "RD-M9050-M",
   "weight_g": null,

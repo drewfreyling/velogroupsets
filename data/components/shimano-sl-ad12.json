@@ -3,9 +3,7 @@
   "slug": "sl-ad12",
   "name": "Adamas AX down tube, b type shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-adamas-ax"
-  ],
+  "groupset_ids": ["shimano-adamas-ax"],
   "type": "shifters",
   "model_number": "SL-AD12",
   "weight_g": null,

@@ -14,13 +14,13 @@ BB-MT500-PA remains unknown: the [MTB bottom-bracket table, PDF page 71 / printe
 
 The [2018 TSS manual, PDF/printed page 411](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=411) explicitly labels each figure **Average weight (pair)**. Each new record retains that pair basis and cites the exact model service drawing.
 
-| Component | Reference configuration | Pair weight | Corroborating manufacturer product page |
-| --- | --- | ---: | --- |
-| [PD-R550](../data/components/shimano-pd-r550.json) | SPD-SL | 310 g | [2018 TSS, page 283](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=283) |
-| [PD-R540](../data/components/shimano-pd-r540.json) | SPD-SL | 330 g | Same page |
-| [PD-R540-LA](../data/components/shimano-pd-r540-la.json) | Lighter-spring-action SPD-SL | 330 g | Same page |
-| [PD-A530](../data/components/shimano-pd-a530.json) | SPD binding on one face, flat platform on the other | 383 g | [2018 TSS, page 289](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=289) |
-| [PD-A520](../data/components/shimano-pd-a520.json) | Single-sided SPD binding | 315 g | [2018 TSS, page 290](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=290) |
+| Component                                                | Reference configuration                             | Pair weight | Corroborating manufacturer product page                                                                           |
+| -------------------------------------------------------- | --------------------------------------------------- | ----------: | ----------------------------------------------------------------------------------------------------------------- |
+| [PD-R550](../data/components/shimano-pd-r550.json)       | SPD-SL                                              |       310 g | [2018 TSS, page 283](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=283) |
+| [PD-R540](../data/components/shimano-pd-r540.json)       | SPD-SL                                              |       330 g | Same page                                                                                                         |
+| [PD-R540-LA](../data/components/shimano-pd-r540-la.json) | Lighter-spring-action SPD-SL                        |       330 g | Same page                                                                                                         |
+| [PD-A530](../data/components/shimano-pd-a530.json)       | SPD binding on one face, flat platform on the other |       383 g | [2018 TSS, page 289](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=289) |
+| [PD-A520](../data/components/shimano-pd-a520.json)       | Single-sided SPD binding                            |       315 g | [2018 TSS, page 290](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=290) |
 
 The [Tiagra 4700 chart, page 171](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=171) and [Sora R3000 chart, page 174](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=174) explicitly list all five as pedal options. Each shared model has one canonical record referencing both families.
 

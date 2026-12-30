@@ -3,10 +3,7 @@
   "slug": "bb-33recart",
   "name": "Record square-taper cartridge bottom bracket",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-8-speed",
-    "campagnolo-record-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-8-speed", "campagnolo-record-9-speed"],
   "type": "bottom-bracket",
   "model_number": "BB-33RECART",
   "weight_g": 190,

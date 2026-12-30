@@ -4,32 +4,32 @@ The catalogue includes Exage Sport, Exage Motion, 300EX, 400EX and the previousl
 
 ## Dates and source editions
 
-| Groupset | Catalogue model | Start year | Basis |
-| --- | --- | --- | --- |
-| Exage Sport | A450/A451 | 1987 | Shimano’s product history dates Exage Sport to 1987; the August 1988 brochure documents revised controls and optional equipment |
-| Exage Motion | A250 | 1988 | Documented in the August 1988 Exage brochure |
-| Exage 300EX | A300 | 1989 | Listed in the dealer manual published August 1989 |
-| Exage 400EX | A400 | 1989 | Listed in the same manual |
-| Exage 500EX | A500 | 1989 | Listed in the same manual; existing catalogue record |
+| Groupset     | Catalogue model | Start year | Basis                                                                                                                           |
+| ------------ | --------------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| Exage Sport  | A450/A451       | 1987       | Shimano’s product history dates Exage Sport to 1987; the August 1988 brochure documents revised controls and optional equipment |
+| Exage Motion | A250            | 1988       | Documented in the August 1988 Exage brochure                                                                                    |
+| Exage 300EX  | A300            | 1989       | Listed in the dealer manual published August 1989                                                                               |
+| Exage 400EX  | A400            | 1989       | Listed in the same manual                                                                                                       |
+| Exage 500EX  | A500            | 1989       | Listed in the same manual; existing catalogue record                                                                            |
 
 [Shimano’s Exage history](https://www.shimano.com/en/100th/history/products/result.html?id=40) identifies Sport in 1987 and the EX range in 1989. It does not separately date Motion. Motion’s start is therefore the documented August 1988 brochure listing, rather than an inferred launch year for the entire Exage family. The 1990 dealer manual was published in August 1989: its cover model year is not substituted for the publication date. Only the documented start year is recorded; end years are not collected.
 
 The principal component sources are original Shimano publications preserved by Disraeli Gears:
 
-- *The New System Component Family for Every Riding Style*, August 1988: [page 1](https://www.disraeligears.co.uk/site/shimano_-_the_new_system_component_family_for_every_riding_style_-_page_1.html), [page 9, road drivetrains and controls](https://www.disraeligears.co.uk/site/shimano_-_the_new_system_component_family_for_every_riding_style_-_page_9.html) and [page 10, shared equipment and options](https://www.disraeligears.co.uk/site/shimano_-_the_new_system_component_family_for_every_riding_style_-_page_10.html).
-- *Dealers’ 1990 Product Manual*, published August 1989: [page 30, EX range introduction](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_30.html), [page 32, 500EX specifications](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_32.html), [page 33, 400EX](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_33.html) and [page 34, 300EX](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_34.html).
+- _The New System Component Family for Every Riding Style_, August 1988: [page 1](https://www.disraeligears.co.uk/site/shimano_-_the_new_system_component_family_for_every_riding_style_-_page_1.html), [page 9, road drivetrains and controls](https://www.disraeligears.co.uk/site/shimano_-_the_new_system_component_family_for_every_riding_style_-_page_9.html) and [page 10, shared equipment and options](https://www.disraeligears.co.uk/site/shimano_-_the_new_system_component_family_for_every_riding_style_-_page_10.html).
+- _Dealers’ 1990 Product Manual_, published August 1989: [page 30, EX range introduction](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_30.html), [page 32, 500EX specifications](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_32.html), [page 33, 400EX](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_33.html) and [page 34, 300EX](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_34.html).
 
 Each component also links to a manufacturer-hosted Shimano exploded drawing. Service instructions supply limits for the earlier derailleurs: [SI-P-86 for RD-A450](https://si.shimano.com/en/pdfs/si/P-86/SI-P-86-000-00-ENG.pdf) and [SI-R-39 for RD-A250](https://si.shimano.com/en/pdfs/si/R-39/SI-R-39-000-00-ENG.pdf).
 
 ## Components and shared parts
 
-| Groupset | Listed components | Principal distinct parts |
-| --- | --- | --- |
-| Exage Sport | 18 | RD-A450, FC-A450/FC-A452, FD-A450/FD-A451, SL-A450/SL-A451/SL-A452, HB-A450-F, FH-A450-6 |
-| Exage Motion | 13 | RD-A250, FC-A250, FD-A250, SL-A250 flipper levers, HB-RA50-F, FH-RM50 |
-| Exage 400EX | 11 | RD-A400, FC-A400, FD-A400-B; SL-A400-FCAI shared with 300EX |
-| Exage 300EX | 11 | RD-A300, FC-A300, FD-A300-B; SL-A400-FCAI shared with 400EX |
-| Exage 500EX | 11 | Existing component list; see [the 500EX source notes](catalogue.md#historical-shimano-exage-500ex) |
+| Groupset     | Listed components | Principal distinct parts                                                                           |
+| ------------ | ----------------- | -------------------------------------------------------------------------------------------------- |
+| Exage Sport  | 18                | RD-A450, FC-A450/FC-A452, FD-A450/FD-A451, SL-A450/SL-A451/SL-A452, HB-A450-F, FH-A450-6           |
+| Exage Motion | 13                | RD-A250, FC-A250, FD-A250, SL-A250 flipper levers, HB-RA50-F, FH-RM50                              |
+| Exage 400EX  | 11                | RD-A400, FC-A400, FD-A400-B; SL-A400-FCAI shared with 300EX                                        |
+| Exage 300EX  | 11                | RD-A300, FC-A300, FD-A300-B; SL-A400-FCAI shared with 400EX                                        |
+| Exage 500EX  | 11                | Existing component list; see [the 500EX source notes](catalogue.md#historical-shimano-exage-500ex) |
 
 The five Exage road groupsets contain **44 unique component identities across 64 memberships**. Sport and Motion share BB-A450, the six-speed CS-1000 cassette, PD-A450 pedals and HP-A450 headset. Motion can also use SL-A452 downtube controls instead of SL-A250 handlebar-mounted flipper levers. The Sport record includes original SL-A450/FD-A450 equipment documented by Shimano service instructions and revised controls shown in the 1988 brochure.
 
@@ -43,20 +43,20 @@ Sport and Motion are documented with six-speed Uniglide drivetrains. The 300EX a
 
 Selected manufacturer reference weights follow the [weight guidelines](weights-guidelines.md):
 
-| Component | Manufacturer-listed weight | Reference configuration |
-| --- | --- | --- |
-| FC-A400 | 920 g | 170 mm, 52/42T Biopace; bottom bracket separate |
-| FC-A300 | 860 g | 170 mm, 52/42T Biopace; bottom bracket separate |
-| RD-A400 | 278 g | Double-chainset rear derailleur |
-| RD-A300 | 282 g | Double-chainset rear derailleur |
-| FD-A400-B | 113 g | Band-mounted, 28.0–28.6 mm clamp |
-| FD-A300-B | 123 g | Band-mounted, 28.0–28.6 mm clamp |
-| SL-A400-FCAI | 71 g | Pair of seven-speed braze-on downtube levers, Italian M5 bosses |
-| BL-A351 | 302 g | Pair of aero brake levers, 23.8–24.2 mm handlebar clamp; 400EX |
-| BL-A500 | 258 g | Pair of aero brake levers, 23.8–24.2 mm handlebar clamp; 500EX |
-| BL-A251 | 310 g | Pair of standard aero brake levers, 23.8–24.2 mm handlebar clamp; 300EX and Motion |
-| SL-A250 | 169 g | Complete left/right six-speed handlebar-mounted SIS/friction lever pair; Motion |
-| PD-A450 | 565 g | Pedal pair, BC 9/16 inch × 20 TPI; shared by Sport and Motion. Toe-clip/strap inclusion and weighed clip size unspecified |
+| Component    | Manufacturer-listed weight | Reference configuration                                                                                                   |
+| ------------ | -------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| FC-A400      | 920 g                      | 170 mm, 52/42T Biopace; bottom bracket separate                                                                           |
+| FC-A300      | 860 g                      | 170 mm, 52/42T Biopace; bottom bracket separate                                                                           |
+| RD-A400      | 278 g                      | Double-chainset rear derailleur                                                                                           |
+| RD-A300      | 282 g                      | Double-chainset rear derailleur                                                                                           |
+| FD-A400-B    | 113 g                      | Band-mounted, 28.0–28.6 mm clamp                                                                                          |
+| FD-A300-B    | 123 g                      | Band-mounted, 28.0–28.6 mm clamp                                                                                          |
+| SL-A400-FCAI | 71 g                       | Pair of seven-speed braze-on downtube levers, Italian M5 bosses                                                           |
+| BL-A351      | 302 g                      | Pair of aero brake levers, 23.8–24.2 mm handlebar clamp; 400EX                                                            |
+| BL-A500      | 258 g                      | Pair of aero brake levers, 23.8–24.2 mm handlebar clamp; 500EX                                                            |
+| BL-A251      | 310 g                      | Pair of standard aero brake levers, 23.8–24.2 mm handlebar clamp; 300EX and Motion                                        |
+| SL-A250      | 169 g                      | Complete left/right six-speed handlebar-mounted SIS/friction lever pair; Motion                                           |
+| PD-A450      | 565 g                      | Pedal pair, BC 9/16 inch × 20 TPI; shared by Sport and Motion. Toe-clip/strap inclusion and weighed clip size unspecified |
 
 Two earlier Sport/Motion weights were added from original Shimano service sheets on **15 November 2026**: [SI-R-40, July 1988](https://si.shimano.com/en/pdfs/si/R-40/SI-R-40-000-00-ENG.pdf) explicitly lists **169 g per SL-A250 pair**; [SI-P-89, September 1987](https://si.shimano.com/en/pdfs/si/P-89/SI-P-89-000-00-ENG.pdf) explicitly lists **565 g per PD-A450 pair**. PD-A450 retains one shared identity for Sport and Motion. Its sheet lists possible toe-clip sizes without identifying the weighed hardware, so the description leaves clip/strap inclusion unspecified rather than claiming a bare-pedal or fully equipped figure. The existing manufacturer exploded-view technical links remain unchanged.
 
@@ -76,7 +76,7 @@ The Motion exploded drawing identifies BR-A250 as the 57 type. Its shared identi
 
 ## Sport and Motion weight-source review
 
-The December 1987 and August 1988 *Bicycle System Components* catalogues, the August 1988 Exage brochure and manufacturer service sheets were reviewed for the remaining models. These publications supply useful model identities and configurations but do not establish compliant weights for every entry. The usable additions above are direct manufacturer references, not figures copied from component databases or retail listings.
+The December 1987 and August 1988 _Bicycle System Components_ catalogues, the August 1988 Exage brochure and manufacturer service sheets were reviewed for the remaining models. These publications supply useful model identities and configurations but do not establish compliant weights for every entry. The usable additions above are direct manufacturer references, not figures copied from component databases or retail listings.
 
 - **RD-A450 and RD-A250:** their reviewed service sheets establish capacities but give no weight. [SI-R-45](https://si.shimano.com/en/pdfs/si/R-45/SI-R-45-000-00-ENG.pdf) lists 235 g for **RD-A452**; that different Sport LX model is not substituted for RD-A450.
 - **SL-A452:** [SI-R-44](https://si.shimano.com/en/pdfs/si/R-44/SI-R-44-000-00-ENG.pdf) prints 71 g without an explicit pair basis. That figure is not assigned to the complete left/right pair or to the different SL-A451 front-SIS model.

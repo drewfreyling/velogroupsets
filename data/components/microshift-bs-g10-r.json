@@ -3,9 +3,7 @@
   "slug": "bs-g10-r",
   "name": "Sword 1×10 right-hand bar-end shifter",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-sword"
-  ],
+  "groupset_ids": ["microshift-sword"],
   "type": "shifters",
   "model_number": "BS-G10-R",
   "weight_g": 75,

@@ -3,9 +3,7 @@
   "slug": "pd-mt61",
   "name": "Deore II Comp pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-ii"
-  ],
+  "groupset_ids": ["shimano-deore-ii"],
   "type": "pedals",
   "model_number": "PD-MT61",
   "weight_g": 442,

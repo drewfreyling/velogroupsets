@@ -3,9 +3,7 @@
   "slug": "br-m601-rear",
   "name": "Hone rear hydraulic disc-brake caliper with adapter",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-hone-m600"
-  ],
+  "groupset_ids": ["shimano-hone-m600"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M601",
   "weight_g": 207,

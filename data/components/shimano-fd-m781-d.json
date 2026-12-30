@@ -3,9 +3,7 @@
   "slug": "fd-m781-d",
   "name": "Deore XT triple direct-mount front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m780"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m780"],
   "type": "front-derailleur",
   "model_number": "FD-M781-D",
   "weight_g": 148,
@@ -52,9 +50,6 @@
     "maximum_chainring_teeth": 42,
     "chainline_mm": 50,
     "cable_route": "Dual pull",
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ]
+    "chainstay_angle_range_degrees": [66, 69]
   }
 }

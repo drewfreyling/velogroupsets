@@ -3,10 +3,7 @@
   "slug": "ed-red-d1",
   "name": "RED eTap AXS shift/brake control pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-red-etap-axs-d1",
-    "sram-red-xplr-etap-axs-d1"
-  ],
+  "groupset_ids": ["sram-red-etap-axs-d1", "sram-red-xplr-etap-axs-d1"],
   "type": "shifters",
   "model_number": "ED-RED-D1",
   "weight_g": null,

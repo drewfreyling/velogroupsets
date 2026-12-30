@@ -4,17 +4,17 @@ Reviewed on **20 December 2026** using the original 2006 and 2008 Trade Sales/Tr
 
 ## Accepted weights
 
-| Model | Weight | Reference | Manufacturer publication |
-| --- | ---: | --- | --- |
-| [RD-M800-SS](../data/components/shimano-rd-m800-ss.json) | 359 g | SS, nine speeds, hub-axle mount, single front chainring | [2006 PDF/printed p. 186](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=186), repeated on p. 87 |
-| [RD-M801-SS](../data/components/shimano-rd-m801-ss.json) | 338 g | SS, nine speeds, hub-axle mount, single front chainring | [2008 PDF/printed p. 71](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=71) |
-| [RD-M801-GS](../data/components/shimano-rd-m801-gs.json) | 348 g | GS, nine speeds, hub-axle mount | Same page |
-| [RD-M801-SGS](../data/components/shimano-rd-m801-sgs.json) | 374 g | SGS, nine speeds, hub-axle mount | Same page |
-| [RD-M806-SS](../data/components/shimano-rd-m806-ss.json) | 329 g | SS, nine speeds, hub-axle mount, single front chainring | Same page |
-| [RD-M806-GS](../data/components/shimano-rd-m806-gs.json) | 339 g | GS, nine speeds, hub-axle mount | Same page |
-| [RD-M806-SGS](../data/components/shimano-rd-m806-sgs.json) | 365 g | SGS, nine speeds, hub-axle mount | Same page |
-| [HB-M801](../data/components/shimano-hb-m801.json) | 265 g | 110 mm O.L.D., 20 mm fork through axle, oversized Center Lock front hub | 2008 p. 71 and [p. 194](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=194) agree |
-| [FH-M801](../data/components/shimano-fh-m801.json) | 465 g | 135 mm O.L.D., 10 mm axle mounting, eight/nine-speed rear freehub, axle and QR excluded | Same two pages agree |
+| Model                                                      | Weight | Reference                                                                               | Manufacturer publication                                                                                                                                                     |
+| ---------------------------------------------------------- | -----: | --------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [RD-M800-SS](../data/components/shimano-rd-m800-ss.json)   |  359 g | SS, nine speeds, hub-axle mount, single front chainring                                 | [2006 PDF/printed p. 186](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=186), repeated on p. 87 |
+| [RD-M801-SS](../data/components/shimano-rd-m801-ss.json)   |  338 g | SS, nine speeds, hub-axle mount, single front chainring                                 | [2008 PDF/printed p. 71](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=71)                            |
+| [RD-M801-GS](../data/components/shimano-rd-m801-gs.json)   |  348 g | GS, nine speeds, hub-axle mount                                                         | Same page                                                                                                                                                                    |
+| [RD-M801-SGS](../data/components/shimano-rd-m801-sgs.json) |  374 g | SGS, nine speeds, hub-axle mount                                                        | Same page                                                                                                                                                                    |
+| [RD-M806-SS](../data/components/shimano-rd-m806-ss.json)   |  329 g | SS, nine speeds, hub-axle mount, single front chainring                                 | Same page                                                                                                                                                                    |
+| [RD-M806-GS](../data/components/shimano-rd-m806-gs.json)   |  339 g | GS, nine speeds, hub-axle mount                                                         | Same page                                                                                                                                                                    |
+| [RD-M806-SGS](../data/components/shimano-rd-m806-sgs.json) |  365 g | SGS, nine speeds, hub-axle mount                                                        | Same page                                                                                                                                                                    |
+| [HB-M801](../data/components/shimano-hb-m801.json)         |  265 g | 110 mm O.L.D., 20 mm fork through axle, oversized Center Lock front hub                 | 2008 p. 71 and [p. 194](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=194) agree                      |
+| [FH-M801](../data/components/shimano-fh-m801.json)         |  465 g | 135 mm O.L.D., 10 mm axle mounting, eight/nine-speed rear freehub, axle and QR excluded | Same two pages agree                                                                                                                                                         |
 
 These are manufacturer-listed figures, not contributor measurements. The model and cage rows are separate; no weight is transferred between RD-M801 and RD-M806 or between their SS/GS/SGS variants. The existing canonical `shimano-rd-m800` record already represents the older SGS reference at 395 g and remains intact, without a duplicate SGS record.
 
@@ -36,10 +36,10 @@ The [2006 product page, PDF/printed p. 87](https://na.s-tec.shimano.com/s3_asset
 
 ## Same-publication conflicts remain unresolved
 
-| Model | Conflicting references | Catalogue treatment |
-| --- | --- | --- |
-| [RD-M800-GS](../data/components/shimano-rd-m800-gs.json) | **2006 p. 87: 368 g**; **same manual p. 186: 369 g**, explicitly GS | Existing weight stays null; both references are cited and described. Its independently specified 10T front difference is recorded. |
-| [FH-M806](../data/components/shimano-fh-m806.json) | **2008 p. 71: 495 g**; **same manual p. 194: 459 g**, both without axle | New model has null weight, with the conflict, 150 mm O.L.D., 12 mm axle mounting and eight/nine-speed application recorded. |
+| Model                                                    | Conflicting references                                                  | Catalogue treatment                                                                                                                |
+| -------------------------------------------------------- | ----------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| [RD-M800-GS](../data/components/shimano-rd-m800-gs.json) | **2006 p. 87: 368 g**; **same manual p. 186: 369 g**, explicitly GS     | Existing weight stays null; both references are cited and described. Its independently specified 10T front difference is recorded. |
+| [FH-M806](../data/components/shimano-fh-m806.json)       | **2008 p. 71: 495 g**; **same manual p. 194: 459 g**, both without axle | New model has null weight, with the conflict, 150 mm O.L.D., 12 mm axle mounting and eight/nine-speed application recorded.        |
 
 The figures and exact columns were visually checked in rendered scans, beyond their OCR text. No distinct weighed configuration resolves either conflict, so neither value is chosen or averaged. An apparent transposition is not grounds to silently correct the publication. This follows the [dated-publication rule](weights-guidelines.md#recording-a-weight); known dimensions and identities remain useful while the weight is unresolved.
 

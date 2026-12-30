@@ -3,9 +3,7 @@
   "slug": "fd-mc18-e",
   "name": "Alivio MC18 E-set support-plate front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc18"
-  ],
+  "groupset_ids": ["shimano-alivio-mc18"],
   "type": "front-derailleur",
   "model_number": "FD-MC18-E",
   "weight_g": null,

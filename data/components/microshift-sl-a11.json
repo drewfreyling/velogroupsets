@@ -3,9 +3,7 @@
   "slug": "sl-a11",
   "name": "Flat bar thumb shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-centos-11"
-  ],
+  "groupset_ids": ["microshift-centos-11"],
   "type": "shifters",
   "model_number": "SL-A11",
   "weight_g": 112,

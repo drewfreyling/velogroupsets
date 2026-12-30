@@ -2,11 +2,11 @@
 
 Reviewed on **23 December 2026** against original manufacturer specification tables, lineup charts and factory drawings. This pass adds two missing hub models and fourteen missing specifications on HB-M760, using existing fields and schemas.
 
-| Model | Weight | Scope |
-| --- | ---: | --- |
-| [FH-M756-A](../data/components/shimano-fh-m756-a.json) | 426 g | Exact A revision; published axle, quick-release and lockring exclusions preserved |
-| [HB-M756](../data/components/shimano-hb-m756.json) | Not yet sourced | Specifications and documented M760/M780 memberships added; skewer exclusion unverified |
-| [HB-M760](../data/components/shimano-hb-m760.json) | 150 g, unchanged | Fourteen missing dimensions, options and construction fields added |
+| Model                                                  |           Weight | Scope                                                                                  |
+| ------------------------------------------------------ | ---------------: | -------------------------------------------------------------------------------------- |
+| [FH-M756-A](../data/components/shimano-fh-m756-a.json) |            426 g | Exact A revision; published axle, quick-release and lockring exclusions preserved      |
+| [HB-M756](../data/components/shimano-hb-m756.json)     |  Not yet sourced | Specifications and documented M760/M780 memberships added; skewer exclusion unverified |
+| [HB-M760](../data/components/shimano-hb-m760.json)     | 150 g, unchanged | Fourteen missing dimensions, options and construction fields added                     |
 
 ## Exact models and weight references
 

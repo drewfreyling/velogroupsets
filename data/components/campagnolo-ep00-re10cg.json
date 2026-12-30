@@ -3,9 +3,7 @@
   "slug": "ep00-re10cg",
   "name": "Record shifters pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-10-speed"],
   "type": "shifters",
   "model_number": "EP00-RE10CG",
   "weight_g": 342,

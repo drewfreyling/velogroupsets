@@ -4,12 +4,12 @@ The original [2026 manufacturer catalogue](https://www.microshift.com/wp-content
 
 This review adds four previously omitted complete 1× control pairs, using existing fields and schemas:
 
-| Range and reach | Exact left/right models | Manufacturer side figures | Calculated pair |
-| --- | --- | --- | ---: |
-| R8, standard | [SB-R400-L-BK / SB-R480-R-BK](../data/components/microshift-sb-r400-l-bk-sb-r480-r-bk.json) | Left 160 g; right 230 g | 390 g |
-| R8, short | [SB-R400(S)-L-BK / SB-R480(S)-R-BK](../data/components/microshift-sb-r400s-l-bk-sb-r480s-r-bk.json) | Left 160 g; right 230 g | 390 g |
-| R9, standard | [SB-R400-L-BK / SB-R490-R-BK](../data/components/microshift-sb-r400-l-bk-sb-r490-r-bk.json) | Left 160 g; right 230 g | 390 g |
-| R9, short | [SB-R400(S)-L-BK / SB-R490(S)-R-BK](../data/components/microshift-sb-r400s-l-bk-sb-r490s-r-bk.json) | Left 160 g; right 230 g | 390 g |
+| Range and reach | Exact left/right models                                                                             | Manufacturer side figures | Calculated pair |
+| --------------- | --------------------------------------------------------------------------------------------------- | ------------------------- | --------------: |
+| R8, standard    | [SB-R400-L-BK / SB-R480-R-BK](../data/components/microshift-sb-r400-l-bk-sb-r480-r-bk.json)         | Left 160 g; right 230 g   |           390 g |
+| R8, short       | [SB-R400(S)-L-BK / SB-R480(S)-R-BK](../data/components/microshift-sb-r400s-l-bk-sb-r480s-r-bk.json) | Left 160 g; right 230 g   |           390 g |
+| R9, standard    | [SB-R400-L-BK / SB-R490-R-BK](../data/components/microshift-sb-r400-l-bk-sb-r490-r-bk.json)         | Left 160 g; right 230 g   |           390 g |
+| R9, short       | [SB-R400(S)-L-BK / SB-R490(S)-R-BK](../data/components/microshift-sb-r400s-l-bk-sb-r490s-r-bk.json) | Left 160 g; right 230 g   |           390 g |
 
 ## Weight and configuration scope
 

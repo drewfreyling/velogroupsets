@@ -3,9 +3,7 @@
   "slug": "rd-r8050-gs",
   "name": "Ultegra Di2 rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-di2-r8050"
-  ],
+  "groupset_ids": ["shimano-ultegra-di2-r8050"],
   "type": "rear-derailleur",
   "model_number": "RD-R8050-GS",
   "weight_g": 247,

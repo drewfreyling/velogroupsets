@@ -3,9 +3,7 @@
   "slug": "st-m071",
   "name": "Deore DX combined shift/brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-dx-m650"
-  ],
+  "groupset_ids": ["shimano-deore-dx-m650"],
   "type": "shifters",
   "model_number": "ST-M071",
   "weight_g": 535,

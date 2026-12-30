@@ -3,9 +3,7 @@
   "slug": "rd17-pob1s",
   "name": "Potenza eleven-speed rear derailleur (short cage)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-potenza-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-potenza-11-speed"],
   "type": "rear-derailleur",
   "model_number": "RD17-POB1S",
   "weight_g": 209,

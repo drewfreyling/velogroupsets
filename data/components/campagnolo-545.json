@@ -3,9 +3,7 @@
   "slug": "545",
   "name": "Chorus 180 mm seatpost",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-700"
-  ],
+  "groupset_ids": ["campagnolo-chorus-700"],
   "type": "seatpost",
   "model_number": "545",
   "weight_g": null,

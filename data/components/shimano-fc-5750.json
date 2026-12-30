@@ -3,9 +3,7 @@
   "slug": "fc-5750",
   "name": "105 compact crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5700"
-  ],
+  "groupset_ids": ["shimano-105-5700"],
   "type": "crankset",
   "model_number": "FC-5750",
   "weight_g": 716,
@@ -43,10 +41,7 @@
     }
   ],
   "specifications": {
-    "chainrings_teeth": [
-      50,
-      34
-    ],
+    "chainrings_teeth": [50, 34],
     "rear_speeds": 10,
     "includes_bottom_bracket": false,
     "crank_length_mm": 170,
@@ -55,25 +50,15 @@
     "q_factor_mm": 146,
     "compatible_chain": "HG 10-speed",
     "front_speeds": 2,
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      172.5,
-      175
-    ],
-    "available_chainring_combinations": [
-      "50/34T"
-    ],
+    "available_crank_lengths_mm": [165, 170, 172.5, 175],
+    "available_chainring_combinations": ["50/34T"],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "chainring_spider_arms": 5,
     "crankset_construction": "HOLLOWTECH II",
     "crank_arm_material": "Aluminum",
     "crank_arm_finish": "Anodized",
     "chainring_material": "Aluminum",
-    "compatible_bottom_brackets": [
-      "SM-BB5700",
-      "SM-BB71-41B"
-    ],
+    "compatible_bottom_brackets": ["SM-BB5700", "SM-BB71-41B"],
     "includes_chain_guard": false
   }
 }

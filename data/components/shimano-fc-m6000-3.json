@@ -3,9 +3,7 @@
   "slug": "fc-m6000-3",
   "name": "Deore crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m6000"
-  ],
+  "groupset_ids": ["shimano-deore-m6000"],
   "type": "crankset",
   "model_number": "FC-M6000-3",
   "weight_g": null,
@@ -40,23 +38,11 @@
   "specifications": {
     "front_speeds": 3,
     "rear_speeds": 10,
-    "chainrings_teeth": [
-      40,
-      30,
-      22
-    ],
+    "chainrings_teeth": [40, 30, 22],
     "includes_bottom_bracket": false,
-    "bolt_circle_diameters_mm": [
-      96,
-      64
-    ],
-    "available_chainring_combinations": [
-      "40/30/22T"
-    ],
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
+    "bolt_circle_diameters_mm": [96, 64],
+    "available_chainring_combinations": ["40/30/22T"],
+    "available_crank_lengths_mm": [170, 175],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "chainline_mm": 50,
     "compatible_chain": "HG-X 10speed",

@@ -2,13 +2,13 @@
 
 Reviewed on **25 December 2026** from Shimano's specification handbook and RD-RX820 factory parts drawing. This pass fills **41 absent specification entries across five existing models**, using only existing field names and schemas.
 
-| Model | Minimum permitted largest sprocket | Compatible chain | Bracket and both cage plates | Guide / tension pulley |
-| --- | --- | --- | --- | --- |
-| [RD-RX812](../data/components/shimano-rd-rx812.json) | 40T | LINKGLIDE, HG 11-speed | Aluminum | 11T / 11T |
-| [RD-RX400](../data/components/shimano-rd-rx400.json) | 32T | HG-X 10-speed | Steel | 11T / 11T |
-| [RD-RX820](../data/components/shimano-rd-rx820.json) | 34T | HG 12-speed | Aluminum | 11T / 13T |
-| [RD-RX822-GS](../data/components/shimano-rd-rx822-gs.json) | 45T | HG 12-speed | Aluminum | 13T / 13T |
-| [RD-RX822-SGS](../data/components/shimano-rd-rx822-sgs.json) | 51T | HG 12-speed | Aluminum | 13T / 13T |
+| Model                                                        | Minimum permitted largest sprocket | Compatible chain       | Bracket and both cage plates | Guide / tension pulley |
+| ------------------------------------------------------------ | ---------------------------------- | ---------------------- | ---------------------------- | ---------------------- |
+| [RD-RX812](../data/components/shimano-rd-rx812.json)         | 40T                                | LINKGLIDE, HG 11-speed | Aluminum                     | 11T / 11T              |
+| [RD-RX400](../data/components/shimano-rd-rx400.json)         | 32T                                | HG-X 10-speed          | Steel                        | 11T / 11T              |
+| [RD-RX820](../data/components/shimano-rd-rx820.json)         | 34T                                | HG 12-speed            | Aluminum                     | 11T / 13T              |
+| [RD-RX822-GS](../data/components/shimano-rd-rx822-gs.json)   | 45T                                | HG 12-speed            | Aluminum                     | 13T / 13T              |
+| [RD-RX822-SGS](../data/components/shimano-rd-rx822-sgs.json) | 51T                                | HG 12-speed            | Aluminum                     | 13T / 13T              |
 
 All five gain SHIMANO SHADOW RD+ construction and a cable-adjuster flag. Each receives eight specification entries; RD-RX820 additionally gains its exact replacement pulley-set code, **Y3JS98010**.
 

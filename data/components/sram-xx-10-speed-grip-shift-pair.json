@@ -3,9 +3,7 @@
   "slug": "xx-10-speed-grip-shift-pair",
   "name": "XX ten-speed grip shift control pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-xx-10-speed"
-  ],
+  "groupset_ids": ["sram-xx-10-speed"],
   "type": "shifters",
   "model_number": "XX Grip Shift",
   "weight_g": 287,

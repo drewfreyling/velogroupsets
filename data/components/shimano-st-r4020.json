@@ -3,9 +3,7 @@
   "slug": "st-r4020",
   "name": "Tiagra shift/brake control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-r4000"
-  ],
+  "groupset_ids": ["shimano-tiagra-r4000"],
   "type": "shifters",
   "model_number": "ST-R4020",
   "weight_g": null,
@@ -37,21 +35,14 @@
     "reach_adjustable": true,
     "brake_lever_material": "Aluminum",
     "bracket_material": "Engineering composite",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "front_speeds": 2,
     "brake_actuation": "Hydraulic",
     "brake_type": "Hydraulic disc",
     "brake_fluid": "Shimano mineral oil",
-    "brake_hose_options": [
-      "SM-BH59-JK-SSR"
-    ],
+    "brake_hose_options": ["SM-BH59-JK-SSR"],
     "hose_joint": "Straight",
-    "recommended_caliper_models": [
-      "BR-RS405"
-    ],
+    "recommended_caliper_models": ["BR-RS405"],
     "funnel_bleeding": true,
     "clamp_band_material": "Steel",
     "shift_outer_casing_lever": "OT-SP41",

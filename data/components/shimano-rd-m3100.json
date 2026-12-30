@@ -3,9 +3,7 @@
   "slug": "rd-m3100",
   "name": "Alivio rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-m3100"
-  ],
+  "groupset_ids": ["shimano-alivio-m3100"],
   "type": "rear-derailleur",
   "model_number": "RD-M3100",
   "weight_g": null,

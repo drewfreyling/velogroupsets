@@ -3,9 +3,7 @@
   "slug": "rd-m580",
   "name": "Deore LX rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m580"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m580"],
   "type": "rear-derailleur",
   "model_number": "RD-M580",
   "weight_g": 311,

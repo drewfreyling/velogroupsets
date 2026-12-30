@@ -3,9 +3,7 @@
   "slug": "sl-m950",
   "name": "SL-M950 control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m950"
-  ],
+  "groupset_ids": ["shimano-xtr-m950"],
   "type": "shifters",
   "model_number": "SL-M950",
   "weight_g": null,

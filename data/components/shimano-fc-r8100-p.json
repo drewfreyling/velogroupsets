@@ -3,9 +3,7 @@
   "slug": "fc-r8100-p",
   "name": "Ultegra power-meter crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-di2-r8100"
-  ],
+  "groupset_ids": ["shimano-ultegra-di2-r8100"],
   "type": "crankset",
   "model_number": "FC-R8100-P",
   "weight_g": 758,
@@ -49,19 +47,13 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      50,
-      34
-    ],
+    "chainrings_teeth": [50, 34],
     "includes_bottom_bracket": false,
     "front_speeds": 2,
     "rear_speeds": 12,
     "includes_power_meter": true,
     "bolt_circle_diameter_mm": 110,
-    "available_chainring_combinations": [
-      "50/34T",
-      "52/36T"
-    ]
+    "available_chainring_combinations": ["50/34T", "52/36T"]
   },
   "aliases": [
     {

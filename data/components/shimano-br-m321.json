@@ -3,9 +3,7 @@
   "slug": "br-m321",
   "name": "Exage LT cantilever brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-lt-m320"
-  ],
+  "groupset_ids": ["shimano-exage-lt-m320"],
   "type": "brake-calipers",
   "model_number": "BR-M321",
   "weight_g": null,

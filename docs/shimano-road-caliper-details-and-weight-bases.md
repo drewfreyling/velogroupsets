@@ -2,24 +2,24 @@
 
 Reviewed on **24 December 2026** against original manufacturer tables and brochures. This pass adds **63 missing specification entries across seven existing caliper models**, expands six existing option lists, corrects one control flag and fills two published weights with explicitly inferred pair bases. Existing field names, canonical model records and schemas are preserved.
 
-| Model | Missing specification entries filled | Weight reference after review |
-| --- | ---: | --- |
-| [BR-7800](../data/components/shimano-br-7800.json) | 13 | Existing 314 g pair, unchanged |
-| [BR-6600](../data/components/shimano-br-6600.json) | 13 | Existing 330 g pair, unchanged |
-| [BR-5600](../data/components/shimano-br-5600.json) | 13 | Existing 359 g pair, unchanged |
-| [BR-R600](../data/components/shimano-br-r600.json) | 14 | Existing 380 g pair, unchanged |
-| [BR-7900](../data/components/shimano-br-7900.json) | 4 | **293 g; pair basis inferred** |
-| [BR-6700](../data/components/shimano-br-6700.json) | 4 | **317 g; pair basis inferred** |
-| [BR-5700](../data/components/shimano-br-5700.json) | 2 | Existing 358 g pair, unchanged |
+| Model                                              | Missing specification entries filled | Weight reference after review  |
+| -------------------------------------------------- | -----------------------------------: | ------------------------------ |
+| [BR-7800](../data/components/shimano-br-7800.json) |                                   13 | Existing 314 g pair, unchanged |
+| [BR-6600](../data/components/shimano-br-6600.json) |                                   13 | Existing 330 g pair, unchanged |
+| [BR-5600](../data/components/shimano-br-5600.json) |                                   13 | Existing 359 g pair, unchanged |
+| [BR-R600](../data/components/shimano-br-r600.json) |                                   14 | Existing 380 g pair, unchanged |
+| [BR-7900](../data/components/shimano-br-7900.json) |                                    4 | **293 g; pair basis inferred** |
+| [BR-6700](../data/components/shimano-br-6700.json) |                                    4 | **317 g; pair basis inferred** |
+| [BR-5700](../data/components/shimano-br-5700.json) |                                    2 | Existing 358 g pair, unchanged |
 
 ## Published figures with inferred pair bases
 
 The owner clarified that an unlabelled manufacturer's caliper weight can reasonably be interpreted using the same manufacturer's adjacent generations. The numeric weight remains the manufacturer's figure; the inference concerns whether it covers the front/rear pair. The [weight guidelines](weights-guidelines.md#brake-calipers) and repository instructions now document that distinction. These two records use existing `weight_method: "Manufacturer-listed figure; pair basis inferred"`, `weight_basis: "Pair"` and identifying descriptions. Neither source is described as explicitly labelling its weight per pair.
 
-| Model | Published figure used unchanged | Previous-generation manufacturer F&R reference | Following-generation manufacturer pair reference |
-| --- | ---: | --- | --- |
+| Model   |                                                                                                                                            Published figure used unchanged | Previous-generation manufacturer F&R reference                                                                                                                                                  | Following-generation manufacturer pair reference                                                                                                                        |
+| ------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | BR-7900 | **293 g** — [2012 TSS, PDF/printed p. 125](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=125) | BR-7800 **314 g F&R** — [2005 TSS, PDF p. 176 / printed p. 188](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=176) | BR-9000 **297 g/pair** — [2013–2014 v1.8, PDF p. 89 / printed p. 86](https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=89) |
-| BR-6700 | **317 g** — [2012 TSS, PDF/printed p. 135](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=135) | BR-6600 **330 g F&R** — same 2005 table | BR-6800 **335 g/pair** — same 2013–2014 table |
+| BR-6700 | **317 g** — [2012 TSS, PDF/printed p. 135](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=135) | BR-6600 **330 g F&R** — same 2005 table                                                                                                                                                         | BR-6800 **335 g/pair** — same 2013–2014 table                                                                                                                           |
 
 Those manufacturer pair references support the interpretation of 293 g and 317 g as complete front/rear sets in the same product tiers. The 2012 Ultegra brochure additionally illustrates both calipers together. The [1 February 2011 specification table, PDF p. 100 / printed p. 99](https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=100) identifies the exact complete factory configurations, standard **R55C3 shoes** and mounting-nut/bolt options. Both weight records include the factory shoes and mounting bolts; the weighed finish and fixing-nut length remain unspecified.
 

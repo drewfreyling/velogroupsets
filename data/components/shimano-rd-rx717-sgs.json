@@ -3,9 +3,7 @@
   "slug": "rd-rx717-sgs",
   "name": "Wireless Di2 rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-di2-rx717"
-  ],
+  "groupset_ids": ["shimano-grx-di2-rx717"],
   "type": "rear-derailleur",
   "model_number": "RD-RX717-SGS",
   "weight_g": 494,

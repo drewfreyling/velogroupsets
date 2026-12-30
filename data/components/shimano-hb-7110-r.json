@@ -3,9 +3,7 @@
   "slug": "hb-7110-r",
   "name": "Dura-Ace rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-original"
-  ],
+  "groupset_ids": ["shimano-dura-ace-original"],
   "type": "rear-hub",
   "model_number": "HB-7110",
   "weight_g": null,

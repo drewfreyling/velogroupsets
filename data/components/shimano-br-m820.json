@@ -3,9 +3,7 @@
   "slug": "br-m820",
   "name": "BR-M820 hydraulic disc-brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m820"
-  ],
+  "groupset_ids": ["shimano-saint-m820"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M820",
   "weight_g": null,

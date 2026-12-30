@@ -3,9 +3,7 @@
   "slug": "fd-m986-d",
   "name": "XTR direct-mount front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m980"
-  ],
+  "groupset_ids": ["shimano-xtr-m980"],
   "type": "front-derailleur",
   "model_number": "FD-M986-D",
   "weight_g": 122,
@@ -45,10 +43,7 @@
     "total_capacity_teeth": 14,
     "maximum_front_difference_teeth": 14,
     "maximum_chainring_teeth": 44,
-    "available_chainlines_mm": [
-      46.8,
-      48.8
-    ],
+    "available_chainlines_mm": [46.8, 48.8],
     "chainline_reference_note": "46.8 mm with a 38T top chainring; 48.8 mm with a 40–44T top chainring, as specified in the 2014 manufacturer table."
   }
 }

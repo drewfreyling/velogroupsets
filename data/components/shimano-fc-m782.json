@@ -3,9 +3,7 @@
   "slug": "fc-m782",
   "name": "Deore XT crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m780"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m780"],
   "type": "crankset",
   "model_number": "FC-M782",
   "weight_g": 778,
@@ -34,28 +32,14 @@
   ],
   "specifications": {
     "crank_length_mm": 175,
-    "chainrings_teeth": [
-      40,
-      30,
-      22
-    ],
+    "chainrings_teeth": [40, 30, 22],
     "includes_bottom_bracket": false,
     "front_speeds": 3,
     "rear_speeds": 10,
-    "bolt_circle_diameters_mm": [
-      96,
-      64
-    ],
+    "bolt_circle_diameters_mm": [96, 64],
     "chainline_mm": 50,
-    "available_chainring_combinations": [
-      "40/30/22T"
-    ],
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      175,
-      180
-    ],
+    "available_chainring_combinations": ["40/30/22T"],
+    "available_crank_lengths_mm": [165, 170, 175, 180],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "compatible_chain": "HG-X 10-speed",
     "q_factor_mm": 175

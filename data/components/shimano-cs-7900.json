@@ -3,10 +3,7 @@
   "slug": "cs-7900",
   "name": "Dura-Ace cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7900",
-    "shimano-dura-ace-di2-7970"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7900", "shimano-dura-ace-di2-7970"],
   "type": "cassette",
   "model_number": "CS-7900",
   "weight_g": 180,
@@ -36,17 +33,6 @@
   "specifications": {
     "rear_speeds": 10,
     "sprocket_range": "11–25T",
-    "sprockets_teeth": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      17,
-      19,
-      21,
-      23,
-      25
-    ]
+    "sprockets_teeth": [11, 12, 13, 14, 15, 17, 19, 21, 23, 25]
   }
 }

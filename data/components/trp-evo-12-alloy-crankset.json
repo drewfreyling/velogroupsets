@@ -3,9 +3,7 @@
   "slug": "evo-12-alloy-crankset",
   "name": "EVO 12 Alloy crankset",
   "manufacturer_id": "trp",
-  "groupset_ids": [
-    "trp-evo-12"
-  ],
+  "groupset_ids": ["trp-evo-12"],
   "type": "crankset",
   "model_number": "EVO 12 Alloy",
   "weight_g": null,
@@ -26,10 +24,6 @@
     "front_speeds": 1,
     "rear_speeds": 12,
     "crank_arm_material": "Aluminum",
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      175
-    ]
+    "available_crank_lengths_mm": [165, 170, 175]
   }
 }

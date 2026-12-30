@@ -3,9 +3,7 @@
   "slug": "rd-m730",
   "name": "Deore XT rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m730"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m730"],
   "type": "rear-derailleur",
   "model_number": "RD-M730",
   "weight_g": 265,

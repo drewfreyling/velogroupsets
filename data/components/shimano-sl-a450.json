@@ -3,9 +3,7 @@
   "slug": "sl-a450",
   "name": "Exage Sport original front/rear SIS downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-sport"
-  ],
+  "groupset_ids": ["shimano-exage-sport"],
   "type": "shifters",
   "model_number": "SL-A450",
   "weight_g": null,

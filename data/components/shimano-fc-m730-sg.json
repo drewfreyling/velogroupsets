@@ -3,9 +3,7 @@
   "slug": "fc-m730-sg",
   "name": "Deore XT SG crankset (1991 reference)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m730"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m730"],
   "type": "crankset",
   "model_number": "FC-M730-SG",
   "weight_g": 730,
@@ -29,17 +27,10 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      46,
-      36,
-      26
-    ],
+    "chainrings_teeth": [46, 36, 26],
     "includes_bottom_bracket": false,
     "front_speeds": 3,
     "reference_edition": "1991 dealer product manual",
-    "bolt_circle_diameters_mm": [
-      110,
-      74
-    ]
+    "bolt_circle_diameters_mm": [110, 74]
   }
 }

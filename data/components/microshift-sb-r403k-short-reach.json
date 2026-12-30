@@ -3,9 +3,7 @@
   "slug": "sb-r403k-short-reach",
   "name": "R10 short-reach 3×10 shift/brake lever pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-r10"
-  ],
+  "groupset_ids": ["microshift-r10"],
   "type": "shifters",
   "model_number": "SB-R403K(S)-L / SB-R402K(S)-R",
   "weight_g": 456,

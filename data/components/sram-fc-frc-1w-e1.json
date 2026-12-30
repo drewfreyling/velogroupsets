@@ -3,9 +3,7 @@
   "slug": "fc-frc-1w-e1",
   "name": "Force XPLR AXS crankset",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-force-xplr-axs-e1"
-  ],
+  "groupset_ids": ["sram-force-xplr-axs-e1"],
   "type": "crankset",
   "model_number": "FC-FRC-1W-E1",
   "weight_g": 530,
@@ -36,9 +34,7 @@
     "front_speeds": 1,
     "spindle_interfaces": "DUB",
     "crank_length_mm": 172.5,
-    "chainrings_teeth": [
-      40
-    ],
+    "chainrings_teeth": [40],
     "includes_bottom_bracket": false,
     "includes_power_meter": false,
     "weight_reference_spindle_interface": "DUB",

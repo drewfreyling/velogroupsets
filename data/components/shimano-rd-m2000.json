@@ -3,9 +3,7 @@
   "slug": "rd-m2000",
   "name": "Altus rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-m2000"
-  ],
+  "groupset_ids": ["shimano-altus-m2000"],
   "type": "rear-derailleur",
   "model_number": "RD-M2000",
   "weight_g": null,

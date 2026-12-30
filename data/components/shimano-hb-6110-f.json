@@ -3,9 +3,7 @@
   "slug": "hb-6110-f",
   "name": "600 front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-original"
-  ],
+  "groupset_ids": ["shimano-600-original"],
   "type": "front-hub",
   "model_number": "HB-6110",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "sl-m970",
   "name": "SL-M970 control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m970"
-  ],
+  "groupset_ids": ["shimano-xtr-m970"],
   "type": "shifters",
   "model_number": "SL-M970",
   "weight_g": 215,

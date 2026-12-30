@@ -3,9 +3,7 @@
   "slug": "703-101",
   "name": "Chorus bottom bracket",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-700"
-  ],
+  "groupset_ids": ["campagnolo-chorus-700"],
   "type": "bottom-bracket",
   "model_number": "703/101",
   "weight_g": null,

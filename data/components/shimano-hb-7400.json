@@ -3,9 +3,7 @@
   "slug": "hb-7400",
   "name": "Dura-Ace front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7400"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7400"],
   "type": "front-hub",
   "model_number": "HB-7400",
   "weight_g": null,

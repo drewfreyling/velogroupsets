@@ -2,10 +2,10 @@
 
 Reviewed on **23 December 2026** against original manufacturer tables, factory drawings and service instructions. This pass adds two missing weighted models using existing fields and schemas. Every pre-existing data record is unchanged, including the consolidated cranksets.
 
-| Model | Published weight | Reference scope |
-| --- | ---: | --- |
-| [BB-M950](../data/components/shimano-bb-m950.json) | 185 g | Model-average splined bottom-bracket assembly; weighed spindle/shell/spacer variant unspecified |
-| [BB-M952](../data/components/shimano-bb-m952.json) | 213 g | Model-average splined bottom-bracket assembly; weighed spindle/shell/spacer variant unspecified |
+| Model                                              | Published weight | Reference scope                                                                                 |
+| -------------------------------------------------- | ---------------: | ----------------------------------------------------------------------------------------------- |
+| [BB-M950](../data/components/shimano-bb-m950.json) |            185 g | Model-average splined bottom-bracket assembly; weighed spindle/shell/spacer variant unspecified |
+| [BB-M952](../data/components/shimano-bb-m952.json) |            213 g | Model-average splined bottom-bracket assembly; weighed spindle/shell/spacer variant unspecified |
 
 ## Weight and membership evidence
 

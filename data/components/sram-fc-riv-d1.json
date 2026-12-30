@@ -3,9 +3,7 @@
   "slug": "fc-riv-d1",
   "name": "Rival eTap AXS crankset",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-rival-etap-axs-d1"
-  ],
+  "groupset_ids": ["sram-rival-etap-axs-d1"],
   "type": "crankset",
   "model_number": "FC-RIV-D1",
   "weight_g": null,

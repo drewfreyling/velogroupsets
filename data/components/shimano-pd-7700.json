@@ -3,9 +3,7 @@
   "slug": "pd-7700",
   "name": "Dura-Ace pedals",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7700"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7700"],
   "type": "pedals",
   "model_number": "PD-7700",
   "weight_g": 298,

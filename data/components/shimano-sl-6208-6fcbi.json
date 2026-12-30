@@ -3,9 +3,7 @@
   "slug": "sl-6208-6fcbi",
   "name": "600 EX SIS braze-on b downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6207"
-  ],
+  "groupset_ids": ["shimano-600-ex-6207"],
   "type": "shifters",
   "model_number": "SL-6208-6FCBI",
   "weight_g": null,
@@ -33,9 +31,6 @@
     "mount": "Braze-on B",
     "fixing_bolt_diameter_mm": 5,
     "catalogue_model": "SL-6208-FCBI",
-    "shift_modes": [
-      "SIS",
-      "Friction"
-    ]
+    "shift_modes": ["SIS", "Friction"]
   }
 }

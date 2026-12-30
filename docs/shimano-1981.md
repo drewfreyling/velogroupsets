@@ -2,7 +2,6 @@
 
 **22 November follow-up:** the [early-model import](shimano-early-followup-2026-11-22.md) resolves further inventory/document-link gaps under the optional-link policy, adding 26 components and five weights across the reviewed editions. The original review below records the earlier batch and its findings.
 
-
 Reviewed on 21 November 2026 from the [owner-supplied original Shimano catalogue](https://drive.google.com/file/d/1nhlBEB76WGQO9qj5PtkOyTIPzvBFie6V/view). The cover explicitly says **1981**. The scan contains 59 PDF pages, including technical explanations, compatibility charts and product spreads. Page numbers below are **PDF pages**; the scan includes unnumbered material and does not have a constant offset from printed pagination.
 
 The review adds **41 component records**, **two groupsets** and **18 newly sourced weights**: 17 in new records and one in the existing FD-AT12 record. The catalogue contains 259 groupsets and 1,518 components after this batch. Existing component IDs, slugs, model numbers and primary documents are preserved. BB-6210 gains an explicitly documented Deore touring membership; BB-7500 gains the listed 7500 track membership. Dura-Ace 10 gains its sourced **track** category correction.
@@ -11,38 +10,38 @@ Each new component has a Shimano-hosted assembly drawing or service instruction.
 
 ## Scan coverage
 
-| PDF pages | Review outcome |
-| --- | --- |
-| 1–17 | Cover and mechanism explanations; these do not establish complete-assembly weights or precise new component identities by themselves |
-| 18–24 | System/compatibility charts, including Positron and FF systems; compatibility alone does not establish groupset membership or complete component references |
-| 25–26 | Dura-Ace 10 track system; solid-axle HB-7020 front/rear hubs added; partial crank weights withheld |
-| 27–29 | Conventional-pitch Dura-Ace track system; separate 7500 offering, FC-7500, HP-7500 and HB-7520 front/rear records added |
-| 30–33 | Dura-Ace EX; BR-7200/7210 front/rear calipers, SL-7220 and three catalogue rear-freehub identities added; manufacturer service-instruction follow-up also identifies FH-7271 |
-| 34–35 | 600 EX; FC-6210, RD-6210 and FH-6251/6261 added; existing 6200 caliper, lever and headset records corroborated |
-| 36–41 | Original Dura-Ace; missing numbered models documented below pending manufacturer-hosted technical documents |
-| 42–44 | Original 600; BR-6102 front/rear cantilever set added with unknown weight; hub figures and missing controls documented below |
-| 45–51 | Original Deore touring range; two rear derailleurs, front derailleur, two shifter pairs, four cranksets, DD pedal pair and triple bottom bracket added |
-| 52–57 | Altus/Selecta; cage/mount-specific derailleurs, four shifter pairs and Selecta-T crank/bottom-bracket assemblies added |
-| 58–59 | Closing promotional material and publisher details; no additional supported component weight imported |
+| PDF pages | Review outcome                                                                                                                                                               |
+| --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1–17      | Cover and mechanism explanations; these do not establish complete-assembly weights or precise new component identities by themselves                                         |
+| 18–24     | System/compatibility charts, including Positron and FF systems; compatibility alone does not establish groupset membership or complete component references                  |
+| 25–26     | Dura-Ace 10 track system; solid-axle HB-7020 front/rear hubs added; partial crank weights withheld                                                                           |
+| 27–29     | Conventional-pitch Dura-Ace track system; separate 7500 offering, FC-7500, HP-7500 and HB-7520 front/rear records added                                                      |
+| 30–33     | Dura-Ace EX; BR-7200/7210 front/rear calipers, SL-7220 and three catalogue rear-freehub identities added; manufacturer service-instruction follow-up also identifies FH-7271 |
+| 34–35     | 600 EX; FC-6210, RD-6210 and FH-6251/6261 added; existing 6200 caliper, lever and headset records corroborated                                                               |
+| 36–41     | Original Dura-Ace; missing numbered models documented below pending manufacturer-hosted technical documents                                                                  |
+| 42–44     | Original 600; BR-6102 front/rear cantilever set added with unknown weight; hub figures and missing controls documented below                                                 |
+| 45–51     | Original Deore touring range; two rear derailleurs, front derailleur, two shifter pairs, four cranksets, DD pedal pair and triple bottom bracket added                       |
+| 52–57     | Altus/Selecta; cage/mount-specific derailleurs, four shifter pairs and Selecta-T crank/bottom-bracket assemblies added                                                       |
+| 58–59     | Closing promotional material and publisher details; no additional supported component weight imported                                                                        |
 
 ## Weight references added
 
-| Model | Weight | Actual reference | PDF page / source |
-| --- | --- | --- | --- |
-| BR-7200 | 160 g front; 158 g rear | Complete CS-49 calipers, NBM pads and fixing bolts attached; separate positions | 33 |
-| BR-7210 | 180 g front; 178 g rear | Complete CS-57 calipers, NBM pads and fixing bolts attached; separate positions | 33 |
+| Model   | Weight                  | Actual reference                                                                                     | PDF page / source                   |
+| ------- | ----------------------- | ---------------------------------------------------------------------------------------------------- | ----------------------------------- |
+| BR-7200 | 160 g front; 158 g rear | Complete CS-49 calipers, NBM pads and fixing bolts attached; separate positions                      | 33                                  |
+| BR-7210 | 180 g front; 178 g rear | Complete CS-57 calipers, NBM pads and fixing bolts attached; separate positions                      | 33                                  |
 | HB-7020 | 225 g front; 295 g rear | Nut-fastened, solid-axle track hubs; rear includes lockring; weighed drilling/spacing not identified | 26, with Shimano solid-axle drawing |
 | HB-7520 | 240 g front; 313 g rear | Nut-fastened, solid-axle track hubs; rear includes lockring; weighed drilling/spacing not identified | 29, with Shimano solid-axle drawing |
-| FH-7261 | 321 g | Six-speed, 32 holes, 126 mm OLD; without sprockets or quick-release cam sections | Shimano SI-M-14, page 1 |
-| FH-7271 | 336 g | Seven-speed, 32 holes, 126 mm OLD; without sprockets or quick-release cam sections | Shimano SI-M-14, page 1 |
-| RD-DE10 | 218 g | Middle-cage original touring assembly; bracket exclusion stated in weight row | 47 |
-| RD-DE20 | 265 g | Long-cage original touring assembly; bracket excluded | 47 |
-| FD-DE10 | 121 g | Lower-inlet clamp, 1 1/8 inch / 28.575 mm band | 47 |
-| RD-AT11 | 303 g | Short-cage Altus ST, mounting bracket included | 54 |
-| RD-AT21 | 318 g | Long-cage Altus ST, mounting bracket included | 54 |
-| RD-AT22 | 277 g | Long-cage Altus LT, mounting bracket excluded | 54 |
-| FD-AT11 | 122 g | Historical Altus ST lower-inlet clamp, 1 1/8 inch / 28.575 mm band | 54 |
-| FD-AT12 | 122 g | Existing historical Altus LT record, same documented clamp size | 54 |
+| FH-7261 | 321 g                   | Six-speed, 32 holes, 126 mm OLD; without sprockets or quick-release cam sections                     | Shimano SI-M-14, page 1             |
+| FH-7271 | 336 g                   | Seven-speed, 32 holes, 126 mm OLD; without sprockets or quick-release cam sections                   | Shimano SI-M-14, page 1             |
+| RD-DE10 | 218 g                   | Middle-cage original touring assembly; bracket exclusion stated in weight row                        | 47                                  |
+| RD-DE20 | 265 g                   | Long-cage original touring assembly; bracket excluded                                                | 47                                  |
+| FD-DE10 | 121 g                   | Lower-inlet clamp, 1 1/8 inch / 28.575 mm band                                                       | 47                                  |
+| RD-AT11 | 303 g                   | Short-cage Altus ST, mounting bracket included                                                       | 54                                  |
+| RD-AT21 | 318 g                   | Long-cage Altus ST, mounting bracket included                                                        | 54                                  |
+| RD-AT22 | 277 g                   | Long-cage Altus LT, mounting bracket excluded                                                        | 54                                  |
+| FD-AT11 | 122 g                   | Historical Altus ST lower-inlet clamp, 1 1/8 inch / 28.575 mm band                                   | 54                                  |
+| FD-AT12 | 122 g                   | Existing historical Altus LT record, same documented clamp size                                      | 54                                  |
 
 The inch-to-millimetre band conversion is exact unit conversion, not a new measurement. FD-AT11 uses the original shared FD-AT11/AT12 drawing, not the later reused FD-AT11 model reference.
 

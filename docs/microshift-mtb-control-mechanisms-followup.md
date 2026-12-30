@@ -16,17 +16,17 @@ The original [2018 catalogue, PDF page 36 / printed page 35](https://microshift.
 
 ## Filled specifications
 
-| Existing control | Mechanism bearings | Other newly recorded values |
-| --- | --- | --- |
-| [SL-M850-2](../data/components/microshift-sl-m850-2.json) | No | 22.2 mm clamp, cable adjuster, stainless slick cable, indexed double front shifting |
-| [SL-M850-3](../data/components/microshift-sl-m850-3.json) | No | 22.2 mm clamp, cable adjuster, stainless slick cable, indexed triple front shifting |
-| [SL-M760-2](../data/components/microshift-sl-m760-2.json) | No | 22.2 mm clamp, cable adjuster, stainless slick cable, indexed double front shifting |
-| [SL-M760-3](../data/components/microshift-sl-m760-3.json) | No | 22.2 mm clamp, cable adjuster, stainless slick cable, indexed triple front shifting |
-| [SL-M860-2](../data/components/microshift-sl-m860-2.json) | Yes | 22.2 mm clamp, cable adjuster, stainless slick cable, indexed double front shifting |
-| [SL-M860-3](../data/components/microshift-sl-m860-3.json) | Yes | 22.2 mm clamp, cable adjuster, stainless slick cable, indexed triple front shifting |
-| [SL-M859](../data/components/microshift-sl-m859.json) | No | 22.2 mm clamp, cable adjuster, stainless slick cable, indexed double/triple front shifting |
-| [SL-M759-3](../data/components/microshift-sl-m759-3.json) | No | 22.2 mm clamp, cable adjuster, stainless slick cable; its indexed triple mode is already recorded |
-| [SL-M861R](../data/components/microshift-sl-m861r.json) | Yes | Cable adjuster and stainless slick cable; its 22.2 mm clamp is already recorded |
+| Existing control                                          | Mechanism bearings | Other newly recorded values                                                                       |
+| --------------------------------------------------------- | ------------------ | ------------------------------------------------------------------------------------------------- |
+| [SL-M850-2](../data/components/microshift-sl-m850-2.json) | No                 | 22.2 mm clamp, cable adjuster, stainless slick cable, indexed double front shifting               |
+| [SL-M850-3](../data/components/microshift-sl-m850-3.json) | No                 | 22.2 mm clamp, cable adjuster, stainless slick cable, indexed triple front shifting               |
+| [SL-M760-2](../data/components/microshift-sl-m760-2.json) | No                 | 22.2 mm clamp, cable adjuster, stainless slick cable, indexed double front shifting               |
+| [SL-M760-3](../data/components/microshift-sl-m760-3.json) | No                 | 22.2 mm clamp, cable adjuster, stainless slick cable, indexed triple front shifting               |
+| [SL-M860-2](../data/components/microshift-sl-m860-2.json) | Yes                | 22.2 mm clamp, cable adjuster, stainless slick cable, indexed double front shifting               |
+| [SL-M860-3](../data/components/microshift-sl-m860-3.json) | Yes                | 22.2 mm clamp, cable adjuster, stainless slick cable, indexed triple front shifting               |
+| [SL-M859](../data/components/microshift-sl-m859.json)     | No                 | 22.2 mm clamp, cable adjuster, stainless slick cable, indexed double/triple front shifting        |
+| [SL-M759-3](../data/components/microshift-sl-m759-3.json) | No                 | 22.2 mm clamp, cable adjuster, stainless slick cable; its indexed triple mode is already recorded |
+| [SL-M861R](../data/components/microshift-sl-m861r.json)   | Yes                | Cable adjuster and stainless slick cable; its 22.2 mm clamp is already recorded                   |
 
 The reused properties are `bearings`, `cable_adjuster`, `shift_inner_cable_material`, `clamp_diameter_mm` and `front_shifting`. The cable material retains the manufacturer's wording. This is a cable specification, not a claim about housing or other hardware included in a weight.
 

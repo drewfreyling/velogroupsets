@@ -3,10 +3,7 @@
   "slug": "fc-mt60",
   "name": "Deore crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-mt60",
-    "shimano-deore-ii"
-  ],
+  "groupset_ids": ["shimano-deore-mt60", "shimano-deore-ii"],
   "type": "crankset",
   "model_number": "FC-MT60",
   "weight_g": 740,
@@ -37,14 +34,7 @@
     "crank_length_mm": 170,
     "includes_bottom_bracket": false,
     "chainring_profile": "High Performance Biopace",
-    "chainrings_teeth": [
-      48,
-      38,
-      28
-    ],
-    "bolt_circle_diameters_mm": [
-      110,
-      74
-    ]
+    "chainrings_teeth": [48, 38, 28],
+    "bolt_circle_diameters_mm": [110, 74]
   }
 }

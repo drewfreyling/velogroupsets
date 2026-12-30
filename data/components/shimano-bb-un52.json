@@ -48,10 +48,6 @@
   ],
   "specifications": {
     "interface": "Square taper",
-    "spindle_length_options_mm": [
-      107,
-      110.5,
-      113
-    ]
+    "spindle_length_options_mm": [107, 110.5, 113]
   }
 }

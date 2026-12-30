@@ -15,26 +15,26 @@ The 2025–2026 handbook is version 3.5, dated 15 April 2026. Model suffixes fol
 
 ## Fit information added
 
-| Models | Verified information |
-| --- | --- |
-| SM-BB93 | 68/73 mm threaded shells; aluminum adapters and spacers; anodized adapters |
-| SM-BB94-41A | 89.5/92 mm press-fit shells; resin adapters and spacers |
-| SM-BB80 | 68/73/83 mm threaded shell options; aluminum anodized adapters and resin spacers |
-| SM-BB71-41A, SM-BB71-41C | Resin adapters and spacers; existing 89.5/92 mm and 104.5/107 mm shell options retained respectively |
-| BB-MT801 | Aluminum adapters and spacers; anodized adapters; existing 68/73 mm options retained |
-| BB-MT800 | 68/73 mm threaded shells; aluminum adapters and spacers; anodized adapters |
-| BB-MT800-PA | 89.5/92 mm press-fit shells; resin adapters and spacers |
-| BB-MT800-PC | Resin adapters and spacers; existing 104.5/107 mm shell options retained |
-| BB-MT500-PA | 89.5/92 mm press-fit shells; resin adapters and spacers |
-| SM-BB52 | 68/73 mm threaded shells |
-| BB-R9100, SM-BBR60, BB-RS501 | Explicit threaded external-cup mounting, 68/70 mm shell options, aluminum anodized adapters |
-| BB-RS500 | 68/70 mm shell options; aluminum anodized adapters |
-| SM-BB92-41B, SM-BB72-41B | 86.5 mm press-fit shells; resin adapters |
-| BB-RS500-PB | Resin adapters; existing 86.5 mm shell width retained |
-| SM-BBR60, BB-RS500, BB-RS501 | English B.C.1.37 in × 24T and Italian M36 × 24T cup options, each explicitly named in its drawing |
-| BB-7700 | Hollow Octalink spindle; 109.5 mm spindle with 68 mm BC1.37 or 70 mm M36 shell |
-| BB-7710 | Hollow spindle; existing 109.5 mm spindle / 68 mm BC1.37 track reference retained |
-| BB-5500 | Hollow spindle; 109.5 mm double and 118.5 mm triple options, each listed with 68 mm BC1.37 and 70 mm M36 shells |
+| Models                       | Verified information                                                                                            |
+| ---------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| SM-BB93                      | 68/73 mm threaded shells; aluminum adapters and spacers; anodized adapters                                      |
+| SM-BB94-41A                  | 89.5/92 mm press-fit shells; resin adapters and spacers                                                         |
+| SM-BB80                      | 68/73/83 mm threaded shell options; aluminum anodized adapters and resin spacers                                |
+| SM-BB71-41A, SM-BB71-41C     | Resin adapters and spacers; existing 89.5/92 mm and 104.5/107 mm shell options retained respectively            |
+| BB-MT801                     | Aluminum adapters and spacers; anodized adapters; existing 68/73 mm options retained                            |
+| BB-MT800                     | 68/73 mm threaded shells; aluminum adapters and spacers; anodized adapters                                      |
+| BB-MT800-PA                  | 89.5/92 mm press-fit shells; resin adapters and spacers                                                         |
+| BB-MT800-PC                  | Resin adapters and spacers; existing 104.5/107 mm shell options retained                                        |
+| BB-MT500-PA                  | 89.5/92 mm press-fit shells; resin adapters and spacers                                                         |
+| SM-BB52                      | 68/73 mm threaded shells                                                                                        |
+| BB-R9100, SM-BBR60, BB-RS501 | Explicit threaded external-cup mounting, 68/70 mm shell options, aluminum anodized adapters                     |
+| BB-RS500                     | 68/70 mm shell options; aluminum anodized adapters                                                              |
+| SM-BB92-41B, SM-BB72-41B     | 86.5 mm press-fit shells; resin adapters                                                                        |
+| BB-RS500-PB                  | Resin adapters; existing 86.5 mm shell width retained                                                           |
+| SM-BBR60, BB-RS500, BB-RS501 | English B.C.1.37 in × 24T and Italian M36 × 24T cup options, each explicitly named in its drawing               |
+| BB-7700                      | Hollow Octalink spindle; 109.5 mm spindle with 68 mm BC1.37 or 70 mm M36 shell                                  |
+| BB-7710                      | Hollow spindle; existing 109.5 mm spindle / 68 mm BC1.37 track reference retained                               |
+| BB-5500                      | Hollow spindle; 109.5 mm double and 118.5 mm triple options, each listed with 68 mm BC1.37 and 70 mm M36 shells |
 
 `available_shell_widths_mm` and `available_spindle_lengths_mm` describe documented model options. Existing singular dimensions continue to identify their original reference configuration. `available_spindle_shell_configurations` preserves the supported combinations and double/triple applications; the separate lists do not imply that arbitrary combinations are valid. The Octalink table's BC1.37 and M36 codes are retained without adding a thread pitch from a different model's drawing.
 

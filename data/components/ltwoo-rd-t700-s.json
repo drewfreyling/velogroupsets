@@ -3,9 +3,7 @@
   "slug": "rd-t700-s",
   "name": "RD-T700-S rear derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-t2"
-  ],
+  "groupset_ids": ["ltwoo-t2"],
   "type": "rear-derailleur",
   "model_number": "RD-T700-S",
   "weight_g": 335,

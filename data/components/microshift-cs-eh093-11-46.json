@@ -3,9 +3,7 @@
   "slug": "cs-eh093-11-46",
   "name": "11–46T e-bike cassette",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent"
-  ],
+  "groupset_ids": ["microshift-advent"],
   "type": "cassette",
   "model_number": "CS-EH093",
   "weight_g": 588,
@@ -25,20 +23,8 @@
   "specifications": {
     "rear_speeds": 9,
     "sprocket_range": "11–46T",
-    "sprockets_teeth": [
-      11,
-      13,
-      15,
-      18,
-      21,
-      24,
-      30,
-      37,
-      46
-    ],
+    "sprockets_teeth": [11, 13, 15, 18, 21, 24, 30, 37, 46],
     "finish": "ED Black",
-    "chromoly_sprockets_teeth": [
-      11
-    ]
+    "chromoly_sprockets_teeth": [11]
   }
 }

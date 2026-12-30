@@ -3,9 +3,7 @@
   "slug": "bl-at50",
   "name": "AT 50 brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-at50"
-  ],
+  "groupset_ids": ["shimano-at50"],
   "type": "brake-levers",
   "model_number": "BL-AT50",
   "weight_g": 262,

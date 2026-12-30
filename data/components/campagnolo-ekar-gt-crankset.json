@@ -3,9 +3,7 @@
   "slug": "ekar-gt-crankset",
   "name": "Ekar GT single-chainring crankset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-ekar-gt-13-speed"
-  ],
+  "groupset_ids": ["campagnolo-ekar-gt-13-speed"],
   "type": "crankset",
   "model_number": "Ekar GT",
   "weight_g": 850,
@@ -31,26 +29,14 @@
     "front_speeds": 1,
     "rear_speeds": 13,
     "crank_length_mm": 172.5,
-    "chainrings_teeth": [
-      38
-    ],
+    "chainrings_teeth": [38],
     "includes_bottom_bracket": false,
     "includes_crank_bearings": true,
     "bolt_circle_diameter_mm": 104,
     "chainring_spider_arms": 4,
     "q_factor_mm": 151,
-    "available_crank_lengths_mm": [
-      170,
-      172.5,
-      175
-    ],
-    "available_chainring_combinations": [
-      "36T",
-      "38T",
-      "40T",
-      "42T",
-      "44T"
-    ],
+    "available_crank_lengths_mm": [170, 172.5, 175],
+    "available_chainring_combinations": ["36T", "38T", "40T", "42T", "44T"],
     "crank_arm_material": "Aluminum",
     "chainring_material": "7075 aluminum"
   }

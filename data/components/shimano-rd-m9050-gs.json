@@ -3,9 +3,7 @@
   "slug": "rd-m9050-gs",
   "name": "XTR Di2 rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-di2-m9050"
-  ],
+  "groupset_ids": ["shimano-xtr-di2-m9050"],
   "type": "rear-derailleur",
   "model_number": "RD-M9050-GS",
   "weight_g": 289,

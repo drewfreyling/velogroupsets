@@ -3,9 +3,7 @@
   "slug": "br-5000-49",
   "name": "Santé brake calipers (front and rear pair)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sante-5000"
-  ],
+  "groupset_ids": ["shimano-sante-5000"],
   "type": "brake-calipers",
   "model_number": "BR-5000-49",
   "weight_g": 310,

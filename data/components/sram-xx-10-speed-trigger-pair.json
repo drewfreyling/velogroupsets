@@ -3,9 +3,7 @@
   "slug": "xx-10-speed-trigger-pair",
   "name": "XX ten-speed trigger control pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-xx-10-speed"
-  ],
+  "groupset_ids": ["sram-xx-10-speed"],
   "type": "shifters",
   "model_number": "XX Trigger",
   "weight_g": 183,

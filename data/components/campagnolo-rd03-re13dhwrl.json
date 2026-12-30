@@ -3,9 +3,7 @@
   "slug": "rd03-re13dhwrl",
   "name": "Record rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-13-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-13-speed"],
   "type": "rear-derailleur",
   "model_number": "RD03-RE13DHWRL",
   "weight_g": 297,

@@ -3,9 +3,7 @@
   "slug": "fc-ct90",
   "name": "Altus C90 170 mm 38/32/24T crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-c90"
-  ],
+  "groupset_ids": ["shimano-altus-c90"],
   "type": "crankset",
   "model_number": "FC-CT90",
   "weight_g": null,
@@ -24,11 +22,7 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      38,
-      32,
-      24
-    ],
+    "chainrings_teeth": [38, 32, 24],
     "front_speeds": 3
   }
 }

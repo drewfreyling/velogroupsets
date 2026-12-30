@@ -3,9 +3,7 @@
   "slug": "fc-m760",
   "name": "Deore XT crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m760"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m760"],
   "type": "crankset",
   "model_number": "FC-M760",
   "weight_g": null,
@@ -44,21 +42,12 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      44,
-      32,
-      22
-    ],
+    "chainrings_teeth": [44, 32, 22],
     "includes_bottom_bracket": false,
     "front_speeds": 3,
     "chainline_mm": 50,
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ],
-    "available_chainring_combinations": [
-      "44/32/22T"
-    ],
+    "bolt_circle_diameters_mm": [104, 64],
+    "available_chainring_combinations": ["44/32/22T"],
     "compatible_chain": "Super Narrow HG for 9-speed",
     "rear_speeds": 9
   }

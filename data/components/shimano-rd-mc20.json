@@ -3,9 +3,7 @@
   "slug": "rd-mc20",
   "name": "Alivio rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc20"
-  ],
+  "groupset_ids": ["shimano-alivio-mc20"],
   "type": "rear-derailleur",
   "model_number": "RD-MC20",
   "weight_g": null,

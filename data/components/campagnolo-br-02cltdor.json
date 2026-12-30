@@ -3,9 +3,7 @@
   "slug": "br-02cltdor",
   "name": "Record OR cantilever brake model",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-or-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-or-8-speed"],
   "type": "brake-calipers",
   "model_number": "BR-02CLTDOR",
   "weight_g": null,

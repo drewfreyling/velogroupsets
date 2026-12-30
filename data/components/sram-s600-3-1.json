@@ -3,9 +3,7 @@
   "slug": "s600-3-1",
   "name": "S600 3.1 triple crankset",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x4-8-speed"
-  ],
+  "groupset_ids": ["sram-x4-8-speed"],
   "type": "crankset",
   "model_number": "S600 3.1",
   "weight_g": null,
@@ -21,15 +19,9 @@
   "specifications": {
     "front_speeds": 3,
     "rear_speeds": 8,
-    "available_rear_speeds": [
-      8,
-      9
-    ],
+    "available_rear_speeds": [8, 9],
     "crank_arm_material": "Forged aluminum",
-    "spindle_interfaces": [
-      "Square taper",
-      "PowerSpline"
-    ],
+    "spindle_interfaces": ["Square taper", "PowerSpline"],
     "configuration_reference_note": "The manufacturer assigns S600 3.1 to the X4 range and separately lists eight-/nine-speed chain compatibility. The exact weighed rings and spindle interface remain unselected; BCD is not inferred."
   }
 }

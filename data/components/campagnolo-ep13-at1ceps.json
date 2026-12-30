@@ -3,9 +3,7 @@
   "slug": "ep13-at1ceps",
   "name": "Athena EPS shifters pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-eps-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-athena-eps-11-speed"],
   "type": "shifters",
   "model_number": "EP13-AT1CEPS",
   "weight_g": 288,

@@ -8,12 +8,12 @@ This pass adds **21 components**, four with qualified weights, and fills the exi
 
 ## Missing model identities
 
-| Range | New component records | Main source |
-| --- | --- | --- |
-| XTR M900 | FC-M900; FD-M900 / FD-M901; FH-M900 / HB-M900-F; CS-M900-8 P / Q configurations; BB-UN91; BR-M900 | STI PDF 61 / printed 59; 1993 dealer 8–10 |
-| Deore LX M560 | FD-M560 / FD-M561; BR-M560 / BR-M561; FH-M560 / HB-M560-F; PD-M525 | STI PDF 10, 13, 15 / printed 9, 12, 14; 1993 dealer 26–28; 1994 dealer 23 |
-| Altus A10 | ST-AT10-X; FD-AT10-X / FD-AT11-X; FC-AT10-X | STI PDF 19 / printed 18 |
-| 105 SC | SL-1056 eight-speed shifter pair | STI PDF 56 / printed 54 |
+| Range         | New component records                                                                             | Main source                                                               |
+| ------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| XTR M900      | FC-M900; FD-M900 / FD-M901; FH-M900 / HB-M900-F; CS-M900-8 P / Q configurations; BB-UN91; BR-M900 | STI PDF 61 / printed 59; 1993 dealer 8–10                                 |
+| Deore LX M560 | FD-M560 / FD-M561; BR-M560 / BR-M561; FH-M560 / HB-M560-F; PD-M525                                | STI PDF 10, 13, 15 / printed 9, 12, 14; 1993 dealer 26–28; 1994 dealer 23 |
+| Altus A10     | ST-AT10-X; FD-AT10-X / FD-AT11-X; FC-AT10-X                                                       | STI PDF 19 / printed 18                                                   |
+| 105 SC        | SL-1056 eight-speed shifter pair                                                                  | STI PDF 56 / printed 54                                                   |
 
 **FD-M560 / FD-M561** are the exact later LX codes; they are not aliases for FD-M550. The XTR crank's actual **FC-M900** model stays separate from the later **FC-M900-A** and **FC-M900-ti** labels. Their weights and BCDs are not silently transferred between revisions. The new original FC-M900 reference retains an unknown BCD.
 
@@ -23,13 +23,13 @@ The A10-X front-drive sheet specifies **E50/40/30T**, a **steel** FC-AT10-X cran
 
 ## Five newly filled weight references
 
-| Exact model/configuration | Weight | Selected reference |
-| --- | ---: | --- |
-| FC-M900, 175 mm, 46/36/26T | 680 g | 1993 dealer 9; bottom bracket separately listed |
-| FD-M560, bottom route, 31.8 mm band | 121 g | 1994 dealer 23; corroborates the 1993 31.8 mm reference on 26 |
-| CS-M900-8, P-group eight-speed 12–32T | 316 g | 1995 dealer 17; includes spacers |
-| PD-M525, complete left/right pair | 478 g | 1995 dealer 17; also 1993 dealer 27 |
-| BB-UN51, 113 mm LL113 spindle | 316 g | 1995 dealer 16; also 1994 dealer 23 |
+| Exact model/configuration             | Weight | Selected reference                                            |
+| ------------------------------------- | -----: | ------------------------------------------------------------- |
+| FC-M900, 175 mm, 46/36/26T            |  680 g | 1993 dealer 9; bottom bracket separately listed               |
+| FD-M560, bottom route, 31.8 mm band   |  121 g | 1994 dealer 23; corroborates the 1993 31.8 mm reference on 26 |
+| CS-M900-8, P-group eight-speed 12–32T |  316 g | 1995 dealer 17; includes spacers                              |
+| PD-M525, complete left/right pair     |  478 g | 1995 dealer 17; also 1993 dealer 27                           |
+| BB-UN51, 113 mm LL113 spindle         |  316 g | 1995 dealer 16; also 1994 dealer 23                           |
 
 FC-M900's weight excludes the separately listed bottom bracket and identifies the actual 175 mm reference; a preferred 170 mm length is not invented. FD-M560's later table explicitly qualifies **bottom route** and **31.8 mm**. The FD-M561 top-route assembly remains unweighed. BB-UN51 retains its existing identity and spindle options, while identifying **113 mm** as the weighed reference. Different shell/thread options are not represented as a uniquely identified weighed shell.
 

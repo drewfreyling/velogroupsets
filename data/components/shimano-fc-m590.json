@@ -3,9 +3,7 @@
   "slug": "fc-m590",
   "name": "Deore crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m590"
-  ],
+  "groupset_ids": ["shimano-deore-m590"],
   "type": "crankset",
   "model_number": "FC-M590",
   "weight_g": null,
@@ -33,14 +31,8 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ],
-    "available_chainring_combinations": [
-      "44/32/22T",
-      "48/36/26T"
-    ],
+    "bolt_circle_diameters_mm": [104, 64],
+    "available_chainring_combinations": ["44/32/22T", "48/36/26T"],
     "chainline_mm": 50,
     "compatible_chain": "Super Narrow HG for 9-speed",
     "front_speeds": 3,

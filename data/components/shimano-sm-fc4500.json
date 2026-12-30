@@ -3,10 +3,7 @@
   "slug": "sm-fc4500",
   "name": "Tiagra HOLLOWTECH II bottom-bracket cup unit",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4500",
-    "shimano-sora-3400"
-  ],
+  "groupset_ids": ["shimano-tiagra-4500", "shimano-sora-3400"],
   "type": "bottom-bracket",
   "model_number": "SM-FC4500",
   "weight_g": null,
@@ -41,18 +38,9 @@
   "specifications": {
     "interface": "HOLLOWTECH II external bearing cups",
     "bottom_bracket_type": "Threaded external cups",
-    "available_shell_widths_mm": [
-      68,
-      70
-    ],
-    "available_thread_standards": [
-      "BSA",
-      "Italian"
-    ],
-    "assembly_options": [
-      "68 mm shell; BC 1.37 × 24 TPI",
-      "70 mm shell; M36 × 24 TPI"
-    ],
+    "available_shell_widths_mm": [68, 70],
+    "available_thread_standards": ["BSA", "Italian"],
+    "assembly_options": ["68 mm shell; BC 1.37 × 24 TPI", "70 mm shell; M36 × 24 TPI"],
     "installation_tool": "TL-FC32 / TL-FC36",
     "reference_cranksets": [
       "FC-4500",

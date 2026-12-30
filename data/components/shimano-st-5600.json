@@ -3,9 +3,7 @@
   "slug": "st-5600",
   "name": "105 ten-speed Dual Control lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5600"
-  ],
+  "groupset_ids": ["shimano-105-5600"],
   "type": "shifters",
   "model_number": "ST-5600",
   "weight_g": 500,
@@ -37,10 +35,7 @@
     "shift_outer_casing_lever": "SP41",
     "shift_outer_casing_rear_derailleur": "SP41 Sealed",
     "optical_gear_display": false,
-    "available_front_speeds": [
-      2,
-      3
-    ],
+    "available_front_speeds": [2, 3],
     "front_speed_reference_note": "The 2008 manufacturer handbook groups double/triple front-control variants under ST-5600. This record does not select the actual left-hand variant, so that family row supplies supported alternatives rather than an unconditional front-speed count."
   }
 }

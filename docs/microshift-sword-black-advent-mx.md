@@ -8,11 +8,11 @@ This batch adds **three groupsets, 21 components and 13 sourced weights**, and l
 
 ## Groupsets and dates
 
-| Range | Category | Start-year evidence |
-| --- | --- | --- |
-| Sword Black 9-speed | Gravel | The [manufacturer's Sword Black installation manual](https://www.microshift.com/wp-content/uploads/2024/06/RD011-005-SWORD-Black-Rear-Der-2x-and-1x-Installation-Manual.pdf), RD011-005, explicitly carries 2024; the 2025 catalogue spreads 19–20 name the range and its inventory |
-| ADVENT MX 10-speed | MTB | Documented 2026 catalogue availability, spread 8 / printed pp. 11–12 |
-| ADVENT MX 11-speed | MTB | Documented 2026 catalogue availability, spread 7 / printed pp. 9–10 |
+| Range               | Category | Start-year evidence                                                                                                                                                                                                                                                                 |
+| ------------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Sword Black 9-speed | Gravel   | The [manufacturer's Sword Black installation manual](https://www.microshift.com/wp-content/uploads/2024/06/RD011-005-SWORD-Black-Rear-Der-2x-and-1x-Installation-Manual.pdf), RD011-005, explicitly carries 2024; the 2025 catalogue spreads 19–20 name the range and its inventory |
+| ADVENT MX 10-speed  | MTB      | Documented 2026 catalogue availability, spread 8 / printed pp. 11–12                                                                                                                                                                                                                |
+| ADVENT MX 11-speed  | MTB      | Documented 2026 catalogue availability, spread 7 / printed pp. 9–10                                                                                                                                                                                                                 |
 
 These dates identify the reviewed manufacturer documentation, not exact launch dates. The [ADVENT MX range page](https://www.microshift.com/products/groups/advent-mx/) separately lists the 10- and 11-speed controls and cassettes and explicitly shares both rear derailleurs between the lineups. Compatibility with ADVENT X or Sword alone does not create membership in those older ranges.
 
@@ -20,18 +20,18 @@ These dates identify the reviewed manufacturer documentation, not exact launch d
 
 The model and weight table is on 2025 PDF spread 19 / printed pp. 33–34; crank and cassette references continue on spread 20 / printed pp. 35–36. The 2026 edition repeats the controls/derailleurs on spread 21.
 
-| Added record | Reference | Weight |
-| --- | --- | --- |
-| SB-G7900 | Complete 1×9 drop-bar pair: SB-G7900-L brake-only left + SB-G7900-R right shifter | Calculated 206 + 282 = 488 g |
-| SB-G7920 | Complete 2×9 pair: SB-G7920-2L + SB-G7900-R | Calculated 280 + 282 = 562 g |
-| RD-G7900M | Medium steel cage, 1×9/10, 37T total capacity, 42–48T largest-cog range | 344 g |
-| RD-G7920L | Long steel cage, 2×9/10, 45T total capacity, 34–38T largest-cog range | 348 g |
-| FD-G7920-F | Braze-on 2×9, 47 mm chainline, 17T capacity | 110 g |
-| FD-G7920-B | Clamp 2×9; actual weighed band diameter unresolved | Unknown |
-| FC-G7900-4070 | 170 mm, 40T, JIS square taper | Unknown |
-| FC-G7900-4270 | 170 mm, 42T, JIS square taper | Unknown |
-| FC-G7900-4670 | 170 mm, 46/29T, JIS square taper | Unknown |
-| FC-G7900-4870 | 170 mm, 48/31T, JIS square taper | Unknown |
+| Added record  | Reference                                                                         | Weight                       |
+| ------------- | --------------------------------------------------------------------------------- | ---------------------------- |
+| SB-G7900      | Complete 1×9 drop-bar pair: SB-G7900-L brake-only left + SB-G7900-R right shifter | Calculated 206 + 282 = 488 g |
+| SB-G7920      | Complete 2×9 pair: SB-G7920-2L + SB-G7900-R                                       | Calculated 280 + 282 = 562 g |
+| RD-G7900M     | Medium steel cage, 1×9/10, 37T total capacity, 42–48T largest-cog range           | 344 g                        |
+| RD-G7920L     | Long steel cage, 2×9/10, 45T total capacity, 34–38T largest-cog range             | 348 g                        |
+| FD-G7920-F    | Braze-on 2×9, 47 mm chainline, 17T capacity                                       | 110 g                        |
+| FD-G7920-B    | Clamp 2×9; actual weighed band diameter unresolved                                | Unknown                      |
+| FC-G7900-4070 | 170 mm, 40T, JIS square taper                                                     | Unknown                      |
+| FC-G7900-4270 | 170 mm, 42T, JIS square taper                                                     | Unknown                      |
+| FC-G7900-4670 | 170 mm, 46/29T, JIS square taper                                                  | Unknown                      |
+| FC-G7900-4870 | 170 mm, 48/31T, JIS square taper                                                  | Unknown                      |
 
 The controls use published side-weight sums with both model codes retained. Neither side is doubled. The brake-only left control is represented in the complete 1× pair, rather than receiving a standalone single-lever weight that violates the brake-lever pair rule.
 
@@ -45,29 +45,29 @@ Rear-derailleur smallest-sprocket and maximum front-difference limits remain nul
 
 The 2026 spreads 7–8 explicitly identify these components. Current manufacturer pages independently confirm shared rear-derailleur membership, 39T capacity, 48–50T largest-cog range, and the controls' right-hand configuration.
 
-| Added record | Reference | Weight |
-| --- | --- | --- |
-| RD-M7015M | Pro medium-cage clutch rear derailleur, shared 10/11-speed | 358 g |
-| RD-M7005M | Standard medium-cage clutch rear derailleur, shared 10/11-speed | 435 g |
-| SL-M7115-R | Single right-hand 1×11 trigger shifter | 119 g |
-| SL-M7005-R | Single right-hand 1×10 trigger shifter | 117 g |
-| CS-EH116 | 11-speed 11–50T HG cassette | 673 g |
-| CS-XD116 | 11-speed 11–50T XD cassette | 550 g |
-| CS-H104B | 10-speed 11–48T HG cassette | 662 g |
-| CS-EH106 | 10-speed 11–48T HG cassette | 682 g |
-| CS-H114 | 11-speed 11–50T HG cassette | Unknown: conflicting references |
-| CS-EG116 | 11-speed 11–50T HG cassette | Unknown: conflicting references |
-| CS-EG106 | 10-speed 11–48T HG cassette | Unknown: conflicting references |
+| Added record | Reference                                                       | Weight                          |
+| ------------ | --------------------------------------------------------------- | ------------------------------- |
+| RD-M7015M    | Pro medium-cage clutch rear derailleur, shared 10/11-speed      | 358 g                           |
+| RD-M7005M    | Standard medium-cage clutch rear derailleur, shared 10/11-speed | 435 g                           |
+| SL-M7115-R   | Single right-hand 1×11 trigger shifter                          | 119 g                           |
+| SL-M7005-R   | Single right-hand 1×10 trigger shifter                          | 117 g                           |
+| CS-EH116     | 11-speed 11–50T HG cassette                                     | 673 g                           |
+| CS-XD116     | 11-speed 11–50T XD cassette                                     | 550 g                           |
+| CS-H104B     | 10-speed 11–48T HG cassette                                     | 662 g                           |
+| CS-EH106     | 10-speed 11–48T HG cassette                                     | 682 g                           |
+| CS-H114      | 11-speed 11–50T HG cassette                                     | Unknown: conflicting references |
+| CS-EG116     | 11-speed 11–50T HG cassette                                     | Unknown: conflicting references |
+| CS-EG106     | 10-speed 11–48T HG cassette                                     | Unknown: conflicting references |
 
 Shifters use the explicit single-right-hand 1× exception and retain their actual rear speed; no left counterpart or pair total is invented. The cassette records retain exact tooth sequences and distinguish HG and XD fitments. Cassette lockring inclusion follows the project convention.
 
 ### Conflicting manufacturer figures
 
-| Model/configuration | 2026 catalogue | Other manufacturer reference | Decision |
-| --- | --- | --- | --- |
-| CS-H114 11–50T HG | 664 g | [Manufacturer store: 650 g](https://shop.microshift.com/products/advent-mx-h-series-11-speed-speedramp-cassette) | Null |
-| CS-EG116 11–50T HG | 497 g | [Manufacturer product page: 485 g](https://www.microshift.com/models/cs-eg116-11-50t/) | Null |
-| CS-EG106 11–48T HG | 417 g | [Manufacturer product page: 436 g](https://www.microshift.com/models/cs-eg106-11-48t/) | Null |
+| Model/configuration | 2026 catalogue | Other manufacturer reference                                                                                     | Decision |
+| ------------------- | -------------- | ---------------------------------------------------------------------------------------------------------------- | -------- |
+| CS-H114 11–50T HG   | 664 g          | [Manufacturer store: 650 g](https://shop.microshift.com/products/advent-mx-h-series-11-speed-speedramp-cassette) | Null     |
+| CS-EG116 11–50T HG  | 497 g          | [Manufacturer product page: 485 g](https://www.microshift.com/models/cs-eg116-11-50t/)                           | Null     |
+| CS-EG106 11–48T HG  | 417 g          | [Manufacturer product page: 436 g](https://www.microshift.com/models/cs-eg106-11-48t/)                           | Null     |
 
 No reviewed source identifies a different weighed configuration that explains these discrepancies. The generic range-page marketing figure is not substituted for a model-specific cassette weight. Both exact references are retained in each affected record.
 

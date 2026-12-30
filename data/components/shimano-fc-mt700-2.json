@@ -3,10 +3,7 @@
   "slug": "fc-mt700-2",
   "name": "Eleven-speed double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8000",
-    "shimano-deore-xt-di2-m8050"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8000", "shimano-deore-xt-di2-m8050"],
   "type": "crankset",
   "model_number": "FC-MT700-2",
   "weight_g": 735.4,
@@ -45,26 +42,14 @@
   ],
   "specifications": {
     "crank_length_mm": 175,
-    "chainrings_teeth": [
-      36,
-      26
-    ],
+    "chainrings_teeth": [36, 26],
     "includes_bottom_bracket": false,
     "front_speeds": 2,
     "rear_speeds": 11,
     "chain_line_mm": 48.8,
-    "bolt_circle_diameters_mm": [
-      96,
-      64
-    ],
-    "available_chainring_combinations": [
-      "36/26T",
-      "34/24T"
-    ],
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
+    "bolt_circle_diameters_mm": [96, 64],
+    "available_chainring_combinations": ["36/26T", "34/24T"],
+    "available_crank_lengths_mm": [170, 175],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "compatible_chain": "HG-X11",
     "q_factor_mm": 175

@@ -3,9 +3,7 @@
   "slug": "fc-7803",
   "name": "Dura-Ace crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7800"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7800"],
   "type": "crankset",
   "model_number": "FC-7803",
   "weight_g": null,
@@ -33,13 +31,8 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      130,
-      92
-    ],
-    "available_chainring_combinations": [
-      "52/39/30T"
-    ],
+    "bolt_circle_diameters_mm": [130, 92],
+    "available_chainring_combinations": ["52/39/30T"],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "compatible_chain": "Super Narrow HG for 10-speed",
     "front_speeds": 3,

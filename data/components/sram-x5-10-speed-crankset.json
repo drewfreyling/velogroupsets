@@ -3,9 +3,7 @@
   "slug": "x5-10-speed-crankset",
   "name": "X5 ten-speed crankset",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x5-10-speed"
-  ],
+  "groupset_ids": ["sram-x5-10-speed"],
   "type": "crankset",
   "model_number": "X5",
   "weight_g": null,
@@ -30,26 +28,10 @@
   ],
   "specifications": {
     "rear_speeds": 10,
-    "available_front_speeds": [
-      2,
-      3
-    ],
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
-    "available_chainring_combinations": [
-      "34/22T",
-      "36/22T",
-      "38/24T",
-      "39/26T",
-      "42/28T",
-      "44/33/22T"
-    ],
-    "spindle_interfaces": [
-      "GXP",
-      "BB30"
-    ],
+    "available_front_speeds": [2, 3],
+    "available_crank_lengths_mm": [170, 175],
+    "available_chainring_combinations": ["34/22T", "36/22T", "38/24T", "39/26T", "42/28T", "44/33/22T"],
+    "spindle_interfaces": ["GXP", "BB30"],
     "crank_arm_material": "AL-6061",
     "chainring_material": "AL-7075"
   }

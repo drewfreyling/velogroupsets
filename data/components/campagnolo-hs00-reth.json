@@ -3,10 +3,7 @@
   "slug": "hs00-reth",
   "name": "Record 1-inch threadless headset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-9-speed",
-    "campagnolo-record-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-9-speed", "campagnolo-record-10-speed"],
   "type": "headset",
   "model_number": "HS00-RETH",
   "weight_g": 110,

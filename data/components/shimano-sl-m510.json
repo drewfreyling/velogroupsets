@@ -3,9 +3,7 @@
   "slug": "sl-m510",
   "name": "SL-M510 control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510"
-  ],
+  "groupset_ids": ["shimano-deore-m510"],
   "type": "shifters",
   "model_number": "SL-M510",
   "weight_g": 270,

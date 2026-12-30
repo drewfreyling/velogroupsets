@@ -3,11 +3,7 @@
   "slug": "br-rx400",
   "name": "GRX hydraulic disc brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-rx400",
-    "shimano-grx-rx600",
-    "shimano-grx-rx610"
-  ],
+  "groupset_ids": ["shimano-grx-rx400", "shimano-grx-rx600", "shimano-grx-rx610"],
   "type": "disc-brake-caliper",
   "model_number": "BR-RX400",
   "weight_g": null,

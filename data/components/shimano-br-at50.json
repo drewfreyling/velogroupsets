@@ -3,9 +3,7 @@
   "slug": "br-at50",
   "name": "AT 50 front/rear cantilever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-at50"
-  ],
+  "groupset_ids": ["shimano-at50"],
   "type": "brake-calipers",
   "model_number": "BR-AT50",
   "weight_g": 336,

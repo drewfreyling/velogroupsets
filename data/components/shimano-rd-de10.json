@@ -3,9 +3,7 @@
   "slug": "rd-de10",
   "name": "Deore touring middle-cage rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-touring-de10"
-  ],
+  "groupset_ids": ["shimano-deore-touring-de10"],
   "type": "rear-derailleur",
   "model_number": "RD-DE10",
   "weight_g": 218,

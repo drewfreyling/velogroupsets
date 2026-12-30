@@ -3,9 +3,7 @@
   "slug": "fd-6600-g-f",
   "name": "Ultegra SL braze-on double front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-sl-6600"
-  ],
+  "groupset_ids": ["shimano-ultegra-sl-6600"],
   "type": "front-derailleur",
   "model_number": "FD-6600-G-F",
   "weight_g": 89,

@@ -3,10 +3,7 @@
   "slug": "br-m600",
   "name": "STX RC V-brake front/rear pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-rc",
-    "shimano-deore-lx-m560"
-  ],
+  "groupset_ids": ["shimano-stx-rc", "shimano-deore-lx-m560"],
   "type": "brake-calipers",
   "model_number": "BR-M600",
   "weight_g": null,

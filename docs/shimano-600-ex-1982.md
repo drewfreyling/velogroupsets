@@ -10,13 +10,13 @@ This review adds ten records to the existing **600 EX 6200** group and fills the
 
 The original specification and exploded assembly on **printed page 55 / PDF page 58** identify separate front and rear calipers:
 
-| Model | Position / basis | Weight | Reach / configuration |
-| --- | --- | --- | --- |
-| BR-6200 | Front | 159 g | CS-57 type, 43–57 mm |
-| BR-6200 | Rear | 157 g | CS-57 type, 43–57 mm |
-| BR-6210 | Front | 150 g | CS-49 type, 39–49 mm |
-| BR-6210 | Rear | 147 g | CS-49 type, 39–49 mm |
-| BL-6200 | Complete left/right pair | 209 g | Rubber covers explicitly included; 23.8 mm handlebar clamps |
+| Model   | Position / basis         | Weight | Reach / configuration                                       |
+| ------- | ------------------------ | ------ | ----------------------------------------------------------- |
+| BR-6200 | Front                    | 159 g  | CS-57 type, 43–57 mm                                        |
+| BR-6200 | Rear                     | 157 g  | CS-57 type, 43–57 mm                                        |
+| BR-6210 | Front                    | 150 g  | CS-49 type, 39–49 mm                                        |
+| BR-6210 | Rear                     | 147 g  | CS-49 type, 39–49 mm                                        |
+| BL-6200 | Complete left/right pair | 209 g  | Rubber covers explicitly included; 23.8 mm handlebar clamps |
 
 The caliper figures describe complete factory assemblies with NBM brake shoes and pivot/mounting bolts. Both the period catalogue and manufacturer drawings show the complete shoe and bolt assemblies. Optional sunken pivot bolts are listed separately; the weighed mounting-bolt/nut variant is not specified, and that limitation is retained. Since the 29 November 2026 model consolidation, the four position references live in two model records, BR-6200 and BR-6210. Each retains its original weight, description and sources; no manufacturer suffix is invented. Front/rear weights are not divided, doubled or combined into an additional pair record.
 
@@ -30,15 +30,15 @@ The later service-drawing revision dates are not used as introduction dates or a
 
 ## Other missing components and specifications
 
-| Model | Record / result | Original page, printed / PDF |
-| --- | --- | --- |
-| HP-6200 | New complete threaded headset; manufacturer-listed 150 g, labyrinth seals; weighed thread variant unspecified | 57 / 60 |
-| SL-6200 | New complete left/right friction downtube shifter pair, band mount; weight unknown | 52 / 55 |
-| SL-6210 | New complete left/right friction downtube shifter pair, braze-on A mount; weight unknown | 52 / 55 |
-| BB-6200 | New square-taper bottom bracket, 116 mm spindle; weight unknown | 54 / 57 |
-| BB-6210 | New square-taper bottom bracket, 119 mm spindle; weight unknown | 54 / 57 |
-| FD-6200 | Existing record gains 112 g for the identified 1⅛-inch clamp, plus 14T capacity | 51 / 54 |
-| RD-6200 | Existing short-cage record gains 28T total capacity, 28T maximum sprocket and 13T maximum front difference; retains its 190 g weight | 50 / 53 |
+| Model   | Record / result                                                                                                                      | Original page, printed / PDF |
+| ------- | ------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------- |
+| HP-6200 | New complete threaded headset; manufacturer-listed 150 g, labyrinth seals; weighed thread variant unspecified                        | 57 / 60                      |
+| SL-6200 | New complete left/right friction downtube shifter pair, band mount; weight unknown                                                   | 52 / 55                      |
+| SL-6210 | New complete left/right friction downtube shifter pair, braze-on A mount; weight unknown                                             | 52 / 55                      |
+| BB-6200 | New square-taper bottom bracket, 116 mm spindle; weight unknown                                                                      | 54 / 57                      |
+| BB-6210 | New square-taper bottom bracket, 119 mm spindle; weight unknown                                                                      | 54 / 57                      |
+| FD-6200 | Existing record gains 112 g for the identified 1⅛-inch clamp, plus 14T capacity                                                      | 51 / 54                      |
+| RD-6200 | Existing short-cage record gains 28T total capacity, 28T maximum sprocket and 13T maximum front difference; retains its 190 g weight | 50 / 53                      |
 
 FD-6200's clamp is specified in inches in both the table and the clamp assembly listing. The record retains 1.125 inches and its exact conversion, 28.575 mm; this is a unit conversion, not an additional measurement. Its existing Shimano-hosted primary drawing is preserved. RD-6200's smallest-sprocket field remains null because this page does not state it; the short-cage weight is not transferred to RD-6210.
 

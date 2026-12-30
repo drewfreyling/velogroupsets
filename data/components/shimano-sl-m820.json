@@ -3,9 +3,7 @@
   "slug": "sl-m820",
   "name": "SL-M820 right-hand trigger shifter",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m820"
-  ],
+  "groupset_ids": ["shimano-saint-m820"],
   "type": "shifters",
   "model_number": "SL-M820",
   "weight_g": 123,

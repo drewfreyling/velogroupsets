@@ -3,9 +3,7 @@
   "slug": "sl-bs79",
   "name": "Dura-Ace shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7900"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7900"],
   "type": "shifters",
   "model_number": "SL-BS79",
   "weight_g": 153,
@@ -39,10 +37,7 @@
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "front_speeds": [
-      2,
-      3
-    ],
+    "front_speeds": [2, 3],
     "rear_speeds": 10,
     "control_type": "Bar end shifter",
     "optical_gear_display": false,

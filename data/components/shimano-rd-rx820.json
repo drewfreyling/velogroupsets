@@ -3,10 +3,7 @@
   "slug": "rd-rx820",
   "name": "GRX 2×12-speed mechanical rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-rx820",
-    "shimano-grx-rx610"
-  ],
+  "groupset_ids": ["shimano-grx-rx820", "shimano-grx-rx610"],
   "type": "rear-derailleur",
   "model_number": "RD-RX820",
   "weight_g": 270,

@@ -3,10 +3,7 @@
   "slug": "sm-bb6700",
   "name": "Ultegra HOLLOWTECH II bottom-bracket cup unit",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6700",
-    "shimano-ultegra-di2-6770"
-  ],
+  "groupset_ids": ["shimano-ultegra-6700", "shimano-ultegra-di2-6770"],
   "type": "bottom-bracket",
   "model_number": "SM-BB6700",
   "weight_g": 89,
@@ -36,23 +33,9 @@
   "specifications": {
     "interface": "HOLLOWTECH II external bearing cups",
     "bottom_bracket_type": "Threaded external cups",
-    "available_shell_widths_mm": [
-      68,
-      70
-    ],
-    "available_thread_standards": [
-      "BSA",
-      "Italian"
-    ],
-    "assembly_options": [
-      "68 mm shell; BC 1.37",
-      "70 mm shell; M36"
-    ],
-    "reference_cranksets": [
-      "FC-6700",
-      "FC-6703",
-      "FC-6750",
-      "FC-CX70"
-    ]
+    "available_shell_widths_mm": [68, 70],
+    "available_thread_standards": ["BSA", "Italian"],
+    "assembly_options": ["68 mm shell; BC 1.37", "70 mm shell; M36"],
+    "reference_cranksets": ["FC-6700", "FC-6703", "FC-6750", "FC-CX70"]
   }
 }

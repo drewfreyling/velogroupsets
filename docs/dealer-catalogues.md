@@ -90,16 +90,16 @@ These are original manufacturer publications, including consumer catalogues and 
 
 ## Sources reviewed
 
-| Publication | Useful pages and outcome |
-| --- | --- |
-| [Shimano 1993 catalogue](https://www.charlie-taylor.net/bikes/library/shimano/1993/000.htm), published September 1992 | Road chart pages 51–52 cross-check the earlier road ranges; no new model identity or weight is inferred from its group names |
-| [Shimano 1998 catalogue](https://www.charlie-taylor.net/bikes/library/shimano/1998/00.htm), published December 1997 | Page [54](https://www.charlie-taylor.net/bikes/library/shimano/1998/large/98Shimano53-54.jpg): explicit pedal-pair weights; page [58](https://www.charlie-taylor.net/bikes/library/shimano/1998/large/98Shimano57-58.jpg): RX100 SS/GS limits |
-| [Shimano 1999 catalogue](https://www.charlie-taylor.net/bikes/library/shimano/1999/00.htm), published November 1998 | Page [54](https://www.charlie-taylor.net/bikes/library/shimano/1999/large/99Shimano53-54.jpg): FC-7700's configuration-specific crank weight |
-| [Shimano 2001 catalogue](https://www.charlie-taylor.net/bikes/library/shimano/2001/01.htm), published August 2000 | Pages [34](https://www.charlie-taylor.net/bikes/library/shimano/2001/large/01Shimano34-35.jpg), [64–65](https://www.charlie-taylor.net/bikes/library/shimano/2001/large/01Shimano64-65.jpg) and [66](https://www.charlie-taylor.net/bikes/library/shimano/2001/large/01Shimano66-67.jpg): Tiagra and Dura-Ace reference weights |
-| [Shimano 2006 specification handbook](https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=92) | Pages 92–93: exact SS/GS columns for Tiagra 4400 and Sora 3300, plus 2200 and A050 |
-| [Shimano 2008 specification handbook](https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=97) | Pages 97–98: Tiagra 4500 and Sora 3400 cage-specific limits |
-| [SRAM 2010 Technical Manual](https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=6) | Printed/PDF page 6: original ten-speed RED reference limits; a manufacturer-hosted copy is available, so the retailer mirror is unnecessary |
-| [Campagnolo 2015 Product Catalogue](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2015_Campagnolo%20product%20catalogue.pdf) | Printed pages 122–136 (PDF pages 32–39): rear weights, Chorus EPS capacity, front tooth limits and cage dimensions; assembly codes are cross-checked against the existing original Campagnolo parts-code table |
+| Publication                                                                                                                                               | Useful pages and outcome                                                                                                                                                                                                                                                                                                        |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Shimano 1993 catalogue](https://www.charlie-taylor.net/bikes/library/shimano/1993/000.htm), published September 1992                                     | Road chart pages 51–52 cross-check the earlier road ranges; no new model identity or weight is inferred from its group names                                                                                                                                                                                                    |
+| [Shimano 1998 catalogue](https://www.charlie-taylor.net/bikes/library/shimano/1998/00.htm), published December 1997                                       | Page [54](https://www.charlie-taylor.net/bikes/library/shimano/1998/large/98Shimano53-54.jpg): explicit pedal-pair weights; page [58](https://www.charlie-taylor.net/bikes/library/shimano/1998/large/98Shimano57-58.jpg): RX100 SS/GS limits                                                                                   |
+| [Shimano 1999 catalogue](https://www.charlie-taylor.net/bikes/library/shimano/1999/00.htm), published November 1998                                       | Page [54](https://www.charlie-taylor.net/bikes/library/shimano/1999/large/99Shimano53-54.jpg): FC-7700's configuration-specific crank weight                                                                                                                                                                                    |
+| [Shimano 2001 catalogue](https://www.charlie-taylor.net/bikes/library/shimano/2001/01.htm), published August 2000                                         | Pages [34](https://www.charlie-taylor.net/bikes/library/shimano/2001/large/01Shimano34-35.jpg), [64–65](https://www.charlie-taylor.net/bikes/library/shimano/2001/large/01Shimano64-65.jpg) and [66](https://www.charlie-taylor.net/bikes/library/shimano/2001/large/01Shimano66-67.jpg): Tiagra and Dura-Ace reference weights |
+| [Shimano 2006 specification handbook](https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=92)                                | Pages 92–93: exact SS/GS columns for Tiagra 4400 and Sora 3300, plus 2200 and A050                                                                                                                                                                                                                                              |
+| [Shimano 2008 specification handbook](https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=97)                                | Pages 97–98: Tiagra 4500 and Sora 3400 cage-specific limits                                                                                                                                                                                                                                                                     |
+| [SRAM 2010 Technical Manual](https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=6) | Printed/PDF page 6: original ten-speed RED reference limits; a manufacturer-hosted copy is available, so the retailer mirror is unnecessary                                                                                                                                                                                     |
+| [Campagnolo 2015 Product Catalogue](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2015_Campagnolo%20product%20catalogue.pdf)     | Printed pages 122–136 (PDF pages 32–39): rear weights, Chorus EPS capacity, front tooth limits and cage dimensions; assembly codes are cross-checked against the existing original Campagnolo parts-code table                                                                                                                  |
 
 The Charlie Taylor archive's page viewer displays small scans; its public `large/` images give the readable originals linked above. The existing manufacturer/approved-archive technical documents remain unchanged. These supporting citations do not widen the technical-document archive exception.
 
@@ -107,24 +107,24 @@ The Charlie Taylor archive's page viewer displays small scans; its public `large
 
 All are manufacturer-listed figures, not new contributor measurements. The precise reference configuration is retained in each record.
 
-| Model | Weight | Reference configuration | Source page |
-| --- | --- | --- | --- |
-| RD-4400-GS | 280 g | Long-cage nine-speed triple reference | Shimano 2001, 34 |
-| ST-4400 | 490 g | Complete left/right nine-speed shift/brake lever pair | Shimano 2001, 34 |
-| CS-HG50-9 | 270 g | Nine-speed, 12–23T | Shimano 2001, 34 |
-| FC-4400 | 776 g | 170 mm, 52/39T, excluding the separately listed bottom bracket | Shimano 2001, 34 |
-| RD-7700 | 195 g | Short-cage nine-speed reference | Shimano 2001, 64 |
-| CS-7700 | 159.5 g | Nine-speed, 12–23T | Shimano 2001, 66 |
-| HP-7410 | 101 g | One-inch BC 1 inch × 24 tpi threaded headset | Shimano 2001, 66 |
-| FC-7700 | 599 g | **175 mm**, 53/39T, excluding the separately listed bottom bracket | Shimano 1999, 54 |
-| PD-7700 | 298 g | Left/right SPD-R pedal pair | Shimano 1998, 54 |
-| PD-7410 | 313 g | Left/right SPD road pedal pair | Shimano 1998, 54 |
-| RD15-SR1 | 166 g | Super Record mechanical eleven-speed Embrace generation | Campagnolo 2015, 128 |
-| RD15-RE1 | 170 g | Record mechanical eleven-speed Embrace generation | Campagnolo 2015, 130 |
-| RD15-CH1 | 183 g | Chorus mechanical eleven-speed Embrace generation | Campagnolo 2015, 132 |
-| RD12-SR1EPS | 198 g | Super Record EPS eleven-speed, 55 mm pulley-centre distance | Campagnolo 2015, 122 |
-| RD12-RE1EPS | 203 g | Record EPS eleven-speed, 55 mm pulley-centre distance | Campagnolo 2015, 124 |
-| RD15-CH1EPS | 225 g | Chorus EPS eleven-speed, 55 mm pulley-centre distance | Campagnolo 2015, 126 |
+| Model       | Weight  | Reference configuration                                            | Source page          |
+| ----------- | ------- | ------------------------------------------------------------------ | -------------------- |
+| RD-4400-GS  | 280 g   | Long-cage nine-speed triple reference                              | Shimano 2001, 34     |
+| ST-4400     | 490 g   | Complete left/right nine-speed shift/brake lever pair              | Shimano 2001, 34     |
+| CS-HG50-9   | 270 g   | Nine-speed, 12–23T                                                 | Shimano 2001, 34     |
+| FC-4400     | 776 g   | 170 mm, 52/39T, excluding the separately listed bottom bracket     | Shimano 2001, 34     |
+| RD-7700     | 195 g   | Short-cage nine-speed reference                                    | Shimano 2001, 64     |
+| CS-7700     | 159.5 g | Nine-speed, 12–23T                                                 | Shimano 2001, 66     |
+| HP-7410     | 101 g   | One-inch BC 1 inch × 24 tpi threaded headset                       | Shimano 2001, 66     |
+| FC-7700     | 599 g   | **175 mm**, 53/39T, excluding the separately listed bottom bracket | Shimano 1999, 54     |
+| PD-7700     | 298 g   | Left/right SPD-R pedal pair                                        | Shimano 1998, 54     |
+| PD-7410     | 313 g   | Left/right SPD road pedal pair                                     | Shimano 1998, 54     |
+| RD15-SR1    | 166 g   | Super Record mechanical eleven-speed Embrace generation            | Campagnolo 2015, 128 |
+| RD15-RE1    | 170 g   | Record mechanical eleven-speed Embrace generation                  | Campagnolo 2015, 130 |
+| RD15-CH1    | 183 g   | Chorus mechanical eleven-speed Embrace generation                  | Campagnolo 2015, 132 |
+| RD12-SR1EPS | 198 g   | Super Record EPS eleven-speed, 55 mm pulley-centre distance        | Campagnolo 2015, 122 |
+| RD12-RE1EPS | 203 g   | Record EPS eleven-speed, 55 mm pulley-centre distance              | Campagnolo 2015, 124 |
+| RD15-CH1EPS | 225 g   | Chorus EPS eleven-speed, 55 mm pulley-centre distance              | Campagnolo 2015, 126 |
 
 The Campagnolo catalogue calls its weights averages for the lightest available specification. The six selected rear rows have no alternative cage/finish options in their respective table rows; the exact generation and existing assembly-code evidence are preserved. These figures do not describe earlier components with the same group name. The pedal publication explicitly says “pair”; cleat and additional hardware inclusions are not invented.
 
@@ -134,21 +134,21 @@ The FC-7700 figure is for **175 mm**, not 170 mm. The [guidelines](weights-guide
 
 All four columns are stated by the source; none is calculated from cage appearance or cassette/chainring arithmetic. The table below uses total capacity, largest sprocket, smallest sprocket and front tooth difference in that order.
 
-| Model | Total | Largest | Smallest | Front difference | Source |
-| --- | --- | --- | --- | --- | --- |
-| RD-4400-SS | 29T | 27T | 11T | 14T | Shimano 2006, 92 |
-| RD-4400-GS | 37T | 27T | 11T | 22T | Shimano 2006, 92 |
-| RD-3300-SS | 29T | 27T | 11T | 14T | Shimano 2006, 92 |
-| RD-3300-GS | 37T | 27T | 11T | 22T | Shimano 2006, 93 |
-| RD-2200 | 35T | 26T | 11T | 22T | Shimano 2006, 93 |
-| RD-A050 | 29T | 28T | 13T | 14T | Shimano 2006, 93 |
-| RD-4500-SS | 31T | 27T | 11T | 16T | Shimano 2008, 97 |
-| RD-4500-GS | 37T | 27T | 11T | 22T | Shimano 2008, 98 |
-| RD-3400-SS | 31T | 27T | 11T | 16T | Shimano 2008, 98 |
-| RD-3400-GS | 37T | 27T | 11T | 22T | Shimano 2008, 98 |
-| RD-A551-SS | 28T | 28T | 12T | 13T | Shimano 1998, 58 |
-| RD-RED-A1 | 33T | 28T | 11T | 16T | SRAM 2010, 6; identity from the existing 2008–2011 RED parts reference |
-| RD15-CH1EPS | 33T | Unknown | Unknown | Unknown | Campagnolo 2015, 126 |
+| Model       | Total | Largest | Smallest | Front difference | Source                                                                 |
+| ----------- | ----- | ------- | -------- | ---------------- | ---------------------------------------------------------------------- |
+| RD-4400-SS  | 29T   | 27T     | 11T      | 14T              | Shimano 2006, 92                                                       |
+| RD-4400-GS  | 37T   | 27T     | 11T      | 22T              | Shimano 2006, 92                                                       |
+| RD-3300-SS  | 29T   | 27T     | 11T      | 14T              | Shimano 2006, 92                                                       |
+| RD-3300-GS  | 37T   | 27T     | 11T      | 22T              | Shimano 2006, 93                                                       |
+| RD-2200     | 35T   | 26T     | 11T      | 22T              | Shimano 2006, 93                                                       |
+| RD-A050     | 29T   | 28T     | 13T      | 14T              | Shimano 2006, 93                                                       |
+| RD-4500-SS  | 31T   | 27T     | 11T      | 16T              | Shimano 2008, 97                                                       |
+| RD-4500-GS  | 37T   | 27T     | 11T      | 22T              | Shimano 2008, 98                                                       |
+| RD-3400-SS  | 31T   | 27T     | 11T      | 16T              | Shimano 2008, 98                                                       |
+| RD-3400-GS  | 37T   | 27T     | 11T      | 22T              | Shimano 2008, 98                                                       |
+| RD-A551-SS  | 28T   | 28T     | 12T      | 13T              | Shimano 1998, 58                                                       |
+| RD-RED-A1   | 33T   | 28T     | 11T      | 16T              | SRAM 2010, 6; identity from the existing 2008–2011 RED parts reference |
+| RD15-CH1EPS | 33T   | Unknown | Unknown  | Unknown          | Campagnolo 2015, 126                                                   |
 
 The SRAM row describes the original RED ten-speed assembly, not RED B1, RED 22 or eTap. The Force/Rival columns in the same manual establish a **2010 standard reference**, but the current Force/Rival Model IDs also combine later mid-cage WiFLi options. Their generic scalar limits remain unknown rather than being restricted to the 2010 column without a separate variant identity.
 

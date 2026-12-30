@@ -3,9 +3,7 @@
   "slug": "fh-ct90-7s",
   "name": "Altus C90 7-speed rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-c90"
-  ],
+  "groupset_ids": ["shimano-altus-c90"],
   "type": "rear-hub",
   "model_number": "FH-CT90-7S",
   "weight_g": null,

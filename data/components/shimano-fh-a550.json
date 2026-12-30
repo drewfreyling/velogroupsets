@@ -3,9 +3,7 @@
   "slug": "fh-a550",
   "name": "RX100 seven-speed rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rx100-a550"
-  ],
+  "groupset_ids": ["shimano-rx100-a550"],
   "type": "rear-hub",
   "model_number": "FH-A550",
   "weight_g": null,

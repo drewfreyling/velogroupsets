@@ -3,9 +3,7 @@
   "slug": "fc-m340",
   "name": "Acera crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-acera-m340"
-  ],
+  "groupset_ids": ["shimano-acera-m340"],
   "type": "crankset",
   "model_number": "FC-M340",
   "weight_g": null,
@@ -33,9 +31,6 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ]
+    "bolt_circle_diameters_mm": [104, 64]
   }
 }

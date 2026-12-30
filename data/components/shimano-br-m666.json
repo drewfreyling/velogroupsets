@@ -3,9 +3,7 @@
   "slug": "br-m666",
   "name": "SLX post-mount hydraulic disc-brake caliper pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m660"
-  ],
+  "groupset_ids": ["shimano-slx-m660"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M666",
   "weight_g": 260,

@@ -3,10 +3,7 @@
   "slug": "cn-6800",
   "name": "Ultegra eleven-speed chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6800",
-    "shimano-ultegra-di2-6870"
-  ],
+  "groupset_ids": ["shimano-ultegra-6800", "shimano-ultegra-di2-6870"],
   "type": "chain",
   "model_number": "CN-6800",
   "weight_g": 253,

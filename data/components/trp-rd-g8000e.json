@@ -3,9 +3,7 @@
   "slug": "rd-g8000e",
   "name": "VISTAR gravel electronic rear derailleur",
   "manufacturer_id": "trp",
-  "groupset_ids": [
-    "trp-vistar-gravel"
-  ],
+  "groupset_ids": ["trp-vistar-gravel"],
   "type": "rear-derailleur",
   "model_number": "RD-G8000E",
   "weight_g": 378,

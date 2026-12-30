@@ -3,9 +3,7 @@
   "slug": "fd-m6020-d",
   "name": "Deore front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m6000"
-  ],
+  "groupset_ids": ["shimano-deore-m6000"],
   "type": "front-derailleur",
   "model_number": "FD-M6020-D",
   "weight_g": null,
@@ -39,16 +37,10 @@
     "maximum_front_difference_teeth": 10,
     "swing_type": "Side swing",
     "chain_compatibility": "HG-X 10-speed",
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
+    "chainstay_angle_range_degrees": [66, 69],
     "maximum_chainring_teeth": 38,
     "cable_route": "Front pull",
-    "available_chainlines_mm": [
-      48.8,
-      51.8
-    ],
+    "available_chainlines_mm": [48.8, 51.8],
     "chainline_note": "The 48.8/51.8 mm entry carries the manufacturer qualification for a special crankset with its chainline 3 mm outboard.",
     "mount": "Direct mount"
   }

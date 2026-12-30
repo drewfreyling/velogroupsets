@@ -3,9 +3,7 @@
   "slug": "hb-6120-f",
   "name": "600 large-flange front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-original"
-  ],
+  "groupset_ids": ["shimano-600-original"],
   "type": "front-hub",
   "model_number": "HB-6120",
   "weight_g": null,

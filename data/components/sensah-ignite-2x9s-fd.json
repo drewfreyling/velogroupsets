@@ -3,9 +3,7 @@
   "slug": "ignite-2x9s-fd",
   "name": "IGNITE double front derailleur",
   "manufacturer_id": "sensah",
-  "groupset_ids": [
-    "sensah-ignite-9s"
-  ],
+  "groupset_ids": ["sensah-ignite-9s"],
   "type": "front-derailleur",
   "model_number": "IGNITE 2X9S FD",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "fc-m580",
   "name": "Deore LX crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m580"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m580"],
   "type": "crankset",
   "model_number": "FC-M580",
   "weight_g": null,
@@ -38,13 +36,8 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ],
-    "available_chainring_combinations": [
-      "44/32/22T"
-    ],
+    "bolt_circle_diameters_mm": [104, 64],
+    "available_chainring_combinations": ["44/32/22T"],
     "compatible_chain": "Super Narrow HG for 9-speed",
     "front_speeds": 3,
     "rear_speeds": 9

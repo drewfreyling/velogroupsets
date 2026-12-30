@@ -3,9 +3,7 @@
   "slug": "sl-m8000",
   "name": "SL-M8000 control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8000"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8000"],
   "type": "shifters",
   "model_number": "SL-M8000",
   "weight_g": 244,
@@ -39,20 +37,14 @@
     "right_model": "SL-M8000-R",
     "left_weight_g": 117,
     "right_weight_g": 127,
-    "front_speeds": [
-      2,
-      3
-    ],
+    "front_speeds": [2, 3],
     "rear_speeds": 11,
     "control_type": "RAPIDFIRE PLUS",
     "mounting_system": "Band clamp",
     "bracket_material": "Aluminum",
     "shift_outer_casing_lever": "OT-SP41",
     "shift_main_lever_material": "Aluminum",
-    "optical_gear_display_options": [
-      "With (removable)",
-      "Without"
-    ],
+    "optical_gear_display_options": ["With (removable)", "Without"],
     "shift_release_lever_material": "Steel+GFRP",
     "shift_cable_adjustable": true,
     "clamp_bolt_material": "Stainless steel",

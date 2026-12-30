@@ -12,11 +12,11 @@ This follow-up adds **five components, three with qualified weights**, and fills
 
 ## Three BB-UN71 configurations
 
-| Actual model | Spindle | Weight | Direct manufacturer reference | Membership |
-| --- | --- | --- | --- | --- |
-| BB-UN71 | 107 mm | 272 g | Dealer page 61, “BB-UN71 / 107 mm” | 105 SC 1055 |
-| BB-UN71 | 115 mm | 272 g | Dealer page 55, “272 g (115 mm)” | 600 Ultegra 6400 |
-| BB-UN71 | 122.5 mm | 280 g | Dealer page 15, “280 g (122.5 mm)” | Deore XT M730 |
+| Actual model | Spindle  | Weight | Direct manufacturer reference      | Membership       |
+| ------------ | -------- | ------ | ---------------------------------- | ---------------- |
+| BB-UN71      | 107 mm   | 272 g  | Dealer page 61, “BB-UN71 / 107 mm” | 105 SC 1055      |
+| BB-UN71      | 115 mm   | 272 g  | Dealer page 55, “272 g (115 mm)”   | 600 Ultegra 6400 |
+| BB-UN71      | 122.5 mm | 280 g  | Dealer page 15, “280 g (122.5 mm)” | Deore XT M730    |
 
 All are square-taper bottom-bracket assembly references with the exact weighed spindle length. Each has a distinct configuration ID/slug while retaining the actual manufacturer model number **BB-UN71**. Other spindle lengths do not inherit these weights. Thread/shell alternatives are not presented as a uniquely identified weighed shell configuration, and additional memberships are not inferred solely from compatibility.
 

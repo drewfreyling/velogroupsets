@@ -3,9 +3,7 @@
   "slug": "d600-am",
   "name": "Athena pedal pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-d000a"
-  ],
+  "groupset_ids": ["campagnolo-athena-d000a"],
   "type": "pedals",
   "model_number": "D600-AM",
   "weight_g": null,

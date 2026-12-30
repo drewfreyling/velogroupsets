@@ -2,11 +2,11 @@
 
 Reviewed on **29 November 2026**. Three previously missing revision-specific cassettes gain manufacturer-listed weights. The evidence is SRAM's exact-model service specification, rather than a retailer weight or a figure transferred from another revision. Existing component records remain unchanged.
 
-| Component | Reference configuration | Weight | Manufacturer source |
-| --- | --- | ---: | --- |
-| [CS-XG-1299-A1](../data/components/sram-cs-xg-1299-a1.json) | Twelve-speed, 10–50T, gold, XD | 357 g | [SRAM A1 service specifications](https://www.sram.com/en/service/models/cs-xg-1299-a1) |
-| [CS-XG-1295-A1](../data/components/sram-cs-xg-1295-a1.json) | Twelve-speed, 10–50T, black, XD | 357 g | [SRAM A1 service specifications](https://www.sram.com/en/service/models/cs-xg-1295-a1) |
-| [CS-XG-1295-B1](../data/components/sram-cs-xg-1295-b1.json) | Twelve-speed, 10–52T, black, XD | 350 g | [SRAM B1 service specifications](https://www.sram.com/en/service/models/cs-xg-1295-b1) |
+| Component                                                   | Reference configuration         | Weight | Manufacturer source                                                                    |
+| ----------------------------------------------------------- | ------------------------------- | -----: | -------------------------------------------------------------------------------------- |
+| [CS-XG-1299-A1](../data/components/sram-cs-xg-1299-a1.json) | Twelve-speed, 10–50T, gold, XD  |  357 g | [SRAM A1 service specifications](https://www.sram.com/en/service/models/cs-xg-1299-a1) |
+| [CS-XG-1295-A1](../data/components/sram-cs-xg-1295-a1.json) | Twelve-speed, 10–50T, black, XD |  357 g | [SRAM A1 service specifications](https://www.sram.com/en/service/models/cs-xg-1295-a1) |
+| [CS-XG-1295-B1](../data/components/sram-cs-xg-1295-b1.json) | Twelve-speed, 10–52T, black, XD |  350 g | [SRAM B1 service specifications](https://www.sram.com/en/service/models/cs-xg-1295-b1) |
 
 ## Identity, gearing and range placement
 

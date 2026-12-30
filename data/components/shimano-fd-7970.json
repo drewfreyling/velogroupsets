@@ -3,9 +3,7 @@
   "slug": "fd-7970",
   "name": "Dura-Ace front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-di2-7970"
-  ],
+  "groupset_ids": ["shimano-dura-ace-di2-7970"],
   "type": "front-derailleur",
   "model_number": "FD-7970",
   "weight_g": 124,

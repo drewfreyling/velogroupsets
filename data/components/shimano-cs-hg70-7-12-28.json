@@ -3,9 +3,7 @@
   "slug": "cs-hg70-7-12-28",
   "name": "Exage ES 7-speed 12–28T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-es-m520"
-  ],
+  "groupset_ids": ["shimano-exage-es-m520"],
   "type": "cassette",
   "model_number": "CS-HG70-7",
   "weight_g": 309,
@@ -31,14 +29,6 @@
     "rear_speeds": 7,
     "sprocket_range": "12–28T",
     "cassette_group": "E",
-    "sprockets_teeth": [
-      12,
-      14,
-      16,
-      18,
-      21,
-      24,
-      28
-    ]
+    "sprockets_teeth": [12, 14, 16, 18, 21, 24, 28]
   }
 }

@@ -3,9 +3,7 @@
   "slug": "pd-ad10",
   "name": "Adamas AX pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-adamas-ax"
-  ],
+  "groupset_ids": ["shimano-adamas-ax"],
   "type": "pedals",
   "model_number": "PD-AD10",
   "weight_g": null,

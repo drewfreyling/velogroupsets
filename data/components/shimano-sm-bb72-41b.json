@@ -55,9 +55,7 @@
     "interface": "HOLLOWTECH II",
     "bottom_bracket_type": "Press fit",
     "adapter_material": "Resin",
-    "available_shell_widths_mm": [
-      86.5
-    ],
+    "available_shell_widths_mm": [86.5],
     "bearing_type": "Small ball bearings"
   }
 }

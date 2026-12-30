@@ -3,9 +3,7 @@
   "slug": "x9-rear-hub",
   "name": "X9 six-bolt rear hub",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x9-10-speed"
-  ],
+  "groupset_ids": ["sram-x9-10-speed"],
   "type": "rear-hub",
   "model_number": "HU-X9-A1",
   "weight_g": null,
@@ -30,10 +28,7 @@
   "specifications": {
     "rotor_mount": "6-bolt",
     "spoke_holes": 32,
-    "axle_type_options": [
-      "135 mm quick release",
-      "142×12 mm through axle"
-    ]
+    "axle_type_options": ["135 mm quick release", "142×12 mm through axle"]
   },
   "weight_excludes_skewers": true
 }

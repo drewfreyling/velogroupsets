@@ -3,9 +3,7 @@
   "slug": "st-mc10",
   "name": "Alivio 3×7 combined shift/brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc10"
-  ],
+  "groupset_ids": ["shimano-alivio-mc10"],
   "type": "shifters",
   "model_number": "ST-MC10",
   "weight_g": 415,

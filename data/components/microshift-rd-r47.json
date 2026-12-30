@@ -3,9 +3,7 @@
   "slug": "rd-r47",
   "name": "R10 rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-r10"
-  ],
+  "groupset_ids": ["microshift-r10"],
   "type": "rear-derailleur",
   "model_number": "RD-R47",
   "weight_g": 226,
@@ -40,10 +38,7 @@
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": null,
     "compatibility": "Shimano road; compatibility does not imply Shimano groupset membership",
-    "compatible_rear_speeds": [
-      9,
-      10
-    ],
+    "compatible_rear_speeds": [9, 10],
     "minimum_largest_sprocket_teeth": 25,
     "front_speeds": 3
   }

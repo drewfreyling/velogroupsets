@@ -3,9 +3,7 @@
   "slug": "sl-m9100-i",
   "name": "XTR I-spec EV shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9100"
-  ],
+  "groupset_ids": ["shimano-xtr-m9100"],
   "type": "shifters",
   "model_number": "SL-M9100-I",
   "weight_g": 186,

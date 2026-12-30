@@ -3,9 +3,7 @@
   "slug": "sb-frc-hrd-a1-with-bl-frc-a1",
   "name": "Force 1 left/right control pair (brake-only left lever)",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-force-1-11-speed"
-  ],
+  "groupset_ids": ["sram-force-1-11-speed"],
   "type": "shifters",
   "model_number": "SB-FRC-HRD-A1 / BL-FRC-A1",
   "weight_g": null,

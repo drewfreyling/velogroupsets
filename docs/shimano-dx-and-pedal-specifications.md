@@ -2,13 +2,13 @@
 
 Reviewed on **24 December 2026** against original manufacturer tables, factory drawings, service instructions and lineup charts. This pass adds **PD-MX30 at 492 g per pair** and fills **58 missing specifications across five existing pedal models**, using established fields and unchanged schemas.
 
-| Model | Missing specification entries filled | Existing weight, unchanged |
-| --- | ---: | ---: |
-| [PD-7810](../data/components/shimano-pd-7810.json) | 13 | 278 g per pair, without cleats |
-| [PD-5610](../data/components/shimano-pd-5610.json) | 13 | 322 g per pair, without cleats |
-| [PD-M970](../data/components/shimano-pd-m970.json) | 9 | 325 g per pair |
-| [PD-M770](../data/components/shimano-pd-m770.json) | 9 | 350 g per pair |
-| [PD-6700](../data/components/shimano-pd-6700.json) | 14 | 314 g per pair, without cleats |
+| Model                                              | Missing specification entries filled |     Existing weight, unchanged |
+| -------------------------------------------------- | -----------------------------------: | -----------------------------: |
+| [PD-7810](../data/components/shimano-pd-7810.json) |                                   13 | 278 g per pair, without cleats |
+| [PD-5610](../data/components/shimano-pd-5610.json) |                                   13 | 322 g per pair, without cleats |
+| [PD-M970](../data/components/shimano-pd-m970.json) |                                    9 |                 325 g per pair |
+| [PD-M770](../data/components/shimano-pd-m770.json) |                                    9 |                 350 g per pair |
+| [PD-6700](../data/components/shimano-pd-6700.json) |                                   14 | 314 g per pair, without cleats |
 
 ## PD-MX30 weight, identity and membership
 

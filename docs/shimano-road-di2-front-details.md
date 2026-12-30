@@ -2,14 +2,14 @@
 
 Reviewed on **25 December 2026** from Shimano's original specification table. This pass fills **42 absent specification entries across six existing records**, using only existing field names and schemas.
 
-| Existing record | Compatible chain | Minimum supported large chainring | Chain-guide material | Entries added |
-| --- | --- | --- | --- | --- |
-| [FD-R9250](../data/components/shimano-fd-r9250.json) | HG 12-speed | 46T | Aluminum | 7 |
-| [FD-R8150](../data/components/shimano-fd-r8150.json) | HG 12-speed | 46T | Steel | 7 |
-| [FD-R7150](../data/components/shimano-fd-r7150.json) | HG 12-speed | 50T | Steel | 7 |
-| [FD-R9150](../data/components/shimano-fd-r9150.json) | LINKGLIDE, HG 11-speed | 50T | Aluminum | 7 |
-| [FD-R8050](../data/components/shimano-fd-r8050.json) | LINKGLIDE, HG 11-speed | 46T | Steel | 7 |
-| [FD-6870](../data/components/shimano-fd-6870.json), existing FD-6870-F braze-on reference | LINKGLIDE, HG 11-speed | 46T | Steel | 7 |
+| Existing record                                                                           | Compatible chain       | Minimum supported large chainring | Chain-guide material | Entries added |
+| ----------------------------------------------------------------------------------------- | ---------------------- | --------------------------------- | -------------------- | ------------- |
+| [FD-R9250](../data/components/shimano-fd-r9250.json)                                      | HG 12-speed            | 46T                               | Aluminum             | 7             |
+| [FD-R8150](../data/components/shimano-fd-r8150.json)                                      | HG 12-speed            | 46T                               | Steel                | 7             |
+| [FD-R7150](../data/components/shimano-fd-r7150.json)                                      | HG 12-speed            | 50T                               | Steel                | 7             |
+| [FD-R9150](../data/components/shimano-fd-r9150.json)                                      | LINKGLIDE, HG 11-speed | 50T                               | Aluminum             | 7             |
+| [FD-R8050](../data/components/shimano-fd-r8050.json)                                      | LINKGLIDE, HG 11-speed | 46T                               | Steel                | 7             |
+| [FD-6870](../data/components/shimano-fd-6870.json), existing FD-6870-F braze-on reference | LINKGLIDE, HG 11-speed | 46T                               | Steel                | 7             |
 
 Each model also gains **Down swing** action, a **61–66° chainstay-angle range**, an **aluminum base bracket** and the table's affirmative **firmware update by E-TUBE PROJECT** entry.
 

@@ -3,10 +3,7 @@
   "slug": "fh-9000",
   "name": "Dura-Ace rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-9000",
-    "shimano-dura-ace-di2-9070"
-  ],
+  "groupset_ids": ["shimano-dura-ace-9000", "shimano-dura-ace-di2-9070"],
   "type": "rear-hub",
   "model_number": "FH-9000",
   "weight_g": 247,
@@ -36,40 +33,19 @@
   "weight_excludes_skewers": true,
   "specifications": {
     "over_locknut_dimension_mm": 130,
-    "spoke_hole_options": [
-      24,
-      28,
-      32,
-      36
-    ],
+    "spoke_hole_options": [24, 28, 32, 36],
     "axle_type": "Quick release",
     "brake_type": "Rim brake",
     "flange_pitch_circle_diameter_left_mm": 44,
     "flange_pitch_circle_diameter_right_mm": 45,
     "flange_outer_diameter_left_mm": 52.8,
     "flange_outer_diameter_right_mm": 53.8,
-    "quick_release_skewer_length_options_mm": [
-      163,
-      168
-    ],
-    "available_rear_speeds": [
-      10,
-      11
-    ],
+    "quick_release_skewer_length_options_mm": [163, 168],
+    "available_rear_speeds": [10, 11],
     "rear_speed_note": "The 2021 manufacturer table permits 10-speed use with an additional spacer; no spacer thickness is inferred.",
-    "flange_distance_options_mm": [
-      56.5,
-      56.9
-    ],
-    "flange_offset_options_mm": [
-      9.75,
-      9.95
-    ],
+    "flange_distance_options_mm": [56.5, 56.9],
+    "flange_offset_options_mm": [9.75, 9.95],
     "flange_geometry_note": "The main table lists 56.9 mm flange distance and 9.75 mm offset. Its 28H footnote lists 56.5 mm flange distance and 9.95 mm dish. These are paired conditional references, not arbitrary combinations or one model-wide dimension.",
-    "weight_exclusions": [
-      "Axle",
-      "Quick release",
-      "Lock ring"
-    ]
+    "weight_exclusions": ["Axle", "Quick release", "Lock ring"]
   }
 }

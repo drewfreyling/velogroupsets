@@ -3,10 +3,7 @@
   "slug": "sp-6600",
   "name": "Ultegra single-bolt seatpost",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6600",
-    "shimano-ultegra-sl-6600"
-  ],
+  "groupset_ids": ["shimano-ultegra-6600", "shimano-ultegra-sl-6600"],
   "type": "seatpost",
   "model_number": "SP-6600",
   "weight_g": 214,
@@ -41,10 +38,7 @@
   "specifications": {
     "length_mm": 270,
     "tube_profile": "Round",
-    "available_shaft_diameters_mm": [
-      27,
-      27.2
-    ],
+    "available_shaft_diameters_mm": [27, 27.2],
     "one_bolt_clamp": true,
     "easy_adjust": true,
     "special_easton_tubing": false,

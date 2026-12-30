@@ -3,9 +3,7 @@
   "slug": "rd-m971-gs",
   "name": "XTR GS rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m970"
-  ],
+  "groupset_ids": ["shimano-xtr-m970"],
   "type": "rear-derailleur",
   "model_number": "RD-M971-GS",
   "weight_g": 196,

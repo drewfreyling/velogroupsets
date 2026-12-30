@@ -3,9 +3,7 @@
   "slug": "xx-10-speed-crankset",
   "name": "XX ten-speed crankset",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-xx-10-speed"
-  ],
+  "groupset_ids": ["sram-xx-10-speed"],
   "type": "crankset",
   "model_number": "XX",
   "weight_g": null,
@@ -20,24 +18,12 @@
   ],
   "specifications": {
     "rear_speeds": 10,
-    "available_chainring_combinations": [
-      "39/26T",
-      "42/28T"
-    ],
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
-    "spindle_interfaces": [
-      "GXP",
-      "BB30"
-    ],
+    "available_chainring_combinations": ["39/26T", "42/28T"],
+    "available_crank_lengths_mm": [170, 175],
+    "spindle_interfaces": ["GXP", "BB30"],
     "crank_arm_material": "Carbon composite",
     "chainring_material": "Aluminum",
     "front_speeds": 2,
-    "bolt_circle_diameters_mm": [
-      120,
-      80
-    ]
+    "bolt_circle_diameters_mm": [120, 80]
   }
 }

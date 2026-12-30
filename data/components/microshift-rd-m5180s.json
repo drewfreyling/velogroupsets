@@ -3,9 +3,7 @@
   "slug": "rd-m5180s",
   "name": "Acolyte Super Short rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-acolyte"
-  ],
+  "groupset_ids": ["microshift-acolyte"],
   "type": "rear-derailleur",
   "model_number": "RD-M5180S",
   "weight_g": 284,

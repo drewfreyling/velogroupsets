@@ -3,9 +3,7 @@
   "slug": "fd-6770-f",
   "name": "Ultegra Di2 front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-di2-6770"
-  ],
+  "groupset_ids": ["shimano-ultegra-di2-6770"],
   "type": "front-derailleur",
   "model_number": "FD-6770-F",
   "weight_g": 167,

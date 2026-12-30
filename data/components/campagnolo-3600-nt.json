@@ -3,9 +3,7 @@
   "slug": "3600-nt",
   "name": "Nuovo Gran Sport front derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-nuovo-gran-sport"
-  ],
+  "groupset_ids": ["campagnolo-nuovo-gran-sport"],
   "type": "front-derailleur",
   "model_number": "3600/NT",
   "weight_g": null,

@@ -3,10 +3,7 @@
   "slug": "br-3300",
   "name": "Sora brake calipers (front and rear pair)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sora-3300",
-    "shimano-2200"
-  ],
+  "groupset_ids": ["shimano-sora-3300", "shimano-2200"],
   "type": "brake-calipers",
   "model_number": "BR-3300",
   "weight_g": 348,
@@ -45,9 +42,7 @@
     "standard_brake_pads": "R50T",
     "includes_brake_pads": true,
     "includes_mounting_bolts": true,
-    "optional_brake_pads": [
-      "M50T"
-    ],
+    "optional_brake_pads": ["M50T"],
     "cartridge_shoe_holder": false,
     "tyre_guide_bumpers": false,
     "caliper_quick_release_lever": true,
@@ -58,11 +53,6 @@
     "gate_material": "Aluminum",
     "quick_release_lever_material": "Steel",
     "titanium_cable_fixing_bolt": false,
-    "available_pivot_nut_lengths_mm": [
-      10.5,
-      12.5,
-      18,
-      25
-    ]
+    "available_pivot_nut_lengths_mm": [10.5, 12.5, 18, 25]
   }
 }

@@ -3,9 +3,7 @@
   "slug": "st-6871",
   "name": "Ultegra Di2 TT/Triathlon shift/brake control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-di2-6870"
-  ],
+  "groupset_ids": ["shimano-ultegra-di2-6870"],
   "type": "shifters",
   "model_number": "ST-6871",
   "weight_g": 148,
@@ -34,10 +32,7 @@
     "reach_adjustable": true,
     "brake_lever_material": "Aluminum",
     "bracket_material": "CFRP",
-    "handlebar_inner_diameter_range_mm": [
-      19,
-      22.5
-    ],
+    "handlebar_inner_diameter_range_mm": [19, 22.5],
     "di2_wired_shifting": true,
     "di2_wireless_shifting": false,
     "etube_firmware_update": true,

@@ -3,9 +3,7 @@
   "slug": "st-mc36",
   "name": "STX RC 7-speed combined shift/brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-rc"
-  ],
+  "groupset_ids": ["shimano-stx-rc"],
   "type": "shifters",
   "model_number": "ST-MC36",
   "weight_g": 335,

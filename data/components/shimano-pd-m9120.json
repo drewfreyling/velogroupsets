@@ -3,10 +3,7 @@
   "slug": "pd-m9120",
   "name": "XTR Enduro SPD pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9100",
-    "shimano-xtr-di2-m9050"
-  ],
+  "groupset_ids": ["shimano-xtr-m9100", "shimano-xtr-di2-m9050"],
   "type": "pedals",
   "model_number": "PD-M9120",
   "weight_g": 398,
@@ -52,9 +49,7 @@
     "sealed_mechanism": true,
     "cleat_retention_adjustable": true,
     "supplied_cleat_model": "SM-SH51",
-    "optional_cleat_models": [
-      "SM-SH56"
-    ],
+    "optional_cleat_models": ["SM-SH56"],
     "cartridge_axle": true,
     "stack_height_mm": 15.4,
     "pedal_center_mm": 55,

@@ -3,11 +3,7 @@
   "slug": "st-m050-s",
   "name": "Exage LX 7-speed combined shift/brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-500lx-m500",
-    "shimano-exage-400lx-m400",
-    "shimano-exage-300lx-m300"
-  ],
+  "groupset_ids": ["shimano-exage-500lx-m500", "shimano-exage-400lx-m400", "shimano-exage-300lx-m300"],
   "type": "shifters",
   "model_number": "ST-M050-S",
   "weight_g": null,

@@ -3,10 +3,7 @@
   "slug": "bb-sl31",
   "name": "Selecta-T Octa Joint bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-selecta-road",
-    "shimano-adamas-ax"
-  ],
+  "groupset_ids": ["shimano-altus-selecta-road", "shimano-adamas-ax"],
   "type": "bottom-bracket",
   "model_number": "BB-SL31",
   "weight_g": 328,
@@ -40,9 +37,6 @@
   ],
   "specifications": {
     "interface": "Selecta Octa Joint",
-    "reference_cranksets": [
-      "FC-AD11",
-      "FC-AD21"
-    ]
+    "reference_cranksets": ["FC-AD11", "FC-AD21"]
   }
 }

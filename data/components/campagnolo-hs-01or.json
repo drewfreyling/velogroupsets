@@ -3,9 +3,7 @@
   "slug": "hs-01or",
   "name": "Record one-inch threaded headset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-or-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-or-8-speed"],
   "type": "headset",
   "model_number": "HS-01OR",
   "weight_g": null,

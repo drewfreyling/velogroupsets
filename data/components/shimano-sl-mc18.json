@@ -3,9 +3,7 @@
   "slug": "sl-mc18",
   "name": "Alivio MC18 3×8 standalone shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc18"
-  ],
+  "groupset_ids": ["shimano-alivio-mc18"],
   "type": "shifters",
   "model_number": "SL-MC18",
   "weight_g": null,

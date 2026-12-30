@@ -3,9 +3,7 @@
   "slug": "bb-un40-k",
   "name": "Deore square-taper bottom bracket for chaincase configuration",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510"
-  ],
+  "groupset_ids": ["shimano-deore-m510"],
   "type": "bottom-bracket",
   "model_number": "BB-UN40-K",
   "weight_g": null,
@@ -24,8 +22,6 @@
   ],
   "specifications": {
     "spindle_interface": "Square taper",
-    "available_spindle_lengths_mm": [
-      117.5
-    ]
+    "available_spindle_lengths_mm": [117.5]
   }
 }

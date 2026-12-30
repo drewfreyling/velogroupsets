@@ -3,9 +3,7 @@
   "slug": "x7-2010-9-speed-trigger-control-pair",
   "name": "X-7 2010 3×9 trigger-shifter pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x7-9-speed"
-  ],
+  "groupset_ids": ["sram-x7-9-speed"],
   "type": "shifters",
   "model_number": "X-7",
   "weight_g": 261,

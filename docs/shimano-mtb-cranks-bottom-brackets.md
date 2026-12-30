@@ -4,14 +4,14 @@ Reviewed on **28 November 2026**. This pass adds **six weighted components** wit
 
 ## Qualified references
 
-| Component | Weighed configuration | Weight | Manufacturer reference |
-| --- | --- | ---: | --- |
-| [FC-MT700-2](../data/components/shimano-fc-mt700-2.json) | 175 mm, 36/26T, without bottom bracket or chain/bash guard | 735.4 g | [2017–2018 specifications v2.8, PDF 64 / printed 61](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=64) |
-| [FC-MT700-B2](../data/components/shimano-fc-mt700-b2.json) | 170 mm, 36/26T, without bottom bracket or chain/bash guard | 728 g | [2025–2026 specifications v3.5, PDF 53 / printed 50](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=53) |
-| [SM-BB80](../data/components/shimano-sm-bb80.json) | HOLLOWTECH II threaded assembly, selected 68/73 mm shell-width reference | 95 g | [2025–2026 specifications, PDF 61 / printed 58](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61) |
-| [SM-BB71-41A](../data/components/shimano-sm-bb71-41a.json) | Exact A press-fit assembly; table lists 89.5/92 mm shell options | 71 g | Same table |
-| [SM-BB71-41C](../data/components/shimano-sm-bb71-41c.json) | Exact C press-fit assembly; table lists 104.5/107 mm shell options | 73 g | Same table |
-| [BB-MT800-PC](../data/components/shimano-bb-mt800-pc.json) | Exact PC press-fit assembly; table lists 104.5/107 mm shell options | 71 g | Same table |
+| Component                                                  | Weighed configuration                                                    |  Weight | Manufacturer reference                                                                                                                                  |
+| ---------------------------------------------------------- | ------------------------------------------------------------------------ | ------: | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [FC-MT700-2](../data/components/shimano-fc-mt700-2.json)   | 175 mm, 36/26T, without bottom bracket or chain/bash guard               | 735.4 g | [2017–2018 specifications v2.8, PDF 64 / printed 61](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=64) |
+| [FC-MT700-B2](../data/components/shimano-fc-mt700-b2.json) | 170 mm, 36/26T, without bottom bracket or chain/bash guard               |   728 g | [2025–2026 specifications v3.5, PDF 53 / printed 50](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=53) |
+| [SM-BB80](../data/components/shimano-sm-bb80.json)         | HOLLOWTECH II threaded assembly, selected 68/73 mm shell-width reference |    95 g | [2025–2026 specifications, PDF 61 / printed 58](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61)      |
+| [SM-BB71-41A](../data/components/shimano-sm-bb71-41a.json) | Exact A press-fit assembly; table lists 89.5/92 mm shell options         |    71 g | Same table                                                                                                                                              |
+| [SM-BB71-41C](../data/components/shimano-sm-bb71-41c.json) | Exact C press-fit assembly; table lists 104.5/107 mm shell options       |    73 g | Same table                                                                                                                                              |
+| [BB-MT800-PC](../data/components/shimano-bb-mt800-pc.json) | Exact PC press-fit assembly; table lists 104.5/107 mm shell options      |    71 g | Same table                                                                                                                                              |
 
 The crankset headings explicitly identify the reference arm length and **without BB**. Both selected masses identify 36/26T chainrings; the mounting rows select no chain/bash guard. The B2 record uses the later actual 170 mm reference preferred by the [weight guidelines](weights-guidelines.md#cranksets). FC-MT700-2 retains its actual 175 mm figure without length conversion or bottom-bracket subtraction. No claim is made that other chainring combinations have these same masses.
 

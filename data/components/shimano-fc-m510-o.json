@@ -3,9 +3,7 @@
   "slug": "fc-m510-o",
   "name": "FC-M510-O MTB crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510"
-  ],
+  "groupset_ids": ["shimano-deore-m510"],
   "type": "crankset",
   "model_number": "FC-M510-O",
   "weight_g": null,
@@ -30,9 +28,6 @@
   "specifications": {
     "bottom_bracket_interface": "Splined",
     "includes_bottom_bracket": false,
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ]
+    "bolt_circle_diameters_mm": [104, 64]
   }
 }

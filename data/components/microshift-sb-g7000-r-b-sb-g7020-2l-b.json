@@ -3,9 +3,7 @@
   "slug": "sb-g7000-r-b-sb-g7020-2l-b",
   "name": "Sword 2×10 integrated controls pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-sword"
-  ],
+  "groupset_ids": ["microshift-sword"],
   "type": "shifters",
   "model_number": "SB-G7000-R-B / SB-G7020-2L-B",
   "weight_g": 508,

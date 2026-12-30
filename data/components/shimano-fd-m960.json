@@ -3,9 +3,7 @@
   "slug": "fd-m960",
   "name": "XTR front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m960"
-  ],
+  "groupset_ids": ["shimano-xtr-m960"],
   "type": "front-derailleur",
   "model_number": "FD-M960",
   "weight_g": 132,
@@ -48,10 +46,7 @@
     "maximum_front_difference_teeth": 22,
     "rear_speeds": 9,
     "chainline_mm": 50,
-    "available_front_speeds": [
-      2,
-      3
-    ],
+    "available_front_speeds": [2, 3],
     "front_gearing_reference_note": "The 2006 handbook lists Triple/Double with a footnote restricting the double application to MTB SAINT/HONE double front chainwheels. This is not a universal double-chainset compatibility claim.",
     "maximum_chainring_teeth": 44
   }

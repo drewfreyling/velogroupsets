@@ -3,9 +3,7 @@
   "slug": "cs-5800-11-32",
   "name": "105 11-speed cassette (11–32T)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5800"
-  ],
+  "groupset_ids": ["shimano-105-5800"],
   "type": "cassette",
   "model_number": "CS-5800",
   "weight_g": 320,
@@ -35,18 +33,6 @@
   "specifications": {
     "rear_speeds": 11,
     "sprocket_range": "11–32T",
-    "sprockets_teeth": [
-      11,
-      12,
-      13,
-      14,
-      16,
-      18,
-      20,
-      22,
-      25,
-      28,
-      32
-    ]
+    "sprockets_teeth": [11, 12, 13, 14, 16, 18, 20, 22, 25, 28, 32]
   }
 }

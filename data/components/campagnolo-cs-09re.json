@@ -3,9 +3,7 @@
   "slug": "cs-09re",
   "name": "Record nine-speed steel cassette",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-9-speed"],
   "type": "cassette",
   "model_number": "CS-09RE",
   "weight_g": null,

@@ -3,10 +3,7 @@
   "slug": "bl-mc16",
   "name": "STX / Alivio cantilever brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-mc34",
-    "shimano-alivio-mc16"
-  ],
+  "groupset_ids": ["shimano-stx-mc34", "shimano-alivio-mc16"],
   "type": "brake-levers",
   "model_number": "BL-MC16",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "rd23-sr12wrl",
   "name": "Super Record wireless rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-super-record-wireless-12-speed"
-  ],
+  "groupset_ids": ["campagnolo-super-record-wireless-12-speed"],
   "type": "rear-derailleur",
   "model_number": "RD23-SR12WRL",
   "weight_g": 295,

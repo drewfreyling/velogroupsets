@@ -3,9 +3,7 @@
   "slug": "rd-g7005m",
   "name": "Sword 1× rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-sword"
-  ],
+  "groupset_ids": ["microshift-sword"],
   "type": "rear-derailleur",
   "model_number": "RD-G7005M",
   "weight_g": 308,

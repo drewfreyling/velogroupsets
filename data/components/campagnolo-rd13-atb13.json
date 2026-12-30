@@ -3,9 +3,7 @@
   "slug": "rd13-atb13",
   "name": "Athena Triple eleven-speed rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-triple-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-athena-triple-11-speed"],
   "type": "rear-derailleur",
   "model_number": "RD13-ATB13",
   "weight_g": 216,

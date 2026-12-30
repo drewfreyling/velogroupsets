@@ -3,9 +3,7 @@
   "slug": "bs-a09",
   "name": "Bar end shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-r9"
-  ],
+  "groupset_ids": ["microshift-r9"],
   "type": "shifters",
   "model_number": "BS-A09",
   "weight_g": 162,

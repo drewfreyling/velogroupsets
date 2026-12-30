@@ -3,9 +3,7 @@
   "slug": "rd-m770",
   "name": "Deore XT rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m770"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m770"],
   "type": "rear-derailleur",
   "model_number": "RD-M770",
   "weight_g": null,

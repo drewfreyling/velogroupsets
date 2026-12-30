@@ -18,11 +18,11 @@ The record uses `weight_g: 214` and `specifications.weight_basis: "Single"`. No 
 
 The project owner reported these Shimano rear-derailleur weights:
 
-| Model | Reported weight | Configuration and catalogue status |
-| --- | --- | --- |
-| RD-4400-SS | 264 g | Tiagra short-cage rear derailleur; recorded |
-| RD-3300-SS | 266 g | Sora short-cage rear derailleur; recorded |
-| RD-A551-SS | 273 g | RX100 eight-speed short-cage rear derailleur; recorded |
+| Model      | Reported weight | Configuration and catalogue status                     |
+| ---------- | --------------- | ------------------------------------------------------ |
+| RD-4400-SS | 264 g           | Tiagra short-cage rear derailleur; recorded            |
+| RD-3300-SS | 266 g           | Sora short-cage rear derailleur; recorded              |
+| RD-A551-SS | 273 g           | RX100 eight-speed short-cage rear derailleur; recorded |
 
 The project owner confirmed personally weighing all three derailleurs and identified the RD-A551 as the SS short-cage version. These are contributor measurements, not manufacturer-listed figures. Scale resolution, component condition and included hardware were not reported.
 
@@ -32,9 +32,9 @@ Shimano’s [RD-A551 exploded drawing](https://si.shimano.com/en/pdfs/ev/RD-A551
 
 The project owner confirmed personally weighing these Shimano front derailleurs:
 
-| Model | Reported weight | Weighed mount |
-| --- | ---: | --- |
-| [FD-4400](../data/components/shimano-fd-4400.json) | 104 g | 31.8 mm clamp |
-| [FD-1056-F](../data/components/shimano-fd-1056-f.json) | 94 g | Braze-on |
+| Model                                                  | Reported weight | Weighed mount |
+| ------------------------------------------------------ | --------------: | ------------- |
+| [FD-4400](../data/components/shimano-fd-4400.json)     |           104 g | 31.8 mm clamp |
+| [FD-1056-F](../data/components/shimano-fd-1056-f.json) |            94 g | Braze-on      |
 
 These are contributor measurements, not manufacturer-listed figures. Scale resolution, component condition and included hardware were not reported. The FD-4400 reference selects the measured 31.8 mm clamp; its other mounting options do not inherit this weight. The reported braze-on FD-1056 measurement belongs to the existing FD-1056-F braze-on record, not its band-mounted counterpart. Manufacturer references remain linked for component identity and specifications, without attributing these measured weights to Shimano.

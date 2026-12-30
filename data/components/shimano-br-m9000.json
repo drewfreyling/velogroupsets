@@ -3,9 +3,7 @@
   "slug": "br-m9000",
   "name": "BR-M9000 hydraulic disc-brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9000"
-  ],
+  "groupset_ids": ["shimano-xtr-m9000"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M9000",
   "weight_g": null,

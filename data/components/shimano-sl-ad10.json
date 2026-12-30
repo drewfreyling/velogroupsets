@@ -3,9 +3,7 @@
   "slug": "sl-ad10",
   "name": "Adamas AX band a downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-adamas-ax"
-  ],
+  "groupset_ids": ["shimano-adamas-ax"],
   "type": "shifters",
   "model_number": "SL-AD10",
   "weight_g": null,

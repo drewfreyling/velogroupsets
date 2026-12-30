@@ -4,13 +4,13 @@
 
 Reviewed on **29 December 2026**. Fills **five previously unknown weights** on existing SRAM nine-speed records. IDs, memberships, primary technical documents, capacities and construction specifications are preserved. No records or schema fields are added. Catalogue totals remain **eight manufacturers, 361 groupsets and 3,195 components**.
 
-| Existing reference | Manufacturer weight | Exact source |
-| --- | ---: | --- |
-| [X-9 long-cage rear derailleur](../data/components/sram-x9-2010-9-speed-long-rear-derailleur.json) | 230 g | PDF 25 / printed 23, X-9 Long column |
-| [X-9 medium-cage rear derailleur](../data/components/sram-x9-2010-9-speed-medium-rear-derailleur.json) | 225 g | PDF 25 / printed 23, X-9 Medium column |
-| [X-7 long-cage rear derailleur](../data/components/sram-x7-2010-9-speed-long-rear-derailleur.json) | 275 g | PDF 25 / printed 23, X-7 Long column |
-| [X-5 long-cage rear derailleur](../data/components/sram-x5-2010-9-speed-long-rear-derailleur.json) | 309 g | PDF 25 / printed 23, X5 Long column |
-| [X-5 indexed triple/nine-speed trigger pair](../data/components/sram-x5-2010-9-speed-trigger-control-pair.json) | 260 g per pair | PDF 34 / printed 32, X-5 front/rear control table |
+| Existing reference                                                                                              | Manufacturer weight | Exact source                                      |
+| --------------------------------------------------------------------------------------------------------------- | ------------------: | ------------------------------------------------- |
+| [X-9 long-cage rear derailleur](../data/components/sram-x9-2010-9-speed-long-rear-derailleur.json)              |               230 g | PDF 25 / printed 23, X-9 Long column              |
+| [X-9 medium-cage rear derailleur](../data/components/sram-x9-2010-9-speed-medium-rear-derailleur.json)          |               225 g | PDF 25 / printed 23, X-9 Medium column            |
+| [X-7 long-cage rear derailleur](../data/components/sram-x7-2010-9-speed-long-rear-derailleur.json)              |               275 g | PDF 25 / printed 23, X-7 Long column              |
+| [X-5 long-cage rear derailleur](../data/components/sram-x5-2010-9-speed-long-rear-derailleur.json)              |               309 g | PDF 25 / printed 23, X5 Long column               |
+| [X-5 indexed triple/nine-speed trigger pair](../data/components/sram-x5-2010-9-speed-trigger-control-pair.json) |      260 g per pair | PDF 34 / printed 32, X-5 front/rear control table |
 
 ## Original publication and dates
 

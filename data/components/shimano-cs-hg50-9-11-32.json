@@ -3,9 +3,7 @@
   "slug": "cs-hg50-9-11-32",
   "name": "Deore 11–32T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m530"
-  ],
+  "groupset_ids": ["shimano-deore-m530"],
   "type": "cassette",
   "model_number": "CS-HG50-9",
   "weight_g": 358,

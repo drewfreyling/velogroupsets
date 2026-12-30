@@ -3,10 +3,7 @@
   "slug": "bl-r400",
   "name": "Road brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4500",
-    "shimano-sora-3400"
-  ],
+  "groupset_ids": ["shimano-tiagra-4500", "shimano-sora-3400"],
   "type": "brake-levers",
   "model_number": "BL-R400",
   "weight_g": 258,
@@ -34,9 +31,6 @@
     "reach_adjustable": false,
     "lever_material": "Aluminum",
     "bracket_material": "Aluminum",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ]
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2]
   }
 }

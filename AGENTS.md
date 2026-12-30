@@ -113,7 +113,6 @@ Use the shared `ExternalLink` component for off-site links: only these links sho
 
 Read [docs/design.md](docs/design.md) before changing visual styles. Use the shared semantic colour tokens for both light and dark modes. Base teal `#3DCFC2` takes `#10201F` ink, never white text; small links on light backgrounds use `#0B6B65`. Preserve system-theme fallback, the accessible persistent dark-mode toggle and the external pre-paint script without weakening CSP. Check responsive pages and contrast in both themes.
 
-
 ## Public catalogue API
 
 Generate required public `last_modified` dates from full Git committer history at build time; never hand-maintain them in curated JSON or reset them to deployment time. Groupset/manufacturer dates include child changes, removals and membership moves. Use the same entity dates in sitemap `lastmod`. Keep application CI and website deployment checkouts at `fetch-depth: 0`, fail on shallow history, and preserve static asset delivery with no request-time Git or database access. Local dirty previews may use the current UTC date; CI/deployment builds require committed catalogue/page inputs. See [date provenance](docs/catalogue.md#required-component-and-groupset-details).

@@ -3,9 +3,7 @@
   "slug": "pd-eh510",
   "name": "PD-EH510 SPD/flat pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-r4000"
-  ],
+  "groupset_ids": ["shimano-tiagra-r4000"],
   "type": "pedals",
   "model_number": "PD-EH510",
   "weight_g": 498,
@@ -36,9 +34,7 @@
     "sealed_mechanism": true,
     "cleat_retention_adjustable": true,
     "supplied_cleat_model": "SM-SH51",
-    "optional_cleat_models": [
-      "SM-SH56"
-    ],
+    "optional_cleat_models": ["SM-SH56"],
     "stack_height_mm": 16.4,
     "pedal_center_mm": 61
   }

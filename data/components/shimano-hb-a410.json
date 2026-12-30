@@ -3,9 +3,7 @@
   "slug": "hb-a410",
   "name": "RSX front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rsx"
-  ],
+  "groupset_ids": ["shimano-rsx"],
   "type": "front-hub",
   "model_number": "HB-A410",
   "weight_g": null,

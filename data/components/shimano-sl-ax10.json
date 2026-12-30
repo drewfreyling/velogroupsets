@@ -3,9 +3,7 @@
   "slug": "sl-ax10",
   "name": "Positron AX top-tube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ax-road"
-  ],
+  "groupset_ids": ["shimano-ax-road"],
   "type": "shifters",
   "model_number": "SL-AX10",
   "weight_g": null,

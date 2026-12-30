@@ -3,9 +3,7 @@
   "slug": "316-101",
   "name": "C-Record 180 mm seatpost",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-c-record-180"
-  ],
+  "groupset_ids": ["campagnolo-c-record-180"],
   "type": "seatpost",
   "model_number": "316/101",
   "weight_g": null,

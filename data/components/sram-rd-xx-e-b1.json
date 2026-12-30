@@ -3,9 +3,7 @@
   "slug": "rd-xx-e-b1",
   "name": "XX Eagle Transmission rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-xx-eagle-transmission"
-  ],
+  "groupset_ids": ["sram-xx-eagle-transmission"],
   "type": "rear-derailleur",
   "model_number": "RD-XX-E-B1",
   "weight_g": 450,

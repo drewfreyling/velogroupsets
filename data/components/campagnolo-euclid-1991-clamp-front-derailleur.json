@@ -3,9 +3,7 @@
   "slug": "euclid-1991-clamp-front-derailleur",
   "name": "Euclid 1991 MTB clamp front derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-euclid-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-euclid-8-speed"],
   "type": "front-derailleur",
   "model_number": "Euclid",
   "weight_g": null,

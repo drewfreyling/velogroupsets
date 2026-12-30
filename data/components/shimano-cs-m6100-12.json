@@ -3,11 +3,7 @@
   "slug": "cs-m6100-12",
   "name": "CS-M6100-12 cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m6100",
-    "shimano-deore-di2-m6200",
-    "shimano-grx-di2-rx717"
-  ],
+  "groupset_ids": ["shimano-deore-m6100", "shimano-deore-di2-m6200", "shimano-grx-di2-rx717"],
   "type": "cassette",
   "model_number": "CS-M6100-12",
   "weight_g": null,
@@ -48,19 +44,6 @@
     "lockring_material": "Steel",
     "aluminum_spider_count": 1,
     "freehub_interface": "MICRO SPLINE",
-    "sprockets_teeth": [
-      10,
-      12,
-      14,
-      16,
-      18,
-      21,
-      24,
-      28,
-      33,
-      39,
-      45,
-      51
-    ]
+    "sprockets_teeth": [10, 12, 14, 16, 18, 21, 24, 28, 33, 39, 45, 51]
   }
 }

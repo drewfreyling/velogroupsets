@@ -3,9 +3,7 @@
   "slug": "sl-t900-9w",
   "name": "SL-T900-9W shift controls",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-t5"
-  ],
+  "groupset_ids": ["ltwoo-t5"],
   "type": "shifters",
   "model_number": "SL-T900-9W",
   "weight_g": 126,

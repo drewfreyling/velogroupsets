@@ -3,9 +3,7 @@
   "slug": "fd-m301",
   "name": "Exage 300LX top-pull front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-300lx-m300"
-  ],
+  "groupset_ids": ["shimano-exage-300lx-m300"],
   "type": "front-derailleur",
   "model_number": "FD-M301",
   "weight_g": null,

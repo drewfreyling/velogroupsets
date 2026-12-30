@@ -3,9 +3,7 @@
   "slug": "empire-2x11s-fd",
   "name": "EMPIRE double front derailleur",
   "manufacturer_id": "sensah",
-  "groupset_ids": [
-    "sensah-empire-11s"
-  ],
+  "groupset_ids": ["sensah-empire-11s"],
   "type": "front-derailleur",
   "model_number": "2X11S EMPIRE FD",
   "weight_g": null,

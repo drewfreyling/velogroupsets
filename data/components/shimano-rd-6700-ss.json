@@ -3,9 +3,7 @@
   "slug": "rd-6700-ss",
   "name": "Ultegra SS rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6700"
-  ],
+  "groupset_ids": ["shimano-ultegra-6700"],
   "type": "rear-derailleur",
   "model_number": "RD-6700-SS",
   "weight_g": 189,

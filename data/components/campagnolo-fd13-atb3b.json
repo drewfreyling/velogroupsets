@@ -3,9 +3,7 @@
   "slug": "fd13-atb3b",
   "name": "Athena Triple eleven-speed front derailleur (braze-on)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-triple-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-athena-triple-11-speed"],
   "type": "front-derailleur",
   "model_number": "FD13-ATB3B",
   "weight_g": null,

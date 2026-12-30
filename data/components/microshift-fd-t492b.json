@@ -3,9 +3,7 @@
   "slug": "fd-t492b",
   "name": "ADVENT double clamp front derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent"
-  ],
+  "groupset_ids": ["microshift-advent"],
   "type": "front-derailleur",
   "model_number": "FD-T492B",
   "weight_g": null,
@@ -49,14 +47,8 @@
     "front_speeds": 2,
     "rear_speeds": 9,
     "capacity_teeth": 16,
-    "chainstay_angle_range_degrees": [
-      63,
-      68
-    ],
-    "maximum_chainring_range_teeth": [
-      44,
-      48
-    ],
+    "chainstay_angle_range_degrees": [63, 68],
+    "maximum_chainring_range_teeth": [44, 48],
     "cable_route": "Dual pull",
     "maximum_front_difference_teeth": 16,
     "chainline_mm": 48.8

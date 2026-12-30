@@ -3,9 +3,7 @@
   "slug": "br-ct10",
   "name": "Altus C10 cantilever brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-c10"
-  ],
+  "groupset_ids": ["shimano-altus-c10"],
   "type": "brake-calipers",
   "model_number": "BR-CT10",
   "weight_g": null,

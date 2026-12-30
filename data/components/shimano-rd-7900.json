@@ -3,9 +3,7 @@
   "slug": "rd-7900",
   "name": "Dura-Ace rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7900"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7900"],
   "type": "rear-derailleur",
   "model_number": "RD-7900",
   "weight_g": 166,

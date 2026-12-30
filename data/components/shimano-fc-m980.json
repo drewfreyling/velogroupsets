@@ -3,9 +3,7 @@
   "slug": "fc-m980",
   "name": "XTR crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m980"
-  ],
+  "groupset_ids": ["shimano-xtr-m980"],
   "type": "crankset",
   "model_number": "FC-M980",
   "weight_g": null,
@@ -38,16 +36,8 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ],
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      175,
-      180
-    ],
+    "bolt_circle_diameters_mm": [104, 64],
+    "available_crank_lengths_mm": [165, 170, 175, 180],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "compatible_chain": "HG-X 10-speed",
     "rear_speeds": 10

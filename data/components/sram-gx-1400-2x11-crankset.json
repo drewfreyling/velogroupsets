@@ -3,9 +3,7 @@
   "slug": "gx-1400-2x11-crankset",
   "name": "GX-1400 2×11 double crankset",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-gx-2x11"
-  ],
+  "groupset_ids": ["sram-gx-2x11"],
   "type": "crankset",
   "model_number": "GX-1400 2x11 X-GLIDE",
   "weight_g": null,
@@ -26,17 +24,9 @@
     "rear_speeds": 11,
     "crank_arm_material": "Hollow forged aluminum",
     "chainring_material": "AL-7075-T651",
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
-    "available_chainring_combinations": [
-      "36/24T"
-    ],
-    "spindle_interfaces": [
-      "GXP",
-      "BB30"
-    ],
+    "available_crank_lengths_mm": [170, 175],
+    "available_chainring_combinations": ["36/24T"],
+    "spindle_interfaces": ["GXP", "BB30"],
     "chainring_profile": "X-GLIDE"
   }
 }

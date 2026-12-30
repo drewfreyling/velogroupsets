@@ -3,9 +3,7 @@
   "slug": "sl-m952",
   "name": "XTR 3×9 standalone shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m960"
-  ],
+  "groupset_ids": ["shimano-xtr-m960"],
   "type": "shifters",
   "model_number": "SL-M952",
   "weight_g": 252,

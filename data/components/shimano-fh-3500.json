@@ -3,9 +3,7 @@
   "slug": "fh-3500",
   "name": "Sora rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sora-3500"
-  ],
+  "groupset_ids": ["shimano-sora-3500"],
   "type": "rear-hub",
   "model_number": "FH-3500",
   "weight_g": null,

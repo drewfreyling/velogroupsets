@@ -3,9 +3,7 @@
   "slug": "rd-mt60",
   "name": "Deore rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-mt60"
-  ],
+  "groupset_ids": ["shimano-deore-mt60"],
   "type": "rear-derailleur",
   "model_number": "RD-MT60",
   "weight_g": 311,

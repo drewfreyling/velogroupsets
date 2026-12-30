@@ -3,9 +3,7 @@
   "slug": "rd-red-1e-e1",
   "name": "RED XPLR AXS rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-red-xplr-axs-e1"
-  ],
+  "groupset_ids": ["sram-red-xplr-axs-e1"],
   "type": "rear-derailleur",
   "model_number": "RD-RED-1E-E1",
   "weight_g": 375,

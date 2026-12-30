@@ -58,25 +58,14 @@
     "standard_brake_pads": "R55C2",
     "lever_compatibility": "SUPER SLR",
     "maximum_tyre_size": "28C",
-    "rim_width_range_mm": [
-      19,
-      26
-    ],
-    "optional_brake_pads": [
-      "R55C for Carbon rim",
-      "R55C for Ceramic rim"
-    ],
+    "rim_width_range_mm": [19, 26],
+    "optional_brake_pads": ["R55C for Carbon rim", "R55C for Ceramic rim"],
     "cartridge_shoe_holder": true,
     "tyre_guide_bumpers": false,
     "caliper_quick_release_lever": true,
     "shoe_angle_adjustable": true,
     "spring_tension_adjustable": false,
-    "available_front_pivot_nut_lengths_mm": [
-      10.5,
-      12.5,
-      18,
-      27
-    ],
+    "available_front_pivot_nut_lengths_mm": [10.5, 12.5, 18, 27],
     "rear_pivot_nut_length_mm": 10.5,
     "cartridge_shoe_holder_material": "Aluminum",
     "c_arm_material": "Aluminum",

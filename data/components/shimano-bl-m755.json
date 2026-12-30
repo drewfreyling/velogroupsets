@@ -3,9 +3,7 @@
   "slug": "bl-m755",
   "name": "BL-M755 hydraulic brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m750"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m750"],
   "type": "brake-levers",
   "model_number": "BL-M755",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "fc-m752",
   "name": "Deore XT triple crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m750"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m750"],
   "type": "crankset",
   "model_number": "FC-M752",
   "weight_g": null,
@@ -29,16 +27,9 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      44,
-      32,
-      22
-    ],
+    "chainrings_teeth": [44, 32, 22],
     "includes_bottom_bracket": false,
     "front_speeds": 3,
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ]
+    "bolt_circle_diameters_mm": [104, 64]
   }
 }

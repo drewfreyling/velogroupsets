@@ -3,9 +3,7 @@
   "slug": "sl-m5100-r",
   "name": "SL-M5100-R right-hand trigger shifter",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m5100"
-  ],
+  "groupset_ids": ["shimano-deore-m5100"],
   "type": "shifters",
   "model_number": "SL-M5100-R",
   "weight_g": null,
@@ -43,10 +41,7 @@
     "bracket_material": "Aluminum",
     "shift_outer_casing_lever": "OT-SP41",
     "shift_main_lever_material": "Steel+GFRP",
-    "optical_gear_display_options": [
-      "With",
-      "Without"
-    ],
+    "optical_gear_display_options": ["With", "Without"],
     "shift_release_lever_material": "Steel+GFRP",
     "shift_cable_adjustable": true,
     "clamp_bolt_material": "Stainless steel",

@@ -3,9 +3,7 @@
   "slug": "d040",
   "name": "Athena double crankset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-d000a"
-  ],
+  "groupset_ids": ["campagnolo-athena-d000a"],
   "type": "crankset",
   "model_number": "D040",
   "weight_g": null,

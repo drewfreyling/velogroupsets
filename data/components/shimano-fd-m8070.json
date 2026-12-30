@@ -3,9 +3,7 @@
   "slug": "fd-m8070",
   "name": "Deore XT Di2 front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-di2-m8050"
-  ],
+  "groupset_ids": ["shimano-deore-xt-di2-m8050"],
   "type": "front-derailleur",
   "model_number": "FD-M8070",
   "weight_g": 134,

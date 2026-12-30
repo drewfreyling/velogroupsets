@@ -3,9 +3,7 @@
   "slug": "pd-m636",
   "name": "SPD platform pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m739"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m739"],
   "type": "pedals",
   "model_number": "PD-M636",
   "weight_g": 640,

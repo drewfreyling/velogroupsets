@@ -3,9 +3,7 @@
   "slug": "ba-200",
   "name": "Dura-Ace EX side-pull brake",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ex-7200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ex-7200"],
   "type": "brake-calipers",
   "model_number": "BA-200",
   "weight_g": null,

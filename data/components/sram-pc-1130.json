@@ -3,10 +3,7 @@
   "slug": "pc-1130",
   "name": "PC-1130 eleven-speed chain",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-rival-22",
-    "sram-gx-2x11"
-  ],
+  "groupset_ids": ["sram-rival-22", "sram-gx-2x11"],
   "type": "chain",
   "model_number": "PC-1130",
   "weight_g": null,

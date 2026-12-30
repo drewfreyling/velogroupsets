@@ -9,15 +9,15 @@ This first pass adds **18 components** to the existing Deore, Deore XT and XTR r
 The [crank/BB/chainline chart, PDF page 54 / printed page 53](https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2003_Shimano_STI.pdf#page=54) explicitly groups these eight models under **Deore**. Suffixes are transcribed as printed, including the letters in **FC-M510-KO**; they are not invented positional variants or assumed aliases.
 
 | Exact model | Printed interface | Chaincase support explicitly marked |
-| --- | --- | --- |
-| FC-M510-O | Splined | Not marked |
-| FC-M510-KO | Splined | Yes |
-| FC-M510 | Square | Not marked |
-| FC-M510-K | Square | Yes |
-| FC-M480 | Square | Not marked |
-| FC-M445 | Splined | Not marked |
-| FC-M440-O | Splined | Not marked |
-| FC-M440 | Square | Not marked |
+| ----------- | ----------------- | ----------------------------------- |
+| FC-M510-O   | Splined           | Not marked                          |
+| FC-M510-KO  | Splined           | Yes                                 |
+| FC-M510     | Square            | Not marked                          |
+| FC-M510-K   | Square            | Yes                                 |
+| FC-M480     | Square            | Not marked                          |
+| FC-M445     | Splined           | Not marked                          |
+| FC-M440-O   | Splined           | Not marked                          |
+| FC-M440     | Square            | Not marked                          |
 
 These are documented catalogue-era associations with the existing Deore M510 range, not claims of exclusive branding or a common introduction date. The table's interface heading says **Spline**, so the records retain that wording rather than inventing a more specific interface standard from a model number.
 
@@ -31,15 +31,15 @@ PDF page 52 also names **FD-M511** in its Mega-9 triple-front column, with **22T
 
 The [hydraulic-disc chart, PDF page 56 / printed page 55](https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2003_Shimano_STI.pdf#page=56) explicitly names XTR, Deore XT and Deore series columns. It supplies five missing calipers and two standalone lever pairs.
 
-| Model | Range | Selected assembly/mount reference |
-| --- | --- | --- |
-| BR-M966 | XTR | Front-only post-mount caliper |
-| BR-M755 | Deore XT | International Standard caliper; front post-mount adapter support also listed |
-| BR-M555 | Deore | International Standard caliper |
-| BR-M555-M | Deore | Front-only post-mount model for Manitou forks |
-| BR-M525 | Deore | International Standard front/rear reference; front post-mount option also listed |
-| BL-M755 | Deore XT | Complete left/right hydraulic brake-lever pair |
-| BL-M555 | Deore | Complete left/right hydraulic brake-lever pair |
+| Model     | Range    | Selected assembly/mount reference                                                |
+| --------- | -------- | -------------------------------------------------------------------------------- |
+| BR-M966   | XTR      | Front-only post-mount caliper                                                    |
+| BR-M755   | Deore XT | International Standard caliper; front post-mount adapter support also listed     |
+| BR-M555   | Deore    | International Standard caliper                                                   |
+| BR-M555-M | Deore    | Front-only post-mount model for Manitou forks                                    |
+| BR-M525   | Deore    | International Standard front/rear reference; front post-mount option also listed |
+| BL-M755   | Deore XT | Complete left/right hydraulic brake-lever pair                                   |
+| BL-M555   | Deore    | Complete left/right hydraulic brake-lever pair                                   |
 
 Front-only models retain that position. Other unknown-weight calipers use the supported unpositioned **Single** reference rather than inventing a front/rear distinction. Piston counts remain null because this chart does not establish them. No complete brake-system mass or lever average is transferred to a caliper, and no pad/bolt-inclusive weight is claimed.
 

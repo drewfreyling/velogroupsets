@@ -3,9 +3,7 @@
   "slug": "st-a070",
   "name": "Tourney shift/brake control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tourney-a070"
-  ],
+  "groupset_ids": ["shimano-tourney-a070"],
   "type": "shifters",
   "model_number": "ST-A070",
   "weight_g": null,
@@ -45,10 +43,7 @@
     "reach_adjustable": true,
     "bracket_material": "GFRP",
     "brake_system": "Super SLR",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "shift_outer_casing_lever": "OT-SIS40",
     "reach_adjustment_type": "Screw",
     "brake_lever_material": "Aluminum",

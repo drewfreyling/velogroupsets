@@ -3,10 +3,7 @@
   "slug": "fc-21mi3",
   "name": "Mirage triple crankset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-mirage-9-speed",
-    "campagnolo-avanti-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-mirage-9-speed", "campagnolo-avanti-8-speed"],
   "type": "crankset",
   "model_number": "FC-21MI3",
   "weight_g": 728,
@@ -31,11 +28,7 @@
   "specifications": {
     "front_speeds": 3,
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      42,
-      32
-    ],
+    "chainrings_teeth": [52, 42, 32],
     "includes_bottom_bracket": false
   }
 }

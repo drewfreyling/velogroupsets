@@ -3,9 +3,7 @@
   "slug": "br-m755",
   "name": "BR-M755 hydraulic disc-brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m750"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m750"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M755",
   "weight_g": null,

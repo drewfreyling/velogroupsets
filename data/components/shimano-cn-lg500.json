@@ -3,10 +3,7 @@
   "slug": "cn-lg500",
   "name": "LINKGLIDE chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-cues-u6000",
-    "shimano-cues-u4000"
-  ],
+  "groupset_ids": ["shimano-cues-u6000", "shimano-cues-u4000"],
   "type": "chain",
   "model_number": "CN-LG500",
   "weight_g": 257,

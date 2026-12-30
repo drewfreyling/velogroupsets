@@ -3,9 +3,7 @@
   "slug": "0355-000",
   "name": "Victory double crankset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-victory-269"
-  ],
+  "groupset_ids": ["campagnolo-victory-269"],
   "type": "crankset",
   "model_number": "0355/000",
   "weight_g": null,

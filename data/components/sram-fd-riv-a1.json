@@ -3,9 +3,7 @@
   "slug": "fd-riv-a1",
   "name": "Rival braze-on front derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-rival-10-speed"
-  ],
+  "groupset_ids": ["sram-rival-10-speed"],
   "type": "front-derailleur",
   "model_number": "FD-RIV-A1",
   "weight_g": 88,
@@ -50,9 +48,6 @@
     "front_derailleur_technology": "Road-Non Yaw",
     "chain_technology": "10 Speed Powerchain",
     "mounting_options": "Braze-on, Clamp-High, Direct-High",
-    "chainstay_angle_range_degrees": [
-      61,
-      66
-    ]
+    "chainstay_angle_range_degrees": [61, 66]
   }
 }

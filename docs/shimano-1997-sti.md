@@ -8,15 +8,15 @@ This pass adds **eight components**, enriches **seven existing component records
 
 The [front-drive table, PDF 119 / printed 120](https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1997_Shimano_STI.pdf#page=119), explicitly lists Alivio alongside STX and STX RC. The [rear-drive table, PDF 122 / printed 123](https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1997_Shimano_STI.pdf#page=122), supplies the corresponding seven-speed control, hub and cassette identities.
 
-| Added model / reference | Evidence |
-| --- | --- |
-| FD-MC14 | STI PDF 119 / printed 120: exact Alivio clamp front model, 18T capacity, 8T top/middle minimum and band/chainline options |
-| ST-MC12-C | Dealer PDF/printed 44: complete 3×7 combined-control reference with 2.5-finger levers |
-| ST-MC15-C | Same table: complete 3×7 combined-control reference with three-finger levers |
-| BR-MC16 | Same table: exact Alivio cantilever brake model; complete front/rear weight remains unknown |
-| FH-MC12 | STI PDF 122 / printed 123: seven-speed freehub with 32/36-hole options |
-| CS-IG50, 7-speed 11–28T | Same table: ag, 11/13/15/18/21/24/28T |
-| CS-IG50, 7-speed 11–30T | Same table: am, 11/13/15/18/21/24/30T |
+| Added model / reference | Evidence                                                                                                                  |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| FD-MC14                 | STI PDF 119 / printed 120: exact Alivio clamp front model, 18T capacity, 8T top/middle minimum and band/chainline options |
+| ST-MC12-C               | Dealer PDF/printed 44: complete 3×7 combined-control reference with 2.5-finger levers                                     |
+| ST-MC15-C               | Same table: complete 3×7 combined-control reference with three-finger levers                                              |
+| BR-MC16                 | Same table: exact Alivio cantilever brake model; complete front/rear weight remains unknown                               |
+| FH-MC12                 | STI PDF 122 / printed 123: seven-speed freehub with 32/36-hole options                                                    |
+| CS-IG50, 7-speed 11–28T | Same table: ag, 11/13/15/18/21/24/28T                                                                                     |
+| CS-IG50, 7-speed 11–30T | Same table: am, 11/13/15/18/21/24/30T                                                                                     |
 
 Four existing identities gain explicit Alivio MC16 membership instead of being duplicated: **SL-MC37**, **BL-MC16**, **BB-LP26-E** and **FH-R050**. Their model numbers, known/unknown masses and primary technical documents remain unchanged. SL-MC37, BB-LP26-E and FH-R050 receive neutral descriptions to reflect sharing across ranges.
 
@@ -36,11 +36,11 @@ The [LX rear-drive table, PDF 114 / printed 115](https://na.s-tec.shimano.com/s3
 
 ## Conflicting original rear-derailleur specifications
 
-| Model / field | 1997 STI, PDF 122 / printed 123 | 1997 dealer manual, PDF/printed 44 | Catalogue outcome |
-| --- | --- | --- | --- |
-| RD-MC16 total capacity | 35T | 37T | Remains null; both figures cited |
-| RD-MC34 total capacity | 37T | 29T | Previous 29T withdrawn; field now null |
-| RD-MC34 largest sprocket | 28T | 30T | Previous 30T withdrawn; field now null |
+| Model / field            | 1997 STI, PDF 122 / printed 123 | 1997 dealer manual, PDF/printed 44 | Catalogue outcome                      |
+| ------------------------ | ------------------------------- | ---------------------------------- | -------------------------------------- |
+| RD-MC16 total capacity   | 35T                             | 37T                                | Remains null; both figures cited       |
+| RD-MC34 total capacity   | 37T                             | 29T                                | Previous 29T withdrawn; field now null |
+| RD-MC34 largest sprocket | 28T                             | 30T                                | Previous 30T withdrawn; field now null |
 
 For RD-MC16, both tables agree on **30T largest, 11T smallest and 18T maximum front difference**. Those three limits are filled, with the service sheet's explicit **GS cage / seven-speed** configuration. Total capacity stays unknown, and the record states the precise 35T/37T disagreement.
 

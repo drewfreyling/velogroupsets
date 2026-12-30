@@ -2,11 +2,11 @@
 
 Reviewed on **23 December 2026** against original manufacturer specification tables, range charts and factory drawings. This pass adds three missing weighted models using existing fields and schemas. Every pre-existing data file is preserved, including the [consolidated crankset records](crankset-gearing-consolidation.md).
 
-| Model | Manufacturer reference | Weight | Record |
-| --- | --- | ---: | --- |
-| PD-MX80 | Left/right flat pedal pair; weighed pin-length setting and reflector inclusion unspecified | 500 g | [PD-MX80](../data/components/shimano-pd-mx80.json) |
-| PD-M820 | Left/right SPD pedal pair, **traction pins and washers excluded** | 546 g | [PD-M820](../data/components/shimano-pd-m820.json) |
-| BB-ES70-E | Published shared BB-ES70 / BB-ES70-E family average; weighed spindle/shell/thread unspecified | 255 g | [BB-ES70-E](../data/components/shimano-bb-es70-e.json) |
+| Model     | Manufacturer reference                                                                        | Weight | Record                                                 |
+| --------- | --------------------------------------------------------------------------------------------- | -----: | ------------------------------------------------------ |
+| PD-MX80   | Left/right flat pedal pair; weighed pin-length setting and reflector inclusion unspecified    |  500 g | [PD-MX80](../data/components/shimano-pd-mx80.json)     |
+| PD-M820   | Left/right SPD pedal pair, **traction pins and washers excluded**                             |  546 g | [PD-M820](../data/components/shimano-pd-m820.json)     |
+| BB-ES70-E | Published shared BB-ES70 / BB-ES70-E family average; weighed spindle/shell/thread unspecified |  255 g | [BB-ES70-E](../data/components/shimano-bb-es70-e.json) |
 
 ## Pedal references
 

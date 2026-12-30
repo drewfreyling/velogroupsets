@@ -3,9 +3,7 @@
   "slug": "fh-6208-6",
   "name": "600 EX six-speed rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6207"
-  ],
+  "groupset_ids": ["shimano-600-ex-6207"],
   "type": "rear-hub",
   "model_number": "FH-6208-6",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "hs-21vl",
   "name": "Veloce threaded headset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-veloce-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-veloce-8-speed"],
   "type": "headset",
   "model_number": "HS-21VL",
   "weight_g": 141,

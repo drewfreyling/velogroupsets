@@ -3,9 +3,7 @@
   "slug": "br-mc30",
   "name": "STX cantilever brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-mc30"
-  ],
+  "groupset_ids": ["shimano-stx-mc30"],
   "type": "brake-calipers",
   "model_number": "BR-MC30",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "cs-hg50-10-11-36",
   "name": "Deore 10-speed 11–36T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m6000"
-  ],
+  "groupset_ids": ["shimano-deore-m6000"],
   "type": "cassette",
   "model_number": "CS-HG50-10",
   "weight_g": null,
@@ -35,17 +33,6 @@
     "steel_sprocket_count": 10,
     "lockring_material": "Steel",
     "freehub_interface": "HG spline M",
-    "sprockets_teeth": [
-      11,
-      13,
-      15,
-      17,
-      19,
-      21,
-      24,
-      28,
-      32,
-      36
-    ]
+    "sprockets_teeth": [11, 13, 15, 17, 19, 21, 24, 28, 32, 36]
   }
 }

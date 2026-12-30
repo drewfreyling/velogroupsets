@@ -3,10 +3,7 @@
   "slug": "fd-11smi3",
   "name": "Mirage Triple braze-on front derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-mirage-9-speed",
-    "campagnolo-avanti-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-mirage-9-speed", "campagnolo-avanti-8-speed"],
   "type": "front-derailleur",
   "model_number": "FD-11SMI3",
   "weight_g": 119,

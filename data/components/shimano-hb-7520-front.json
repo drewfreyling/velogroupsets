@@ -3,9 +3,7 @@
   "slug": "hb-7520-front",
   "name": "Dura-Ace conventional-pitch track front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-track-7500"
-  ],
+  "groupset_ids": ["shimano-dura-ace-track-7500"],
   "type": "front-hub",
   "model_number": "HB-7520",
   "weight_g": 240,
@@ -41,11 +39,7 @@
     "axle_type": "Solid, nut-fastened",
     "over_locknut_dimension_mm": 100,
     "flange_type": "Large flange",
-    "spoke_hole_options": [
-      28,
-      32,
-      36
-    ],
+    "spoke_hole_options": [28, 32, 36],
     "hub_shell_material": "Anodized light alloy",
     "ball_race_finish": "Super polished",
     "bearing_type": "Loose balls",

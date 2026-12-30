@@ -3,9 +3,7 @@
   "slug": "fh-m810",
   "name": "Saint 135 mm rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m810"
-  ],
+  "groupset_ids": ["shimano-saint-m810"],
   "type": "rear-hub",
   "model_number": "FH-M810",
   "weight_g": 355,
@@ -33,14 +31,8 @@
     "axle_type": "12 mm axle",
     "rotor_mount": "Center Lock",
     "over_locknut_dimension_mm": 135,
-    "spoke_hole_options": [
-      32,
-      36
-    ],
-    "weight_exclusions": [
-      "Axle",
-      "Quick release"
-    ],
+    "spoke_hole_options": [32, 36],
+    "weight_exclusions": ["Axle", "Quick release"],
     "weight_source_type": "Manufacturer-listed",
     "weight_reference_edition": "2009 Trade Sales Support Manual"
   },

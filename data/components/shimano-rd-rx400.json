@@ -3,9 +3,7 @@
   "slug": "rd-rx400",
   "name": "GRX rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-rx400"
-  ],
+  "groupset_ids": ["shimano-grx-rx400"],
   "type": "rear-derailleur",
   "model_number": "RD-RX400",
   "weight_g": 303,

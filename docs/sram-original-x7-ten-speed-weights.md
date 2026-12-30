@@ -4,10 +4,10 @@ The later [2013/2014 follow-up](sram-x9-x7-type2-weight-followup.md) resolves th
 
 Reviewed on **29 December 2026**. Fills **two previously unknown weights**, adds **two sourced 36T rear-sprocket limits**, and documents unresolved X9 weight references across **four existing component records**. No records or schema fields are added. Catalogue totals remain **eight manufacturers, 361 groupsets and 3,195 components**.
 
-| Existing reference | Qualified weight | Actual configuration |
-| --- | ---: | --- |
-| [RD-X7-A1](../data/components/sram-x7-10-speed-rear-derailleur.json) | 239 g | Original non-clutch ten-speed assembly, **long 3K-carbon cage** |
-| [X7 Trigger pair](../data/components/sram-x7-10-speed-trigger-pair.json) | 232 g per pair | Complete left/right Exact Actuation control set, **2×10** |
+| Existing reference                                                       | Qualified weight | Actual configuration                                            |
+| ------------------------------------------------------------------------ | ---------------: | --------------------------------------------------------------- |
+| [RD-X7-A1](../data/components/sram-x7-10-speed-rear-derailleur.json)     |            239 g | Original non-clutch ten-speed assembly, **long 3K-carbon cage** |
+| [X7 Trigger pair](../data/components/sram-x7-10-speed-trigger-pair.json) |   232 g per pair | Complete left/right Exact Actuation control set, **2×10**       |
 
 ## Manufacturer evidence
 

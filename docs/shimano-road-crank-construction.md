@@ -4,18 +4,18 @@ Reviewed on **26 December 2026** from Shimano's original manufacturer tables. Th
 
 Each model gains six details: construction, crank-arm material, crank-arm finish, chainring materials, the manufacturer's recommended bottom-bracket alternatives and the explicitly listed configuration without a chain/bash guard.
 
-| Existing record | Construction | Outer chainring material | Recommended threaded / press-fit bottom brackets |
-| --- | --- | --- | --- |
-| [FC-R9200](../data/components/shimano-fc-r9200.json) | HOLLOWTECH II | Aluminum/CFRP; aluminum for 46/36T | BB-R9100 / SM-BB92-41B |
-| [FC-R8100](../data/components/shimano-fc-r8100.json) | HOLLOWTECH II | Aluminum/CFRP; aluminum for 46/36T | SM-BBR60 / SM-BB72-41B |
-| [FC-R7100](../data/components/shimano-fc-r7100.json) | HOLLOWTECH II | Aluminum+GFRP | SM-BBR60 / SM-BB72-41B |
-| [FC-09](../data/components/shimano-fc-09.json) | HOLLOWTECH II | Aluminum+CFRP | BB-R9100 / SM-BB92-41B |
-| [FC-R9100](../data/components/shimano-fc-r9100.json) | HOLLOWTECH II | Aluminum/CFRP | BB-R9100 / SM-BB92-41B |
-| [FC-9000](../data/components/shimano-fc-9000.json) | HOLLOWTECH II | “Aluminum+CFRP or GFRP”; variant not specified | BB-R9100 / SM-BB92-41B |
-| [FC-08](../data/components/shimano-fc-08.json) | HOLLOWTECH II | Aluminum | SM-BBR60 / SM-BB72-41B |
-| [FC-R8000](../data/components/shimano-fc-r8000.json) | HOLLOWTECH II | Aluminum+CFRP; aluminum for 46/36T | SM-BBR60 / SM-BB72-41B |
-| [FC-R7000](../data/components/shimano-fc-r7000.json) | HOLLOWTECH II | Aluminum+GFRP | SM-BBR60 / SM-BB72-41B |
-| [FC-RS510](../data/components/shimano-fc-rs510.json) | **2-piece** | Aluminum+Resin | BB-RS501 / BB-RS500-PB |
+| Existing record                                      | Construction  | Outer chainring material                       | Recommended threaded / press-fit bottom brackets |
+| ---------------------------------------------------- | ------------- | ---------------------------------------------- | ------------------------------------------------ |
+| [FC-R9200](../data/components/shimano-fc-r9200.json) | HOLLOWTECH II | Aluminum/CFRP; aluminum for 46/36T             | BB-R9100 / SM-BB92-41B                           |
+| [FC-R8100](../data/components/shimano-fc-r8100.json) | HOLLOWTECH II | Aluminum/CFRP; aluminum for 46/36T             | SM-BBR60 / SM-BB72-41B                           |
+| [FC-R7100](../data/components/shimano-fc-r7100.json) | HOLLOWTECH II | Aluminum+GFRP                                  | SM-BBR60 / SM-BB72-41B                           |
+| [FC-09](../data/components/shimano-fc-09.json)       | HOLLOWTECH II | Aluminum+CFRP                                  | BB-R9100 / SM-BB92-41B                           |
+| [FC-R9100](../data/components/shimano-fc-r9100.json) | HOLLOWTECH II | Aluminum/CFRP                                  | BB-R9100 / SM-BB92-41B                           |
+| [FC-9000](../data/components/shimano-fc-9000.json)   | HOLLOWTECH II | “Aluminum+CFRP or GFRP”; variant not specified | BB-R9100 / SM-BB92-41B                           |
+| [FC-08](../data/components/shimano-fc-08.json)       | HOLLOWTECH II | Aluminum                                       | SM-BBR60 / SM-BB72-41B                           |
+| [FC-R8000](../data/components/shimano-fc-r8000.json) | HOLLOWTECH II | Aluminum+CFRP; aluminum for 46/36T             | SM-BBR60 / SM-BB72-41B                           |
+| [FC-R7000](../data/components/shimano-fc-r7000.json) | HOLLOWTECH II | Aluminum+GFRP                                  | SM-BBR60 / SM-BB72-41B                           |
+| [FC-RS510](../data/components/shimano-fc-rs510.json) | **2-piece**   | Aluminum+Resin                                 | BB-RS501 / BB-RS500-PB                           |
 
 All ten **Crank arm / Material** cells say **Aluminum**, all crank-arm finishes are **Anodized**, and all inner chainrings are **Aluminum**. The existing `chainring_material` string distinguishes outer and inner rings wherever their entries differ. The material descriptions retain the manufacturer's CFRP, GFRP and resin entries and gearing qualifications.
 

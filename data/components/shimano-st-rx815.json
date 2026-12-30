@@ -3,9 +3,7 @@
   "slug": "st-rx815",
   "name": "GRX Di2 shifters pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-di2-rx815"
-  ],
+  "groupset_ids": ["shimano-grx-di2-rx815"],
   "type": "shifters",
   "model_number": "ST-RX815",
   "weight_g": 373,
@@ -54,10 +52,7 @@
     "reach_adjustable": true,
     "brake_lever_material": "Aluminum",
     "bracket_material": "CFRP",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "di2_wired_shifting": true,
     "di2_wireless_shifting": false,
     "etube_firmware_update": true,
@@ -70,22 +65,14 @@
     "brake_actuation": "Hydraulic",
     "brake_type": "Hydraulic disc",
     "brake_fluid": "Shimano mineral oil",
-    "brake_hose_options": [
-      "SM-BH90-JK-SSR"
-    ],
+    "brake_hose_options": ["SM-BH90-JK-SSR"],
     "hose_joint": "Straight",
-    "recommended_caliper_models": [
-      "BR-RX810",
-      "BR-RX820"
-    ],
+    "recommended_caliper_models": ["BR-RX810", "BR-RX820"],
     "funnel_bleeding": true,
     "free_stroke_adjustable": true,
     "servo_wave": true,
     "rear_speeds": 11,
-    "available_front_speeds": [
-      1,
-      2
-    ],
+    "available_front_speeds": [1, 2],
     "left_model": "ST-RX815-L",
     "right_model": "ST-RX815-R"
   }

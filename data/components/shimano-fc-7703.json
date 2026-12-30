@@ -3,9 +3,7 @@
   "slug": "fc-7703",
   "name": "Dura-Ace crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7700"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7700"],
   "type": "crankset",
   "model_number": "FC-7703",
   "weight_g": 681,
@@ -34,24 +32,9 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      53,
-      39,
-      30
-    ],
+    "chainrings_teeth": [53, 39, 30],
     "includes_bottom_bracket": false,
-    "bolt_circle_diameters_mm": [
-      130,
-      90
-    ],
-    "available_crank_lengths_mm": [
-      165,
-      167.5,
-      170,
-      172.5,
-      175,
-      177.5,
-      180
-    ]
+    "bolt_circle_diameters_mm": [130, 90],
+    "available_crank_lengths_mm": [165, 167.5, 170, 172.5, 175, 177.5, 180]
   }
 }

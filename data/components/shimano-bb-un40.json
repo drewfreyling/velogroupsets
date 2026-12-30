@@ -3,10 +3,7 @@
   "slug": "bb-un40",
   "name": "Square-taper bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510",
-    "shimano-sora-3300"
-  ],
+  "groupset_ids": ["shimano-deore-m510", "shimano-sora-3300"],
   "type": "bottom-bracket",
   "model_number": "BB-UN40",
   "weight_g": null,
@@ -30,9 +27,6 @@
   ],
   "specifications": {
     "spindle_interface": "Square taper",
-    "available_spindle_lengths_mm": [
-      110,
-      113
-    ]
+    "available_spindle_lengths_mm": [110, 113]
   }
 }

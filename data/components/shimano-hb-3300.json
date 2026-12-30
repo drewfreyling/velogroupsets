@@ -3,10 +3,7 @@
   "slug": "hb-3300",
   "name": "Sora front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sora-3300",
-    "shimano-sora-3400"
-  ],
+  "groupset_ids": ["shimano-sora-3300", "shimano-sora-3400"],
   "type": "front-hub",
   "model_number": "HB-3300",
   "weight_g": 141,
@@ -45,10 +42,7 @@
   ],
   "specifications": {
     "over_locknut_dimension_mm": 100,
-    "spoke_hole_options": [
-      32,
-      36
-    ],
+    "spoke_hole_options": [32, 36],
     "flange_distance_mm": 71,
     "axle_type": "Quick release",
     "axle_length_mm": 108,
