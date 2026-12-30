@@ -2,12 +2,12 @@
 
 Reviewed on **30 December 2026**. Adds four missing model records with manufacturer-listed pair weights. Existing records, weights and schemas are preserved. The catalogue now contains **eight manufacturers, 369 groupsets and 3,257 components**.
 
-| Model | Weight | Reference |
-| --- | ---: | --- |
-| [ST-M975](../data/components/shimano-st-m975.json) | **442 g** | Complete left/right XTR hydraulic Dual Control set, triple front and nine-speed rear |
-| [BL-M975A](../data/components/shimano-bl-m975a.json) | **194 g** | Revised XTR hydraulic brake-lever pair; distinct from the existing BL-M975 at 192 g |
+| Model                                                |    Weight | Reference                                                                                                                                              |
+| ---------------------------------------------------- | --------: | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [ST-M975](../data/components/shimano-st-m975.json)   | **442 g** | Complete left/right XTR hydraulic Dual Control set, triple front and nine-speed rear                                                                   |
+| [BL-M975A](../data/components/shimano-bl-m975a.json) | **194 g** | Revised XTR hydraulic brake-lever pair; distinct from the existing BL-M975 at 192 g                                                                    |
 | [BR-M975P](../data/components/shimano-br-m975p.json) | **221 g** | Complete front/rear XTR post-mount caliper pair with factory pads and fixing bolts; distinct from the existing International Standard BR-M975 at 217 g |
-| [BR-M775](../data/components/shimano-br-m775.json) | **223 g** | Complete front/rear Deore XT caliper pair with factory pads and fixing bolts |
+| [BR-M775](../data/components/shimano-br-m775.json)   | **223 g** | Complete front/rear Deore XT caliper pair with factory pads and fixing bolts                                                                           |
 
 ## Weight and assembly references
 

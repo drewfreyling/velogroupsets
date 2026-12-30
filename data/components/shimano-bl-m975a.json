@@ -3,9 +3,7 @@
   "slug": "bl-m975a",
   "name": "XTR revised hydraulic brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m970"
-  ],
+  "groupset_ids": ["shimano-xtr-m970"],
   "type": "brake-levers",
   "model_number": "BL-M975A",
   "weight_g": 194,

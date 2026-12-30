@@ -3,9 +3,7 @@
   "slug": "br-m975p",
   "name": "XTR post-mount hydraulic disc-brake caliper pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m970"
-  ],
+  "groupset_ids": ["shimano-xtr-m970"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M975P",
   "weight_g": 221,

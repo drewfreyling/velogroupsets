@@ -3,9 +3,7 @@
   "slug": "br-m775",
   "name": "Deore XT hydraulic disc-brake caliper pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m770"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m770"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M775",
   "weight_g": 223,

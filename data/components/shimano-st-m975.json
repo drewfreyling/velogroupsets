@@ -3,9 +3,7 @@
   "slug": "st-m975",
   "name": "XTR 3×9 combined hydraulic shift/brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m970"
-  ],
+  "groupset_ids": ["shimano-xtr-m970"],
   "type": "shifters",
   "model_number": "ST-M975",
   "weight_g": 442,
