@@ -1569,7 +1569,10 @@
         "uniqueItems": true,
         "items": {
           "type": "object",
-          "required": ["url", "title"],
+          "required": [
+            "url",
+            "title"
+          ],
           "additionalProperties": false,
           "properties": {
             "url": {
@@ -1609,7 +1612,14 @@
             "$ref": "#/components/schemas/LastModified"
           }
         },
-        "required": ["id", "slug", "name", "sources", "website_url", "last_modified"],
+        "required": [
+          "id",
+          "slug",
+          "name",
+          "sources",
+          "website_url",
+          "last_modified"
+        ],
         "additionalProperties": false
       },
       "Groupset": {
@@ -1631,7 +1641,10 @@
             "$ref": "#/components/schemas/Id"
           },
           "generation": {
-            "type": ["string", "null"],
+            "type": [
+              "string",
+              "null"
+            ],
             "minLength": 1
           },
           "model_number": {
@@ -1714,12 +1727,22 @@
             "additionalProperties": {
               "anyOf": [
                 {
-                  "type": ["string", "number", "boolean", "null"]
+                  "type": [
+                    "string",
+                    "number",
+                    "boolean",
+                    "null"
+                  ]
                 },
                 {
                   "type": "array",
                   "items": {
-                    "type": ["string", "number", "boolean", "null"]
+                    "type": [
+                      "string",
+                      "number",
+                      "boolean",
+                      "null"
+                    ]
                   }
                 }
               ]
@@ -1729,7 +1752,10 @@
             "$ref": "#/components/schemas/Text"
           },
           "weight_g": {
-            "type": ["number", "null"],
+            "type": [
+              "number",
+              "null"
+            ],
             "exclusiveMinimum": 0,
             "description": "Positive weight in grams for a compliant identified configuration, or explicit null when no compliant weight is sourced."
           },
@@ -1760,7 +1786,10 @@
             "items": {
               "type": "object",
               "additionalProperties": false,
-              "required": ["id", "slug"],
+              "required": [
+                "id",
+                "slug"
+              ],
               "properties": {
                 "id": {
                   "$ref": "#/components/schemas/Id"
@@ -1774,7 +1803,10 @@
           "position_weights": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["front", "rear"],
+            "required": [
+              "front",
+              "rear"
+            ],
             "properties": {
               "front": {
                 "$ref": "#/components/schemas/PositionWeight"
@@ -1809,16 +1841,23 @@
             "if": {
               "properties": {
                 "type": {
-                  "enum": ["front-hub", "rear-hub"]
+                  "enum": [
+                    "front-hub",
+                    "rear-hub"
+                  ]
                 }
               }
             },
             "then": {
-              "required": ["weight_excludes_skewers"]
+              "required": [
+                "weight_excludes_skewers"
+              ]
             },
             "else": {
               "not": {
-                "required": ["weight_excludes_skewers"]
+                "required": [
+                  "weight_excludes_skewers"
+                ]
               }
             }
           },
@@ -1831,7 +1870,9 @@
               }
             },
             "then": {
-              "required": ["specifications"],
+              "required": [
+                "specifications"
+              ],
               "properties": {
                 "specifications": {
                   "required": [
@@ -1842,19 +1883,31 @@
                   ],
                   "properties": {
                     "total_capacity_teeth": {
-                      "type": ["integer", "null"],
+                      "type": [
+                        "integer",
+                        "null"
+                      ],
                       "minimum": 1
                     },
                     "maximum_sprocket_teeth": {
-                      "type": ["integer", "null"],
+                      "type": [
+                        "integer",
+                        "null"
+                      ],
                       "minimum": 1
                     },
                     "minimum_sprocket_teeth": {
-                      "type": ["integer", "null"],
+                      "type": [
+                        "integer",
+                        "null"
+                      ],
                       "minimum": 1
                     },
                     "maximum_front_difference_teeth": {
-                      "type": ["integer", "null"],
+                      "type": [
+                        "integer",
+                        "null"
+                      ],
                       "minimum": 0
                     }
                   }
@@ -1871,13 +1924,20 @@
               }
             },
             "then": {
-              "required": ["specifications"],
+              "required": [
+                "specifications"
+              ],
               "properties": {
                 "specifications": {
-                  "required": ["maximum_front_difference_teeth"],
+                  "required": [
+                    "maximum_front_difference_teeth"
+                  ],
                   "properties": {
                     "maximum_front_difference_teeth": {
-                      "type": ["integer", "null"],
+                      "type": [
+                        "integer",
+                        "null"
+                      ],
                       "minimum": 1
                     }
                   }
@@ -1894,12 +1954,16 @@
               }
             },
             "then": {
-              "required": ["specifications"],
+              "required": [
+                "specifications"
+              ],
               "properties": {
                 "specifications": {
                   "oneOf": [
                     {
-                      "required": ["weight_basis"],
+                      "required": [
+                        "weight_basis"
+                      ],
                       "properties": {
                         "weight_basis": {
                           "const": "Pair"
@@ -1908,7 +1972,12 @@
                       "description": "Complete left/right control set, including sets with a brake-only left unit."
                     },
                     {
-                      "required": ["weight_basis", "control_side", "front_speeds", "rear_speeds"],
+                      "required": [
+                        "weight_basis",
+                        "control_side",
+                        "front_speeds",
+                        "rear_speeds"
+                      ],
                       "properties": {
                         "weight_basis": {
                           "const": "Single"
@@ -1940,13 +2009,21 @@
               }
             },
             "then": {
-              "required": ["specifications"],
+              "required": [
+                "specifications"
+              ],
               "properties": {
                 "specifications": {
-                  "required": ["weight_basis"],
+                  "required": [
+                    "weight_basis"
+                  ],
                   "properties": {
                     "weight_basis": {
-                      "enum": ["Pair", "Front", "Rear"]
+                      "enum": [
+                        "Pair",
+                        "Front",
+                        "Rear"
+                      ]
                     }
                   }
                 }
@@ -1963,7 +2040,10 @@
                   "then": {
                     "properties": {
                       "specifications": {
-                        "required": ["includes_brake_pads", "includes_mounting_bolts"],
+                        "required": [
+                          "includes_brake_pads",
+                          "includes_mounting_bolts"
+                        ],
                         "properties": {
                           "includes_brake_pads": {
                             "const": true
@@ -1988,19 +2068,38 @@
               }
             },
             "then": {
-              "required": ["specifications"],
+              "required": [
+                "specifications"
+              ],
               "properties": {
                 "specifications": {
-                  "required": ["weight_basis", "actuation", "mount", "piston_count"],
+                  "required": [
+                    "weight_basis",
+                    "actuation",
+                    "mount",
+                    "piston_count"
+                  ],
                   "properties": {
                     "weight_basis": {
-                      "enum": ["Single", "Front", "Rear", "Pair"]
+                      "enum": [
+                        "Single",
+                        "Front",
+                        "Rear",
+                        "Pair"
+                      ]
                     },
                     "actuation": {
-                      "enum": ["Hydraulic", "Mechanical"]
+                      "enum": [
+                        "Hydraulic",
+                        "Mechanical"
+                      ]
                     },
                     "mount": {
-                      "enum": ["Post mount", "Flat mount", "International Standard"]
+                      "enum": [
+                        "Post mount",
+                        "Flat mount",
+                        "International Standard"
+                      ]
                     },
                     "piston_count": {
                       "anyOf": [
@@ -2027,10 +2126,16 @@
               }
             },
             "then": {
-              "required": ["specifications"],
+              "required": [
+                "specifications"
+              ],
               "properties": {
                 "specifications": {
-                  "required": ["weight_basis", "diameter_mm", "mount"],
+                  "required": [
+                    "weight_basis",
+                    "diameter_mm",
+                    "mount"
+                  ],
                   "properties": {
                     "weight_basis": {
                       "const": "Single"
@@ -2040,7 +2145,10 @@
                       "minimum": 1
                     },
                     "mount": {
-                      "enum": ["Center Lock", "6-bolt"]
+                      "enum": [
+                        "Center Lock",
+                        "6-bolt"
+                      ]
                     }
                   }
                 }
@@ -2056,7 +2164,9 @@
               }
             },
             "then": {
-              "required": ["specifications"],
+              "required": [
+                "specifications"
+              ],
               "properties": {
                 "specifications": {
                   "required": [
@@ -2078,7 +2188,10 @@
                       "const": "Hydraulic"
                     },
                     "position": {
-                      "enum": ["Front", "Rear"]
+                      "enum": [
+                        "Front",
+                        "Rear"
+                      ]
                     },
                     "lever_model": {
                       "type": "string",
@@ -2089,7 +2202,11 @@
                       "minLength": 1
                     },
                     "lever_side": {
-                      "enum": ["Left", "Right", null]
+                      "enum": [
+                        "Left",
+                        "Right",
+                        null
+                      ]
                     },
                     "hose_model": {
                       "anyOf": [
@@ -2114,7 +2231,11 @@
                       ]
                     },
                     "includes_rotor": {
-                      "enum": [true, false, null]
+                      "enum": [
+                        true,
+                        false,
+                        null
+                      ]
                     }
                   }
                 }
@@ -2123,7 +2244,9 @@
           },
           {
             "if": {
-              "required": ["position_weights"]
+              "required": [
+                "position_weights"
+              ]
             },
             "then": {
               "properties": {
@@ -2131,7 +2254,9 @@
                   "const": "brake-calipers"
                 },
                 "specifications": {
-                  "required": ["weight_basis"],
+                  "required": [
+                    "weight_basis"
+                  ],
                   "properties": {
                     "weight_basis": {
                       "const": "Pair"
@@ -2139,7 +2264,9 @@
                   }
                 }
               },
-              "required": ["specifications"]
+              "required": [
+                "specifications"
+              ]
             }
           },
           {
@@ -2155,11 +2282,17 @@
                 "specifications": {
                   "properties": {
                     "link_count": {
-                      "type": ["integer", "null"],
+                      "type": [
+                        "integer",
+                        "null"
+                      ],
                       "minimum": 1
                     },
                     "rear_speeds": {
-                      "type": ["integer", "null"],
+                      "type": [
+                        "integer",
+                        "null"
+                      ],
                       "minimum": 1
                     }
                   }
@@ -2175,10 +2308,15 @@
                     }
                   },
                   "then": {
-                    "required": ["specifications"],
+                    "required": [
+                      "specifications"
+                    ],
                     "properties": {
                       "specifications": {
-                        "required": ["link_count", "rear_speeds"],
+                        "required": [
+                          "link_count",
+                          "rear_speeds"
+                        ],
                         "properties": {
                           "link_count": {
                             "type": "integer",
@@ -2206,7 +2344,10 @@
       "TechnicalDocument": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["url", "title"],
+        "required": [
+          "url",
+          "title"
+        ],
         "properties": {
           "url": {
             "$ref": "#/components/schemas/HttpsUrl"
@@ -2250,10 +2391,17 @@
       "PositionWeight": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["weight_g", "weight_description", "sources"],
+        "required": [
+          "weight_g",
+          "weight_description",
+          "sources"
+        ],
         "properties": {
           "weight_g": {
-            "type": ["number", "null"],
+            "type": [
+              "number",
+              "null"
+            ],
             "exclusiveMinimum": 0,
             "description": "Weight of one caliper at the specified position, or null when not sourced."
           },
@@ -2280,7 +2428,10 @@
               }
             },
             "then": {
-              "required": ["includes_brake_pads", "includes_mounting_bolts"],
+              "required": [
+                "includes_brake_pads",
+                "includes_mounting_bolts"
+              ],
               "properties": {
                 "includes_brake_pads": {
                   "const": true
@@ -2323,7 +2474,11 @@
       "ComponentType": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "name", "last_modified"],
+        "required": [
+          "id",
+          "name",
+          "last_modified"
+        ],
         "properties": {
           "id": {
             "$ref": "#/components/schemas/ComponentTypeId"
@@ -2344,7 +2499,10 @@
       "ApiIndex": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["catalogue_version", "data"],
+        "required": [
+          "catalogue_version",
+          "data"
+        ],
         "properties": {
           "catalogue_version": {
             "$ref": "#/components/schemas/CatalogueVersion"
@@ -2352,7 +2510,10 @@
           "data": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["api_version", "endpoints"],
+            "required": [
+              "api_version",
+              "endpoints"
+            ],
             "properties": {
               "api_version": {
                 "const": "v1"
@@ -2407,7 +2568,12 @@
       "Catalogue": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["manufacturers", "groupsets", "components", "component_types"],
+        "required": [
+          "manufacturers",
+          "groupsets",
+          "components",
+          "component_types"
+        ],
         "properties": {
           "manufacturers": {
             "type": "array",
@@ -2438,7 +2604,10 @@
       "CatalogueResponse": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["catalogue_version", "data"],
+        "required": [
+          "catalogue_version",
+          "data"
+        ],
         "properties": {
           "catalogue_version": {
             "$ref": "#/components/schemas/CatalogueVersion"
@@ -2451,7 +2620,10 @@
       "ManufacturerResponse": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["catalogue_version", "data"],
+        "required": [
+          "catalogue_version",
+          "data"
+        ],
         "properties": {
           "catalogue_version": {
             "$ref": "#/components/schemas/CatalogueVersion"
@@ -2464,7 +2636,10 @@
       "ManufacturerCollection": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["catalogue_version", "data"],
+        "required": [
+          "catalogue_version",
+          "data"
+        ],
         "properties": {
           "catalogue_version": {
             "$ref": "#/components/schemas/CatalogueVersion"
@@ -2480,7 +2655,10 @@
       "GroupsetResponse": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["catalogue_version", "data"],
+        "required": [
+          "catalogue_version",
+          "data"
+        ],
         "properties": {
           "catalogue_version": {
             "$ref": "#/components/schemas/CatalogueVersion"
@@ -2493,7 +2671,10 @@
       "GroupsetCollection": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["catalogue_version", "data"],
+        "required": [
+          "catalogue_version",
+          "data"
+        ],
         "properties": {
           "catalogue_version": {
             "$ref": "#/components/schemas/CatalogueVersion"
@@ -2509,7 +2690,10 @@
       "ComponentResponse": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["catalogue_version", "data"],
+        "required": [
+          "catalogue_version",
+          "data"
+        ],
         "properties": {
           "catalogue_version": {
             "$ref": "#/components/schemas/CatalogueVersion"
@@ -2522,7 +2706,10 @@
       "ComponentCollection": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["catalogue_version", "data"],
+        "required": [
+          "catalogue_version",
+          "data"
+        ],
         "properties": {
           "catalogue_version": {
             "$ref": "#/components/schemas/CatalogueVersion"
@@ -2538,7 +2725,10 @@
       "ComponentTypeResponse": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["catalogue_version", "data"],
+        "required": [
+          "catalogue_version",
+          "data"
+        ],
         "properties": {
           "catalogue_version": {
             "$ref": "#/components/schemas/CatalogueVersion"
@@ -2551,7 +2741,10 @@
       "ComponentTypeCollection": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["catalogue_version", "data"],
+        "required": [
+          "catalogue_version",
+          "data"
+        ],
         "properties": {
           "catalogue_version": {
             "$ref": "#/components/schemas/CatalogueVersion"
@@ -2566,7 +2759,11 @@
       },
       "OpenApiDocument": {
         "type": "object",
-        "required": ["openapi", "info", "paths"],
+        "required": [
+          "openapi",
+          "info",
+          "paths"
+        ],
         "properties": {
           "openapi": {
             "type": "string",

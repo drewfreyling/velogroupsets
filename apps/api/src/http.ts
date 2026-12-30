@@ -109,12 +109,12 @@ export async function readJson(request: Request, limit = 12_000) {
   }
 }
 export function text(value: unknown, min: number, max: number, label: string) {
-  // Reject non-whitespace control characters in user text deliberately.
-  // eslint-disable-next-line no-control-regex
   if (
     typeof value !== 'string' ||
     value.trim().length < min ||
     value.trim().length > max ||
+    // Reject non-whitespace control characters in user text deliberately.
+    // eslint-disable-next-line no-control-regex
     /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(value)
   )
     throw new HttpError(400, `Enter ${label} between ${min} and ${max} characters.`);
