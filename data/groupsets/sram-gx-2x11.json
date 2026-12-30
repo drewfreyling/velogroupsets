@@ -1,0 +1,28 @@
+{
+  "id": "sram-gx-2x11",
+  "slug": "gx-2x11",
+  "name": "GX",
+  "manufacturer_id": "sram",
+  "model_number": "2×11",
+  "start_year": 2015,
+  "category": "mtb",
+  "generation": "Original double-chainring eleven-speed GX branch introduced in April 2015, distinct from the existing GX 1×11 and ten-speed double ranges. Dedicated X-Actuation front/rear derailleurs and paired trigger or Grip Shift controls use the explicitly listed XG-1150 cassette and PC-X1/PC-1130 chains. The 2016 edition establishes this inventory; the introduction year does not date every later hardware option. Unresolved alternate-cage labels and weight configurations remain unknown.",
+  "sources": [
+    {
+      "url": "https://www.bikeradar.com/news/sram-gx-groupset-first-look-2",
+      "title": "BikeRadar, 2 April 2015 GX launch: distinct 1×11, 2×11 and 2×10 branches; separate actuation systems, double cranksets and controls"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=84",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 84: GX-1400 double X-GLIDE crank and dedicated GX eleven-speed front derailleur; preserved by distributor Propartes"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=85",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 85: GX 2×11 rear derailleur, paired Trigger and Grip Shift controls, XG-1150 cassette and PC-1130 chain; preserved by distributor Propartes"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=143",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 143: GX 2×11 specification table: dedicated components and explicit PC-X1/PC-1130 inventory; preserved by distributor Propartes"
+    }
+  ]
+}

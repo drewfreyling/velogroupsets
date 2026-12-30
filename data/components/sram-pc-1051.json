@@ -4,7 +4,8 @@
   "name": "PC-1051 ten-speed chain",
   "manufacturer_id": "sram",
   "groupset_ids": [
-    "sram-rival-10-speed"
+    "sram-rival-10-speed",
+    "sram-gx-2x10"
   ],
   "type": "chain",
   "model_number": "PC-1051",
@@ -21,6 +22,10 @@
       "url": "https://issuu.com/monzaimports/docs/sram_road_11/25",
       "title": "Original SRAM 2011 Road catalogue, Monza Imports dealer archive, viewer page 25: Rival chapter, PC 1051 PowerChain, ten speeds, older 277 g at 114 links",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=86",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 86: PC-1051 explicitly listed under GX 2×10: ten-speed, 272 g at 114 links; preserved by distributor Propartes"
     }
   ],
   "specifications": {

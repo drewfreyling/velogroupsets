@@ -17,7 +17,7 @@ Reviewed on **26 December 2026**. Adds **six groupsets, 32 component records and
 
 SRAM's [manufacturer history](https://www.sram.com/en/company/about/history) explicitly places XX1's 1×11 introduction in **2012**. Contemporary launch reports establish **[X01 on 1 August 2013](https://www.bikeradar.com/news/sram-x01-groupset-first-look)**, **[X1 on 2 May 2014](https://www.bikeradar.com/news/sram-x1-first-look)**, **[GX on 2 April 2015](https://www.bikeradar.com/news/sram-gx-groupset-first-look-2)**, **[NX on 11 February 2016](https://www.bikeradar.com/news/sram-nx-the-most-affordable-1x11-drivetrain-yet)** and **[EX1 on 3 June 2016](https://www.bikeradar.com/news/sram-gives-e-mountain-bikes-a-little-something-extra)**. Introduction dates come from the publications and article bodies, rather than retrieval dates or later service-manual editions.
 
-These are distinct from the existing twelve-speed Eagle, AXS and Transmission generations. EX1 is the original eight-speed mid-drive e-MTB system. GX's two-chainring branches and X01 DH remain follow-up work. The group introduction year does not imply that every later documented hardware revision existed at launch.
+These are distinct from the existing twelve-speed Eagle, AXS and Transmission generations. EX1 is the original eight-speed mid-drive e-MTB system. Later reviews add [GX's two-chainring branches](sram-gx-double-ranges.md), [seven-speed X01 DH](sram-xx-x0-and-x01-dh.md) and [ten-speed X01 DH](sram-30-x01-dh-ten-speed.md). The group introduction year does not imply that every later documented hardware revision existed at launch.
 
 ## Original publications and identities
 

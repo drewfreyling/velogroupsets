@@ -1,0 +1,32 @@
+{
+  "id": "sram-gx-2x11-grip-shift-pair",
+  "slug": "gx-2x11-grip-shift-pair",
+  "name": "GX 2×11 Grip Shift pair",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-gx-2x11"
+  ],
+  "type": "shifters",
+  "model_number": "GX 2x11 X-ACTUATION Grip Shift",
+  "weight_g": 286,
+  "weight_description": "Manufacturer-listed 286 g for the complete GX 2×11 left/right Grip Shift control set in the original 2016 catalogue. The figure includes clamps, cable and JAWS lock-on grips. The model is catalogued as a 2×11 front/rear set, so its per-model figure is accepted as the pair weight under the catalogue-set rule; it is not doubled.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=85",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 85: GX 2x11 X-ACTUATION Grip Shift, 286 g including clamps, cable and JAWS lock-on grips; complete 2×11 set; preserved by distributor Propartes"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=143",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 143: GX 2x11 X-ACTUATION Grip Shift complete 2×11 front/rear set, 286 g including clamps, cable and JAWS lock-on grips; preserved by distributor Propartes"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 2,
+    "rear_speeds": 11,
+    "control_type": "Twist",
+    "cable_pull_ratio": "X-Actuation",
+    "weight_source_type": "Manufacturer-listed"
+  }
+}

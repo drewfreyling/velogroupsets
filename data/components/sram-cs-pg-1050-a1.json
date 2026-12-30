@@ -4,7 +4,8 @@
   "name": "Apex cassette",
   "manufacturer_id": "sram",
   "groupset_ids": [
-    "sram-apex-10-speed"
+    "sram-apex-10-speed",
+    "sram-gx-2x10"
   ],
   "type": "cassette",
   "model_number": "CS-PG-1050-A1",
@@ -30,6 +31,10 @@
       "url": "https://issuu.com/monzaimports/docs/sram_road_11/29",
       "title": "SRAM Road Bicycle 2011 Catalogue, viewer p. 29: PG-1050, 299 g for 11–32T, full ten-sprocket sequence",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=86",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 86: PG-1050 explicitly listed under GX 2×10: 299 g at 11–32T; range-page identity used instead of erroneous PG-1150 table heading; preserved by distributor Propartes"
     }
   ],
   "specifications": {

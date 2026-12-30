@@ -5,7 +5,8 @@
   "manufacturer_id": "sram",
   "groupset_ids": [
     "sram-x1-11-speed",
-    "sram-gx-11-speed"
+    "sram-gx-11-speed",
+    "sram-gx-2x11"
   ],
   "type": "chain",
   "model_number": "PC-X1",
@@ -22,6 +23,10 @@
       "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=142",
       "title": "SRAM 2016 original manufacturer catalogue, PDF/printed p. 142: PC-X1 258 g / 114 links and explicit X1 / GX range membership; preserved by distributor Propartes",
       "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=143",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 143: PC-X1 explicitly listed under GX 2×11: eleven-speed, 258 g at 114 links; preserved by distributor Propartes"
     }
   ],
   "specifications": {

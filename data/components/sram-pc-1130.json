@@ -4,7 +4,8 @@
   "name": "PC-1130 eleven-speed chain",
   "manufacturer_id": "sram",
   "groupset_ids": [
-    "sram-rival-22"
+    "sram-rival-22",
+    "sram-gx-2x11"
   ],
   "type": "chain",
   "model_number": "PC-1130",
@@ -26,6 +27,10 @@
       "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=144",
       "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed page 144: GX 2x10 table labels PC-1130 ten-speed and 272 g at 114 links; unresolved contradictory model entry; archived manufacturer publication",
       "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=85",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 85: PC-1130 explicitly listed under GX 2×11; no resolution of same-edition conflicting weights; preserved by distributor Propartes"
     }
   ],
   "specifications": {

@@ -1,0 +1,45 @@
+{
+  "id": "sram-gx-2x10-long-rear-derailleur",
+  "slug": "gx-2x10-long-rear-derailleur",
+  "name": "GX 2×10 long-cage rear derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-gx-2x10"
+  ],
+  "type": "rear-derailleur",
+  "model_number": "RD-GX-T21-A1",
+  "weight_g": 302,
+  "weight_description": "Manufacturer-listed 302 g for the GX 2×10 Long-cage rear derailleur with Roller Bearing Clutch in the original 2016 range page and specification table. The table explicitly identifies Long with Roller Bearing Clutch; this is not the different eleven-speed GX assembly.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=57",
+    "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 57: GX 2×10 Type 2.1 complete rear-derailleur family RD-GX-T21-A1, separate from GX 1×11 and other-speed assemblies"
+  },
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=86",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 86: GX 2×10 Long rear derailleur, 302 g with Roller Bearing Clutch; preserved by distributor Propartes"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=144",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 144: GX 2×10 Long cage, 302 g, Exact Actuation, explicit up-to-36T sprocket maximum; no smallest sprocket, total capacity or front-difference limit; preserved by distributor Propartes"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=57",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 57: GX 2×10 Type 2.1 complete rear-derailleur family RD-GX-T21-A1, separate from GX 1×11 and other-speed assemblies"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "rear_speeds": 10,
+    "cage": "Long",
+    "cage_material": "Aluminum",
+    "cable_pull_ratio": "Exact Actuation",
+    "clutch": true,
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 36,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null,
+    "weight_reference_cage": "Long",
+    "weight_source_type": "Manufacturer-listed"
+  }
+}

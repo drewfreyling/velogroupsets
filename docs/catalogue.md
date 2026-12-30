@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [GX double-chainring review](sram-gx-double-ranges.md) adds the missing 2015 GX 2×11 and 2×10 ranges with eight components each. Nine new identities, seven shared existing parts and five qualified weights bring the catalogue to 367 groupsets and 3,223 components. Existing fields and source prefixes are preserved; disputed chain weights and unqualified crank/front-derailleur masses remain unknown. No schema changes are needed.
+
 The [3.0/X01 DH ten-speed review](sram-30-x01-dh-ten-speed.md) adds two missing SRAM ranges with five listed components each. Seven new identities and three sourced shared memberships preserve distinct actuation systems, control versions and existing weights; the standard 3.0 set gains its 162 g catalogue reference under the existing pair rule. Totals become 365 groupsets and 3,214 components without schema changes.
 
 The [X4/X3 MTB review](sram-x4-x3-mtb.md) adds two missing SRAM ranges with five listed components each, nine new identities and seven manufacturer-listed weights. The shared 3.0 front derailleur has one record; X3's unpublished capacities and the unqualified S600 mass remain unknown. The catalogue now contains 363 groupsets and 3,207 components, using the existing schemas.

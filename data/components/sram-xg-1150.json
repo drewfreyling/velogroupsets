@@ -4,7 +4,8 @@
   "name": "XG-1150 eleven-speed 10–42T cassette",
   "manufacturer_id": "sram",
   "groupset_ids": [
-    "sram-gx-11-speed"
+    "sram-gx-11-speed",
+    "sram-gx-2x11"
   ],
   "type": "cassette",
   "model_number": "XG-1150",
@@ -21,6 +22,10 @@
       "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=83",
       "title": "SRAM 2016 original manufacturer catalogue, PDF/printed p. 83: XG-1150 explicitly listed 10–42T range and GX membership; preserved by distributor Propartes",
       "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=85",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 85: XG-1150 explicitly listed under GX 2×11: 394 g, eleven-speed 10–42T; preserved by distributor Propartes"
     }
   ],
   "specifications": {
