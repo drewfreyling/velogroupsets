@@ -1,0 +1,40 @@
+{
+  "id": "sram-sx4-2005-3x8-trigger-control-pair",
+  "slug": "sx4-2005-3x8-trigger-control-pair",
+  "name": "SX 4 indexed 3×8 trigger-control pair",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-sx4-8-speed"
+  ],
+  "type": "shifters",
+  "model_number": "SX 4",
+  "weight_g": 260,
+  "weight_description": "Calculated 260 g for the complete SX 4 indexed 3×8 trigger-control pair: manufacturer-listed triple-front 130 g + 8-speed rear 130 g = 260 g. The exact position-specific columns in New Technical Specifications 2006, released February 2005, identify both inputs. This is the Uni-Lever trigger version, separately catalogued from Half Pipe twist controls. Both public model names are SX 4; no unpublished assembly numbers are invented. This is a labelled sum of the two published side figures, not a directly printed pair total or an assumed doubling of an unpositioned figure.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=28",
+      "title": "Original SRAM New Technical Specifications 2006, released February 2005, PDF p. 28 / printed p. 26: SX 4 Uni-Lever trigger controls; indexed triple-front 130 g and eight-speed 1:1 rear 130 g, selected 3×8 pair"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 8,
+    "control_type": "Trigger",
+    "shifting": "Indexed",
+    "actuation": "SRAM 1:1 Actuation Ratio (rear)",
+    "release_mechanism": "Uni-Lever Technology",
+    "gear_indicator": "Window",
+    "cable_adjuster": "Indexing",
+    "handlebar_clamp_diameter_mm": 22.3,
+    "reference_edition": "SRAM New Technical Specifications 2006, released February 2005, publication 2011 E",
+    "control_assembly": "Uni-Lever trigger complete left/right reference: indexed triple-front control plus the 8-speed rear version. Other micro-adjust front or differently indexed rear variants are not substituted.",
+    "weight_method": "Sum of manufacturer side weights",
+    "left_model": "SX 4 Front / Index (3-speed)",
+    "right_model": "SX 4 Rear 1:1 Actuation Ratio (8-speed)",
+    "left_weight_g": 130,
+    "right_weight_g": 130,
+    "weight_source_type": "Calculated from manufacturer side weights"
+  }
+}

@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [SX 5 / SX 4 review](sram-sx4-sx5-mtb-ranges.md) adds two missing SRAM MTB ranges with seven sourced component configurations. Both Long rear derailleurs weigh 309 g; SX 4 control-pair sums are 174 g for Half Pipe twist and 260 g for Uni-Lever triggers. Medium-cage and SX 5 control weights stay unknown. The 2005 reference year follows the manufacturer's explicit publication date. Totals become 369 groupsets and 3,253 components without schema changes.
+
 The [Saint / SLX hub review](shimano-saint-slx-hub-weights.md) adds FH-M815 at 367 g and FH-M810 at 355 g with the manufacturer's axle/QR exclusions, plus HB-M810 and HB-M667 at 225 g each without QR. The SLX front weight explicitly excludes its lockring; the Saint front row leaves lockring inclusion unspecified. Four unique model additions bring the catalogue to 367 groupsets and 3,246 components, preserving earlier data and existing schemas.
 
 The [Saint control / XT-XTR hub review](shimano-saint-control-xt-xtr-hub-weights.md) adds HB-M758 at 205 g, HB-M778 at 169 g and HB-M978 at 165 g as skewer-free 15 mm front-hub references, with the two Center Lock weights explicitly excluding lockrings. It also adds the BL-M810 hydraulic lever pair at 266 g. Four unique model additions bring the catalogue to 367 groupsets and 3,242 components; earlier records and schemas are preserved.

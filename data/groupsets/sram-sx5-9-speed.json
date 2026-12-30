@@ -1,0 +1,28 @@
+{
+  "id": "sram-sx5-9-speed",
+  "slug": "sx5-9-speed",
+  "name": "SX 5",
+  "manufacturer_id": "sram",
+  "model_number": "9-speed",
+  "start_year": 2005,
+  "category": "mtb",
+  "generation": "Historical SRAM SX 5 reference documented in New Technical Specifications 2006, explicitly released February 2005. The recorded year establishes presence by that manufacturer publication date, not a confirmed first retail introduction or an inferred 2006 marketing-model-year launch. Rear derailleurs support nine/eight speeds; this starter inventory selects indexed triple-front/nine-speed Shorty twist controls. Distinct from the separately named later X-5 references; no renaming, hardware or weight equivalence is assumed.",
+  "sources": [
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=2",
+      "title": "Original SRAM New Technical Specifications 2006, publication 2011 E, PDF p. 2: explicitly released February 2005, copyright 2005; original manufacturer manual preserved by nuxx.net"
+    },
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=3",
+      "title": "Original SRAM New Technical Specifications 2006, released February 2005, PDF p. 3 / printed p. 1: MTB range contents explicitly name SX 5 and SX 4 rear derailleurs, SX 5 twist controls and SX 4 twist/trigger controls"
+    },
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=19",
+      "title": "Original SRAM New Technical Specifications 2006, released February 2005, PDF p. 19 / printed p. 17: exact SX 5 and SX 4 Long/Medium columns, 45T/37T capacities, 34T largest, 11T smallest, 22T front difference; Long 309 g and Medium N/A in each family"
+    },
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=22",
+      "title": "Original SRAM New Technical Specifications 2006, released February 2005, PDF p. 22 / printed p. 20: SX 5 Shorty twist controls, indexed triple-front and nine/eight-speed 1:1 rear options, 65 mm per control; selected 3×9 pair, weights N/A"
+    }
+  ]
+}
