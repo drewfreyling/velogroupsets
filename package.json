@@ -18,7 +18,7 @@
     "api:spec:check": "node scripts/build-openapi.mjs --check",
     "lint": "eslint . --max-warnings 0 --cache --cache-strategy content --cache-location .cache/eslint/",
     "lint:changed": "node scripts/check-changed.mjs --lint-only",
-    "check:changed": "node scripts/check-changed.mjs"
+    "check:changed": "node scripts/check-changed.mjs --format"
   },
   "dependencies": {
     "@fontsource-variable/source-sans-3": "~6.0.0",
@@ -38,6 +38,8 @@
     "globals": "~17.15.0",
     "miniflare": "~5.20261217.1",
     "parse5": "~8.1.1",
+    "prettier": "~3.10.3",
+    "prettier-plugin-astro": "~1.1.2",
     "sharp": "~0.35.6",
     "typescript-eslint": "^8.77.0",
     "wrangler": "~4.177.0"

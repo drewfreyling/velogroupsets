@@ -1,0 +1,9 @@
+**/node_modules/
+**/dist/
+**/.astro/
+**/.wrangler/
+**/.cache/
+coverage/
+playwright-report/
+test-results/
+apps/api/generated/
