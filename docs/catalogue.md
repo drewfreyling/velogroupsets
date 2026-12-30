@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [Saint control / XT-XTR hub review](shimano-saint-control-xt-xtr-hub-weights.md) adds HB-M758 at 205 g, HB-M778 at 169 g and HB-M978 at 165 g as skewer-free 15 mm front-hub references, with the two Center Lock weights explicitly excluding lockrings. It also adds the BL-M810 hydraulic lever pair at 266 g. Four unique model additions bring the catalogue to 367 groupsets and 3,242 components; earlier records and schemas are preserved.
+
 The [Deore / SLX brake review](shimano-deore-slx-brake-pair-weights.md) adds BR-M675 at 264 g, BR-M615 at 285 g and BR-M665 at 300 g as explicitly published front/rear caliper pairs, plus BL-M665 at 262 g for the hydraulic lever pair. Source-backed pads, fixing hardware and adapter limits stay explicit. Totals become 367 groupsets and 3,238 components, with all earlier data and schemas preserved.
 
 The [XTR / XT / SLX caliper review](shimano-xtr-xt-slx-caliper-pair-weights.md) adds four missing models with explicit manufacturer F&R weights: BR-M985 at 190 g, BR-M987 at 186 g, BR-M785 at 262 g and BR-M666 at 260 g. Factory pad references distinguish finned and unfinned assemblies; adapter allowances remain explicitly unspecified. All earlier data is preserved, with 367 groupsets and 3,234 components using existing fields.

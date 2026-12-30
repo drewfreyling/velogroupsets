@@ -1,0 +1,49 @@
+{
+  "id": "shimano-hb-m978",
+  "slug": "hb-m978",
+  "name": "XTR 15 mm Center Lock front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m970"
+  ],
+  "type": "front-hub",
+  "model_number": "HB-M978",
+  "weight_g": 165,
+  "weight_description": "Manufacturer-listed 165 g for the complete HB-M978 XTR Center Lock front hub for a 15 mm fork through axle, with 100 mm over-locknut width, without the rotor lockring or quick release. The exact 2009 Trade Sales Support Manual column (PDF/printed p. 208) explicitly says w/o Lockring and the front-hub weight footnote says without QR. The complete internal hub axle remains included; the external through axle is supplied with the fork. The table lists a 32-hole model, but the weight row does not independently select a weighed drilling. No lockring, axle or skewer mass is added or deducted.",
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HB-M978-2839/EV-HB-M978-2839C.pdf",
+      "title": "Shimano EV-HB-M978-2839C: exact HB-M978 complete factory assembly and service parts; internal axle or control components identified independently from weight"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=208",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed p. 208: exact XTR HB-M978 165 g without lockring, 15 mm through axle and 100 mm O.L.D.; front-hub Average Weight footnote explicitly without QR"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2010_SPECIFICATION.pdf#page=70",
+      "title": "Shimano 2010 specification archive, dated 11 January 2009, PDF p. 70 / printed p. 137: XTR HB-M978 15 mm / 100 mm Center Lock model, 32-hole option; fork supplies the separate through axle"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "axle_type": "15 mm through axle",
+    "rotor_mount": "Center Lock",
+    "over_locknut_dimension_mm": 100,
+    "spoke_hole_options": [
+      32
+    ],
+    "weight_exclusions": [
+      "Quick release",
+      "Fork through axle",
+      "Disc brake rotor lock ring"
+    ],
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2009 Trade Sales Support Manual",
+    "includes_rotor_lockring": false
+  },
+  "weight_excludes_skewers": true,
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/HB-M978-2839/EV-HB-M978-2839C.pdf",
+    "title": "Shimano EV-HB-M978-2839C: exact HB-M978 complete factory assembly and service parts; internal axle or control components identified independently from weight"
+  }
+}
