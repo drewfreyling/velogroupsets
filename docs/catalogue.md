@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [Deore / SLX brake review](shimano-deore-slx-brake-pair-weights.md) adds BR-M675 at 264 g, BR-M615 at 285 g and BR-M665 at 300 g as explicitly published front/rear caliper pairs, plus BL-M665 at 262 g for the hydraulic lever pair. Source-backed pads, fixing hardware and adapter limits stay explicit. Totals become 367 groupsets and 3,238 components, with all earlier data and schemas preserved.
+
 The [XTR / XT / SLX caliper review](shimano-xtr-xt-slx-caliper-pair-weights.md) adds four missing models with explicit manufacturer F&R weights: BR-M985 at 190 g, BR-M987 at 186 g, BR-M785 at 262 g and BR-M666 at 260 g. Factory pad references distinguish finned and unfinned assemblies; adapter allowances remain explicitly unspecified. All earlier data is preserved, with 367 groupsets and 3,234 components using existing fields.
 
 The [XT V-brake / Deore rotor review](shimano-xt-vbrake-rotor-weights.md) adds BR-M770 at 350 g per pair with its pair basis explicitly inferred, BR-M535 at 180 g for the front IS-adapter assembly, and SM-RT61 at 160 g for the 160 mm rotor including fixing bolts. All earlier data is preserved; totals become 367 groupsets and 3,230 components using existing fields.

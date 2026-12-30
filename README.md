@@ -61,6 +61,8 @@ The [earlier nine-speed MTB review](docs/sram-nine-speed-mtb.md) adds X0, X9, X7
 
 The [X4/X3 MTB review](docs/sram-x4-x3-mtb.md) adds the missing eight-speed X4 and seven-speed X3 ranges with five listed components each. Nine new component records include seven manufacturer-listed weights and one shared 3.0 front derailleur; uncertain first-introduction dates and unpublished limits are documented without changing the schemas.
 
+The [Deore / SLX brake review](docs/shimano-deore-slx-brake-pair-weights.md) adds three missing caliper models and the BL-M665 lever pair with explicit manufacturer pair weights. Pad, fixing-hardware and adapter references use existing fields and retain source limitations.
+
 The [XTR / XT / SLX caliper review](docs/shimano-xtr-xt-slx-caliper-pair-weights.md) adds four missing model records with explicit manufacturer pair weights and identified finned/unfinned resin-pad references, using existing fields.
 
 The [XT V-brake / Deore rotor review](docs/shimano-xt-vbrake-rotor-weights.md) adds BR-M770 at 350 g per pair with an explicitly inferred pair basis, BR-M535 at 180 g for the front IS-adapter assembly, and SM-RT61 at 160 g including rotor-fixing bolts. It uses existing fields and preserves earlier catalogue data.

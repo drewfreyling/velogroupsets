@@ -1,0 +1,51 @@
+{
+  "id": "shimano-br-m675",
+  "slug": "br-m675",
+  "name": "SLX hydraulic disc-brake caliper pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-slx-m670"
+  ],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-M675",
+  "weight_g": 264,
+  "weight_description": "Manufacturer-listed 264 g for the complete front/rear BR-M675 post-mount caliper pair with resin pads. The 2014–2015 specification handbook v2.0 (5 December 2014, PDF p. 44 / printed p. 41) explicitly labels this F&R, Resin pad. The 2013–2014 v1.8 handbook (25 October 2013, PDF p. 35 / printed p. 32) gives the same figure. Includes complete factory pads and caliper-fixing bolts under the factory-caliper convention. The weight row does not select a pad revision, radiator-fin configuration, bolt length or adapter allowance. Optional IS adapters are separate service parts; no adapter or hardware mass is adjusted. Lever, hose and rotor are separate assemblies and excluded. The published pair total is not divided into position estimates.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/BR-M675-F-3395/EV-BR-M675-F-3395A.pdf",
+    "title": "Shimano EV-BR-M675-F-3395A: exact BR-M675 complete factory assembly and service hardware; distinct hydraulic components identified separately"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BR-M675-F-3395/EV-BR-M675-F-3395A.pdf",
+      "title": "Shimano EV-BR-M675-F-3395A: exact BR-M675 complete factory assembly and service hardware; distinct hydraulic components identified separately"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=35",
+      "title": "Shimano 2013–2014 specifications v1.8, 25 October 2013, PDF p. 35 / printed p. 32: SLX BR-M675 264 g F&R with resin pads, post mount, two pistons and factory fixing hardware"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=44",
+      "title": "Shimano 2014–2015 specifications v2.0, 5 December 2014, PDF p. 44 / printed p. 41: exact BR-M675 264 g F&R resin-pad reference and both Deore/SHIMANO-logo BR-M615 columns at 285 g F&R resin-pad references; caliper averages and fixing hardware"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Line-up_chart_all_v019_en.pdf#page=9",
+      "title": "Shimano 2013–2014 line-up v1.9, 13 December 2013, PDF p. 9 / printed p. 7: SLX M670-family inventory explicitly includes BR-M675"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Hydraulic",
+    "mount": "Post mount",
+    "piston_count": 2,
+    "fluid_type": "SHIMANO mineral oil",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "includes_lever": false,
+    "includes_hose": false,
+    "includes_rotor": false,
+    "pad_reference": "Resin pads; weighed revision and fin configuration not selected",
+    "adapter_reference": "Post-mount caliper reference; weight row does not identify an adapter allowance",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2014–2015 specifications v2.0, 5 December 2014"
+  }
+}

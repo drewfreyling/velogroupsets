@@ -1,0 +1,49 @@
+{
+  "id": "shimano-br-m665",
+  "slug": "br-m665",
+  "name": "SLX hydraulic disc-brake caliper pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-slx-m660"
+  ],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-M665",
+  "weight_g": 300,
+  "weight_description": "Manufacturer-listed 300 g for the complete front/rear BR-M665 hydraulic caliper pair with resin pads and fixing bolts, without adapters. The exact SLX column in the 2009 Trade Sales Support Manual (PDF/printed p. 207) explicitly says F&R, resin pad, w/o adapter under the with-fixing-bolts heading. This model-specific adapter exclusion is retained alongside the table’s general International Standard footnote. The caliper body is post mount, with IS mounting available using an adapter. The weighed resin-pad revision and fixing-bolt lengths are not selected. Lever, hose and rotor are separate assemblies and excluded. No adapter or hardware mass is deducted, and the published pair total is not divided into estimated front/rear weights.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/BR-M665-F-2801/EV-BR-M665-F-2801.pdf",
+    "title": "Shimano EV-BR-M665-F-2801: exact BR-M665 complete factory assembly and service hardware; distinct hydraulic components identified separately"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BR-M665-F-2801/EV-BR-M665-F-2801.pdf",
+      "title": "Shimano EV-BR-M665-F-2801: exact BR-M665 complete factory assembly and service hardware; distinct hydraulic components identified separately"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=207",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed p. 207: SLX BR-M665 300 g F&R, resin pads, without adapter, with-fixing-bolts heading; separate BL-M665 262 g under Average Weight (pair), alongside SL-M660 inventory"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2010_SPECIFICATION.pdf#page=39",
+      "title": "Shimano 2010 specification archive, PDF p. 39: BR-M665 SLX hydraulic two-piston post-mount caliper, factory pads, recommended BL-M665 control and separate rotor/hose references"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Hydraulic",
+    "mount": "Post mount",
+    "piston_count": 2,
+    "fluid_type": "SHIMANO mineral oil",
+    "recommended_lever_model": "BL-M665",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "includes_adapter": false,
+    "includes_lever": false,
+    "includes_hose": false,
+    "includes_rotor": false,
+    "pad_reference": "Resin pads; exact weighed revision not selected",
+    "adapter_reference": "Adapters explicitly excluded by the manufacturer weight row",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2009 Trade Sales Support Manual"
+  }
+}

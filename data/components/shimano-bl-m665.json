@@ -1,0 +1,40 @@
+{
+  "id": "shimano-bl-m665",
+  "slug": "bl-m665",
+  "name": "SLX hydraulic brake-lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-slx-m660"
+  ],
+  "type": "brake-levers",
+  "model_number": "BL-M665",
+  "weight_g": 262,
+  "weight_description": "Manufacturer-listed 262 g for the complete left/right BL-M665 hydraulic brake-lever pair. The 2009 Trade Sales Support Manual (PDF/printed p. 207) prints 262 g under Average Weight (pair), separately from the BR-M665 caliper and rotor figures; the upper SLX brake-lever row repeats 262 g. Includes the factory lever/bracket and master-cylinder assemblies identified in the manufacturer drawing. Calipers, hoses and rotors are separate assemblies and excluded. The table’s available hose lengths do not identify a weighed hose, and the lever fluid-fill state is unspecified. No single-side weight is doubled or caliper/system total substituted.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/BL-M665-2803/EV-BL-M665-2803A.pdf",
+    "title": "Shimano EV-BL-M665-2803A: exact BL-M665 complete factory assembly and service hardware; distinct hydraulic components identified separately"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BL-M665-2803/EV-BL-M665-2803A.pdf",
+      "title": "Shimano EV-BL-M665-2803A: exact BL-M665 complete factory assembly and service hardware; distinct hydraulic components identified separately"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=207",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed p. 207: SLX BR-M665 300 g F&R, resin pads, without adapter, with-fixing-bolts heading; separate BL-M665 262 g under Average Weight (pair), alongside SL-M660 inventory"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2010_SPECIFICATION.pdf#page=41",
+      "title": "Shimano 2010 specification archive, PDF p. 41: exact BL-M665 SLX hydraulic lever, mineral oil, 1.5-finger blade and recommended BR-M665 caliper"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Hydraulic",
+    "fluid_type": "SHIMANO mineral oil",
+    "includes_hose": false,
+    "includes_rotor": false,
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2009 Trade Sales Support Manual"
+  }
+}
