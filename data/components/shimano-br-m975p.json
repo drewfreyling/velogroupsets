@@ -1,0 +1,43 @@
+{
+  "id": "shimano-br-m975p",
+  "slug": "br-m975p",
+  "name": "XTR post-mount hydraulic disc-brake caliper pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m970"
+  ],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-M975P",
+  "weight_g": 221,
+  "weight_description": "Manufacturer-listed 221 g for the complete front/rear BR-M975P XTR post-mount hydraulic caliper pair with factory pads and fixing bolts. The exact 2009 Trade Sales Support Manual column (PDF/printed p. 206) says 221g (F&R) under Average Weight (w/fixing bolts). The exact-model 2008 specification column identifies two opposed pistons and standard M07Ti resin pads, with M06Ti metal pads optional; the weight row does not select the weighed pad compound. The weight heading’s double-asterisk footnote says International standard; adapter inclusion and sizes are not separately itemised. The caliper body is post-mount, and this reference is not asserted to be adapter-free. Levers, hoses and rotors are separate assemblies. BR-M975P is distinct from the existing BR-M975 International Standard model at 217 g; the pair is not split into estimated position weights.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=35",
+    "title": "Shimano 2008 specification handbook, dated 12 February 2007, PDF/printed p. 35: distinct BR-M975P and BR-M775 hydraulic two-piston calipers, post-type fitting, mineral oil and factory standard/optional pads; BR-M975P standard M07Ti resin and BR-M775 standard A01S resin"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=35",
+      "title": "Shimano 2008 specification handbook, dated 12 February 2007, PDF/printed p. 35: distinct BR-M975P and BR-M775 hydraulic two-piston calipers, post-type fitting, mineral oil and factory standard/optional pads; BR-M975P standard M07Ti resin and BR-M775 standard A01S resin"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=206",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed p. 206: ST-M975 442 g and BL-M975A 194 g explicitly under Average Weight (pair); BR-M975P 221 g F&R and BR-M775 223 g F&R under the caliper with-fixing-bolts heading; levers, calipers, hoses and rotors separately identified"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2009 Trade Sales Support Manual",
+    "actuation": "Hydraulic",
+    "mount": "Post mount",
+    "piston_count": 2,
+    "fluid_type": "SHIMANO mineral oil",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "includes_lever": false,
+    "includes_hose": false,
+    "includes_rotor": false,
+    "recommended_lever_model": "ST-M975 / BL-M975A",
+    "pad_reference": "Factory pads: standard M07Ti resin, optional M06Ti metal in the 2008 exact-model table; weighed compound unspecified"
+  }
+}

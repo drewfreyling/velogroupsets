@@ -1,0 +1,38 @@
+{
+  "id": "shimano-st-m975",
+  "slug": "st-m975",
+  "name": "XTR 3×9 combined hydraulic shift/brake pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-xtr-m970"
+  ],
+  "type": "shifters",
+  "model_number": "ST-M975",
+  "weight_g": 442,
+  "weight_description": "Manufacturer-listed 442 g for the complete left/right ST-M975 XTR Dual Control lever pair for hydraulic disc brakes, triple front and nine-speed rear. The 2009 Trade Sales Support Manual (PDF/printed p. 206) lists the complete Shift Lever Set and independently repeats 442 g in the hydraulic brake-lever table under Average Weight (pair). The factory drawing separately identifies left- and right-hand control assemblies. Hose, cable and fluid inclusion are unspecified by the weight row; this is the control-pair reference, not a complete lever/hose/caliper system weight. No individual side is doubled.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/ST-M975-2611/EV-ST-M975-2611C.pdf",
+    "title": "Shimano EV-ST-M975-2611C: exact complete factory model and service assemblies; weight independently established by the 2009 manufacturer table"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/ST-M975-2611/EV-ST-M975-2611C.pdf",
+      "title": "Shimano EV-ST-M975-2611C: exact complete factory model and service assemblies; weight independently established by the 2009 manufacturer table"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=206",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed p. 206: ST-M975 442 g and BL-M975A 194 g explicitly under Average Weight (pair); BR-M975P 221 g F&R and BR-M775 223 g F&R under the caliper with-fixing-bolts heading; levers, calipers, hoses and rotors separately identified"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2009 Trade Sales Support Manual",
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "brake_compatibility": "Hydraulic disc brake",
+    "control_type": "Dual control",
+    "actuation": "Hydraulic",
+    "fluid_type": "SHIMANO mineral oil"
+  }
+}

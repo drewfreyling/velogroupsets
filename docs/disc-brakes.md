@@ -1,5 +1,7 @@
 # Disc brakes
 
+The [XTR / XT control and caliper review](shimano-xtr-xt-control-caliper-weights.md) adds BR-M975P at **221 g** and BR-M775 at **223 g**, both explicit front/rear caliper pairs with factory pads and fixing bolts. Its separate ST-M975 control pair is **442 g**, and the revised BL-M975A brake-lever pair is **194 g**. Mounting-footnote and pad/adapter limitations remain explicit; earlier model records are preserved.
+
 The [Deore / SLX brake review](shimano-deore-slx-brake-pair-weights.md) adds **BR-M675 at 264 g**, **BR-M615 at 285 g** and **BR-M665 at 300 g** as front/rear caliper pairs with resin pads and fixing hardware. BR-M665 explicitly excludes adapters; the other two weight rows leave adapter allowance unspecified. The separately catalogued **BL-M665 lever pair is 262 g**.
 
 The [XTR / XT / SLX caliper review](shimano-xtr-xt-slx-caliper-pair-weights.md) adds **BR-M985 at 190 g**, **BR-M987 at 186 g**, **BR-M785 at 262 g** and **BR-M666 at 260 g**, each an explicitly published complete front/rear caliper pair with factory pads and fixing bolts. The references identify resin-pad fin configuration and retain the source's unspecified adapter allowance.

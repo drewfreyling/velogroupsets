@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [XTR / XT control and caliper review](shimano-xtr-xt-control-caliper-weights.md) adds ST-M975 at 442 g, BL-M975A at 194 g, BR-M975P at 221 g and BR-M775 at 223 g, each an explicitly published complete pair. Distinct model revisions, caliper mounting references and unspecified pad/adapter allowances are preserved. Four missing records bring the catalogue to 3,257 components without schema changes.
+
 The [Dura-Ace Track 7500 audit](dura-ace-7500-audit.md) fills 39 missing crank, bottom-bracket and hub specification entries across four existing records. It confirms the five-record inventory and existing hub weights, and documents the missing SS-7500 fixed sprockets and fork ends that the current component types cannot represent. Weights, identities and schemas are preserved.
 
 The [SX 5 / SX 4 review](sram-sx4-sx5-mtb-ranges.md) adds two missing SRAM MTB ranges with seven sourced component configurations. Both Long rear derailleurs weigh 309 g; SX 4 control-pair sums are 174 g for Half Pipe twist and 260 g for Uni-Lever triggers. Medium-cage and SX 5 control weights stay unknown. The 2005 reference year follows the manufacturer's explicit publication date. Totals become 369 groupsets and 3,253 components without schema changes.
