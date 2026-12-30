@@ -1,0 +1,42 @@
+{
+  "id": "sram-s200-3-0",
+  "slug": "s200-3-0",
+  "name": "S200 3.0 triple crankset",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x3-7-speed"
+  ],
+  "type": "crankset",
+  "model_number": "S200 3.0",
+  "weight_g": 882,
+  "weight_description": "Manufacturer-listed 882 g for S200 3.0 with 175 mm crank arms and 42/32/22T chainrings, explicitly No BB in the 2011 Product Collections X3 crank column, PDF page 137. This is the published crankset-only reference, not a bottom-bracket subtraction. The source offers square-taper or PowerSpline interfaces without selecting the weighed one. Its crank column lists an eight-speed chain reference within the explicitly documented seven-speed X3 product line; no speed rating is silently changed or inferred. The actual 175 mm arms are retained rather than converted to 170 mm.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/4132#page=137",
+      "title": "Original SRAM 2011 Product Collections, PDF p. 137: X3 crank explicitly named S200 3.0: 882 g, 175 mm arms, 42/32/22T and No BB; eight-speed chain reference, forged arms and square/PowerSpline options; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-30"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 8,
+    "crank_length_mm": 175,
+    "chainrings_teeth": [
+      42,
+      32,
+      22
+    ],
+    "available_chainring_combinations": [
+      "42/32/22T"
+    ],
+    "includes_bottom_bracket": false,
+    "crank_arm_material": "Forged aluminum",
+    "spindle_interfaces": [
+      "Square taper",
+      "PowerSpline"
+    ],
+    "weight_source_type": "Manufacturer-listed",
+    "configuration_reference_note": "The 2011 table explicitly places this named eight-speed-chain crank reference in the X3 seven-speed range. The weighed interface and BCD remain unspecified."
+  }
+}

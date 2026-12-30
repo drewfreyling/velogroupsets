@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [X4/X3 MTB review](sram-x4-x3-mtb.md) adds two missing SRAM ranges with five listed components each, nine new identities and seven manufacturer-listed weights. The shared 3.0 front derailleur has one record; X3's unpublished capacities and the unqualified S600 mass remain unknown. The catalogue now contains 363 groupsets and 3,207 components, using the existing schemas.
+
 The [X0 nine-speed chain/cassette review](sram-x0-nine-speed-chain-cassette-weights.md) adds PC-991 HP at 279 g and PC-991 CS at 294 g, both at 114 links, plus PG-990 at 272 g for 11–32T. Original manufacturer inventories establish membership, and dated tables establish the weights. Three new component records bring the total to 3,198; every prior data file and schema is preserved.
 
 The [NX/EX1 service-page review](sram-nx-ex1-service-weights.md) fills the original NX eleven-speed rear derailleur at 322 g, PC-1110 at 259 g for 114 links and XG-899 at 320 g for eight-speed 11–48T. It also adds NX's 42T maximum and two manufacturer technical links while preserving the dated-publication rule and existing schemas.

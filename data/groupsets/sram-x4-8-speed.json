@@ -1,0 +1,25 @@
+{
+  "id": "sram-x4-8-speed",
+  "slug": "x4-8-speed",
+  "name": "X4",
+  "manufacturer_id": "sram",
+  "model_number": "8-speed",
+  "start_year": 2010,
+  "category": "mtb",
+  "generation": "8-speed X4 MTB reference documented in the original SRAM 2010 Technical Manual. The recorded year establishes presence in that dated reference edition, not a confirmed first introduction. The starter inventory also uses the explicitly named components in the 2011 Product Collections table; it does not imply every later-listed component existed at launch. Separate from earlier differently named SX 4 / 3.0 families and later Exact Actuation or Eagle equipment.",
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=40",
+      "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 40: X4 named seven/eight-speed SRAM 1:1 rear-derailleur family and cage-specific technical columns"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=54",
+      "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 54: X4 indexed triple-front/8-speed rear trigger controls"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4132#page=137",
+      "title": "Original SRAM 2011 Product Collections, PDF p. 137: X4 product line: exact rear derailleurs, complete trigger pair, shared 3.0 front derailleur and named crank model; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-30"
+    }
+  ]
+}

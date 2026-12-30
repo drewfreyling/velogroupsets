@@ -53,6 +53,6 @@ The three twist references select the **indexed triple-front / nine-speed rear S
 
 ## Remaining gaps and checks
 
-Cranks, front derailleurs, cassettes, chains, brakes and bottom brackets still need explicit range-membership evidence. Compatibility with a SRAM/HG chain or a Shimano front derailleur does not establish groupset membership. X4/X3 seven-/eight-speed systems and X01 DH’s ten-speed branch remain further missing-range leads; they are not added as nine-speed equipment from a shared page heading.
+Cranks, front derailleurs, cassettes, chains, brakes and bottom brackets outside the X0 follow-up still need explicit range-membership evidence. Compatibility with a SRAM/HG chain or a Shimano front derailleur does not establish groupset membership. The [X4/X3 review](sram-x4-x3-mtb.md) now adds those seven-/eight-speed systems separately, with their own named inventories rather than nine-speed equipment from a shared page heading. The distinct 3.0 range and X01 DH’s ten-speed branch remain further missing-range leads.
 
 Validation covers catalogue schemas/relationships, the existing catalogue unit tests, documentation links, a clean committed build, generated pages/API/search/comparison output and Git-derived sitemap dates. A baseline archive comparison verifies that every pre-existing catalogue file is unchanged. Browser tests remain focused on functionality; website deployment remains manual.

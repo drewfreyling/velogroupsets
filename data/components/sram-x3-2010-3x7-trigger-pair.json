@@ -1,0 +1,46 @@
+{
+  "id": "sram-x3-2010-3x7-trigger-pair",
+  "slug": "x3-2010-3x7-trigger-pair",
+  "name": "X-3 3×7 trigger-shifter pair",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x3-7-speed"
+  ],
+  "type": "shifters",
+  "model_number": "X-3",
+  "weight_g": 262,
+  "weight_description": "Manufacturer-listed 262 g per complete left/right X-3 trigger-shifter pair in the 2011 Product Collections table, PDF page 137. The original 2010 manual identifies the indexed triple-front/7-speed rear configuration and SRAM 1:1 rear actuation. The figure is explicitly per pair, not a doubled individual weight or a sum of unlabelled sides. Cable and housing inclusion in the weighing is not separately established.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=54",
+    "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 54: X-3 complete indexed triple-front/7-speed rear trigger set, Impulse release, standard cables, window indicators and handlebar clamp range"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=54",
+      "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 54: X-3 complete indexed triple-front/7-speed rear trigger set, Impulse release, standard cables, window indicators and handlebar clamp range"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4132#page=137",
+      "title": "Original SRAM 2011 Product Collections, PDF p. 137: X3 trigger controls: 262 g explicitly per pair, 7 rear speeds, composite body and triple-front pairing; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-30"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 7,
+    "control_type": "Trigger",
+    "shifting": "Indexed",
+    "actuation": "SRAM 1:1 Actuation Ratio (rear)",
+    "release_mechanism": "Impulse Technology",
+    "gear_indicator": "Window",
+    "cable_adjuster": "Indexing",
+    "body_material": "Composite",
+    "handlebar_clamp_diameter_range_mm": [
+      22.1,
+      22.3
+    ],
+    "weight_source_type": "Manufacturer-listed",
+    "control_assembly": "Complete left/right indexed triple-front and 7-speed rear controls. The manual calls the cables Standard without identifying their material; compatibility with other front derailleurs does not establish additional groupset membership."
+  }
+}
