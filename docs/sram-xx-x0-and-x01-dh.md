@@ -1,5 +1,7 @@
 # SRAM XX, X0 and X01 DH
 
+The [ten-speed DH follow-up](sram-30-x01-dh-ten-speed.md) now adds that branch separately, with short/medium Exact Actuation rear derailleurs, a single X0 right-hand control and the explicitly shared DH crank/PC-1091 chain. The original counts and remaining-branch notes below describe this initial review.
+
 Reviewed on **26 December 2026**, following the [six pre-Eagle range additions](sram-pre-eagle-mtb.md). Adds **three MTB groupsets, 19 component records and 13 weights**, using existing fields and types. Two existing chain records gain explicit memberships without changing their weights or specifications. The catalogue now contains **eight manufacturers, 347 groupsets and 3,111 components**.
 
 | Range | Start | Components | Scope |

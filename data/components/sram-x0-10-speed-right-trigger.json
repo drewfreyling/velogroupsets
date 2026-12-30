@@ -1,0 +1,33 @@
+{
+  "id": "sram-x0-10-speed-right-trigger",
+  "slug": "x0-10-speed-right-trigger",
+  "name": "X0 ten-speed right-hand trigger for 1×10 DH",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-x01-dh-10-speed"
+  ],
+  "type": "shifters",
+  "model_number": "X0 Trigger",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for one complete right-hand X0 ten-speed trigger in the documented 1×10 X01 DH configuration. The 2014 launch explicitly selects X0 ten-speed controls for this branch. The 2016 manufacturer 232 g reference is for a complete left/right X0 pair; it is not divided to invent a single-control mass, and the dedicated seven-speed X01 DH trigger weight is not transferred. Cable/clamp inclusion for a future weight remains unresolved.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikeradar.com/news/sram-x01-dh-downhill-specific-groupset-first-look",
+      "title": "BikeRadar, 4 March 2014 X01 DH launch: separate seven-/ten-speed branches; ten-speed uses X0 trigger and PC-1091 chain; shared DH crank"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=145",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 145: X0 ten-speed Exact Actuation trigger family: 232 g explicitly for a left/right pair, not a single-control weight; preserved by distributor Propartes"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 10,
+    "control_type": "Trigger",
+    "cable_pull_ratio": "Exact Actuation",
+    "reference_configuration": "One right-hand rear-shift X0 ten-speed control for the explicitly documented single-chainring X01 DH ten-speed branch. Distinct from the complete X0 front/rear pair and the seven-speed X01 DH X-Actuation trigger."
+  }
+}

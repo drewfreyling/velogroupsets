@@ -47,6 +47,6 @@ The explicitly shared [3.0 front derailleur](../data/components/sram-3-0-high-cl
 
 ## Remaining gaps and validation
 
-Further source work can establish first introductions, precise X3 total capacities, crank BCDs, a qualified S600 3.1 weight, the shared FD's weight and explicitly named chains/cassettes/BBs/brakes. Generic seven-/eight-speed compatibility alone does not add those components to these inventories. X4 twist controls and the distinct 3.0 range remain further coverage leads.
+Further source work can establish first introductions, precise X3 total capacities, crank BCDs, a qualified S600 3.1 weight, the shared FD's weight and explicitly named chains/cassettes/BBs/brakes. Generic seven-/eight-speed compatibility alone does not add those components to these inventories. The [3.0 follow-up](sram-30-x01-dh-ten-speed.md) now adds that separate range with its own controls and shared FD; X4 twist controls remain a further coverage lead.
 
 A baseline archive comparison verifies preservation of all earlier catalogue files and existing schemas. Checks cover catalogue relationships, the existing unit tests, documentation links and a committed build. A generated HTML/API/search/comparison/sitemap audit checks both five-model inventories, the shared identity, exact weights and limits, null values, manufacturer links and Git-derived dates. Browser tests remain focused on functionality, and deployment remains manual.

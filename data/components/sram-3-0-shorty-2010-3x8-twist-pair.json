@@ -1,0 +1,50 @@
+{
+  "id": "sram-3-0-shorty-2010-3x8-twist-pair",
+  "slug": "3-0-shorty-2010-3x8-twist-pair",
+  "name": "3.0 indexed 3×8 twist-shifter pair",
+  "manufacturer_id": "sram",
+  "groupset_ids": [
+    "sram-3-0-8-speed"
+  ],
+  "type": "shifters",
+  "model_number": "3.0",
+  "weight_g": 162,
+  "weight_description": "Manufacturer-listed 162 g per-model reference for the 3.0 twist-control set in the original 2010 Product Collections table, PDF page 80. The manufacturer separately catalogues matching left/right 3.0 Shorty front/rear controls in the 2010 Technical Manual page 66, so the per-model figure is accepted as the complete pair under the catalogue-set rule. The selected indexed 3×8 set uses 64 mm controls; the family table combines seven-/eight-speed indexed options without distinct variant masses. It does not explicitly label the figure per pair or define cable/grip inclusion. The number is retained unchanged, not doubled, halved or transferred to 3.0 Plus/Comp.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=66",
+    "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 66: 3.0 Shorty complete indexed triple-front / eight-speed rear control reference; 64 mm per control, printed indicators, cable and adjuster details"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=66",
+      "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 66: 3.0 Shorty complete indexed triple-front / eight-speed rear control reference; 64 mm per control, printed indicators, cable and adjuster details"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4129#page=80",
+      "title": "Original SRAM 2010 Product Collections, PDF p. 80: standard 3.0 indexed seven/eight-speed twist model, 162 g; complete set identified separately in the technical manual; original manufacturer scan preserved by Bike Catalogs"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 8,
+    "available_rear_speeds": [
+      7,
+      8
+    ],
+    "control_type": "Twist",
+    "shifting": "Indexed",
+    "actuation": "SRAM 1:1 Actuation Ratio (rear)",
+    "release_mechanism": "FFS front release; standard rear",
+    "shift_inner_cable_material": "Die-drawn steel",
+    "gear_indicator": "Printed",
+    "cable_adjuster": "Indexing",
+    "handlebar_clamp_diameter_range_mm": [
+      22.1,
+      22.3
+    ],
+    "length_mm": 64,
+    "control_assembly": "Complete indexed triple-front and eight-speed rear pair. Each Shorty control is 64 mm long; this is not a summed pair length. Separately listed front micro-adjust and other rear-speed options are not the selected configuration.",
+    "weight_source_type": "Manufacturer-listed"
+  }
+}

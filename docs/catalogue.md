@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [3.0/X01 DH ten-speed review](sram-30-x01-dh-ten-speed.md) adds two missing SRAM ranges with five listed components each. Seven new identities and three sourced shared memberships preserve distinct actuation systems, control versions and existing weights; the standard 3.0 set gains its 162 g catalogue reference under the existing pair rule. Totals become 365 groupsets and 3,214 components without schema changes.
+
 The [X4/X3 MTB review](sram-x4-x3-mtb.md) adds two missing SRAM ranges with five listed components each, nine new identities and seven manufacturer-listed weights. The shared 3.0 front derailleur has one record; X3's unpublished capacities and the unqualified S600 mass remain unknown. The catalogue now contains 363 groupsets and 3,207 components, using the existing schemas.
 
 The [X0 nine-speed chain/cassette review](sram-x0-nine-speed-chain-cassette-weights.md) adds PC-991 HP at 279 g and PC-991 CS at 294 g, both at 114 links, plus PG-990 at 272 g for 11–32T. Original manufacturer inventories establish membership, and dated tables establish the weights. Three new component records bring the total to 3,198; every prior data file and schema is preserved.

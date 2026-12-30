@@ -4,7 +4,8 @@
   "name": "X01 DH single-chainring crankset",
   "manufacturer_id": "sram",
   "groupset_ids": [
-    "sram-x01-dh-7-speed"
+    "sram-x01-dh-7-speed",
+    "sram-x01-dh-10-speed"
   ],
   "type": "crankset",
   "model_number": "X01 DH X-SYNC",

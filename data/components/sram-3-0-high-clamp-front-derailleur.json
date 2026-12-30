@@ -5,7 +5,8 @@
   "manufacturer_id": "sram",
   "groupset_ids": [
     "sram-x4-8-speed",
-    "sram-x3-7-speed"
+    "sram-x3-7-speed",
+    "sram-3-0-8-speed"
   ],
   "type": "front-derailleur",
   "model_number": "3.0",

@@ -4,7 +4,8 @@
   "name": "PC-1091 ten-speed chain",
   "manufacturer_id": "sram",
   "groupset_ids": [
-    "sram-x0-10-speed"
+    "sram-x0-10-speed",
+    "sram-x01-dh-10-speed"
   ],
   "type": "chain",
   "model_number": "PC-1091",
@@ -21,6 +22,10 @@
       "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=146",
       "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 146: PC-1091 ten-speed chain column: 260 g at 114 links; preserved by distributor Propartes",
       "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.bikeradar.com/news/sram-x01-dh-downhill-specific-groupset-first-look",
+      "title": "BikeRadar, 4 March 2014 X01 DH launch: separate seven-/ten-speed branches; ten-speed uses X0 trigger and PC-1091 chain; shared DH crank"
     }
   ],
   "specifications": {

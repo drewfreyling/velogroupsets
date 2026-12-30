@@ -1,0 +1,28 @@
+{
+  "id": "sram-3-0-8-speed",
+  "slug": "3-0-8-speed",
+  "name": "3.0",
+  "manufacturer_id": "sram",
+  "model_number": "8-speed",
+  "start_year": 2010,
+  "category": "mtb",
+  "generation": "Eight-speed 3.0 MTB reference documented in the original SRAM 2010 Technical Manual, with a triple front and SRAM 1:1 rear actuation. The recorded year establishes this dated reference edition, not a confirmed first introduction. Comp Shorty, standard Shorty and Plus Half Pipe controls are distinct catalogued variants, not separate groupsets; alternate micro-adjust-front and seven-/six-speed controls are not silently substituted for the selected indexed 3×8 references.",
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=40",
+      "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 40: 3.0 named seven/eight-speed rear derailleur, Long cage, 45T total capacity and 34T/11T/22T limits"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=46",
+      "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 46: 3.0 named high-clamp triple front derailleur with seven/eight-speed rear compatibility"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=64",
+      "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 64: 3.0 Comp Shorty paired front/index and eight-speed SRAM 1:1 rear controls"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=66",
+      "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 66: 3.0 Shorty and 3.0 Plus Half Pipe paired front/index and eight-speed SRAM 1:1 rear controls"
+    }
+  ]
+}
