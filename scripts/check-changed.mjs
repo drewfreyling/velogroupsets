@@ -6,6 +6,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const codeExtension = /\.(?:astro|[cm]?[jt]s)$/;
+const formatExtension = /\.(?:astro|[cm]?[jt]s|css|json[5c]?|mdx?|markdown)$/;
 const lintInputs = new Set(['package.json', 'package-lock.json', 'eslint.config.mjs']);
 
 export function changedTargets(root = projectRoot) {
@@ -18,9 +19,7 @@ export function changedTargets(root = projectRoot) {
     ]),
   ];
   const sources = changed.filter(
-    (file) =>
-      (codeExtension.test(file) || file.endsWith('.css')) &&
-      lstatSync(join(root, file), { throwIfNoEntry: false })?.isFile(),
+    (file) => formatExtension.test(file) && lstatSync(join(root, file), { throwIfNoEntry: false })?.isFile(),
   );
   return {
     sources,
@@ -53,7 +52,7 @@ function formatChanged(root, sources) {
 export async function lintChanged({ root = projectRoot, hook = false } = {}) {
   try {
     const targets = changedTargets(root);
-    // Catalogue-only and documentation-only edits need no Node dependencies.
+    // Catalogue-only and documentation-only edits need no ESLint dependencies.
     if (!targets.all && targets.files.length === 0) return { exitCode: 0, output: '' };
     const { ESLint } = await import('eslint');
     const eslint = new ESLint({

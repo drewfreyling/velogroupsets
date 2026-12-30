@@ -8,7 +8,7 @@
             "type": "command",
             "command": "node \"$(git rev-parse --show-toplevel)/scripts/check-changed.mjs\" --hook --format",
             "timeout": 120,
-            "statusMessage": "Formatting edited code and checking ESLint and OpenTofu"
+            "statusMessage": "Formatting edited files and checking ESLint and OpenTofu"
           }
         ]
       }

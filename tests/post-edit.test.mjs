@@ -65,7 +65,7 @@ test('post-edit checks include staged, unstaged and new code with literal filena
   assert.equal(changedTargets(f.root).files.includes('tracked.mjs'), false);
 });
 
-test('catalogue and docs edits skip both tools, while generated JS stays ignored', async (t) => {
+test('catalogue and docs edits skip lint and OpenTofu, while generated JS stays ignored', async (t) => {
   const f = fixture(t);
   f.put('data/components/test.json', '{}');
   f.put('README.md', '# Fixture\n');
@@ -84,6 +84,39 @@ test('catalogue and docs edits skip both tools, while generated JS stays ignored
   assert.equal(calls, 0);
   f.put('apps/api/generated/fixture.mjs', 'this is invalid javascript');
   assert.equal((await checkChanged({ root: f.root })).exitCode, 0);
+});
+
+test('format-only JSON and Markdown edits use the project settings without linting data or changing the index', async (t) => {
+  const f = fixture(t);
+  const data = '{"model":"fixture","weight_g":123}';
+  f.put('data/components/controls [pair].json', data);
+  f.git('add', 'data/components/controls [pair].json');
+  f.put('README.md', '# Fixture\n\n-   catalogue\n');
+  f.put('wrangler.jsonc', '{"name":"fixture"}');
+  f.put('apps/api/generated/ignored.json', 'invalid generated JSON');
+  f.put('apps/api/openapi.json', 'invalid generated OpenAPI');
+  assert.deepEqual(changedTargets(f.root).files, []);
+  assert.equal(changedTargets(f.root).all, false);
+  assert.equal(changedTargets(f.root).tofu, false);
+  const result = await checkChanged({
+    root: f.root,
+    format: true,
+    hook: true,
+    run: () => assert.fail('JSON and Markdown must not invoke OpenTofu'),
+  });
+  assert.equal(result.exitCode, 0, result.output);
+  const read = (file) => readFileSync(join(f.root, file), 'utf8');
+  assert.equal(read('data/components/controls [pair].json'), '{ "model": "fixture", "weight_g": 123 }\n');
+  assert.equal(read('README.md'), '# Fixture\n\n- catalogue\n');
+  assert.equal(read('wrangler.jsonc'), '{ "name": "fixture" }\n');
+  assert.doesNotThrow(() => JSON.parse(read('wrangler.jsonc')));
+  assert.equal(read('apps/api/generated/ignored.json'), 'invalid generated JSON');
+  assert.equal(read('apps/api/openapi.json'), 'invalid generated OpenAPI');
+  assert.equal(f.git('show', ':data/components/controls [pair].json'), data);
+  f.put('data/components/controls [pair].json', '{"model":');
+  const invalid = await checkChanged({ root: f.root, format: true, hook: true });
+  assert.equal(invalid.exitCode, 2);
+  assert.match(invalid.output, /Prettier failed/);
 });
 
 test('Astro and TypeScript linting accepts valid files and feeds actual Astro errors back to the AI', async (t) => {
@@ -217,6 +250,7 @@ test('the registered hook runs from subdirectories and returns CLI diagnostics w
   f.put('theme.css', 'p{color:red}');
   f.put('apps/api/generated/ignored.js', 'invalid javascript');
   f.put('data/components/test.json', '{}');
+  f.put('README.md', '# Fixture\n\n-   catalogue\n');
   const passed = invoke();
   assert.equal(passed.status, 0, passed.stderr);
   assert.equal(passed.stderr, '');
@@ -226,7 +260,8 @@ test('the registered hook runs from subdirectories and returns CLI diagnostics w
   assert.equal(read('controls [pair].ts'), 'export const pair: boolean = true;\n');
   assert.match(read('theme.css'), /color: red;/);
   assert.equal(read('apps/api/generated/ignored.js'), 'invalid javascript');
-  assert.equal(read('data/components/test.json'), '{}');
+  assert.equal(read('data/components/test.json'), '{}\n');
+  assert.equal(read('README.md'), '# Fixture\n\n- catalogue\n');
   f.put('broken.mjs', 'export const =');
   const invalid = invoke();
   assert.equal(invalid.status, 2);
