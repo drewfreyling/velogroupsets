@@ -1,0 +1,42 @@
+{
+  "id": "shimano-br-m737",
+  "slug": "br-m737",
+  "name": "Deore XT cantilever brake pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-deore-xt-m737"
+  ],
+  "type": "brake-calipers",
+  "model_number": "BR-M737",
+  "weight_g": 364,
+  "weight_description": "Manufacturer-listed 364 g for the complete front/rear BR-M737 cantilever set, explicitly labelled F&R set in the 1994 dealer manual (PDF/printed p. 16). Includes the factory Super M70 cartridge brake shoes and mounting bolts identified by the model table and complete assembly drawing on page 17, following the complete-factory-caliper weight convention. The table separately lists a 10 g unit link without explicitly stating whether it is within the 364 g figure; the published set weight is retained unchanged and no link, cable or housing mass is added or deducted.",
+  "technical_document": {
+    "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=16",
+    "title": "Shimano 1994 dealer product manual, PDF/printed p. 16: Deore XT BR-M737, 364 g explicitly F&R set, Super M70 cartridge shoes, dynamic special-type unit link, corrosion-resistant nuts/bolts; 10 g unit link separately listed"
+  },
+  "sources": [
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=16",
+      "title": "Shimano 1994 dealer product manual, PDF/printed p. 16: Deore XT BR-M737, 364 g explicitly F&R set, Super M70 cartridge shoes, dynamic special-type unit link, corrosion-resistant nuts/bolts; 10 g unit link separately listed"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1994_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=17",
+      "title": "Shimano 1994 dealer product manual, PDF/printed p. 17: BR-M737 complete factory assembly, cartridge brake shoes, arm fixing bolt, sleeve-type axle and spring tension adjuster"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "brake_type": "Cantilever",
+    "brake_system": "M-System",
+    "profile": "Low profile",
+    "standard_brake_pads": "Super M70 cartridge shoes",
+    "cartridge_shoe_holder": true,
+    "link_type": "Unit link, dynamic type (special type)",
+    "material": "Aluminum/anodized",
+    "spring_tension_adjustable": true,
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "1994 dealer product manual"
+  }
+}

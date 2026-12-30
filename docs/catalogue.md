@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [Shimano cantilever review](shimano-cantilever-pair-weights.md) fills BR-M900 at 340 g and BR-M560 at 360 g, and adds the missing BR-M737 at 364 g. Each is an explicitly published front/rear set with documented factory shoes and fixing hardware. Existing specifications and ambiguous single-wheel figures are preserved; totals become 367 groupsets and 3,225 components using the existing schema.
+
 The [NX controls / RED Yaw review](sram-nx-controls-red-yaw-weights.md) fills the original NX eleven-speed trigger at 142 g and FD-RED-B1 at 74 g braze-on, and adds the missing NX eleven-speed Grip Shift at 144 g. The two single rear controls and separately listed RED chain spotter are qualified explicitly. Existing specifications and unresolved weights are preserved; totals become 367 groupsets and 3,224 components without schema changes.
 
 The [GX double-chainring review](sram-gx-double-ranges.md) adds the missing 2015 GX 2×11 and 2×10 ranges with eight components each. Nine new identities, seven shared existing parts and five qualified weights bring the catalogue to 367 groupsets and 3,223 components. Existing fields and source prefixes are preserved; disputed chain weights and unqualified crank/front-derailleur masses remain unknown. No schema changes are needed.

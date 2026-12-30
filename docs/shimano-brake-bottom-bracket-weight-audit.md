@@ -6,6 +6,8 @@ Inventory reviewed on **5 December 2026**, at catalogue revision `d8c03d8`. The 
 
 ## Subsequent source findings
 
+The [30 December cantilever review](shimano-cantilever-pair-weights.md) fills the existing **BR-M900 (340 g)** and **BR-M560 (360 g)** gaps and adds the missing **BR-M737 (364 g)**. Explicit front/rear set labels and complete factory assembly evidence qualify those references. The original audit counts and missing-record lists below remain historical.
+
 The [24 December caliper follow-up](shimano-road-caliper-details-and-weight-bases.md) resolves **BR-7900 at 293 g** and **BR-6700 at 317 g**, using the published figures unchanged and explicitly inferred pair bases approved by the owner. The earlier missing-record counts and lists below remain historical snapshots.
 
 The [20 December Deore control-pair review](shimano-deore-pair-weight-followup.md) resolves BL-MT60 at 310 g per pair: the 1987 scan was previously misread as 300 g, while both original editions print 310 g. The audit counts and missing-record lists below remain historical snapshots; BL-MT60 is no longer a current gap.

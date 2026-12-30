@@ -8,8 +8,8 @@
   ],
   "type": "brake-calipers",
   "model_number": "BR-M560",
-  "weight_g": null,
-  "weight_description": "Complete front/rear BR-M560 cantilever-pair weight not yet sourced with pads and mounting bolts explicitly included. The BR-M560 F&R reference is not copied to BR-M561.",
+  "weight_g": 360,
+  "weight_description": "Manufacturer-listed 360 g for the complete front/rear BR-M560 M-arm cantilever set, explicitly labelled BR-M560 / F&R set in the 1993 dealer manual (PDF/printed p. 28). Includes the factory M-System brake shoes and mounting bolts illustrated with the complete assembly, under the complete-factory-caliper weight convention. SI-B100C documents the matching shoe and mounting hardware. The exact weighed link-wire length is not identified; no cable/housing mass is added or deducted. The separately listed BR-M561 L-arm model does not inherit this weight.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=15",
     "title": "Shimano 1993 STI manual, PDF page 15 / printed page 14: Deore LX BR-M560 M-arm / BR-M561 L-arm, link-wire type and matching ST-M560 lever",
@@ -25,6 +25,14 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=28",
       "title": "Shimano 1993 dealer product manual, PDF/printed page 28: Exact BR-M560 / BR-M561 model and arm references; 360 g explicitly BR-M560 F&R; FH-M560 dimensions and 431 g with QR",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1993_Shimano_Bicycle_System_Component_Dealer_Product_Manuall.pdf#page=28",
+      "title": "Shimano 1993 dealer product manual, PDF/printed p. 28: BR-M560 M-size, 360 g explicitly F&R set; factory M-System shoes and arm fixing hardware illustrated; no weight assigned to L-size BR-M561"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1993_Shimano_STI.pdf#page=16",
+      "title": "Shimano 1993 STI manual, PDF p. 16 / printed p. 15, SI-B100C continuation: BR-M560-family link-wire cantilever installation and brake-shoe fixing hardware; follows the frame-mounting step on PDF p. 15"
     }
   ],
   "specifications": {
@@ -33,6 +41,11 @@
     "arm_size": "M",
     "link_type": "Link wire type",
     "brake_system": "M-System",
-    "recommended_lever_model": "ST-M560"
+    "recommended_lever_model": "ST-M560",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "standard_brake_pads": "M-System brake shoes",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "1993 dealer product manual"
   }
 }
