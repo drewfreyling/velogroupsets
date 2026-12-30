@@ -1,0 +1,50 @@
+{
+  "id": "shimano-hb-m667",
+  "slug": "hb-m667",
+  "name": "SLX 20 mm Center Lock front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": [
+    "shimano-slx-m660"
+  ],
+  "type": "front-hub",
+  "model_number": "HB-M667",
+  "weight_g": 225,
+  "weight_description": "Manufacturer-listed 225 g for the complete SLX HB-M667 Center Lock front hub for a 20 mm fork through axle, with 110 mm over-locknut width, without rotor lockring or quick release. The exact 2009 Trade Sales Support Manual column (PDF/printed p. 209) explicitly says w/o Lockring, and its general hub-weight footnote excludes quick release. The complete factory internal hub axle remains included; the external through axle is supplied with the fork. The weighed drilling is not selected from the listed 32/36-hole options. The separately printed 10.5 g lockring figure is not added or deducted, and no axle or skewer mass is estimated.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/HB-M667-2821/EV-HB-M667-2821B.pdf",
+    "title": "Shimano EV-HB-M667-2821B: exact HB-M667 factory hub identity and axle/service-part assemblies, independent of the manufacturer weight exclusions"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HB-M667-2821/EV-HB-M667-2821B.pdf",
+      "title": "Shimano EV-HB-M667-2821B: exact HB-M667 factory hub identity and axle/service-part assemblies, independent of the manufacturer weight exclusions"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=209",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed p. 209: exact SLX HB-M667 20 mm / 110 mm front-hub column, 225 g w/o Lockring; hub-weight footnote explicitly without QR"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2010_SPECIFICATION.pdf#page=71",
+      "title": "Shimano 2010 specification archive, dated 11 January 2009, PDF p. 71 / printed p. 138: SLX HB-M667 20 mm / 110 mm Center Lock front hub, 32/36-hole options; fork supplies the external through axle"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "axle_type": "20 mm through axle",
+    "rotor_mount": "Center Lock",
+    "over_locknut_dimension_mm": 110,
+    "spoke_hole_options": [
+      32,
+      36
+    ],
+    "includes_rotor_lockring": false,
+    "weight_exclusions": [
+      "Quick release",
+      "Fork through axle",
+      "Disc brake rotor lock ring"
+    ],
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2009 Trade Sales Support Manual"
+  },
+  "weight_excludes_skewers": true
+}

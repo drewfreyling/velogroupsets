@@ -61,6 +61,8 @@ The [earlier nine-speed MTB review](docs/sram-nine-speed-mtb.md) adds X0, X9, X7
 
 The [X4/X3 MTB review](docs/sram-x4-x3-mtb.md) adds the missing eight-speed X4 and seven-speed X3 ranges with five listed components each. Nine new component records include seven manufacturer-listed weights and one shared 3.0 front derailleur; uncertain first-introduction dates and unpublished limits are documented without changing the schemas.
 
+The [Saint / SLX hub review](docs/shimano-saint-slx-hub-weights.md) adds four weighted hub models with explicit axle, quick-release and lockring references. The Saint rear figures retain the manufacturer's axle exclusions under the existing weight guidelines.
+
 The [Saint control / XT-XTR hub review](docs/shimano-saint-control-xt-xtr-hub-weights.md) adds three skewer-free 15 mm front-hub weights and the BL-M810 lever pair. Lockring exclusions and complete internal hub assemblies remain explicit, using existing fields.
 
 The [Deore / SLX brake review](docs/shimano-deore-slx-brake-pair-weights.md) adds three missing caliper models and the BL-M665 lever pair with explicit manufacturer pair weights. Pad, fixing-hardware and adapter references use existing fields and retain source limitations.
