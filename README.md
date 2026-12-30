@@ -265,7 +265,7 @@ Set `SITE_URL` during builds to generate environment-specific canonical URLs and
 
 Infrastructure uses OpenTofu 1.13.9 and Cloudflare provider 5.28.1. CI checks ESLint, documentation, catalogue schemas/relationships, automation tests, OpenTofu formatting/validation/mocked tests, and workflow syntax. See [the infrastructure guide](infra/README.md) for local check commands, private R2 backend setup, environment configuration, and the manual plan/approval/apply workflow. CI also builds the static site, tests generated links and Worker routing, checks the Wrangler bundle, and runs Playwright in desktop and mobile Chromium configurations.
 
-The [local AI checks guide](docs/local-ai-checks.md) describes the Codex post-edit hook: changed code is linted locally, and Terraform edits receive isolated, backend-free OpenTofu validation. Run `npm run check:changed` manually in other AI clients. Conventional Commits remain required for contributors and AI agents; commit subjects and PR titles are not checked in CI.
+The [local AI checks guide](docs/local-ai-checks.md) describes the Codex post-edit hook: Prettier formats changed source files before ESLint runs, and Terraform edits receive isolated, backend-free OpenTofu validation. Run `npm run check:changed` manually in other AI clients. Conventional Commits remain required for contributors and AI agents; commit subjects and PR titles are not checked in CI.
 
 ### Browser functionality checks
 
