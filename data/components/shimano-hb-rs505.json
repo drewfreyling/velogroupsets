@@ -1,0 +1,39 @@
+{
+  "id": "shimano-hb-rs505",
+  "slug": "hb-rs505",
+  "name": "Metrea-listed Center Lock front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-metrea-u5000"],
+  "type": "front-hub",
+  "model_number": "HB-RS505",
+  "weight_g": 185,
+  "weight_description": "Manufacturer-listed average 185 g for the complete HB-RS505 Center Lock front-hub reference under the exact heading Average weight (w/o axle and lock ring), in Shimano’s 2017–2018 specifications v2.8, dated 6 February 2018 (PDF p. 183). This manufacturer axle-excluded heading qualifies as a hub-without-skewer reference under the catalogue’s accepted hub convention; it does not establish that the physical axle exclusion means only a skewer. The rotor lockring exclusion is preserved. The table identifies 100 mm spacing, 9 mm QR fixing and a 108 mm axle, but does not select the weighed drilling from its 28/32/36-hole options. No axle, skewer or lockring mass is estimated or added back.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=183",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 183 / printed p. 180: exact HB-RS505 front hub, 100 mm OLD, 9 mm QR axle / 108 mm length, 28/32/36-hole options, Center Lock, 185 g under Average weight (w/o axle and lock ring)"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=183",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 183 / printed p. 180: exact HB-RS505 front hub, 100 mm OLD, 9 mm QR axle / 108 mm length, 28/32/36-hole options, Center Lock, 185 g under Average weight (w/o axle and lock ring)"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=75",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 75 / printed p. 73: METREA H-type handlebar 2×11 system, exact controls, crank, derailleurs, brakes, hubs and shared cassette/chain/BB inventory"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=77",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 77 / printed p. 75: METREA flat-handlebar 2×11 system, SL-U5000 left/right set, BL-U5000, FC-U5000-2 and exact shared equipment"
+    }
+  ],
+  "specifications": {
+    "axle_type": "Quick release",
+    "axle_diameter_mm": 9,
+    "axle_length_mm": 108,
+    "over_locknut_dimension_mm": 100,
+    "spoke_hole_options": [28, 32, 36],
+    "rotor_mount": "Center Lock",
+    "weight_exclusions": ["Axle", "Disc brake rotor lock ring"]
+  },
+  "weight_excludes_skewers": true
+}

@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [Metrea U5000 review](shimano-metrea.md) adds the missing 2016 Shimano Urban Sport range with thirteen new components, eight qualified weights and five shared memberships. Its H-type and flat-bar 1×11 / 2×11 systems use the existing Road category, control-pair/single exception and schema. The eighteen-reference inventory brings the catalogue to 370 groupsets and 3,272 components.
+
 The [XT brake follow-up](shimano-xtr-xt-control-caliper-weights.md#xt-follow-up) adds BL-M775 at the explicitly printed **128 g per lever pair** and BR-M776 at **223 g per front/rear caliper pair**. The banjo-hose caliper variant and source hardware qualifications remain explicit. Two missing models bring the catalogue to 3,259 components; existing data and schemas are preserved.
 
 The [XTR / XT control and caliper review](shimano-xtr-xt-control-caliper-weights.md) adds ST-M975 at 442 g, BL-M975A at 194 g, BR-M975P at 221 g and BR-M775 at 223 g, each an explicitly published complete pair. Distinct model revisions, caliper mounting references and unspecified pad/adapter allowances are preserved. Four missing records bring the catalogue to 3,257 components without schema changes.

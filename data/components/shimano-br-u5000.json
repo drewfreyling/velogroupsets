@@ -1,0 +1,49 @@
+{
+  "id": "shimano-br-u5000",
+  "slug": "br-u5000",
+  "name": "Metrea flat-mount hydraulic disc-brake caliper",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-metrea-u5000"],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-U5000",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for a qualified front, rear or complete-pair BR-U5000 caliper reference including pads and mounting bolts. The specification prints 161 g/pc without selecting the required position and mounting-bolt configuration; it is not silently relabelled as a complete front/rear pair or converted into a positioned weight. Caliper, levers, hose and rotor are separate assemblies.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=196",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 196 / printed p. 193: BR-U5000 flat-mount two-piston hydraulic caliper, K02S-R resin / K04S-R metal pad references, 161 g/pc without an identified front/rear weight configuration"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=196",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 196 / printed p. 193: BR-U5000 flat-mount two-piston hydraulic caliper, K02S-R resin / K04S-R metal pad references, 161 g/pc without an identified front/rear weight configuration"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=75",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 75 / printed p. 73: METREA H-type handlebar 2×11 system, exact controls, crank, derailleurs, brakes, hubs and shared cassette/chain/BB inventory"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=76",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 76 / printed p. 74: METREA H-type handlebar 1×11 system, ST-U5060-R with BL-U5010-L and FC-U5000-1; no left shifter invented"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=77",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 77 / printed p. 75: METREA flat-handlebar 2×11 system, SL-U5000 left/right set, BL-U5000, FC-U5000-2 and exact shared equipment"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=78",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 78 / printed p. 76: METREA flat-handlebar 1×11 system, single SL-U5000-R, BL-U5000 pair and FC-U5000-1 with exact shared equipment"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "actuation": "Hydraulic",
+    "mount": "Flat mount",
+    "piston_count": 2,
+    "fluid_type": "SHIMANO mineral oil",
+    "recommended_lever_model": "ST-U5060 / BL-U5010 / BL-U5000",
+    "pad_reference": "Standard K02S-R resin; optional K04S-R metal",
+    "includes_lever": false,
+    "includes_hose": false,
+    "includes_rotor": false
+  }
+}

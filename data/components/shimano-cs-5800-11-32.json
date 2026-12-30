@@ -3,7 +3,7 @@
   "slug": "cs-5800-11-32",
   "name": "105 11-speed cassette (11–32T)",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-105-5800"],
+  "groupset_ids": ["shimano-105-5800", "shimano-metrea-u5000"],
   "type": "cassette",
   "model_number": "CS-5800",
   "weight_g": 320,
@@ -28,6 +28,10 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=55",
       "title": "Shimano manufacturer line-up, PDF page 55: 105 5800, exact CS-5800 cassette and 11–32T option",
       "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=77",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 77 / printed p. 75: METREA flat-handlebar 2×11 system, SL-U5000 left/right set, BL-U5000, FC-U5000-2 and exact shared equipment"
     }
   ],
   "specifications": {

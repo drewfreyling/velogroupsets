@@ -31,6 +31,8 @@ The component types are Crankset, Bottom Bracket, Front Derailleur, Rear Deraill
 
 [Chains](docs/chains.md) have sourced groupset memberships, speed ratings and weights qualified by their reference link count. Shared chains have one canonical record across groupsets.
 
+The [Metrea U5000 review](docs/shimano-metrea.md) adds Shimano's missing Urban Sport range with H-type and flat-bar controls, single/double cranks, complete derailleur limits, eight qualified weights and documented shared equipment, using the existing schema.
+
 The [Dura-Ace Track 7500 audit](docs/dura-ace-7500-audit.md) fills missing crank, bottom-bracket and hub specifications and documents the remaining fixed-sprocket and weight gaps, using the existing schema.
 
 The [XTR / XT control and caliper review](docs/shimano-xtr-xt-control-caliper-weights.md) documents six missing weighted models with explicit manufacturer pair references, preserving distinct revisions and the existing schema. Its [XT follow-up](docs/shimano-xtr-xt-control-caliper-weights.md#xt-follow-up) adds the BL-M775 lever pair and BR-M776 banjo-hose caliper pair.
