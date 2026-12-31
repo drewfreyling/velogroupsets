@@ -1,0 +1,16 @@
+{
+  "id": "shimano-deore-m6200",
+  "slug": "deore-m6200",
+  "name": "Deore",
+  "manufacturer_id": "shimano",
+  "model_number": "M6200",
+  "start_year": 2026,
+  "category": "mtb",
+  "generation": "Mechanical 1×12 HYPERGLIDE+ MTB range documented in Shimano’s M7200/M6200 introduction with June 2026 article-content metadata. Traditional SHADOW RD+ clutch rear derailleur, standard multi-shift or e-MTB single-shift controls, and all-steel-cog CS-M6200 cassette. Separate from M6200 Di2 and its RD-M6250 models.",
+  "sources": [
+    {
+      "url": "https://bike.shimano.com/en-NA/stories/article/new-shimano-deore-mechanical-mtb-components.html",
+      "title": "Shimano: New SHIMANO DEORE Mechanical MTB Components; M7200 / M6200 introduction with article-content metadata dated June 2026, exact RD-M7200 / RD-M7230 / RD-M6200, SL-M6200 / SL-M6210 / SL-M6230 control variants and CS-M7200 / CS-M6200 cassette tiers"
+    }
+  ]
+}

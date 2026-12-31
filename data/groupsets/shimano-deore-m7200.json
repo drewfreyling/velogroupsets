@@ -1,0 +1,16 @@
+{
+  "id": "shimano-deore-m7200",
+  "slug": "deore-m7200",
+  "name": "Deore",
+  "manufacturer_id": "shimano",
+  "model_number": "M7200",
+  "start_year": 2026,
+  "category": "mtb",
+  "generation": "Mechanical SHADOW ES MTB range documented in Shimano’s M7200/M6200 introduction, whose own article-content metadata dates to June 2026. Includes distinct 1×12 RD-M7200-SGS and 1×11 LINKGLIDE RD-M7230-SGS paths, with the directly named M6200 twelve-speed and M6230 eleven-speed controls. No Di2 model is renamed.",
+  "sources": [
+    {
+      "url": "https://bike.shimano.com/en-NA/stories/article/new-shimano-deore-mechanical-mtb-components.html",
+      "title": "Shimano: New SHIMANO DEORE Mechanical MTB Components; M7200 / M6200 introduction with article-content metadata dated June 2026, exact RD-M7200 / RD-M7230 / RD-M6200, SL-M6200 / SL-M6210 / SL-M6230 control variants and CS-M7200 / CS-M6200 cassette tiers"
+    }
+  ]
+}

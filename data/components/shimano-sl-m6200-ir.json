@@ -1,0 +1,43 @@
+{
+  "id": "shimano-sl-m6200-ir",
+  "slug": "sl-m6200-ir",
+  "name": "Deore single right-hand mechanical shifter",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-m6200", "shimano-deore-m7200"],
+  "type": "shifters",
+  "model_number": "SL-M6200-IR",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the exact SL-M6200-IR single right-hand rear-shift control. No left counterpart, pair total or adjacent mount-version weight is assumed.",
+  "technical_document": {
+    "url": "https://bike.shimano.com/en-NA/products/components/pdp.P-SL-M6200-IR.html",
+    "title": "Shimano SL-M6200-IR official product page and embedded Product Specification: Exact SL-M6200-IR right-hand 12-speed RAPIDFIRE PLUS control, I-SPEC EV, maximum 3 main-lever rear shifts per stroke, explicit release functions and OT-SP41 casing."
+  },
+  "sources": [
+    {
+      "url": "https://bike.shimano.com/en-NA/products/components/pdp.P-SL-M6200-IR.html",
+      "title": "Shimano SL-M6200-IR official product page and embedded Product Specification: Exact SL-M6200-IR right-hand 12-speed RAPIDFIRE PLUS control, I-SPEC EV, maximum 3 main-lever rear shifts per stroke, explicit release functions and OT-SP41 casing."
+    },
+    {
+      "url": "https://bike.shimano.com/en-NA/stories/article/new-shimano-deore-mechanical-mtb-components.html",
+      "title": "Shimano: New SHIMANO DEORE Mechanical MTB Components; M7200 / M6200 introduction with article-content metadata dated June 2026, exact RD-M7200 / RD-M7230 / RD-M6200, SL-M6200 / SL-M6210 / SL-M6230 control variants and CS-M7200 / CS-M6200 cassette tiers"
+    },
+    {
+      "url": "https://bike.shimano.com/en-NA/products/components/pdp.P-RD-M7200-SGS.html",
+      "title": "Shimano RD-M7200-SGS product-specific description explicitly pairs the M7200 rear derailleur with a DEORE M6200 shifter and HYPERGLIDE+ twelve-speed 10–51T cassette; this establishes the shared M6200 control association without adding every compatible predecessor."
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 12,
+    "control_type": "RAPIDFIRE PLUS",
+    "mounting_system": "I-SPEC EV",
+    "maximum_multiple_rear_shifts": 3,
+    "shift_outer_casing_lever": "OT-SP41",
+    "compatible_rear_derailleur_type": "MTB 12-speed",
+    "reference_configuration": "One right-hand cable-actuated rear-shift control for a single-chainring drivetrain; the I-SPEC EV and band-clamp products are separate physical mount variants.",
+    "rear_two_way_release": true,
+    "optical_gear_display": false
+  }
+}

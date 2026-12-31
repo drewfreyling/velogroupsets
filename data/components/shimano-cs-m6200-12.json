@@ -1,0 +1,35 @@
+{
+  "id": "shimano-cs-m6200-12",
+  "slug": "cs-m6200-12",
+  "name": "Deore twelve-speed HYPERGLIDE+ cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-m6200"],
+  "type": "cassette",
+  "model_number": "CS-M6200-12",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the exact CS-M6200-12 configuration. The reviewed manufacturer page identifies the model and specifications but supplies no numeric weight; a neighbouring model or Di2 figure is not substituted.",
+  "technical_document": {
+    "url": "https://bike.shimano.com/en-NA/products/components/pdp.P-CS-M6200-12.html",
+    "title": "Shimano CS-M6200-12 official product page and embedded Product Specification: Exact CS-M6200-12 twelve-speed HYPERGLIDE+ 10–51T MICRO SPLINE cassette, actual 10-12-14-16-18-21-24-28-33-39-45-51T progression, stated steel/aluminum cog counts and one aluminum spider; no numeric weight."
+  },
+  "sources": [
+    {
+      "url": "https://bike.shimano.com/en-NA/products/components/pdp.P-CS-M6200-12.html",
+      "title": "Shimano CS-M6200-12 official product page and embedded Product Specification: Exact CS-M6200-12 twelve-speed HYPERGLIDE+ 10–51T MICRO SPLINE cassette, actual 10-12-14-16-18-21-24-28-33-39-45-51T progression, stated steel/aluminum cog counts and one aluminum spider; no numeric weight."
+    },
+    {
+      "url": "https://bike.shimano.com/en-NA/stories/article/new-shimano-deore-mechanical-mtb-components.html",
+      "title": "Shimano: New SHIMANO DEORE Mechanical MTB Components; M7200 / M6200 introduction with article-content metadata dated June 2026, exact RD-M7200 / RD-M7230 / RD-M6200, SL-M6200 / SL-M6210 / SL-M6230 control variants and CS-M7200 / CS-M6200 cassette tiers"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 12,
+    "sprocket_range": "10–51T",
+    "sprockets_teeth": [10, 12, 14, 16, 18, 21, 24, 28, 33, 39, 45, 51],
+    "freehub_interface": "MICRO SPLINE",
+    "cassette_system": "HYPERGLIDE+",
+    "chain_compatibility": "HG 12-speed",
+    "steel_sprocket_count": 12,
+    "aluminum_spider_count": 1
+  }
+}

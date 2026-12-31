@@ -1,0 +1,38 @@
+{
+  "id": "shimano-rd-m7200-sgs",
+  "slug": "rd-m7200-sgs",
+  "name": "Deore mechanical rear derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-m7200"],
+  "type": "rear-derailleur",
+  "model_number": "RD-M7200-SGS",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the exact RD-M7200-SGS configuration. The reviewed manufacturer page identifies the model and specifications but supplies no numeric weight; a neighbouring model or Di2 figure is not substituted.",
+  "technical_document": {
+    "url": "https://bike.shimano.com/en-NA/products/components/pdp.P-RD-M7200-SGS.html",
+    "title": "Shimano RD-M7200-SGS official product page and embedded Product Specification: Exact RD-M7200-SGS, mechanical 12-speed SGS, 41T capacity, 51T maximum/minimum largest sprocket, 10T smallest sprocket, 0T front difference and stated chain compatibility."
+  },
+  "sources": [
+    {
+      "url": "https://bike.shimano.com/en-NA/products/components/pdp.P-RD-M7200-SGS.html",
+      "title": "Shimano RD-M7200-SGS official product page and embedded Product Specification: Exact RD-M7200-SGS, mechanical 12-speed SGS, 41T capacity, 51T maximum/minimum largest sprocket, 10T smallest sprocket, 0T front difference and stated chain compatibility."
+    },
+    {
+      "url": "https://bike.shimano.com/en-NA/stories/article/new-shimano-deore-mechanical-mtb-components.html",
+      "title": "Shimano: New SHIMANO DEORE Mechanical MTB Components; M7200 / M6200 introduction with article-content metadata dated June 2026, exact RD-M7200 / RD-M7230 / RD-M6200, SL-M6200 / SL-M6210 / SL-M6230 control variants and CS-M7200 / CS-M6200 cassette tiers"
+    }
+  ],
+  "specifications": {
+    "cage": "SGS",
+    "front_speeds": 1,
+    "rear_speeds": 12,
+    "total_capacity_teeth": 41,
+    "maximum_sprocket_teeth": 51,
+    "minimum_largest_sprocket_teeth": 51,
+    "minimum_sprocket_teeth": 10,
+    "maximum_front_difference_teeth": 0,
+    "compatible_chain": "HG 12-speed",
+    "actuation": "Mechanical",
+    "construction": "SHIMANO SHADOW ES"
+  }
+}

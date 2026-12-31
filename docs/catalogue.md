@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [2026 mechanical XT/Deore review](shimano-2026-mechanical-ranges.md) adds Deore XT M8200, Deore M7200 and Deore M6200 as separate mechanical ranges: 20 components, six complete rear-derailleur limit references, twelve genuine single right-hand controls and two cassettes. RD-M6200-SGS gains a manufacturer-listed 360 g weight. Existing records and schemas are preserved; totals become 385 groupsets and 3,414 components.
+
 The [Deore/Alivio/Acera trekking review](shimano-trekking-deore-alivio-acera.md) adds Deore T610 and T6000, Alivio T4000 and Acera T3000: 49 components, a sourced 304 g RD-T610-SGS weight and 37 memberships across 19 shared records. All four have populated inventories, with sourced derailleur limits, seven crank BCD references, pair controls and explicit unknown weights. Existing fields and schemas are preserved; totals become 382 groupsets and 3,394 components.
 
 The [earlier XT/LX trekking review](shimano-t780-t660.md) adds Deore XT T780 (2011) and Deore LX T660 (2008), 25 components, eight qualified weights and 33 memberships across 26 shared records. It retains nine/ten-speed identities, exact RD limits, 175 mm crankset-only weights, 104/64 mm BCDs and different weighed chain lengths. No schema fields change; totals become 378 groupsets and 3,345 components.

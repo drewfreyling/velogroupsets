@@ -60,16 +60,16 @@ Thirteen new records retain unknown weights: SW-M6250-R/IR, RD-M6250-SGS, FC-M61
 
 Hoses, batteries, chargers, every wheel/rotor option, optional brake-only RX825 controls, and all low-/high-end crank alternatives are outside this starter batch. Their omission is not a claim that the groupsets lack those parts. Unresolved SD300-port differences between the range chart and handbook are not imported as unconditional facts.
 
-## Additional missing ranges found
+## Additional mechanical ranges
 
-Two further original manufacturer announcements, retrieved on 26 December, establish missing **mechanical** ranges beyond the earlier audit:
+Two further original manufacturer announcements, retrieved on 26 December, established three **mechanical** ranges beyond the earlier audit. The [31 December mechanical follow-up](shimano-2026-mechanical-ranges.md) now adds all three with exact model references:
 
-| Missing range             | Manufacturer evidence                                                                                                                                                             | Exact component leads                                                                                      |
-| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| Deore XT M8200 mechanical | [2026 mechanical XT introduction](https://bike.shimano.com/en-NA/stories/article/confidence-redefined-with-deore-xt-mechanical.html); the article explicitly names 2026           | SL-M8200, SL-M8210 and SL-M8230; exact rear-derailleur part codes still need review                        |
-| Deore M7200 mechanical    | [New mechanical Deore introduction](https://bike.shimano.com/en-NA/stories/article/new-shimano-deore-mechanical-mtb-components.html), manufacturer page-level June 2026 timestamp | RD-M7200, RD-M7230 and CS-M7200; confirm the shared control mapping                                        |
-| Deore M6200 mechanical    | Same manufacturer introduction                                                                                                                                                    | RD-M6200, SL-M6200 / SL-M6210 / SL-M6230 and CS-M6200, with their distinct HG+/HG/LINKGLIDE configurations |
+| Range                     | Manufacturer evidence                                                                                                                                                         | Reviewed follow-up                                                                             |
+| ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Deore XT M8200 mechanical | [2026 mechanical XT introduction](https://bike.shimano.com/en-NA/stories/article/confidence-redefined-with-deore-xt-mechanical.html); the article explicitly names 2026       | RD-M8200-GS/SGS and RD-M8230-SGS; six exact standard/e-MTB/LINKGLIDE control mount variants    |
+| Deore M7200 mechanical    | [New mechanical Deore introduction](https://bike.shimano.com/en-NA/stories/article/new-shimano-deore-mechanical-mtb-components.html), article-content metadata from June 2026 | RD-M7200-SGS / RD-M7230-SGS, CS-M7200-12 and directly named M6200 / M6230 control associations |
+| Deore M6200 mechanical    | Same manufacturer introduction                                                                                                                                                | RD-M6200-SGS at 360 g, SL-M6200 / SL-M6210 controls in both mounts, and CS-M6200-12            |
 
-These are research findings, not additional imported groupsets. The three mechanical systems are not silently assigned the Di2 groupset identities or the older handbook's electronic specifications. Ekar/Ekar GT, pre-Eagle SRAM, historical Campagnolo MTB and the other manufacturers' gaps remain in the [audit](missing-groupsets.md).
+The three mechanical systems retain separate groupset identities from Di2 and do not inherit the older handbook's electronic specifications or weights. Further historical and manufacturer gaps remain in the [audit](missing-groupsets.md).
 
 Catalogue validation, the existing catalogue unit tests and generated HTML/API/search/comparison/date checks verify delivery. Public modification dates and sitemap `lastmod` continue to derive from committed Git history. Website deployment remains manual.

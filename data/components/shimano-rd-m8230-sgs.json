@@ -1,0 +1,38 @@
+{
+  "id": "shimano-rd-m8230-sgs",
+  "slug": "rd-m8230-sgs",
+  "name": "Deore XT mechanical rear derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-xt-m8200"],
+  "type": "rear-derailleur",
+  "model_number": "RD-M8230-SGS",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the exact RD-M8230-SGS configuration. The reviewed manufacturer page identifies the model and specifications but supplies no numeric weight; a neighbouring model or Di2 figure is not substituted.",
+  "technical_document": {
+    "url": "https://bike.shimano.com/en-NA/products/components/pdp.P-RD-M8230-SGS.html",
+    "title": "Shimano RD-M8230-SGS official product page and embedded Product Specification: Exact RD-M8230-SGS, mechanical 11-speed SGS, 39T capacity, 50T maximum/minimum largest sprocket, 11T smallest sprocket, 0T front difference and stated chain compatibility."
+  },
+  "sources": [
+    {
+      "url": "https://bike.shimano.com/en-NA/products/components/pdp.P-RD-M8230-SGS.html",
+      "title": "Shimano RD-M8230-SGS official product page and embedded Product Specification: Exact RD-M8230-SGS, mechanical 11-speed SGS, 39T capacity, 50T maximum/minimum largest sprocket, 11T smallest sprocket, 0T front difference and stated chain compatibility."
+    },
+    {
+      "url": "https://bike.shimano.com/en-NA/stories/article/confidence-redefined-with-deore-xt-mechanical.html",
+      "title": "Shimano: Confidence Redefined with DEORE XT Mechanical; article explicitly identifies the new 2026 M8200 mechanical range, distinct 9–45T / 10–51T twelve-speed and 11–50T LINKGLIDE eleven-speed paths, and SL-M8200 / SL-M8210 / SL-M8230 controls"
+    }
+  ],
+  "specifications": {
+    "cage": "SGS",
+    "front_speeds": 1,
+    "rear_speeds": 11,
+    "total_capacity_teeth": 39,
+    "maximum_sprocket_teeth": 50,
+    "minimum_largest_sprocket_teeth": 50,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 0,
+    "compatible_chain": "LINKGLIDE, HG 11-speed",
+    "actuation": "Mechanical",
+    "construction": "SHIMANO SHADOW ES"
+  }
+}

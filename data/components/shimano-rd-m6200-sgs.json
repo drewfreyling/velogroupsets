@@ -1,0 +1,38 @@
+{
+  "id": "shimano-rd-m6200-sgs",
+  "slug": "rd-m6200-sgs",
+  "name": "Deore mechanical rear derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-m6200"],
+  "type": "rear-derailleur",
+  "model_number": "RD-M6200-SGS",
+  "weight_g": 360,
+  "weight_description": "Manufacturer-listed 360 g for the exact mechanical RD-M6200-SGS long-cage 1×12 rear derailleur with traditional SHADOW RD+ clutch and steel pulley cage. The product description explicitly gives 360 grams; this figure is not taken from an electronic RD-M6250 model. Reference 10–51T cassette, 41T capacity and 0T front difference.",
+  "technical_document": {
+    "url": "https://bike.shimano.com/en-NA/products/components/pdp.P-RD-M6200-SGS.html",
+    "title": "Shimano RD-M6200-SGS official product page and embedded Product Specification: Exact RD-M6200-SGS, mechanical 12-speed SGS, 41T capacity, 51T maximum/minimum largest sprocket, 10T smallest sprocket, 0T front difference and stated chain compatibility. Product-specific description explicitly gives 360 grams for this mechanical steel-cage model."
+  },
+  "sources": [
+    {
+      "url": "https://bike.shimano.com/en-NA/products/components/pdp.P-RD-M6200-SGS.html",
+      "title": "Shimano RD-M6200-SGS official product page and embedded Product Specification: Exact RD-M6200-SGS, mechanical 12-speed SGS, 41T capacity, 51T maximum/minimum largest sprocket, 10T smallest sprocket, 0T front difference and stated chain compatibility. Product-specific description explicitly gives 360 grams for this mechanical steel-cage model."
+    },
+    {
+      "url": "https://bike.shimano.com/en-NA/stories/article/new-shimano-deore-mechanical-mtb-components.html",
+      "title": "Shimano: New SHIMANO DEORE Mechanical MTB Components; M7200 / M6200 introduction with article-content metadata dated June 2026, exact RD-M7200 / RD-M7230 / RD-M6200, SL-M6200 / SL-M6210 / SL-M6230 control variants and CS-M7200 / CS-M6200 cassette tiers"
+    }
+  ],
+  "specifications": {
+    "cage": "SGS",
+    "front_speeds": 1,
+    "rear_speeds": 12,
+    "total_capacity_teeth": 41,
+    "maximum_sprocket_teeth": 51,
+    "minimum_largest_sprocket_teeth": 51,
+    "minimum_sprocket_teeth": 10,
+    "maximum_front_difference_teeth": 0,
+    "compatible_chain": "HG 12-speed",
+    "actuation": "Mechanical",
+    "construction": "SHIMANO SHADOW RD+"
+  }
+}

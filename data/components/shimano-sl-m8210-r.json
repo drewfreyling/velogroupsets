@@ -1,0 +1,40 @@
+{
+  "id": "shimano-sl-m8210-r",
+  "slug": "sl-m8210-r",
+  "name": "Deore XT single right-hand mechanical shifter",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-xt-m8200"],
+  "type": "shifters",
+  "model_number": "SL-M8210-R",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the exact SL-M8210-R single right-hand rear-shift control. No left counterpart, pair total or adjacent mount-version weight is assumed.",
+  "technical_document": {
+    "url": "https://bike.shimano.com/en-NA/products/components/pdp.P-SL-M8210-R.html",
+    "title": "Shimano SL-M8210-R official product page and embedded Product Specification: Exact SL-M8210-R right-hand 12-speed RAPIDFIRE PLUS control, Band clamp, maximum 1 main-lever rear shifts per stroke, explicit release functions and OT-SP41 casing."
+  },
+  "sources": [
+    {
+      "url": "https://bike.shimano.com/en-NA/products/components/pdp.P-SL-M8210-R.html",
+      "title": "Shimano SL-M8210-R official product page and embedded Product Specification: Exact SL-M8210-R right-hand 12-speed RAPIDFIRE PLUS control, Band clamp, maximum 1 main-lever rear shifts per stroke, explicit release functions and OT-SP41 casing."
+    },
+    {
+      "url": "https://bike.shimano.com/en-NA/stories/article/confidence-redefined-with-deore-xt-mechanical.html",
+      "title": "Shimano: Confidence Redefined with DEORE XT Mechanical; article explicitly identifies the new 2026 M8200 mechanical range, distinct 9–45T / 10–51T twelve-speed and 11–50T LINKGLIDE eleven-speed paths, and SL-M8200 / SL-M8210 / SL-M8230 controls"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 12,
+    "control_type": "RAPIDFIRE PLUS",
+    "mounting_system": "Band clamp",
+    "maximum_multiple_rear_shifts": 1,
+    "shift_outer_casing_lever": "OT-SP41",
+    "compatible_rear_derailleur_type": "12-speed",
+    "reference_configuration": "One right-hand cable-actuated rear-shift control for a single-chainring drivetrain; the I-SPEC EV and band-clamp products are separate physical mount variants.",
+    "rear_two_way_release": true,
+    "rear_instant_release": true,
+    "optical_gear_display": false
+  }
+}

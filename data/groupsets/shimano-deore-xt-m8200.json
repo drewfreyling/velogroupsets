@@ -1,0 +1,16 @@
+{
+  "id": "shimano-deore-xt-m8200",
+  "slug": "deore-xt-m8200",
+  "name": "Deore XT",
+  "manufacturer_id": "shimano",
+  "model_number": "M8200",
+  "start_year": 2026,
+  "category": "mtb",
+  "generation": "Mechanical SHADOW ES MTB range introduced in the manufacturer’s explicit 2026 announcement. Separate 1×12 HYPERGLIDE+ 9–45T GS and 10–51T SGS paths, and 1×11 LINKGLIDE 11–50T SGS, retain their exact rear derailleur and control identities. This is separate from M8200 Di2.",
+  "sources": [
+    {
+      "url": "https://bike.shimano.com/en-NA/stories/article/confidence-redefined-with-deore-xt-mechanical.html",
+      "title": "Shimano: Confidence Redefined with DEORE XT Mechanical; article explicitly identifies the new 2026 M8200 mechanical range, distinct 9–45T / 10–51T twelve-speed and 11–50T LINKGLIDE eleven-speed paths, and SL-M8200 / SL-M8210 / SL-M8230 controls"
+    }
+  ]
+}
