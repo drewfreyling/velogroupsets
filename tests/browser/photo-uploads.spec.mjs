@@ -346,6 +346,7 @@ test('disabled setup never presents a working sign-in or upload invitation, and 
     await expect(page.getByText('Policy version ' + POLICY_VERSION, { exact: false })).toBeVisible();
   }
   const config = await (await request.get('/api/community/config')).json();
+  expect(config.policyVersion).toBe(POLICY_VERSION);
   expect(config.uploadsAvailable).toBe(false);
 });
 
@@ -415,4 +416,20 @@ test('moderators page each queue independently and inspect reported photos on de
   await expect(reports).toContainText('removed');
   await page.getByRole('button', { name: 'Previous reports' }).click();
   await expect(reports).toContainText('approved');
+});
+
+test('appeals and retention are accessible without signing in and explain cached copies', async ({
+  page,
+}) => {
+  await page.goto('/policies/terms/');
+  await page.getByRole('link', { name: 'appeal a moderation decision' }).click();
+  await expect(page).toHaveURL(/community\/#appeals$/);
+  await expect(page.locator('#appeals')).toContainText('You do not need to sign in');
+  await expect(page.locator('#appeals')).toContainText('within 30 days');
+  await page.goto('/policies/copyright/');
+  await expect(page.locator('article')).toContainText('up to five minutes');
+  await page.getByRole('link', { name: 'retention schedule' }).click();
+  const retention = page.locator('#retention');
+  for (const period of ['one minute', 'five minutes', 'seven days', '30 days', '90 days', '12 months'])
+    await expect(retention).toContainText(period);
 });

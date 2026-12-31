@@ -1,4 +1,4 @@
-export const POLICY_VERSION = '2026-11-08-v1';
+export const POLICY_VERSION = '2026-12-31-v2';
 export const MAX_UPLOAD_BYTES = 5 * 1024 * 1024;
 export const MAX_PIXELS = 20_000_000;
 export const MAX_OUTPUT_BYTES = 3 * 1024 * 1024;

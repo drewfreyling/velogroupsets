@@ -30,9 +30,9 @@ export async function sessionFor(request: Request, env: Env, required = true): P
   const tokenHash = await hash(token);
   const row = await db(env)
     .prepare(
-      'SELECT u.id,u.google_sub,u.email,u.display_name,u.role,u.disabled,s.csrf_token,s.created_at FROM sessions s JOIN users u ON u.id=s.user_id WHERE s.token_hash=? AND s.expires_at>? AND u.disabled=0',
+      'SELECT u.id,u.google_sub,u.email,u.display_name,u.role,u.disabled,s.csrf_token,s.created_at FROM sessions s JOIN users u ON u.id=s.user_id WHERE s.token_hash=? AND s.expires_at>? AND s.policy_version=? AND u.disabled=0',
     )
-    .bind(tokenHash, Date.now())
+    .bind(tokenHash, Date.now(), POLICY_VERSION)
     .first();
   if (!row) {
     if (required) throw new HttpError(401, 'Sign in to continue.');
@@ -232,9 +232,9 @@ export async function finishGoogle(request: Request, env: Env, deps: Dependencie
   await db(env).batch([
     db(env)
       .prepare(
-        'INSERT INTO sessions (token_hash,user_id,csrf_token,created_at,expires_at) VALUES (?,?,?,?,?)',
+        'INSERT INTO sessions (token_hash,user_id,csrf_token,created_at,expires_at,policy_version) VALUES (?,?,?,?,?,?)',
       )
-      .bind(await hash(sessionToken), user.id, csrf, now, now + 30 * 86400_000),
+      .bind(await hash(sessionToken), user.id, csrf, now, now + 30 * 86400_000, POLICY_VERSION),
     db(env)
       .prepare(
         "INSERT INTO consents (id,user_id,action,policy_version,accepted_at) VALUES (?,?,'account',?,?)",

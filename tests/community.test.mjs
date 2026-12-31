@@ -80,9 +80,9 @@ async function user(role = 'member') {
     )
     .run();
   await env.COMMUNITY_DB.prepare(
-    'INSERT INTO sessions (token_hash,user_id,csrf_token,created_at,expires_at) VALUES (?,?,?,?,?)',
+    'INSERT INTO sessions (token_hash,user_id,csrf_token,created_at,expires_at,policy_version) VALUES (?,?,?,?,?,?)',
   )
-    .bind(await hash(token), id, csrf, Date.now(), Date.now() + 86400_000)
+    .bind(await hash(token), id, csrf, Date.now(), Date.now() + 86400_000, POLICY_VERSION)
     .run();
   return { id, token, csrf, email };
 }
@@ -407,6 +407,30 @@ test('Google tokens require valid signatures, issuer, audience, nonce and verifi
   await assert.rejects(() => verifyGoogleToken(parts.join('.'), env, 'expected-nonce', resolver));
 });
 
+test('outdated and unversioned sessions require fresh acceptance even for moderators', async () => {
+  for (const version of [null, '2026-11-08-v1']) {
+    await env.COMMUNITY_DB.prepare('UPDATE sessions SET policy_version=? WHERE user_id=?')
+      .bind(version, moderator.id)
+      .run();
+    const session = await (await call('/api/session', { as: moderator })).json();
+    assert.equal(session.user, null);
+    assert.equal(session.csrfToken, null);
+    assert.equal(session.policyVersion, POLICY_VERSION);
+    assert.equal((await call('/api/moderation', { as: moderator })).status, 401);
+    assert.equal((await upload({}, moderator)).status, 401);
+  }
+  assert.equal(
+    (
+      await call('/api/auth/google/start', {
+        method: 'POST',
+        body: { policy_version: '2026-11-08-v1', accepted_terms: true, turnstile_token: 'signin-proof' },
+      })
+    ).status,
+    400,
+  );
+  assert.equal((await env.COMMUNITY_DB.prepare('SELECT COUNT(*) AS n FROM consents').first()).n, 0);
+});
+
 test('Google sign-in requires active current acceptance and binds PKCE, state and one-time sessions', async () => {
   assert.equal(
     (
@@ -462,6 +486,12 @@ test('Google sign-in requires active current acceptance and binds PKCE, state an
     .bind('google-test-sub')
     .first();
   assert.equal(googleUser.display_name, 'Chosen public alias');
+  const token = cookies
+    .find((c) => c.startsWith('__Host-vg_session='))
+    .split(';')[0]
+    .split('=')[1];
+  const session = await (await call('/api/session', { as: { token } })).json();
+  assert.equal(session.user.id, googleUser.id);
   const consent = await env.COMMUNITY_DB.prepare(
     "SELECT * FROM consents WHERE user_id=? AND action='account'",
   )
