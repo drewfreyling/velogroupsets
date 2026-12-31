@@ -122,6 +122,8 @@ test('each photo upload requires fresh licence acceptance and preserves the sele
       licence: form.get('accepted_licence'),
       version: form.get('policy_version'),
       size: form.get('photo').size,
+      alt: form.get('alt_text'),
+      hasCaption: form.has('caption'),
     });
     await route.fulfill({
       status: 201,
@@ -135,7 +137,8 @@ test('each photo upload requires fresh licence acceptance and preserves the sele
     await page
       .getByLabel('Photo', { exact: true })
       .setInputFiles({ name: 'synthetic-component.jpg', mimeType: 'image/jpeg', buffer: jpeg });
-    await page.getByLabel('Caption', { exact: true }).fill('Synthetic test view of the model markings.');
+    await expect(page.getByLabel('Caption', { exact: true })).toHaveCount(0);
+    await expect(page.getByLabel('Image description', { exact: true })).toHaveAttribute('required', '');
     await page.getByLabel('Image description', { exact: true }).fill('A teal test rectangle.');
     await page.getByRole('button', { name: 'Submit photo for review', exact: true }).click();
     expect(submissions).toHaveLength(attempt);
@@ -150,11 +153,13 @@ test('each photo upload requires fresh licence acceptance and preserves the sele
     expect(submission.component).toBe(component);
     expect(submission.licence).toBe('on');
     expect(submission.version).toBe(POLICY_VERSION);
+    expect(submission.alt).toBe('A teal test rectangle.');
+    expect(submission.hasCaption).toBe(false);
     expect(submission.size).toBe(jpeg.length);
   }
 });
 
-test('approved photo captions are text and anonymous visitors can send a private report', async ({
+test('approved photos use descriptions only as alt text and anonymous visitors can send a private report', async ({
   page,
 }) => {
   await mockCommunity(page, { user: null });
@@ -185,7 +190,10 @@ test('approved photo captions are text and anonymous visitors can send a private
     });
   });
   await page.goto('/components/shimano/rd-r7000-gs/');
-  await expect(page.getByText('<img src=x onerror="window.photoXss=true">', { exact: true })).toBeVisible();
+  await expect(page.getByRole('img', { name: 'A synthetic component image' })).toBeVisible();
+  await expect(page.locator('[data-photo-gallery]')).not.toContainText('A synthetic component image');
+  await expect(page.locator('[data-photo-gallery]')).not.toContainText('window.photoXss');
+  await expect(page.getByText('Photo by Test contributor')).toBeVisible();
   expect(await page.evaluate(() => window.photoXss)).toBeUndefined();
   await page.getByRole('link', { name: 'Report this photo', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Report a photo', level: 1 })).toBeVisible();
@@ -213,7 +221,7 @@ test('moderators review a private pending preview and submit a reason before app
                 id: photoId,
                 user_id: '00000000-0000-4000-8000-000000000003',
                 component_id: component,
-                caption: 'Synthetic pending photo',
+                componentModel: 'RD-R7000-GS',
                 alt_text: 'A teal test rectangle.',
                 display_name: 'Test uploader',
                 status: 'pending',
@@ -232,6 +240,7 @@ test('moderators review a private pending preview and submit a reason before app
   });
   await page.goto('/moderation/');
   await expect(page.getByRole('img', { name: 'A teal test rectangle.' })).toBeVisible();
+  await expect(page.locator('#pending-photos')).not.toContainText('A teal test rectangle.');
   await page.getByRole('button', { name: 'Approve photo', exact: true }).click();
   expect(approved).toBe(false);
   await expect(page.getByRole('alert')).toContainText('Enter a review reason');

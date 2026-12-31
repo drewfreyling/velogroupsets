@@ -14,12 +14,11 @@ import {
   SITE_DAILY_LIMIT,
   USER_DAILY_LIMIT,
 } from '../../../packages/shared/community.ts';
-const publicFields = 'p.id,p.component_id,p.caption,p.alt_text,p.width,p.height,p.created_at,u.display_name';
+const publicFields = 'p.id,p.component_id,p.alt_text,p.width,p.height,p.created_at,u.display_name';
 export function publicPhoto(row: any) {
   return {
     id: row.id,
     componentId: row.component_id,
-    caption: row.caption,
     alt: row.alt_text,
     width: row.width,
     height: row.height,
@@ -91,7 +90,6 @@ async function processUpload(request: Request, env: Env, deps: Dependencies, ses
   if (form.get('accepted_licence') !== 'on' || form.get('policy_version') !== POLICY_VERSION)
     throw new HttpError(400, 'Agree to the current upload licence before submitting.');
   const component = componentFor(form.get('component_id'));
-  const caption = text(form.get('caption'), 1, 500, 'a caption');
   const alt = text(form.get('alt_text'), 1, 250, 'an image description');
   const file = form.get('photo');
   if (!(file instanceof File)) throw new HttpError(400, 'Choose a photo.');
@@ -120,11 +118,12 @@ async function processUpload(request: Request, env: Env, deps: Dependencies, ses
   if (reserved.meta.changes !== 1)
     throw new HttpError(429, 'The daily upload limit has been reached. Try another day.');
   const key = `pending/${id}.jpg`;
+  // The D1 schema requires a non-null caption. Only alt text is collected.
   const storage = await db(env)
     .prepare(
-      "INSERT INTO photos (id,user_id,component_id,caption,alt_text,status,pending_key,policy_version,created_at) SELECT ?,?,?,?,?,'processing',?,?,? WHERE (SELECT COUNT(*) FROM photos WHERE status IN ('processing','pending','approved','blocked') OR legal_hold=1)<?",
+      "INSERT INTO photos (id,user_id,component_id,caption,alt_text,status,pending_key,policy_version,created_at) SELECT ?,?,?,'',?,'processing',?,?,? WHERE (SELECT COUNT(*) FROM photos WHERE status IN ('processing','pending','approved','blocked') OR legal_hold=1)<?",
     )
-    .bind(id, session.user.id, component.id, caption, alt, key, POLICY_VERSION, now, MAX_STORED_PHOTOS)
+    .bind(id, session.user.id, component.id, alt, key, POLICY_VERSION, now, MAX_STORED_PHOTOS)
     .run();
   if (storage.meta.changes !== 1)
     throw new HttpError(
@@ -224,7 +223,7 @@ export async function ownPhotos(request: Request, env: Env) {
   const session = (await sessionFor(request, env))!;
   const { results } = await db(env)
     .prepare(
-      'SELECT id,component_id,caption,alt_text,status,created_at FROM photos WHERE user_id=? ORDER BY created_at DESC,id DESC LIMIT 50',
+      'SELECT id,component_id,alt_text,status,created_at FROM photos WHERE user_id=? ORDER BY created_at DESC,id DESC LIMIT 50',
     )
     .bind(session.user.id)
     .all();
@@ -234,7 +233,6 @@ export async function ownPhotos(request: Request, env: Env) {
       componentModel: componentFor(p.component_id).model,
       componentUrl: componentFor(p.component_id).url,
       componentId: p.component_id,
-      caption: p.caption,
       alt: p.alt_text,
       status: p.status,
       createdAt: p.created_at,

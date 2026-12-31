@@ -118,17 +118,17 @@ if (!communityEnabled) return Astro.redirect('/catalogue/', 302);
         );
       for (const photo of photos) {
         const article = element('article', 'panel space-y-3 p-5');
-        article.append(
-          element('h3', 'text-lg font-semibold', photo.caption),
-          element('p', 'text-sm text-muted', `Status: ${photo.status}`),
-        );
+        const heading = element('h3', 'text-lg font-semibold');
         if (photo.componentUrl) {
           const component = document.createElement('a');
           component.className = 'text-link';
           component.href = photo.componentUrl;
           component.textContent = photo.componentModel;
-          article.append(component);
+          heading.append(component);
+        } else {
+          heading.textContent = photo.componentModel;
         }
+        article.append(heading, element('p', 'text-sm text-muted', `Status: ${photo.status}`));
         if (photo.reason) article.append(element('p', 'text-sm', photo.reason));
         if (photo.previewUrl) {
           const img = document.createElement('img');

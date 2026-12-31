@@ -52,17 +52,14 @@ const { componentId } = Astro.props;
           img.className = 'max-h-80 w-full rounded-lg object-contain';
           if (photo.width) img.width = photo.width;
           if (photo.height) img.height = photo.height;
-          const caption = element('figcaption', 'space-y-2');
-          caption.append(
-            element('p', 'text-sm', photo.caption),
-            element('p', 'text-sm text-muted', `Photo by ${photo.contributor}`),
-          );
+          const credit = element('figcaption', 'space-y-2');
+          credit.append(element('p', 'text-sm text-muted', `Photo by ${photo.contributor}`));
           const report = document.createElement('a');
           report.href = `/report/?photo=${photo.id}`;
           report.className = 'text-link inline-block text-sm';
           report.textContent = 'Report this photo';
-          caption.append(report);
-          figure.append(img, caption);
+          credit.append(report);
+          figure.append(img, credit);
           list.append(figure);
         }
         cursor = result.nextCursor;

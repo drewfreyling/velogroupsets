@@ -1,4 +1,5 @@
 import type { Dependencies, Env } from './types.ts';
+import { componentFor } from './catalogue.ts';
 import { requireModerator } from './auth.ts';
 import { boundedBody, db, HttpError, json, readJson, sameOrigin, text } from './http.ts';
 import { publicPhotoOrigin, uploadsReady } from './config.ts';
@@ -23,7 +24,7 @@ export async function moderationQueue(request: Request, env: Env) {
   await requireModerator(request, env);
   const { results: photos } = await db(env)
     .prepare(
-      "SELECT p.id,p.user_id,p.component_id,p.caption,p.alt_text,p.status,p.created_at,p.review_reason,p.legal_hold,u.display_name FROM photos p JOIN users u ON u.id=p.user_id WHERE p.status IN ('pending','blocked') ORDER BY p.created_at LIMIT 50",
+      "SELECT p.id,p.user_id,p.component_id,p.alt_text,p.status,p.created_at,p.review_reason,p.legal_hold,u.display_name FROM photos p JOIN users u ON u.id=p.user_id WHERE p.status IN ('pending','blocked') ORDER BY p.created_at LIMIT 50",
     )
     .all();
   const { results: reports } = await db(env)
@@ -34,6 +35,7 @@ export async function moderationQueue(request: Request, env: Env) {
   return json({
     photos: photos.map((p: any) => ({
       ...p,
+      componentModel: componentFor(p.component_id).model,
       previewUrl: p.status === 'pending' ? `/api/photos/${p.id}/preview` : null,
     })),
     reports,
