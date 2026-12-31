@@ -15,8 +15,22 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = ROOT / "infra" / "opentofu"
 ACCOUNT = "5ccb67114ff0fa1a13cb46ef3d08cb49"
-BUCKET = "velogroupsets-infra-state"
 ENDPOINT = f"https://{ACCOUNT}.r2.cloudflarestorage.com"
+
+
+def state_backend(environment):
+    if environment not in ("staging", "production"):
+        raise ValueError("Select staging or production for state storage.")
+    return CONFIG / "backends" / f"{environment}.hcl"
+
+
+def state_location(backend):
+    config = backend.read_text()
+    bucket = re.search(r'^bucket\s*=\s*"([a-z0-9-]+)"\s*$', config, re.M)
+    key = re.search(r'^key\s*=\s*"(state/(?:staging|production)/terraform\.tfstate)"\s*$', config, re.M)
+    if not bucket or not key:
+        raise ValueError("State backend must declare its bucket and state key.")
+    return bucket[1], key[1]
 
 
 def failure_summary(text):
@@ -131,23 +145,25 @@ def s3_client():
 
 def snapshot(client, environment, run_id, attempt, phase):
     from botocore.exceptions import ClientError
+    bucket, key = state_location(state_backend(environment))
     try:
-        data = client.get_object(Bucket=BUCKET, Key=f"state/{environment}/terraform.tfstate")["Body"].read()
+        data = client.get_object(Bucket=bucket, Key=key)["Body"].read()
     except ClientError as error:
         if error.response["Error"]["Code"] in ("NoSuchKey", "404"):
-            return
+            raise ValueError(f"Encrypted {environment} state is missing. Verify the state migration before continuing.") from None
         raise
     if not encrypted(data):
         raise ValueError("Refusing an unencrypted state snapshot.")
-    client.put_object(Bucket=BUCKET, Key=f"snapshots/{environment}/{run_id}/{attempt}/{phase}.tfstate", Body=data, IfNoneMatch="*")
+    client.put_object(Bucket=bucket, Key=f"snapshots/{environment}/{run_id}/{attempt}/{phase}.tfstate", Body=data, IfNoneMatch="*")
 
 
-def check_state_access(client):
+def check_state_access(client, environment):
     """Check R2 listing permission without reading state or exposing S3 bodies."""
     from botocore.exceptions import ClientError
     import uuid
+    bucket, _ = state_location(state_backend(environment))
     try:
-        client.list_objects_v2(Bucket=BUCKET, Prefix=f'lock-checks/access-{uuid.uuid4().hex}/', MaxKeys=1)
+        client.list_objects_v2(Bucket=bucket, Prefix=f'lock-checks/access-{uuid.uuid4().hex}/', MaxKeys=1)
     except ClientError as error:
         code = error.response.get('Error', {}).get('Code')
         known = {'AccessDenied', 'InvalidAccessKeyId', 'SignatureDoesNotMatch', 'NoSuchBucket',
@@ -183,7 +199,8 @@ resource "terraform_data" "failure" {
         data = (root / "terraform.tfstate").read_bytes()
         if not encrypted(data):
             raise ValueError("Refusing to upload unencrypted diagnostics.")
-        client.put_object(Bucket=BUCKET, Key=key, Body=data, IfNoneMatch="*")
+        bucket, _ = state_location(state_backend(environment))
+        client.put_object(Bucket=bucket, Key=key, Body=data, IfNoneMatch="*")
     print(f"Encrypted private diagnostic saved: {key}", flush=True)
 
 
@@ -194,7 +211,8 @@ def resources_in(module):
 def inspect_state(client, env, environment, inspect_key):
     from botocore.exceptions import ClientError
     tofu(["init", "-backend=false", "-lockfile=readonly"], env)
-    keys = [f"state/{environment}/terraform.tfstate"]
+    bucket, state_key = state_location(state_backend(environment))
+    keys = [state_key]
     if inspect_key:
         if not re.fullmatch(rf"(?:plans/{environment}/[0-9]+/[0-9]+/[a-f0-9]{{40}}/plan\.tofuplan|diagnostics/{environment}/[0-9]+/[0-9]+/apply-failure\.tfstate)", inspect_key):
             raise ValueError("Inspection key must be a saved plan or diagnostic in the selected environment.")
@@ -203,9 +221,11 @@ def inspect_state(client, env, environment, inspect_key):
         path = Path(temp) / "encrypted-input"
         for key in keys:
             try:
-                data = client.get_object(Bucket=BUCKET, Key=key)["Body"].read()
+                data = client.get_object(Bucket=bucket, Key=key)["Body"].read()
             except ClientError as error:
                 if error.response["Error"]["Code"] in ("NoSuchKey", "404"):
+                    if key == state_key:
+                        raise ValueError(f"Encrypted {environment} state is missing. Verify the state migration before continuing.") from None
                     print(f"No stored object at {key}.")
                     continue
                 raise
@@ -294,8 +314,9 @@ def main():
         if args.operation == "inspect":
             inspect_state(client, env, args.environment, args.inspect_key)
             return 0
-        check_state_access(client)
-        backend = CONFIG / "backends" / f"{args.environment}.hcl"
+        check_state_access(client, args.environment)
+        backend = state_backend(args.environment)
+        bucket, _ = state_location(backend)
         from check_state_locking import check_locking
         check_locking(env, backend, client)
         tofu(["init", "-reconfigure", "-lockfile=readonly", f"-backend-config={backend}"], env)
@@ -332,7 +353,7 @@ def main():
                     from cloudflare_services import check_google_verification_adoption
                     check_google_verification_adoption(details)
                 changes = review_actions(details)
-                client.put_object(Bucket=BUCKET, Key=key, Body=data, IfNoneMatch="*")
+                client.put_object(Bucket=bucket, Key=key, Body=data, IfNoneMatch="*")
                 with open(os.environ["GITHUB_OUTPUT"], "a") as output:
                     output.write(f"plan_key={key}\nplan_sha256={digest}\n")
                 with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
@@ -343,7 +364,7 @@ def main():
                 for address, action in changes:
                     print(f"Plan change: {address}: {action}", flush=True)
             else:
-                data = client.get_object(Bucket=BUCKET, Key=key)["Body"].read()
+                data = client.get_object(Bucket=bucket, Key=key)["Body"].read()
                 verify_plan(data, os.environ.get("PLAN_SHA256"))
                 plan.write_bytes(data)
                 try:

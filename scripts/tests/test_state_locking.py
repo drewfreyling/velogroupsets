@@ -6,15 +6,15 @@ from unittest.mock import Mock, patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from check_state_locking import check_locking, probe_failure
-from infra import BUCKET, CommandFailure, check_state_access
+from infra import CommandFailure, check_state_access, state_backend, state_location
 
 
 class LockFailureTests(unittest.TestCase):
     def test_state_access_preflight_only_lists_an_isolated_empty_prefix(self):
         client = Mock()
-        check_state_access(client)
+        check_state_access(client, 'staging')
         options = client.list_objects_v2.call_args.kwargs
-        self.assertEqual(options['Bucket'], BUCKET)
+        self.assertEqual(options['Bucket'], 'velogroupsets-infra-state-staging')
         self.assertTrue(options['Prefix'].startswith('lock-checks/access-'))
         self.assertEqual(options['MaxKeys'], 1)
         client.get_object.assert_not_called()
@@ -28,10 +28,20 @@ class LockFailureTests(unittest.TestCase):
             client.list_objects_v2.side_effect = ClientError({'Error':{'Code':code,'Message':'private-test-credential'},
                 'ResponseMetadata':{'HTTPStatusCode':403}}, 'ListObjectsV2')
             with self.subTest(code=code), self.assertRaises(RuntimeError) as failure:
-                check_state_access(client)
+                check_state_access(client, 'production')
+            self.assertEqual(client.list_objects_v2.call_args.kwargs['Bucket'], 'velogroupsets-infra-state-production')
             self.assertIn('HTTP 403', str(failure.exception))
             self.assertIn(code if code != 'private-test-credential' else 'unclassified', str(failure.exception))
             self.assertNotIn('private-test-credential', str(failure.exception))
+
+    def test_backend_files_select_distinct_buckets_and_preserve_state_keys(self):
+        for environment in ('staging', 'production'):
+            with self.subTest(environment=environment):
+                self.assertEqual(state_location(state_backend(environment)), (
+                    f'velogroupsets-infra-state-{environment}', f'state/{environment}/terraform.tfstate',
+                ))
+        with self.assertRaises(ValueError):
+            state_backend('../production')
 
     def test_native_probe_failures_expose_categories_and_status_without_private_text(self):
         failures = [

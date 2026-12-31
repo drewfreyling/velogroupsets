@@ -14,7 +14,7 @@ def probe_failure(stage, log_path):
 
 
 def check_locking(env, backend=None, client=None):
-    from infra import BUCKET, encrypted, tofu
+    from infra import encrypted, state_location, tofu
     key = f"lock-checks/{uuid.uuid4().hex}/terraform.tfstate"
     success = False
     with tempfile.TemporaryDirectory() as temp:
@@ -81,5 +81,6 @@ else:
         success = True
     if success and client:
         # Unique probe key only. Never force-unlock or delete any real state/lock.
-        client.delete_object(Bucket=BUCKET, Key=key)
+        bucket, _ = state_location(Path(backend))
+        client.delete_object(Bucket=bucket, Key=key)
     print("OpenTofu lock contention and release check passed." + (" (local backend only)" if not backend else " (R2 backend)"))
