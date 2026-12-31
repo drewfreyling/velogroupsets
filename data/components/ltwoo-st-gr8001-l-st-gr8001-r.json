@@ -3,9 +3,7 @@
   "slug": "st-gr8001-l-st-gr8001-r",
   "name": "ST-GR8001-L / ST-GR8001-R shifter pair",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-egr"
-  ],
+  "groupset_ids": ["ltwoo-egr"],
   "type": "shifters",
   "model_number": "ST-GR8001-L / ST-GR8001-R",
   "weight_g": 450,
@@ -30,11 +28,7 @@
     "left_weight_g": 225,
     "right_weight_g": 225,
     "front_speeds": 1,
-    "rear_speeds": [
-      10,
-      11,
-      12
-    ],
+    "rear_speeds": [10, 11, 12],
     "braking_mode": "Hydraulic"
   }
 }

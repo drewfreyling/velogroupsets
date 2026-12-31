@@ -3,9 +3,7 @@
   "slug": "sl-m739",
   "name": "SL-M739 control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m739"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m739"],
   "type": "shifters",
   "model_number": "SL-M739",
   "weight_g": 208,

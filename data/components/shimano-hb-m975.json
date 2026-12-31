@@ -3,9 +3,7 @@
   "slug": "hb-m975",
   "name": "XTR front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m970"
-  ],
+  "groupset_ids": ["shimano-xtr-m970"],
   "type": "front-hub",
   "model_number": "HB-M975",
   "weight_g": 145,
@@ -31,11 +29,7 @@
     "axle_type": "Quick release",
     "rotor_mount": "Center Lock",
     "over_locknut_dimension_mm": 100,
-    "spoke_hole_options": [
-      28,
-      32,
-      36
-    ],
+    "spoke_hole_options": [28, 32, 36],
     "flange_distance_mm": 60.6,
     "flange_offset_mm": 5.4,
     "quick_release_skewer_length_mm": 133,

@@ -3,9 +3,7 @@
   "slug": "br-5800",
   "name": "105 brake calipers (front and rear pair)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5800"
-  ],
+  "groupset_ids": ["shimano-105-5800"],
   "type": "brake-calipers",
   "model_number": "BR-5800",
   "weight_g": 388,
@@ -36,31 +34,16 @@
     "includes_mounting_bolts": true,
     "lever_compatibility": "SLR EV",
     "maximum_tyre_size": "28C",
-    "rim_width_range_mm": [
-      19,
-      26
-    ],
-    "optional_brake_pads": [
-      "R55C4 Carbon",
-      "R55C4-A Carbon"
-    ],
+    "rim_width_range_mm": [19, 26],
+    "optional_brake_pads": ["R55C4 Carbon", "R55C4-A Carbon"],
     "cartridge_shoe_holder": true,
     "tyre_guide_bumpers": true,
     "caliper_quick_release_lever": true,
     "shoe_angle_adjustable": true,
     "spring_tension_adjustable": false,
-    "available_front_pivot_nut_lengths_mm": [
-      10.5,
-      12.5,
-      18,
-      27,
-      32
-    ],
+    "available_front_pivot_nut_lengths_mm": [10.5, 12.5, 18, 27, 32],
     "rear_pivot_nut_length_mm": 10.5,
-    "rim_width_with_r55c4_a_carbon_mm": [
-      19,
-      28
-    ],
+    "rim_width_with_r55c4_a_carbon_mm": [19, 28],
     "rim_width_note": "The manufacturer lists 19–26 mm for the standard pad configuration and 19–28 mm with R55C4-A Carbon pads. The 28 mm upper figure is conditional on the named pad option."
   }
 }

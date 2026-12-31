@@ -3,9 +3,7 @@
   "slug": "fc-mc16",
   "name": "Alivio crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc16"
-  ],
+  "groupset_ids": ["shimano-alivio-mc16"],
   "type": "crankset",
   "model_number": "FC-MC16",
   "weight_g": null,
@@ -31,15 +29,8 @@
     "front_speeds": 3,
     "rear_speeds": 7,
     "crank_length_mm": 170,
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
-    "chainrings_teeth": [
-      42,
-      34,
-      24
-    ],
+    "available_crank_lengths_mm": [170, 175],
+    "chainrings_teeth": [42, 34, 24],
     "bolt_circle_diameter_mm": 67,
     "includes_bottom_bracket": false
   }

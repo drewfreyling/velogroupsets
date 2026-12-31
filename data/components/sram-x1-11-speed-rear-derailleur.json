@@ -3,9 +3,7 @@
   "slug": "x1-11-speed-rear-derailleur",
   "name": "X1 eleven-speed rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x1-11-speed"
-  ],
+  "groupset_ids": ["sram-x1-11-speed"],
   "type": "rear-derailleur",
   "model_number": "X1 X-HORIZON",
   "weight_g": 256,

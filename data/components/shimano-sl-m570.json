@@ -3,9 +3,7 @@
   "slug": "sl-m570",
   "name": "SL-M570 control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m570"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m570"],
   "type": "shifters",
   "model_number": "SL-M570",
   "weight_g": 240,

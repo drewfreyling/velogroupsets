@@ -3,9 +3,7 @@
   "slug": "sp-7200",
   "name": "Dura-Ace seatpost",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ex-7200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ex-7200"],
   "type": "seatpost",
   "model_number": "SP-7200",
   "weight_g": 224,
@@ -40,16 +38,7 @@
   "specifications": {
     "outside_diameter_mm": 27.2,
     "material": "Light alloy",
-    "available_shaft_diameters_mm": [
-      25.4,
-      26,
-      26.2,
-      26.4,
-      26.6,
-      26.8,
-      27,
-      27.2
-    ],
+    "available_shaft_diameters_mm": [25.4, 26, 26.2, 26.4, 26.6, 26.8, 27, 27.2],
     "release_mechanism": "Hexagon release",
     "aerodynamic_profile": true,
     "saddle_clamp": "Single fixing bolt with a separate spring-loaded M4 saddle-angle adjustment screw"

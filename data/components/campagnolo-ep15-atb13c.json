@@ -3,9 +3,7 @@
   "slug": "ep15-atb13c",
   "name": "Athena Triple eleven-speed Ergopower control pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-triple-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-athena-triple-11-speed"],
   "type": "shifters",
   "model_number": "EP15-ATB13C",
   "weight_g": null,

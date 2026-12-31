@@ -3,9 +3,7 @@
   "slug": "fd-7310",
   "name": "Dura-Ace AX round-tube braze-on front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ax-7300"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ax-7300"],
   "type": "front-derailleur",
   "model_number": "FD-7310",
   "weight_g": 88,

@@ -3,9 +3,7 @@
   "slug": "nx-11-speed-trigger",
   "name": "NX eleven-speed right-hand trigger shifter",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-nx-11-speed"
-  ],
+  "groupset_ids": ["sram-nx-11-speed"],
   "type": "shifters",
   "model_number": "NX Trigger",
   "weight_g": 142,

@@ -2,13 +2,13 @@
 
 Reviewed on **25 December 2026** from original manufacturer specification tables and service documents. This pass fills **48 absent specifications across five existing models** and corrects RD-RX810's imported weight. Existing fields, canonical identities, memberships and schemas are preserved.
 
-| Model | Added information | Weight after review |
-| --- | --- | --- |
-| [FC-4600](../data/components/shimano-fc-4600.json) | 12 reference, construction, material, spider and fitting entries; 170 mm, 52/39T reference | Not yet sourced |
-| [FC-4650](../data/components/shimano-fc-4650.json) | 12 reference, construction, material, spider and fitting entries; 170 mm, 50/34T reference | Not yet sourced |
-| [FC-3550](../data/components/shimano-fc-3550.json) | 11 reference, construction, material, spider and fitting entries; preferred 170 mm, 50/34T reference | Not yet sourced |
-| [BB-MT500](../data/components/shimano-bb-mt500.json) | 5 interface, shell-width, adapter and spacer entries | Not yet sourced |
-| [RD-RX810](../data/components/shimano-rd-rx810.json) | 8 minimum-largest-sprocket, construction, chain, adjuster, material and pulley entries | **255 g** |
+| Model                                                | Added information                                                                                    | Weight after review |
+| ---------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ------------------- |
+| [FC-4600](../data/components/shimano-fc-4600.json)   | 12 reference, construction, material, spider and fitting entries; 170 mm, 52/39T reference           | Not yet sourced     |
+| [FC-4650](../data/components/shimano-fc-4650.json)   | 12 reference, construction, material, spider and fitting entries; 170 mm, 50/34T reference           | Not yet sourced     |
+| [FC-3550](../data/components/shimano-fc-3550.json)   | 11 reference, construction, material, spider and fitting entries; preferred 170 mm, 50/34T reference | Not yet sourced     |
+| [BB-MT500](../data/components/shimano-bb-mt500.json) | 5 interface, shell-width, adapter and spacer entries                                                 | Not yet sourced     |
+| [RD-RX810](../data/components/shimano-rd-rx810.json) | 8 minimum-largest-sprocket, construction, chain, adjuster, material and pulley entries               | **255 g**           |
 
 ## Crank configurations, materials and fitting
 

@@ -3,9 +3,7 @@
   "slug": "1046-a",
   "name": "Nuovo Record bottom bracket",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-nuovo-record-original"
-  ],
+  "groupset_ids": ["campagnolo-nuovo-record-original"],
   "type": "bottom-bracket",
   "model_number": "1046/A",
   "weight_g": null,

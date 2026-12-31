@@ -3,9 +3,7 @@
   "slug": "fc-m4100-2",
   "name": "Deore crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m4100"
-  ],
+  "groupset_ids": ["shimano-deore-m4100"],
   "type": "crankset",
   "model_number": "FC-M4100-2",
   "weight_g": null,
@@ -38,21 +36,13 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      96,
-      64
-    ],
+    "bolt_circle_diameters_mm": [96, 64],
     "chainline_mm": 48.8,
     "q_factor_mm": 178.5,
     "compatible_chain": "HG-X 10-speed",
     "rear_speeds": 10,
-    "available_chainring_combinations": [
-      "36/26T"
-    ],
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
+    "available_chainring_combinations": ["36/26T"],
+    "available_crank_lengths_mm": [170, 175],
     "chainring_spider_arms": 4,
     "front_speeds": 2
   }

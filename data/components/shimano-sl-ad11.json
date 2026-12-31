@@ -3,9 +3,7 @@
   "slug": "sl-ad11",
   "name": "Adamas AX braze-on b downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-adamas-ax"
-  ],
+  "groupset_ids": ["shimano-adamas-ax"],
   "type": "shifters",
   "model_number": "SL-AD11",
   "weight_g": null,

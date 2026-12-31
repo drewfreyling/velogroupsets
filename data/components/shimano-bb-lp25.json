@@ -3,11 +3,7 @@
   "slug": "bb-lp25",
   "name": "Square-taper bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rsx",
-    "shimano-alivio-mc12",
-    "shimano-acera-x"
-  ],
+  "groupset_ids": ["shimano-rsx", "shimano-alivio-mc12", "shimano-acera-x"],
   "type": "bottom-bracket",
   "model_number": "BB-LP25",
   "weight_g": null,

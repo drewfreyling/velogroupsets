@@ -3,10 +3,7 @@
   "slug": "c0r2",
   "name": "Croce d’Aune / Athena 180 mm seatpost",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-croce-daune-b000",
-    "campagnolo-athena-d000a"
-  ],
+  "groupset_ids": ["campagnolo-croce-daune-b000", "campagnolo-athena-d000a"],
   "type": "seatpost",
   "model_number": "C0R2",
   "weight_g": null,

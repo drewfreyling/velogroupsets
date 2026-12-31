@@ -3,9 +3,7 @@
   "slug": "ec-630",
   "name": "600 EX clamp front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6200"
-  ],
+  "groupset_ids": ["shimano-600-ex-6200"],
   "type": "front-derailleur",
   "model_number": "EC-630",
   "weight_g": 112,

@@ -18,19 +18,19 @@ The audit started with 113 shifter records without weights: 100 pairs and 13 gen
 
 Each record retains both side model references, both published side weights, the sum, and a citation to the manufacturer table. These are calculated reference totals, not measurements of an assembled pair.
 
-| Catalogue model | Left control | Right control | Calculated pair | Manufacturer source |
-| --- | --- | --- | --- | --- |
-| SL-M8000 | SL-M8000-L, 117 g | SL-M8000-R, 127 g | 244 g | [2025–2026 specifications, p. 16](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=16) |
-| SL-M7000-11 | SL-M7000-L, 130 g | SL-M7000-11-R, 135 g | 265 g | [2025–2026 specifications, p. 19](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=19) |
-| SL-M610 | SL-M610-L, 130 g | SL-M610-R, 135 g | 265 g | [2014–2015 specifications, p. 6](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=6) |
-| SW-M8050 | SW-M8050-L, 93 g | SW-M8050-R, 93 g | 186 g | [2017–2018 specifications, p. 225](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=225) |
-| SW-M9050 | SW-M9050-L, 66 g | SW-M9050-R, 66 g | 132 g | [2017–2018 specifications, p. 225](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=225) |
-| ST-RX820 | ST-RX820-L, 283 g | ST-RX820-R, 289 g | 572 g | [2025–2026 specifications, p. 104](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=104) |
-| ST-RX600 | ST-RX600-L, 306 g | ST-RX600-R, 307 g | 613 g | [2025–2026 specifications, p. 105](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=105) |
-| ST-RX400 | ST-RX400-L, 306 g | ST-RX400-R, 307 g | 613 g | [2025–2026 specifications, p. 106](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=106) |
-| ST-R8070 | ST-R8070-L, 180 g | ST-R8070-R, 180 g | 360 g | [2025–2026 specifications, p. 124](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=124) |
-| SB-G7000 | SB-G7000 (left), 190 g | SB-G7000 (right), 276 g | 466 g | [microSHIFT SB-G7000 specifications](https://www.microshift.com/models/sb-g7000/) |
-| SB-G7020 | SB-G7020 (left), 276 g | SB-G7020 (right), 276 g | 552 g | [microSHIFT SB-G7020 specifications](https://www.microshift.com/models/sb-g7020/) |
+| Catalogue model | Left control           | Right control           | Calculated pair | Manufacturer source                                                                                                                    |
+| --------------- | ---------------------- | ----------------------- | --------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| SL-M8000        | SL-M8000-L, 117 g      | SL-M8000-R, 127 g       | 244 g           | [2025–2026 specifications, p. 16](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=16)   |
+| SL-M7000-11     | SL-M7000-L, 130 g      | SL-M7000-11-R, 135 g    | 265 g           | [2025–2026 specifications, p. 19](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=19)   |
+| SL-M610         | SL-M610-L, 130 g       | SL-M610-R, 135 g        | 265 g           | [2014–2015 specifications, p. 6](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=6)     |
+| SW-M8050        | SW-M8050-L, 93 g       | SW-M8050-R, 93 g        | 186 g           | [2017–2018 specifications, p. 225](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=225) |
+| SW-M9050        | SW-M9050-L, 66 g       | SW-M9050-R, 66 g        | 132 g           | [2017–2018 specifications, p. 225](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=225) |
+| ST-RX820        | ST-RX820-L, 283 g      | ST-RX820-R, 289 g       | 572 g           | [2025–2026 specifications, p. 104](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=104) |
+| ST-RX600        | ST-RX600-L, 306 g      | ST-RX600-R, 307 g       | 613 g           | [2025–2026 specifications, p. 105](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=105) |
+| ST-RX400        | ST-RX400-L, 306 g      | ST-RX400-R, 307 g       | 613 g           | [2025–2026 specifications, p. 106](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=106) |
+| ST-R8070        | ST-R8070-L, 180 g      | ST-R8070-R, 180 g       | 360 g           | [2025–2026 specifications, p. 124](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=124) |
+| SB-G7000        | SB-G7000 (left), 190 g | SB-G7000 (right), 276 g | 466 g           | [microSHIFT SB-G7000 specifications](https://www.microshift.com/models/sb-g7000/)                                                      |
+| SB-G7020        | SB-G7020 (left), 276 g | SB-G7020 (right), 276 g | 552 g           | [microSHIFT SB-G7020 specifications](https://www.microshift.com/models/sb-g7020/)                                                      |
 
 SL-M8000, SL-M7000-11 and SL-M610 use band-clamp references, not I-SPEC weights. SL-M7000-11 uses the manufacturer's shared SL-M7000-L front control, rather than inventing a left model with an `-11` suffix. The Di2 switch tables explicitly publish both hands, even where their weights happen to match; neither side is inferred by doubling the other. SW-M9050 uses the selected 2017–2018 figures rather than mixing them with older handbook averages. ST-RX820 excludes the different ST-RX820-LA dropper control. Hydraulic lever weights cover the controls, not complete lever/hose/caliper systems.
 

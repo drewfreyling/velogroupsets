@@ -3,9 +3,7 @@
   "slug": "ep23-srd12",
   "name": "Super Record wireless Ergopower control pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-super-record-wireless-12-speed"
-  ],
+  "groupset_ids": ["campagnolo-super-record-wireless-12-speed"],
   "type": "shifters",
   "model_number": "EP23-SRD12",
   "weight_g": null,

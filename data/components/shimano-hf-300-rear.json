@@ -3,9 +3,7 @@
   "slug": "hf-300-rear",
   "name": "600 EX small-flange rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6200"
-  ],
+  "groupset_ids": ["shimano-600-ex-6200"],
   "type": "rear-hub",
   "model_number": "HF-300",
   "weight_g": null,

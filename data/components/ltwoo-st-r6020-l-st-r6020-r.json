@@ -3,9 +3,7 @@
   "slug": "st-r6020-l-st-r6020-r",
   "name": "ST-R6020-L / ST-R6020-R shifter pair",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-r9"
-  ],
+  "groupset_ids": ["ltwoo-r9"],
   "type": "shifters",
   "model_number": "ST-R6020-L / ST-R6020-R",
   "weight_g": 500,

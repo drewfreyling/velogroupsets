@@ -3,9 +3,7 @@
   "slug": "rd-m600",
   "name": "Hone rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-hone-m600"
-  ],
+  "groupset_ids": ["shimano-hone-m600"],
   "type": "rear-derailleur",
   "model_number": "RD-M600",
   "weight_g": 428,

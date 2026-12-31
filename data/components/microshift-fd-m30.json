@@ -3,9 +3,7 @@
   "slug": "fd-m30",
   "name": "Mezzo front derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-mezzo-8"
-  ],
+  "groupset_ids": ["microshift-mezzo-8"],
   "type": "front-derailleur",
   "model_number": "FD-M30",
   "weight_g": 146,
@@ -48,21 +46,11 @@
     "mount": "Clamp",
     "clamp_diameter_mm": 34.9,
     "cable_route": "Dual pull",
-    "chainrings_teeth": [
-      42,
-      32,
-      22
-    ],
+    "chainrings_teeth": [42, 32, 22],
     "maximum_front_difference_teeth": 20,
     "maximum_chainring_teeth": 42,
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
-    "available_chainlines_mm": [
-      47.5,
-      50
-    ],
+    "chainstay_angle_range_degrees": [66, 69],
+    "available_chainlines_mm": [47.5, 50],
     "chainline_reference_note": "The 2026 manufacturer directory prints 50/47.5 mm for the FD-M30 band-mounted model without assigning a chainline to a particular frame or crankset configuration. Both published options are retained; no single chainline is selected."
   }
 }

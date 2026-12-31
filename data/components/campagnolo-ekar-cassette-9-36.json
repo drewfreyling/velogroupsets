@@ -3,9 +3,7 @@
   "slug": "ekar-cassette-9-36",
   "name": "Ekar 9–36T cassette",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-ekar-13-speed"
-  ],
+  "groupset_ids": ["campagnolo-ekar-13-speed"],
   "type": "cassette",
   "model_number": "Ekar 13s",
   "weight_g": 340,
@@ -31,20 +29,6 @@
     "rear_speeds": 13,
     "sprocket_range": "9–36T",
     "freehub_interface": "N3W",
-    "sprockets_teeth": [
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      16,
-      18,
-      20,
-      23,
-      27,
-      31,
-      36
-    ]
+    "sprockets_teeth": [9, 10, 11, 12, 13, 14, 16, 18, 20, 23, 27, 31, 36]
   }
 }

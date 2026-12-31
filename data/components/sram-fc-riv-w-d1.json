@@ -3,9 +3,7 @@
   "slug": "fc-riv-w-d1",
   "name": "Rival eTap AXS Wide crankset",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-rival-etap-axs-d1"
-  ],
+  "groupset_ids": ["sram-rival-etap-axs-d1"],
   "type": "crankset",
   "model_number": "FC-RIV-W-D1",
   "weight_g": null,
@@ -31,10 +29,7 @@
     "rear_speeds": 12,
     "front_speeds": 2,
     "chainline_mm": 47.5,
-    "chainrings_teeth": [
-      43,
-      30
-    ],
+    "chainrings_teeth": [43, 30],
     "bolt_circle_diameter_mm": 94
   }
 }

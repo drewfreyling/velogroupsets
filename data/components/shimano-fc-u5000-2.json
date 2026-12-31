@@ -1,0 +1,50 @@
+{
+  "id": "shimano-fc-u5000-2",
+  "slug": "fc-u5000-2",
+  "name": "Metrea double crankset with chain guard",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-metrea-u5000"],
+  "type": "crankset",
+  "model_number": "FC-U5000-2",
+  "weight_g": 1036,
+  "weight_description": "Manufacturer-listed 1036 g for FC-U5000-2, 170 mm crank arms and 46/32T chainring configuration, explicitly without bottom bracket. The exact 2017–2018 specification column, version 2.8 dated 6 February 2018 (PDF p. 198), lists this weight under 170mm, w/o BB; the factory configuration includes its anodized aluminum chain guard and crank fixing bolt. The sourced PCD is 96 mm. The separately offered 175 mm arms are not assigned this weight, and no BB or hardware deduction is estimated.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=198",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 198 / printed p. 195: exact FC-U5000-2 1,036 g / 46-32T and FC-U5000-1 912 g / 42T, both 170 mm without BB, 96 mm PCD and guards; FD-U5000-F braze-on 94 g, 2×11, 14T capacity, 46T maximum and 43.5 mm chainline"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=198",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 198 / printed p. 195: exact FC-U5000-2 1,036 g / 46-32T and FC-U5000-1 912 g / 42T, both 170 mm without BB, 96 mm PCD and guards; FD-U5000-F braze-on 94 g, 2×11, 14T capacity, 46T maximum and 43.5 mm chainline"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=75",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 75 / printed p. 73: METREA H-type handlebar 2×11 system, exact controls, crank, derailleurs, brakes, hubs and shared cassette/chain/BB inventory"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=77",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 77 / printed p. 75: METREA flat-handlebar 2×11 system, SL-U5000 left/right set, BL-U5000, FC-U5000-2 and exact shared equipment"
+    }
+  ],
+  "specifications": {
+    "crank_length_mm": 170,
+    "chainrings_teeth": [46, 32],
+    "includes_bottom_bracket": false,
+    "front_speeds": 2,
+    "rear_speeds": 11,
+    "chainring_count": 2,
+    "bolt_circle_diameter_mm": 96,
+    "chainline_mm": 43.5,
+    "q_factor_mm": 158,
+    "available_crank_lengths_mm": [170, 175],
+    "available_chainring_combinations": ["46/32T"],
+    "chainring_spider_arms": 4,
+    "crankset_construction": "2-piece",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Anodized aluminum",
+    "includes_chain_guard": true,
+    "compatible_chain": "Super Narrow HG for 11-speed",
+    "compatible_bottom_brackets": ["SM-BBR60", "SM-BB72-41B"]
+  }
+}

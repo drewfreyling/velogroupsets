@@ -3,9 +3,7 @@
   "slug": "fd-5700-b",
   "name": "105 clamp-mounted double front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5700"
-  ],
+  "groupset_ids": ["shimano-105-5700"],
   "type": "front-derailleur",
   "model_number": "FD-5700-B",
   "weight_g": 105,

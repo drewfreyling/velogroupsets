@@ -3,9 +3,7 @@
   "slug": "fc-a500",
   "name": "Exage 500EX Biopace crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-500ex"
-  ],
+  "groupset_ids": ["shimano-exage-500ex"],
   "type": "crankset",
   "model_number": "FC-A500",
   "weight_g": 720,
@@ -17,10 +15,7 @@
   },
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      42
-    ],
+    "chainrings_teeth": [52, 42],
     "bolt_circle_diameter_mm": 130,
     "front_speeds": 2,
     "includes_bottom_bracket": false

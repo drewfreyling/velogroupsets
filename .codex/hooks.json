@@ -6,9 +6,9 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node \"$(git rev-parse --show-toplevel)/scripts/check-changed.mjs\" --hook",
+            "command": "node \"$(git rev-parse --show-toplevel)/scripts/check-changed.mjs\" --hook --format",
             "timeout": 120,
-            "statusMessage": "Checking edited code and OpenTofu"
+            "statusMessage": "Formatting edited files and checking ESLint and OpenTofu"
           }
         ]
       }

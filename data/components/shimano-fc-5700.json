@@ -3,9 +3,7 @@
   "slug": "fc-5700",
   "name": "105 double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5700"
-  ],
+  "groupset_ids": ["shimano-105-5700"],
   "type": "crankset",
   "model_number": "FC-5700",
   "weight_g": 756,
@@ -38,24 +36,13 @@
     }
   ],
   "specifications": {
-    "chainrings_teeth": [
-      53,
-      39
-    ],
+    "chainrings_teeth": [53, 39],
     "rear_speeds": 10,
     "crank_length_mm": 170,
     "includes_bottom_bracket": false,
     "bolt_circle_diameter_mm": 130,
-    "available_chainring_combinations": [
-      "52/39T",
-      "53/39T"
-    ],
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      172.5,
-      175
-    ],
+    "available_chainring_combinations": ["52/39T", "53/39T"],
+    "available_crank_lengths_mm": [165, 170, 172.5, 175],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "chainline_mm": 43.5,
     "compatible_chain": "HG 10-speed",

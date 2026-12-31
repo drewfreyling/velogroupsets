@@ -3,9 +3,7 @@
   "slug": "hb-3500",
   "name": "Sora front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sora-3500"
-  ],
+  "groupset_ids": ["shimano-sora-3500"],
   "type": "front-hub",
   "model_number": "HB-3500",
   "weight_g": null,

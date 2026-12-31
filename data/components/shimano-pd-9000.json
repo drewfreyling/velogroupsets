@@ -3,10 +3,7 @@
   "slug": "pd-9000",
   "name": "Dura-Ace pedals",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-9000",
-    "shimano-dura-ace-di2-9070"
-  ],
+  "groupset_ids": ["shimano-dura-ace-9000", "shimano-dura-ace-di2-9070"],
   "type": "pedals",
   "model_number": "PD-9000",
   "weight_g": 248,
@@ -37,18 +34,12 @@
     "sealed_mechanism": true,
     "cleat_retention_adjustable": true,
     "supplied_cleat_model": "SM-SH12",
-    "optional_cleat_models": [
-      "SM-SH10",
-      "SM-SH11"
-    ],
+    "optional_cleat_models": ["SM-SH10", "SM-SH11"],
     "optional_reflector_model": "SM-PD63",
     "body_material": "Carbon",
     "body_finish": "Painted",
     "body_cover_material": "Polished special stainless steel",
     "road_clearance_degrees": 35,
-    "available_axle_types": [
-      "Standard axle",
-      "4 mm longer axle"
-    ]
+    "available_axle_types": ["Standard axle", "4 mm longer axle"]
   }
 }

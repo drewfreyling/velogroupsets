@@ -3,11 +3,7 @@
   "slug": "bb00-ah11bc",
   "name": "AC-H 111 mm English bottom bracket",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-9-speed",
-    "campagnolo-chorus-9-speed",
-    "campagnolo-daytona-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-9-speed", "campagnolo-chorus-9-speed", "campagnolo-daytona-9-speed"],
   "type": "bottom-bracket",
   "model_number": "BB00-AH11BC",
   "weight_g": 288,

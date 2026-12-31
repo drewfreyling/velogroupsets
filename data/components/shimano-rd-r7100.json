@@ -3,9 +3,7 @@
   "slug": "rd-r7100",
   "name": "105 twelve-speed mechanical rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-r7100"
-  ],
+  "groupset_ids": ["shimano-105-r7100"],
   "type": "rear-derailleur",
   "model_number": "RD-R7100",
   "weight_g": 249,

@@ -3,9 +3,7 @@
   "slug": "rd-a901-s",
   "name": "RD-A901-S rear derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-a5"
-  ],
+  "groupset_ids": ["ltwoo-a5"],
   "type": "rear-derailleur",
   "model_number": "RD-A901-S",
   "weight_g": 313,

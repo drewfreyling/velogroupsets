@@ -3,9 +3,7 @@
   "slug": "fd-a400-b",
   "name": "Exage 400EX band-on front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-400ex"
-  ],
+  "groupset_ids": ["shimano-exage-400ex"],
   "type": "front-derailleur",
   "model_number": "FD-A400-B",
   "weight_g": 113,
@@ -24,10 +22,7 @@
   ],
   "specifications": {
     "mount": "Clamp",
-    "clamp_diameter_range_mm": [
-      28,
-      28.6
-    ],
+    "clamp_diameter_range_mm": [28, 28.6],
     "front_speeds": 2,
     "capacity_teeth": 14,
     "maximum_front_difference_teeth": 14

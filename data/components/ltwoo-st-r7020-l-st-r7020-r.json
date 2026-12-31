@@ -3,9 +3,7 @@
   "slug": "st-r7020-l-st-r7020-r",
   "name": "ST-R7020-L / ST-R7020-R shifter pair",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-rx"
-  ],
+  "groupset_ids": ["ltwoo-rx"],
   "type": "shifters",
   "model_number": "ST-R7020-L / ST-R7020-R",
   "weight_g": 500,

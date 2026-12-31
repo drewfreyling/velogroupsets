@@ -3,9 +3,7 @@
   "slug": "rdsrs-2wl",
   "name": "Super Record S Wireless rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-super-record-s-wireless-12-speed"
-  ],
+  "groupset_ids": ["campagnolo-super-record-s-wireless-12-speed"],
   "type": "rear-derailleur",
   "model_number": "RDSRS-2WL",
   "weight_g": 269,

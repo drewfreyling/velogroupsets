@@ -6,11 +6,11 @@ The [29 December original X7 follow-up](sram-original-x7-ten-speed-weights.md) n
 
 Reviewed on **27 December 2026**. Adds **three MTB groupsets, 17 new component records and five manufacturer-listed weights**, using existing fields and types. Two existing records gain documented memberships without changes to their weights or specifications. The catalogue now contains **eight manufacturers, 350 groupsets and 3,128 components**.
 
-| Range | Start | Listed components | Coverage |
-| --- | ---: | ---: | --- |
-| [X9 ten-speed](../data/groupsets/sram-x9-10-speed.json) | 2010 | 10 | Original and Type 2 rear derailleurs, paired triggers, direct-mount FD, double cranks, cassette, hubs and BB options |
-| [X7 ten-speed](../data/groupsets/sram-x7-10-speed.json) | 2010 | 3 | Manufacturer-identified original and Type 2 rear derailleurs and paired triggers |
-| [X5 ten-speed](../data/groupsets/sram-x5-10-speed.json) | 2011 | 7 | Rear/front derailleurs, paired triggers, cranks, cassette, chain and BB |
+| Range                                                   | Start | Listed components | Coverage                                                                                                             |
+| ------------------------------------------------------- | ----: | ----------------: | -------------------------------------------------------------------------------------------------------------------- |
+| [X9 ten-speed](../data/groupsets/sram-x9-10-speed.json) |  2010 |                10 | Original and Type 2 rear derailleurs, paired triggers, direct-mount FD, double cranks, cassette, hubs and BB options |
+| [X7 ten-speed](../data/groupsets/sram-x7-10-speed.json) |  2010 |                 3 | Manufacturer-identified original and Type 2 rear derailleurs and paired triggers                                     |
+| [X5 ten-speed](../data/groupsets/sram-x5-10-speed.json) |  2011 |                 7 | Rear/front derailleurs, paired triggers, cranks, cassette, chain and BB                                              |
 
 These inventories remain separate from earlier nine-speed versions. X7's inventory is deliberately smaller: no matching complete crank, FD, cassette or chain membership was established in the reviewed sources. The later Type 2 service assemblies are not assumed to have existed at the first launch. Type 2.1 and further revisions remain follow-up work.
 
@@ -24,13 +24,13 @@ The original **[SRAM 2016 catalogue, PDF/printed page 94](https://propartes.com/
 
 The locally reviewed **[2020 SRAM Spare Parts Catalog Rev J](https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf)** establishes the following identities:
 
-| PDF/printed page | Manufacturer evidence |
-| --- | --- |
-| 52 | RD-X9-T2-A1 and RD-X7-T2-A1, explicitly in the 2×10 Type 2/2.1 service group; exact Type 2 codes selected |
-| 53 | RD-X9-A1 and RD-X7-A1, explicitly in the 2×10 / 3×10 non-clutch group |
-| 65 | X5's ten-speed service assembly, separately headed from earlier nine-speed X5 |
-| 74 | X9/X7 ten-speed trigger families; separate nine-speed control page 75 is not imported |
-| 90 | HU-X9-A1 hub family, front/rear exploded assemblies and axle-specific service parts |
+| PDF/printed page | Manufacturer evidence                                                                                     |
+| ---------------- | --------------------------------------------------------------------------------------------------------- |
+| 52               | RD-X9-T2-A1 and RD-X7-T2-A1, explicitly in the 2×10 Type 2/2.1 service group; exact Type 2 codes selected |
+| 53               | RD-X9-A1 and RD-X7-A1, explicitly in the 2×10 / 3×10 non-clutch group                                     |
+| 65               | X5's ten-speed service assembly, separately headed from earlier nine-speed X5                             |
+| 74               | X9/X7 ten-speed trigger families; separate nine-speed control page 75 is not imported                     |
+| 90               | HU-X9-A1 hub family, front/rear exploded assemblies and axle-specific service parts                       |
 
 The service PDF and original manufacturer catalogue were reviewed from existing local copies; a fresh successful download from SRAM is not claimed. Manufacturer family designations are used where a full numerical assembly code cannot be established. No complete-assembly codes are invented from service-part stock numbers. Components without matching manufacturer-hosted technical documents retain explicit nulls.
 
@@ -38,13 +38,13 @@ Some manufacturer family codes appear in both nine- and ten-speed service headin
 
 ## Weight references
 
-| Reference | Weight | Actual configuration |
-| --- | ---: | --- |
-| PG-1070 | 360 g | Ten-sprocket **12–36T** cassette; 2016 table 146, same range explicitly named for X9 at launch |
-| GXP XR | 107 g | Manufacturer's XR bearing variant; distinct from Ceramic 102 g and Team 106 g |
-| X5 rear derailleur | 295 g | Explicit ten-speed range-page reference; medium/long options listed, weighed cage unidentified |
-| X5 Trigger | 250 g | Explicit complete left/right pair on the ten-speed range page; double/triple front options listed together |
-| PG-1030 | 395 g | Ten-sprocket **11–36T**, same weight/range on X5's range page and cassette table |
+| Reference          | Weight | Actual configuration                                                                                       |
+| ------------------ | -----: | ---------------------------------------------------------------------------------------------------------- |
+| PG-1070            |  360 g | Ten-sprocket **12–36T** cassette; 2016 table 146, same range explicitly named for X9 at launch             |
+| GXP XR             |  107 g | Manufacturer's XR bearing variant; distinct from Ceramic 102 g and Team 106 g                              |
+| X5 rear derailleur |  295 g | Explicit ten-speed range-page reference; medium/long options listed, weighed cage unidentified             |
+| X5 Trigger         |  250 g | Explicit complete left/right pair on the ten-speed range page; double/triple front options listed together |
+| PG-1030            |  395 g | Ten-sprocket **11–36T**, same weight/range on X5's range page and cassette table                           |
 
 GXP XR is one shared record across the explicitly documented X9 and X5 pairings. Existing **GXP Team** gains X9 membership, retaining its 106 g reference. The existing **PC-1031** gains X5 membership from the original range's component list, retaining its null weight and existing 272/277 g same-publication conflict. The additional 272 g X5 row does not resolve the conflicting Apex row. No existing weight, configuration or source citation is removed.
 

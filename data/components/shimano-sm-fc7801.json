@@ -3,9 +3,7 @@
   "slug": "sm-fc7801",
   "name": "Dura-Ace bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7800"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7800"],
   "type": "bottom-bracket",
   "model_number": "SM-FC7801",
   "weight_g": null,
@@ -30,18 +28,9 @@
   "specifications": {
     "interface": "HOLLOWTECH II",
     "bottom_bracket_type": "Threaded external cups",
-    "available_shell_widths_mm": [
-      68,
-      70
-    ],
-    "available_thread_standards": [
-      "BSA",
-      "Italian"
-    ],
-    "assembly_options": [
-      "68 mm shell; BC 1.37 × 24 TPI",
-      "70 mm shell; M36 × 24 TPI"
-    ],
+    "available_shell_widths_mm": [68, 70],
+    "available_thread_standards": ["BSA", "Italian"],
+    "assembly_options": ["68 mm shell; BC 1.37 × 24 TPI", "70 mm shell; M36 × 24 TPI"],
     "installation_tool": "TL-FC32 / TL-FC36"
   }
 }

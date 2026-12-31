@@ -3,9 +3,7 @@
   "slug": "rd-r5007-m",
   "name": "RD-R5007-M rear derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-r2"
-  ],
+  "groupset_ids": ["ltwoo-r2"],
   "type": "rear-derailleur",
   "model_number": "RD-R5007-M",
   "weight_g": 252,
@@ -24,14 +22,7 @@
   ],
   "specifications": {
     "front_speeds": 2,
-    "rear_speeds": [
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
-    ],
+    "rear_speeds": [2, 3, 4, 5, 6, 7],
     "total_capacity_teeth": null,
     "maximum_sprocket_teeth": 28,
     "minimum_sprocket_teeth": 11,

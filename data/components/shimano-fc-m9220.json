@@ -3,9 +3,7 @@
   "slug": "fc-m9220",
   "name": "MTB crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-di2-m9200"
-  ],
+  "groupset_ids": ["shimano-xtr-di2-m9200"],
   "type": "crankset",
   "model_number": "FC-M9220",
   "weight_g": 587,
@@ -31,25 +29,13 @@
     "front_speeds": 1,
     "rear_speeds": 12,
     "chainline_mm": 55,
-    "available_chainring_combinations": [
-      "28T",
-      "30T",
-      "32T",
-      "34T"
-    ],
+    "available_chainring_combinations": ["28T", "30T", "32T", "34T"],
     "compatible_chain": "HG 12-speed",
     "includes_bottom_bracket": false,
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      30
-    ],
+    "chainrings_teeth": [30],
     "q_factor_mm": 176,
-    "available_crank_lengths_mm": [
-      160,
-      165,
-      170,
-      175
-    ],
+    "available_crank_lengths_mm": [160, 165, 170, 175],
     "chainring_mount": "Direct mount",
     "crankset_construction": "HOLLOWTECH II"
   }

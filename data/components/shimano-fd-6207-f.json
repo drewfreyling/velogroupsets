@@ -3,9 +3,7 @@
   "slug": "fd-6207-f",
   "name": "600 EX braze-on front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6207"
-  ],
+  "groupset_ids": ["shimano-600-ex-6207"],
   "type": "front-derailleur",
   "model_number": "FD-6207-F",
   "weight_g": null,

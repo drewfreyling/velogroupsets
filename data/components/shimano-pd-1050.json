@@ -3,9 +3,7 @@
   "slug": "pd-1050",
   "name": "105 platform pedals",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-1050"
-  ],
+  "groupset_ids": ["shimano-105-1050"],
   "type": "pedals",
   "model_number": "PD-1050",
   "weight_g": 280,

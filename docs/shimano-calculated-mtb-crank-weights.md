@@ -4,11 +4,11 @@ Reviewed on **29 November 2026** against Shimano's original [2009 Trade Sales Su
 
 The tables mark each selected crank figure with **“Total weight including BB”** and name the corresponding **SM-BB70** bottom bracket. Its **93 g including spacers** appears separately in the same model column. Each result subtracts that matching published figure; no other bottom-bracket model or assumed accessory mass is used.
 
-| Model | Reference configuration | Manufacturer total including BB | Matching BB | Calculated crankset weight | PDF / printed page |
-| --- | --- | --- | --- | --- | --- |
-| [FC-M770](../data/components/shimano-fc-m770.json) | 175 mm, 44/32/22T, no chain guard | 853 g | 93 g | **760 g** | [204](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=204) |
-| [FC-M660](../data/components/shimano-fc-m660.json) | 175 mm, 44/32/22T, no chain guard | 889 g | 93 g | **796 g** | [205](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=205) |
-| [FC-M665](../data/components/shimano-fc-m665.json) | 175 mm, 36/22T, factory bash guard included | 999 g | 93 g | **906 g** | Same page |
+| Model                                              | Reference configuration                     | Manufacturer total including BB | Matching BB | Calculated crankset weight | PDF / printed page                                                                                                                    |
+| -------------------------------------------------- | ------------------------------------------- | ------------------------------- | ----------- | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| [FC-M770](../data/components/shimano-fc-m770.json) | 175 mm, 44/32/22T, no chain guard           | 853 g                           | 93 g        | **760 g**                  | [204](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=204) |
+| [FC-M660](../data/components/shimano-fc-m660.json) | 175 mm, 44/32/22T, no chain guard           | 889 g                           | 93 g        | **796 g**                  | [205](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=205) |
+| [FC-M665](../data/components/shimano-fc-m665.json) | 175 mm, 36/22T, factory bash guard included | 999 g                           | 93 g        | **906 g**                  | Same page                                                                                                                             |
 
 The selected figures retain their actual **175 mm** reference length. They are not converted to the preferred 170 mm contribution length. All exclude the BB and its spacers; FC-M665 still includes its documented bash guard. Each record retains `weight_method`, `assembly_weight_g`, `bottom_bracket_weight_g`, the BB model, actual crank length and every chainring tooth count, with the arithmetic visible in `weight_description`. The results are calculated values, not direct manufacturer-published crankset-only claims or contributor measurements.
 

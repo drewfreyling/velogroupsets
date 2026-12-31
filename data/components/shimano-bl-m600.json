@@ -3,10 +3,7 @@
   "slug": "bl-m600",
   "name": "Deore LX / STX RC V-brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-rc",
-    "shimano-deore-lx-m560"
-  ],
+  "groupset_ids": ["shimano-stx-rc", "shimano-deore-lx-m560"],
   "type": "brake-levers",
   "model_number": "BL-M600",
   "weight_g": null,

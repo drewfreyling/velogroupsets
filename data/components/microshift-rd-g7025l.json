@@ -3,9 +3,7 @@
   "slug": "rd-g7025l",
   "name": "Sword 2× rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-sword"
-  ],
+  "groupset_ids": ["microshift-sword"],
   "type": "rear-derailleur",
   "model_number": "RD-G7025L",
   "weight_g": 329,

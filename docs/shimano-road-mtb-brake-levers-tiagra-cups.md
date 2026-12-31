@@ -2,16 +2,16 @@
 
 Reviewed on **24 December 2026** using original manufacturer specification tables, line-ups and factory service documents. This pass fills **46 missing specifications on seven existing models** and adds the missing **SM-FC4500** cup unit with seven specifications. Existing field names and schemas are unchanged.
 
-| Model | Added information | Weight after review |
-| --- | --- | --- |
-| [FH-7850](../data/components/shimano-fh-7850.json) | 12 material, sealing, bearing-finish, engagement and centre-to-flange entries | Existing 267 g without skewer |
-| [BL-R600](../data/components/shimano-bl-r600.json) | 4 SUPER SLR, material and reach-adjustment entries | Existing 260 g pair |
-| [BL-R400](../data/components/shimano-bl-r400.json) | 5 SUPER SLR, material, reach-adjustment and handlebar-clamp entries | Existing 258 g pair |
-| [BL-R440](../data/components/shimano-bl-r440.json) | 7 material, lever-length, adjustment and brake-compatibility entries | Existing 175 g pair |
-| [BL-M510](../data/components/shimano-bl-m510.json) | 6 two-finger, material and control entries | Existing 170 g pair |
-| [BL-M570](../data/components/shimano-bl-m570.json) | 6 1.5-finger, material and control entries | Existing 188 g pair |
-| [BL-M525](../data/components/shimano-bl-m525.json) | 6 1.5-finger, material and hydraulic-control entries | Existing 246 g pair |
-| [SM-FC4500](../data/components/shimano-sm-fc4500.json) | New shared Tiagra 4500 / Sora 3400 HOLLOWTECH II cup unit, 7 specifications | Not yet sourced |
+| Model                                                  | Added information                                                             | Weight after review           |
+| ------------------------------------------------------ | ----------------------------------------------------------------------------- | ----------------------------- |
+| [FH-7850](../data/components/shimano-fh-7850.json)     | 12 material, sealing, bearing-finish, engagement and centre-to-flange entries | Existing 267 g without skewer |
+| [BL-R600](../data/components/shimano-bl-r600.json)     | 4 SUPER SLR, material and reach-adjustment entries                            | Existing 260 g pair           |
+| [BL-R400](../data/components/shimano-bl-r400.json)     | 5 SUPER SLR, material, reach-adjustment and handlebar-clamp entries           | Existing 258 g pair           |
+| [BL-R440](../data/components/shimano-bl-r440.json)     | 7 material, lever-length, adjustment and brake-compatibility entries          | Existing 175 g pair           |
+| [BL-M510](../data/components/shimano-bl-m510.json)     | 6 two-finger, material and control entries                                    | Existing 170 g pair           |
+| [BL-M570](../data/components/shimano-bl-m570.json)     | 6 1.5-finger, material and control entries                                    | Existing 188 g pair           |
+| [BL-M525](../data/components/shimano-bl-m525.json)     | 6 1.5-finger, material and hydraulic-control entries                          | Existing 246 g pair           |
+| [SM-FC4500](../data/components/shimano-sm-fc4500.json) | New shared Tiagra 4500 / Sora 3400 HOLLOWTECH II cup unit, 7 specifications   | Not yet sourced               |
 
 ## FH-7850 construction and flange geometry
 

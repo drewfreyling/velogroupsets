@@ -3,9 +3,7 @@
   "slug": "bb-un71-107",
   "name": "BB-UN71 107 mm bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-sc-1055"
-  ],
+  "groupset_ids": ["shimano-105-sc-1055"],
   "type": "bottom-bracket",
   "model_number": "BB-UN71",
   "weight_g": 272,

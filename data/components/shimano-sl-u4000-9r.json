@@ -3,9 +3,7 @@
   "slug": "sl-u4000-9r",
   "name": "CUES right-hand shift control",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-cues-u4000"
-  ],
+  "groupset_ids": ["shimano-cues-u4000"],
   "type": "shifters",
   "model_number": "SL-U4000-9R",
   "weight_g": null,

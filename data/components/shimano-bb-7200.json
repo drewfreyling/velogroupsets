@@ -3,9 +3,7 @@
   "slug": "bb-7200",
   "name": "Dura-Ace square-taper bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-original"
-  ],
+  "groupset_ids": ["shimano-dura-ace-original"],
   "type": "bottom-bracket",
   "model_number": "BB-7200",
   "weight_g": null,
@@ -20,13 +18,7 @@
   ],
   "specifications": {
     "interface": "Square taper",
-    "available_spindle_lengths_mm": [
-      112,
-      113
-    ],
-    "available_shell_widths_mm": [
-      68,
-      70
-    ]
+    "available_spindle_lengths_mm": [112, 113],
+    "available_shell_widths_mm": [68, 70]
   }
 }

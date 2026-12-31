@@ -3,9 +3,7 @@
   "slug": "fh-00or",
   "name": "Record OR eight-speed rear freehub",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-or-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-or-8-speed"],
   "type": "rear-hub",
   "model_number": "FH-00OR",
   "weight_g": null,
@@ -20,10 +18,7 @@
   ],
   "specifications": {
     "over_locknut_dimension_mm": 135,
-    "available_spoke_hole_counts": [
-      32,
-      36
-    ],
+    "available_spoke_hole_counts": [32, 36],
     "flange": "Small flange",
     "axle_type": "Quick release",
     "sealing": "Sealed mechanism with dual lubricant system",

@@ -3,9 +3,7 @@
   "slug": "r7-sl",
   "name": "R7 2x7 shift/brake control pair",
   "manufacturer_id": "sensah",
-  "groupset_ids": [
-    "sensah-r7"
-  ],
+  "groupset_ids": ["sensah-r7"],
   "type": "shifters",
   "model_number": "SENSAH R7 SL",
   "weight_g": null,

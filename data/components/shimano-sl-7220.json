@@ -3,9 +3,7 @@
   "slug": "sl-7220",
   "name": "Dura-Ace EX braze-on B downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ex-7200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ex-7200"],
   "type": "shifters",
   "model_number": "SL-7220",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "x9-10-speed-direct-mount-front-derailleur",
   "name": "X9 ten-speed direct-mount front derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x9-10-speed"
-  ],
+  "groupset_ids": ["sram-x9-10-speed"],
   "type": "front-derailleur",
   "model_number": "X9",
   "weight_g": null,

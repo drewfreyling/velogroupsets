@@ -3,9 +3,7 @@
   "slug": "sl-m6290-r",
   "name": "ADVENT Quick Trigger indicator right-hand shifter",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent"
-  ],
+  "groupset_ids": ["microshift-advent"],
   "type": "shifters",
   "model_number": "SL-M6290-R",
   "weight_g": 130,

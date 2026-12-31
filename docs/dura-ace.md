@@ -6,24 +6,24 @@ The catalogue covers the original Dura-Ace road range and each subsequent road g
 
 [Shimano’s Dura-Ace history](https://www.shimano.com/en/100th/history/products/14.html) is the primary source for release dates through R9100/R9150.
 
-| Catalogue offering | Start year | Coverage |
-| --- | --- | --- |
-| Dura-Ace Original | 1973 | Eleven early catalogue-coded components plus the later documented HB-7110-F hub |
-| Dura-Ace EX 7200 | 1978 | Original and later friction-shifting parts |
-| Dura-Ace AX 7300 | 1980 | Aerodynamic components |
-| Dura-Ace 7400 | 1984 | Original SIS, 7401/7402 updates and later STI components |
-| Dura-Ace 7700 | 1996 | Nine-speed double and later triple components |
-| Dura-Ace 7800 | 2004 | Ten-speed double/triple, revised controls and carbon crank variant |
-| Dura-Ace 7900 | 2008 | Ten-speed mechanical |
-| Dura-Ace Di2 7970 | 2009 | Ten-speed electronic |
-| Dura-Ace 9000 | 2012 | Eleven-speed mechanical, including revised ST-9001 controls |
-| Dura-Ace Di2 9070 | 2013 | Eleven-speed electronic, including time-trial controls |
-| Dura-Ace R9100 | 2016 | Eleven-speed mechanical, rim/disc controls and power-meter crank |
-| Dura-Ace Di2 R9150 | 2016 | Eleven-speed electronic, rim/disc and time-trial controls |
-| Dura-Ace Di2 R9200 | 2021 | Twelve-speed electronic, rim/disc controls and power-meter crank |
-| Dura-Ace 10 7000 | 1976 | Track crank and bottom bracket; 10 mm chain pitch |
-| Dura-Ace Track 7500 | 1981 | Conventional-pitch crankset, headset and solid-axle hubs; availability reference, not exact introduction |
-| Dura-Ace Track 7600/7710 | 1985 | Square-taper/Octalink cranks, bottom brackets and front/rear hubs |
+| Catalogue offering       | Start year | Coverage                                                                                                 |
+| ------------------------ | ---------- | -------------------------------------------------------------------------------------------------------- |
+| Dura-Ace Original        | 1973       | Eleven early catalogue-coded components plus the later documented HB-7110-F hub                          |
+| Dura-Ace EX 7200         | 1978       | Original and later friction-shifting parts                                                               |
+| Dura-Ace AX 7300         | 1980       | Aerodynamic components                                                                                   |
+| Dura-Ace 7400            | 1984       | Original SIS, 7401/7402 updates and later STI components                                                 |
+| Dura-Ace 7700            | 1996       | Nine-speed double and later triple components                                                            |
+| Dura-Ace 7800            | 2004       | Ten-speed double/triple, revised controls and carbon crank variant                                       |
+| Dura-Ace 7900            | 2008       | Ten-speed mechanical                                                                                     |
+| Dura-Ace Di2 7970        | 2009       | Ten-speed electronic                                                                                     |
+| Dura-Ace 9000            | 2012       | Eleven-speed mechanical, including revised ST-9001 controls                                              |
+| Dura-Ace Di2 9070        | 2013       | Eleven-speed electronic, including time-trial controls                                                   |
+| Dura-Ace R9100           | 2016       | Eleven-speed mechanical, rim/disc controls and power-meter crank                                         |
+| Dura-Ace Di2 R9150       | 2016       | Eleven-speed electronic, rim/disc and time-trial controls                                                |
+| Dura-Ace Di2 R9200       | 2021       | Twelve-speed electronic, rim/disc controls and power-meter crank                                         |
+| Dura-Ace 10 7000         | 1976       | Track crank and bottom bracket; 10 mm chain pitch                                                        |
+| Dura-Ace Track 7500      | 1981       | Conventional-pitch crankset, headset and solid-axle hubs; availability reference, not exact introduction |
+| Dura-Ace Track 7600/7710 | 1985       | Square-taper/Octalink cranks, bottom brackets and front/rear hubs                                        |
 
 The 1973 brochure does not present a numbered series. Its catalogue model label is “Original”; retrospective “7100” naming is not applied to individual parts. [The archived original brochure](https://www.sheldonbrown.com/shimano1973/) documents the family. Following the owner’s 21 November 2026 policy change, reviewed original catalogue scans also support early components without technical-document links. Eleven explicitly coded 1973 components are now included with `technical_document: null`; later model numbers and technical links are not invented.
 
@@ -56,13 +56,13 @@ Dura-Ace 10 means **10 mm chain pitch**, not ten sprockets. Its crank belongs to
 
 The new 7400-series identities are FC-7402, PD-7400, PD-7401, HP-7400, SP-7400-A, SP-7400-B, FH-7402, SL-7401-FCAI and SL-7402-FCAI. They supplement the existing family without creating another groupset or changing existing IDs. Shimano-hosted exploded drawings cover all nine additions.
 
-| Model | Selected manufacturer reference | Configuration |
-| --- | --- | --- |
-| FC-7402 | 643 g | 1991 FC-7402-SG reference, 170 mm, 52/42T; separately listed bottom bracket excluded |
-| FD-7400 | 93 g | FD-7400-B band version, 28.6 mm clamp; not the braze-on version |
-| CS-7400-8 | 255 g | Eight-speed 12–21T: 12-13-14-15-16-17-19-21T, including spacer |
-| FC-7600 | 605 g | 170 mm, 48T track crank; bottom bracket separate |
-| BB-7600 | 305 g | Square taper, 109 mm spindle; thread variant unspecified |
+| Model     | Selected manufacturer reference | Configuration                                                                        |
+| --------- | ------------------------------- | ------------------------------------------------------------------------------------ |
+| FC-7402   | 643 g                           | 1991 FC-7402-SG reference, 170 mm, 52/42T; separately listed bottom bracket excluded |
+| FD-7400   | 93 g                            | FD-7400-B band version, 28.6 mm clamp; not the braze-on version                      |
+| CS-7400-8 | 255 g                           | Eight-speed 12–21T: 12-13-14-15-16-17-19-21T, including spacer                       |
+| FC-7600   | 605 g                           | 170 mm, 48T track crank; bottom bracket separate                                     |
+| BB-7600   | 305 g                           | Square taper, 109 mm spindle; thread variant unspecified                             |
 
 The archive year identifies the edition as filed by the host; it does not establish an exact publication or component launch date. Some older external image links no longer resolve. The original 1973 component-document gap remains open, but missing technical links no longer block components supported by reviewed manufacturer scans. Linked technical documents still follow the existing host policy.
 
@@ -74,7 +74,7 @@ Crank weights identify arm length and chainrings and exclude the bottom bracket.
 
 Published average weights can differ between specification editions. Each numeric weight cites the edition and reference configuration used; values from different editions have not been averaged. Unknown rear-derailleur capacity limits remain null and display as unsourced. On 9 December 2026, RD-7800's SS reference was corrected to the **16T maximum front chainring difference** explicitly listed in the [2008 specification handbook, PDF/printed page 97](https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=97), in the same table as RD-6600 SS. The table is dated 12 February 2007, and the 2008 consumer catalogue corroborates 16T. SI-5V50E's differing 14T figure remains documented in the record's capacity note and citations. The distinct GS reference and all other limits are unchanged.
 
-Still to add: further early track parts, additional cage/mount/chainring/cassette variants, and missing configurations or weights. Brake calipers now have [initial records and documented gaps](brake-calipers.md); chains, fixed track sprockets, batteries and complete wheelsets are outside the current component taxonomy. Their omission does not imply they were absent from a groupset.
+Still to add: further early track parts, additional cage/mount/chainring/cassette variants, and missing configurations or weights. Brake calipers now have [initial records and documented gaps](brake-calipers.md), and [chains](chains.md) have their own component type. Fixed track sprockets, batteries and complete wheelsets remain outside the current component taxonomy. Their omission does not imply they were absent from a groupset.
 
 Standalone brake-lever models and their source limitations are documented in the [brake-lever source notes](brake-levers.md). Integrated shift/brake controls remain in the Shifters category.
 
@@ -91,6 +91,8 @@ The [146-record component weight review](shimano-component-weights.md) adds ten 
 The [Shimano component coverage audit](shimano-component-coverage.md) adds the original-family hub using a later period catalogue reference. This does not date it to the 1973 launch, and its skewer-free weight remains unknown.
 
 ## 1981 catalogue follow-up
+
+The [7500 inventory audit](dura-ace-7500-audit.md) fills 39 missing specifications across the existing FC-7500, shared BB-7500 and front/rear HB-7520 records. It confirms HP-7500's existing details and the 240/313 g hub references, while documenting the SS-7500 fixed sprockets, fork ends and unresolved crank/BB/headset weights without schema changes.
 
 The [1981 review](shimano-1981.md) adds early track hubs and EX calipers/freehubs, corrects Dura-Ace 10 to the explicitly documented track category, and records the remaining numbered original-family document gaps.
 

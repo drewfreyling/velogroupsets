@@ -3,9 +3,7 @@
   "slug": "pd-1055",
   "name": "105 SC platform pedals",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-sc-1055"
-  ],
+  "groupset_ids": ["shimano-105-sc-1055"],
   "type": "pedals",
   "model_number": "PD-1055",
   "weight_g": 433,

@@ -3,9 +3,7 @@
   "slug": "fc-mc10",
   "name": "Alivio crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc10"
-  ],
+  "groupset_ids": ["shimano-alivio-mc10"],
   "type": "crankset",
   "model_number": "FC-MC10",
   "weight_g": 843,
@@ -39,15 +37,8 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
-    "chainrings_teeth": [
-      42,
-      34,
-      24
-    ],
+    "available_crank_lengths_mm": [170, 175],
+    "chainrings_teeth": [42, 34, 24],
     "front_speeds": 3,
     "includes_bottom_bracket": false,
     "chainring_mount": "Integrated"

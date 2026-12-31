@@ -3,9 +3,7 @@
   "slug": "sl-m6295-er",
   "name": "ADVENT Quick Trigger Pro indicator e-bike single click right-hand shifter",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent"
-  ],
+  "groupset_ids": ["microshift-advent"],
   "type": "shifters",
   "model_number": "SL-M6295-ER",
   "weight_g": 130,

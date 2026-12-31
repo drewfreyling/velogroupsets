@@ -4,11 +4,11 @@ The later [NX controls / RED Yaw review](sram-nx-controls-red-yaw-weights.md) fi
 
 Reviewed on **29 December 2026**. Fills **three missing weights**, a **42T maximum sprocket** and **two missing manufacturer technical links** across three existing components. No records, memberships or schema fields are added. Totals remain **eight manufacturers, 361 groupsets and 3,195 components**.
 
-| Existing reference | Weight | Manufacturer configuration |
-| --- | ---: | --- |
-| [RD-NX-1-A1](../data/components/sram-rd-nx-1-a1.json) | 322 g | Original NX **1×11**, **long steel cage**; **42T** maximum sprocket |
-| [PC-1110](../data/components/sram-pc-1110.json) | 259 g | Eleven-speed chain; explicitly **114 links**; service model **CN-1110-A1** |
-| [XG-899](../data/components/sram-xg-899.json) | 320 g | EX1 **eight-speed 11–48T** cassette; service model **CS-XG-899-A1** |
+| Existing reference                                    | Weight | Manufacturer configuration                                                 |
+| ----------------------------------------------------- | -----: | -------------------------------------------------------------------------- |
+| [RD-NX-1-A1](../data/components/sram-rd-nx-1-a1.json) |  322 g | Original NX **1×11**, **long steel cage**; **42T** maximum sprocket        |
+| [PC-1110](../data/components/sram-pc-1110.json)       |  259 g | Eleven-speed chain; explicitly **114 links**; service model **CN-1110-A1** |
+| [XG-899](../data/components/sram-xg-899.json)         |  320 g | EX1 **eight-speed 11–48T** cassette; service model **CS-XG-899-A1**        |
 
 ## Direct manufacturer evidence
 

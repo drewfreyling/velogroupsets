@@ -3,9 +3,7 @@
   "slug": "fc-5502",
   "name": "105 double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5500"
-  ],
+  "groupset_ids": ["shimano-105-5500"],
   "type": "crankset",
   "model_number": "FC-5502",
   "weight_g": 654,
@@ -35,10 +33,7 @@
   "specifications": {
     "front_speeds": 2,
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      53,
-      39
-    ],
+    "chainrings_teeth": [53, 39],
     "includes_bottom_bracket": false,
     "bottom_bracket_interface": "Octalink V1",
     "bolt_circle_diameter_mm": 130

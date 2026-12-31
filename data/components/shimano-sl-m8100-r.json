@@ -3,9 +3,7 @@
   "slug": "sl-m8100-r",
   "name": "SL-M8100-R right-hand trigger shifter",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8100"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8100"],
   "type": "shifters",
   "model_number": "SL-M8100-R",
   "weight_g": 117,

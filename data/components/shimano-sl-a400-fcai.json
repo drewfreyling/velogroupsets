@@ -3,10 +3,7 @@
   "slug": "sl-a400-fcai",
   "name": "Exage seven-speed braze-on downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-400ex",
-    "shimano-exage-300ex"
-  ],
+  "groupset_ids": ["shimano-exage-400ex", "shimano-exage-300ex"],
   "type": "shifters",
   "model_number": "SL-A400-FCAI",
   "weight_g": 71,
@@ -32,9 +29,6 @@
     "rear_speeds": 7,
     "weight_basis": "Pair",
     "mount": "Braze-on, Italian type (M5)",
-    "shifting_modes": [
-      "SIS",
-      "Friction"
-    ]
+    "shifting_modes": ["SIS", "Friction"]
   }
 }

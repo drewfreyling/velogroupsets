@@ -3,9 +3,7 @@
   "slug": "rd7-mixs",
   "name": "Mirage rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-mirage-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-mirage-10-speed"],
   "type": "rear-derailleur",
   "model_number": "RD7-MIXS",
   "weight_g": 269,

@@ -3,9 +3,7 @@
   "slug": "rd-m750",
   "name": "Deore XT rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m750"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m750"],
   "type": "rear-derailleur",
   "model_number": "RD-M750",
   "weight_g": null,
@@ -43,10 +41,7 @@
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": 22,
     "rear_speeds": 9,
-    "available_cage_codes": [
-      "GS",
-      "SGS"
-    ],
+    "available_cage_codes": ["GS", "SGS"],
     "cage_reference_note": "The 2005 manufacturer tables list GS on PDF p. 3 with 33T total capacity and SGS on PDF p. 4 with 43T total capacity. No cage is selected for this family record, so unconditional total capacity remains unknown."
   }
 }

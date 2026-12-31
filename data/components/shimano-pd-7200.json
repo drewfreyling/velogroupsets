@@ -3,9 +3,7 @@
   "slug": "pd-7200",
   "name": "Dura-Ace EX DD pedal",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ex-7200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ex-7200"],
   "type": "pedals",
   "model_number": "PD-7200",
   "weight_g": 173,

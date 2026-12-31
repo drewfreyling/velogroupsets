@@ -3,9 +3,7 @@
   "slug": "fc-6503",
   "name": "Ultegra nine-speed triple crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6500"
-  ],
+  "groupset_ids": ["shimano-ultegra-6500"],
   "type": "crankset",
   "model_number": "FC-6503",
   "weight_g": 760,
@@ -29,24 +27,11 @@
   ],
   "specifications": {
     "crank_length_mm": 172.5,
-    "chainrings_teeth": [
-      52,
-      42,
-      30
-    ],
+    "chainrings_teeth": [52, 42, 30],
     "front_speeds": 3,
     "rear_speeds": 9,
     "includes_bottom_bracket": false,
-    "available_crank_lengths_mm": [
-      165,
-      167.5,
-      170,
-      172.5,
-      175
-    ],
-    "bolt_circle_diameters_mm": [
-      130,
-      74
-    ]
+    "available_crank_lengths_mm": [165, 167.5, 170, 172.5, 175],
+    "bolt_circle_diameters_mm": [130, 74]
   }
 }

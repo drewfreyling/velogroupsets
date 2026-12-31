@@ -3,9 +3,7 @@
   "slug": "reflex-2x8-fd",
   "name": "REFLEX double front derailleur",
   "manufacturer_id": "sensah",
-  "groupset_ids": [
-    "sensah-reflex-8s"
-  ],
+  "groupset_ids": ["sensah-reflex-8s"],
   "type": "front-derailleur",
   "model_number": "REFLEX 2X8 FD",
   "weight_g": null,

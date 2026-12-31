@@ -3,9 +3,7 @@
   "slug": "br-7300",
   "name": "Dura-Ace AX front/rear Para-Pull caliper pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ax-7300"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ax-7300"],
   "type": "brake-calipers",
   "model_number": "BR-7300",
   "weight_g": 344,
@@ -31,13 +29,7 @@
     "weight_basis": "Pair",
     "includes_brake_pads": true,
     "includes_mounting_bolts": true,
-    "front_reach_range_mm": [
-      39,
-      51
-    ],
-    "rear_reach_range_mm": [
-      42,
-      54
-    ]
+    "front_reach_range_mm": [39, 51],
+    "rear_reach_range_mm": [42, 54]
   }
 }

@@ -3,10 +3,7 @@
   "slug": "hb-6600",
   "name": "Ultegra front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6600",
-    "shimano-ultegra-sl-6600"
-  ],
+  "groupset_ids": ["shimano-ultegra-6600", "shimano-ultegra-sl-6600"],
   "type": "front-hub",
   "model_number": "HB-6600",
   "weight_g": 140,
@@ -41,20 +38,13 @@
   "weight_excludes_skewers": true,
   "specifications": {
     "over_locknut_dimension_mm": 100,
-    "spoke_hole_options": [
-      24,
-      28,
-      32,
-      36
-    ],
+    "spoke_hole_options": [24, 28, 32, 36],
     "flange_distance_mm": 71.6,
     "axle_type": "Quick release",
     "axle_length_mm": 108,
     "flange_pitch_circle_diameter_mm": 38,
     "quick_release_skewer_length_mm": 133,
-    "aero_spoke_hole_options": [
-      18
-    ],
+    "aero_spoke_hole_options": [18],
     "axle_material": "Steel",
     "sealed_hub": true,
     "hub_seal_type": "Labyrinth and Contact",

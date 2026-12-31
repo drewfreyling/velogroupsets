@@ -3,9 +3,7 @@
   "slug": "rd-a416-gs",
   "name": "RSX eight-speed GS rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rsx"
-  ],
+  "groupset_ids": ["shimano-rsx"],
   "type": "rear-derailleur",
   "model_number": "RD-A416-GS",
   "weight_g": null,

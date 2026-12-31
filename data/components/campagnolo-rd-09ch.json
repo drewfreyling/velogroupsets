@@ -3,9 +3,7 @@
   "slug": "rd-09ch",
   "name": "Chorus 9-speed rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-chorus-9-speed"],
   "type": "rear-derailleur",
   "model_number": "RD-09CH",
   "weight_g": 250,

@@ -3,9 +3,7 @@
   "slug": "br-mc18",
   "name": "Alivio MC18 front/rear V-brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc18"
-  ],
+  "groupset_ids": ["shimano-alivio-mc18"],
   "type": "brake-calipers",
   "model_number": "BR-MC18",
   "weight_g": null,

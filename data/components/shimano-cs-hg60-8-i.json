@@ -3,9 +3,7 @@
   "slug": "cs-hg60-8-i",
   "name": "STX RC eight-speed cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-rc"
-  ],
+  "groupset_ids": ["shimano-stx-rc"],
   "type": "cassette",
   "model_number": "CS-HG60-8-I",
   "weight_g": null,
@@ -29,13 +27,7 @@
   ],
   "specifications": {
     "rear_speeds": 8,
-    "group_options": [
-      "an",
-      "ah"
-    ],
-    "gearing_options": [
-      "11–30T",
-      "11–28T"
-    ]
+    "group_options": ["an", "ah"],
+    "gearing_options": ["11–30T", "11–28T"]
   }
 }

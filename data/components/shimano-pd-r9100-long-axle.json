@@ -3,11 +3,7 @@
   "slug": "pd-r9100-long-axle",
   "name": "Dura-Ace SPD-SL pedal pair, 4 mm longer axle",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-r9100",
-    "shimano-dura-ace-di2-r9150",
-    "shimano-dura-ace-di2-r9200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-r9100", "shimano-dura-ace-di2-r9150", "shimano-dura-ace-di2-r9200"],
   "type": "pedals",
   "model_number": "PD-R9100",
   "weight_g": 246,
@@ -47,10 +43,7 @@
     "sealed_mechanism": true,
     "cleat_retention_adjustable": true,
     "supplied_cleat_model": "SM-SH12",
-    "optional_cleat_models": [
-      "SM-SH10",
-      "SM-SH11"
-    ],
+    "optional_cleat_models": ["SM-SH10", "SM-SH11"],
     "stack_height_mm": 14.6,
     "body_cover_material": "Special stainless",
     "weight_basis": "Pair",

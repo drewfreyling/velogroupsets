@@ -3,10 +3,7 @@
   "slug": "cs-29reti",
   "name": "Record nine-speed MK2 titanium cassette",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-9-speed",
-    "campagnolo-chorus-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-9-speed", "campagnolo-chorus-9-speed"],
   "type": "cassette",
   "model_number": "CS-29RETI",
   "weight_g": 132,

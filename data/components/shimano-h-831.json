@@ -3,9 +3,7 @@
   "slug": "h-831",
   "name": "Original Dura-Ace large-flange rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-original"
-  ],
+  "groupset_ids": ["shimano-dura-ace-original"],
   "type": "rear-hub",
   "model_number": "H-831",
   "weight_g": null,

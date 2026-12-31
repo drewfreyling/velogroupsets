@@ -3,9 +3,7 @@
   "slug": "fc-m730",
   "name": "Deore XT Round Gear SG-X crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m730"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m730"],
   "type": "crankset",
   "model_number": "FC-M730",
   "weight_g": null,
@@ -28,9 +26,6 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      110,
-      74
-    ]
+    "bolt_circle_diameters_mm": [110, 74]
   }
 }

@@ -3,9 +3,7 @@
   "slug": "xx-10-speed-rear-derailleur",
   "name": "XX ten-speed rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-xx-10-speed"
-  ],
+  "groupset_ids": ["sram-xx-10-speed"],
   "type": "rear-derailleur",
   "model_number": "XX",
   "weight_g": 181,
@@ -21,10 +19,7 @@
   "specifications": {
     "rear_speeds": 10,
     "front_speeds": 2,
-    "cage_variants": [
-      "Medium",
-      "Long"
-    ],
+    "cage_variants": ["Medium", "Long"],
     "cable_pull_ratio": "Exact Actuation",
     "cage_reference_note": "Catalogue lists medium/long options and a 93 mm cage feature without explicitly assigning that length to a named cage option.",
     "total_capacity_teeth": null,

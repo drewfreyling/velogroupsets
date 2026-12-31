@@ -3,9 +3,7 @@
   "slug": "sl-r860b-2",
   "name": "Flat bar shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-centos-10"
-  ],
+  "groupset_ids": ["microshift-centos-10"],
   "type": "shifters",
   "model_number": "SL-R860B-2",
   "weight_g": 205,

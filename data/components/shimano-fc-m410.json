@@ -3,9 +3,7 @@
   "slug": "fc-m410",
   "name": "Alivio crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-m410"
-  ],
+  "groupset_ids": ["shimano-alivio-m410"],
   "type": "crankset",
   "model_number": "FC-M410",
   "weight_g": null,
@@ -33,19 +31,11 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ],
-    "available_chainring_combinations": [
-      "42/32/22T"
-    ],
+    "bolt_circle_diameters_mm": [104, 64],
+    "available_chainring_combinations": ["42/32/22T"],
     "chainline_mm": 50,
     "compatible_chain": "HG",
     "front_speeds": 3,
-    "rear_speeds": [
-      7,
-      8
-    ]
+    "rear_speeds": [7, 8]
   }
 }

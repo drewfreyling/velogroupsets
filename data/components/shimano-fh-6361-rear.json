@@ -3,9 +3,7 @@
   "slug": "fh-6361-rear",
   "name": "600 AX rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ax-6300"
-  ],
+  "groupset_ids": ["shimano-600-ax-6300"],
   "type": "rear-hub",
   "model_number": "FH-6361",
   "weight_g": null,

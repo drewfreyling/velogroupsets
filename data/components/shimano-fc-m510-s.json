@@ -3,9 +3,7 @@
   "slug": "fc-m510-s",
   "name": "Deore crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510"
-  ],
+  "groupset_ids": ["shimano-deore-m510"],
   "type": "crankset",
   "model_number": "FC-M510-S",
   "weight_g": null,
@@ -28,9 +26,6 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ]
+    "bolt_circle_diameters_mm": [104, 64]
   }
 }

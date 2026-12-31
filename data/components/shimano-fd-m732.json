@@ -3,9 +3,7 @@
   "slug": "fd-m732",
   "name": "Deore XT front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m732"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m732"],
   "type": "front-derailleur",
   "model_number": "FD-M732",
   "weight_g": 116,
@@ -29,10 +27,7 @@
   ],
   "specifications": {
     "mount": "Clamp",
-    "clamp_diameter_range_mm": [
-      28,
-      28.6
-    ],
+    "clamp_diameter_range_mm": [28, 28.6],
     "reference_mount": "Normal band",
     "maximum_front_difference_teeth": null
   }

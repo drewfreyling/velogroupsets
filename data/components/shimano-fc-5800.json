@@ -3,9 +3,7 @@
   "slug": "fc-5800",
   "name": "105 eleven-speed crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5800"
-  ],
+  "groupset_ids": ["shimano-105-5800"],
   "type": "crankset",
   "model_number": "FC-5800",
   "weight_g": 757,
@@ -73,25 +71,13 @@
     }
   ],
   "specifications": {
-    "chainrings_teeth": [
-      50,
-      34
-    ],
+    "chainrings_teeth": [50, 34],
     "rear_speeds": 11,
     "includes_bottom_bracket": false,
     "crank_length_mm": 170,
     "bolt_circle_diameter_mm": 110,
-    "available_chainring_combinations": [
-      "50/34T",
-      "53/39T",
-      "52/36T"
-    ],
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      172.5,
-      175
-    ],
+    "available_chainring_combinations": ["50/34T", "53/39T", "52/36T"],
+    "available_crank_lengths_mm": [165, 170, 172.5, 175],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "chainline_mm": 43.5,
     "compatible_chain": "HG-EV 11-speed/ HG-X11",

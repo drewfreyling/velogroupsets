@@ -3,9 +3,7 @@
   "slug": "rb-frc-a1",
   "name": "Force brake calipers pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-force-10-speed"
-  ],
+  "groupset_ids": ["sram-force-10-speed"],
   "type": "brake-calipers",
   "model_number": "RB-FRC-A1",
   "weight_g": 280,

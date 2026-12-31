@@ -3,9 +3,7 @@
   "slug": "rd11-vlbxm",
   "name": "Veloce ten-speed rear derailleur (medium cage)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-veloce-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-veloce-10-speed"],
   "type": "rear-derailleur",
   "model_number": "RD11-VLBXM",
   "weight_g": 260,

@@ -3,9 +3,7 @@
   "slug": "3-0-2010-8-speed-long-rear-derailleur",
   "name": "3.0 eight-speed long-cage rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-3-0-8-speed"
-  ],
+  "groupset_ids": ["sram-3-0-8-speed"],
   "type": "rear-derailleur",
   "model_number": "3.0",
   "weight_g": null,
@@ -23,10 +21,7 @@
   "specifications": {
     "front_speeds": 3,
     "rear_speeds": 8,
-    "available_rear_speeds": [
-      7,
-      8
-    ],
+    "available_rear_speeds": [7, 8],
     "cage": "Long",
     "total_capacity_teeth": 45,
     "maximum_sprocket_teeth": 34,

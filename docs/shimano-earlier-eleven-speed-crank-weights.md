@@ -8,18 +8,18 @@ Reviewed on **22 December 2026** against original manufacturer specification han
 
 All ten references use **170 mm crank arms**, include both identified chainrings and explicitly **exclude the bottom bracket**. Every model has **110 mm BCD**, two front speeds and eleven rear speeds. Figures are direct manufacturer averages, rather than calculated chainring or bottom-bracket deductions.
 
-| Manufacturer model | Chainrings | Weight | Canonical model (consolidated) |
-| --- | --- | ---: | --- |
-| FC-9000 | 50/34T | 610 g | [170 mm, 50/34T](../data/components/shimano-fc-9000.json) |
-| FC-9000 | 52/36T | 618 g | [170 mm, 52/36T](../data/components/shimano-fc-9000.json) |
-| FC-9000 | 52/38T | 622 g | [170 mm, 52/38T](../data/components/shimano-fc-9000.json) |
-| FC-9000 | 54/42T | 632 g | [170 mm, 54/42T](../data/components/shimano-fc-9000.json) |
-| FC-9000 | 55/42T | 639 g | [170 mm, 55/42T](../data/components/shimano-fc-9000.json) |
-| FC-6800 | 46/36T | 677 g | [170 mm, 46/36T](../data/components/shimano-fc-6800.json) |
-| FC-6800 | 50/34T | 681 g | [170 mm, 50/34T](../data/components/shimano-fc-6800.json) |
-| FC-6800 | 53/39T | 696 g | [170 mm, 53/39T](../data/components/shimano-fc-6800.json) |
-| FC-5800 | 52/36T | 773 g | [170 mm, 52/36T](../data/components/shimano-fc-5800.json) |
-| FC-5800 | 53/39T | 776 g | [170 mm, 53/39T](../data/components/shimano-fc-5800.json) |
+| Manufacturer model | Chainrings | Weight | Canonical model (consolidated)                            |
+| ------------------ | ---------- | -----: | --------------------------------------------------------- |
+| FC-9000            | 50/34T     |  610 g | [170 mm, 50/34T](../data/components/shimano-fc-9000.json) |
+| FC-9000            | 52/36T     |  618 g | [170 mm, 52/36T](../data/components/shimano-fc-9000.json) |
+| FC-9000            | 52/38T     |  622 g | [170 mm, 52/38T](../data/components/shimano-fc-9000.json) |
+| FC-9000            | 54/42T     |  632 g | [170 mm, 54/42T](../data/components/shimano-fc-9000.json) |
+| FC-9000            | 55/42T     |  639 g | [170 mm, 55/42T](../data/components/shimano-fc-9000.json) |
+| FC-6800            | 46/36T     |  677 g | [170 mm, 46/36T](../data/components/shimano-fc-6800.json) |
+| FC-6800            | 50/34T     |  681 g | [170 mm, 50/34T](../data/components/shimano-fc-6800.json) |
+| FC-6800            | 53/39T     |  696 g | [170 mm, 53/39T](../data/components/shimano-fc-6800.json) |
+| FC-5800            | 52/36T     |  773 g | [170 mm, 52/36T](../data/components/shimano-fc-5800.json) |
+| FC-5800            | 53/39T     |  776 g | [170 mm, 53/39T](../data/components/shimano-fc-5800.json) |
 
 The existing FC-9000 **618 g at 53/39T**, FC-6800 **689 g at 52/36T** and FC-5800 **757 g at 50/34T** remain unchanged. Equal 618 g figures for two different FC-9000 ring combinations retain their own identifying configurations.
 

@@ -3,9 +3,7 @@
   "slug": "rd-l523-gs",
   "name": "Light Action GS rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-light-action"
-  ],
+  "groupset_ids": ["shimano-light-action"],
   "type": "rear-derailleur",
   "model_number": "RD-L523-GS",
   "weight_g": 293,

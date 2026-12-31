@@ -3,9 +3,7 @@
   "slug": "hb-m600",
   "name": "Hone front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-hone-m600"
-  ],
+  "groupset_ids": ["shimano-hone-m600"],
   "type": "front-hub",
   "model_number": "HB-M600",
   "weight_g": 201,
@@ -32,10 +30,7 @@
     "disc_brake_compatible": true,
     "rotor_mount": "Center Lock",
     "over_locknut_dimension_mm": 100,
-    "available_spoke_holes": [
-      32,
-      36
-    ],
+    "available_spoke_holes": [32, 36],
     "flange_distance_mm": 60.2,
     "dish_mm": 5.3,
     "quick_release_skewer_length_mm": 133,

@@ -3,9 +3,7 @@
   "slug": "br-m675",
   "name": "SLX hydraulic disc-brake caliper pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m670"
-  ],
+  "groupset_ids": ["shimano-slx-m670"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M675",
   "weight_g": 264,

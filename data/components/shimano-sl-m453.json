@@ -3,9 +3,7 @@
   "slug": "sl-m453",
   "name": "Exage 400LX 7-speed shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-400lx-m400"
-  ],
+  "groupset_ids": ["shimano-exage-400lx-m400"],
   "type": "shifters",
   "model_number": "SL-M453",
   "weight_g": 184,

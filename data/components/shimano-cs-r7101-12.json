@@ -3,11 +3,7 @@
   "slug": "cs-r7101-12",
   "name": "105 twelve-speed cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-r7100",
-    "shimano-105-di2-r7100",
-    "shimano-grx-rx610"
-  ],
+  "groupset_ids": ["shimano-105-r7100", "shimano-105-di2-r7100", "shimano-grx-rx610"],
   "type": "cassette",
   "model_number": "CS-R7101-12",
   "weight_g": 361,
@@ -52,19 +48,6 @@
     "steel_sprocket_count": 12,
     "lockring_material": "Steel",
     "aluminum_spider_count": 1,
-    "sprockets_teeth": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      17,
-      19,
-      21,
-      24,
-      27,
-      30,
-      34
-    ]
+    "sprockets_teeth": [11, 12, 13, 14, 15, 17, 19, 21, 24, 27, 30, 34]
   }
 }

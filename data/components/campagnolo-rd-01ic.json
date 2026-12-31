@@ -3,9 +3,7 @@
   "slug": "rd-01ic",
   "name": "Icarus short-cage eight-speed rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-icarus-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-icarus-8-speed"],
   "type": "rear-derailleur",
   "model_number": "RD-01IC",
   "weight_g": null,

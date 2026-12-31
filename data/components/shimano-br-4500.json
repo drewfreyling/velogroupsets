@@ -3,9 +3,7 @@
   "slug": "br-4500",
   "name": "Tiagra brake caliper pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4500"
-  ],
+  "groupset_ids": ["shimano-tiagra-4500"],
   "type": "brake-calipers",
   "model_number": "BR-4500",
   "weight_g": null,
@@ -64,12 +62,7 @@
     "quick_release_lever_material": "Zinc",
     "titanium_cable_fixing_bolt": false,
     "titanium_pivot_bolt": false,
-    "available_front_pivot_nut_lengths_mm": [
-      10.5,
-      12.5,
-      18,
-      27
-    ],
+    "available_front_pivot_nut_lengths_mm": [10.5, 12.5, 18, 27],
     "rear_pivot_nut_length_mm": 10.5,
     "pivot_nut_note": "The model-specific factory drawing separates front 10.5/12.5/18/27 mm fixing nuts from the rear 10.5 mm nut. The later specification table agrees at 27 mm; the older 2008 generic table instead prints 25 mm. These are separate publication references and do not identify a weighed fixing-nut configuration.",
     "recommended_lever_model": "ST-4500 / BL-R400"

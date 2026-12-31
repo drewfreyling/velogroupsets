@@ -3,9 +3,7 @@
   "slug": "rd-m772-gs",
   "name": "Deore XT GS rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m770"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m770"],
   "type": "rear-derailleur",
   "model_number": "RD-M772-GS",
   "weight_g": 227,

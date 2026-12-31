@@ -3,9 +3,7 @@
   "slug": "st-4500",
   "name": "Tiagra shift/brake control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4500"
-  ],
+  "groupset_ids": ["shimano-tiagra-4500"],
   "type": "shifters",
   "model_number": "ST-4500",
   "weight_g": null,
@@ -36,10 +34,7 @@
     "shift_outer_casing_lever": "SP41",
     "shift_outer_casing_rear_derailleur": "SP41 Sealed",
     "optical_gear_display": true,
-    "available_front_speeds": [
-      2,
-      3
-    ],
+    "available_front_speeds": [2, 3],
     "front_speed_reference_note": "The 2008 manufacturer handbook groups double/triple front-control variants under ST-4500. This record does not select the actual left-hand variant, so that family row supplies supported alternatives rather than an unconditional front-speed count."
   }
 }

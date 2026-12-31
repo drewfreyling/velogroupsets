@@ -3,9 +3,7 @@
   "slug": "ep15-vlbxc",
   "name": "Veloce ten-speed Ergopower control pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-veloce-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-veloce-10-speed"],
   "type": "shifters",
   "model_number": "EP15-VLBXC",
   "weight_g": 368,

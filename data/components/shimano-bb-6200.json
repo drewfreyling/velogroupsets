@@ -3,9 +3,7 @@
   "slug": "bb-6200",
   "name": "600 EX square-taper bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6200"
-  ],
+  "groupset_ids": ["shimano-600-ex-6200"],
   "type": "bottom-bracket",
   "model_number": "BB-6200",
   "weight_g": null,

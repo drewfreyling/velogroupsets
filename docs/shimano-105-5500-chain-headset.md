@@ -2,11 +2,11 @@
 
 Reviewed on **25 December 2026** following the manufacturer's [105 history gallery, image 4](https://www.shimano.com/en/100th/history/products/result.html?id=30#gallery-4). The gallery caption identifies **1998 SHIMANO 105 5500 Series** and the photograph includes a cassette, chain and headset. Its caption is loaded from [Shimano's product-history data](https://www.shimano.com/en/100th/history/products/products.csv), record 30, gallery 4. The groupset's existing **1998** start year remains unchanged.
 
-| Component | Model | Catalogue change | Manufacturer weight reference |
-| --- | --- | --- | --- |
-| Cassette | [CS-HG70-9](../data/components/shimano-cs-hg70-9.json) | Already in the 5500 inventory; adds an official dealer-table citation | Existing **236 g**, nine-speed **12–23T** reference preserved |
-| Chain | [CN-HG72](../data/components/shimano-cn-hg72.json) | Adds the missing model | **304 g at 116 links**, nine-speed |
-| Headset | [HP-5500](../data/components/shimano-hp-5500.json) | Adds the missing model | **109 g**, threaded **1 inch × 24 TPI**, **37.6 mm** stack height |
+| Component | Model                                                  | Catalogue change                                                      | Manufacturer weight reference                                     |
+| --------- | ------------------------------------------------------ | --------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| Cassette  | [CS-HG70-9](../data/components/shimano-cs-hg70-9.json) | Already in the 5500 inventory; adds an official dealer-table citation | Existing **236 g**, nine-speed **12–23T** reference preserved     |
+| Chain     | [CN-HG72](../data/components/shimano-cn-hg72.json)     | Adds the missing model                                                | **304 g at 116 links**, nine-speed                                |
+| Headset   | [HP-5500](../data/components/shimano-hp-5500.json)     | Adds the missing model                                                | **109 g**, threaded **1 inch × 24 TPI**, **37.6 mm** stack height |
 
 ## Model identification and membership
 

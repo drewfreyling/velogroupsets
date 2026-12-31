@@ -3,9 +3,7 @@
   "slug": "ep01-da10",
   "name": "Daytona shifters pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-daytona-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-daytona-10-speed"],
   "type": "shifters",
   "model_number": "EP01-DA10",
   "weight_g": 399,

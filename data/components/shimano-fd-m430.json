@@ -3,9 +3,7 @@
   "slug": "fd-m430",
   "name": "Alivio front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-m430"
-  ],
+  "groupset_ids": ["shimano-alivio-m430"],
   "type": "front-derailleur",
   "model_number": "FD-M430",
   "weight_g": null,

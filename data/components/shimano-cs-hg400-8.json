@@ -3,9 +3,7 @@
   "slug": "cs-hg400-8",
   "name": "ESSA-compatible HYPERGLIDE 11–45T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-essa-u2000"
-  ],
+  "groupset_ids": ["shimano-essa-u2000"],
   "type": "cassette",
   "model_number": "CS-HG400-8",
   "weight_g": null,
@@ -30,16 +28,7 @@
   "specifications": {
     "rear_speeds": 8,
     "sprocket_range": "11–45T",
-    "sprockets_teeth": [
-      11,
-      13,
-      15,
-      18,
-      22,
-      27,
-      35,
-      45
-    ],
+    "sprockets_teeth": [11, 13, 15, 18, 22, 27, 35, 45],
     "freehub_interface": "HG spline M"
   }
 }

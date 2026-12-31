@@ -4,15 +4,15 @@ Reviewed on **29 November 2026**. This batch fills **seven numerical BCD referen
 
 ## Shimano MTB cranksets
 
-| Record | Outer/middle BCD | Inner BCD | Manufacturer source |
-| --- | ---: | ---: | --- |
-| [FC-M950](../data/components/shimano-fc-m950.json) | 112 mm | 68 mm | [SI-F360E](https://si.shimano.com/en/pdfs/si/F360E/SI-F360E-000-00-ENG.pdf), exact FC-M950 IG column |
-| [FC-M440](../data/components/shimano-fc-m440.json) | 104 mm | 64 mm | [EV-FC-M440-1958B](https://si.shimano.com/en/pdfs/ev/FC-M440-1958/EV-FC-M440-1958B.pdf), explicit diameter note |
-| [FC-M445](../data/components/shimano-fc-m445.json) | 104 mm | 64 mm | [EV-FC-M445-2232](https://si.shimano.com/en/pdfs/ev/FC-M445-2232/EV-FC-M445-2232.pdf), explicit diameter note |
-| [FC-M480](../data/components/shimano-fc-m480.json) | 104 mm | 64 mm | [EV-FC-M480-S-1956A](https://si.shimano.com/en/pdfs/ev/FC-M480-S-1956/EV-FC-M480-S-1956A.pdf), silver assembly's explicit diameter note |
-| [FC-M510-O](../data/components/shimano-fc-m510-o.json) | 104 mm | 64 mm | [SI-F740I](https://si.shimano.com/en/pdfs/si/F740I/SI-F740I-000-ENG.pdf), FC-M510 (OCTALINK) column |
-| [FC-M510-KO](../data/components/shimano-fc-m510-ko.json) | 104 mm | 64 mm | Same FC-M510 OCTALINK table and its explicit FC-M510-KO / BB-ES51-K chaincase combination |
-| [FC-M510-K](../data/components/shimano-fc-m510-k.json) | 104 mm | 64 mm | [2001 STI manual, PDF p. 136 / printed p. 142](https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2001_Shimano_STI.pdf#page=136), SI-F740C exact square-taper FC-M510-K column |
+| Record                                                   | Outer/middle BCD | Inner BCD | Manufacturer source                                                                                                                                                                              |
+| -------------------------------------------------------- | ---------------: | --------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [FC-M950](../data/components/shimano-fc-m950.json)       |           112 mm |     68 mm | [SI-F360E](https://si.shimano.com/en/pdfs/si/F360E/SI-F360E-000-00-ENG.pdf), exact FC-M950 IG column                                                                                             |
+| [FC-M440](../data/components/shimano-fc-m440.json)       |           104 mm |     64 mm | [EV-FC-M440-1958B](https://si.shimano.com/en/pdfs/ev/FC-M440-1958/EV-FC-M440-1958B.pdf), explicit diameter note                                                                                  |
+| [FC-M445](../data/components/shimano-fc-m445.json)       |           104 mm |     64 mm | [EV-FC-M445-2232](https://si.shimano.com/en/pdfs/ev/FC-M445-2232/EV-FC-M445-2232.pdf), explicit diameter note                                                                                    |
+| [FC-M480](../data/components/shimano-fc-m480.json)       |           104 mm |     64 mm | [EV-FC-M480-S-1956A](https://si.shimano.com/en/pdfs/ev/FC-M480-S-1956/EV-FC-M480-S-1956A.pdf), silver assembly's explicit diameter note                                                          |
+| [FC-M510-O](../data/components/shimano-fc-m510-o.json)   |           104 mm |     64 mm | [SI-F740I](https://si.shimano.com/en/pdfs/si/F740I/SI-F740I-000-ENG.pdf), FC-M510 (OCTALINK) column                                                                                              |
+| [FC-M510-KO](../data/components/shimano-fc-m510-ko.json) |           104 mm |     64 mm | Same FC-M510 OCTALINK table and its explicit FC-M510-KO / BB-ES51-K chaincase combination                                                                                                        |
+| [FC-M510-K](../data/components/shimano-fc-m510-k.json)   |           104 mm |     64 mm | [2001 STI manual, PDF p. 136 / printed p. 142](https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2001_Shimano_STI.pdf#page=136), SI-F740C exact square-taper FC-M510-K column |
 
 SI-F360E distinguishes the FC-M950 **112/68 mm IG** chainrings from the different **110/74 mm FC-M950-HG** configuration. The HG dimensions are not copied to the unsuffixed IG record. The manufacturer document was inspected visually because its scanned table is not reliably extracted as text.
 

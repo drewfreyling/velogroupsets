@@ -1,0 +1,37 @@
+{
+  "id": "shimano-sl-u5000-r",
+  "slug": "sl-u5000-r",
+  "name": "Metrea flat-bar single right-hand 1×11 shifter",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-metrea-u5000"],
+  "type": "shifters",
+  "model_number": "SL-U5000-R",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the genuine single right-hand SL-U5000-R control in the manufacturer’s flat-bar 1×11 system. The 220 g specification explicitly covers the left/right SL-U5000 pair and is not halved or transferred to this single-control reference.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=197",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 197 / printed p. 194: BL-U5010-L H-bar brake-only lever and BL-U5000-R/L flat-bar hydraulic levers listed per piece; SL-U5000-R/L 2×11 RAPIDFIRE PLUS set explicitly 220 g/pair, not 220 g per side"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=197",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 197 / printed p. 194: BL-U5010-L H-bar brake-only lever and BL-U5000-R/L flat-bar hydraulic levers listed per piece; SL-U5000-R/L 2×11 RAPIDFIRE PLUS set explicitly 220 g/pair, not 220 g per side"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=78",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 78 / printed p. 76: METREA flat-handlebar 1×11 system, single SL-U5000-R, BL-U5000 pair and FC-U5000-1 with exact shared equipment"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 11,
+    "control_type": "Rapidfire Plus",
+    "maximum_multiple_rear_shifts": 4,
+    "rear_instant_release": true,
+    "rear_multi_release": true,
+    "rear_two_way_release": true,
+    "optical_gear_display": false
+  }
+}

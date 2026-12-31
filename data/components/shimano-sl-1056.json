@@ -3,9 +3,7 @@
   "slug": "sl-1056",
   "name": "105 SC eight-speed shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-sc-1055"
-  ],
+  "groupset_ids": ["shimano-105-sc-1055"],
   "type": "shifters",
   "model_number": "SL-1056",
   "weight_g": 70,
@@ -45,10 +43,7 @@
   "specifications": {
     "weight_basis": "Pair",
     "rear_speeds": 8,
-    "shifting_modes": [
-      "SIS",
-      "Friction"
-    ],
+    "shifting_modes": ["SIS", "Friction"],
     "catalogue_model": "SL-1056-8",
     "mount": "Braze-on",
     "attachment_position": "Down tube"

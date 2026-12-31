@@ -3,9 +3,7 @@
   "slug": "rd-m7100-sgs",
   "name": "SLX rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m7100"
-  ],
+  "groupset_ids": ["shimano-slx-m7100"],
   "type": "rear-derailleur",
   "model_number": "RD-M7100-SGS",
   "weight_g": 313,

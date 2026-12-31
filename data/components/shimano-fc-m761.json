@@ -3,9 +3,7 @@
   "slug": "fc-m761",
   "name": "Deore XT 48/36/26T triple crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m760"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m760"],
   "type": "crankset",
   "model_number": "FC-M761",
   "weight_g": null,
@@ -34,22 +32,12 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      48,
-      36,
-      26
-    ],
+    "chainrings_teeth": [48, 36, 26],
     "includes_bottom_bracket": false,
     "front_speeds": 3,
     "chainline_mm": 50,
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ],
-    "available_chainring_combinations": [
-      "48/36/26T",
-      "44/32/22T"
-    ],
+    "bolt_circle_diameters_mm": [104, 64],
+    "available_chainring_combinations": ["48/36/26T", "44/32/22T"],
     "compatible_chain": "Super Narrow HG for 9-speed",
     "rear_speeds": 9
   }

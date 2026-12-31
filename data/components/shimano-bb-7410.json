@@ -3,9 +3,7 @@
   "slug": "bb-7410",
   "name": "Dura-Ace bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7400"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7400"],
   "type": "bottom-bracket",
   "model_number": "BB-7410",
   "weight_g": 230,

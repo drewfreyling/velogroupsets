@@ -3,9 +3,7 @@
   "slug": "br-at11",
   "name": "Altus A10 cantilever brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-a10"
-  ],
+  "groupset_ids": ["shimano-altus-a10"],
   "type": "brake-calipers",
   "model_number": "BR-AT11",
   "weight_g": null,

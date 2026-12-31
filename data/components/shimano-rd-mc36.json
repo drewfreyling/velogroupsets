@@ -3,9 +3,7 @@
   "slug": "rd-mc36",
   "name": "STX RC 7-speed rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-rc"
-  ],
+  "groupset_ids": ["shimano-stx-rc"],
   "type": "rear-derailleur",
   "model_number": "RD-MC36",
   "weight_g": 293,

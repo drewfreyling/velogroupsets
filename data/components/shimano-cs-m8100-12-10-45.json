@@ -3,9 +3,7 @@
   "slug": "cs-m8100-12-10-45",
   "name": "CS-M8100-12 12-speed 10–45T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8100"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8100"],
   "type": "cassette",
   "model_number": "CS-M8100-12",
   "weight_g": 461,
@@ -40,20 +38,7 @@
   "specifications": {
     "rear_speeds": 12,
     "sprocket_range": "10–45T",
-    "sprockets_teeth": [
-      10,
-      12,
-      14,
-      16,
-      18,
-      21,
-      24,
-      28,
-      32,
-      36,
-      40,
-      45
-    ],
+    "sprockets_teeth": [10, 12, 14, 16, 18, 21, 24, 28, 32, 36, 40, 45],
     "cassette_system": "HYPERGLIDE+",
     "chain_compatibility": "HG 12-speed",
     "steel_sprocket_count": 10,

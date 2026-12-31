@@ -3,9 +3,7 @@
   "slug": "pd-02ic",
   "name": "Icarus cage pedal pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-icarus-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-icarus-8-speed"],
   "type": "pedals",
   "model_number": "PD-02IC",
   "weight_g": null,

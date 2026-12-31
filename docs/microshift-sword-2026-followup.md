@@ -8,10 +8,10 @@ The original [2026 manufacturer catalogue](https://www.microshift.com/wp-content
 
 **PDF spread 20 / printed page 35**, within the Sword range, lists both exact configurations:
 
-| Model | Speeds | Tooth range | Manufacturer weight |
-| --- | ---: | --- | ---: |
-| [CS-G105](../data/components/microshift-cs-g105-11-38.json) | 10 | 11–38T | 336 g |
-| [CS-H105](../data/components/microshift-cs-h105-11-38.json) | 10 | 11–38T | 453 g |
+| Model                                                       | Speeds | Tooth range | Manufacturer weight |
+| ----------------------------------------------------------- | -----: | ----------- | ------------------: |
+| [CS-G105](../data/components/microshift-cs-g105-11-38.json) |     10 | 11–38T      |               336 g |
+| [CS-H105](../data/components/microshift-cs-h105-11-38.json) |     10 | 11–38T      |               453 g |
 
 Both rows explicitly print **11/13/15/17/19/21/24/28/32/38T**. Each gets its own canonical configuration record with the full sequence and the complete-cassette reference. Lockring inclusion follows the [existing cassette convention](weights-guidelines.md#cassettes). Membership is assigned only to Sword, where the models are inventoried; no other groupset is inferred from compatibility.
 
@@ -19,10 +19,10 @@ Both rows explicitly print **11/13/15/17/19/21/24/28/32/38T**. Each gets its own
 
 **PDF spread 19 / printed page 34** lists these separate side codes under Sword:
 
-| Complete pair | Configuration | Published left | Published right | Calculated pair |
-| --- | --- | ---: | ---: | ---: |
-| [SB-G7000-R-B / SB-G7000-L](../data/components/microshift-sb-g7000-r-b-sb-g7000-l.json) | 1×10; brake-only left | 176 g | 256 g | **432 g** |
-| [SB-G7000-R-B / SB-G7020-2L-B](../data/components/microshift-sb-g7000-r-b-sb-g7020-2l-b.json) | 2×10; shifting left | 252 g | 256 g | **508 g** |
+| Complete pair                                                                                 | Configuration         | Published left | Published right | Calculated pair |
+| --------------------------------------------------------------------------------------------- | --------------------- | -------------: | --------------: | --------------: |
+| [SB-G7000-R-B / SB-G7000-L](../data/components/microshift-sb-g7000-r-b-sb-g7000-l.json)       | 1×10; brake-only left |          176 g |           256 g |       **432 g** |
+| [SB-G7000-R-B / SB-G7020-2L-B](../data/components/microshift-sb-g7000-r-b-sb-g7020-2l-b.json) | 2×10; shifting left   |          252 g |           256 g |       **508 g** |
 
 These sums use the [manufacturer side-weight rule](weights-guidelines.md#shifters). Each record retains both exact side model numbers, the original side figures, `weight_basis: "Pair"`, `weight_method: "Sum of manufacturer side weights"` and the arithmetic in its weight description. Cable/housing inclusion is unspecified.
 

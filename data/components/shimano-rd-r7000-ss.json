@@ -3,9 +3,7 @@
   "slug": "rd-r7000-ss",
   "name": "105 short-cage rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-r7000"
-  ],
+  "groupset_ids": ["shimano-105-r7000"],
   "type": "rear-derailleur",
   "model_number": "RD-R7000-SS",
   "weight_g": 225,

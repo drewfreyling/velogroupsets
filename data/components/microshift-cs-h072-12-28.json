@@ -3,9 +3,7 @@
   "slug": "cs-h072-12-28",
   "name": "7-speed 12–28T cassette",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-mezzo-7"
-  ],
+  "groupset_ids": ["microshift-mezzo-7"],
   "type": "cassette",
   "model_number": "CS-H072",
   "weight_g": 261,
@@ -25,15 +23,7 @@
   "specifications": {
     "rear_speeds": 7,
     "sprocket_range": "12–28T",
-    "sprockets_teeth": [
-      12,
-      13,
-      15,
-      18,
-      21,
-      24,
-      28
-    ],
+    "sprockets_teeth": [12, 13, 15, 18, 21, 24, 28],
     "finish": "Nickel plated"
   }
 }

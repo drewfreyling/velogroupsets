@@ -3,9 +3,7 @@
   "slug": "rd-frc-b1",
   "name": "Force rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-force-22"
-  ],
+  "groupset_ids": ["sram-force-22"],
   "type": "rear-derailleur",
   "model_number": "RD-FRC-B1",
   "weight_g": 178,

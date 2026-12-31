@@ -3,9 +3,7 @@
   "slug": "sl-m850-3",
   "name": "Flat bar shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-xle-10"
-  ],
+  "groupset_ids": ["microshift-xle-10"],
   "type": "shifters",
   "model_number": "SL-M850-3",
   "weight_g": 225,

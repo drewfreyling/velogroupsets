@@ -3,9 +3,7 @@
   "slug": "fd-1056-b",
   "name": "105 SC eight-speed front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-sc-1055"
-  ],
+  "groupset_ids": ["shimano-105-sc-1055"],
   "type": "front-derailleur",
   "model_number": "FD-1056-B",
   "weight_g": 105,
@@ -36,10 +34,7 @@
     "rear_speeds": 8,
     "front_speeds": 2,
     "mount": "Clamp",
-    "clamp_diameter_range_mm": [
-      28.0,
-      28.6
-    ],
+    "clamp_diameter_range_mm": [28.0, 28.6],
     "maximum_front_difference_teeth": 15
   }
 }

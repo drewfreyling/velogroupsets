@@ -3,9 +3,7 @@
   "slug": "rd-7800-gs",
   "name": "Dura-Ace GS rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7800"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7800"],
   "type": "rear-derailleur",
   "model_number": "RD-7800-GS",
   "weight_g": 192,

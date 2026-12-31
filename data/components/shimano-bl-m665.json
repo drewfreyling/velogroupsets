@@ -3,9 +3,7 @@
   "slug": "bl-m665",
   "name": "SLX hydraulic brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m660"
-  ],
+  "groupset_ids": ["shimano-slx-m660"],
   "type": "brake-levers",
   "model_number": "BL-M665",
   "weight_g": 262,

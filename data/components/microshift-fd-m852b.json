@@ -3,9 +3,7 @@
   "slug": "fd-m852b",
   "name": "XCD front derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-xcd-10"
-  ],
+  "groupset_ids": ["microshift-xcd-10"],
   "type": "front-derailleur",
   "model_number": "FD-M852B",
   "weight_g": 155,
@@ -47,10 +45,7 @@
     "maximum_chainring_teeth": 44,
     "chainline_mm": 48.8,
     "maximum_front_difference_teeth": 14,
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
+    "chainstay_angle_range_degrees": [66, 69],
     "minimum_large_chainring_teeth": 38
   }
 }

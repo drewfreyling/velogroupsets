@@ -3,9 +3,7 @@
   "slug": "cs-7900-11-28",
   "name": "CS-7900 10-speed 11–28T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7900"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7900"],
   "type": "cassette",
   "model_number": "CS-7900",
   "weight_g": 187,
@@ -25,18 +23,7 @@
   "specifications": {
     "rear_speeds": 10,
     "sprocket_range": "11–28T",
-    "sprockets_teeth": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      17,
-      19,
-      21,
-      24,
-      28
-    ],
+    "sprockets_teeth": [11, 12, 13, 14, 15, 17, 19, 21, 24, 28],
     "cassette_system": "HG",
     "manufacturer_product_code": "ICS790010128"
   }

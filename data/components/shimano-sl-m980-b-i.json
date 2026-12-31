@@ -3,9 +3,7 @@
   "slug": "sl-m980-b-i",
   "name": "SL-M980-B-I control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m980"
-  ],
+  "groupset_ids": ["shimano-xtr-m980"],
   "type": "shifters",
   "model_number": "SL-M980-B-I",
   "weight_g": 201,
@@ -45,10 +43,7 @@
     "left_weight_g": 98,
     "right_weight_g": 103,
     "rear_speeds": 10,
-    "available_front_speeds": [
-      2,
-      3
-    ],
+    "available_front_speeds": [2, 3],
     "mounting_system": "I-spec B",
     "control_type": "RAPIDFIRE PLUS",
     "bracket_material": "Aluminum",

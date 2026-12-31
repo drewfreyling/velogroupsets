@@ -3,10 +3,7 @@
   "slug": "fc-rx820-2",
   "name": "GRX crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-rx820",
-    "shimano-grx-di2-rx825"
-  ],
+  "groupset_ids": ["shimano-grx-rx820", "shimano-grx-di2-rx825"],
   "type": "crankset",
   "model_number": "FC-RX820-2",
   "weight_g": 718,
@@ -45,27 +42,13 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      48,
-      31
-    ],
+    "chainrings_teeth": [48, 31],
     "front_speeds": 2,
     "rear_speeds": 12,
     "includes_bottom_bracket": false,
-    "bolt_circle_diameters_mm": [
-      110,
-      80
-    ],
-    "available_chainring_combinations": [
-      "48/31T"
-    ],
-    "available_crank_lengths_mm": [
-      160,
-      165,
-      170,
-      172.5,
-      175
-    ],
+    "bolt_circle_diameters_mm": [110, 80],
+    "available_chainring_combinations": ["48/31T"],
+    "available_crank_lengths_mm": [160, 165, 170, 172.5, 175],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "chainline_mm": 47,
     "chainring_spider_arms": 4,
@@ -75,10 +58,7 @@
     "crank_arm_material": "Aluminum",
     "crank_arm_finish": "Anodized",
     "chainring_material": "Aluminum",
-    "compatible_bottom_brackets": [
-      "SM-BBR60",
-      "SM-BB72"
-    ],
+    "compatible_bottom_brackets": ["SM-BBR60", "SM-BB72"],
     "includes_chain_guard": false
   }
 }

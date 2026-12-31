@@ -3,9 +3,7 @@
   "slug": "rd-gx-1-b1",
   "name": "GX Eagle 50T rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-gx-eagle"
-  ],
+  "groupset_ids": ["sram-gx-eagle"],
   "type": "rear-derailleur",
   "model_number": "RD-GX-1-B1",
   "weight_g": 290,

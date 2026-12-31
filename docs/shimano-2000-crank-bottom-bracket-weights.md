@@ -2,14 +2,14 @@
 
 Reviewed on **29 November 2026** from the original [Shimano 2000 Trade Sales Support Manual, PDF page 22 / printed page 20](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2000_Shimano_Trade_Sales_Support_Manual.pdf#page=22). The exact model columns, ring combinations, crank lengths and separate bottom-bracket rows were checked visually. This fills three existing unknown weights and adds three distinct crankset models. Existing positive weights, stable IDs, primary documents and groupset start years are preserved.
 
-| Component | Manufacturer weight reference | Weight | BCD |
-| --- | --- | ---: | --- |
-| [FC-M571](../data/components/shimano-fc-m571.json) | 175 mm, 44/32/22T; excludes BB | 656 g | 104/64 mm |
-| [FC-M510](../data/components/shimano-fc-m510.json) | 175 mm, 44/32/22T; excludes BB | 715 g | 104/64 mm |
-| [FC-M570-5](../data/components/shimano-fc-m570-5.json) | Five-arm, 175 mm, 44/32/22T; excludes BB | 749 g | 94/58 mm |
-| [FC-M952-4](../data/components/shimano-fc-m952-4.json) | Four-arm, 175 mm, 46/34/24T; excludes BB | 685 g | 112/68 mm |
-| [FC-M952-5](../data/components/shimano-fc-m952-5.json) | Five-arm, 175 mm, 48/36/26T; excludes BB | 712 g | 110/74 mm |
-| [BB-ES70](../data/components/shimano-bb-es70.json) | Complete eight-spline assembly; shared manufacturer average, spindle/shell variant not selected | 255 g | — |
+| Component                                              | Manufacturer weight reference                                                                   | Weight | BCD       |
+| ------------------------------------------------------ | ----------------------------------------------------------------------------------------------- | -----: | --------- |
+| [FC-M571](../data/components/shimano-fc-m571.json)     | 175 mm, 44/32/22T; excludes BB                                                                  |  656 g | 104/64 mm |
+| [FC-M510](../data/components/shimano-fc-m510.json)     | 175 mm, 44/32/22T; excludes BB                                                                  |  715 g | 104/64 mm |
+| [FC-M570-5](../data/components/shimano-fc-m570-5.json) | Five-arm, 175 mm, 44/32/22T; excludes BB                                                        |  749 g | 94/58 mm  |
+| [FC-M952-4](../data/components/shimano-fc-m952-4.json) | Four-arm, 175 mm, 46/34/24T; excludes BB                                                        |  685 g | 112/68 mm |
+| [FC-M952-5](../data/components/shimano-fc-m952-5.json) | Five-arm, 175 mm, 48/36/26T; excludes BB                                                        |  712 g | 110/74 mm |
+| [BB-ES70](../data/components/shimano-bb-es70.json)     | Complete eight-spline assembly; shared manufacturer average, spindle/shell variant not selected |  255 g | —         |
 
 ## Actual weighed crank configurations
 

@@ -3,9 +3,7 @@
   "slug": "fc-rx600-1",
   "name": "GRX crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-rx600"
-  ],
+  "groupset_ids": ["shimano-grx-rx600"],
   "type": "crankset",
   "model_number": "FC-RX600-1",
   "weight_g": 754,
@@ -49,9 +47,7 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      40
-    ],
+    "chainrings_teeth": [40],
     "front_speeds": 1,
     "rear_speeds": 11,
     "includes_bottom_bracket": false,
@@ -59,24 +55,14 @@
     "chainline_mm": 49.7,
     "q_factor_mm": 151,
     "compatible_chain": "HG-EV 11-speed, HG-X11",
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      172.5,
-      175
-    ],
-    "available_chainring_combinations": [
-      "40T"
-    ],
+    "available_crank_lengths_mm": [165, 170, 172.5, 175],
+    "available_chainring_combinations": ["40T"],
     "chainring_spider_arms": 4,
     "crankset_construction": "2-piece",
     "crank_arm_material": "Aluminum",
     "crank_arm_finish": "Anodized",
     "chainring_material": "Aluminum",
-    "compatible_bottom_brackets": [
-      "BB-RS501",
-      "BB-RS500-PB"
-    ],
+    "compatible_bottom_brackets": ["BB-RS501", "BB-RS500-PB"],
     "includes_chain_guard": false
   }
 }

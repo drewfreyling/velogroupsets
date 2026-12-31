@@ -3,9 +3,7 @@
   "slug": "pc-1071",
   "name": "PC-1071 ten-speed chain",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-force-10-speed"
-  ],
+  "groupset_ids": ["sram-force-10-speed"],
   "type": "chain",
   "model_number": "PC-1071",
   "weight_g": 260,

@@ -3,9 +3,7 @@
   "slug": "fd-m770",
   "name": "Deore XT front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m770"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m770"],
   "type": "front-derailleur",
   "model_number": "FD-M770",
   "weight_g": 152,
@@ -46,16 +44,10 @@
     "chainline_mm": 50,
     "swing_type": "Top swing",
     "chain_compatibility": "HG 9-speed",
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
+    "chainstay_angle_range_degrees": [66, 69],
     "maximum_chainring_teeth": 48,
     "cable_route": "Dual pull",
-    "largest_chainring_options_teeth": [
-      44,
-      48
-    ],
+    "largest_chainring_options_teeth": [44, 48],
     "applicable_top_middle_difference_teeth": 12,
     "minimum_large_chainring_teeth": 44,
     "cage_material": "Steel",

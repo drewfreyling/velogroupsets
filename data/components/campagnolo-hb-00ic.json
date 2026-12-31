@@ -3,9 +3,7 @@
   "slug": "hb-00ic",
   "name": "Icarus front hub",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-icarus-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-icarus-8-speed"],
   "type": "front-hub",
   "model_number": "HB-00IC",
   "weight_g": null,
@@ -20,10 +18,7 @@
   ],
   "specifications": {
     "over_locknut_dimension_mm": 100,
-    "available_spoke_hole_counts": [
-      32,
-      36
-    ],
+    "available_spoke_hole_counts": [32, 36],
     "flange": "Small flange",
     "axle_type": "Quick release",
     "sealing": "Sealed mechanism with dual lubricant system",

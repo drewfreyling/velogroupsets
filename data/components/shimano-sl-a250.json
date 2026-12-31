@@ -3,9 +3,7 @@
   "slug": "sl-a250",
   "name": "Exage Motion handlebar-mounted flipper shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-motion"
-  ],
+  "groupset_ids": ["shimano-exage-motion"],
   "type": "shifters",
   "model_number": "SL-A250",
   "weight_g": 169,

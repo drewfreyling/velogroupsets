@@ -3,9 +3,7 @@
   "slug": "st-ct50",
   "name": "Altus CT50 3×6 control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-ct50"
-  ],
+  "groupset_ids": ["shimano-altus-ct50"],
   "type": "shifters",
   "model_number": "ST-CT50",
   "weight_g": null,

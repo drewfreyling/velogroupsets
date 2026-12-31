@@ -3,9 +3,7 @@
   "slug": "br-ts40-cs-s79",
   "name": "Tourney side pull caliper pair (CS-S79, 61–79 mm)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-standard-components-1982"
-  ],
+  "groupset_ids": ["shimano-standard-components-1982"],
   "type": "brake-calipers",
   "model_number": "BR-TS40",
   "weight_g": 311,
@@ -37,10 +35,7 @@
     "includes_brake_pads": true,
     "includes_mounting_bolts": true,
     "manufacturer_type": "CS-S79",
-    "reach_range_mm": [
-      61,
-      79
-    ],
+    "reach_range_mm": [61, 79],
     "actuation": "Side pull"
   }
 }

@@ -3,9 +3,7 @@
   "slug": "ep00-da09cg",
   "name": "Daytona shifters pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-daytona-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-daytona-9-speed"],
   "type": "shifters",
   "model_number": "EP00-DA09CG",
   "weight_g": 399,

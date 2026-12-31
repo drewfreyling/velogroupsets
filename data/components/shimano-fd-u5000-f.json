@@ -1,0 +1,40 @@
+{
+  "id": "shimano-fd-u5000-f",
+  "slug": "fd-u5000-f",
+  "name": "Metrea braze-on front derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-metrea-u5000"],
+  "type": "front-derailleur",
+  "model_number": "FD-U5000-F",
+  "weight_g": 94,
+  "weight_description": "Manufacturer-listed 94 g for the exact FD-U5000-F braze-on double/eleven-speed front derailleur. The 2017–2018 specification column (v2.8, 6 February 2018, PDF p. 198) marks only Brazed-On, with all clamp-band rows unavailable. This is the braze-on reference without an added clamp adapter, not an unidentified band weight. The source lists 14T front capacity, 46T maximum chainring and 43.5 mm chainline.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=198",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 198 / printed p. 195: exact FC-U5000-2 1,036 g / 46-32T and FC-U5000-1 912 g / 42T, both 170 mm without BB, 96 mm PCD and guards; FD-U5000-F braze-on 94 g, 2×11, 14T capacity, 46T maximum and 43.5 mm chainline"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=198",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 198 / printed p. 195: exact FC-U5000-2 1,036 g / 46-32T and FC-U5000-1 912 g / 42T, both 170 mm without BB, 96 mm PCD and guards; FD-U5000-F braze-on 94 g, 2×11, 14T capacity, 46T maximum and 43.5 mm chainline"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=75",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 75 / printed p. 73: METREA H-type handlebar 2×11 system, exact controls, crank, derailleurs, brakes, hubs and shared cassette/chain/BB inventory"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=77",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 77 / printed p. 75: METREA flat-handlebar 2×11 system, SL-U5000 left/right set, BL-U5000, FC-U5000-2 and exact shared equipment"
+    }
+  ],
+  "specifications": {
+    "mount": "Braze-on",
+    "front_speeds": 2,
+    "rear_speeds": 11,
+    "maximum_front_difference_teeth": 14,
+    "capacity_teeth": 14,
+    "maximum_chainring_teeth": 46,
+    "chainline_mm": 43.5,
+    "chainstay_angle_range_degrees": [63, 66],
+    "compatible_chain": "Super Narrow HG for 11-speed"
+  }
+}

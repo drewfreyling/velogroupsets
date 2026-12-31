@@ -3,10 +3,7 @@
   "slug": "rd-rx822-gs",
   "name": "GRX 1×12-speed mechanical, 10–45T cassette rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-rx820",
-    "shimano-grx-rx610"
-  ],
+  "groupset_ids": ["shimano-grx-rx820", "shimano-grx-rx610"],
   "type": "rear-derailleur",
   "model_number": "RD-RX822-GS",
   "weight_g": 290,

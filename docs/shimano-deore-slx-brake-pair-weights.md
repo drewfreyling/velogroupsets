@@ -2,12 +2,12 @@
 
 Reviewed on **30 December 2026**. Four missing model records gain manufacturer-listed pair weights using existing fields. Earlier catalogue records remain unchanged. Totals become **367 groupsets and 3,238 components**.
 
-| Component | Published reference | Pair weight | Weight source |
-| --- | --- | ---: | --- |
-| [BR-M675](../data/components/shimano-br-m675.json) | Front/rear calipers, resin pads and factory fixing bolts | 264 g | [2014–2015 handbook v2.0, PDF p. 44 / printed p. 41](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=44) |
-| [BR-M615](../data/components/shimano-br-m615.json) | Front/rear calipers, resin pads and factory fixing bolts | 285 g | [2014–2015 handbook v2.0, PDF p. 44 / printed p. 41](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=44) |
-| [BR-M665](../data/components/shimano-br-m665.json) | Front/rear calipers, resin pads and fixing bolts, explicitly without adapters | 300 g | [2009 Trade Sales Support Manual, PDF/printed p. 207](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=207) |
-| [BL-M665](../data/components/shimano-bl-m665.json) | Complete left/right hydraulic brake-lever pair | 262 g | [2009 Trade Sales Support Manual, PDF/printed p. 207](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=207) |
+| Component                                          | Published reference                                                           | Pair weight | Weight source                                                                                                                                                                         |
+| -------------------------------------------------- | ----------------------------------------------------------------------------- | ----------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [BR-M675](../data/components/shimano-br-m675.json) | Front/rear calipers, resin pads and factory fixing bolts                      |       264 g | [2014–2015 handbook v2.0, PDF p. 44 / printed p. 41](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=44)                               |
+| [BR-M615](../data/components/shimano-br-m615.json) | Front/rear calipers, resin pads and factory fixing bolts                      |       285 g | [2014–2015 handbook v2.0, PDF p. 44 / printed p. 41](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=44)                               |
+| [BR-M665](../data/components/shimano-br-m665.json) | Front/rear calipers, resin pads and fixing bolts, explicitly without adapters |       300 g | [2009 Trade Sales Support Manual, PDF/printed p. 207](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=207) |
+| [BL-M665](../data/components/shimano-bl-m665.json) | Complete left/right hydraulic brake-lever pair                                |       262 g | [2009 Trade Sales Support Manual, PDF/printed p. 207](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=207) |
 
 ## Configurations and source editions
 

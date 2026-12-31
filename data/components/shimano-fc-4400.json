@@ -3,9 +3,7 @@
   "slug": "fc-4400",
   "name": "Tiagra crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4400"
-  ],
+  "groupset_ids": ["shimano-tiagra-4400"],
   "type": "crankset",
   "model_number": "FC-4400",
   "weight_g": 776,
@@ -40,16 +38,10 @@
   "specifications": {
     "rear_speeds": 9,
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      39
-    ],
+    "chainrings_teeth": [52, 39],
     "includes_bottom_bracket": false,
     "bolt_circle_diameter_mm": 130,
-    "available_chainring_combinations": [
-      "52/39T",
-      "50/39T"
-    ],
+    "available_chainring_combinations": ["52/39T", "50/39T"],
     "compatible_chain": "Super Narrow HG for 9-speed",
     "front_speeds": 2
   }

@@ -3,10 +3,7 @@
   "slug": "sl-a452",
   "name": "Exage six-speed downtube shifter pair without front SIS",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-sport",
-    "shimano-exage-motion"
-  ],
+  "groupset_ids": ["shimano-exage-sport", "shimano-exage-motion"],
   "type": "shifters",
   "model_number": "SL-A452",
   "weight_g": null,

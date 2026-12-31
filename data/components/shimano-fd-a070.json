@@ -3,9 +3,7 @@
   "slug": "fd-a070",
   "name": "Tourney front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tourney-a070"
-  ],
+  "groupset_ids": ["shimano-tourney-a070"],
   "type": "front-derailleur",
   "model_number": "FD-A070",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "sl-m610",
   "name": "SL-M610 control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m610"
-  ],
+  "groupset_ids": ["shimano-deore-m610"],
   "type": "shifters",
   "model_number": "SL-M610",
   "weight_g": 265,
@@ -44,10 +42,7 @@
     "right_model": "SL-M610-R",
     "left_weight_g": 130,
     "right_weight_g": 135,
-    "front_speeds": [
-      2,
-      3
-    ],
+    "front_speeds": [2, 3],
     "rear_speeds": 10,
     "control_type": "RAPIDFIRE PLUS",
     "shift_main_lever_material": "GFRP & Steel",

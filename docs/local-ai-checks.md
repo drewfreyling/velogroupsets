@@ -5,7 +5,7 @@ Install the locked Node dependencies with `npm ci`. Install the OpenTofu version
 ```sh
 npm run lint          # All maintained Astro, JavaScript and TypeScript
 npm run lint:changed  # Only changed code; full lint if dependencies/config changed
-npm run check:changed # Changed code plus OpenTofu checks when relevant
+npm run check:changed # Format changed sources, lint and check OpenTofu
 ```
 
 ## Codex hook
@@ -14,7 +14,9 @@ npm run check:changed # Changed code plus OpenTofu checks when relevant
 
 [Codex project hooks](https://learn.chatgpt.com/docs/hooks) load from trusted project directories. Start or reload a Codex session in this repository after installing the configuration. Hooks are enabled by default in current Codex releases; older clients or clients that disable project hooks need the explicit command instead. `AGENTS.md` requires AI agents to run it after edits regardless of hook support. This repository cannot enable hooks in a client that does not support them or bypass that client's project-trust settings.
 
-The check includes staged, unstaged and untracked changes relative to `HEAD`. A clean tree or documentation/catalogue-only edit exits immediately. Deleted code files are skipped. Dependency or ESLint configuration edits lint the whole repository. ESLint uses its content cache under ignored `.cache/`; build output, generated catalogue assets, browser reports, local caches and dependencies are excluded. Failures and warnings return diagnostics to the agent, with exit code **2** in hook mode so Codex can act on the feedback. Ordinary command failures return **1**. The hook never applies automatic fixes.
+The check includes staged, unstaged and untracked changes relative to `HEAD`. A clean tree exits immediately. Catalogue and documentation edits now run Prettier; they still skip ESLint and OpenTofu unless another changed file requires those checks. Deleted files are skipped. Dependency or ESLint configuration edits lint the whole repository. ESLint uses its content cache under ignored `.cache/`; build output, generated catalogue assets, browser reports, local caches and dependencies are excluded. Failures and warnings return diagnostics to the agent, with exit code **2** in hook mode so Codex can act on the feedback. Ordinary command failures return **1**.
+
+Prettier runs before ESLint on changed Astro, JavaScript, TypeScript, CSS, JSON (including JSONC/JSON5) and Markdown (including MDX) files. It uses the same project configuration, Astro plugin and [ignore file](../.prettierignore) as `npm run format`, including the strict JSON override for `wrangler.jsonc` and exclusions for the generated OpenAPI file and lockfile. It writes the working copy only and leaves the Git index alone. Review and stage formatted edits before committing. The formatter caches by content. Even a read-only shell command triggers the hook for outstanding changes. Use `npm run lint:changed` for a read-only lint check.
 
 ## Terraform checks
 

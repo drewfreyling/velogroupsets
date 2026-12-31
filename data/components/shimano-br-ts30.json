@@ -3,9 +3,7 @@
   "slug": "br-ts30",
   "name": "Tourney side pull caliper pair (CS-S72, 54–72 mm)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-standard-components-1982"
-  ],
+  "groupset_ids": ["shimano-standard-components-1982"],
   "type": "brake-calipers",
   "model_number": "BR-TS30",
   "weight_g": 309,
@@ -28,10 +26,7 @@
     "includes_brake_pads": true,
     "includes_mounting_bolts": true,
     "manufacturer_type": "CS-S72",
-    "reach_range_mm": [
-      54,
-      72
-    ],
+    "reach_range_mm": [54, 72],
     "actuation": "Side pull",
     "quick_release": true
   }

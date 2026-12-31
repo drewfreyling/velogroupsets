@@ -3,10 +3,7 @@
   "slug": "bl-ct10",
   "name": "Exage LT brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-lt-m320",
-    "shimano-altus-c10"
-  ],
+  "groupset_ids": ["shimano-exage-lt-m320", "shimano-altus-c10"],
   "type": "brake-levers",
   "model_number": "BL-CT10",
   "weight_g": null,

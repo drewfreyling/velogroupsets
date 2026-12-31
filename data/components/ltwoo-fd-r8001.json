@@ -3,9 +3,7 @@
   "slug": "fd-r8001",
   "name": "FD-R8001 front derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-er9"
-  ],
+  "groupset_ids": ["ltwoo-er9"],
   "type": "front-derailleur",
   "model_number": "FD-R8001",
   "weight_g": 135,
@@ -24,11 +22,7 @@
   ],
   "specifications": {
     "front_speeds": 2,
-    "rear_speeds": [
-      10,
-      11,
-      12
-    ],
+    "rear_speeds": [10, 11, 12],
     "mount": "Direct mount",
     "maximum_front_difference_teeth": 16,
     "maximum_chainring_teeth": 56,

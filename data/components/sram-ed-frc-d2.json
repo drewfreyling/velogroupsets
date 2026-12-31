@@ -3,10 +3,7 @@
   "slug": "ed-frc-d2",
   "name": "Force AXS shift/brake control pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-force-axs-d2",
-    "sram-force-xplr-axs-d2"
-  ],
+  "groupset_ids": ["sram-force-axs-d2", "sram-force-xplr-axs-d2"],
   "type": "shifters",
   "model_number": "ED-FRC-D2",
   "weight_g": null,

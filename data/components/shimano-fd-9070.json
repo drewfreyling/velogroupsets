@@ -3,9 +3,7 @@
   "slug": "fd-9070",
   "name": "Dura-Ace front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-di2-9070"
-  ],
+  "groupset_ids": ["shimano-dura-ace-di2-9070"],
   "type": "front-derailleur",
   "model_number": "FD-9070",
   "weight_g": 114,

@@ -3,9 +3,7 @@
   "slug": "fd-m571",
   "name": "Deore LX clamp front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m570"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m570"],
   "type": "front-derailleur",
   "model_number": "FD-M571",
   "weight_g": null,
@@ -39,14 +37,8 @@
     "minimum_top_middle_difference_teeth": 12,
     "mount": "Clamp",
     "maximum_front_difference_teeth": 22,
-    "available_chainlines_mm": [
-      47.5,
-      50
-    ],
+    "available_chainlines_mm": [47.5, 50],
     "maximum_chainring_teeth": 48,
-    "largest_chainring_options_teeth": [
-      44,
-      48
-    ]
+    "largest_chainring_options_teeth": [44, 48]
   }
 }

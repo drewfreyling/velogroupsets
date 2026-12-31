@@ -4,14 +4,14 @@ Reviewed on **26 December 2026**. Adds **six groupsets, 30 component records and
 
 ## Added ranges
 
-| Range | Start | Category | Listed components |
-| --- | ---: | --- | ---: |
-| [CUES Flat Bar U8000](../data/groupsets/shimano-cues-u8000.json) | 2023 | MTB | 8 |
-| [CUES Flat Bar U6000](../data/groupsets/shimano-cues-u6000.json) | 2023 | MTB | 10 |
-| [CUES Flat Bar U4000](../data/groupsets/shimano-cues-u4000.json) | 2023 | MTB | 9 |
-| [ESSA Flat Bar U2000](../data/groupsets/shimano-essa-u2000.json) | 2024 | MTB | 7 |
-| [Ekar 13-speed](../data/groupsets/campagnolo-ekar-13-speed.json) | 2020 | Gravel | 8 |
-| [Ekar GT 13-speed](../data/groupsets/campagnolo-ekar-gt-13-speed.json) | 2024 | Gravel | 5 |
+| Range                                                                  | Start | Category | Listed components |
+| ---------------------------------------------------------------------- | ----: | -------- | ----------------: |
+| [CUES Flat Bar U8000](../data/groupsets/shimano-cues-u8000.json)       |  2023 | MTB      |                 8 |
+| [CUES Flat Bar U6000](../data/groupsets/shimano-cues-u6000.json)       |  2023 | MTB      |                10 |
+| [CUES Flat Bar U4000](../data/groupsets/shimano-cues-u4000.json)       |  2023 | MTB      |                 9 |
+| [ESSA Flat Bar U2000](../data/groupsets/shimano-essa-u2000.json)       |  2024 | MTB      |                 7 |
+| [Ekar 13-speed](../data/groupsets/campagnolo-ekar-13-speed.json)       |  2020 | Gravel   |                 8 |
+| [Ekar GT 13-speed](../data/groupsets/campagnolo-ekar-gt-13-speed.json) |  2024 | Gravel   |                 5 |
 
 These are sourced starter inventories. The CUES additions cover the documented single-chainring branches, including U6000's ten- and eleven-speed controls; their double-chainring alternatives are not fully inventoried. Shimano also markets these flat-bar families for trekking, fitness and city use. Their existing-schema MTB classification follows the manufacturer's MTB/all-terrain applications and does not imply exclusive mountain-bike use. The separate 2025 drop-bar U6030/U3030/U2030 records remain intact.
 
@@ -25,23 +25,23 @@ The Shimano line-up and specification originals were downloaded from the linked 
 
 ## Weight references
 
-| Reference | Weight | Configuration |
-| --- | ---: | --- |
-| SL-U8000-11R | 120 g | Single right-hand 1×11 control, clamp band |
-| SL-U8000-11IR | 112 g | Single right-hand 1×11 control, I-SPEC II |
-| CS-LG700-11 | 609 g | Eleven-sprocket 11–50T cassette |
-| CN-LG500 | 257 g | Manufacturer's 114-link reference |
-| Ekar rear derailleur | 275 g | Original mechanical 1×13 model; 44T maximum |
-| Ekar GT rear derailleur | 310 g | GT mechanical 1×13 model; 48T maximum |
-| Ekar crankset | 615 g | Carbon arms, 172.5 mm, 38T; separate BB cups excluded |
-| Ekar GT crankset | 850 g | Aluminum arms, 172.5 mm, 38T; separate BB cups excluded |
-| Ekar Ergopower | 420 g | Complete left/right control set, catalogued together in 2022 |
-| Ekar GT Ergopower | 400 g | Calculated lever-only pair: 230 g right + 170 g left |
-| Ekar 13s, 9–36T | 340 g | Complete thirteen-sprocket cassette |
-| Ekar 13s, 9–42T | 390 g | Complete thirteen-sprocket cassette |
-| Ekar 13s, 10–44T | 415 g | Original 2022 thirteen-sprocket reference |
-| Ekar C13 | 242 g | 117 links with C-Link; separate 118-link/pin reference retained in notes |
-| Pro-Tech cups | 50 g | Manufacturer cup-set reference; bearings remain on the crank arms |
+| Reference               | Weight | Configuration                                                            |
+| ----------------------- | -----: | ------------------------------------------------------------------------ |
+| SL-U8000-11R            |  120 g | Single right-hand 1×11 control, clamp band                               |
+| SL-U8000-11IR           |  112 g | Single right-hand 1×11 control, I-SPEC II                                |
+| CS-LG700-11             |  609 g | Eleven-sprocket 11–50T cassette                                          |
+| CN-LG500                |  257 g | Manufacturer's 114-link reference                                        |
+| Ekar rear derailleur    |  275 g | Original mechanical 1×13 model; 44T maximum                              |
+| Ekar GT rear derailleur |  310 g | GT mechanical 1×13 model; 48T maximum                                    |
+| Ekar crankset           |  615 g | Carbon arms, 172.5 mm, 38T; separate BB cups excluded                    |
+| Ekar GT crankset        |  850 g | Aluminum arms, 172.5 mm, 38T; separate BB cups excluded                  |
+| Ekar Ergopower          |  420 g | Complete left/right control set, catalogued together in 2022             |
+| Ekar GT Ergopower       |  400 g | Calculated lever-only pair: 230 g right + 170 g left                     |
+| Ekar 13s, 9–36T         |  340 g | Complete thirteen-sprocket cassette                                      |
+| Ekar 13s, 9–42T         |  390 g | Complete thirteen-sprocket cassette                                      |
+| Ekar 13s, 10–44T        |  415 g | Original 2022 thirteen-sprocket reference                                |
+| Ekar C13                |  242 g | 117 links with C-Link; separate 118-link/pin reference retained in notes |
+| Pro-Tech cups           |   50 g | Manufacturer cup-set reference; bearings remain on the crank arms        |
 
 The 2025–2026 Shimano specification handbook is version **3.5, dated 15 April 2026**: PDF pages **193–196** cover the controls, **214–215** the CUES derailleurs, **229/231** the cranks, **236–237** the cassettes and **277** the chains. Blank selected weight cells stay null; nearby models' figures are not substituted. The existing CN-HG701-11, CN-HG40 and bottom-bracket weights are unchanged when their memberships expand.
 

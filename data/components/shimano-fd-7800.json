@@ -3,9 +3,7 @@
   "slug": "fd-7800",
   "name": "Dura-Ace front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7800"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7800"],
   "type": "front-derailleur",
   "model_number": "FD-7800",
   "weight_g": 74,

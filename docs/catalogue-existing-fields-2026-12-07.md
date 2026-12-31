@@ -4,12 +4,12 @@ This pass fills **four unknown control-pair weights and four unknown rear-derail
 
 ## Control-pair weights
 
-| Existing model | Weight | Reference |
-| --- | ---: | --- |
-| [EP00-RE10CG](../data/components/campagnolo-ep00-re10cg.json) | 342 g | Complete ten-speed Record Ergopower pair; composite body and levers, ball bearings and light-alloy hardware |
-| [EP00-CH10CG](../data/components/campagnolo-ep00-ch10cg.json) | 365 g | Complete ten-speed Chorus Ergopower pair; composite body, anodized levers, ball bearings and light-alloy hardware |
-| [ST-9000](../data/components/shimano-st-9000.json) | 365 g | Complete Dura-Ace Dual Control Lever pair, 2×11 speeds |
-| [ST-7970](../data/components/shimano-st-7970.json) | 255 g | Complete Dura-Ace Di2 Dual Control Lever pair, 2×10 speeds; explicitly labelled Pair |
+| Existing model                                                | Weight | Reference                                                                                                         |
+| ------------------------------------------------------------- | -----: | ----------------------------------------------------------------------------------------------------------------- |
+| [EP00-RE10CG](../data/components/campagnolo-ep00-re10cg.json) |  342 g | Complete ten-speed Record Ergopower pair; composite body and levers, ball bearings and light-alloy hardware       |
+| [EP00-CH10CG](../data/components/campagnolo-ep00-ch10cg.json) |  365 g | Complete ten-speed Chorus Ergopower pair; composite body, anodized levers, ball bearings and light-alloy hardware |
+| [ST-9000](../data/components/shimano-st-9000.json)            |  365 g | Complete Dura-Ace Dual Control Lever pair, 2×11 speeds                                                            |
+| [ST-7970](../data/components/shimano-st-7970.json)            |  255 g | Complete Dura-Ace Di2 Dual Control Lever pair, 2×10 speeds; explicitly labelled Pair                              |
 
 The original [Campagnolo 2001 product catalogue, Record spread 33](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2001_Campagnolo%20product%20catalogue.pdf#page=33) and [Chorus spread 34](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2001_Campagnolo%20product%20catalogue.pdf#page=34) explicitly label their Ergopower rows **9s–10s**. The existing 2000 complete-control plates identify the EP00 ten-speed sets; the matching [2001 Record plate, PDF page 31](https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202001.pdf#page=31) and [Chorus plate, PDF page 32](https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202001.pdf#page=32) retain those EP00 ten-speed families while identifying the nine-speed controls separately as EP01. No figures are transferred to the older EC-09 nine-speed assemblies. The weight rows do not establish cable/casing inclusion; that limitation stays in the descriptions.
 
@@ -21,12 +21,12 @@ The [2012 Trade Sales Support Manual, PDF and printed page 127](https://na.s-tec
 
 The already cited [2001 Daytona table, PDF spread 35](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2001_Campagnolo%20product%20catalogue.pdf#page=35), gives all four limits for the standard ten-speed rear derailleur. The [matching complete-assembly plate, PDF page 23](https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202001.pdf#page=23), identifies it as [RD01-DA210](../data/components/campagnolo-rd01-da210.json).
 
-| Existing field | Filled value |
-| --- | ---: |
-| `total_capacity_teeth` | 30T |
-| `maximum_sprocket_teeth` | 29T |
-| `minimum_sprocket_teeth` | 11T |
-| `maximum_front_difference_teeth` | 14T |
+| Existing field                   | Filled value |
+| -------------------------------- | -----------: |
+| `total_capacity_teeth`           |          30T |
+| `maximum_sprocket_teeth`         |          29T |
+| `minimum_sprocket_teeth`         |          11T |
+| `maximum_front_difference_teeth` |          14T |
 
 Its existing 223 g weight and source citations are unchanged. The separate triple row has 37T capacity and 22T front difference; those values are not substituted for the standard ten-speed model. The older RD00-DA209 record is also unchanged.
 

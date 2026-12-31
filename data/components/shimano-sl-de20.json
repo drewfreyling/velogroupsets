@@ -3,9 +3,7 @@
   "slug": "sl-de20",
   "name": "Deore touring band downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-touring-de10"
-  ],
+  "groupset_ids": ["shimano-deore-touring-de10"],
   "type": "shifters",
   "model_number": "SL-DE20",
   "weight_g": 82,

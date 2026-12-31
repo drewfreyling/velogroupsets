@@ -3,9 +3,7 @@
   "slug": "st-m520",
   "name": "Exage ES 3×7 combined shift/brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-es-m520"
-  ],
+  "groupset_ids": ["shimano-exage-es-m520"],
   "type": "shifters",
   "model_number": "ST-M520",
   "weight_g": 395,

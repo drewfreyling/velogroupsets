@@ -1,22 +1,22 @@
 # Additional Campagnolo 1999 weight references
 
-Reviewed on **20 December 2026** against the original manufacturer’s *1999 Technology and Emotion* catalogue, preserved as a [35-spread PDF](https://www.bikecatalogs.com/download/2350). This adds **eleven qualified weights**: four existing unknown headset figures and seven omitted component records. Existing positive weights, identities, memberships, primary documents and citation prefixes are preserved. All fields already exist in the catalogue.
+Reviewed on **20 December 2026** against the original manufacturer’s _1999 Technology and Emotion_ catalogue, preserved as a [35-spread PDF](https://www.bikecatalogs.com/download/2350). This adds **eleven qualified weights**: four existing unknown headset figures and seven omitted component records. Existing positive weights, identities, memberships, primary documents and citation prefixes are preserved. All fields already exist in the catalogue.
 
 ## Qualified references
 
-| Model | Weight | Reference configuration | Product PDF spread |
-| --- | ---: | --- | --- |
-| [HS-01REHD](../data/components/campagnolo-hs-01rehd.json) | 110 g | Complete Record threadless headset, 1-inch steerer, 24.5 mm stack; listed carbon cover and 7075-alloy fixing screw | 30 |
-| [HS-01CHHD](../data/components/campagnolo-hs-01chhd.json) | 119 g | Complete Chorus threadless headset, 1-inch steerer, 24.5 mm stack | 30 |
-| [HS-21CH](../data/components/campagnolo-hs-21ch.json) | 106 g | Complete Chorus threaded headset, BC 1 inch × 24 tpi, 36.5 mm stack | 30 |
-| [HS-21AT](../data/components/campagnolo-hs-21at.json) | 109 g | Complete Athena threaded headset, BC 1 inch × 24 tpi, 36.5 mm stack | 31 |
-| [FC-31VL](../data/components/campagnolo-fc-31vl.json) | 650 g | 170 mm, 52/39T, crankset only | 31 |
-| [FC-11RA3](../data/components/campagnolo-fc-11ra3.json) | 735 g | 170 mm, 52/42/30T, crankset only | 31 |
-| [FC-21VL3](../data/components/campagnolo-fc-21vl3.json) | 740 g | 170 mm, 52/42/30T, crankset only | 31 |
-| [EC-29RECG](../data/components/campagnolo-ec-29recg.json) | 342 g | Complete Record nine-speed Ergopower pair, listed cables/casings included, brake-housing ferrules excluded | 30 |
-| [EC-29CHCG](../data/components/campagnolo-ec-29chcg.json) | 365 g | Complete Chorus nine-speed Ergopower pair, same published cable/casing and ferrule boundary | 30 |
-| [EC-19ATCG](../data/components/campagnolo-ec-19atcg.json) | 378 g | Complete Athena nine-speed Ergopower pair, same published cable/casing and ferrule boundary | 31 |
-| [EC-19VLCG](../data/components/campagnolo-ec-19vlcg.json) | 387 g | Complete Veloce nine-speed Ergopower pair, same published cable/casing and ferrule boundary | 31 |
+| Model                                                     | Weight | Reference configuration                                                                                            | Product PDF spread |
+| --------------------------------------------------------- | -----: | ------------------------------------------------------------------------------------------------------------------ | ------------------ |
+| [HS-01REHD](../data/components/campagnolo-hs-01rehd.json) |  110 g | Complete Record threadless headset, 1-inch steerer, 24.5 mm stack; listed carbon cover and 7075-alloy fixing screw | 30                 |
+| [HS-01CHHD](../data/components/campagnolo-hs-01chhd.json) |  119 g | Complete Chorus threadless headset, 1-inch steerer, 24.5 mm stack                                                  | 30                 |
+| [HS-21CH](../data/components/campagnolo-hs-21ch.json)     |  106 g | Complete Chorus threaded headset, BC 1 inch × 24 tpi, 36.5 mm stack                                                | 30                 |
+| [HS-21AT](../data/components/campagnolo-hs-21at.json)     |  109 g | Complete Athena threaded headset, BC 1 inch × 24 tpi, 36.5 mm stack                                                | 31                 |
+| [FC-31VL](../data/components/campagnolo-fc-31vl.json)     |  650 g | 170 mm, 52/39T, crankset only                                                                                      | 31                 |
+| [FC-11RA3](../data/components/campagnolo-fc-11ra3.json)   |  735 g | 170 mm, 52/42/30T, crankset only                                                                                   | 31                 |
+| [FC-21VL3](../data/components/campagnolo-fc-21vl3.json)   |  740 g | 170 mm, 52/42/30T, crankset only                                                                                   | 31                 |
+| [EC-29RECG](../data/components/campagnolo-ec-29recg.json) |  342 g | Complete Record nine-speed Ergopower pair, listed cables/casings included, brake-housing ferrules excluded         | 30                 |
+| [EC-29CHCG](../data/components/campagnolo-ec-29chcg.json) |  365 g | Complete Chorus nine-speed Ergopower pair, same published cable/casing and ferrule boundary                        | 30                 |
+| [EC-19ATCG](../data/components/campagnolo-ec-19atcg.json) |  378 g | Complete Athena nine-speed Ergopower pair, same published cable/casing and ferrule boundary                        | 31                 |
+| [EC-19VLCG](../data/components/campagnolo-ec-19vlcg.json) |  387 g | Complete Veloce nine-speed Ergopower pair, same published cable/casing and ferrule boundary                        | 31                 |
 
 ## Exact identities and assemblies
 

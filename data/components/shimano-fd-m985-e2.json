@@ -3,9 +3,7 @@
   "slug": "fd-m985-e2",
   "name": "XTR double direct-mount front derailleur without BB plate",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m980"
-  ],
+  "groupset_ids": ["shimano-xtr-m980"],
   "type": "front-derailleur",
   "model_number": "FD-M985-E2",
   "weight_g": 125,
@@ -47,14 +45,8 @@
     "maximum_chainring_teeth": 44,
     "chain_compatibility": "HG-X 10-speed",
     "cable_route": "Dual pull",
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
-    "available_chainlines_mm": [
-      46.8,
-      48.8
-    ],
+    "chainstay_angle_range_degrees": [66, 69],
+    "available_chainlines_mm": [46.8, 48.8],
     "chainline_reference_note": "46.8 mm with a 38T top chainring; 48.8 mm with 40–44T, following the 2014–2015 manufacturer column. The older 2012 table limits this E2 model to 38–40T and 12T front capacity."
   }
 }

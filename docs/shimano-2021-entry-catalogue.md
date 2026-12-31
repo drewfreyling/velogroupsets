@@ -6,35 +6,35 @@ This pass adds **30 component records**, **27 missing specification fields acros
 
 ## Inventory coverage
 
-| Existing offering | Before | After | Manufacturer lineup |
-| --- | ---: | ---: | --- |
-| Alivio M3100 | 2 | 20 | Page 29 |
-| Acera M3000 | 3 | 22 | Page 31, Acera nine-speed |
-| Altus M2000 | 3 | 22 | Page 33 |
-| Acera M360 | 2 | 18 | Page 37, Acera/Altus eight/seven-speed |
-| Altus M310 | 2 | 19 | Pages 37–40, Acera/Altus eight/seven-speed |
+| Existing offering | Before | After | Manufacturer lineup                        |
+| ----------------- | -----: | ----: | ------------------------------------------ |
+| Alivio M3100      |      2 |    20 | Page 29                                    |
+| Acera M3000       |      3 |    22 | Page 31, Acera nine-speed                  |
+| Altus M2000       |      3 |    22 | Page 33                                    |
+| Acera M360        |      2 |    18 | Page 37, Acera/Altus eight/seven-speed     |
+| Altus M310        |      2 |    19 | Pages 37–40, Acera/Altus eight/seven-speed |
 
 Memberships describe the **2021 published offering**, including the manufacturer's shared component choices. They do not establish that every component existed in the groupset's original start year. No start years are changed. Shared components retain a single record with multiple sourced memberships. The combined Acera/Altus eight/seven-speed lineup supplies the shared inventory for those existing offerings; exact-model descriptions distinguish their components.
 
 ## New components
 
-| Type | Models | Specification pages |
-| --- | --- | --- |
-| Front derailleurs | FD-M3120-D, FD-M3120-E, FD-M3120-M | 30 |
-| Front derailleurs | FD-M2020-TS, FD-M371 | 35 |
-| Front derailleurs | FD-M313, FD-M315-TS, FD-TY710-2-TS3 | 40 |
-| Cranksets | FC-MT210-3, FC-MT210-2, FC-MT210-B2 | 55 |
-| Cranksets | FC-MT101, FC-MT101-2, FC-MT101-B2 | 56 |
-| Cranksets | FC-M371 | 36 |
-| Cranksets | FC-M315-2, FC-M315-B2 | 41 |
-| Shifter pairs | SL-M3100 | 30 |
-| Shifter pairs | SL-M3000 | 32 |
-| Combined control pair | ST-M310-L2 / ST-M310-8R2, in one ST-M310 record | 39 |
-| Bottom brackets | BB-UN300, BB-UN101 | 36, 41 |
-| Bottom brackets | BB-MT500 | 55 |
-| Front/rear hubs | HB-M3050, FH-M3050 | 32 |
-| Cassettes | CS-HG200-9, CS-HG201-9 | 57, 56 |
-| Cassettes | CS-HG51-8, CS-HG41-8, CS-HG31-8 | 42 |
+| Type                  | Models                                          | Specification pages |
+| --------------------- | ----------------------------------------------- | ------------------- |
+| Front derailleurs     | FD-M3120-D, FD-M3120-E, FD-M3120-M              | 30                  |
+| Front derailleurs     | FD-M2020-TS, FD-M371                            | 35                  |
+| Front derailleurs     | FD-M313, FD-M315-TS, FD-TY710-2-TS3             | 40                  |
+| Cranksets             | FC-MT210-3, FC-MT210-2, FC-MT210-B2             | 55                  |
+| Cranksets             | FC-MT101, FC-MT101-2, FC-MT101-B2               | 56                  |
+| Cranksets             | FC-M371                                         | 36                  |
+| Cranksets             | FC-M315-2, FC-M315-B2                           | 41                  |
+| Shifter pairs         | SL-M3100                                        | 30                  |
+| Shifter pairs         | SL-M3000                                        | 32                  |
+| Combined control pair | ST-M310-L2 / ST-M310-8R2, in one ST-M310 record | 39                  |
+| Bottom brackets       | BB-UN300, BB-UN101                              | 36, 41              |
+| Bottom brackets       | BB-MT500                                        | 55                  |
+| Front/rear hubs       | HB-M3050, FH-M3050                              | 32                  |
+| Cassettes             | CS-HG200-9, CS-HG201-9                          | 57, 56              |
+| Cassettes             | CS-HG51-8, CS-HG41-8, CS-HG31-8                 | 42                  |
 
 Each new record links to its exact page in the manufacturer PDF as its technical reference and retains separate lineup citations. All new weights remain explicitly unknown: this publication does not provide a qualifying mass for these imported models.
 
@@ -48,18 +48,18 @@ BB-UN300 and BB-UN101 retain their different aluminum/resin adapter materials an
 
 ## Existing specifications filled
 
-| Model | Added information | Page |
-| --- | --- | --- |
-| FD-M3100 | 50 mm chainline, side swing, exact M reference, documented 40/30/22T combination | 30 |
-| FD-M3000 | Top swing, exact TS6 reference, stainless-steel adjustment bolts | 32 |
-| FD-M370 | Clamp mount, top swing, dual pull, 48T maximum and explicit 44T/48T options | 35 |
-| FD-M310 | Top swing | 40 |
-| RD-M310 | 13T guide pulley, 15T tension pulley, top-normal action | 42 |
-| RD-M360 | 13T guide/tension pulleys, top-normal action | 42 |
-| RD-M3100 | SHADOW construction and cable adjuster | 30 |
-| RD-M2000 | SHADOW construction, cable adjuster and B-tension spring | 36 |
-| RD-M370 | Double Servo-panta construction and Wide Link | 36 |
-| CS-HG400-9 | Explicit exclusion of its 11–25T and 11–28T configurations from RD-M3100 use | 56 |
+| Model      | Added information                                                                | Page |
+| ---------- | -------------------------------------------------------------------------------- | ---- |
+| FD-M3100   | 50 mm chainline, side swing, exact M reference, documented 40/30/22T combination | 30   |
+| FD-M3000   | Top swing, exact TS6 reference, stainless-steel adjustment bolts                 | 32   |
+| FD-M370    | Clamp mount, top swing, dual pull, 48T maximum and explicit 44T/48T options      | 35   |
+| FD-M310    | Top swing                                                                        | 40   |
+| RD-M310    | 13T guide pulley, 15T tension pulley, top-normal action                          | 42   |
+| RD-M360    | 13T guide/tension pulleys, top-normal action                                     | 42   |
+| RD-M3100   | SHADOW construction and cable adjuster                                           | 30   |
+| RD-M2000   | SHADOW construction, cable adjuster and B-tension spring                         | 36   |
+| RD-M370    | Double Servo-panta construction and Wide Link                                    | 36   |
+| CS-HG400-9 | Explicit exclusion of its 11–25T and 11–28T configurations from RD-M3100 use     | 56   |
 
 The four existing pedal models PD-M520, PD-M505, PD-M324 and PD-ME700 gain only the memberships actually listed on pages 29, 31, 33 and 37. CS-HG400-9 gains the Alivio/Acera nine-speed memberships. SM-BB52 and BB-MT500-PA gain the explicit Acera nine-speed membership. Their established weights and reference configurations are preserved.
 

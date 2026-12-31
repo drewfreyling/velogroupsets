@@ -3,9 +3,7 @@
   "slug": "rd-m390",
   "name": "Acera rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-acera-m390"
-  ],
+  "groupset_ids": ["shimano-acera-m390"],
   "type": "rear-derailleur",
   "model_number": "RD-M390",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "rd-r9150",
   "name": "Dura-Ace rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-di2-r9150"
-  ],
+  "groupset_ids": ["shimano-dura-ace-di2-r9150"],
   "type": "rear-derailleur",
   "model_number": "RD-R9150",
   "weight_g": 197,

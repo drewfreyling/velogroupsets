@@ -3,9 +3,7 @@
   "slug": "3500",
   "name": "Nuovo Gran Sport rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-nuovo-gran-sport"
-  ],
+  "groupset_ids": ["campagnolo-nuovo-gran-sport"],
   "type": "rear-derailleur",
   "model_number": "3500",
   "weight_g": 220,

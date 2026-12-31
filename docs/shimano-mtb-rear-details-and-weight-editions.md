@@ -4,19 +4,19 @@ Reviewed on **25 December 2026** from Shimano's original manufacturer tables. Th
 
 ## Specification additions
 
-| Existing record | Minimum largest sprocket | Cage-plate material, outer / inner | Pulley bearing entries added | Entries added |
-| --- | --- | --- | --- | --- |
-| [RD-M9100-GS](../data/components/shimano-rd-m9100-gs.json) | 45T | Carbon / aluminum | Sealed, both pulleys | 5 |
-| [RD-M9100-SGS](../data/components/shimano-rd-m9100-sgs.json) | 51T | Carbon / aluminum | Sealed, both pulleys | 5 |
-| [RD-M9120-SGS](../data/components/shimano-rd-m9120-sgs.json) | 45T | Carbon / aluminum | Sealed, both pulleys | 6 |
-| [RD-M8100-GS](../data/components/shimano-rd-m8100-gs.json) | 45T | Aluminum / aluminum | Sealed, both pulleys | 8 |
-| [RD-M8100-SGS](../data/components/shimano-rd-m8100-sgs.json) | 51T | Aluminum / aluminum | Sealed, both pulleys | 5 |
-| [RD-M8120-SGS](../data/components/shimano-rd-m8120-sgs.json) | 45T | Aluminum / aluminum | Sealed, both pulleys | 6 |
-| [RD-M7100-SGS](../data/components/shimano-rd-m7100-sgs.json) | 51T | Steel / aluminum | Not added: source dashes | 3 |
-| [RD-M7120-SGS](../data/components/shimano-rd-m7120-sgs.json) | 45T | Aluminum / steel | Not added: source dashes | 4 |
-| [RD-M6100-SGS](../data/components/shimano-rd-m6100-sgs.json) | 51T, already recorded | Steel / steel | Not added: source dashes | 1 |
-| [RD-M5100-SGS](../data/components/shimano-rd-m5100-sgs.json) | 51T, already recorded | Steel / steel | Not added: source dashes | 3 |
-| [RD-M8000-SGS](../data/components/shimano-rd-m8000-sgs.json) | 40T | Aluminum / aluminum | Sealed, both pulleys | 10 |
+| Existing record                                              | Minimum largest sprocket | Cage-plate material, outer / inner | Pulley bearing entries added | Entries added |
+| ------------------------------------------------------------ | ------------------------ | ---------------------------------- | ---------------------------- | ------------- |
+| [RD-M9100-GS](../data/components/shimano-rd-m9100-gs.json)   | 45T                      | Carbon / aluminum                  | Sealed, both pulleys         | 5             |
+| [RD-M9100-SGS](../data/components/shimano-rd-m9100-sgs.json) | 51T                      | Carbon / aluminum                  | Sealed, both pulleys         | 5             |
+| [RD-M9120-SGS](../data/components/shimano-rd-m9120-sgs.json) | 45T                      | Carbon / aluminum                  | Sealed, both pulleys         | 6             |
+| [RD-M8100-GS](../data/components/shimano-rd-m8100-gs.json)   | 45T                      | Aluminum / aluminum                | Sealed, both pulleys         | 8             |
+| [RD-M8100-SGS](../data/components/shimano-rd-m8100-sgs.json) | 51T                      | Aluminum / aluminum                | Sealed, both pulleys         | 5             |
+| [RD-M8120-SGS](../data/components/shimano-rd-m8120-sgs.json) | 45T                      | Aluminum / aluminum                | Sealed, both pulleys         | 6             |
+| [RD-M7100-SGS](../data/components/shimano-rd-m7100-sgs.json) | 51T                      | Steel / aluminum                   | Not added: source dashes     | 3             |
+| [RD-M7120-SGS](../data/components/shimano-rd-m7120-sgs.json) | 45T                      | Aluminum / steel                   | Not added: source dashes     | 4             |
+| [RD-M6100-SGS](../data/components/shimano-rd-m6100-sgs.json) | 51T, already recorded    | Steel / steel                      | Not added: source dashes     | 1             |
+| [RD-M5100-SGS](../data/components/shimano-rd-m5100-sgs.json) | 51T, already recorded    | Steel / steel                      | Not added: source dashes     | 3             |
+| [RD-M8000-SGS](../data/components/shimano-rd-m8000-sgs.json) | 40T                      | Aluminum / aluminum                | Sealed, both pulleys         | 10            |
 
 The **2025–2026 specification handbook v3.5, dated 15 April 2026**, supplies exact columns on [PDF p. 29 / printed p. 26](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=29) for XTR M9100/M9120 and XT M8100/M8120, and [PDF p. 30 / printed p. 27](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=30) for SLX M7100/M7120, Deore M6100/M5100 and XT M8000.
 
@@ -30,11 +30,11 @@ The **Outer plate** and **Inner plate** rows supply cage materials. SLX's two mo
 
 ## Newer dated weight figures
 
-| Existing model and configuration | Selected 15 April 2026 figure | Older 2021 dealer figure | Manufacturer evidence |
-| --- | --- | --- | --- |
-| RD-M8120-SGS, 2×12-speed SGS | **287 g** | 290 g | 2025–2026 PDF p. 29; [2021 PDF p. 239](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=239) |
-| RD-M7100-SGS, twelve-speed SGS with pulley-cage bumper | **313 g** | 316 g, also with bumper | 2025–2026 PDF p. 30; [2021 PDF p. 240](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=240) |
-| RD-M7120-SGS, 2×12-speed SGS | **307 g** | 322 g | 2025–2026 PDF p. 30; 2021 PDF p. 240 |
+| Existing model and configuration                       | Selected 15 April 2026 figure | Older 2021 dealer figure | Manufacturer evidence                                                                                                                                  |
+| ------------------------------------------------------ | ----------------------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| RD-M8120-SGS, 2×12-speed SGS                           | **287 g**                     | 290 g                    | 2025–2026 PDF p. 29; [2021 PDF p. 239](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=239) |
+| RD-M7100-SGS, twelve-speed SGS with pulley-cage bumper | **313 g**                     | 316 g, also with bumper  | 2025–2026 PDF p. 30; [2021 PDF p. 240](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=240) |
+| RD-M7120-SGS, 2×12-speed SGS                           | **307 g**                     | 322 g                    | 2025–2026 PDF p. 30; 2021 PDF p. 240                                                                                                                   |
 
 Both publications name the same exact model/cage configurations. The newest dated manufacturer's **Average weight** figure is selected under the [weight-edition rule](weights-guidelines.md), with the older value and publication edition retained in each `weight_description` and its source citation preserved. No difference is treated as a hardware deduction or transferred between GS/SGS or single/double models.
 

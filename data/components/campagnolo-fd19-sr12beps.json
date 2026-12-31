@@ -3,9 +3,7 @@
   "slug": "fd19-sr12beps",
   "name": "Super Record EPS front derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-super-record-eps-12-speed"
-  ],
+  "groupset_ids": ["campagnolo-super-record-eps-12-speed"],
   "type": "front-derailleur",
   "model_number": "FD19-SR12BEPS",
   "weight_g": 132,

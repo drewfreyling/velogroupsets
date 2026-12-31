@@ -2,16 +2,16 @@
 
 Reviewed on **24 December 2026** against the original manufacturer specification tables. This pass fills **134 missing specification entries across eight existing Shimano hub records**, using established fields and unchanged schemas.
 
-| Model | Entries filled | Existing without-QR weight, unchanged | Specification PDF/printed page |
-| --- | ---: | ---: | ---: |
-| [HB-M965](../data/components/shimano-hb-m965.json) | 16 | 150 g | 76 |
-| [HB-M765](../data/components/shimano-hb-m765.json) | 16 | 180 g | 76 |
-| [HB-M600](../data/components/shimano-hb-m600.json) | 15 | 201 g | 77 |
-| [HB-M585](../data/components/shimano-hb-m585.json) | 15 | 201 g | 77 |
-| [HB-M535](../data/components/shimano-hb-m535.json) | 16 | 200 g | 77 |
-| [FH-M585](../data/components/shimano-fh-m585.json) | 18 | 389 g | 69 |
-| [FH-M535](../data/components/shimano-fh-m535.json) | 19 | 390 g | 69 |
-| [FH-M530](../data/components/shimano-fh-m530.json) | 19 | 380 g | 65 |
+| Model                                              | Entries filled | Existing without-QR weight, unchanged | Specification PDF/printed page |
+| -------------------------------------------------- | -------------: | ------------------------------------: | -----------------------------: |
+| [HB-M965](../data/components/shimano-hb-m965.json) |             16 |                                 150 g |                             76 |
+| [HB-M765](../data/components/shimano-hb-m765.json) |             16 |                                 180 g |                             76 |
+| [HB-M600](../data/components/shimano-hb-m600.json) |             15 |                                 201 g |                             77 |
+| [HB-M585](../data/components/shimano-hb-m585.json) |             15 |                                 201 g |                             77 |
+| [HB-M535](../data/components/shimano-hb-m535.json) |             16 |                                 200 g |                             77 |
+| [FH-M585](../data/components/shimano-fh-m585.json) |             18 |                                 389 g |                             69 |
+| [FH-M535](../data/components/shimano-fh-m535.json) |             19 |                                 390 g |                             69 |
+| [FH-M530](../data/components/shimano-fh-m530.json) |             19 |                                 380 g |                             65 |
 
 ## Exact manufacturer columns
 

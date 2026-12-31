@@ -3,9 +3,7 @@
   "slug": "fd-a450",
   "name": "Exage Sport original front-SIS derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-sport"
-  ],
+  "groupset_ids": ["shimano-exage-sport"],
   "type": "front-derailleur",
   "model_number": "FD-A450",
   "weight_g": null,

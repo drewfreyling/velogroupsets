@@ -3,9 +3,7 @@
   "slug": "sl-m6000",
   "name": "SL-M6000 control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m6000"
-  ],
+  "groupset_ids": ["shimano-deore-m6000"],
   "type": "shifters",
   "model_number": "SL-M6000",
   "weight_g": null,
@@ -29,20 +27,14 @@
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "front_speeds": [
-      2,
-      3
-    ],
+    "front_speeds": [2, 3],
     "rear_speeds": 10,
     "control_type": "RAPIDFIRE PLUS",
     "mounting_system": "Band clamp",
     "bracket_material": "Aluminum",
     "shift_outer_casing_lever": "OT-SP41",
     "shift_main_lever_material": "Steel+GFRP",
-    "optical_gear_display_options": [
-      "With",
-      "Without"
-    ],
+    "optical_gear_display_options": ["With", "Without"],
     "shift_release_lever_material": "Steel+GFRP",
     "shift_cable_adjustable": true,
     "clamp_bolt_material": "Stainless steel",

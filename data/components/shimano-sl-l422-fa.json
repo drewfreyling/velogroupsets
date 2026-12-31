@@ -3,9 +3,7 @@
   "slug": "sl-l422-fa",
   "name": "Light Action braze-on a downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-light-action"
-  ],
+  "groupset_ids": ["shimano-light-action"],
   "type": "shifters",
   "model_number": "SL-L422-FA",
   "weight_g": null,

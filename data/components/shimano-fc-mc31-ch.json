@@ -3,9 +3,7 @@
   "slug": "fc-mc31-ch",
   "name": "STX Special Edition crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-special-edition-mc31"
-  ],
+  "groupset_ids": ["shimano-stx-special-edition-mc31"],
   "type": "crankset",
   "model_number": "FC-MC31-CH",
   "weight_g": 780,
@@ -39,20 +37,10 @@
   ],
   "specifications": {
     "finish": "Chromica",
-    "bolt_circle_diameters_mm": [
-      95,
-      58
-    ],
+    "bolt_circle_diameters_mm": [95, 58],
     "crank_length_mm": 170,
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
-    "chainrings_teeth": [
-      42,
-      34,
-      24
-    ],
+    "available_crank_lengths_mm": [170, 175],
+    "chainrings_teeth": [42, 34, 24],
     "front_speeds": 3,
     "includes_bottom_bracket": false
   }

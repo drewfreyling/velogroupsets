@@ -3,9 +3,7 @@
   "slug": "sl-m8000-b-i",
   "name": "Deore XT I-spec B shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8000"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8000"],
   "type": "shifters",
   "model_number": "SL-M8000-B-I",
   "weight_g": 224,
@@ -30,10 +28,7 @@
   "specifications": {
     "weight_basis": "Pair",
     "rear_speeds": 11,
-    "available_front_speeds": [
-      2,
-      3
-    ],
+    "available_front_speeds": [2, 3],
     "mounting_system": "I-spec B"
   }
 }

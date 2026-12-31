@@ -3,9 +3,7 @@
   "slug": "st-m530",
   "name": "Deore 3×9 combined shift/brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m530"
-  ],
+  "groupset_ids": ["shimano-deore-m530"],
   "type": "shifters",
   "model_number": "ST-M530",
   "weight_g": 450,

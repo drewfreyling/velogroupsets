@@ -6,12 +6,12 @@ The original [2026 manufacturer catalogue](https://www.microshift.com/wp-content
 
 The left-hand tables on printed pages 49 and 51 separately list short-reach right controls at **230 g**, short-reach double left controls at **226 g** and short-reach triple left controls at **226 g**.
 
-| Range and configuration | Exact short-reach left/right models | Calculated pair weight |
-| --- | --- | ---: |
-| R8, 2×8 | [SB-R482(S)-L-BK / SB-R480(S)-R-BK](../data/components/microshift-sb-r482-short-reach.json) | 226 + 230 = 456 g |
-| R8, 3×8 | [SB-R483(S)-L-BK / SB-R480(S)-R-BK](../data/components/microshift-sb-r483-short-reach.json) | 226 + 230 = 456 g |
-| R9, 2×9 | [SB-R492(S)-L-BK / SB-R490(S)-R-BK](../data/components/microshift-sb-r492-short-reach.json) | 226 + 230 = 456 g |
-| R9, 3×9 | [SB-R493(S)-L-BK / SB-R490(S)-R-BK](../data/components/microshift-sb-r493-short-reach.json) | 226 + 230 = 456 g |
+| Range and configuration | Exact short-reach left/right models                                                         | Calculated pair weight |
+| ----------------------- | ------------------------------------------------------------------------------------------- | ---------------------: |
+| R8, 2×8                 | [SB-R482(S)-L-BK / SB-R480(S)-R-BK](../data/components/microshift-sb-r482-short-reach.json) |      226 + 230 = 456 g |
+| R8, 3×8                 | [SB-R483(S)-L-BK / SB-R480(S)-R-BK](../data/components/microshift-sb-r483-short-reach.json) |      226 + 230 = 456 g |
+| R9, 2×9                 | [SB-R492(S)-L-BK / SB-R490(S)-R-BK](../data/components/microshift-sb-r492-short-reach.json) |      226 + 230 = 456 g |
+| R9, 3×9                 | [SB-R493(S)-L-BK / SB-R490(S)-R-BK](../data/components/microshift-sb-r493-short-reach.json) |      226 + 230 = 456 g |
 
 Each reference includes both complete shift/brake lever units. It follows the [manufacturer-side calculation rule](weights-guidelines.md#shifters), retaining both exact side codes, individual weights, addition method, pair basis, reach version and actual front/rear speed counts. The triple left unit uses its own R483/R493 code with the R480/R490 right unit. No short-reach side is mixed with a standard-reach side, and the lighter brake-only left lever from the separate 1× combinations is not substituted.
 

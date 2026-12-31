@@ -6,13 +6,13 @@ This targeted pass adds **five components** and enriches **six existing componen
 
 ## New triple assemblies
 
-| Model/reference | Range | Source and facts |
-| --- | --- | --- |
-| FD-4403 | Tiagra 4400 | PDF/printed 86: triple, 22T front capacity, 10T top/middle minimum, 45 mm chainline |
-| FD-3303 | Sora 3300 | PDF/printed 98: triple, 22T front capacity, 10T top/middle minimum, 45 mm chainline |
-| FC-4403 | Tiagra 4400 | PDF/printed 88: 52/42/30T, 165/170/175 mm arms, 130/74 mm bolt circles |
-| FC-3303 | Sora 3300 | PDF/printed 67: exact triple ring diagram and 52/42/30T parts rows, 130/74 mm bolt circles; named Sora membership also on page 93 |
-| ST-3303 / ST-3300 | Sora 3300 | PDF/printed 93: explicitly named left triple ST-3303 and right eight-speed ST-3300 controls |
+| Model/reference   | Range       | Source and facts                                                                                                                  |
+| ----------------- | ----------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| FD-4403           | Tiagra 4400 | PDF/printed 86: triple, 22T front capacity, 10T top/middle minimum, 45 mm chainline                                               |
+| FD-3303           | Sora 3300   | PDF/printed 98: triple, 22T front capacity, 10T top/middle minimum, 45 mm chainline                                               |
+| FC-4403           | Tiagra 4400 | PDF/printed 88: 52/42/30T, 165/170/175 mm arms, 130/74 mm bolt circles                                                            |
+| FC-3303           | Sora 3300   | PDF/printed 67: exact triple ring diagram and 52/42/30T parts rows, 130/74 mm bolt circles; named Sora membership also on page 93 |
+| ST-3303 / ST-3300 | Sora 3300   | PDF/printed 93: explicitly named left triple ST-3303 and right eight-speed ST-3300 controls                                       |
 
 Both new front-derailleur sheets explicitly list **band and braze-on options**, with **28.6 and 31.8 mm** band sizes. Those are available mount configurations, not an actual weighed clamp reference. Their weights stay null; neither a mount nor a band size is arbitrarily selected to justify a mass.
 

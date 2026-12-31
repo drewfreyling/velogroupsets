@@ -3,9 +3,7 @@
   "slug": "cs-r9200-12",
   "name": "Dura-Ace cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-di2-r9200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-di2-r9200"],
   "type": "cassette",
   "model_number": "CS-R9200-12",
   "weight_g": 223,
@@ -41,19 +39,6 @@
     "lockring_material": "Aluminum",
     "titanium_sprocket_count": 5,
     "aluminum_spider_count": 2,
-    "sprockets_teeth": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      19,
-      21,
-      24,
-      27,
-      30
-    ]
+    "sprockets_teeth": [11, 12, 13, 14, 15, 16, 17, 19, 21, 24, 27, 30]
   }
 }

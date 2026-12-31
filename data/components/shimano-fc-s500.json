@@ -1,0 +1,51 @@
+{
+  "id": "shimano-fc-s500",
+  "slug": "fc-s500",
+  "name": "Alfine single crankset with chain guard",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-alfine-8-speed", "shimano-alfine-11-speed"],
+  "type": "crankset",
+  "model_number": "FC-S500",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for a crankset-only FC-S500, 170 mm / 45T reference, excluding the SM-FC4500 bottom bracket. The original 39T alternative and single/double chain-guard configurations are retained as options, not separate model identities. The line-up bundles the FC-S500 with a BB unit; a complete-bundle weight is not substituted for crankset-only mass and no BB deduction is estimated.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=133",
+    "title": "Shimano 2011 specification handbook, page 133 dated 1 February 2010: FC-S500 / FC-S400, 170 mm, single 45T / 39T options, single/double guards and chainlines, SM-FC4500 / BB-ES25; BL-S500 / BL-S502 and two-piston BR-S501 mineral-oil brake equipment"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=133",
+      "title": "Shimano 2011 specification handbook, page 133 dated 1 February 2010: FC-S500 / FC-S400, 170 mm, single 45T / 39T options, single/double guards and chainlines, SM-FC4500 / BB-ES25; BL-S500 / BL-S502 and two-piston BR-S501 mineral-oil brake equipment"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=168",
+      "title": "Shimano 2008 specification handbook, page 168 dated 12 February 2007: FC-S500 with included SM-FC4500, FC-S400 with BB-ES25, 170 mm, single 45T / 39T options, guard-dependent chainlines; BL-S500 / BL-S502 and BR-S500 hydraulic equipment"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2007_LINE-UP_CHART.pdf#page=27",
+      "title": "Shimano 2006–2007 line-up, explicitly updated 20 February 2006, PDF p. 27 / printed p. 26: new ALFINE SG-S500 internal-gear hub, SL-S500, FC-S500, BL/BR-S500, DH-S500 and CN-HG53; separate single-sprocket and chain-tensioner assemblies"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_LINE-UP_CHART.pdf#page=30",
+      "title": "Shimano 2011 line-up, explicitly updated 1 February 2010, PDF p. 30 / printed p. 29: new eleven-speed SG-S700 / SL-S700 and eight-speed SG-S501 / SL-S500 paths; shared FC-S500 / FC-S400, BL-S500 / BL-S502, BR-S501, DH-S501, CN-HG53 and PD-A530"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "chainring_count": 1,
+    "crank_length_mm": 170,
+    "chainrings_teeth": [45],
+    "available_crank_lengths_mm": [170],
+    "available_chainring_combinations": ["45T", "39T"],
+    "includes_bottom_bracket": false,
+    "includes_chain_guard": true,
+    "chainline_mm": 42.7,
+    "crankset_construction": "2-piece",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Anodized aluminum",
+    "compatible_bottom_brackets": ["SM-FC4500"],
+    "compatible_chain": "Super Narrow HG for 9-speed with CS-S500; HG with SM-GEAR",
+    "specification_reference_note": "Single-chain-guard reference: 42.7 mm chainline; the factory double-chain-guard option uses 49.2 mm. A double guard is not a second chainring. The separate 39T option shares this model record. Chain-width compatibility does not set the number of internal hub ratios."
+  }
+}

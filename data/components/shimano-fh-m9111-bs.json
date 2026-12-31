@@ -3,9 +3,7 @@
   "slug": "fh-m9111-bs",
   "name": "XTR 148 mm straight-pull Center Lock rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9100"
-  ],
+  "groupset_ids": ["shimano-xtr-m9100"],
   "type": "rear-hub",
   "model_number": "FH-M9111-BS",
   "weight_g": 241,
@@ -37,9 +35,7 @@
     "axle_type": "12 mm E-THRU",
     "rotor_mount": "Center Lock",
     "over_locknut_dimension_mm": 148,
-    "available_spoke_holes": [
-      28
-    ],
+    "available_spoke_holes": [28],
     "flange_distance_mm": 56,
     "dish_mm": 6.8,
     "flange_pitch_circle_diameter_left_mm": 45,
@@ -54,11 +50,7 @@
     "hub_shell_material": "Aluminum",
     "hub_shell_finish": "Anodized",
     "axle_material": "Aluminum",
-    "weight_exclusions": [
-      "Axle",
-      "Quick release",
-      "Lock ring"
-    ],
+    "weight_exclusions": ["Axle", "Quick release", "Lock ring"],
     "through_axle_diameter_mm": 12,
     "rear_speeds": 12,
     "ten_tooth_cog_compatible": true,

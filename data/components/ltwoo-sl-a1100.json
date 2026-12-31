@@ -3,9 +3,7 @@
   "slug": "sl-a1100",
   "name": "SL-A1100 shift controls",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-a9"
-  ],
+  "groupset_ids": ["ltwoo-a9"],
   "type": "shifters",
   "model_number": "SL-A1100",
   "weight_g": 140,

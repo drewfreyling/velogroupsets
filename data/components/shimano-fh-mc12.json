@@ -3,10 +3,7 @@
   "slug": "fh-mc12",
   "name": "Alivio 7-speed rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc16",
-    "shimano-alivio-mc12"
-  ],
+  "groupset_ids": ["shimano-alivio-mc16", "shimano-alivio-mc12"],
   "type": "rear-hub",
   "model_number": "FH-MC12",
   "weight_g": null,
@@ -30,10 +27,7 @@
   ],
   "specifications": {
     "rear_speeds": 7,
-    "available_spoke_holes": [
-      32,
-      36
-    ]
+    "available_spoke_holes": [32, 36]
   },
   "weight_excludes_skewers": true
 }

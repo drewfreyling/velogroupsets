@@ -3,9 +3,7 @@
   "slug": "303-101",
   "name": "C-Record bottom bracket",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-c-record-180"
-  ],
+  "groupset_ids": ["campagnolo-c-record-180"],
   "type": "bottom-bracket",
   "model_number": "303/101",
   "weight_g": null,

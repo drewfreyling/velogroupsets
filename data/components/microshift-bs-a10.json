@@ -3,9 +3,7 @@
   "slug": "bs-a10",
   "name": "Bar end shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-r10"
-  ],
+  "groupset_ids": ["microshift-r10"],
   "type": "shifters",
   "model_number": "BS-A10",
   "weight_g": 140,

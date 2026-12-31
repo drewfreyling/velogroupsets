@@ -32,10 +32,10 @@ The existing mail configuration is adopted through the infrastructure workflow, 
 
 Create a Google OAuth **Web application** client and configure its consent screen. Use separate clients/secrets for staging and production where practical. Basic OpenID/email scopes do not require access to Google’s mail, files or contacts.
 
-| Environment | Exact authorised redirect URI |
-| --- | --- |
-| Staging | `https://staging.velogroupsets.com/api/auth/google/callback` |
-| Production | `https://velogroupsets.com/api/auth/google/callback` |
+| Environment | Exact authorised redirect URI                                |
+| ----------- | ------------------------------------------------------------ |
+| Staging     | `https://staging.velogroupsets.com/api/auth/google/callback` |
+| Production  | `https://velogroupsets.com/api/auth/google/callback`         |
 
 Configure the website’s real Terms and Privacy URLs on the consent screen. In Google’s testing mode, add the intended Google accounts as test users. Publish/configure the consent screen appropriately before opening public registration. The client secret belongs in GitHub/Worker secrets, never in a public environment variable, `.tfvars`, Git or chat.
 
@@ -57,20 +57,20 @@ The current rollout uses dashboard enrolment, including email verification and s
 
 Use the target GitHub environment (`staging` first). Existing infrastructure/backend/deployment credentials remain separate.
 
-| GitHub environment variable | Value |
-| --- | --- |
-| `PUBLIC_SITE_OPERATOR` | Actual operator name, published in the policies |
-| `PUBLIC_CONTACT_EMAIL` | Verified, monitored public contact address |
-| `CONTACT_READY` | `true` after inbox verification; otherwise `false`/unset |
-| `GOOGLE_CLIENT_ID` | OAuth client ID, not its secret |
-| `CSAM_SCANNING_CONFIRMED` | `true` only after dashboard enrolment and email verification |
-| `UPLOADS_ENABLED` | Keep `false`/unset until all setup and live acceptance checks are ready |
+| GitHub environment variable | Value                                                                   |
+| --------------------------- | ----------------------------------------------------------------------- |
+| `PUBLIC_SITE_OPERATOR`      | Actual operator name, published in the policies                         |
+| `PUBLIC_CONTACT_EMAIL`      | Verified, monitored public contact address                              |
+| `CONTACT_READY`             | `true` after inbox verification; otherwise `false`/unset                |
+| `GOOGLE_CLIENT_ID`          | OAuth client ID, not its secret                                         |
+| `CSAM_SCANNING_CONFIRMED`   | `true` only after dashboard enrolment and email verification            |
+| `UPLOADS_ENABLED`           | Keep `false`/unset until all setup and live acceptance checks are ready |
 
-| GitHub environment secret | Purpose |
-| --- | --- |
-| `GOOGLE_CLIENT_SECRET` | Server-side Google code exchange |
-| `TURNSTILE_SECRET` | Backend verification for the existing widget |
-| `MODERATOR_GOOGLE_SUBS` | Comma-separated verified Google subject IDs, matched case-sensitively |
+| GitHub environment secret | Purpose                                                                                            |
+| ------------------------- | -------------------------------------------------------------------------------------------------- |
+| `GOOGLE_CLIENT_SECRET`    | Server-side Google code exchange                                                                   |
+| `TURNSTILE_SECRET`        | Backend verification for the existing widget                                                       |
+| `MODERATOR_GOOGLE_SUBS`   | Comma-separated verified Google subject IDs, matched case-sensitively                              |
 | `PHOTO_CACHE_PURGE_TOKEN` | Dedicated Cloudflare token with **Zone → Cache Purge → Purge**, scoped only to `velogroupsets.com` |
 
 Before upgrading, confirm each approved moderator's identity independently and look up their existing `users.google_sub` by internal user ID in the private D1 console. Set `MODERATOR_GOOGLE_SUBS` in the target GitHub environment and redeploy. Preserve IDs as strings, including leading zeros. Have newly approved moderators sign in again. Email is contact and display data only. The old `MODERATOR_EMAILS` secret grants no access and can be retired after rollout. An empty or malformed list denies moderation and prevents upload activation. To revoke all grants, disable uploads and redeploy with the list cleared.
@@ -121,27 +121,27 @@ Node integration tests use real local D1, R2 and Images bindings (Sharp-based of
 
 ## Routes and data
 
-| Route | Access and purpose |
-| --- | --- |
-| `GET /api/community/config` | Public availability, limits, public policy/widget details |
-| `GET /api/session` | Current user summary and CSRF token; no-store |
-| `POST /api/auth/google/start` | Current active acceptance, Turnstile, PKCE/state setup |
-| `GET /api/auth/google/callback` | Verified Google exchange, consent record and session |
-| `POST /api/auth/logout` | Authenticated, CSRF-protected session revocation |
-| `POST /api/uploads` | Authenticated, current licence, Turnstile and quotas |
-| `GET /api/account/photos` | Owner’s most recent 50 submissions; private internal review notes are excluded |
-| `GET /api/components/:id/photos` | Up to 24 approved public records, with cursor pagination |
-| `GET/HEAD /api/photos/:id/file` | Approved-only, state-checked image proxy through the scanned CDN |
-| `GET/HEAD /api/photos/:id/preview` | Owner/moderator-only sanitised pending preview |
-| `DELETE /api/photos/:id` | Owner removal; preserves any justified private evidence hold |
-| `POST /api/photos/:id/reports` | Anonymous Turnstile-protected private report |
-| `GET /api/moderation` | Moderator-only oldest pending/blocked photos and unresolved reports |
-| `POST /api/moderation/photos/:id/approve` | Moderated publication and cache priming; no claim of a scanner clean verdict |
-| `POST /api/moderation/photos/:id/reject` | Private submission rejection |
-| `POST /api/moderation/photos/:id/remove` | Immediate hiding, public-object deletion and cache purge |
-| `POST /api/moderation/photos/:id/hold` | Preserve privately, hide and remove public copies |
-| `POST /api/moderation/reports/:id/resolve` | Private case resolution |
-| `POST /api/moderation/users/:id/disable` | Disable an account and revoke sessions; approved photos are handled separately |
+| Route                                      | Access and purpose                                                             |
+| ------------------------------------------ | ------------------------------------------------------------------------------ |
+| `GET /api/community/config`                | Public availability, limits, public policy/widget details                      |
+| `GET /api/session`                         | Current user summary and CSRF token; no-store                                  |
+| `POST /api/auth/google/start`              | Current active acceptance, Turnstile, PKCE/state setup                         |
+| `GET /api/auth/google/callback`            | Verified Google exchange, consent record and session                           |
+| `POST /api/auth/logout`                    | Authenticated, CSRF-protected session revocation                               |
+| `POST /api/uploads`                        | Authenticated, current licence, Turnstile and quotas                           |
+| `GET /api/account/photos`                  | Owner’s most recent 50 submissions; private internal review notes are excluded |
+| `GET /api/components/:id/photos`           | Up to 24 approved public records, with cursor pagination                       |
+| `GET/HEAD /api/photos/:id/file`            | Approved-only, state-checked image proxy through the scanned CDN               |
+| `GET/HEAD /api/photos/:id/preview`         | Owner/moderator-only sanitised pending preview                                 |
+| `DELETE /api/photos/:id`                   | Owner removal; preserves any justified private evidence hold                   |
+| `POST /api/photos/:id/reports`             | Anonymous Turnstile-protected private report                                   |
+| `GET /api/moderation`                      | Moderator-only oldest pending/blocked photos and unresolved reports            |
+| `POST /api/moderation/photos/:id/approve`  | Moderated publication and cache priming; no claim of a scanner clean verdict   |
+| `POST /api/moderation/photos/:id/reject`   | Private submission rejection                                                   |
+| `POST /api/moderation/photos/:id/remove`   | Immediate hiding, public-object deletion and cache purge                       |
+| `POST /api/moderation/photos/:id/hold`     | Preserve privately, hide and remove public copies                              |
+| `POST /api/moderation/reports/:id/resolve` | Private case resolution                                                        |
+| `POST /api/moderation/users/:id/disable`   | Disable an account and revoke sessions; approved photos are handled separately |
 
 All writes use parameterised SQL. Component IDs are checked against a generated allowlist shipped with the Worker; historical aliases resolve to the canonical component. Private/provider identifiers, cookies, original filenames, image bytes and report details are not logged or committed. The generated allowlist contains only curated public catalogue identifiers/URLs and is rebuilt before the app/Worker build.
 

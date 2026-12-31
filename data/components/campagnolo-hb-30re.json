@@ -3,10 +3,7 @@
   "slug": "hb-30re",
   "name": "Record front hub",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-8-speed",
-    "campagnolo-record-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-8-speed", "campagnolo-record-9-speed"],
   "type": "front-hub",
   "model_number": "HB-30RE",
   "weight_g": null,

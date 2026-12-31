@@ -3,9 +3,7 @@
   "slug": "hb-6120-r",
   "name": "600 large-flange rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-original"
-  ],
+  "groupset_ids": ["shimano-600-original"],
   "type": "rear-hub",
   "model_number": "HB-6120",
   "weight_g": null,
@@ -29,14 +27,8 @@
   ],
   "specifications": {
     "flange": "Large",
-    "available_over_locknut_dimensions_mm": [
-      120,
-      126
-    ],
-    "available_rear_speeds": [
-      5,
-      6
-    ],
+    "available_over_locknut_dimensions_mm": [120, 126],
+    "available_rear_speeds": [5, 6],
     "spoke_holes": 36,
     "axle_type": "Quick release",
     "axle_configuration": "5-speed: 120 mm over-locknut dimension, M10 × 131 mm axle; 6-speed: 126 mm over-locknut dimension, M10 × 137 mm axle"

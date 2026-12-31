@@ -3,11 +3,7 @@
   "slug": "pd-m8120",
   "name": "Deore XT Trail SPD pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8100",
-    "shimano-deore-xt-di2-m8050",
-    "shimano-xtr-m9100"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8100", "shimano-deore-xt-di2-m8050", "shimano-xtr-m9100"],
   "type": "pedals",
   "model_number": "PD-M8120",
   "weight_g": 438,
@@ -58,9 +54,7 @@
     "sealed_mechanism": true,
     "cleat_retention_adjustable": true,
     "supplied_cleat_model": "SM-SH51",
-    "optional_cleat_models": [
-      "SM-SH56"
-    ],
+    "optional_cleat_models": ["SM-SH56"],
     "cartridge_axle": true,
     "stack_height_mm": 16.2,
     "pedal_center_mm": 55,

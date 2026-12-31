@@ -3,9 +3,7 @@
   "slug": "fd-m660",
   "name": "SLX front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m660"
-  ],
+  "groupset_ids": ["shimano-slx-m660"],
   "type": "front-derailleur",
   "model_number": "FD-M660",
   "weight_g": 155,
@@ -47,10 +45,7 @@
     "maximum_chainring_teeth": 44,
     "swing_type": "Top swing",
     "chain_compatibility": "HG 9-speed",
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
+    "chainstay_angle_range_degrees": [66, 69],
     "minimum_large_chainring_teeth": 44,
     "cage_material": "Steel",
     "bracket_material": "Aluminum",

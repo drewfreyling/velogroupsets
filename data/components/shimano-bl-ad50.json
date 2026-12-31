@@ -3,9 +3,7 @@
   "slug": "bl-ad50",
   "name": "Adamas AX dual-extension brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-adamas-ax"
-  ],
+  "groupset_ids": ["shimano-adamas-ax"],
   "type": "brake-levers",
   "model_number": "BL-AD50",
   "weight_g": null,

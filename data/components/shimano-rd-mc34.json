@@ -3,9 +3,7 @@
   "slug": "rd-mc34",
   "name": "STX MC34 7-speed rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-mc34"
-  ],
+  "groupset_ids": ["shimano-stx-mc34"],
   "type": "rear-derailleur",
   "model_number": "RD-MC34",
   "weight_g": null,

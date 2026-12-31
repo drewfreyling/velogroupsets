@@ -22,15 +22,7 @@
   },
   "specifications": {
     "rear_speeds": 7,
-    "sprockets_teeth": [
-      13,
-      14,
-      15,
-      17,
-      19,
-      21,
-      23
-    ],
+    "sprockets_teeth": [13, 14, 15, 17, 19, 21, 23],
     "sprocket_group": "I",
     "sprocket_range": "13–23T"
   },

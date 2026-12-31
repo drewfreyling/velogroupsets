@@ -3,9 +3,7 @@
   "slug": "cs-hg60-c-7-11-28",
   "name": "7-speed 11–28T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-mc30"
-  ],
+  "groupset_ids": ["shimano-stx-mc30"],
   "type": "cassette",
   "model_number": "CS-HG60-C",
   "weight_g": null,
@@ -26,14 +24,6 @@
     "rear_speeds": 7,
     "sprocket_range": "11–28T",
     "cassette_group": "ac",
-    "sprockets_teeth": [
-      11,
-      13,
-      15,
-      18,
-      21,
-      24,
-      28
-    ]
+    "sprockets_teeth": [11, 13, 15, 18, 21, 24, 28]
   }
 }

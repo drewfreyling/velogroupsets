@@ -3,10 +3,7 @@
   "slug": "fh-r050",
   "name": "Silent-clutch 7-speed rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-mc34",
-    "shimano-alivio-mc16"
-  ],
+  "groupset_ids": ["shimano-stx-mc34", "shimano-alivio-mc16"],
   "type": "rear-hub",
   "model_number": "FH-R050",
   "weight_g": null,
@@ -30,14 +27,8 @@
   ],
   "specifications": {
     "rear_speeds": 7,
-    "available_spoke_holes": [
-      32,
-      36
-    ],
-    "available_over_locknut_dimensions_mm": [
-      130,
-      135
-    ]
+    "available_spoke_holes": [32, 36],
+    "available_over_locknut_dimensions_mm": [130, 135]
   },
   "weight_excludes_skewers": true
 }

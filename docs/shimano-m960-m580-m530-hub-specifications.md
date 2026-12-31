@@ -2,11 +2,11 @@
 
 Reviewed on **23 December 2026** against the original manufacturer table. This pass fills **34 missing specification values** across three existing records using established field names. No components, weights, identities, memberships or schemas are added or replaced.
 
-| Model | Missing values filled | Existing weight, unchanged |
-| --- | ---: | ---: |
-| [HB-M960](../data/components/shimano-hb-m960.json) | 13 | 137 g without quick release |
-| [HB-M580](../data/components/shimano-hb-m580.json) | 7 | 158 g without quick release |
-| [HB-M530](../data/components/shimano-hb-m530.json) | 14 | 155 g without quick release |
+| Model                                              | Missing values filled |  Existing weight, unchanged |
+| -------------------------------------------------- | --------------------: | --------------------------: |
+| [HB-M960](../data/components/shimano-hb-m960.json) |                    13 | 137 g without quick release |
+| [HB-M580](../data/components/shimano-hb-m580.json) |                     7 | 158 g without quick release |
+| [HB-M530](../data/components/shimano-hb-m530.json) |                    14 | 155 g without quick release |
 
 ## Manufacturer evidence
 

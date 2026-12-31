@@ -3,9 +3,7 @@
   "slug": "rd-rx812",
   "name": "GRX rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-rx810"
-  ],
+  "groupset_ids": ["shimano-grx-rx810"],
   "type": "rear-derailleur",
   "model_number": "RD-RX812",
   "weight_g": 267,

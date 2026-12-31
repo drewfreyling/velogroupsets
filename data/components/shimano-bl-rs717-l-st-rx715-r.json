@@ -3,9 +3,7 @@
   "slug": "bl-rs717-l-st-rx715-r",
   "name": "GRX Di2 shift/brake control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-di2-rx717"
-  ],
+  "groupset_ids": ["shimano-grx-di2-rx717"],
   "type": "shifters",
   "model_number": "BL-RS717-L / ST-RX715-R",
   "weight_g": 398,

@@ -3,9 +3,7 @@
   "slug": "cs-m770-11-32",
   "name": "CS-M770 9-speed 11–32T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m770"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m770"],
   "type": "cassette",
   "model_number": "CS-M770",
   "weight_g": 264,
@@ -25,17 +23,7 @@
   "specifications": {
     "rear_speeds": 9,
     "sprocket_range": "11–32T",
-    "sprockets_teeth": [
-      11,
-      12,
-      14,
-      16,
-      18,
-      21,
-      24,
-      28,
-      32
-    ],
+    "sprockets_teeth": [11, 12, 14, 16, 18, 21, 24, 28, 32],
     "cassette_system": "HG",
     "manufacturer_product_code": "ICSM7709132"
   }

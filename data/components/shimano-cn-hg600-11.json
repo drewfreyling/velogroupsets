@@ -3,9 +3,7 @@
   "slug": "cn-hg600-11",
   "name": "105 HG-X11 chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5800"
-  ],
+  "groupset_ids": ["shimano-105-5800"],
   "type": "chain",
   "model_number": "CN-HG600-11",
   "weight_g": 257,

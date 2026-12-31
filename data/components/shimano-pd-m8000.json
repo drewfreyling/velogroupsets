@@ -3,9 +3,7 @@
   "slug": "pd-m8000",
   "name": "Deore XT SPD pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8000"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8000"],
   "type": "pedals",
   "model_number": "PD-M8000",
   "weight_g": 343,

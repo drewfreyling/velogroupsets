@@ -3,9 +3,7 @@
   "slug": "0102018",
   "name": "Super Record rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-super-record-original"
-  ],
+  "groupset_ids": ["campagnolo-super-record-original"],
   "type": "rear-derailleur",
   "model_number": "0102018",
   "weight_g": 182,

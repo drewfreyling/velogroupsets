@@ -3,9 +3,7 @@
   "slug": "st-m900",
   "name": "XTR shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m900"
-  ],
+  "groupset_ids": ["shimano-xtr-m900"],
   "type": "shifters",
   "model_number": "ST-M900",
   "weight_g": 411,

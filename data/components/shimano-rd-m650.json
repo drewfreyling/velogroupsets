@@ -3,9 +3,7 @@
   "slug": "rd-m650",
   "name": "Deore DX rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-dx-m650"
-  ],
+  "groupset_ids": ["shimano-deore-dx-m650"],
   "type": "rear-derailleur",
   "model_number": "RD-M650",
   "weight_g": null,

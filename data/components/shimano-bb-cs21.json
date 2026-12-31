@@ -3,9 +3,7 @@
   "slug": "bb-cs21",
   "name": "Cartridge bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-c10"
-  ],
+  "groupset_ids": ["shimano-altus-c10"],
   "type": "bottom-bracket",
   "model_number": "BB-CS21",
   "weight_g": null,
@@ -33,10 +31,7 @@
     }
   ],
   "specifications": {
-    "available_spindle_lengths_mm": [
-      122.5,
-      127.5
-    ],
+    "available_spindle_lengths_mm": [122.5, 127.5],
     "installation_tool": "TL-UN72",
     "interface": "Square taper"
   }

@@ -8,10 +8,10 @@ This batch adds **two groupsets, 34 component records and nine sourced weights**
 
 Both new ranges use **1995 documented availability**, rather than claiming a precise launch date. STX MC32 remains separate from the earlier MC30 and Special Edition entries and the STX-RC range.
 
-| Range | Manufacturer table | Added models |
-| --- | --- | --- |
-| STX MC32 | 1995 p. 32 | RD-MC32, FD-MC32, ST-MC32, ST-MC35, BR-MC32, FC-MC32, BB-UN51, FH-MC32, HB-MC32, CS-IG60 |
-| Altus C90 | 1995 p. 33 | RD-CT90-GS, RD-CT90-SS, FD-CT90-E, ST-CT90-7S, ST-CT95-7S, ST-CT90-6S, SB-CT90-7S, SB-CT90-6S, BR-CT90, FC-CT90, BB-CT90, FH-CT90-7S, FH-CT90-6S, HB-CT90, CS-HG30-7, CS-HG30-6 |
+| Range     | Manufacturer table | Added models                                                                                                                                                                    |
+| --------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| STX MC32  | 1995 p. 32         | RD-MC32, FD-MC32, ST-MC32, ST-MC35, BR-MC32, FC-MC32, BB-UN51, FH-MC32, HB-MC32, CS-IG60                                                                                        |
+| Altus C90 | 1995 p. 33         | RD-CT90-GS, RD-CT90-SS, FD-CT90-E, ST-CT90-7S, ST-CT95-7S, ST-CT90-6S, SB-CT90-7S, SB-CT90-6S, BR-CT90, FC-CT90, BB-CT90, FH-CT90-7S, FH-CT90-6S, HB-CT90, CS-HG30-7, CS-HG30-6 |
 
 The STX table also explicitly lists HP-MC30, HP-MC31 and PD-M323. Those existing records gain STX MC32 membership instead of being duplicated. PD-M323 is also listed in the Alivio column and gains that documented MC12 association. Earlier weight selections and the unresolved HP-MC31 thread discrepancy remain unchanged.
 
@@ -23,11 +23,11 @@ Altus C90's front model is retained exactly as **FD-CT90-E**. The table states E
 
 All limits below come directly from the 1995 tables. Cage and speed variants are separate records, not assumed interchangeable.
 
-| Model | Rear speeds | Cage | Total capacity | Largest sprocket | Smallest sprocket | Maximum front difference |
-| --- | --- | --- | --- | --- | --- | --- |
-| RD-MC32 | 7 | Not specified | 38T | 32T | 11T | 20T |
-| RD-CT90-GS | 7 | GS | 31T | 28T | 11T | 14T |
-| RD-CT90-SS | 6 | SS | 27T | 24T | 11T | 14T |
+| Model      | Rear speeds | Cage          | Total capacity | Largest sprocket | Smallest sprocket | Maximum front difference |
+| ---------- | ----------- | ------------- | -------------- | ---------------- | ----------------- | ------------------------ |
+| RD-MC32    | 7           | Not specified | 38T            | 32T              | 11T               | 20T                      |
+| RD-CT90-GS | 7           | GS            | 31T            | 28T              | 11T               | 14T                      |
+| RD-CT90-SS | 6           | SS            | 27T            | 24T              | 11T               | 14T                      |
 
 The tables contain no mass for these exact references. Later CT91/CT92 or other STX models are not treated as weight aliases.
 
@@ -35,15 +35,15 @@ The tables contain no mass for these exact references. Later CT91/CT92 or other 
 
 The [2006 manual, page 184](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=184) and [page 185](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=185) identify a **Shift Lever Set**. Each exact model column specifies **both triple front and nine-speed rear controls** and distinguishes standalone SL sets from combined ST shift/brake sets. The published assembly figure is therefore used for the complete left/right set. An individual-side figure is doubled only when the source explicitly labels it “each” or “per lever”, under the [current weight rules](weights-guidelines.md#shifters); an ST total is not transferred to SL.
 
-| Model | Complete reference | Weight | Source page | Outcome |
-| --- | --- | --- | --- | --- |
-| ST-M961 | XTR 3×9 combined V-brake/mechanical-disc control pair | 412 g | 2006, 184 | Added |
-| ST-M761 | Deore XT 3×9 combined V-brake/mechanical-disc control pair | 440 g | 2006, 184 | Added |
-| SL-M952 | XTR 3×9 standalone shifter pair | 252 g | 2006, 184 | Added |
-| ST-M580 | Deore LX 3×9 combined V-brake/mechanical-disc control pair | 430 g | 2006, 185 | Added |
-| ST-M530 | Deore 3×9 combined V-brake/mechanical-disc control pair | 450 g | 2006, 185 | Added |
-| SL-M571 | Deore LX 3×9 standalone shifter pair | 240 g | 2006, 185 | Added |
-| SL-M660 | SLX 3×9 standalone shifter pair | 256 g | 2009, 207 | Existing null filled |
+| Model   | Complete reference                                         | Weight | Source page | Outcome              |
+| ------- | ---------------------------------------------------------- | ------ | ----------- | -------------------- |
+| ST-M961 | XTR 3×9 combined V-brake/mechanical-disc control pair      | 412 g  | 2006, 184   | Added                |
+| ST-M761 | Deore XT 3×9 combined V-brake/mechanical-disc control pair | 440 g  | 2006, 184   | Added                |
+| SL-M952 | XTR 3×9 standalone shifter pair                            | 252 g  | 2006, 184   | Added                |
+| ST-M580 | Deore LX 3×9 combined V-brake/mechanical-disc control pair | 430 g  | 2006, 185   | Added                |
+| ST-M530 | Deore 3×9 combined V-brake/mechanical-disc control pair    | 450 g  | 2006, 185   | Added                |
+| SL-M571 | Deore LX 3×9 standalone shifter pair                       | 240 g  | 2006, 185   | Added                |
+| SL-M660 | SLX 3×9 standalone shifter pair                            | 256 g  | 2009, 207   | Existing null filled |
 
 The [2009 table on page 207](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=207) establishes the same complete-set basis for SL-M660. Reading the assembly heading and both front/rear rows resolves the earlier source lead. Its 256 g figure is separate from the BL-M665 hydraulic brake-lever figure below it. Cable/housing inclusion is not specified for these set weights and remains a stated limitation.
 
@@ -51,10 +51,10 @@ These are manufacturer complete-set totals. They are not calculated side-weight 
 
 ## Other qualified weights
 
-| Model | Reference | Weight | Source |
-| --- | --- | --- | --- |
-| FD-M961 | M-band clamp front derailleur, 31.8 mm | 149 g | 2006 pp. 81, 182 |
-| PD-M959 | Complete left/right XTR SPD pedal pair | 350 g | 2006 pp. 162, 189; manufacturer XTR classification |
+| Model   | Reference                              | Weight | Source                                             |
+| ------- | -------------------------------------- | ------ | -------------------------------------------------- |
+| FD-M961 | M-band clamp front derailleur, 31.8 mm | 149 g  | 2006 pp. 81, 182                                   |
+| PD-M959 | Complete left/right XTR SPD pedal pair | 350 g  | 2006 pp. 162, 189; manufacturer XTR classification |
 
 FD-M961's weight is explicitly marked **M** in the specification table. The front-derailleur feature text identifies the medium clamp as **31.8 mm** and discusses its 28.6 mm adapter separately. This supplies the actual band size rather than selecting one arbitrarily from the options.
 

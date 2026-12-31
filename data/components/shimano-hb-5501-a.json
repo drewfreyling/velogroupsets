@@ -3,9 +3,7 @@
   "slug": "hb-5501-a",
   "name": "105 A-revision front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5500"
-  ],
+  "groupset_ids": ["shimano-105-5500"],
   "type": "front-hub",
   "model_number": "HB-5501-A",
   "weight_g": 148,
@@ -35,13 +33,8 @@
   "specifications": {
     "over_locknut_dimension_mm": 100,
     "axle_length_mm": 108,
-    "spoke_hole_options": [
-      32,
-      36
-    ],
-    "weight_exclusions": [
-      "Quick-release skewer"
-    ]
+    "spoke_hole_options": [32, 36],
+    "weight_exclusions": ["Quick-release skewer"]
   },
   "weight_excludes_skewers": true
 }

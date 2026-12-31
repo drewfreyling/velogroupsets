@@ -1,0 +1,47 @@
+{
+  "id": "shimano-rd-u5000-ss",
+  "slug": "rd-u5000-ss",
+  "name": "Metrea short-cage rear derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-metrea-u5000"],
+  "type": "rear-derailleur",
+  "model_number": "RD-U5000-SS",
+  "weight_g": 280.5,
+  "weight_description": "Manufacturer-listed average 280.5 g for the exact RD-U5000-SS eleven-speed short-cage rear derailleur in Shimano’s 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 199. SS is printed in both the model number and cage row. The 35T capacity, 32T maximum / 11T minimum sprocket and 14T maximum front difference are sourced independently from that exact column; the weight is not transferred from another road derailleur.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=199",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 199 / printed p. 196: exact RD-U5000-SS 280.5 g, eleven speeds, SS cage, 35T capacity, 32T maximum / 11T minimum sprocket, 28T minimum largest sprocket and 14T maximum front difference"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=199",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 199 / printed p. 196: exact RD-U5000-SS 280.5 g, eleven speeds, SS cage, 35T capacity, 32T maximum / 11T minimum sprocket, 28T minimum largest sprocket and 14T maximum front difference"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=75",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 75 / printed p. 73: METREA H-type handlebar 2×11 system, exact controls, crank, derailleurs, brakes, hubs and shared cassette/chain/BB inventory"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=76",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 76 / printed p. 74: METREA H-type handlebar 1×11 system, ST-U5060-R with BL-U5010-L and FC-U5000-1; no left shifter invented"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=77",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 77 / printed p. 75: METREA flat-handlebar 2×11 system, SL-U5000 left/right set, BL-U5000, FC-U5000-2 and exact shared equipment"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=78",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 78 / printed p. 76: METREA flat-handlebar 1×11 system, single SL-U5000-R, BL-U5000 pair and FC-U5000-1 with exact shared equipment"
+    }
+  ],
+  "specifications": {
+    "cage": "SS",
+    "rear_speeds": 11,
+    "total_capacity_teeth": 35,
+    "maximum_sprocket_teeth": 32,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 14,
+    "minimum_largest_sprocket_teeth": 28,
+    "compatible_chain": "HG-X11"
+  }
+}

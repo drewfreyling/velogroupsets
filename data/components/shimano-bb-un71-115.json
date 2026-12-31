@@ -3,9 +3,7 @@
   "slug": "bb-un71-115",
   "name": "BB-UN71 115 mm bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ultegra-6400"
-  ],
+  "groupset_ids": ["shimano-600-ultegra-6400"],
   "type": "bottom-bracket",
   "model_number": "BB-UN71",
   "weight_g": 272,

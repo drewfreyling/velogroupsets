@@ -4,11 +4,11 @@ The [ten-speed DH follow-up](sram-30-x01-dh-ten-speed.md) now adds that branch s
 
 Reviewed on **26 December 2026**, following the [six pre-Eagle range additions](sram-pre-eagle-mtb.md). Adds **three MTB groupsets, 19 component records and 13 weights**, using existing fields and types. Two existing chain records gain explicit memberships without changing their weights or specifications. The catalogue now contains **eight manufacturers, 347 groupsets and 3,111 components**.
 
-| Range | Start | Components | Scope |
-| --- | ---: | ---: | --- |
-| [XX ten-speed](../data/groupsets/sram-xx-10-speed.json) | 2009 | 7 | Original 2×10 family, distinct from XX Eagle/Transmission |
-| [X0 ten-speed](../data/groupsets/sram-x0-10-speed.json) | 2010 | 8 | Ten-speed generation, distinct from earlier nine-speed X0 and later X0 Eagle |
-| [X01 DH seven-speed](../data/groupsets/sram-x01-dh-7-speed.json) | 2014 | 6 | Original seven-speed downhill branch, distinct from X01 eleven-speed |
+| Range                                                            | Start | Components | Scope                                                                        |
+| ---------------------------------------------------------------- | ----: | ---------: | ---------------------------------------------------------------------------- |
+| [XX ten-speed](../data/groupsets/sram-xx-10-speed.json)          |  2009 |          7 | Original 2×10 family, distinct from XX Eagle/Transmission                    |
+| [X0 ten-speed](../data/groupsets/sram-x0-10-speed.json)          |  2010 |          8 | Ten-speed generation, distinct from earlier nine-speed X0 and later X0 Eagle |
+| [X01 DH seven-speed](../data/groupsets/sram-x01-dh-7-speed.json) |  2014 |          6 | Original seven-speed downhill branch, distinct from X01 eleven-speed         |
 
 These are sourced starter inventories. Forks, shocks and partly specified brake systems are not added simply because SRAM marketed matching products alongside a drivetrain. X01 DH's separately introduced ten-speed branch remains follow-up work.
 
@@ -22,21 +22,21 @@ The locally reviewed **[2020 SRAM Spare Parts Catalog Rev J](https://www.sram.co
 
 ## Qualified weight references
 
-| Component | Weight | Actual reference |
-| --- | ---: | --- |
-| XX rear derailleur | 181 g | 2016 manufacturer family reference; weighed cage option unspecified |
-| XX front derailleur | 116 g | Explicit direct-mount variant, 2×10 |
-| XX Trigger | 183 g | Explicit left/right pair |
-| XX Grip Shift | 287 g | Catalogued 2×10 left/right set, including clamps, cable and JAWS grips |
-| XG-1099 | 208 g | Ten-sprocket 11–36T; separate 11–32T option is 185 g |
-| X0 rear derailleur without clutch | 203 g | 2016 manufacturer family reference, cage unspecified |
-| X0 rear derailleur with clutch | 235 g | Explicit Roller Bearing Clutch option, cage unspecified |
-| X0 Trigger | 232 g | Explicit left/right pair; double/triple options listed together |
-| X0 Grip Shift | 287 g | Catalogued left/right set, including clamps, cable and JAWS grips |
-| PC-1091 | 260 g | Ten-speed chain at the manufacturer's 114-link reference |
-| GXP Team | 106 g | Team bearing variant; weighed shell/thread configuration unspecified |
-| X01 DH Trigger | 125 g | Single right-hand 1×7 control |
-| XG-795 | 136 g | Seven-sprocket XD cassette: 10–12–14–16–18–21–24T |
+| Component                         | Weight | Actual reference                                                       |
+| --------------------------------- | -----: | ---------------------------------------------------------------------- |
+| XX rear derailleur                |  181 g | 2016 manufacturer family reference; weighed cage option unspecified    |
+| XX front derailleur               |  116 g | Explicit direct-mount variant, 2×10                                    |
+| XX Trigger                        |  183 g | Explicit left/right pair                                               |
+| XX Grip Shift                     |  287 g | Catalogued 2×10 left/right set, including clamps, cable and JAWS grips |
+| XG-1099                           |  208 g | Ten-sprocket 11–36T; separate 11–32T option is 185 g                   |
+| X0 rear derailleur without clutch |  203 g | 2016 manufacturer family reference, cage unspecified                   |
+| X0 rear derailleur with clutch    |  235 g | Explicit Roller Bearing Clutch option, cage unspecified                |
+| X0 Trigger                        |  232 g | Explicit left/right pair; double/triple options listed together        |
+| X0 Grip Shift                     |  287 g | Catalogued left/right set, including clamps, cable and JAWS grips      |
+| PC-1091                           |  260 g | Ten-speed chain at the manufacturer's 114-link reference               |
+| GXP Team                          |  106 g | Team bearing variant; weighed shell/thread configuration unspecified   |
+| X01 DH Trigger                    |  125 g | Single right-hand 1×7 control                                          |
+| XG-795                            |  136 g | Seven-sprocket XD cassette: 10–12–14–16–18–21–24T                      |
 
 The new pair records follow the [weight guidelines](weights-guidelines.md#shifters): explicit per-pair figures are retained, and a catalogue per-model figure is accepted for a model catalogued as a complete left/right set. No unlabelled right-hand figure is doubled. X01 DH's genuine single seven-speed control uses the existing Single/Right/1×7 fields. Its dated 2016 manufacturer 125 g reference takes precedence over the 2014 launch report's older SRAM-attributed 91 g claim; the latter remains named in its description. Exact numeric revision equivalence is not assumed.
 

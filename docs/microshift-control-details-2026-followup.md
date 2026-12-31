@@ -6,11 +6,11 @@ This review fills 22 missing specification values across twelve existing control
 
 The original [2016–2017 manufacturer catalogue](https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf), already cited by these records, explicitly describes optical gear indicators and a trimming function on the left control for these pairs:
 
-| Models | Front configurations | PDF / printed page |
-| --- | --- | --- |
-| [SL-R760-2](../data/components/microshift-sl-r760-2.json), [SL-R760-3](../data/components/microshift-sl-r760-3.json) | Double / triple | 9 / 8 |
-| [SL-R769-2](../data/components/microshift-sl-r769-2.json), [SL-R769-3](../data/components/microshift-sl-r769-3.json) | Double / triple | 10 / 9 |
-| [SL-R758-2](../data/components/microshift-sl-r758-2.json), [SL-R758-3](../data/components/microshift-sl-r758-3.json) | Double / triple | 11 / 10 |
+| Models                                                                                                               | Front configurations | PDF / printed page |
+| -------------------------------------------------------------------------------------------------------------------- | -------------------- | ------------------ |
+| [SL-R760-2](../data/components/microshift-sl-r760-2.json), [SL-R760-3](../data/components/microshift-sl-r760-3.json) | Double / triple      | 9 / 8              |
+| [SL-R769-2](../data/components/microshift-sl-r769-2.json), [SL-R769-3](../data/components/microshift-sl-r769-3.json) | Double / triple      | 10 / 9             |
+| [SL-R758-2](../data/components/microshift-sl-r758-2.json), [SL-R758-3](../data/components/microshift-sl-r758-3.json) | Double / triple      | 11 / 10            |
 
 Each gains `gear_indicator: true` and a `front_shifting` description of the documented trimming function for its existing double or triple configuration. The model-specific paragraphs name both versions and describe the left-control function; it is not inferred from trigger-shifter styling or compatibility. No additional rear-speed or brake compatibility is asserted.
 
@@ -18,12 +18,12 @@ Each gains `gear_indicator: true` and a `front_shifting` description of the docu
 
 The same publication supplies these exact statements:
 
-| Existing model | Newly recorded facts | PDF / printed page |
-| --- | --- | --- |
-| [SL-M760-2](../data/components/microshift-sl-m760-2.json) | Optical gear indicator present | 20 / 19 |
-| [SL-M850-2](../data/components/microshift-sl-m850-2.json) | Explicitly without a gear indicator | 20 / 19 |
-| [SL-M860-2](../data/components/microshift-sl-m860-2.json), [SL-M860-3](../data/components/microshift-sl-m860-3.json) | Explicitly without a gear indicator | 19 / 18 |
-| [SL-M759-3](../data/components/microshift-sl-m759-3.json) | Optical indicator; indexed triple left control; indexed right control | 21 / 20 |
+| Existing model                                                                                                       | Newly recorded facts                                                  | PDF / printed page |
+| -------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | ------------------ |
+| [SL-M760-2](../data/components/microshift-sl-m760-2.json)                                                            | Optical gear indicator present                                        | 20 / 19            |
+| [SL-M850-2](../data/components/microshift-sl-m850-2.json)                                                            | Explicitly without a gear indicator                                   | 20 / 19            |
+| [SL-M860-2](../data/components/microshift-sl-m860-2.json), [SL-M860-3](../data/components/microshift-sl-m860-3.json) | Explicitly without a gear indicator                                   | 19 / 18            |
+| [SL-M759-3](../data/components/microshift-sl-m759-3.json)                                                            | Optical indicator; indexed triple left control; indexed right control | 21 / 20            |
 
 The three `gear_indicator: false` values come from explicit manufacturer “without gear indicator” wording. They are not guessed from an omitted feature or photograph. Existing SL-M760-3 and SL-M850-3 indicator values remain unchanged; no redundant equivalent indicator field is added to a record that already carries one.
 

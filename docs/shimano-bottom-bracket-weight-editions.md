@@ -2,13 +2,13 @@
 
 Reviewed on **25 December 2026** from original Shimano publications. This pass adds the missing [SM-BB71-41B](../data/components/shimano-sm-bb71-41b.json), fills SM-BB4600's unknown weight, selects three newer dated averages and adds **25 fitting, material, bearing and crank-reference entries across thirteen models**. Existing field names and schemas are unchanged.
 
-| Model | Selected weight | Publication and previous reference |
-| --- | --- | --- |
-| [SM-BB71-41B](../data/components/shimano-sm-bb71-41b.json) | **71 g** | New road press-fit record; 15 April 2026 handbook |
-| [SM-BB4600](../data/components/shimano-sm-bb4600.json) | **96 g** | Previously unknown; 5 December 2014 handbook |
-| [SM-BB72-41B](../data/components/shimano-sm-bb72-41b.json) | **69 g** | 15 April 2026 handbook; older **63 g** in the 5 December 2014 handbook and 2016 USA catalogue |
-| [BB-MT800](../data/components/shimano-bb-mt800.json) | **83 g** | 15 April 2026 handbook; older **82.1 g** in the 2017 TSS manual |
-| [BB-MT800-PA](../data/components/shimano-bb-mt800-pa.json) | **69 g** | 15 April 2026 handbook; older **68.2 g** in the 2017 TSS manual |
+| Model                                                      | Selected weight | Publication and previous reference                                                            |
+| ---------------------------------------------------------- | --------------- | --------------------------------------------------------------------------------------------- |
+| [SM-BB71-41B](../data/components/shimano-sm-bb71-41b.json) | **71 g**        | New road press-fit record; 15 April 2026 handbook                                             |
+| [SM-BB4600](../data/components/shimano-sm-bb4600.json)     | **96 g**        | Previously unknown; 5 December 2014 handbook                                                  |
+| [SM-BB72-41B](../data/components/shimano-sm-bb72-41b.json) | **69 g**        | 15 April 2026 handbook; older **63 g** in the 5 December 2014 handbook and 2016 USA catalogue |
+| [BB-MT800](../data/components/shimano-bb-mt800.json)       | **83 g**        | 15 April 2026 handbook; older **82.1 g** in the 2017 TSS manual                               |
+| [BB-MT800-PA](../data/components/shimano-bb-mt800-pa.json) | **69 g**        | 15 April 2026 handbook; older **68.2 g** in the 2017 TSS manual                               |
 
 ## Exact weight sources
 

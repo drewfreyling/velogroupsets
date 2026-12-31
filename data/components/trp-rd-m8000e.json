@@ -3,9 +3,7 @@
   "slug": "rd-m8000e",
   "name": "E.A.S.I. A12 electronic rear derailleur",
   "manufacturer_id": "trp",
-  "groupset_ids": [
-    "trp-easi-a12"
-  ],
+  "groupset_ids": ["trp-easi-a12"],
   "type": "rear-derailleur",
   "model_number": "RD-M8000E",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "br-m250",
   "name": "Exage 300LX cantilever brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-300lx-m300"
-  ],
+  "groupset_ids": ["shimano-exage-300lx-m300"],
   "type": "brake-calipers",
   "model_number": "BR-M250",
   "weight_g": null,

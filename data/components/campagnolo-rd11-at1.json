@@ -3,9 +3,7 @@
   "slug": "rd11-at1",
   "name": "Athena rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-athena-11-speed"],
   "type": "rear-derailleur",
   "model_number": "RD11-AT1",
   "weight_g": 209,

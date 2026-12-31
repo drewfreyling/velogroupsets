@@ -3,10 +3,7 @@
   "slug": "cs-r8000-11-32",
   "name": "Ultegra 11-speed 11–32T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-r8000",
-    "shimano-ultegra-di2-r8050"
-  ],
+  "groupset_ids": ["shimano-ultegra-r8000", "shimano-ultegra-di2-r8050"],
   "type": "cassette",
   "model_number": "CS-R8000",
   "weight_g": 292,
@@ -43,18 +40,6 @@
     "freehub_interface": "HG spline L",
     "rear_speeds": 11,
     "sprocket_range": "11–32T",
-    "sprockets_teeth": [
-      11,
-      12,
-      13,
-      14,
-      16,
-      18,
-      20,
-      22,
-      25,
-      28,
-      32
-    ]
+    "sprockets_teeth": [11, 12, 13, 14, 16, 18, 20, 22, 25, 28, 32]
   }
 }

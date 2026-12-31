@@ -3,10 +3,7 @@
   "slug": "hd-s8000e",
   "name": "VISTAR electronic shift/brake control pair",
   "manufacturer_id": "trp",
-  "groupset_ids": [
-    "trp-vistar-road",
-    "trp-vistar-gravel"
-  ],
+  "groupset_ids": ["trp-vistar-road", "trp-vistar-gravel"],
   "type": "shifters",
   "model_number": "HD-S8000E",
   "weight_g": null,

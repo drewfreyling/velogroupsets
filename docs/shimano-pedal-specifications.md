@@ -6,13 +6,13 @@ Reviewed on 2 December 2026. This review adds 290 specification fields across 27
 
 The current tables are in Shimano's [2025–2026 specifications v3.5](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf), dated 15 April 2026. PDF page numbers are three greater than the printed page numbers.
 
-| PDF page / printed page | Exact models used |
-| --- | --- |
-| [300 / 297](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=300) | PD-M9100, PD-M9120, PD-M8100 |
-| [301 / 298](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=301) | PD-M8120, PD-M540, PD-M520, PD-M505, PD-M821 |
-| [302 / 299](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=302) | PD-M647, PD-M324, PD-ME700, PD-ES600, PD-EH510 |
-| [303 / 300](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=303) | PD-EH500, PD-ED500 |
-| [306 / 303](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=306) | PD-EF202, PD-EF205 |
+| PDF page / printed page                                                                                         | Exact models used                               |
+| --------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- |
+| [300 / 297](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=300) | PD-M9100, PD-M9120, PD-M8100                    |
+| [301 / 298](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=301) | PD-M8120, PD-M540, PD-M520, PD-M505, PD-M821    |
+| [302 / 299](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=302) | PD-M647, PD-M324, PD-ME700, PD-ES600, PD-EH510  |
+| [303 / 300](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=303) | PD-EH500, PD-ED500                              |
+| [306 / 303](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=306) | PD-EF202, PD-EF205                              |
 | [307 / 304](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=307) | PD-R9100, PD-R8000, PD-R7000, PD-R550, PD-RS500 |
 
 Period-specific models use the [2017–2018 specifications v2.8](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf), dated 6 February 2018:
@@ -33,17 +33,17 @@ A missing table dimension stays omitted: PD-M647 gains no stack height or pedal 
 
 All nine new records use explicitly published **per-pair** weights. The axle suffixes below distinguish site IDs and reference configurations; the manufacturer model number stays unchanged. These are not new Shimano model codes.
 
-| Model | Reference configuration | Manufacturer average |
-| --- | --- | --- |
-| PD-RS500 | SPD-SL, single-sided pedal pair | 320 g |
-| PD-EH500 | SPD/flat, single SPD binding per pedal, light action | 379 g |
-| PD-ED500 | SPD, dual-sided pedal pair, light action | 443 g |
-| PD-EH510 | SPD/flat, single SPD binding per pedal | 498 g |
-| PD-EF202 | Flat pedal pair | 512 g |
-| PD-EF205 | Flat pedal pair | 612 g |
-| PD-M9100 | Pair with 3 mm shorter axles | 316 g |
-| PD-R8000 | Pair with 4 mm longer axles | 258 g |
-| PD-R9100 | Pair with 4 mm longer axles | 246 g |
+| Model    | Reference configuration                              | Manufacturer average |
+| -------- | ---------------------------------------------------- | -------------------- |
+| PD-RS500 | SPD-SL, single-sided pedal pair                      | 320 g                |
+| PD-EH500 | SPD/flat, single SPD binding per pedal, light action | 379 g                |
+| PD-ED500 | SPD, dual-sided pedal pair, light action             | 443 g                |
+| PD-EH510 | SPD/flat, single SPD binding per pedal               | 498 g                |
+| PD-EF202 | Flat pedal pair                                      | 512 g                |
+| PD-EF205 | Flat pedal pair                                      | 612 g                |
+| PD-M9100 | Pair with 3 mm shorter axles                         | 316 g                |
+| PD-R8000 | Pair with 4 mm longer axles                          | 258 g                |
+| PD-R9100 | Pair with 4 mm longer axles                          | 246 g                |
 
 The first six models are explicitly offered as pedal options in the [2025–2026 Tiagra R4000 line-up, PDF page 69](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=69). Their memberships follow that chart, rather than broad compatibility with other road groupsets.
 

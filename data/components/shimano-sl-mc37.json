@@ -3,10 +3,7 @@
   "slug": "sl-mc37",
   "name": "3×7 standalone shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-mc34",
-    "shimano-alivio-mc16"
-  ],
+  "groupset_ids": ["shimano-stx-mc34", "shimano-alivio-mc16"],
   "type": "shifters",
   "model_number": "SL-MC37",
   "weight_g": null,

@@ -3,10 +3,7 @@
   "slug": "cs-6600",
   "name": "Ultegra ten-speed cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6600",
-    "shimano-ultegra-sl-6600"
-  ],
+  "groupset_ids": ["shimano-ultegra-6600", "shimano-ultegra-sl-6600"],
   "type": "cassette",
   "model_number": "CS-6600",
   "weight_g": 235,

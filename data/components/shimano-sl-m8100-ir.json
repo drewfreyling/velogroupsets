@@ -3,9 +3,7 @@
   "slug": "sl-m8100-ir",
   "name": "M8100 I-spec EV right-hand shifter",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8100"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8100"],
   "type": "shifters",
   "model_number": "SL-M8100-IR",
   "weight_g": 120,

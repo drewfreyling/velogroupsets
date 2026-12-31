@@ -3,9 +3,7 @@
   "slug": "rd-m550-sgs",
   "name": "Deore LX rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m550"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m550"],
   "type": "rear-derailleur",
   "model_number": "RD-M550-SGS",
   "weight_g": 320,
@@ -24,10 +22,7 @@
   ],
   "specifications": {
     "cage": "SGS",
-    "rear_speeds": [
-      6,
-      7
-    ],
+    "rear_speeds": [6, 7],
     "total_capacity_teeth": 38,
     "maximum_sprocket_teeth": 32,
     "minimum_sprocket_teeth": 12,

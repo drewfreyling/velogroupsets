@@ -2,14 +2,14 @@
 
 Reviewed on **29 November 2026** against SRAM's exact-model service specifications and original **2020 Spare Parts Catalog, Rev J**. Six previously missing mechanical Eagle component revisions gain manufacturer-listed weights and join the existing XX1, X01 and GX Eagle inventories.
 
-| Component | Reference configuration | Weight | Manufacturer weight source |
-| --- | --- | ---: | --- |
-| [RD-XX-1-B1](../data/components/sram-rd-xx-1-b1.json) | XX1 Eagle mechanical 1×12 rear derailleur, 50T maximum largest sprocket | 264 g | [XX1 B1 specifications](https://www.sram.com/en/service/models/rd-xx-1-b1) |
-| [RD-X0-1-B1](../data/components/sram-rd-x0-1-b1.json) | X01 Eagle mechanical 1×12 rear derailleur, 50T maximum largest sprocket | 276 g | [X01 B1 specifications](https://www.sram.com/en/service/models/rd-x0-1-b1) |
-| [RD-GX-1-B1](../data/components/sram-rd-gx-1-b1.json) | GX Eagle mechanical 1×12 rear derailleur, long cage, 50T maximum largest sprocket | 290 g | [GX B1 specifications](https://www.sram.com/en/service/models/rd-gx-1-b1) |
-| [SL-XX-1-B1](../data/components/sram-sl-xx-1-b1.json) | One XX1 Eagle right-hand 1×12 trigger shifter | 122 g | [XX1 B1 specifications](https://www.sram.com/en/service/models/sl-xx-1-b1) |
-| [SL-X0-1-B1](../data/components/sram-sl-x0-1-b1.json) | One X01 Eagle right-hand 1×12 trigger shifter | 143 g | [X01 B1 specifications](https://www.sram.com/en/service/models/sl-x0-1-b1) |
-| [SL-GX-1-A1](../data/components/sram-sl-gx-1-a1.json) | One GX Eagle right-hand 1×12 trigger shifter | 122 g | [GX A1 specifications](https://www.sram.com/en/service/models/sl-gx-1-a1) |
+| Component                                             | Reference configuration                                                           | Weight | Manufacturer weight source                                                 |
+| ----------------------------------------------------- | --------------------------------------------------------------------------------- | -----: | -------------------------------------------------------------------------- |
+| [RD-XX-1-B1](../data/components/sram-rd-xx-1-b1.json) | XX1 Eagle mechanical 1×12 rear derailleur, 50T maximum largest sprocket           |  264 g | [XX1 B1 specifications](https://www.sram.com/en/service/models/rd-xx-1-b1) |
+| [RD-X0-1-B1](../data/components/sram-rd-x0-1-b1.json) | X01 Eagle mechanical 1×12 rear derailleur, 50T maximum largest sprocket           |  276 g | [X01 B1 specifications](https://www.sram.com/en/service/models/rd-x0-1-b1) |
+| [RD-GX-1-B1](../data/components/sram-rd-gx-1-b1.json) | GX Eagle mechanical 1×12 rear derailleur, long cage, 50T maximum largest sprocket |  290 g | [GX B1 specifications](https://www.sram.com/en/service/models/rd-gx-1-b1)  |
+| [SL-XX-1-B1](../data/components/sram-sl-xx-1-b1.json) | One XX1 Eagle right-hand 1×12 trigger shifter                                     |  122 g | [XX1 B1 specifications](https://www.sram.com/en/service/models/sl-xx-1-b1) |
+| [SL-X0-1-B1](../data/components/sram-sl-x0-1-b1.json) | One X01 Eagle right-hand 1×12 trigger shifter                                     |  143 g | [X01 B1 specifications](https://www.sram.com/en/service/models/sl-x0-1-b1) |
+| [SL-GX-1-A1](../data/components/sram-sl-gx-1-a1.json) | One GX Eagle right-hand 1×12 trigger shifter                                      |  122 g | [GX A1 specifications](https://www.sram.com/en/service/models/sl-gx-1-a1)  |
 
 ## Identities and memberships
 

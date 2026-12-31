@@ -3,9 +3,7 @@
   "slug": "rd-x0-1e-a1",
   "name": "X01 Eagle AXS rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x01-eagle-axs"
-  ],
+  "groupset_ids": ["sram-x01-eagle-axs"],
   "type": "rear-derailleur",
   "model_number": "RD-X0-1E-A1",
   "weight_g": null,

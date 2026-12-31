@@ -2,21 +2,21 @@
 
 Reviewed on **26 December 2026** from Shimano's original manufacturer tables. This pass fills **52 absent specification entries across thirteen existing records**, using existing field names and schemas.
 
-| Existing record | Minimum supported large chainring | Chain-guide material | Additional chain/routing detail | Entries added |
-| --- | --- | --- | --- | --- |
-| [FD-M9100-D](../data/components/shimano-fd-m9100-d.json) | 38T | Aluminum | Existing entries preserved | 3 |
-| [FD-M9100-M](../data/components/shimano-fd-m9100-m.json) | 38T | Aluminum | Existing entries preserved | 3 |
-| [FD-M8100-D](../data/components/shimano-fd-m8100-d.json) | 36T | Steel | Existing entries preserved | 3 |
-| [FD-M8100-M](../data/components/shimano-fd-m8100-m.json) | 36T | Steel | Existing entries preserved | 3 |
-| [FD-M7100-D](../data/components/shimano-fd-m7100-d.json) | 36T | Steel | Existing entries preserved | 3 |
-| [FD-M7100-M](../data/components/shimano-fd-m7100-m.json) | 36T | Steel | Existing entries preserved | 3 |
-| [FD-M7025-11-D](../data/components/shimano-fd-m7025-11-d.json) | 34T | Steel | LINKGLIDE, HG 11-speed; Dual pull | 6 |
-| [FD-M7025-11-H](../data/components/shimano-fd-m7025-11-h.json) | 34T | Steel | LINKGLIDE, HG 11-speed; Dual pull | 6 |
-| [FD-M7025-11-L](../data/components/shimano-fd-m7025-11-l.json) | 34T | Steel | LINKGLIDE, HG 11-speed; **Down pull exclusive** | 6 |
-| [FD-M6000-D](../data/components/shimano-fd-m6000-d.json) | 40T | Steel | Existing entries preserved | 3 |
-| [FD-M6000-E](../data/components/shimano-fd-m6000-e.json) | 40T | Steel | Existing entries preserved | 3 |
-| [FD-M5100-D](../data/components/shimano-fd-m5100-d.json) | 36T | Steel | Existing entries preserved | 3 |
-| [FD-M611-D](../data/components/shimano-fd-m611-d.json) | 40T | Steel | HG-X 10-speed; Dual pull / Top pull exclusive | 7 |
+| Existing record                                                | Minimum supported large chainring | Chain-guide material | Additional chain/routing detail                 | Entries added |
+| -------------------------------------------------------------- | --------------------------------- | -------------------- | ----------------------------------------------- | ------------- |
+| [FD-M9100-D](../data/components/shimano-fd-m9100-d.json)       | 38T                               | Aluminum             | Existing entries preserved                      | 3             |
+| [FD-M9100-M](../data/components/shimano-fd-m9100-m.json)       | 38T                               | Aluminum             | Existing entries preserved                      | 3             |
+| [FD-M8100-D](../data/components/shimano-fd-m8100-d.json)       | 36T                               | Steel                | Existing entries preserved                      | 3             |
+| [FD-M8100-M](../data/components/shimano-fd-m8100-m.json)       | 36T                               | Steel                | Existing entries preserved                      | 3             |
+| [FD-M7100-D](../data/components/shimano-fd-m7100-d.json)       | 36T                               | Steel                | Existing entries preserved                      | 3             |
+| [FD-M7100-M](../data/components/shimano-fd-m7100-m.json)       | 36T                               | Steel                | Existing entries preserved                      | 3             |
+| [FD-M7025-11-D](../data/components/shimano-fd-m7025-11-d.json) | 34T                               | Steel                | LINKGLIDE, HG 11-speed; Dual pull               | 6             |
+| [FD-M7025-11-H](../data/components/shimano-fd-m7025-11-h.json) | 34T                               | Steel                | LINKGLIDE, HG 11-speed; Dual pull               | 6             |
+| [FD-M7025-11-L](../data/components/shimano-fd-m7025-11-l.json) | 34T                               | Steel                | LINKGLIDE, HG 11-speed; **Down pull exclusive** | 6             |
+| [FD-M6000-D](../data/components/shimano-fd-m6000-d.json)       | 40T                               | Steel                | Existing entries preserved                      | 3             |
+| [FD-M6000-E](../data/components/shimano-fd-m6000-e.json)       | 40T                               | Steel                | Existing entries preserved                      | 3             |
+| [FD-M5100-D](../data/components/shimano-fd-m5100-d.json)       | 36T                               | Steel                | Existing entries preserved                      | 3             |
+| [FD-M611-D](../data/components/shimano-fd-m611-d.json)         | 40T                               | Steel                | HG-X 10-speed; Dual pull / Top pull exclusive   | 7             |
 
 Every model also gains the table's explicitly listed **aluminum base bracket**, using the existing `bracket_material` field. The three FD-M7025 variants and FD-M611-D gain their exact **66–69° chainstay-angle range**.
 

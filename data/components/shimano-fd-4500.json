@@ -3,9 +3,7 @@
   "slug": "fd-4500",
   "name": "Tiagra front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4500"
-  ],
+  "groupset_ids": ["shimano-tiagra-4500"],
   "type": "front-derailleur",
   "model_number": "FD-4500",
   "weight_g": null,
@@ -43,9 +41,6 @@
     "front_speeds": 2,
     "chainline_mm": 43.5,
     "maximum_chainring_teeth": 56,
-    "available_mount_types": [
-      "Clamp",
-      "Braze-on"
-    ]
+    "available_mount_types": ["Clamp", "Braze-on"]
   }
 }

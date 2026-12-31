@@ -3,9 +3,7 @@
   "slug": "fc-rx600-10",
   "name": "GRX crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-rx400"
-  ],
+  "groupset_ids": ["shimano-grx-rx400"],
   "type": "crankset",
   "model_number": "FC-RX600-10",
   "weight_g": 821,
@@ -49,38 +47,22 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      46,
-      30
-    ],
+    "chainrings_teeth": [46, 30],
     "front_speeds": 2,
     "rear_speeds": 10,
     "includes_bottom_bracket": false,
-    "bolt_circle_diameters_mm": [
-      110,
-      80
-    ],
+    "bolt_circle_diameters_mm": [110, 80],
     "chainline_mm": 46.9,
     "q_factor_mm": 151,
     "compatible_chain": "HG-10-speed",
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      172.5,
-      175
-    ],
-    "available_chainring_combinations": [
-      "46/30T"
-    ],
+    "available_crank_lengths_mm": [165, 170, 172.5, 175],
+    "available_chainring_combinations": ["46/30T"],
     "chainring_spider_arms": 4,
     "crankset_construction": "2-piece",
     "crank_arm_material": "Aluminum",
     "crank_arm_finish": "Anodized",
     "chainring_material": "Aluminum",
-    "compatible_bottom_brackets": [
-      "BB-RS501",
-      "BB-RS500-PB"
-    ],
+    "compatible_bottom_brackets": ["BB-RS501", "BB-RS500-PB"],
     "includes_chain_guard": false
   }
 }

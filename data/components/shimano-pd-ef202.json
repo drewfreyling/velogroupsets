@@ -3,9 +3,7 @@
   "slug": "pd-ef202",
   "name": "PD-EF202 flat pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-r4000"
-  ],
+  "groupset_ids": ["shimano-tiagra-r4000"],
   "type": "pedals",
   "model_number": "PD-EF202",
   "weight_g": 512,

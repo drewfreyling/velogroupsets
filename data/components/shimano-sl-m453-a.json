@@ -3,9 +3,7 @@
   "slug": "sl-m453-a",
   "name": "Deore LX thumb-shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m550"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m550"],
   "type": "shifters",
   "model_number": "SL-M453-A",
   "weight_g": 184,
@@ -27,9 +25,6 @@
     "rear_speeds": 7,
     "clamp_diameter_mm": 22.2,
     "attachment_position": "Handlebar",
-    "shift_modes": [
-      "SIS",
-      "Friction"
-    ]
+    "shift_modes": ["SIS", "Friction"]
   }
 }

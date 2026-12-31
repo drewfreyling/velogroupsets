@@ -3,9 +3,7 @@
   "slug": "fh-a410",
   "name": "RSX 7-speed freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rsx"
-  ],
+  "groupset_ids": ["shimano-rsx"],
   "type": "rear-hub",
   "model_number": "FH-A410",
   "weight_g": null,

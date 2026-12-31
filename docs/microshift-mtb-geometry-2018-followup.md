@@ -6,13 +6,13 @@ This review uses the original [2018 manufacturer-hosted catalogue](https://micro
 
 **PDF page 37 / printed page 36** has an explicit **FD-M462D** column, separate from the FD-M462B band model. Its capacity and geometry agree with the **FD-M462-B/D** product block on **PDF page 30 / printed page 29**, which explicitly identifies the D direct-mount option. These supply the following values for the [existing FD-M462D record](../data/components/microshift-fd-m462d.json):
 
-| Specification | Selected value |
-| --- | --- |
+| Specification                      | Selected value                     |
+| ---------------------------------- | ---------------------------------- |
 | Maximum front chainring difference | 14T, explicitly listed as capacity |
-| Largest-chainring limits | 34–42T |
-| Chainline | 48.8 mm |
-| Chainstay angle | 66–69° |
-| Cable route | Unresolved: dual pull / down pull |
+| Largest-chainring limits           | 34–42T                             |
+| Chainline                          | 48.8 mm                            |
+| Chainstay angle                    | 66–69°                             |
+| Cable route                        | Unresolved: dual pull / down pull  |
 
 The 34–42T range fills the existing `minimum_large_chainring_teeth` and `maximum_chainring_teeth` properties. Its 14T front difference comes directly from the capacity row, rather than from subtracting the endpoints of that range.
 
@@ -24,14 +24,14 @@ The existing **140 g** direct-mount weight and its primary 2016–2017 technical
 
 The same page gives exact model-specific top-gear ranges for these existing records:
 
-| Model | Existing mount | Manufacturer largest-chainring range | Newly filled minimum |
-| --- | --- | --- | ---: |
-| [FD-M612D](../data/components/microshift-fd-m612d.json) | Direct mount | 44–38T | 38T |
-| [FD-M613D](../data/components/microshift-fd-m613d.json) | Direct mount | 42–40T | 40T |
-| [FD-M852B](../data/components/microshift-fd-m852b.json) | Clamp | 44–38T | 38T |
-| [FD-M852D](../data/components/microshift-fd-m852d.json) | Direct mount | 44–38T | 38T |
-| [FD-M853B](../data/components/microshift-fd-m853b.json) | Clamp | 42–40T | 40T |
-| [FD-M853D](../data/components/microshift-fd-m853d.json) | Direct mount | 42–40T | 40T |
+| Model                                                   | Existing mount | Manufacturer largest-chainring range | Newly filled minimum |
+| ------------------------------------------------------- | -------------- | ------------------------------------ | -------------------: |
+| [FD-M612D](../data/components/microshift-fd-m612d.json) | Direct mount   | 44–38T                               |                  38T |
+| [FD-M613D](../data/components/microshift-fd-m613d.json) | Direct mount   | 42–40T                               |                  40T |
+| [FD-M852B](../data/components/microshift-fd-m852b.json) | Clamp          | 44–38T                               |                  38T |
+| [FD-M852D](../data/components/microshift-fd-m852d.json) | Direct mount   | 44–38T                               |                  38T |
+| [FD-M853B](../data/components/microshift-fd-m853b.json) | Clamp          | 42–40T                               |                  40T |
+| [FD-M853D](../data/components/microshift-fd-m853d.json) | Direct mount   | 42–40T                               |                  40T |
 
 Each gains only `minimum_large_chainring_teeth` and a citation to its own technical-table column. The upper largest-chainring values already exist and remain intact. The lower endpoint describes the smallest supported **largest** chainring, not an inner-ring size or a maximum front-chainring difference. No retired top-chainring field is restored.
 
@@ -41,10 +41,10 @@ The exact B/D columns preserve the existing band/direct-mount identities and wei
 
 **PDF page 34 / printed page 33** explicitly labels the two product headings:
 
-| Model | Manufacturer heading | Recorded front-speed options |
-| --- | --- | --- |
-| [RD-M85L](../data/components/microshift-rd-m85l.json) | Long cage, 2/3×10-speed | `[2, 3]` |
-| [RD-M85S](../data/components/microshift-rd-m85s.json) | Short cage, 1/2×10-speed | `[1, 2]` |
+| Model                                                 | Manufacturer heading     | Recorded front-speed options |
+| ----------------------------------------------------- | ------------------------ | ---------------------------- |
+| [RD-M85L](../data/components/microshift-rd-m85l.json) | Long cage, 2/3×10-speed  | `[2, 3]`                     |
+| [RD-M85S](../data/components/microshift-rd-m85s.json) | Short cage, 1/2×10-speed | `[1, 2]`                     |
 
 These source the existing `available_front_speeds` property directly. The accompanying `front_speed_reference_note` scopes the options to the documented ten-speed configurations; it does not promise every combination with another separately recorded rear-speed option. Neither model is assigned an arbitrary single `front_speeds` value.
 

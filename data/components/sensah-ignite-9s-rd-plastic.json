@@ -3,9 +3,7 @@
   "slug": "ignite-9s-rd-plastic",
   "name": "IGNITE 9S RD plastic-body rear derailleur",
   "manufacturer_id": "sensah",
-  "groupset_ids": [
-    "sensah-ignite-9s"
-  ],
+  "groupset_ids": ["sensah-ignite-9s"],
   "type": "rear-derailleur",
   "model_number": "IGNITE 9S RD",
   "weight_g": 230,

@@ -3,9 +3,7 @@
   "slug": "rd-2200",
   "name": "Road rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-2200"
-  ],
+  "groupset_ids": ["shimano-2200"],
   "type": "rear-derailleur",
   "model_number": "RD-2200",
   "weight_g": 288,

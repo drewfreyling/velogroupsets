@@ -10,12 +10,12 @@ The original [2026 manufacturer catalogue](https://www.microshift.com/wp-content
 
 The left-hand table on printed page 51 explicitly lists bar-end shifter sets. The right-hand table on page 52 lists flat-bar thumb shifter sets. Each model's plural description identifies 2/3×8 shifting, a left friction control and the right control's operating mode.
 
-| Model | Controls | Right mode | Complete pair weight |
-| --- | --- | --- | ---: |
-| [BS-T08](../data/components/microshift-bs-t08.json) | Bar end | Index / Friction | 163 g |
-| [BS-A08](../data/components/microshift-bs-a08.json) | Bar end | Index | 162 g |
-| [SL-T08](../data/components/microshift-sl-t08.json) | Flat bar thumb | Index / Friction | 141 g |
-| [SL-A08](../data/components/microshift-sl-a08.json) | Flat bar thumb | Index | 140 g |
+| Model                                               | Controls       | Right mode       | Complete pair weight |
+| --------------------------------------------------- | -------------- | ---------------- | -------------------: |
+| [BS-T08](../data/components/microshift-bs-t08.json) | Bar end        | Index / Friction |                163 g |
+| [BS-A08](../data/components/microshift-bs-a08.json) | Bar end        | Index            |                162 g |
+| [SL-T08](../data/components/microshift-sl-t08.json) | Flat bar thumb | Index / Friction |                141 g |
+| [SL-A08](../data/components/microshift-sl-a08.json) | Flat bar thumb | Index            |                140 g |
 
 These are direct manufacturer per-model set figures, accepted as complete pair weights under the [shifter guidelines](weights-guidelines.md#shifters). No weight is doubled or calculated. `available_front_speeds: [2, 3]` records the documented double/triple friction-control options without selecting a single front-speed count. Cable and housing inclusion remains unspecified.
 
@@ -25,15 +25,15 @@ The existing R8 integrated controls and SL-R758 pairs remain unchanged. In parti
 
 Printed page 52 explicitly places these seven cassettes in R8. Their complete eight-sprocket sequences identify the weighed configuration.
 
-| Model | Configuration | Sprockets | Finish | Weight |
-| --- | --- | --- | --- | ---: |
-| [CS-H082](../data/components/microshift-cs-h082-11-34.json) | 11–34T | 11/13/15/18/21/24/28/34 | Nickel plated | 344 g |
-| [CS-H082](../data/components/microshift-cs-h082-11-32.json) | 11–32T | 11/13/15/18/21/24/28/32 | Nickel plated | 318 g |
-| [CS-H082](../data/components/microshift-cs-h082-12-32.json) | 12–32T | 12/13/15/18/21/24/28/32 | Nickel plated | 339 g |
-| [CS-H082](../data/components/microshift-cs-h082-11-28.json) | 11–28T | 11/13/15/17/19/21/24/28 | Nickel plated | 270 g |
-| [CS-H081](../data/components/microshift-cs-h081-11-28.json) | 11–28T | 11/13/15/17/19/21/24/28 | Black plated | 270 g |
-| [CS-H081](../data/components/microshift-cs-h081-12-28.json) | 12–28T | 12/13/15/17/19/21/24/28 | Black plated | 273 g |
-| [CS-H081](../data/components/microshift-cs-h081-12-25.json) | 12–25T | 12/13/15/17/19/21/23/25 | Black plated | 264 g |
+| Model                                                       | Configuration | Sprockets               | Finish        | Weight |
+| ----------------------------------------------------------- | ------------- | ----------------------- | ------------- | -----: |
+| [CS-H082](../data/components/microshift-cs-h082-11-34.json) | 11–34T        | 11/13/15/18/21/24/28/34 | Nickel plated |  344 g |
+| [CS-H082](../data/components/microshift-cs-h082-11-32.json) | 11–32T        | 11/13/15/18/21/24/28/32 | Nickel plated |  318 g |
+| [CS-H082](../data/components/microshift-cs-h082-12-32.json) | 12–32T        | 12/13/15/18/21/24/28/32 | Nickel plated |  339 g |
+| [CS-H082](../data/components/microshift-cs-h082-11-28.json) | 11–28T        | 11/13/15/17/19/21/24/28 | Nickel plated |  270 g |
+| [CS-H081](../data/components/microshift-cs-h081-11-28.json) | 11–28T        | 11/13/15/17/19/21/24/28 | Black plated  |  270 g |
+| [CS-H081](../data/components/microshift-cs-h081-12-28.json) | 12–28T        | 12/13/15/17/19/21/24/28 | Black plated  |  273 g |
+| [CS-H081](../data/components/microshift-cs-h081-12-25.json) | 12–25T        | 12/13/15/17/19/21/23/25 | Black plated  |  264 g |
 
 Distinct manufacturer model codes and tooth configurations remain separate records, including the two 270 g 11–28T references. Lockring inclusion follows the existing cassette convention. No unlisted freehub specification or lockring material is inferred, and no membership is inferred from compatibility.
 

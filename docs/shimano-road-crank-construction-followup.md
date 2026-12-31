@@ -2,18 +2,18 @@
 
 Reviewed on **26 December 2026** from Shimano's original manufacturer tables. This pass fills **58 absent specification entries across ten existing cranksets** and adds FC-4700's missing **48/34T** gearing option, using existing field names and schemas.
 
-| Existing record | Construction | Crank-arm finish | Chainring materials, outer / middle / inner | Entries added |
-| --- | --- | --- | --- | --- |
-| [FC-5750](../data/components/shimano-fc-5750.json) | HOLLOWTECH II | Anodized | Aluminum / — / aluminum | 6 |
-| [FC-5703](../data/components/shimano-fc-5703.json) | HOLLOWTECH II | Anodized | Aluminum / aluminum / aluminum | 6 |
-| [FC-CX50](../data/components/shimano-fc-cx50.json) | 2-piece | Anodized | Aluminum / — / aluminum | 6 |
-| [FC-R4000](../data/components/shimano-fc-r4000.json) | 2-piece | Anodized | Aluminum+Resin / — / aluminum | 6 |
-| [FC-4700](../data/components/shimano-fc-4700.json) | 2-piece | Anodized | Qualified Aluminum/Resin or Aluminum/GFRP / — / aluminum | 6 |
-| [FC-4703](../data/components/shimano-fc-4703.json) | 2-piece | Anodized | Aluminum+GFRP / aluminum / **steel** | 6 |
-| [FC-R3030](../data/components/shimano-fc-r3030.json) | 2-piece | Painted | Aluminum+Resin / **steel** / **steel** | 5 |
-| [FC-R3000](../data/components/shimano-fc-r3000.json) | 2-piece | Painted | Aluminum+Resin / — / **steel** | 6 |
-| [FC-R2030](../data/components/shimano-fc-r2030.json) | 2-piece | Painted | **Steel+Resin** / steel / steel | 5 |
-| [FC-R2000](../data/components/shimano-fc-r2000.json) | 2-piece | Painted | **Steel+Resin** / — / steel | 6 |
+| Existing record                                      | Construction  | Crank-arm finish | Chainring materials, outer / middle / inner              | Entries added |
+| ---------------------------------------------------- | ------------- | ---------------- | -------------------------------------------------------- | ------------- |
+| [FC-5750](../data/components/shimano-fc-5750.json)   | HOLLOWTECH II | Anodized         | Aluminum / — / aluminum                                  | 6             |
+| [FC-5703](../data/components/shimano-fc-5703.json)   | HOLLOWTECH II | Anodized         | Aluminum / aluminum / aluminum                           | 6             |
+| [FC-CX50](../data/components/shimano-fc-cx50.json)   | 2-piece       | Anodized         | Aluminum / — / aluminum                                  | 6             |
+| [FC-R4000](../data/components/shimano-fc-r4000.json) | 2-piece       | Anodized         | Aluminum+Resin / — / aluminum                            | 6             |
+| [FC-4700](../data/components/shimano-fc-4700.json)   | 2-piece       | Anodized         | Qualified Aluminum/Resin or Aluminum/GFRP / — / aluminum | 6             |
+| [FC-4703](../data/components/shimano-fc-4703.json)   | 2-piece       | Anodized         | Aluminum+GFRP / aluminum / **steel**                     | 6             |
+| [FC-R3030](../data/components/shimano-fc-r3030.json) | 2-piece       | Painted          | Aluminum+Resin / **steel** / **steel**                   | 5             |
+| [FC-R3000](../data/components/shimano-fc-r3000.json) | 2-piece       | Painted          | Aluminum+Resin / — / **steel**                           | 6             |
+| [FC-R2030](../data/components/shimano-fc-r2030.json) | 2-piece       | Painted          | **Steel+Resin** / steel / steel                          | 5             |
+| [FC-R2000](../data/components/shimano-fc-r2000.json) | 2-piece       | Painted          | **Steel+Resin** / — / steel                              | 6             |
 
 Every model gains its explicitly listed **aluminum crank arms**, construction, finish, chainring materials and manufacturer-recommended bottom-bracket alternatives. Eight gain `includes_chain_guard: false` from affirmative **Without chain/bash guard** cells. FC-R3030 and FC-R2030 already record the same configuration under `chain_guard_included: false`; that existing field is preserved without adding a duplicate flag.
 

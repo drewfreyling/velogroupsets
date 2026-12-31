@@ -3,9 +3,7 @@
   "slug": "bl-m601",
   "name": "Deore LX V-brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m560"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m560"],
   "type": "brake-levers",
   "model_number": "BL-M601",
   "weight_g": 175,

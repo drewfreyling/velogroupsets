@@ -3,9 +3,7 @@
   "slug": "st-ct95-7s",
   "name": "Altus C90 3×7 combined shift/brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-c90"
-  ],
+  "groupset_ids": ["shimano-altus-c90"],
   "type": "shifters",
   "model_number": "ST-CT95-7S",
   "weight_g": null,

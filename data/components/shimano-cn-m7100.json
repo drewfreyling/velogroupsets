@@ -3,10 +3,7 @@
   "slug": "cn-m7100",
   "name": "SLX M7100 chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m7100",
-    "shimano-grx-rx610"
-  ],
+  "groupset_ids": ["shimano-slx-m7100", "shimano-grx-rx610"],
   "type": "chain",
   "model_number": "CN-M7100",
   "weight_g": 252,

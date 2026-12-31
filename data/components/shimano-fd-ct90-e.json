@@ -3,9 +3,7 @@
   "slug": "fd-ct90-e",
   "name": "Altus C90 front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-c90"
-  ],
+  "groupset_ids": ["shimano-altus-c90"],
   "type": "front-derailleur",
   "model_number": "FD-CT90-E",
   "weight_g": null,

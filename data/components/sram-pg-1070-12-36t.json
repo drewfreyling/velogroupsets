@@ -3,9 +3,7 @@
   "slug": "pg-1070-12-36t",
   "name": "PG-1070 ten-speed 12–36T cassette",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x9-10-speed"
-  ],
+  "groupset_ids": ["sram-x9-10-speed"],
   "type": "cassette",
   "model_number": "PG-1070",
   "weight_g": 360,
@@ -26,11 +24,6 @@
   "specifications": {
     "rear_speeds": 10,
     "sprocket_range": "12–36T",
-    "available_sprocket_ranges": [
-      "11–32T",
-      "12–32T",
-      "11–36T",
-      "12–36T"
-    ]
+    "available_sprocket_ranges": ["11–32T", "12–32T", "11–36T", "12–36T"]
   }
 }

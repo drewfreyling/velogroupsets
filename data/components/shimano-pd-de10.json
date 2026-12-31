@@ -3,9 +3,7 @@
   "slug": "pd-de10",
   "name": "Deore touring Dyna-Drive pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-touring-de10"
-  ],
+  "groupset_ids": ["shimano-deore-touring-de10"],
   "type": "pedals",
   "model_number": "PD-DE10",
   "weight_g": null,

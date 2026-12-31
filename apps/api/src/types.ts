@@ -23,9 +23,22 @@ export interface Env {
   PHOTO_CACHE_PURGE_TOKEN?: string;
   CLOUDFLARE_ZONE_ID?: string;
 }
-export interface Context { waitUntil(promise: Promise<unknown>): void; }
-export interface User { id:string; email:string; display_name:string; role:string; disabled:number; }
-export interface Session { user:User; tokenHash:string; csrf:string; createdAt:number; }
+export interface Context {
+  waitUntil(promise: Promise<unknown>): void;
+}
+export interface User {
+  id: string;
+  email: string;
+  display_name: string;
+  role: string;
+  disabled: number;
+}
+export interface Session {
+  user: User;
+  tokenHash: string;
+  csrf: string;
+  createdAt: number;
+}
 export interface Dependencies {
   fetcher?: typeof fetch;
   googleKeys?: any;

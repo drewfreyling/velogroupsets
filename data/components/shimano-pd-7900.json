@@ -3,10 +3,7 @@
   "slug": "pd-7900",
   "name": "Dura-Ace pedals",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7900",
-    "shimano-dura-ace-di2-7970"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7900", "shimano-dura-ace-di2-7970"],
   "type": "pedals",
   "model_number": "PD-7900",
   "weight_g": 248,
@@ -53,9 +50,7 @@
     "sealed_mechanism": true,
     "cleat_retention_adjustable": true,
     "supplied_cleat_model": "SM-SH11",
-    "optional_cleat_models": [
-      "SM-SH10"
-    ],
+    "optional_cleat_models": ["SM-SH10"],
     "optional_reflector_model": "SM-PD58",
     "body_material": "Carbon",
     "body_finish": "Painted",

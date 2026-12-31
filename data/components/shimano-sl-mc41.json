@@ -3,9 +3,7 @@
   "slug": "sl-mc41",
   "name": "SL-MC41 3×8 standalone shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-rc"
-  ],
+  "groupset_ids": ["shimano-stx-rc"],
   "type": "shifters",
   "model_number": "SL-MC41",
   "weight_g": 289,

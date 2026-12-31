@@ -3,9 +3,7 @@
   "slug": "sl-mt60",
   "name": "Deore thumb-shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-mt60"
-  ],
+  "groupset_ids": ["shimano-deore-mt60"],
   "type": "shifters",
   "model_number": "SL-MT60",
   "weight_g": 210,
@@ -35,9 +33,6 @@
   "specifications": {
     "weight_basis": "Pair",
     "clamp_diameter_mm": 22.2,
-    "shift_modes": [
-      "SIS",
-      "Friction"
-    ]
+    "shift_modes": ["SIS", "Friction"]
   }
 }

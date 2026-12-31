@@ -3,9 +3,7 @@
   "slug": "bl-a351",
   "name": "Exage 400EX aero brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-400ex"
-  ],
+  "groupset_ids": ["shimano-exage-400ex"],
   "type": "brake-levers",
   "model_number": "BL-A351",
   "weight_g": 302,
@@ -24,10 +22,7 @@
   ],
   "specifications": {
     "lever_style": "Aero",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "lever_stroke_mm": 88,
     "brake_system": "SLR",
     "weight_basis": "Pair"

@@ -3,9 +3,7 @@
   "slug": "305-101",
   "name": "C-Record pedal pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-c-record-180"
-  ],
+  "groupset_ids": ["campagnolo-c-record-180"],
   "type": "pedals",
   "model_number": "305/101",
   "weight_g": null,

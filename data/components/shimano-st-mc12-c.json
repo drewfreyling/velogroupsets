@@ -3,9 +3,7 @@
   "slug": "st-mc12-c",
   "name": "Alivio 3×7 2.5-finger shift/brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc16"
-  ],
+  "groupset_ids": ["shimano-alivio-mc16"],
   "type": "shifters",
   "model_number": "ST-MC12-C",
   "weight_g": null,

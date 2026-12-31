@@ -3,9 +3,7 @@
   "slug": "1040-a",
   "name": "Nuovo Gran Sport headset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-nuovo-gran-sport"
-  ],
+  "groupset_ids": ["campagnolo-nuovo-gran-sport"],
   "type": "headset",
   "model_number": "1040/A",
   "weight_g": null,

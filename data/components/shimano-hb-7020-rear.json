@@ -3,9 +3,7 @@
   "slug": "hb-7020-rear",
   "name": "Dura-Ace 10 mm-pitch track rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-10-7000"
-  ],
+  "groupset_ids": ["shimano-dura-ace-10-7000"],
   "type": "rear-hub",
   "model_number": "HB-7020",
   "weight_g": 295,

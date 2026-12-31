@@ -3,9 +3,7 @@
   "slug": "rd-6401",
   "name": "600 Ultegra eight-speed rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ultegra-6400"
-  ],
+  "groupset_ids": ["shimano-600-ultegra-6400"],
   "type": "rear-derailleur",
   "model_number": "RD-6401",
   "weight_g": 215,

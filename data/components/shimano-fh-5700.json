@@ -3,9 +3,7 @@
   "slug": "fh-5700",
   "name": "105 rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5700"
-  ],
+  "groupset_ids": ["shimano-105-5700"],
   "type": "rear-hub",
   "model_number": "FH-5700",
   "weight_g": null,
@@ -40,21 +38,14 @@
   "specifications": {
     "axle_type": "Quick release",
     "over_locknut_dimension_mm": 130,
-    "spoke_hole_options": [
-      32,
-      36
-    ],
+    "spoke_hole_options": [32, 36],
     "flange_distance_mm": 57.9,
     "flange_pitch_circle_diameter_mm": 45,
     "dish_mm": 8.4,
     "axle_length_mm": 141,
     "axle_material": "Steel",
     "quick_release_skewer_length_mm": 163,
-    "available_rear_speeds": [
-      8,
-      9,
-      10
-    ],
+    "available_rear_speeds": [8, 9, 10],
     "hub_seal_type": "Labyrinth and Contact",
     "hub_shell_material": "Aluminum",
     "hub_shell_finish": "Anodized",

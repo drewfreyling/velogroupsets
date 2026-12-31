@@ -3,9 +3,7 @@
   "slug": "gx-1200-2x10-crankset",
   "name": "GX-1200 2×10 double crankset",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-gx-2x10"
-  ],
+  "groupset_ids": ["sram-gx-2x10"],
   "type": "crankset",
   "model_number": "GX-1200 2x10 X-GLIDE",
   "weight_g": null,
@@ -26,19 +24,9 @@
     "rear_speeds": 10,
     "crank_arm_material": "7000-series aluminum",
     "chainring_material": "AL-7075-T651",
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
-    "available_chainring_combinations": [
-      "34/22T",
-      "36/22T",
-      "38/24T"
-    ],
-    "spindle_interfaces": [
-      "GXP",
-      "BB30"
-    ],
+    "available_crank_lengths_mm": [170, 175],
+    "available_chainring_combinations": ["34/22T", "36/22T", "38/24T"],
+    "spindle_interfaces": ["GXP", "BB30"],
     "chainring_profile": "X-GLIDE"
   }
 }

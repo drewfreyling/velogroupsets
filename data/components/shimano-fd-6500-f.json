@@ -3,9 +3,7 @@
   "slug": "fd-6500-f",
   "name": "Ultegra nine-speed braze-on front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6500"
-  ],
+  "groupset_ids": ["shimano-ultegra-6500"],
   "type": "front-derailleur",
   "model_number": "FD-6500-F",
   "weight_g": 81,

@@ -3,9 +3,7 @@
   "slug": "fc-m770",
   "name": "Deore XT crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m770"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m770"],
   "type": "crankset",
   "model_number": "FC-M770",
   "weight_g": 760,
@@ -43,16 +41,9 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ],
+    "bolt_circle_diameters_mm": [104, 64],
     "crank_length_mm": 175,
-    "chainrings_teeth": [
-      44,
-      32,
-      22
-    ],
+    "chainrings_teeth": [44, 32, 22],
     "front_speeds": 3,
     "rear_speeds": 9,
     "includes_bottom_bracket": false,
@@ -62,9 +53,7 @@
     "bottom_bracket_model": "SM-BB70",
     "chainline_mm": 50,
     "includes_chain_guard": false,
-    "available_chainring_combinations": [
-      "44/32/22T"
-    ],
+    "available_chainring_combinations": ["44/32/22T"],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "compatible_chain": "Super Narrow HG for 9-speed"
   }

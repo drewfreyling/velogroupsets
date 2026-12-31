@@ -3,9 +3,7 @@
   "slug": "rd-a550",
   "name": "RX100 rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rx100-a550"
-  ],
+  "groupset_ids": ["shimano-rx100-a550"],
   "type": "rear-derailleur",
   "model_number": "RD-A550",
   "weight_g": 280,
@@ -16,10 +14,7 @@
     "retrieved_on": "2026-11-07"
   },
   "specifications": {
-    "rear_speeds": [
-      6,
-      7
-    ],
+    "rear_speeds": [6, 7],
     "total_capacity_teeth": 28,
     "maximum_sprocket_teeth": 28,
     "minimum_sprocket_teeth": 12,

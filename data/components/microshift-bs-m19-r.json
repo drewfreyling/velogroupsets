@@ -3,9 +3,7 @@
   "slug": "bs-m19-r",
   "name": "ADVENT bar-end right-hand shifter",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent"
-  ],
+  "groupset_ids": ["microshift-advent"],
   "type": "shifters",
   "model_number": "BS-M19-R",
   "weight_g": 75,

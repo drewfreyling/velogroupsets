@@ -3,9 +3,7 @@
   "slug": "fh-m801",
   "name": "Saint rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m800"
-  ],
+  "groupset_ids": ["shimano-saint-m800"],
   "type": "rear-hub",
   "model_number": "FH-M801",
   "weight_g": 465,
@@ -39,22 +37,13 @@
   ],
   "specifications": {
     "over_locknut_dimension_mm": 135,
-    "available_spoke_holes": [
-      32,
-      36
-    ],
+    "available_spoke_holes": [32, 36],
     "axle_diameter_mm": 10,
     "axle_type": "10 mm axle (nut type)",
     "rotor_mount_reference": "Oversized Center Lock",
-    "weight_exclusions": [
-      "Axle",
-      "Quick release"
-    ],
+    "weight_exclusions": ["Axle", "Quick release"],
     "rear_speeds": 9,
-    "available_rear_speeds": [
-      8,
-      9
-    ]
+    "available_rear_speeds": [8, 9]
   },
   "weight_excludes_skewers": true
 }

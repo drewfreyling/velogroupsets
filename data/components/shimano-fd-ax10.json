@@ -3,9 +3,7 @@
   "slug": "fd-ax10",
   "name": "Positron AX front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ax-road"
-  ],
+  "groupset_ids": ["shimano-ax-road"],
   "type": "front-derailleur",
   "model_number": "FD-AX10",
   "weight_g": null,

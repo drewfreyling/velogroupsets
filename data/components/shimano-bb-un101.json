@@ -67,9 +67,6 @@
     "interface": "Square taper",
     "bottom_bracket_type": "Cartridge",
     "adapter_material": "Resin",
-    "assembly_options": [
-      "Standard",
-      "Chain case"
-    ]
+    "assembly_options": ["Standard", "Chain case"]
   }
 }

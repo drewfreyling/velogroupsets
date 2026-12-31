@@ -3,9 +3,7 @@
   "slug": "sl-m759-3",
   "name": "Flat bar shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-marvo-lt"
-  ],
+  "groupset_ids": ["microshift-marvo-lt"],
   "type": "shifters",
   "model_number": "SL-M759-3",
   "weight_g": 271,

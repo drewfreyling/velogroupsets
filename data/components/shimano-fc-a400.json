@@ -3,9 +3,7 @@
   "slug": "fc-a400",
   "name": "Exage 400EX Biopace crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-400ex"
-  ],
+  "groupset_ids": ["shimano-exage-400ex"],
   "type": "crankset",
   "model_number": "FC-A400",
   "weight_g": 920,
@@ -29,10 +27,7 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      42
-    ],
+    "chainrings_teeth": [52, 42],
     "front_speeds": 2,
     "includes_bottom_bracket": false,
     "bolt_circle_diameter_mm": 130

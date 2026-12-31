@@ -3,9 +3,7 @@
   "slug": "904-000",
   "name": "Triomphe threaded headset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-triomphe-267"
-  ],
+  "groupset_ids": ["campagnolo-triomphe-267"],
   "type": "headset",
   "model_number": "904/000",
   "weight_g": null,

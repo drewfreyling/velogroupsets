@@ -3,9 +3,7 @@
   "slug": "hp-7500",
   "name": "Dura-Ace track threaded headset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-track-7500"
-  ],
+  "groupset_ids": ["shimano-dura-ace-track-7500"],
   "type": "headset",
   "model_number": "HP-7500",
   "weight_g": null,
@@ -43,9 +41,6 @@
     "ball_race_finish": "Polished",
     "bearing_type": "Loose balls",
     "bearing_ball_size": "5/32 inch",
-    "available_thread_standards": [
-      "English",
-      "French"
-    ]
+    "available_thread_standards": ["English", "French"]
   }
 }

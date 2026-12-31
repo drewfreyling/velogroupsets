@@ -3,9 +3,7 @@
   "slug": "sl-m6295-r",
   "name": "ADVENT Quick Trigger Pro indicator right-hand shifter",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent"
-  ],
+  "groupset_ids": ["microshift-advent"],
   "type": "shifters",
   "model_number": "SL-M6295-R",
   "weight_g": 130,

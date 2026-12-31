@@ -3,9 +3,7 @@
   "slug": "sl-t1110",
   "name": "SL-T1110 shift controls",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-t9"
-  ],
+  "groupset_ids": ["ltwoo-t9"],
   "type": "shifters",
   "model_number": "SL-T1110",
   "weight_g": 122,

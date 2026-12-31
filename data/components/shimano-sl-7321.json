@@ -3,9 +3,7 @@
   "slug": "sl-7321",
   "name": "Dura-Ace AX braze-on b, oval e tube downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ax-7300"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ax-7300"],
   "type": "shifters",
   "model_number": "SL-7321",
   "weight_g": 69,

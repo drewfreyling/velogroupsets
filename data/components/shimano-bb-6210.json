@@ -3,10 +3,7 @@
   "slug": "bb-6210",
   "name": "600 EX square-taper bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6200",
-    "shimano-deore-touring-de10"
-  ],
+  "groupset_ids": ["shimano-600-ex-6200", "shimano-deore-touring-de10"],
   "type": "bottom-bracket",
   "model_number": "BB-6210",
   "weight_g": null,

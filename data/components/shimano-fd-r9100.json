@@ -3,9 +3,7 @@
   "slug": "fd-r9100",
   "name": "Dura-Ace front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-r9100"
-  ],
+  "groupset_ids": ["shimano-dura-ace-r9100"],
   "type": "front-derailleur",
   "model_number": "FD-R9100",
   "weight_g": 70,
@@ -49,10 +47,7 @@
     "rear_speeds": 11,
     "chainline_mm": 43.5,
     "maximum_chainring_teeth": 55,
-    "chainstay_angle_range_degrees": [
-      61,
-      66
-    ],
+    "chainstay_angle_range_degrees": [61, 66],
     "minimum_large_chainring_teeth": 50,
     "cage_material": "Aluminum",
     "compatible_chain": "LINKGLIDE, HG 11-speed",

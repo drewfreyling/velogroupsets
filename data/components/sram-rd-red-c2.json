@@ -3,9 +3,7 @@
   "slug": "rd-red-c2",
   "name": "RED rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-red-22"
-  ],
+  "groupset_ids": ["sram-red-22"],
   "type": "rear-derailleur",
   "model_number": "RD-RED-C2",
   "weight_g": 145,

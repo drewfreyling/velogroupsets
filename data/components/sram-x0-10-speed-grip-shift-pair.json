@@ -3,9 +3,7 @@
   "slug": "x0-10-speed-grip-shift-pair",
   "name": "X0 ten-speed grip shift control pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x0-10-speed"
-  ],
+  "groupset_ids": ["sram-x0-10-speed"],
   "type": "shifters",
   "model_number": "X0 Grip Shift",
   "weight_g": 287,
@@ -23,10 +21,7 @@
     "rear_speeds": 10,
     "control_type": "Grip Shift",
     "cable_pull_ratio": "Exact Actuation",
-    "available_front_speeds": [
-      2,
-      3
-    ],
+    "available_front_speeds": [2, 3],
     "includes_cables": true,
     "includes_grips": true
   }

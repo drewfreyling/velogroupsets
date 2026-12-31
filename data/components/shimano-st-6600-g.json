@@ -3,9 +3,7 @@
   "slug": "st-6600-g",
   "name": "Ultegra SL Dual Control lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-sl-6600"
-  ],
+  "groupset_ids": ["shimano-ultegra-sl-6600"],
   "type": "shifters",
   "model_number": "ST-6600-G",
   "weight_g": 447,

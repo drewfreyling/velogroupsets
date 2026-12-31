@@ -3,9 +3,7 @@
   "slug": "cs-h110-11-28",
   "name": "11-speed 11–28T cassette",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-centos-11"
-  ],
+  "groupset_ids": ["microshift-centos-11"],
   "type": "cassette",
   "model_number": "CS-H110",
   "weight_g": 311,
@@ -25,19 +23,7 @@
   "specifications": {
     "rear_speeds": 11,
     "sprocket_range": "11–28T",
-    "sprockets_teeth": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      19,
-      21,
-      24,
-      28
-    ],
+    "sprockets_teeth": [11, 12, 13, 14, 15, 16, 17, 19, 21, 24, 28],
     "finish": "Chrome plated"
   }
 }

@@ -3,9 +3,7 @@
   "slug": "ec-09vlcg",
   "name": "Veloce shifters pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-veloce-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-veloce-9-speed"],
   "type": "shifters",
   "model_number": "EC-09VLCG",
   "weight_g": 453,

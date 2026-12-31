@@ -3,9 +3,7 @@
   "slug": "st-r9160",
   "name": "Dura-Ace shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-di2-r9150"
-  ],
+  "groupset_ids": ["shimano-dura-ace-di2-r9150"],
   "type": "shifters",
   "model_number": "ST-R9160",
   "weight_g": 127,
@@ -50,10 +48,7 @@
     "reach_adjustable": true,
     "brake_lever_material": "CFRP",
     "bracket_material": "GFRP",
-    "handlebar_inner_diameter_range_mm": [
-      19,
-      22.5
-    ],
+    "handlebar_inner_diameter_range_mm": [19, 22.5],
     "di2_wired_shifting": true,
     "di2_wireless_shifting": false,
     "etube_firmware_update": true,

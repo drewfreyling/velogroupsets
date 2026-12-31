@@ -3,9 +3,7 @@
   "slug": "fd-m785-e2",
   "name": "Deore XT direct-mount double front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m780"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m780"],
   "type": "front-derailleur",
   "model_number": "FD-M785-E2",
   "weight_g": 127,
@@ -46,10 +44,7 @@
     "chainline_mm": 48.8,
     "maximum_chainring_teeth": 44,
     "chain_compatibility": "HG-X 10-speed",
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
+    "chainstay_angle_range_degrees": [66, 69],
     "minimum_large_chainring_teeth": 38,
     "cage_material": "Steel",
     "bracket_material": "Aluminum",

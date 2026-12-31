@@ -3,9 +3,7 @@
   "slug": "fd7-co3b",
   "name": "Comp Triple front derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-comp-triple-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-comp-triple-10-speed"],
   "type": "front-derailleur",
   "model_number": "FD7-CO3B",
   "weight_g": null,

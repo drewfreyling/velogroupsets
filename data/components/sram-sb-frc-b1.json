@@ -3,9 +3,7 @@
   "slug": "sb-frc-b1",
   "name": "Force shift/brake control pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-force-10-speed"
-  ],
+  "groupset_ids": ["sram-force-10-speed"],
   "type": "shifters",
   "model_number": "SB-FRC-B1",
   "weight_g": 302,

@@ -3,11 +3,7 @@
   "slug": "fd-m3120-d",
   "name": "Alivio double front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-m3100",
-    "shimano-acera-m3000",
-    "shimano-altus-m2000"
-  ],
+  "groupset_ids": ["shimano-alivio-m3100", "shimano-acera-m3000", "shimano-altus-m2000"],
   "type": "front-derailleur",
   "model_number": "FD-M3120-D",
   "weight_g": null,
@@ -45,12 +41,7 @@
     "maximum_front_difference_teeth": 14,
     "swing_type": "Side swing",
     "mounting_type_detail": "D-type",
-    "available_chainlines_mm": [
-      48.8,
-      51.8
-    ],
-    "compatible_chainring_combinations": [
-      "36/22T"
-    ]
+    "available_chainlines_mm": [48.8, 51.8],
+    "compatible_chainring_combinations": ["36/22T"]
   }
 }

@@ -4,16 +4,16 @@ Reviewed on **22 December 2026** against Shimano's original 2012 Trade-Sales Man
 
 ## Weight references
 
-| Model and actual reference | Weight | Catalogue change | Manufacturer weight source |
-| --- | ---: | --- | --- |
-| RD-M980, SGS | 177 g | Fill the existing SGS reference | [2012 manual, PDF/printed page 31](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=31) |
-| RD-M980-GS | 175 g | Add the separately published GS model | Same page |
-| RD-M985-GS | 208 g | Add the original Shadow RD+ GS model | Same page |
-| RD-M985-SGS | 210 g | Add the original Shadow RD+ SGS model | Same page |
-| SL-M980 | 196 g | Fill the existing original band-clamp control pair | Same page |
-| SL-M980-I | 162 g | Add the original I-spec control pair | Same page |
-| RD-M780, SGS | 234 g | Fill the existing SGS reference | [2012 manual, PDF/printed page 43](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=43) |
-| RD-M780-GS | 230 g | Add the separately published GS model | Same page |
+| Model and actual reference | Weight | Catalogue change                                   | Manufacturer weight source                                                                                                                                        |
+| -------------------------- | -----: | -------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| RD-M980, SGS               |  177 g | Fill the existing SGS reference                    | [2012 manual, PDF/printed page 31](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=31) |
+| RD-M980-GS                 |  175 g | Add the separately published GS model              | Same page                                                                                                                                                         |
+| RD-M985-GS                 |  208 g | Add the original Shadow RD+ GS model               | Same page                                                                                                                                                         |
+| RD-M985-SGS                |  210 g | Add the original Shadow RD+ SGS model              | Same page                                                                                                                                                         |
+| SL-M980                    |  196 g | Fill the existing original band-clamp control pair | Same page                                                                                                                                                         |
+| SL-M980-I                  |  162 g | Add the original I-spec control pair               | Same page                                                                                                                                                         |
+| RD-M780, SGS               |  234 g | Fill the existing SGS reference                    | [2012 manual, PDF/printed page 43](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=43) |
+| RD-M780-GS                 |  230 g | Add the separately published GS model              | Same page                                                                                                                                                         |
 
 The manual prints distinct GS and SGS masses. Existing unsuffixed RD-M980 and RD-M780 records already select SGS in their specifications; their IDs and model numbers remain unchanged. No overlapping SGS records are added. The new GS records retain the manufacturer's cage suffix, rather than presenting the lighter figure as a weight for either cage.
 

@@ -3,9 +3,7 @@
   "slug": "sb-red-a1",
   "name": "RED shifters pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-red-10-speed"
-  ],
+  "groupset_ids": ["sram-red-10-speed"],
   "type": "shifters",
   "model_number": "SB-RED-A1",
   "weight_g": 280,

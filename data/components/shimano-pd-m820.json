@@ -3,9 +3,7 @@
   "slug": "pd-m820",
   "name": "Saint SPD pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m820"
-  ],
+  "groupset_ids": ["shimano-saint-m820"],
   "type": "pedals",
   "model_number": "PD-M820",
   "weight_g": 546,
@@ -45,10 +43,7 @@
   "specifications": {
     "weight_basis": "Pair",
     "pedal_system": "SPD",
-    "weight_exclusions": [
-      "Traction pins",
-      "Washers"
-    ],
+    "weight_exclusions": ["Traction pins", "Washers"],
     "pins_per_side": 4,
     "pins_adjustable": true,
     "sealed_mechanism": true,

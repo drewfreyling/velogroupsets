@@ -3,9 +3,7 @@
   "slug": "fh-ad65-rear",
   "name": "Adamas AX quick-release rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-adamas-ax"
-  ],
+  "groupset_ids": ["shimano-adamas-ax"],
   "type": "rear-hub",
   "model_number": "FH-AD65",
   "weight_g": null,

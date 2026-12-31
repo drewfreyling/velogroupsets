@@ -3,9 +3,7 @@
   "slug": "fd-at12",
   "name": "Altus front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-selecta-road"
-  ],
+  "groupset_ids": ["shimano-altus-selecta-road"],
   "type": "front-derailleur",
   "model_number": "FD-AT12",
   "weight_g": 122,

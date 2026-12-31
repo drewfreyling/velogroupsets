@@ -2,9 +2,9 @@
 
 Reviewed on **26 December 2026**. Adds the missing **HB-5700** front hub and **FH-5700** rear freehub to [105 5700](../data/groupsets/shimano-105-5700.json), using existing fields and component types. The group retains its 2010 introduction year. No existing component or schema is changed.
 
-| Model | Reference details | Weight |
-| --- | --- | --- |
-| [HB-5700](../data/components/shimano-hb-5700.json) | Front; 100 mm O.L.D.; 108 mm axle; 32/36H options; 38 mm flange PCD; 71.6 mm flange distance | Not yet sourced without skewer |
+| Model                                              | Reference details                                                                                                 | Weight                         |
+| -------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ------------------------------ |
+| [HB-5700](../data/components/shimano-hb-5700.json) | Front; 100 mm O.L.D.; 108 mm axle; 32/36H options; 38 mm flange PCD; 71.6 mm flange distance                      | Not yet sourced without skewer |
 | [FH-5700](../data/components/shimano-fh-5700.json) | Rear; 130 mm O.L.D.; 141 mm axle; 32/36H options; 45 mm flange PCD; 57.9 mm flange distance; 8/9/10-speed freehub | Not yet sourced without skewer |
 
 ## Manufacturer evidence

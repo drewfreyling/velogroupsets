@@ -3,9 +3,7 @@
   "slug": "fh-m765",
   "name": "Deore XT rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m760"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m760"],
   "type": "rear-hub",
   "model_number": "FH-M765",
   "weight_g": 369,
@@ -31,16 +29,10 @@
     "axle_type": "Quick release",
     "disc_brake_compatible": true,
     "over_locknut_dimension_mm": 135,
-    "available_spoke_holes": [
-      32,
-      36
-    ],
+    "available_spoke_holes": [32, 36],
     "flange_distance_mm": 58.4,
     "dish_mm": 6.15,
-    "available_rear_speeds": [
-      8,
-      9
-    ],
+    "available_rear_speeds": [8, 9],
     "freehub_body_material": "Steel",
     "hub_shell_material": "Aluminum",
     "hub_shell_finish": "Anodized",
@@ -50,14 +42,8 @@
     "sealed_freehub_body": true,
     "flange_pitch_circle_diameter_mm": 45,
     "axle_thread": "M10",
-    "quick_release_skewer_length_options_mm": [
-      168,
-      173
-    ],
-    "available_model_variants": [
-      "FH-M765-L (black)",
-      "FH-M765-S (silver)"
-    ]
+    "quick_release_skewer_length_options_mm": [168, 173],
+    "available_model_variants": ["FH-M765-L (black)", "FH-M765-S (silver)"]
   },
   "weight_excludes_skewers": true
 }

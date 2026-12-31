@@ -3,9 +3,7 @@
   "slug": "fd-m616-d",
   "name": "Deore direct-mount front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m610"
-  ],
+  "groupset_ids": ["shimano-deore-m610"],
   "type": "front-derailleur",
   "model_number": "FD-M616-D",
   "weight_g": 149,

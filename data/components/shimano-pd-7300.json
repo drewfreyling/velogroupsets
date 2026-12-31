@@ -3,9 +3,7 @@
   "slug": "pd-7300",
   "name": "Dura-Ace AX DD pedal",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ax-7300"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ax-7300"],
   "type": "pedals",
   "model_number": "PD-7300",
   "weight_g": 214,

@@ -4,11 +4,11 @@
 
 Reviewed on 18 December 2026. Three missing complete headset models and five missing Athena nine-speed component memberships are added using existing fields and schemas. No existing weights, model identities, technical documents or specification values change.
 
-| Added headset | Documented range | Thread | Stack | Bearing-ball reference |
-| --- | --- | --- | ---: | --- |
-| [HS-21CH](../data/components/campagnolo-hs-21ch.json) | Chorus nine-speed | BC 1 inch × 24 tpi | 36.5 mm | Upper 5/32 inch; lower 3/16 inch |
-| [HS-21AT](../data/components/campagnolo-hs-21at.json) | Athena nine-speed | BC 1 inch × 24 tpi | 36.5 mm | Upper 5/32 inch; lower 3/16 inch |
-| [HS-11MI](../data/components/campagnolo-hs-11mi.json) | Mirage eight-speed | BC 1 inch × 24 tpi | 40.5 mm | 3/16 inch |
+| Added headset                                         | Documented range   | Thread             |   Stack | Bearing-ball reference           |
+| ----------------------------------------------------- | ------------------ | ------------------ | ------: | -------------------------------- |
+| [HS-21CH](../data/components/campagnolo-hs-21ch.json) | Chorus nine-speed  | BC 1 inch × 24 tpi | 36.5 mm | Upper 5/32 inch; lower 3/16 inch |
+| [HS-21AT](../data/components/campagnolo-hs-21at.json) | Athena nine-speed  | BC 1 inch × 24 tpi | 36.5 mm | Upper 5/32 inch; lower 3/16 inch |
+| [HS-11MI](../data/components/campagnolo-hs-11mi.json) | Mirage eight-speed | BC 1 inch × 24 tpi | 40.5 mm | 3/16 inch                        |
 
 ## Exact manufacturer references
 

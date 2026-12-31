@@ -6,10 +6,10 @@ This review uses the original [2026 manufacturer catalogue](https://www.microshi
 
 **PDF spread 24 / printed page 43** lists these missing left/right sets under Centos 11:
 
-| Model | Configuration | Pair weight |
-| --- | --- | ---: |
-| [SL-A11](../data/components/microshift-sl-a11.json) | Flat-bar thumb controls, 2×11, left friction and right index | 112 g |
-| [SL-R761](../data/components/microshift-sl-r761.json) | Xpress Plus flat-bar controls, 2×11, with gear indicators | 292 g |
+| Model                                                 | Configuration                                                | Pair weight |
+| ----------------------------------------------------- | ------------------------------------------------------------ | ----------: |
+| [SL-A11](../data/components/microshift-sl-a11.json)   | Flat-bar thumb controls, 2×11, left friction and right index |       112 g |
+| [SL-R761](../data/components/microshift-sl-r761.json) | Xpress Plus flat-bar controls, 2×11, with gear indicators    |       292 g |
 
 The manufacturer's plural set descriptions establish the pair reference, following the [shifter weight guidelines](weights-guidelines.md#shifters). Their per-model weights are accepted directly, without doubling. The manufacturer explicitly identifies two front speeds for these references; no triple configuration is inferred. Cable and housing inclusion remains unspecified. The exact SL-R761 model code is retained, without inventing a suffix.
 
@@ -27,15 +27,15 @@ Existing BS-A11 and SL-R861-2 records remain unchanged. Manufacturer compatibili
 
 **PDF spread 24 / printed page 44** explicitly lists these seven missing configurations in the Centos 11 range:
 
-| Model | Configuration | Sprockets | Weight |
-| --- | --- | --- | ---: |
-| [CS-G110](../data/components/microshift-cs-g110-11-32.json) | 11–32T | 11/12/13/14/15/17/19/21/24/28/32 | 314 g |
-| [CS-G110](../data/components/microshift-cs-g110-11-28.json) | 11–28T | 11/12/13/14/15/16/17/19/21/24/28 | 271 g |
-| [CS-G110](../data/components/microshift-cs-g110-11-25.json) | 11–25T | 11/12/13/14/15/16/17/19/21/23/25 | 264 g |
-| [CS-H110](../data/components/microshift-cs-h110-11-34.json) | 11–34T | 11/12/13/14/15/17/19/21/24/28/34 | 403 g |
-| [CS-H110](../data/components/microshift-cs-h110-11-32.json) | 11–32T | 11/12/13/14/15/17/19/21/24/28/32 | 371 g |
-| [CS-H110](../data/components/microshift-cs-h110-11-28.json) | 11–28T | 11/12/13/14/15/16/17/19/21/24/28 | 311 g |
-| [CS-H110](../data/components/microshift-cs-h110-11-25.json) | 11–25T | 11/12/13/14/15/16/17/19/21/23/25 | 301 g |
+| Model                                                       | Configuration | Sprockets                        | Weight |
+| ----------------------------------------------------------- | ------------- | -------------------------------- | -----: |
+| [CS-G110](../data/components/microshift-cs-g110-11-32.json) | 11–32T        | 11/12/13/14/15/17/19/21/24/28/32 |  314 g |
+| [CS-G110](../data/components/microshift-cs-g110-11-28.json) | 11–28T        | 11/12/13/14/15/16/17/19/21/24/28 |  271 g |
+| [CS-G110](../data/components/microshift-cs-g110-11-25.json) | 11–25T        | 11/12/13/14/15/16/17/19/21/23/25 |  264 g |
+| [CS-H110](../data/components/microshift-cs-h110-11-34.json) | 11–34T        | 11/12/13/14/15/17/19/21/24/28/34 |  403 g |
+| [CS-H110](../data/components/microshift-cs-h110-11-32.json) | 11–32T        | 11/12/13/14/15/17/19/21/24/28/32 |  371 g |
+| [CS-H110](../data/components/microshift-cs-h110-11-28.json) | 11–28T        | 11/12/13/14/15/16/17/19/21/24/28 |  311 g |
+| [CS-H110](../data/components/microshift-cs-h110-11-25.json) | 11–25T        | 11/12/13/14/15/16/17/19/21/23/25 |  301 g |
 
 All seven have chrome-plated finishes; the CS-G110 rows also identify an alloy spider. Full eleven-sprocket sequences distinguish the weighed references. Lockring inclusion follows the existing cassette convention. No freehub-interface or lockring-material claim is copied from the wider-range CS-G110 models, which remain unchanged.
 

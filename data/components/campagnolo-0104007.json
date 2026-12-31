@@ -3,9 +3,7 @@
   "slug": "0104007",
   "name": "Nuovo Record front derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-nuovo-record-original"
-  ],
+  "groupset_ids": ["campagnolo-nuovo-record-original"],
   "type": "front-derailleur",
   "model_number": "0104007",
   "weight_g": null,

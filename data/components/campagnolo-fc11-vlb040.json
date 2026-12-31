@@ -3,9 +3,7 @@
   "slug": "fc11-vlb040",
   "name": "Veloce ten-speed 170 mm crankset (50/34T)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-veloce-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-veloce-10-speed"],
   "type": "crankset",
   "model_number": "FC11-VLB040",
   "weight_g": null,
@@ -26,9 +24,6 @@
     "reference_edition": "2017 assembly-code table; not necessarily original launch equipment",
     "rear_speeds": 10,
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      50,
-      34
-    ]
+    "chainrings_teeth": [50, 34]
   }
 }

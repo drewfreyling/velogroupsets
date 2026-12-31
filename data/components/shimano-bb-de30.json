@@ -3,9 +3,7 @@
   "slug": "bb-de30",
   "name": "Deore touring triple bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-touring-de10"
-  ],
+  "groupset_ids": ["shimano-deore-touring-de10"],
   "type": "bottom-bracket",
   "model_number": "BB-DE30",
   "weight_g": null,

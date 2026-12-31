@@ -3,9 +3,7 @@
   "slug": "fc-sl24",
   "name": "Selecta-T double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-selecta-road"
-  ],
+  "groupset_ids": ["shimano-altus-selecta-road"],
   "type": "crankset",
   "model_number": "FC-SL24",
   "weight_g": null,
@@ -29,10 +27,7 @@
   ],
   "specifications": {
     "chainring_count": 2,
-    "crank_lengths_mm": [
-      165,
-      170
-    ],
+    "crank_lengths_mm": [165, 170],
     "includes_bottom_bracket": false,
     "interface": "Selecta Octa Joint"
   }

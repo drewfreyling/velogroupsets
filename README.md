@@ -31,6 +31,12 @@ The component types are Crankset, Bottom Bracket, Front Derailleur, Rear Deraill
 
 [Chains](docs/chains.md) have sourced groupset memberships, speed ratings and weights qualified by their reference link count. Shared chains have one canonical record across groupsets.
 
+The [Metrea U5000 review](docs/shimano-metrea.md) adds Shimano's missing Urban Sport range with H-type and flat-bar controls, single/double cranks, complete derailleur limits, eight qualified weights and documented shared equipment, using the existing schema.
+
+The [Dura-Ace Track 7500 audit](docs/dura-ace-7500-audit.md) fills missing crank, bottom-bracket and hub specifications and documents the remaining fixed-sprocket and weight gaps, using the existing schema.
+
+The [XTR / XT control and caliper review](docs/shimano-xtr-xt-control-caliper-weights.md) documents six missing weighted models with explicit manufacturer pair references, preserving distinct revisions and the existing schema. Its [XT follow-up](docs/shimano-xtr-xt-control-caliper-weights.md#xt-follow-up) adds the BL-M775 lever pair and BR-M776 banjo-hose caliper pair.
+
 [Brake calipers](docs/brake-calipers.md) support sourced front/rear pair weights or separate front and rear weights in one model record, including pads and mounting bolts. Unknown weights remain explicit.
 
 [Disc brakes](docs/disc-brakes.md) distinguish calipers, diameter-specific rotors and complete hydraulic systems. Their weights identify the actual included hardware; a complete system weight is never presented as a caliper weight. The [MTB inventory review](docs/mtb-inventory-review.md) documents the expanded Shimano inventories, Eagle AXS controls and newly sourced crank references.
@@ -113,7 +119,6 @@ The [catalogue source review](docs/dealer-catalogues.md) indexes manufacturer sc
 
 The [catalogue weight review](docs/catalogue-weight-review.md) fills 78 further weight gaps from Shimano and Campagnolo publications and records the remaining configuration and source gaps.
 
-
 ## Catalogue API
 
 The read-only API is generated JSON served directly by Cloudflare Workers Static Assets. Start at `/api/v1/index.json` or download `/api/v1/catalogue.json`. Collections and canonical detail files preserve curated records, source references and null weights. Successful GET/HEAD asset requests bypass Worker execution; Cloudflare documents direct static-asset requests as free and unlimited within platform limits. Files have eight-hour browser caching, platform ETags and public CORS.
@@ -190,19 +195,19 @@ See [the architecture document](docs/architecture.md) for request flows, upload 
 
 ### Responsibilities
 
-| Area | Proposed implementation |
-| --- | --- |
-| Curated groupset and component data | Versioned JSON in GitHub: manufacturers, groupsets and components, validated in CI |
-| Catalogue pages and search | Generated HTML, Tailwind CSS and a static search index |
-| Community API | TypeScript Worker for reads, comments, upload authorization, and moderation |
-| Community records | D1 for user references, comments, photo metadata, and moderation state |
-| Incoming originals | Bounded processing in memory; not retained in R2 |
-| Pending photos | Sanitised JPEGs in private temporary R2 storage |
-| Incident holds | Separate private R2 evidence bucket, only for justified cases |
-| Published photos | Approved image derivatives in a separate public R2 bucket, served through a custom domain |
-| Abuse prevention | Server-validated Turnstile, authentication, per-user quotas, and rate limits |
-| Infrastructure | OpenTofu in `infra/opentofu/` for Cloudflare resources and settings |
-| Delivery | GitHub Actions deploying trusted changes from `main` through Wrangler |
+| Area                                | Proposed implementation                                                                   |
+| ----------------------------------- | ----------------------------------------------------------------------------------------- |
+| Curated groupset and component data | Versioned JSON in GitHub: manufacturers, groupsets and components, validated in CI        |
+| Catalogue pages and search          | Generated HTML, Tailwind CSS and a static search index                                    |
+| Community API                       | TypeScript Worker for reads, comments, upload authorization, and moderation               |
+| Community records                   | D1 for user references, comments, photo metadata, and moderation state                    |
+| Incoming originals                  | Bounded processing in memory; not retained in R2                                          |
+| Pending photos                      | Sanitised JPEGs in private temporary R2 storage                                           |
+| Incident holds                      | Separate private R2 evidence bucket, only for justified cases                             |
+| Published photos                    | Approved image derivatives in a separate public R2 bucket, served through a custom domain |
+| Abuse prevention                    | Server-validated Turnstile, authentication, per-user quotas, and rate limits              |
+| Infrastructure                      | OpenTofu in `infra/opentofu/` for Cloudflare resources and settings                       |
+| Delivery                            | GitHub Actions deploying trusted changes from `main` through Wrangler                     |
 
 ## Repository layout
 
@@ -263,7 +268,7 @@ Set `SITE_URL` during builds to generate environment-specific canonical URLs and
 
 Infrastructure uses OpenTofu 1.13.9 and Cloudflare provider 5.28.1. CI checks ESLint, documentation, catalogue schemas/relationships, automation tests, OpenTofu formatting/validation/mocked tests, and workflow syntax. See [the infrastructure guide](infra/README.md) for local check commands, private R2 backend setup, environment configuration, and the manual plan/approval/apply workflow. CI also builds the static site, tests generated links and Worker routing, checks the Wrangler bundle, and runs Playwright in desktop and mobile Chromium configurations.
 
-The [local AI checks guide](docs/local-ai-checks.md) describes the Codex post-edit hook: changed code is linted locally, and Terraform edits receive isolated, backend-free OpenTofu validation. Run `npm run check:changed` manually in other AI clients. Conventional Commits remain required for contributors and AI agents; commit subjects and PR titles are not checked in CI.
+The [local AI checks guide](docs/local-ai-checks.md) describes the Codex post-edit hook: Prettier formats changed code, JSON and Markdown using the same configuration and ignores as `npm run format` before ESLint runs on code. Terraform edits receive isolated, backend-free OpenTofu validation. Run `npm run check:changed` manually in other AI clients. Conventional Commits remain required for contributors and AI agents; commit subjects and PR titles are not checked in CI.
 
 ### Browser functionality checks
 
@@ -277,11 +282,11 @@ The CI application jobs use the official Playwright Ubuntu Noble image, pinned b
 
 The suite exercises catalogue browsing, combined search/type/groupset filters, reload and browser Back navigation, model-number links, shared component navigation, difference filtering and accessible cage-code help, 404 recovery, navigation without JavaScript, cache/security headers, external links and theme behaviour including cross-tab changes. Photo/sign-in/report/moderation form tests use explicit local provider/API fixtures; separate integration tests exercise D1/R2 and real local image processing. They do not prove live Google credentials, CSAM enrolment or external inbox monitoring. Comments remain unimplemented.
 
-| Stage | Browser checks |
-| --- | --- |
-| Pull requests and pushes to `main` | Full Playwright suite in the staging matrix job, required by **Application build and tests** |
-| Manual website deployment | Reuses the same CI suite for the selected commit; a browser-test failure blocks environment approval and deployment |
-| Live staging verification | Separate manual **Verify staging HTTPS** smoke workflow checks public HTTP/TLS behaviour; it does not replace the local functionality suite |
+| Stage                              | Browser checks                                                                                                                              |
+| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Pull requests and pushes to `main` | Full Playwright suite in the staging matrix job, required by **Application build and tests**                                                |
+| Manual website deployment          | Reuses the same CI suite for the selected commit; a browser-test failure blocks environment approval and deployment                         |
+| Live staging verification          | Separate manual **Verify staging HTTPS** smoke workflow checks public HTTP/TLS behaviour; it does not replace the local functionality suite |
 
 Browser failures fail CI. On failure, GitHub retains the HTML report, screenshots and Playwright traces for seven days under the `playwright-failures-…` artifact. Locally, use `npx --no-install playwright show-report` to inspect the report. These generated files are ignored by Git; CI tests use local public catalogue fixtures and no deployment credentials.
 
@@ -289,11 +294,11 @@ Browser failures fail CI. On failure, GitHub retains the HTML report, screenshot
 
 Keep OpenTofu alongside the application in `infra/opentofu/` so infrastructure and code changes can be reviewed together.
 
-| Owner | Scope |
-| --- | --- |
-| OpenTofu | D1 databases, R2 buckets and their CORS/lifecycle/public-domain settings, DNS, zone cache/WAF rules supported by the plan/provider, Turnstile widgets, and explicitly assigned route/domain resources |
-| Wrangler + GitHub Actions | Worker definition and code, static assets, runtime bindings/configuration, and application deployment |
-| Database migration tooling | D1 tables, indexes, and schema changes in `db/migrations/` |
+| Owner                      | Scope                                                                                                                                                                                                 |
+| -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| OpenTofu                   | D1 databases, R2 buckets and their CORS/lifecycle/public-domain settings, DNS, zone cache/WAF rules supported by the plan/provider, Turnstile widgets, and explicitly assigned route/domain resources |
+| Wrangler + GitHub Actions  | Worker definition and code, static assets, runtime bindings/configuration, and application deployment                                                                                                 |
+| Database migration tooling | D1 tables, indexes, and schema changes in `db/migrations/`                                                                                                                                            |
 
 Each resource or setting must have one owner. OpenTofu provisions databases/buckets; Wrangler references their IDs/names as bindings. Keep OpenTofu state in a secured remote backend with locking, separate staging and production state, and no state or credentials in Git. Commit the OpenTofu dependency lock file and only non-secret environment inputs. Private R2 stores encrypted state, plans, and snapshots with separate staging/production keys. GitHub Actions runs OpenTofu, verifies backend locking, and requires environment approval before applying the saved plan. See [the bootstrap guide](infra/README.md#bootstrap-the-state-bucket).
 
@@ -321,13 +326,13 @@ The goal is low ongoing cost, not an unconditional promise of free hosting. Doma
 
 Indicative Cloudflare allowances checked on **7 November 2026**:
 
-| Service | Included free usage |
-| --- | --- |
-| Workers Static Assets | Free, unlimited requests served directly as static assets; platform file limits apply |
-| Workers API | 100,000 requests per day and 10 ms CPU time per invocation |
-| Images Free optimization | 5,000 unique transformations/month; raw-byte Images binding with R2 storage |
-| D1 | 5 million rows read/day, 100,000 rows written/day, 5 GB total storage; 500 MB maximum per database on Free |
-| R2 Standard | 10 GB-month storage, 1 million Class A operations/month, 10 million Class B operations/month; no egress bandwidth fees |
+| Service                  | Included free usage                                                                                                    |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------- |
+| Workers Static Assets    | Free, unlimited requests served directly as static assets; platform file limits apply                                  |
+| Workers API              | 100,000 requests per day and 10 ms CPU time per invocation                                                             |
+| Images Free optimization | 5,000 unique transformations/month; raw-byte Images binding with R2 storage                                            |
+| D1                       | 5 million rows read/day, 100,000 rows written/day, 5 GB total storage; 500 MB maximum per database on Free             |
+| R2 Standard              | 10 GB-month storage, 1 million Class A operations/month, 10 million Class B operations/month; no egress bandwidth fees |
 
 D1 usage counts rows scanned/written, not just API calls. Add indexes and pagination. Pending/approved derivatives and justified evidence holds consume storage; original uploads are not retained. The app caps attempts and active/preserved photo records before transformation. See the [photo limits and pricing](docs/photo-uploads.md#limits-and-cost-controls).
 

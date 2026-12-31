@@ -3,9 +3,7 @@
   "slug": "bb-6500",
   "name": "Ultegra splined bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6500"
-  ],
+  "groupset_ids": ["shimano-ultegra-6500"],
   "type": "bottom-bracket",
   "model_number": "BB-6500",
   "weight_g": 221.5,
@@ -35,20 +33,10 @@
   "specifications": {
     "interface": "Splined",
     "shell_width_mm": 68,
-    "available_spindle_lengths_mm": [
-      109.5,
-      118.5
-    ],
+    "available_spindle_lengths_mm": [109.5, 118.5],
     "reference_edition": "1998 STI manual",
-    "available_shell_widths_mm": [
-      68,
-      70,
-      73
-    ],
-    "available_thread_standards": [
-      "BSA",
-      "Italian"
-    ],
+    "available_shell_widths_mm": [68, 70, 73],
+    "available_thread_standards": ["BSA", "Italian"],
     "available_spindle_shell_configurations": [
       "109.5 mm spindle; 68 mm shell; BC 1.37 × 24 TPI; double",
       "109.5 mm spindle; 70 mm shell; M36 × 24 TPI; double",
@@ -60,9 +48,6 @@
       "118.5 mm spindle: 45 mm chainline (triple)"
     ],
     "installation_tool": "TL-UN74-S",
-    "reference_cranksets": [
-      "FC-6500",
-      "FC-6503"
-    ]
+    "reference_cranksets": ["FC-6500", "FC-6503"]
   }
 }

@@ -3,9 +3,7 @@
   "slug": "sl-a700-7w",
   "name": "SL-A700-7W shift controls",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-a2"
-  ],
+  "groupset_ids": ["ltwoo-a2"],
   "type": "shifters",
   "model_number": "SL-A700-7W",
   "weight_g": 126,

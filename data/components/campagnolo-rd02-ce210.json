@@ -3,9 +3,7 @@
   "slug": "rd02-ce210",
   "name": "Centaur rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-centaur-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-centaur-10-speed"],
   "type": "rear-derailleur",
   "model_number": "RD02-CE210",
   "weight_g": 223,

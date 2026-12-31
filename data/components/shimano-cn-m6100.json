@@ -3,11 +3,7 @@
   "slug": "cn-m6100",
   "name": "Deore M6100 chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m6100",
-    "shimano-deore-di2-m6200",
-    "shimano-grx-di2-rx717"
-  ],
+  "groupset_ids": ["shimano-deore-m6100", "shimano-deore-di2-m6200", "shimano-grx-di2-rx717"],
   "type": "chain",
   "model_number": "CN-M6100",
   "weight_g": 252,

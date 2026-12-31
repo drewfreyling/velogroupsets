@@ -3,9 +3,7 @@
   "slug": "cs-h083-11-42",
   "name": "Acolyte 11–42T ED Black cassette",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-acolyte"
-  ],
+  "groupset_ids": ["microshift-acolyte"],
   "type": "cassette",
   "model_number": "CS-H083",
   "weight_g": 505,
@@ -30,16 +28,7 @@
   "specifications": {
     "rear_speeds": 8,
     "sprocket_range": "11–42T",
-    "sprockets_teeth": [
-      11,
-      13,
-      15,
-      18,
-      22,
-      28,
-      34,
-      42
-    ],
+    "sprockets_teeth": [11, 13, 15, 18, 22, 28, 34, 42],
     "finish": "ED Black"
   }
 }

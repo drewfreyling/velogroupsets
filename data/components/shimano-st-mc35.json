@@ -3,10 +3,7 @@
   "slug": "st-mc35",
   "name": "STX MC32 3×7 combined shift/brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-mc32",
-    "shimano-stx-mc34"
-  ],
+  "groupset_ids": ["shimano-stx-mc32", "shimano-stx-mc34"],
   "type": "shifters",
   "model_number": "ST-MC35",
   "weight_g": null,

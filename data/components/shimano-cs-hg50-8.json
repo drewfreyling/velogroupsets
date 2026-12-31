@@ -3,12 +3,7 @@
   "slug": "cs-hg50-8",
   "name": "RSX eight-speed cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rsx",
-    "shimano-sora-3300",
-    "shimano-2200",
-    "shimano-2300"
-  ],
+  "groupset_ids": ["shimano-rsx", "shimano-sora-3300", "shimano-2200", "shimano-2300"],
   "type": "cassette",
   "model_number": "CS-HG50-8",
   "weight_g": 278,
@@ -53,16 +48,7 @@
   "specifications": {
     "rear_speeds": 8,
     "sprocket_range": "12–23T",
-    "sprockets_teeth": [
-      12,
-      13,
-      14,
-      15,
-      17,
-      19,
-      21,
-      23
-    ],
+    "sprockets_teeth": [12, 13, 14, 15, 17, 19, 21, 23],
     "cassette_group": "U",
     "cassette_system": "HG",
     "chain_compatibility": "HG 8/7/6-speed",

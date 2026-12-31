@@ -17,20 +17,20 @@ The official 2021 edition establishes **2021 documented availability** for ADVEN
 
 ## ADVENT control weights
 
-| Model | Weight | Reference |
-| --- | --- | --- |
-| SL-M9295-R | 120 g | Single right-hand 1×9 Trail Trigger Pro, silicone pad |
-| SL-M9295-ER | 120 g | Same control class with e-bike single-click shifting |
-| SL-M6295-R / SL-M6295-ER | 130 g each | Separate single right-hand indicator/rubber-pad models; ER is e-bike single click |
-| SL-M6290-R | 130 g | Single right-hand indicator Quick Trigger |
-| SL-M6195-R / SL-M6195-ER | 122 g each | Separate single right-hand rubber-pad controls; ER is e-bike single click |
-| SL-M6190-R | 122 g | Single right-hand Quick Trigger |
-| SL-M19-R | 64 g | Single right-hand 1×9 flat-bar thumb control, index/friction |
-| BS-M19-R | 75 g | Single right-hand 1×9 bar-end control, index/friction |
-| SL-M8195-R | 116 g | Single right-hand 1×9 Xpress control, bearings |
-| SL-M819-R | 112 g | Single right-hand 1×9 Xpress control |
-| SL-M819-L / SL-M819-R | 224 g per pair | Calculated from independently published **112 g left + 112 g right** for the matching 2×9 set |
-| SB-M090 | 378 g per pair | Standard-reach integrated 1×9 drop-bar pair, brake-only left unit |
+| Model                    | Weight         | Reference                                                                                     |
+| ------------------------ | -------------- | --------------------------------------------------------------------------------------------- |
+| SL-M9295-R               | 120 g          | Single right-hand 1×9 Trail Trigger Pro, silicone pad                                         |
+| SL-M9295-ER              | 120 g          | Same control class with e-bike single-click shifting                                          |
+| SL-M6295-R / SL-M6295-ER | 130 g each     | Separate single right-hand indicator/rubber-pad models; ER is e-bike single click             |
+| SL-M6290-R               | 130 g          | Single right-hand indicator Quick Trigger                                                     |
+| SL-M6195-R / SL-M6195-ER | 122 g each     | Separate single right-hand rubber-pad controls; ER is e-bike single click                     |
+| SL-M6190-R               | 122 g          | Single right-hand Quick Trigger                                                               |
+| SL-M19-R                 | 64 g           | Single right-hand 1×9 flat-bar thumb control, index/friction                                  |
+| BS-M19-R                 | 75 g           | Single right-hand 1×9 bar-end control, index/friction                                         |
+| SL-M8195-R               | 116 g          | Single right-hand 1×9 Xpress control, bearings                                                |
+| SL-M819-R                | 112 g          | Single right-hand 1×9 Xpress control                                                          |
+| SL-M819-L / SL-M819-R    | 224 g per pair | Calculated from independently published **112 g left + 112 g right** for the matching 2×9 set |
+| SB-M090                  | 378 g per pair | Standard-reach integrated 1×9 drop-bar pair, brake-only left unit                             |
 
 The calculated pair cites the two separate side entries in the 2021 manufacturer table. Equal published side figures are not a duplicated measurement: the left and right have distinct model numbers and individually published weights. The record retains both side models/weights and `weight_method: "Sum of manufacturer side weights"`. Its complete 2×9 assembly is distinct from the separately listed right-hand 1×9 control.
 
@@ -38,26 +38,26 @@ SB-M090 is a complete control pair despite its 1× drivetrain; the left operates
 
 ## ADVENT derailleurs and cassettes
 
-| Model | Weight | Reference |
-| --- | --- | --- |
-| RD-M6195M / RD-M619M | 384 / 314 g | Original medium-cage clutch / non-clutch models in 2021 |
-| RD-M6195M-B / RD-M619M-B | 384 / 314 g | Separately named Ver.2 medium-cage models in 2025 |
-| CS-H093 11–42T | 530 g | Nine-speed 11/13/15/18/21/24/28/34/42T |
-| CS-EH093 11–42T | 530 g | Same gearing, e-bike chromoly 11T reference |
-| CS-H093 11–46T | 588 g | Nine-speed 11/13/15/18/21/24/30/37/46T |
-| CS-EH093 11–46T | 588 g | Same gearing, e-bike chromoly 11T reference |
+| Model                    | Weight      | Reference                                               |
+| ------------------------ | ----------- | ------------------------------------------------------- |
+| RD-M6195M / RD-M619M     | 384 / 314 g | Original medium-cage clutch / non-clutch models in 2021 |
+| RD-M6195M-B / RD-M619M-B | 384 / 314 g | Separately named Ver.2 medium-cage models in 2025       |
+| CS-H093 11–42T           | 530 g       | Nine-speed 11/13/15/18/21/24/28/34/42T                  |
+| CS-EH093 11–42T          | 530 g       | Same gearing, e-bike chromoly 11T reference             |
+| CS-H093 11–46T           | 588 g       | Nine-speed 11/13/15/18/21/24/30/37/46T                  |
+| CS-EH093 11–46T          | 588 g       | Same gearing, e-bike chromoly 11T reference             |
 
 The original medium-cage codes and Ver.2 -B codes remain separate. Their matching masses do not prove an identity equivalence. Medium-cage total capacity is 41T, long-cage total capacity 47T. The 2025 largest-sprocket range is 40–46T; the older 2021 medium/long tables specify 42–46T. The selected edition is identified in each record. Smallest sprocket and maximum front difference remain null.
 
 ## Super Short references
 
-| Model | Weight | Family / configuration |
-| --- | --- | --- |
-| RD-M6195S | 361 g | ADVENT 1×9, clutch, 27T total / 38T largest sprocket |
-| CS-H093 11–38T | 488 g | ADVENT nine-speed 11/13/15/18/21/24/28/32/38T |
-| RD-M5185S | 335 g | Acolyte 1×8, SpringLock, 27T total / 38T largest sprocket |
-| RD-M5180S | 284 g | Acolyte 1×8 standard Super Short, 27T total / 38T largest sprocket |
-| CS-H083 11–38T | 421 g | Acolyte eight-speed 11/13/15/18/21/24/30/38T |
+| Model          | Weight | Family / configuration                                             |
+| -------------- | ------ | ------------------------------------------------------------------ |
+| RD-M6195S      | 361 g  | ADVENT 1×9, clutch, 27T total / 38T largest sprocket               |
+| CS-H093 11–38T | 488 g  | ADVENT nine-speed 11/13/15/18/21/24/28/32/38T                      |
+| RD-M5185S      | 335 g  | Acolyte 1×8, SpringLock, 27T total / 38T largest sprocket          |
+| RD-M5180S      | 284 g  | Acolyte 1×8 standard Super Short, 27T total / 38T largest sprocket |
+| CS-H083 11–38T | 421 g  | Acolyte eight-speed 11/13/15/18/21/24/30/38T                       |
 
 The manufacturer [ADVENT](https://www.microshift.com/products/groups/advent/) and [Acolyte](https://www.microshift.com/products/groups/acolyte/) range pages explicitly include these Super Short parts. They retain membership in those named families; compatibility alone is not used to create a new arbitrary group. SpringLock is recorded by its actual mechanism name without inferring a conventional clutch specification. Cassette lockring inclusion is assumed under the existing guidelines.
 
@@ -71,14 +71,14 @@ FD-M622-B and FD-M622G-B identities are also added with the source's 34.9 mm cla
 
 ## Unresolved figures
 
-| Model | Sources / limitation | Canonical weight |
-| --- | --- | --- |
-| SL-M9195-R | 2021: 119 g; 2025: 120 g, without an identified changed weighed assembly | null |
-| RD-M6195L | 2021: 384 g; 2025: 388 g, without identified hardware revision | null |
-| RD-M619L | 2021: 314 g; 2025: 318 g, without identified hardware revision | null |
-| CS-H093A 11–42T | 2021/2025 catalogues: 440 g; [manufacturer product page](https://www.microshift.com/models/cs-h093a-11-42t/): 488 g | null |
-| FD-T492B | 2021/2025 catalogues: 159 g; [manufacturer product page](https://www.microshift.com/models/fd-t492b/): 149 g; weighed adapter inclusion unexplained | null |
-| FD-M622-B / FD-M622G-B | 149 g listed, but actual clamp/reducer inclusion not selected | null |
+| Model                  | Sources / limitation                                                                                                                                | Canonical weight |
+| ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- |
+| SL-M9195-R             | 2021: 119 g; 2025: 120 g, without an identified changed weighed assembly                                                                            | null             |
+| RD-M6195L              | 2021: 384 g; 2025: 388 g, without identified hardware revision                                                                                      | null             |
+| RD-M619L               | 2021: 314 g; 2025: 318 g, without identified hardware revision                                                                                      | null             |
+| CS-H093A 11–42T        | 2021/2025 catalogues: 440 g; [manufacturer product page](https://www.microshift.com/models/cs-h093a-11-42t/): 488 g                                 | null             |
+| FD-T492B               | 2021/2025 catalogues: 159 g; [manufacturer product page](https://www.microshift.com/models/fd-t492b/): 149 g; weighed adapter inclusion unexplained | null             |
+| FD-M622-B / FD-M622G-B | 149 g listed, but actual clamp/reducer inclusion not selected                                                                                       | null             |
 
 No figures are averaged or reconciled by subtracting estimated hardware. The earlier XLE medium-cage conflicts remain unchanged. Sword crank tables identify lengths and rings but still do not explicitly settle BB exclusion, so their weights remain unknown. Non-group parts are not assigned memberships merely to import them.
 

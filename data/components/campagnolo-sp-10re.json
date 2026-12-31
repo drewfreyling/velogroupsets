@@ -3,10 +3,7 @@
   "slug": "sp-10re",
   "name": "Record seatpost",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-8-speed",
-    "campagnolo-record-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-8-speed", "campagnolo-record-9-speed"],
   "type": "seatpost",
   "model_number": "SP-10RE",
   "weight_g": null,

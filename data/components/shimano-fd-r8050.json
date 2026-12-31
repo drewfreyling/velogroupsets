@@ -3,9 +3,7 @@
   "slug": "fd-r8050",
   "name": "Ultegra Di2 front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-di2-r8050"
-  ],
+  "groupset_ids": ["shimano-ultegra-di2-r8050"],
   "type": "front-derailleur",
   "model_number": "FD-R8050",
   "weight_g": 132,
@@ -51,10 +49,7 @@
     "maximum_chainring_teeth": 53,
     "compatible_chain": "LINKGLIDE, HG 11-speed",
     "swing_type": "Down swing",
-    "chainstay_angle_range_degrees": [
-      61,
-      66
-    ],
+    "chainstay_angle_range_degrees": [61, 66],
     "minimum_large_chainring_teeth": 46,
     "cage_material": "Steel",
     "bracket_material": "Aluminum",

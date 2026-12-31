@@ -3,10 +3,7 @@
   "slug": "sm-bb70",
   "name": "Hollowtech II bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m770",
-    "shimano-slx-m660"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m770", "shimano-slx-m660"],
   "type": "bottom-bracket",
   "model_number": "SM-BB70",
   "weight_g": 93,

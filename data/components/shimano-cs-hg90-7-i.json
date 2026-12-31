@@ -3,9 +3,7 @@
   "slug": "cs-hg90-7-i",
   "name": "Shimano seven-speed cassette (I group)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ultegra-6400"
-  ],
+  "groupset_ids": ["shimano-600-ultegra-6400"],
   "type": "cassette",
   "model_number": "CS-HG90",
   "weight_g": 325,
@@ -34,15 +32,7 @@
   ],
   "specifications": {
     "rear_speeds": 7,
-    "sprockets_teeth": [
-      13,
-      14,
-      15,
-      17,
-      19,
-      21,
-      23
-    ],
+    "sprockets_teeth": [13, 14, 15, 17, 19, 21, 23],
     "sprocket_group": "I",
     "sprocket_range": "13–23T"
   }

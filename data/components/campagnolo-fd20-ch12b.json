@@ -3,9 +3,7 @@
   "slug": "fd20-ch12b",
   "name": "Chorus front derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-12-speed"
-  ],
+  "groupset_ids": ["campagnolo-chorus-12-speed"],
   "type": "front-derailleur",
   "model_number": "FD20-CH12B",
   "weight_g": 87,

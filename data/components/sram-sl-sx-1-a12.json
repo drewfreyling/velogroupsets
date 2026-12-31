@@ -3,9 +3,7 @@
   "slug": "sl-sx-1-a12",
   "name": "SX Eagle right-hand trigger shifter",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-sx-eagle"
-  ],
+  "groupset_ids": ["sram-sx-eagle"],
   "type": "shifters",
   "model_number": "SL-SX-1-A12",
   "weight_g": null,

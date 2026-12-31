@@ -3,9 +3,7 @@
   "slug": "fdsrs-2wl",
   "name": "Super Record S Wireless front derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-super-record-s-wireless-12-speed"
-  ],
+  "groupset_ids": ["campagnolo-super-record-s-wireless-12-speed"],
   "type": "front-derailleur",
   "model_number": "FDSRS-2WL",
   "weight_g": 130,

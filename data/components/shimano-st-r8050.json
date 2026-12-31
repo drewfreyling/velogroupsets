@@ -3,9 +3,7 @@
   "slug": "st-r8050",
   "name": "Ultegra Di2 shift/brake control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-di2-r8050"
-  ],
+  "groupset_ids": ["shimano-ultegra-di2-r8050"],
   "type": "shifters",
   "model_number": "ST-R8050",
   "weight_g": 295,
@@ -46,10 +44,7 @@
     "reach_adjustable": true,
     "brake_lever_material": "Aluminum",
     "bracket_material": "GFRP",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "di2_wired_shifting": true,
     "di2_wireless_shifting": false,
     "etube_firmware_update": true,

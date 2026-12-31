@@ -3,9 +3,7 @@
   "slug": "ep15-re1c",
   "name": "Record eleven-speed Ergopower control pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-11-speed"],
   "type": "shifters",
   "model_number": "EP15-RE1C",
   "weight_g": 348,

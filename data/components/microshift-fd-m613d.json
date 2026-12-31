@@ -3,9 +3,7 @@
   "slug": "fd-m613d",
   "name": "XLE triple direct-mount front derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-xle-10"
-  ],
+  "groupset_ids": ["microshift-xle-10"],
   "type": "front-derailleur",
   "model_number": "FD-M613D",
   "weight_g": 144,
@@ -41,10 +39,7 @@
     "chainring_capacity_teeth": 18,
     "maximum_chainring_teeth": 42,
     "chainline_mm": 50,
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
+    "chainstay_angle_range_degrees": [66, 69],
     "minimum_large_chainring_teeth": 40
   }
 }

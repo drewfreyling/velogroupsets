@@ -3,9 +3,7 @@
   "slug": "pd-7810",
   "name": "Dura-Ace pedals",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7800"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7800"],
   "type": "pedals",
   "model_number": "PD-7810",
   "weight_g": 278,
@@ -41,9 +39,7 @@
     "sealed_mechanism": true,
     "cleat_retention_adjustable": true,
     "supplied_cleat_model": "SM-SH11",
-    "optional_cleat_models": [
-      "SM-SH10"
-    ],
+    "optional_cleat_models": ["SM-SH10"],
     "optional_reflector_model": "SM-PD58",
     "body_material": "Aluminum",
     "body_finish": "Polished / clear-coated",

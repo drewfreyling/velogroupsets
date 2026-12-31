@@ -2,11 +2,11 @@
 
 Reviewed on **30 December 2026**. Fills the existing **BR-M525** weight and adds **two missing weighted models** to the Deore XT M760 inventory. Three qualified references use the current fields and schemas. Each added model has one canonical record. Totals become **eight manufacturers, 367 groupsets and 3,227 components**.
 
-| Model | Selected reference | Weight |
-| --- | --- | ---: |
-| [BR-M525](../data/components/shimano-br-m525.json) | Front hydraulic caliper, International Standard, factory pads and fixing bolts | **219 g** |
+| Model                                              | Selected reference                                                                              |    Weight |
+| -------------------------------------------------- | ----------------------------------------------------------------------------------------------- | --------: |
+| [BR-M525](../data/components/shimano-br-m525.json) | Front hydraulic caliper, International Standard, factory pads and fixing bolts                  | **219 g** |
 | [BR-M765](../data/components/shimano-br-m765.json) | Front/rear hydraulic caliper pair, resin pads, fixing bolts and International Standard adapters | **353 g** |
-| [BR-M760](../data/components/shimano-br-m760.json) | Front/rear V-brake pair, factory S70C cartridge shoes and mounting bolts | **502 g** |
+| [BR-M760](../data/components/shimano-br-m760.json) | Front/rear V-brake pair, factory S70C cartridge shoes and mounting bolts                        | **502 g** |
 
 ## Manufacturer tables and complete assemblies
 

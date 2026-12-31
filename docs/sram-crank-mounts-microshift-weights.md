@@ -4,14 +4,14 @@ Reviewed on **29 November 2026**. Exact-model manufacturer specifications fill m
 
 ## Numeric SRAM BCDs
 
-| Component | BCD | Manufacturer source |
-| --- | --- | --- |
-| [FC-FRC-W-D1](../data/components/sram-fc-frc-w-d1.json) | 94 mm | [Force Wide](https://www.sram.com/en/service/models/fc-frc-w-d1) |
-| [FC-RIV-W-D1](../data/components/sram-fc-riv-w-d1.json) | 94 mm | [Rival Wide](https://www.sram.com/en/service/models/fc-riv-w-d1) |
-| [FC-RIV-D1](../data/components/sram-fc-riv-d1.json) | 107 mm | [Rival D1](https://www.sram.com/en/service/models/fc-riv-d1) |
-| [FC-RIV-1-A1](../data/components/sram-fc-riv-1-a1.json) | 110 mm | [Rival 1](https://www.sram.com/en/service/models/fc-riv-1-a1) |
-| [FC-APX-1-A1](../data/components/sram-fc-apx-1-a1.json) | 110 mm, four bolts | [Apex 1](https://www.sram.com/en/service/models/fc-apx-1-a1) |
-| [FC-RIV-2X11-A1](../data/components/sram-fc-riv-2x11-a1.json) | 110 mm | [Rival 22](https://www.sram.com/en/service/models/fc-riv-2x11-a1) |
+| Component                                                     | BCD                | Manufacturer source                                               |
+| ------------------------------------------------------------- | ------------------ | ----------------------------------------------------------------- |
+| [FC-FRC-W-D1](../data/components/sram-fc-frc-w-d1.json)       | 94 mm              | [Force Wide](https://www.sram.com/en/service/models/fc-frc-w-d1)  |
+| [FC-RIV-W-D1](../data/components/sram-fc-riv-w-d1.json)       | 94 mm              | [Rival Wide](https://www.sram.com/en/service/models/fc-riv-w-d1)  |
+| [FC-RIV-D1](../data/components/sram-fc-riv-d1.json)           | 107 mm             | [Rival D1](https://www.sram.com/en/service/models/fc-riv-d1)      |
+| [FC-RIV-1-A1](../data/components/sram-fc-riv-1-a1.json)       | 110 mm             | [Rival 1](https://www.sram.com/en/service/models/fc-riv-1-a1)     |
+| [FC-APX-1-A1](../data/components/sram-fc-apx-1-a1.json)       | 110 mm, four bolts | [Apex 1](https://www.sram.com/en/service/models/fc-apx-1-a1)      |
+| [FC-RIV-2X11-A1](../data/components/sram-fc-riv-2x11-a1.json) | 110 mm             | [Rival 22](https://www.sram.com/en/service/models/fc-riv-2x11-a1) |
 
 These dimensions do not establish chainring interchangeability. Models whose pages list mixed numerical/direct-mount or 110/130 mm options are not assigned a guessed single diameter or an outer/inner BCD array.
 
@@ -27,11 +27,11 @@ Ringless options do not establish a complete-crankset weight. GX's 740 g and For
 
 ## microSHIFT weights
 
-| Component | Weight | Configuration and evidence |
-| --- | ---: | --- |
-| [SL-M860-3](../data/components/microshift-sl-m860-3.json) | 207 g | Complete left/right 3×10 Xpress+ pair; the 2018 catalogue, printed page 31, explicitly labels the combined SL-M860-2 / SL-M860-3 block **Pair**. |
-| [FD-M852D](../data/components/microshift-fd-m852d.json) | 141 g | Direct-mount 2×10, 48.8 mm chainline; exact columns in 2017 printed page 25 and 2018 printed page 36. |
-| [FD-M853D](../data/components/microshift-fd-m853d.json) | 143 g | Direct-mount 3×10, 50 mm chainline; same technical tables. The 2017 photo caption lists 138 g, disclosed alongside the selected technical-table reference. |
+| Component                                                 | Weight | Configuration and evidence                                                                                                                                 |
+| --------------------------------------------------------- | -----: | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [SL-M860-3](../data/components/microshift-sl-m860-3.json) |  207 g | Complete left/right 3×10 Xpress+ pair; the 2018 catalogue, printed page 31, explicitly labels the combined SL-M860-2 / SL-M860-3 block **Pair**.           |
+| [FD-M852D](../data/components/microshift-fd-m852d.json)   |  141 g | Direct-mount 2×10, 48.8 mm chainline; exact columns in 2017 printed page 25 and 2018 printed page 36.                                                      |
+| [FD-M853D](../data/components/microshift-fd-m853d.json)   |  143 g | Direct-mount 3×10, 50 mm chainline; same technical tables. The 2017 photo caption lists 138 g, disclosed alongside the selected technical-table reference. |
 
 The manufacturer-hosted [2016–2017 catalogue](https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=26) establishes the front models and weights. Its [XCD 10 spread](https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2017.pdf#page=19) explicitly names both direct-mount options, establishing group membership independently of compatibility. The original [2018 catalogue](https://microshift.com/wp-content/uploads/2021/03/microSHIFT-catalogue-2018.pdf) corroborates both front weights and resolves the triple shifter's pair basis. The shifter total is directly published; cable/housing inclusion remains unspecified.
 

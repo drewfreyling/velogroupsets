@@ -3,10 +3,7 @@
   "slug": "sm-bb71-41c",
   "name": "Saint / ZEE wide-shell press-fit bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m820",
-    "shimano-zee-m640"
-  ],
+  "groupset_ids": ["shimano-saint-m820", "shimano-zee-m640"],
   "type": "bottom-bracket",
   "model_number": "SM-BB71-41C",
   "weight_g": 73,
@@ -46,10 +43,7 @@
   "specifications": {
     "interface": "HOLLOWTECH II",
     "bottom_bracket_type": "Press fit",
-    "available_shell_widths_mm": [
-      104.5,
-      107
-    ],
+    "available_shell_widths_mm": [104.5, 107],
     "adapter_material": "Resin",
     "spacer_material": "Resin"
   }

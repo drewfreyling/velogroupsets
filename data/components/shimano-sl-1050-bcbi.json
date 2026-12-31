@@ -3,9 +3,7 @@
   "slug": "sl-1050-bcbi",
   "name": "105 band b SIS downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-1050"
-  ],
+  "groupset_ids": ["shimano-105-1050"],
   "type": "shifters",
   "model_number": "SL-1050-BCBI",
   "weight_g": null,
@@ -32,9 +30,6 @@
     "rear_speeds": 6,
     "mount": "Band B",
     "fixing_bolt_diameter_mm": 5,
-    "shift_modes": [
-      "SIS",
-      "Friction"
-    ]
+    "shift_modes": ["SIS", "Friction"]
   }
 }

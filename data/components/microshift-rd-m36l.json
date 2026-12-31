@@ -3,10 +3,7 @@
   "slug": "rd-m36l",
   "name": "Mezzo long-cage rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-mezzo-8",
-    "microshift-mezzo-9"
-  ],
+  "groupset_ids": ["microshift-mezzo-8", "microshift-mezzo-9"],
   "type": "rear-derailleur",
   "model_number": "RD-M36L",
   "weight_g": 306,
@@ -40,19 +37,13 @@
   ],
   "specifications": {
     "cage": "Long",
-    "rear_speed_options": [
-      8,
-      9
-    ],
+    "rear_speed_options": [8, 9],
     "total_capacity_teeth": 45,
     "maximum_sprocket_teeth": 36,
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": null,
     "minimum_largest_sprocket_teeth": 28,
-    "available_front_speeds": [
-      2,
-      3
-    ],
+    "available_front_speeds": [2, 3],
     "front_speed_reference_note": "The exact RD-M36L product heading in the 2018 catalogue, printed page 30, explicitly identifies 2/3×8/9. These front-speed configurations apply to that published rear-speed configuration, not every separately recorded rear-speed option or chainring/cassette combination. No front-chainring tooth difference is inferred."
   }
 }

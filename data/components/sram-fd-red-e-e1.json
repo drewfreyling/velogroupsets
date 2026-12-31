@@ -3,9 +3,7 @@
   "slug": "fd-red-e-e1",
   "name": "RED AXS braze-on front derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-red-axs-e1"
-  ],
+  "groupset_ids": ["sram-red-axs-e1"],
   "type": "front-derailleur",
   "model_number": "FD-RED-E-E1",
   "weight_g": 145,
@@ -51,9 +49,6 @@
     "chain_technology": "Road Flattop D1/E1",
     "shifting_protocol": "AXS",
     "mounting_options": "Braze-on, Clamp-High",
-    "chainstay_angle_range_degrees": [
-      61,
-      66
-    ]
+    "chainstay_angle_range_degrees": [61, 66]
   }
 }

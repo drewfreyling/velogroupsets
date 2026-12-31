@@ -3,9 +3,7 @@
   "slug": "br-m7100",
   "name": "BR-M7100 hydraulic disc-brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m7100"
-  ],
+  "groupset_ids": ["shimano-slx-m7100"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M7100",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "sp-6310",
   "name": "600 AX semi-oval b seatpost",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ax-6300"
-  ],
+  "groupset_ids": ["shimano-600-ax-6300"],
   "type": "seatpost",
   "model_number": "SP-6310",
   "weight_g": 270,
@@ -37,16 +35,7 @@
     "profile": "Semi-oval B",
     "material": "Light alloy",
     "release_mechanism": "Hexagon release",
-    "available_shaft_diameters_mm": [
-      25.4,
-      26,
-      26.2,
-      26.4,
-      26.6,
-      26.8,
-      27,
-      27.2
-    ],
+    "available_shaft_diameters_mm": [25.4, 26, 26.2, 26.4, 26.6, 26.8, 27, 27.2],
     "saddle_clamp": "Single fixing bolt with a separate spring-loaded M4 saddle-angle adjustment screw",
     "aerodynamic_profile": true
   }

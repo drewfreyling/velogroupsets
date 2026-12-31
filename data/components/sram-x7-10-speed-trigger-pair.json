@@ -3,9 +3,7 @@
   "slug": "x7-10-speed-trigger-pair",
   "name": "X7 ten-speed trigger control pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x7-10-speed"
-  ],
+  "groupset_ids": ["sram-x7-10-speed"],
   "type": "shifters",
   "model_number": "X7 Trigger",
   "weight_g": 232,
@@ -35,10 +33,7 @@
   "specifications": {
     "weight_basis": "Pair",
     "rear_speeds": 10,
-    "available_front_speeds": [
-      2,
-      3
-    ],
+    "available_front_speeds": [2, 3],
     "control_type": "Trigger",
     "cable_pull_ratio": "Exact Actuation",
     "front_speeds": 2,

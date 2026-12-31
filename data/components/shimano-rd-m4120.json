@@ -3,9 +3,7 @@
   "slug": "rd-m4120",
   "name": "Deore rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m4100"
-  ],
+  "groupset_ids": ["shimano-deore-m4100"],
   "type": "rear-derailleur",
   "model_number": "RD-M4120",
   "weight_g": null,
@@ -44,10 +42,7 @@
     "maximum_front_difference_teeth": 10,
     "cage": "SGS",
     "reference_configuration": "Manufacturer specification-table reference for the SGS cage.",
-    "rear_speeds": [
-      10,
-      11
-    ],
+    "rear_speeds": [10, 11],
     "replacement_pulley_set_code": "Y3HM98010",
     "compatible_chain": "HG-X11 11-speed, HG-X 10-speed",
     "minimum_largest_sprocket_teeth": 42,

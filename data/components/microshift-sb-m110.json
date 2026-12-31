@@ -3,9 +3,7 @@
   "slug": "sb-m110",
   "name": "XLE 11 integrated drop-bar shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-xle-11"
-  ],
+  "groupset_ids": ["microshift-xle-11"],
   "type": "shifters",
   "model_number": "SB-M110",
   "weight_g": 378,

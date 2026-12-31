@@ -3,9 +3,7 @@
   "slug": "rd-a070",
   "name": "Tourney rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tourney-a070"
-  ],
+  "groupset_ids": ["shimano-tourney-a070"],
   "type": "rear-derailleur",
   "model_number": "RD-A070",
   "weight_g": null,

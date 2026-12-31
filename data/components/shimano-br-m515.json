@@ -3,9 +3,7 @@
   "slug": "br-m515",
   "name": "Deore mechanical disc-brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510"
-  ],
+  "groupset_ids": ["shimano-deore-m510"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M515",
   "weight_g": null,

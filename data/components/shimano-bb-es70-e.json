@@ -3,10 +3,7 @@
   "slug": "bb-es70-e",
   "name": "Deore XT / LX E-type splined bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m750",
-    "shimano-deore-lx-m570"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m750", "shimano-deore-lx-m570"],
   "type": "bottom-bracket",
   "model_number": "BB-ES70-E",
   "weight_g": 255,
@@ -36,19 +33,11 @@
   "specifications": {
     "interface": "Splined",
     "bottom_bracket_type": "E-type cartridge",
-    "available_spindle_lengths_mm": [
-      113,
-      118
-    ],
-    "available_shell_widths_mm": [
-      68,
-      73
-    ],
+    "available_spindle_lengths_mm": [113, 118],
+    "available_shell_widths_mm": [68, 73],
     "hollow_spindle": true,
     "adapter_material": "Aluminum",
-    "available_thread_standards": [
-      "BSA"
-    ],
+    "available_thread_standards": ["BSA"],
     "installation_tool": "TL-UN70 and TL-UN74-S (E-type installation)",
     "available_spindle_shell_configurations": [
       "113 mm spindle; 68 mm shell; BC 1.37 × 24 TPI; E-type",

@@ -8,25 +8,25 @@ The relevant road/specification pages have printed numbers **12 higher than the 
 
 All weights below are manufacturer-listed or manufacturer average figures, rather than contributor measurements. Pair totals remain intact.
 
-| Model | Weight | Reference configuration | PDF / printed page |
-| --- | --- | --- | --- |
-| BR-6600 | 330 g | Complete front/rear pair, standard R55C2 pads and mounting bolts | 176 / 188 |
-| BR-7800 | 314 g | Complete front/rear pair, standard R55C2 pads and mounting bolts | 176 / 188 |
-| BR-5501 | 353 g | Complete front/rear pair, silver/black versions, standard R55C pads and mounting bolts | 177 / 189; overview 125 / 137 |
-| BR-3300 | 348 g | Complete front/rear pair, standard R50T pads and mounting bolts | 177 / 189 |
-| BR-A550-57 | 397 g | Complete 57-type front/rear pair, standard R50T pads and mounting bolts | 177 / 189 |
-| BL-R600 | 260 g | Complete left/right aero brake lever pair, 23.8–24.2 mm handlebar clamp | 176 / 188 |
-| ST-7800 | 419 g | Complete left/right ten-speed double-chainset lever pair | 174 / 186 |
-| ST-3300 | 445 g | Complete left/right eight-speed double-chainset lever pair | 175 / 187 |
-| RD-7700-GS | 212 g | Smartcage triple-chainset rear derailleur | 119 / 131 |
-| FC-7703 | 681 g | 170 mm, 53/39/30T triple crank; excludes separately listed BB-7703 | 176 / 188 |
-| HB-7700 | 119 g | Front hub without quick release | 176 / 188 |
-| FH-7700 | 312 g | Rear hub without quick release | 178 / 190 |
-| FH-7800 | 264 g | Rear hub without quick release | 178 / 190 |
-| HB-4400 | 146 g | Front hub without quick release | 176–177 / 188–189 |
-| HB-3300 | 141 g | Front hub without quick release | 176–177 / 188–189 |
-| FH-4400 | 362 g | Rear hub without quick release | 178–179 / 190–191 |
-| FH-3300 | 355 g | Rear hub without quick release | 178–179 / 190–191 |
+| Model      | Weight | Reference configuration                                                                | PDF / printed page            |
+| ---------- | ------ | -------------------------------------------------------------------------------------- | ----------------------------- |
+| BR-6600    | 330 g  | Complete front/rear pair, standard R55C2 pads and mounting bolts                       | 176 / 188                     |
+| BR-7800    | 314 g  | Complete front/rear pair, standard R55C2 pads and mounting bolts                       | 176 / 188                     |
+| BR-5501    | 353 g  | Complete front/rear pair, silver/black versions, standard R55C pads and mounting bolts | 177 / 189; overview 125 / 137 |
+| BR-3300    | 348 g  | Complete front/rear pair, standard R50T pads and mounting bolts                        | 177 / 189                     |
+| BR-A550-57 | 397 g  | Complete 57-type front/rear pair, standard R50T pads and mounting bolts                | 177 / 189                     |
+| BL-R600    | 260 g  | Complete left/right aero brake lever pair, 23.8–24.2 mm handlebar clamp                | 176 / 188                     |
+| ST-7800    | 419 g  | Complete left/right ten-speed double-chainset lever pair                               | 174 / 186                     |
+| ST-3300    | 445 g  | Complete left/right eight-speed double-chainset lever pair                             | 175 / 187                     |
+| RD-7700-GS | 212 g  | Smartcage triple-chainset rear derailleur                                              | 119 / 131                     |
+| FC-7703    | 681 g  | 170 mm, 53/39/30T triple crank; excludes separately listed BB-7703                     | 176 / 188                     |
+| HB-7700    | 119 g  | Front hub without quick release                                                        | 176 / 188                     |
+| FH-7700    | 312 g  | Rear hub without quick release                                                         | 178 / 190                     |
+| FH-7800    | 264 g  | Rear hub without quick release                                                         | 178 / 190                     |
+| HB-4400    | 146 g  | Front hub without quick release                                                        | 176–177 / 188–189             |
+| HB-3300    | 141 g  | Front hub without quick release                                                        | 176–177 / 188–189             |
+| FH-4400    | 362 g  | Rear hub without quick release                                                         | 178–179 / 190–191             |
+| FH-3300    | 355 g  | Rear hub without quick release                                                         | 178–179 / 190–191             |
 
 The front hub table explicitly labels its row **“Average Weight w/o QR (QR weight)”** on the left page; the same row continues across the facing page. The rear hub table uses the same convention. The parenthetical QR figure is a separate skewer weight. FH-7800’s overview gives 328 g, but the detailed table specifies **264 (64) g** without QR: the catalogue takes 264 g directly from that row, without deriving it by subtraction. The manual lists several drilling options without identifying which was weighed, so hub descriptions retain that limitation.
 

@@ -3,9 +3,7 @@
   "slug": "sl-7200",
   "name": "Dura-Ace shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ex-7200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ex-7200"],
   "type": "shifters",
   "model_number": "SL-7200",
   "weight_g": 57,

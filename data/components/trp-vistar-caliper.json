@@ -3,10 +3,7 @@
   "slug": "vistar-caliper",
   "name": "VISTAR hydraulic disc-brake caliper",
   "manufacturer_id": "trp",
-  "groupset_ids": [
-    "trp-vistar-road",
-    "trp-vistar-gravel"
-  ],
+  "groupset_ids": ["trp-vistar-road", "trp-vistar-gravel"],
   "type": "disc-brake-caliper",
   "model_number": "VISTAR",
   "weight_g": null,

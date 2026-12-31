@@ -3,9 +3,7 @@
   "slug": "rd-m7000-11",
   "name": "SLX rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m7000"
-  ],
+  "groupset_ids": ["shimano-slx-m7000"],
   "type": "rear-derailleur",
   "model_number": "RD-M7000-11",
   "weight_g": 323,

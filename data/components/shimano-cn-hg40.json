@@ -3,12 +3,7 @@
   "slug": "cn-hg40",
   "name": "HG 6/7/8-speed chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tourney-a070",
-    "shimano-altus-m310",
-    "shimano-acera-m360",
-    "shimano-essa-u2000"
-  ],
+  "groupset_ids": ["shimano-tourney-a070", "shimano-altus-m310", "shimano-acera-m360", "shimano-essa-u2000"],
   "type": "chain",
   "model_number": "CN-HG40",
   "weight_g": 324,

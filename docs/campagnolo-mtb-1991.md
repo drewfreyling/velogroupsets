@@ -2,11 +2,11 @@
 
 Reviewed on **27 December 2026**. Adds **Olympus, Centaur MTB and Euclid**, with **ten new component records** and four listed references per groupset. The named Bullet control-pair family has one shared record across all three inventories. The catalogue now contains **eight manufacturers, 353 groupsets and 3,138 components**. Existing fields, schemas, component records and memberships are preserved.
 
-| Range | Recorded year | Manufacturer's standard build | PDF / printed page |
-| --- | ---: | --- | --- |
-| [Olympus 7/8-speed](../data/groupsets/campagnolo-olympus-7-8-speed.json) | 1991 | Seven-speed freewheel, eight-speed equipment optional | 9 / 8 |
-| [Centaur MTB 8-speed](../data/groupsets/campagnolo-centaur-mtb-8-speed.json) | 1991 | Eight-speed cassette hub | 10 / 9 |
-| [Euclid 8-speed](../data/groupsets/campagnolo-euclid-8-speed.json) | 1991 | Eight-speed cassette hub | 11 / 10 |
+| Range                                                                        | Recorded year | Manufacturer's standard build                         | PDF / printed page |
+| ---------------------------------------------------------------------------- | ------------: | ----------------------------------------------------- | ------------------ |
+| [Olympus 7/8-speed](../data/groupsets/campagnolo-olympus-7-8-speed.json)     |          1991 | Seven-speed freewheel, eight-speed equipment optional | 9 / 8              |
+| [Centaur MTB 8-speed](../data/groupsets/campagnolo-centaur-mtb-8-speed.json) |          1991 | Eight-speed cassette hub                              | 10 / 9             |
+| [Euclid 8-speed](../data/groupsets/campagnolo-euclid-8-speed.json)           |          1991 | Eight-speed cassette hub                              | 11 / 10            |
 
 These are the documented **January 1991 reference configurations**. The manufacturer's [cover, PDF page 1](https://www.bikecatalogs.com/download/2341#page=1), is marked **1/91** and **GB**. Accordingly, `start_year: 1991` records availability in this dated English-language edition; it does not claim that the family was first introduced that year. The generation descriptions retain that boundary, following the existing [period Campagnolo reference-year policy](campagnolo-groupsets.md#the-1980s-road-groups). Centaur MTB is distinct from the later Centaur road groupsets.
 
@@ -22,16 +22,16 @@ Matching manufacturer-hosted technical documents remain unavailable for these re
 
 ## Recorded configurations
 
-| Reference | Sourced configuration |
-| --- | --- |
-| Olympus rear derailleur | Long cage selected as standard; seven-speed reference, eight-speed suitability explicitly stated |
-| Centaur MTB rear derailleur | Long cage selected as standard; eight-speed standard build |
-| Euclid rear derailleur | Long cage selected as standard; eight-speed standard build |
-| All three front derailleurs | Standard fixed clip-on Clamp configuration, triple front gearing |
-| Olympus crankset | Standard 170 mm arms and **46/36/26T** |
-| Centaur MTB crankset | Standard 170 mm arms and **46/36/24T** |
-| Euclid crankset | Standard 170 mm arms and **46/36/26T** |
-| Bullet controls | Complete left/right pair; triple-front builds, with seven-/eight-speed catalogue configurations retained as options |
+| Reference                   | Sourced configuration                                                                                               |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| Olympus rear derailleur     | Long cage selected as standard; seven-speed reference, eight-speed suitability explicitly stated                    |
+| Centaur MTB rear derailleur | Long cage selected as standard; eight-speed standard build                                                          |
+| Euclid rear derailleur      | Long cage selected as standard; eight-speed standard build                                                          |
+| All three front derailleurs | Standard fixed clip-on Clamp configuration, triple front gearing                                                    |
+| Olympus crankset            | Standard 170 mm arms and **46/36/26T**                                                                              |
+| Centaur MTB crankset        | Standard 170 mm arms and **46/36/24T**                                                                              |
+| Euclid crankset             | Standard 170 mm arms and **46/36/26T**                                                                              |
+| Bullet controls             | Complete left/right pair; triple-front builds, with seven-/eight-speed catalogue configurations retained as options |
 
 The separately listed ring sizes are recorded as individual options, not expanded into an assumed set of complete compatible combinations. Each crank model retains one canonical record with its actual standard configuration and the documented 175 mm arm alternative. The Centaur 24T inner ring remains distinct from Olympus/Euclid's standard 26T. Unknown BCDs remain unspecified.
 

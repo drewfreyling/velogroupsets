@@ -14,30 +14,30 @@ Source Sans 3 is distributed under the SIL Open Font License 1.1; its [licence n
 
 ## Brand colours
 
-| Role | Hex | Use |
-| --- | --- | --- |
-| Base | `#3DCFC2` | Primary buttons, focus outlines, active indicators, logo mark and occasional highlights |
-| Soft | `#9FE8E0` | Illustration fills and dark-mode link hover |
-| Link | `#0B6B65` | Links, small teal text and meaningful icons on light backgrounds |
-| Deep | `#08403C` | Button hover/pressed backgrounds and light-mode link hover |
-| Tint | `#E2F5F3` | Light-mode selected states, callouts and illustration background |
-| Brand ink | `#10201F` | Text on base teal, in either theme |
+| Role      | Hex       | Use                                                                                     |
+| --------- | --------- | --------------------------------------------------------------------------------------- |
+| Base      | `#3DCFC2` | Primary buttons, focus outlines, active indicators, logo mark and occasional highlights |
+| Soft      | `#9FE8E0` | Illustration fills and dark-mode link hover                                             |
+| Link      | `#0B6B65` | Links, small teal text and meaningful icons on light backgrounds                        |
+| Deep      | `#08403C` | Button hover/pressed backgrounds and light-mode link hover                              |
+| Tint      | `#E2F5F3` | Light-mode selected states, callouts and illustration background                        |
+| Brand ink | `#10201F` | Text on base teal, in either theme                                                      |
 
 Base teal always uses dark brand ink for text; never put white text on it. Hovered/pressed primary buttons switch to deep teal with `#E6F2F0` text. Meaningful small icons inherit the link colour; the decorative logo mark uses base teal.
 
 ## Semantic colours
 
-| Role / utility | Light | Dark |
-| --- | --- | --- |
-| Page / `bg-paper` | `#F3F8F7` | `#0B1514` |
-| Surface / `bg-surface` | `#FFFFFF` | `#12211F` |
-| Border / `border-line` | `#D3E1DF` | `#25403D` |
+| Role / utility            | Light     | Dark      |
+| ------------------------- | --------- | --------- |
+| Page / `bg-paper`         | `#F3F8F7` | `#0B1514` |
+| Surface / `bg-surface`    | `#FFFFFF` | `#12211F` |
+| Border / `border-line`    | `#D3E1DF` | `#25403D` |
 | Muted text / `text-muted` | `#4B5F5D` | `#8FA5A2` |
-| Main text / `text-ink` | `#10201F` | `#E6F2F0` |
-| Link / `text-link` | `#0B6B65` | `#6FE0D5` |
-| Link hover | `#08403C` | `#9FE8E0` |
-| Selected / `bg-selected` | `#E2F5F3` | `#17322F` |
-| Input/select boundary | `#4B5F5D` | `#8FA5A2` |
+| Main text / `text-ink`    | `#10201F` | `#E6F2F0` |
+| Link / `text-link`        | `#0B6B65` | `#6FE0D5` |
+| Link hover                | `#08403C` | `#9FE8E0` |
+| Selected / `bg-selected`  | `#E2F5F3` | `#17322F` |
+| Input/select boundary     | `#4B5F5D` | `#8FA5A2` |
 
 `text-link` is also the shared underlined-link class. Native form controls inherit the theme's colour scheme, and input placeholders use muted text. Form boundaries use the stronger muted colour rather than the subtle card/table border. Current navigation uses a tint fill, base-teal indicator and heavier text; active state is not conveyed by colour alone. Specification dividers and cards use the subtle border.
 
@@ -45,10 +45,10 @@ Focus uses a base-teal outline and an additional contrasting edge: link teal in 
 
 ### Status colours
 
-| Role | Light background / text | Dark background / text |
-| --- | --- | --- |
-| Warning | `#FBEFD0` / `#7F5200` | `#332A12` / `#FBEFD0` |
-| Error | `#FBE6E4` / `#B8352F` | `#3B201E` / `#FBE6E4` |
+| Role    | Light background / text | Dark background / text |
+| ------- | ----------------------- | ---------------------- |
+| Warning | `#FBEFD0` / `#7F5200`   | `#332A12` / `#FBEFD0`  |
+| Error   | `#FBE6E4` / `#B8352F`   | `#3B201E` / `#FBE6E4`  |
 
 These tokens are available for future status callouts. Keep an explicit text description or icon with any status; colour alone is insufficient.
 
@@ -56,20 +56,20 @@ These tokens are available for future status callouts. Keep an explicit text des
 
 Calculated from the exact sRGB values, rounded to two decimal places:
 
-| Foreground / background | Ratio |
-| --- | --- |
-| Brand ink / base teal | 8.73:1 |
-| Base teal / dark page | 9.63:1 |
-| Link teal / white | 6.35:1 |
-| Link teal / light page | 5.92:1 |
-| Link teal / tint | 5.62:1 |
-| Muted text / light page | 6.33:1 |
-| Dark muted text / dark surface | 6.39:1 |
-| Dark muted text / selected fill | 5.26:1 |
-| Dark link / dark page | 11.75:1 |
-| Hover button text / deep teal | 10.13:1 |
-| Light warning text / warning background | 5.90:1 |
-| Light error text / error background | 4.89:1 |
+| Foreground / background                 | Ratio   |
+| --------------------------------------- | ------- |
+| Brand ink / base teal                   | 8.73:1  |
+| Base teal / dark page                   | 9.63:1  |
+| Link teal / white                       | 6.35:1  |
+| Link teal / light page                  | 5.92:1  |
+| Link teal / tint                        | 5.62:1  |
+| Muted text / light page                 | 6.33:1  |
+| Dark muted text / dark surface          | 6.39:1  |
+| Dark muted text / selected fill         | 5.26:1  |
+| Dark link / dark page                   | 11.75:1 |
+| Hover button text / deep teal           | 10.13:1 |
+| Light warning text / warning background | 5.90:1  |
+| Light error text / error background     | 4.89:1  |
 
 These text pairs exceed the 4.5:1 normal-text threshold. Evaluate new pairings rather than assuming a brand colour is readable on every background. Decorative borders/illustration details are not text colours.
 

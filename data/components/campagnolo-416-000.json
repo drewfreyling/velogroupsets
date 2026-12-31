@@ -3,10 +3,7 @@
   "slug": "416-000",
   "name": "Victory / Triomphe 180 mm seatpost",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-victory-269",
-    "campagnolo-triomphe-267"
-  ],
+  "groupset_ids": ["campagnolo-victory-269", "campagnolo-triomphe-267"],
   "type": "seatpost",
   "model_number": "416/000",
   "weight_g": null,

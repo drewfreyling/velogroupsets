@@ -3,9 +3,7 @@
   "slug": "fc-r2000",
   "name": "Claris crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-claris-r2000"
-  ],
+  "groupset_ids": ["shimano-claris-r2000"],
   "type": "crankset",
   "model_number": "FC-R2000",
   "weight_g": null,
@@ -49,23 +47,14 @@
     "q_factor_mm": 150,
     "compatible_chain": "HG 8-speed",
     "front_speeds": 2,
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      175
-    ],
-    "available_chainring_combinations": [
-      "50/34T"
-    ],
+    "available_crank_lengths_mm": [165, 170, 175],
+    "available_chainring_combinations": ["50/34T"],
     "chainring_spider_arms": 4,
     "crankset_construction": "2-piece",
     "crank_arm_material": "Aluminum",
     "crank_arm_finish": "Painted",
     "chainring_material": "Steel+Resin outer chainring; steel inner chainring",
-    "compatible_bottom_brackets": [
-      "BB-RS501",
-      "BB-RS500-PB"
-    ],
+    "compatible_bottom_brackets": ["BB-RS501", "BB-RS500-PB"],
     "includes_chain_guard": false
   }
 }

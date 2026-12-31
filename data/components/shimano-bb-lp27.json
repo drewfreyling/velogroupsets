@@ -3,9 +3,7 @@
   "slug": "bb-lp27",
   "name": "RSX square-taper cartridge bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rsx"
-  ],
+  "groupset_ids": ["shimano-rsx"],
   "type": "bottom-bracket",
   "model_number": "BB-LP27",
   "weight_g": null,

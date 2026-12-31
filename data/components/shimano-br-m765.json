@@ -3,9 +3,7 @@
   "slug": "br-m765",
   "name": "Deore XT hydraulic disc-brake caliper pair with adapters",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m760"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m760"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M765",
   "weight_g": 353,

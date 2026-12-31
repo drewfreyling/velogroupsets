@@ -6,13 +6,13 @@ This review uses the original [2026 manufacturer catalogue](https://www.microshi
 
 These directory rows explicitly identify the exact existing model codes:
 
-| Model | Published largest-sprocket range | Newly filled lower limit | Source |
-| --- | --- | ---: | --- |
-| [RD-R51M](../data/components/microshift-rd-r51m.json) | 30–34T | 30T | PDF spread 43 / printed page 81 |
-| [RD-R43M](../data/components/microshift-rd-r43m.json) | 30–34T | 30T | PDF spread 43 / printed page 82 |
-| [RD-R32](../data/components/microshift-rd-r32.json) | 25–28T | 25T | PDF spread 44 / printed page 83 |
-| [RD-R47S](../data/components/microshift-rd-r47s.json) | 25–28T | 25T | PDF spread 43 / printed page 81 |
-| [RD-R47](../data/components/microshift-rd-r47.json) | 25–28T | 25T | PDF spread 43 / printed page 81 |
+| Model                                                 | Published largest-sprocket range | Newly filled lower limit | Source                          |
+| ----------------------------------------------------- | -------------------------------- | -----------------------: | ------------------------------- |
+| [RD-R51M](../data/components/microshift-rd-r51m.json) | 30–34T                           |                      30T | PDF spread 43 / printed page 81 |
+| [RD-R43M](../data/components/microshift-rd-r43m.json) | 30–34T                           |                      30T | PDF spread 43 / printed page 82 |
+| [RD-R32](../data/components/microshift-rd-r32.json)   | 25–28T                           |                      25T | PDF spread 44 / printed page 83 |
+| [RD-R47S](../data/components/microshift-rd-r47s.json) | 25–28T                           |                      25T | PDF spread 43 / printed page 81 |
+| [RD-R47](../data/components/microshift-rd-r47.json)   | 25–28T                           |                      25T | PDF spread 43 / printed page 81 |
 
 The lower endpoint fills the existing `minimum_largest_sprocket_teeth` property. It describes the smallest permitted **largest** cassette sprocket, rather than the cassette's smallest sprocket or a front-chainring difference. Existing smallest-sprocket references and all maximum front-difference unknowns remain intact.
 
@@ -22,10 +22,10 @@ The directory itself supplies the exact **RD-R32** and **RD-R47** codes. Differe
 
 **PDF spread 14 / printed page 24** and **PDF spread 43 / printed page 82** both identify the exact RD-M46 models:
 
-| Model | Selected current capacity | Selected largest-sprocket upper limit | Older 2016–2017 reference |
-| --- | ---: | ---: | --- |
-| [RD-M46S](../data/components/microshift-rd-m46s.json) | 39T | 36T | 35T capacity; 34T largest sprocket |
-| [RD-M46L](../data/components/microshift-rd-m46l.json) | 45T, unchanged | 36T | 34T largest sprocket |
+| Model                                                 | Selected current capacity | Selected largest-sprocket upper limit | Older 2016–2017 reference          |
+| ----------------------------------------------------- | ------------------------: | ------------------------------------: | ---------------------------------- |
+| [RD-M46S](../data/components/microshift-rd-m46s.json) |                       39T |                                   36T | 35T capacity; 34T largest sprocket |
+| [RD-M46L](../data/components/microshift-rd-m46l.json) |            45T, unchanged |                                   36T | 34T largest sprocket               |
 
 Both 2026 sections agree on these selected values. The older figures and citations remain in the existing `capacity_reference_note` / `maximum_sprocket_reference_note` properties. RD-M46S's older differently coded RD-M48S table option is not used.
 

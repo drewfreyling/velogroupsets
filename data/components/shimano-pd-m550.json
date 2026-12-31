@@ -3,10 +3,7 @@
   "slug": "pd-m550",
   "name": "Deore LX pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m550",
-    "shimano-deore-lx-m560"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m550", "shimano-deore-lx-m560"],
   "type": "pedals",
   "model_number": "PD-M550",
   "weight_g": 326,

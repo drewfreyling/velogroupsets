@@ -3,9 +3,7 @@
   "slug": "xx1-11-speed-trigger",
   "name": "XX1 eleven-speed right-hand trigger shifter",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-xx1-11-speed"
-  ],
+  "groupset_ids": ["sram-xx1-11-speed"],
   "type": "shifters",
   "model_number": "XX1 X-ACTUATION Trigger",
   "weight_g": 110,

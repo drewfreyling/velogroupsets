@@ -6,14 +6,14 @@ Reviewed on 2 December 2026. This review adds 218 specification fields across 31
 
 Shimano's [2025–2026 specifications v3.5](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf), dated 15 April 2026, supplies the exact model columns and reference configurations:
 
-| PDF page / printed page | Models reviewed |
-| --- | --- |
-| [63 / 60](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=63) | CS-M9101-12, CS-M8200-12, CS-M8100-12, CS-M7100-12, CS-M6100-12 |
-| [64 / 61](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=64) | CS-M8000, CS-M771-10, CS-HG50-10 |
-| [173 / 170](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=173) | CS-R9200-12, CS-R8101-12, CS-R8100-12, CS-R7101-12 |
-| [174 / 171](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=174) | CS-R9100, CS-R8000, CS-R7000, CS-HG800-11 |
-| [175 / 172](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=175) | CS-HG500-10 |
-| [237 / 234](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=237) | CS-RS400-11, CS-HG400-9, CS-HG50-8 |
+| PDF page / printed page                                                                                         | Models reviewed                                                 |
+| --------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| [63 / 60](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=63)    | CS-M9101-12, CS-M8200-12, CS-M8100-12, CS-M7100-12, CS-M6100-12 |
+| [64 / 61](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=64)    | CS-M8000, CS-M771-10, CS-HG50-10                                |
+| [173 / 170](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=173) | CS-R9200-12, CS-R8101-12, CS-R8100-12, CS-R7101-12              |
+| [174 / 171](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=174) | CS-R9100, CS-R8000, CS-R7000, CS-HG800-11                       |
+| [175 / 172](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=175) | CS-HG500-10                                                     |
+| [237 / 234](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=237) | CS-RS400-11, CS-HG400-9, CS-HG50-8                              |
 
 The review fills exact sprocket sequences, HG/HG-EV/HYPERGLIDE+ systems, manufacturer-listed chain specifications, sprocket material counts, spider construction, lockring material and applicable MICRO SPLINE / HG spline L / HG spline M designations. Only explicitly listed positive material counts are added; an omitted material count does not assert zero.
 
@@ -23,19 +23,19 @@ New road configurations have direct series evidence in the [2017–2018 line-up,
 
 Each row identifies a distinct cassette configuration, retaining the manufacturer's model number as the model and link text. The tooth-range suffix belongs to the site's ID/slug, not an invented Shimano model code. Existing unsuffixed records keep their original weighed ranges and URLs. Lockring inclusion follows the contribution convention.
 
-| Model | Rear speeds | Tooth range | Manufacturer average |
-| --- | --- | --- | --- |
-| CS-R8000 | 11 | 11–28T | 251 g |
-| CS-R8000 | 11 | 11–30T | 269 g |
-| CS-R8000 | 11 | 11–32T | 292 g |
-| CS-R8000 | 11 | 12–25T | 243 g |
-| CS-R8000 | 11 | 14–28T | 300 g |
-| CS-R7000 | 11 | 11–30T | 304 g |
-| CS-R7000 | 11 | 11–32T | 320 g |
-| CS-R7000 | 11 | 12–25T | 269 g |
-| CS-R9200-12 | 12 | 11–34T | 253 g |
-| CS-R8100-12 | 12 | 11–34T | 345 g |
-| CS-R8101-12 | 12 | 11–34T | 345 g |
+| Model       | Rear speeds | Tooth range | Manufacturer average |
+| ----------- | ----------- | ----------- | -------------------- |
+| CS-R8000    | 11          | 11–28T      | 251 g                |
+| CS-R8000    | 11          | 11–30T      | 269 g                |
+| CS-R8000    | 11          | 11–32T      | 292 g                |
+| CS-R8000    | 11          | 12–25T      | 243 g                |
+| CS-R8000    | 11          | 14–28T      | 300 g                |
+| CS-R7000    | 11          | 11–30T      | 304 g                |
+| CS-R7000    | 11          | 11–32T      | 320 g                |
+| CS-R7000    | 11          | 12–25T      | 269 g                |
+| CS-R9200-12 | 12          | 11–34T      | 253 g                |
+| CS-R8100-12 | 12          | 11–34T      | 345 g                |
+| CS-R8101-12 | 12          | 11–34T      | 345 g                |
 
 All eleven records include the exact sprocket sequence and construction for their selected configuration. CS-R9200-12's 11–30T reference has seven steel and five titanium sprockets; the new 11–34T reference has six of each. CS-R8100-12 and CS-R8101-12 remain distinct model identities even where their published weights and gearing agree.
 

@@ -3,9 +3,7 @@
   "slug": "rd-mc16",
   "name": "Alivio rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc16"
-  ],
+  "groupset_ids": ["shimano-alivio-mc16"],
   "type": "rear-derailleur",
   "model_number": "RD-MC16",
   "weight_g": null,

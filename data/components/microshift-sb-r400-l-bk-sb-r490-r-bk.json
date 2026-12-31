@@ -3,9 +3,7 @@
   "slug": "sb-r400-l-bk-sb-r490-r-bk",
   "name": "R9 standard reach 1×9 shift/brake control pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-r9"
-  ],
+  "groupset_ids": ["microshift-r9"],
   "type": "shifters",
   "model_number": "SB-R400-L-BK / SB-R490-R-BK",
   "weight_g": 390,

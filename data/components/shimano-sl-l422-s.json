@@ -3,9 +3,7 @@
   "slug": "sl-l422-s",
   "name": "Light Action stem clamp shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-light-action"
-  ],
+  "groupset_ids": ["shimano-light-action"],
   "type": "shifters",
   "model_number": "SL-L422-S",
   "weight_g": 145,

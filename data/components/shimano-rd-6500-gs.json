@@ -3,9 +3,7 @@
   "slug": "rd-6500-gs",
   "name": "Ultegra GS-cage triple rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6500"
-  ],
+  "groupset_ids": ["shimano-ultegra-6500"],
   "type": "rear-derailleur",
   "model_number": "RD-6500-GS",
   "weight_g": null,

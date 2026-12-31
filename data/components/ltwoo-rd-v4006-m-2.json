@@ -3,9 +3,7 @@
   "slug": "rd-v4006-m-2",
   "name": "RD-V4006-M-2 rear derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-a1"
-  ],
+  "groupset_ids": ["ltwoo-a1"],
   "type": "rear-derailleur",
   "model_number": "RD-V4006-M-2",
   "weight_g": 247,

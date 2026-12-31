@@ -3,9 +3,7 @@
   "slug": "fc-7110",
   "name": "Dura-Ace double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-original"
-  ],
+  "groupset_ids": ["shimano-dura-ace-original"],
   "type": "crankset",
   "model_number": "FC-7110",
   "weight_g": null,
@@ -26,12 +24,6 @@
   "specifications": {
     "front_speeds": 2,
     "includes_bottom_bracket": false,
-    "available_crank_lengths_mm": [
-      165,
-      167.5,
-      170,
-      172.5,
-      175
-    ]
+    "available_crank_lengths_mm": [165, 167.5, 170, 172.5, 175]
   }
 }

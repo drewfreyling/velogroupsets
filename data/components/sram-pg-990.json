@@ -3,9 +3,7 @@
   "slug": "pg-990",
   "name": "PG-990 nine-speed 11–32T cassette",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x0-9-speed"
-  ],
+  "groupset_ids": ["sram-x0-9-speed"],
   "type": "cassette",
   "model_number": "PG-990",
   "weight_g": 272,
@@ -40,21 +38,8 @@
   "specifications": {
     "rear_speeds": 9,
     "sprocket_range": "11–32T",
-    "sprockets_teeth": [
-      11,
-      12,
-      14,
-      16,
-      18,
-      21,
-      24,
-      28,
-      32
-    ],
-    "available_sprocket_ranges": [
-      "11–32T",
-      "11–34T"
-    ],
+    "sprockets_teeth": [11, 12, 14, 16, 18, 21, 24, 28, 32],
+    "available_sprocket_ranges": ["11–32T", "11–34T"],
     "material": "Steel sprockets with red anodized alloy spider",
     "weight_source_type": "Manufacturer-listed"
   }

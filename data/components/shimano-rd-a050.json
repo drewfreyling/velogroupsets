@@ -3,9 +3,7 @@
   "slug": "rd-a050",
   "name": "Road rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-a050"
-  ],
+  "groupset_ids": ["shimano-a050"],
   "type": "rear-derailleur",
   "model_number": "RD-A050",
   "weight_g": null,

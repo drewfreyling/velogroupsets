@@ -3,10 +3,7 @@
   "slug": "fc15-re062c",
   "name": "Record eleven-speed 170 mm crankset (52/36T)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-11-speed",
-    "campagnolo-record-eps-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-11-speed", "campagnolo-record-eps-11-speed"],
   "type": "crankset",
   "model_number": "FC15-RE062C",
   "weight_g": null,
@@ -37,14 +34,8 @@
     "reference_edition": "2017 assembly-code table; not necessarily original launch equipment",
     "rear_speeds": 11,
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      36
-    ],
-    "bolt_circle_diameters_mm": [
-      145,
-      112
-    ],
+    "chainrings_teeth": [52, 36],
+    "bolt_circle_diameters_mm": [145, 112],
     "chainring_mount": "Asymmetric four-arm spider"
   }
 }

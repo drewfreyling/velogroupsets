@@ -3,11 +3,7 @@
   "slug": "cn-hg701-11",
   "name": "Ultegra and Deore XT chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-r8000",
-    "shimano-deore-xt-m8000",
-    "shimano-cues-u8000"
-  ],
+  "groupset_ids": ["shimano-ultegra-r8000", "shimano-deore-xt-m8000", "shimano-cues-u8000"],
   "type": "chain",
   "model_number": "CN-HG701-11",
   "weight_g": 257,

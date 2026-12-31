@@ -3,9 +3,7 @@
   "slug": "pd-6300",
   "name": "600 AX Dyna-Drive pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ax-6300"
-  ],
+  "groupset_ids": ["shimano-600-ax-6300"],
   "type": "pedals",
   "model_number": "PD-6300",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "bl-6300",
   "name": "600 AX brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ax-6300"
-  ],
+  "groupset_ids": ["shimano-600-ax-6300"],
   "type": "brake-levers",
   "model_number": "BL-6300",
   "weight_g": null,

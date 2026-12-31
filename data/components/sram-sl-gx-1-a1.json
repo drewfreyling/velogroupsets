@@ -3,9 +3,7 @@
   "slug": "sl-gx-1-a1",
   "name": "GX Eagle right-hand trigger shifter",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-gx-eagle"
-  ],
+  "groupset_ids": ["sram-gx-eagle"],
   "type": "shifters",
   "model_number": "SL-GX-1-A1",
   "weight_g": 122,

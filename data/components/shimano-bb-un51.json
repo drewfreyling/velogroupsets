@@ -74,11 +74,7 @@
   ],
   "specifications": {
     "interface": "Square taper",
-    "spindle_length_options_mm": [
-      110,
-      113,
-      118
-    ],
+    "spindle_length_options_mm": [110, 113, 118],
     "installation_tool": "TL-UN72",
     "spindle_length_mm": 113,
     "spindle_marking": "LL113",

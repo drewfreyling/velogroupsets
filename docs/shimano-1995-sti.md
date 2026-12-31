@@ -6,17 +6,17 @@ This pass adds **11 components** and enriches **10 existing records**, with **no
 
 ## Added components
 
-| Model / reference | Evidence |
-| --- | --- |
-| ST-MC12; ST-MC15 | STI PDF 39 / printed 6-1 and PDF 49 / printed 6-11 name the Alivio controls; dealer page 32 confirms complete 3×7 pairs and respective 2.5-/3-finger levers |
-| BR-MC12 | STI PDF 49 / printed 6-11 identifies the Alivio cantilever, M/L arm options and alignment-type unit link |
-| HB-MC12 | Dealer page 32 identifies the Alivio front hub, 100 mm over-locknut dimension and 32/36-hole options |
-| ST-M290; ST-M295 | STI PDF 42 / printed 6-4 and PDF 47 / printed 6-9 identify Acera-X front/rear controls; dealer page 33 confirms complete 3×7 pairs and respective 2.5-/3-finger levers |
-| BR-M290 | STI PDF 49 / printed 6-11 identifies the Acera-X cantilever, M/L arm options and alignment-type unit link |
-| FH-M290 | STI PDF 47 / printed 6-9 identifies the Acera-X seven-speed freehub and 32/36-hole options |
-| HB-M290 | Dealer page 33 identifies the Acera-X 100 mm, 36-hole front hub |
-| CS-HG40, 7-speed 11–28T | STI PDF 47 / printed 6-9 identifies the exact model, ac code and 11/13/15/18/21/24/28T sequence |
-| FC-MC33 | STI PDF 39 / printed 6-1 identifies the STX RC crank, 170/175 mm arms, 42/32/22T and 94/58 mm bolt circles |
+| Model / reference       | Evidence                                                                                                                                                               |
+| ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ST-MC12; ST-MC15        | STI PDF 39 / printed 6-1 and PDF 49 / printed 6-11 name the Alivio controls; dealer page 32 confirms complete 3×7 pairs and respective 2.5-/3-finger levers            |
+| BR-MC12                 | STI PDF 49 / printed 6-11 identifies the Alivio cantilever, M/L arm options and alignment-type unit link                                                               |
+| HB-MC12                 | Dealer page 32 identifies the Alivio front hub, 100 mm over-locknut dimension and 32/36-hole options                                                                   |
+| ST-M290; ST-M295        | STI PDF 42 / printed 6-4 and PDF 47 / printed 6-9 identify Acera-X front/rear controls; dealer page 33 confirms complete 3×7 pairs and respective 2.5-/3-finger levers |
+| BR-M290                 | STI PDF 49 / printed 6-11 identifies the Acera-X cantilever, M/L arm options and alignment-type unit link                                                              |
+| FH-M290                 | STI PDF 47 / printed 6-9 identifies the Acera-X seven-speed freehub and 32/36-hole options                                                                             |
+| HB-M290                 | Dealer page 33 identifies the Acera-X 100 mm, 36-hole front hub                                                                                                        |
+| CS-HG40, 7-speed 11–28T | STI PDF 47 / printed 6-9 identifies the exact model, ac code and 11/13/15/18/21/24/28T sequence                                                                        |
+| FC-MC33                 | STI PDF 39 / printed 6-1 identifies the STX RC crank, 170/175 mm arms, 42/32/22T and 94/58 mm bolt circles                                                             |
 
 The unsuffixed **ST-MC12** and **ST-MC15** identities are retained separately from the later **ST-MC12-C / ST-MC15-C** references. The manuals do not establish that the suffix can be discarded. Each new control record represents a complete left/right pair, rather than a single side with a doubled mass.
 

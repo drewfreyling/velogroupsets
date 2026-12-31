@@ -6,14 +6,14 @@ This batch adds **eight component records**, fills **two existing weight gaps** 
 
 ## Weights established
 
-| Model | Weight | Exact reference | Printed / PDF page |
-| --- | --- | --- | --- |
-| FC-6207 | 672 g | 170 mm crank arms, 52/42T double, excluding the separately listed BB parts | 106 / 107 |
-| FD-6300 | 107 g | Band-type front derailleur, 28.6 mm clamp | 42 / 43 |
-| RD-6207-GS | 217 g | Long-cage assembly; distinct from the 195 g short cage | 25 / 26 |
-| BR-6207-57 | 353 g | Complete front/rear 57-type pair, factory NBM pads and mounting bolts | 123 / 124 |
-| BL-6207 | 213 g | Complete left/right lever pair, rubber covers included | 136 / 137 |
-| HP-6207 | 150 g | Complete sealed threaded road headset, alloy cups/nut and chromed steel cone | 147 / 148 |
+| Model      | Weight | Exact reference                                                              | Printed / PDF page |
+| ---------- | ------ | ---------------------------------------------------------------------------- | ------------------ |
+| FC-6207    | 672 g  | 170 mm crank arms, 52/42T double, excluding the separately listed BB parts   | 106 / 107          |
+| FD-6300    | 107 g  | Band-type front derailleur, 28.6 mm clamp                                    | 42 / 43            |
+| RD-6207-GS | 217 g  | Long-cage assembly; distinct from the 195 g short cage                       | 25 / 26            |
+| BR-6207-57 | 353 g  | Complete front/rear 57-type pair, factory NBM pads and mounting bolts        | 123 / 124          |
+| BL-6207    | 213 g  | Complete left/right lever pair, rubber covers included                       | 136 / 137          |
+| HP-6207    | 150 g  | Complete sealed threaded road headset, alloy cups/nut and chromed steel cone | 147 / 148          |
 
 FC-6207 and the BB parts have separately published figures. The crankset's 672 g is not obtained by subtracting the BB reference. FD-6300's 28.6 mm band is established directly by its specification, while FD-6207's separate clamp options do not establish a single weighed band. BL-6207's weighed clamp size and HP-6207's weighed thread variant are not identified and remain explicit limitations.
 
@@ -25,11 +25,11 @@ The actual adjustment ranges are **39–49 mm** for the 49 type and **47–57 mm
 
 ## Derailleur specifications and the fork-end condition
 
-| Record | Total capacity | Largest sprocket | Additional scope |
-| --- | --- | --- | --- |
-| Existing RD-6207 short cage | 28T | 28T | Retains the previously sourced 195 g; smallest sprocket and separate front difference remain unknown |
-| New RD-6207-GS long cage | 34T | 34T | The 34T largest-sprocket limit requires Shimano **SFR or PR fork ends**, per the source footnote |
-| Existing RD-6300 | 28T | 28T | Source corroborates its existing 218 g; no smallest-sprocket or separate front-difference value is inferred |
+| Record                      | Total capacity | Largest sprocket | Additional scope                                                                                            |
+| --------------------------- | -------------- | ---------------- | ----------------------------------------------------------------------------------------------------------- |
+| Existing RD-6207 short cage | 28T            | 28T              | Retains the previously sourced 195 g; smallest sprocket and separate front difference remain unknown        |
+| New RD-6207-GS long cage    | 34T            | 34T              | The 34T largest-sprocket limit requires Shimano **SFR or PR fork ends**, per the source footnote            |
+| Existing RD-6300            | 28T            | 28T              | Source corroborates its existing 218 g; no smallest-sprocket or separate front-difference value is inferred |
 
 RD-6207-GS uses the actual manufacturer suffix and its own [GS assembly drawing](https://si.shimano.com/en/pdfs/ev/RD-6207-GS-0614/EV-RD-6207-GS-0614E.pdf). Its fork-end condition appears both in the weight description and specifications. Neither its weight nor its conditional sprocket limit replaces the short-cage reference.
 

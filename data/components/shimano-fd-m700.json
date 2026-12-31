@@ -3,9 +3,7 @@
   "slug": "fd-m700",
   "name": "Deore XT front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m700"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m700"],
   "type": "front-derailleur",
   "model_number": "FD-M700",
   "weight_g": 120,

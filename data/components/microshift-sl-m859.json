@@ -3,9 +3,7 @@
   "slug": "sl-m859",
   "name": "Marvo LT Xpress Plus shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-marvo-lt"
-  ],
+  "groupset_ids": ["microshift-marvo-lt"],
   "type": "shifters",
   "model_number": "SL-M859",
   "weight_g": 225,
@@ -40,10 +38,7 @@
   "specifications": {
     "weight_basis": "Pair",
     "rear_speeds": 9,
-    "supported_front_speeds": [
-      2,
-      3
-    ],
+    "supported_front_speeds": [2, 3],
     "bearings": false,
     "cable_adjuster": true,
     "shift_inner_cable_material": "Stainless slick",

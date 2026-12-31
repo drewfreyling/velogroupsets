@@ -3,9 +3,7 @@
   "slug": "fd-ra7000-a",
   "name": "FD-RA7000-A front derailleur",
   "manufacturer_id": "wheeltop",
-  "groupset_ids": [
-    "wheeltop-eds-tx"
-  ],
+  "groupset_ids": ["wheeltop-eds-tx"],
   "type": "front-derailleur",
   "model_number": "FD-RA7000-A",
   "weight_g": 176.8,
@@ -20,16 +18,7 @@
   ],
   "specifications": {
     "front_speeds": 2,
-    "rear_speeds": [
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
-    ],
+    "rear_speeds": [7, 8, 9, 10, 11, 12, 13, 14],
     "mount": "Direct mount",
     "maximum_front_difference_teeth": 28,
     "maximum_chainring_teeth": 54,

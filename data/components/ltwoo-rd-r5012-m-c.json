@@ -3,9 +3,7 @@
   "slug": "rd-r5012-m-c",
   "name": "RD-R5012-M-C rear derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-rx"
-  ],
+  "groupset_ids": ["ltwoo-rx"],
   "type": "rear-derailleur",
   "model_number": "RD-R5012-M-C",
   "weight_g": 225,

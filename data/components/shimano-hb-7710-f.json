@@ -3,9 +3,7 @@
   "slug": "hb-7710-f",
   "name": "Dura-Ace track front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-track"
-  ],
+  "groupset_ids": ["shimano-dura-ace-track"],
   "type": "front-hub",
   "model_number": "HB-7710-F",
   "weight_g": 203,
@@ -34,10 +32,7 @@
   ],
   "specifications": {
     "axle_type": "Solid axle with nuts",
-    "weight_exclusions": [
-      "Axle",
-      "Lock ring"
-    ]
+    "weight_exclusions": ["Axle", "Lock ring"]
   },
   "weight_excludes_skewers": true
 }

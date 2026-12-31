@@ -3,9 +3,7 @@
   "slug": "ekar-cassette-10-44",
   "name": "Ekar 10–44T cassette",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-ekar-13-speed"
-  ],
+  "groupset_ids": ["campagnolo-ekar-13-speed"],
   "type": "cassette",
   "model_number": "Ekar 13s",
   "weight_g": 415,

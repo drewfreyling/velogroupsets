@@ -3,9 +3,7 @@
   "slug": "rd-6770-ss",
   "name": "Ultegra Di2 rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-di2-6770"
-  ],
+  "groupset_ids": ["shimano-ultegra-di2-6770"],
   "type": "rear-derailleur",
   "model_number": "RD-6770-SS",
   "weight_g": 270,

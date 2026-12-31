@@ -3,9 +3,7 @@
   "slug": "pd-m535",
   "name": "Dual-sided SPD pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m560"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m560"],
   "type": "pedals",
   "model_number": "PD-M535",
   "weight_g": 410,

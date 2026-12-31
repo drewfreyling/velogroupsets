@@ -3,10 +3,7 @@
   "slug": "fd-12fre",
   "name": "Record double front derailleur, 32 mm clamp",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-8-speed",
-    "campagnolo-record-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-8-speed", "campagnolo-record-9-speed"],
   "type": "front-derailleur",
   "model_number": "FD-12FRE",
   "weight_g": 103,

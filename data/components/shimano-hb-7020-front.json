@@ -3,9 +3,7 @@
   "slug": "hb-7020-front",
   "name": "Dura-Ace 10 mm-pitch track front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-10-7000"
-  ],
+  "groupset_ids": ["shimano-dura-ace-10-7000"],
   "type": "front-hub",
   "model_number": "HB-7020",
   "weight_g": 225,

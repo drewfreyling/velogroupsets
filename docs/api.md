@@ -16,18 +16,18 @@ There is no server-side search, filtering or pagination. **Static files ignore q
 
 All documented files accept GET and HEAD.
 
-| Path | Contents of data |
-| --- | --- |
-| `/api/v1/index.json` | API version and file links |
-| `/api/v1/manufacturers.json` | All manufacturers |
-| `/api/v1/manufacturers/{id}.json` | One manufacturer |
-| `/api/v1/groupsets.json` | All groupsets |
-| `/api/v1/groupsets/{id}.json` | One groupset |
-| `/api/v1/components.json` | All components |
-| `/api/v1/components/{id}.json` | One component |
-| `/api/v1/component-types.json` | All taxonomy entries, each with id, name and last_modified |
-| `/api/v1/component-types/{id}.json` | One taxonomy entry |
-| `/api/v1/catalogue.json` | Complete manufacturers, groupsets, components and component types |
+| Path                                | Contents of data                                                  |
+| ----------------------------------- | ----------------------------------------------------------------- |
+| `/api/v1/index.json`                | API version and file links                                        |
+| `/api/v1/manufacturers.json`        | All manufacturers                                                 |
+| `/api/v1/manufacturers/{id}.json`   | One manufacturer                                                  |
+| `/api/v1/groupsets.json`            | All groupsets                                                     |
+| `/api/v1/groupsets/{id}.json`       | One groupset                                                      |
+| `/api/v1/components.json`           | All components                                                    |
+| `/api/v1/components/{id}.json`      | One component                                                     |
+| `/api/v1/component-types.json`      | All taxonomy entries, each with id, name and last_modified        |
+| `/api/v1/component-types/{id}.json` | One taxonomy entry                                                |
+| `/api/v1/catalogue.json`            | Complete manufacturers, groupsets, components and component types |
 
 Every response includes the snapshot revision:
 
@@ -59,10 +59,11 @@ Filter the downloaded snapshot without more requests:
 const response = await fetch('/api/v1/catalogue.json');
 if (!response.ok) throw new Error('Catalogue download failed');
 const { data, catalogue_version } = await response.json();
-const components = data.components.filter(component =>
-  component.manufacturer_id === 'shimano' &&
-  component.groupset_ids.includes('shimano-105-r7000') &&
-  component.type === 'rear-derailleur'
+const components = data.components.filter(
+  (component) =>
+    component.manufacturer_id === 'shimano' &&
+    component.groupset_ids.includes('shimano-105-r7000') &&
+    component.type === 'rear-derailleur',
 );
 ```
 

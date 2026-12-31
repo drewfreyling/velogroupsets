@@ -3,9 +3,7 @@
   "slug": "st-m320",
   "name": "Exage LT 3×7 combined shift/brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-lt-m320"
-  ],
+  "groupset_ids": ["shimano-exage-lt-m320"],
   "type": "shifters",
   "model_number": "ST-M320",
   "weight_g": null,

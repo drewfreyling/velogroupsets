@@ -3,9 +3,7 @@
   "slug": "rd-u8000",
   "name": "CUES rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-cues-u8000"
-  ],
+  "groupset_ids": ["shimano-cues-u8000"],
   "type": "rear-derailleur",
   "model_number": "RD-U8000",
   "weight_g": null,

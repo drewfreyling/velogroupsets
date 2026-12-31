@@ -3,9 +3,7 @@
   "slug": "br-mc11",
   "name": "Alivio cantilever brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc10"
-  ],
+  "groupset_ids": ["shimano-alivio-mc10"],
   "type": "brake-calipers",
   "model_number": "BR-MC11",
   "weight_g": null,

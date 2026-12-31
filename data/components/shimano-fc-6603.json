@@ -3,9 +3,7 @@
   "slug": "fc-6603",
   "name": "Ultegra ten-speed triple crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6600"
-  ],
+  "groupset_ids": ["shimano-ultegra-6600"],
   "type": "crankset",
   "model_number": "FC-6603",
   "weight_g": null,
@@ -34,17 +32,10 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      39,
-      30
-    ],
+    "chainrings_teeth": [52, 39, 30],
     "front_speeds": 3,
     "rear_speeds": 10,
-    "bolt_circle_diameters_mm": [
-      130,
-      74
-    ],
+    "bolt_circle_diameters_mm": [130, 74],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "compatible_chain": "Super Narrow HG for 10-speed"
   }

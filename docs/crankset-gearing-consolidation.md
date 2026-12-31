@@ -10,22 +10,22 @@ Keep one record per manufacturer/model and documented physical variant. Prefer a
 
 All 14 affected models have a sourced **170 mm, 50/34T** reference, excluding the bottom bracket:
 
-| Model | Selected weight | Available chainring combinations |
-| --- | ---: | --- |
-| [FC-08](../data/components/shimano-fc-08.json) | 700 g | 50/34T, 46/36T, 52/36T |
-| [FC-09](../data/components/shimano-fc-09.json) | 685 g | 50/34T, 52/36T |
-| [FC-5800](../data/components/shimano-fc-5800.json) | 757 g | 50/34T, 53/39T, 52/36T |
-| [FC-6800](../data/components/shimano-fc-6800.json) | 681 g | 50/34T, 52/36T, 53/39T, 46/36T |
-| [FC-9000](../data/components/shimano-fc-9000.json) | 610 g | 50/34T, 52/36T, 52/38T, 53/39T, 54/42T, 55/42T |
-| [FC-R7000](../data/components/shimano-fc-r7000.json) | 713.4 g | 50/34T, 52/36T, 53/39T |
-| [FC-R8000](../data/components/shimano-fc-r8000.json) | 674 g | 50/34T, 46/36T, 52/36T, 53/39T |
-| [FC-R8100](../data/components/shimano-fc-r8100.json) | 700 g | 50/34T, 46/36T, 52/36T |
-| [FC-R8100-P](../data/components/shimano-fc-r8100-p.json) | 758 g | 50/34T, 52/36T |
-| [FC-R9100](../data/components/shimano-fc-r9100.json) | 614 g | 50/34T, 52/36T, 53/39T, 54/42T, 55/42T |
-| [FC-R9100-P](../data/components/shimano-fc-r9100-p.json) | 685 g | 50/34T, 53/39T, 52/36T |
-| [FC-R9200](../data/components/shimano-fc-r9200.json) | 685 g | 50/34T, 46/36T, 52/36T, 54/40T |
-| [FC-R9200-P](../data/components/shimano-fc-r9200-p.json) | 745 g | 50/34T, 52/36T, 54/40T |
-| [FC-R9200-PX](../data/components/shimano-fc-r9200-px.json) | 745 g | 50/34T, 52/36T |
+| Model                                                      | Selected weight | Available chainring combinations               |
+| ---------------------------------------------------------- | --------------: | ---------------------------------------------- |
+| [FC-08](../data/components/shimano-fc-08.json)             |           700 g | 50/34T, 46/36T, 52/36T                         |
+| [FC-09](../data/components/shimano-fc-09.json)             |           685 g | 50/34T, 52/36T                                 |
+| [FC-5800](../data/components/shimano-fc-5800.json)         |           757 g | 50/34T, 53/39T, 52/36T                         |
+| [FC-6800](../data/components/shimano-fc-6800.json)         |           681 g | 50/34T, 52/36T, 53/39T, 46/36T                 |
+| [FC-9000](../data/components/shimano-fc-9000.json)         |           610 g | 50/34T, 52/36T, 52/38T, 53/39T, 54/42T, 55/42T |
+| [FC-R7000](../data/components/shimano-fc-r7000.json)       |         713.4 g | 50/34T, 52/36T, 53/39T                         |
+| [FC-R8000](../data/components/shimano-fc-r8000.json)       |           674 g | 50/34T, 46/36T, 52/36T, 53/39T                 |
+| [FC-R8100](../data/components/shimano-fc-r8100.json)       |           700 g | 50/34T, 46/36T, 52/36T                         |
+| [FC-R8100-P](../data/components/shimano-fc-r8100-p.json)   |           758 g | 50/34T, 52/36T                                 |
+| [FC-R9100](../data/components/shimano-fc-r9100.json)       |           614 g | 50/34T, 52/36T, 53/39T, 54/42T, 55/42T         |
+| [FC-R9100-P](../data/components/shimano-fc-r9100-p.json)   |           685 g | 50/34T, 53/39T, 52/36T                         |
+| [FC-R9200](../data/components/shimano-fc-r9200.json)       |           685 g | 50/34T, 46/36T, 52/36T, 54/40T                 |
+| [FC-R9200-P](../data/components/shimano-fc-r9200-p.json)   |           745 g | 50/34T, 52/36T, 54/40T                         |
+| [FC-R9200-PX](../data/components/shimano-fc-r9200-px.json) |           745 g | 50/34T, 52/36T                                 |
 
 FC-9000 changes from 618 g at 53/39T to **610 g at 50/34T**; FC-6800 from 689 g at 52/36T to **681 g at 50/34T**; FC-R8000 from 681 g at 52/36T to **674 g at 50/34T**; and FC-R9100 from 626 g at 53/39T to **614 g at 50/34T**. These are changes of reference configuration using already reviewed manufacturer figures, not corrections to the old configurations. FC-R9100 retains the older **609 g**, dated 6 February 2018, alongside the selected newer **614 g**, dated 15 April 2026, for the identical 50/34T reference.
 

@@ -3,9 +3,7 @@
   "slug": "rd-r9101",
   "name": "RD-R9101 rear derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-erx"
-  ],
+  "groupset_ids": ["ltwoo-erx"],
   "type": "rear-derailleur",
   "model_number": "RD-R9101",
   "weight_g": 270,
@@ -24,11 +22,7 @@
   ],
   "specifications": {
     "front_speeds": 2,
-    "rear_speeds": [
-      10,
-      11,
-      12
-    ],
+    "rear_speeds": [10, 11, 12],
     "total_capacity_teeth": null,
     "maximum_sprocket_teeth": 32,
     "minimum_sprocket_teeth": 11,

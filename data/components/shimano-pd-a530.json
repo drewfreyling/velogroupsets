@@ -5,7 +5,9 @@
   "manufacturer_id": "shimano",
   "groupset_ids": [
     "shimano-tiagra-4700",
-    "shimano-sora-r3000"
+    "shimano-sora-r3000",
+    "shimano-alfine-8-speed",
+    "shimano-alfine-11-speed"
   ],
   "type": "pedals",
   "model_number": "PD-A530",
@@ -46,6 +48,10 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=221",
       "title": "Shimano 2017–2018 v2.8 specifications, PDF page 221 (printed page 218): exact pedal model, binding, construction, cleat and dimension rows",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_LINE-UP_CHART.pdf#page=30",
+      "title": "Shimano 2011 line-up, explicitly updated 1 February 2010, PDF p. 30 / printed p. 29: new eleven-speed SG-S700 / SL-S700 and eight-speed SG-S501 / SL-S500 paths; shared FC-S500 / FC-S400, BL-S500 / BL-S502, BR-S501, DH-S501, CN-HG53 and PD-A530"
     }
   ],
   "specifications": {
@@ -57,9 +63,7 @@
     "sealed_mechanism": true,
     "cleat_retention_adjustable": true,
     "supplied_cleat_model": "SM-SH51",
-    "optional_cleat_models": [
-      "SM-SH56"
-    ],
+    "optional_cleat_models": ["SM-SH56"],
     "cartridge_axle": true
   }
 }

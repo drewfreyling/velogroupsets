@@ -3,9 +3,7 @@
   "slug": "sl-m3100",
   "name": "Alivio shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-m3100"
-  ],
+  "groupset_ids": ["shimano-alivio-m3100"],
   "type": "shifters",
   "model_number": "SL-M3100",
   "weight_g": null,
@@ -29,17 +27,11 @@
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "front_speeds": [
-      2,
-      3
-    ],
+    "front_speeds": [2, 3],
     "rear_speeds": 9,
     "control_type": "RAPIDFIRE PLUS",
     "right_model": "SL-M3100-R",
-    "left_models": [
-      "SL-M3100-L",
-      "SL-M3100-2L"
-    ],
+    "left_models": ["SL-M3100-L", "SL-M3100-2L"],
     "front_control_variants": "SL-M3100-L: triple with optical gear display; SL-M3100-2L: double. Select the matching left control.",
     "maximum_multiple_rear_shifts": 3,
     "rear_optical_gear_display": true

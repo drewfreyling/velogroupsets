@@ -3,9 +3,7 @@
   "slug": "cs-xg-1391-e1",
   "name": "RED XPLR AXS cassette",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-red-xplr-axs-e1"
-  ],
+  "groupset_ids": ["sram-red-xplr-axs-e1"],
   "type": "cassette",
   "model_number": "CS-XG-1391-E1",
   "weight_g": 288,
@@ -37,20 +35,6 @@
     "sprocket_options": "10-46T",
     "freehub_interface": "XDR",
     "sprocket_range": "10–46T",
-    "sprockets_teeth": [
-      10,
-      11,
-      12,
-      13,
-      15,
-      17,
-      19,
-      21,
-      24,
-      28,
-      32,
-      38,
-      46
-    ]
+    "sprockets_teeth": [10, 11, 12, 13, 15, 17, 19, 21, 24, 28, 32, 38, 46]
   }
 }

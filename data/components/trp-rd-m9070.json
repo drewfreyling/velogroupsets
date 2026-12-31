@@ -3,9 +3,7 @@
   "slug": "rd-m9070",
   "name": "EVO downhill rear derailleur",
   "manufacturer_id": "trp",
-  "groupset_ids": [
-    "trp-evo-7"
-  ],
+  "groupset_ids": ["trp-evo-7"],
   "type": "rear-derailleur",
   "model_number": "RD-M9070",
   "weight_g": 292,

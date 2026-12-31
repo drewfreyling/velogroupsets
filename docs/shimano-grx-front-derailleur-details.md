@@ -2,15 +2,15 @@
 
 Reviewed on **25 December 2026** from original manufacturer specification tables. This pass fills **46 absent specification entries across seven existing records**, using only existing field names and schemas. The existing FD-RX815 record explicitly references FD-RX815-F; both retain their current identities and share that documented configuration.
 
-| Existing record | Compatible chain | Chainstay-angle range | Additional control detail | Entries added |
-| --- | --- | --- | --- | --- |
-| [FD-RX400-F](../data/components/shimano-fd-rx400-f.json) | HG-X 10-speed | 63–66° | Cable adjuster | 6 |
-| [FD-RX810-F](../data/components/shimano-fd-rx810-f.json) | LINKGLIDE, HG 11-speed | 63–66° | Cable adjuster | 6 |
-| [FD-RX810-F-LE](../data/components/shimano-fd-rx810-f-le.json) | LINKGLIDE, HG 11-speed | 63–66° | Cable adjuster | 7 |
-| [FD-RX820](../data/components/shimano-fd-rx820.json) | HG 12-speed | 63–66° | Cable adjuster | 7 |
-| [FD-RX815-F](../data/components/shimano-fd-rx815-f.json) | LINKGLIDE, HG 11-speed | 61–66° | E-TUBE PROJECT firmware updates | 6 |
-| [FD-RX815](../data/components/shimano-fd-rx815.json), existing FD-RX815-F reference | LINKGLIDE, HG 11-speed | 61–66° | E-TUBE PROJECT firmware updates | 7 |
-| [FD-RX825](../data/components/shimano-fd-rx825.json) | HG 12-speed | 63–66° | E-TUBE PROJECT firmware updates | 7 |
+| Existing record                                                                     | Compatible chain       | Chainstay-angle range | Additional control detail       | Entries added |
+| ----------------------------------------------------------------------------------- | ---------------------- | --------------------- | ------------------------------- | ------------- |
+| [FD-RX400-F](../data/components/shimano-fd-rx400-f.json)                            | HG-X 10-speed          | 63–66°                | Cable adjuster                  | 6             |
+| [FD-RX810-F](../data/components/shimano-fd-rx810-f.json)                            | LINKGLIDE, HG 11-speed | 63–66°                | Cable adjuster                  | 6             |
+| [FD-RX810-F-LE](../data/components/shimano-fd-rx810-f-le.json)                      | LINKGLIDE, HG 11-speed | 63–66°                | Cable adjuster                  | 7             |
+| [FD-RX820](../data/components/shimano-fd-rx820.json)                                | HG 12-speed            | 63–66°                | Cable adjuster                  | 7             |
+| [FD-RX815-F](../data/components/shimano-fd-rx815-f.json)                            | LINKGLIDE, HG 11-speed | 61–66°                | E-TUBE PROJECT firmware updates | 6             |
+| [FD-RX815](../data/components/shimano-fd-rx815.json), existing FD-RX815-F reference | LINKGLIDE, HG 11-speed | 61–66°                | E-TUBE PROJECT firmware updates | 7             |
+| [FD-RX825](../data/components/shimano-fd-rx825.json)                                | HG 12-speed            | 63–66°                | E-TUBE PROJECT firmware updates | 7             |
 
 Each record also gains **Down swing** action, a **steel chain-guide cage** and **46T minimum supported large chainring**. Four records gain the table's explicit **17T total capacity**, matching their existing maximum front-chainring difference. No capacity is calculated from a crankset configuration.
 

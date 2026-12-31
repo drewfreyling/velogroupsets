@@ -3,10 +3,7 @@
   "slug": "br-rx410-r",
   "name": "Hydraulic disc-brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-rx610",
-    "shimano-grx-di2-rx717"
-  ],
+  "groupset_ids": ["shimano-grx-rx610", "shimano-grx-di2-rx717"],
   "type": "disc-brake-caliper",
   "model_number": "BR-RX410-R",
   "weight_g": null,

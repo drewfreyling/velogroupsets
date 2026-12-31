@@ -3,9 +3,7 @@
   "slug": "fc-rx610-2",
   "name": "GRX crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-rx610"
-  ],
+  "groupset_ids": ["shimano-grx-rx610"],
   "type": "crankset",
   "model_number": "FC-RX610-2",
   "weight_g": 811,
@@ -31,34 +29,17 @@
     "front_speeds": 2,
     "rear_speeds": 12,
     "chainline_mm": 47,
-    "available_chainring_combinations": [
-      "46/30T"
-    ],
+    "available_chainring_combinations": ["46/30T"],
     "compatible_chain": "HG 12-speed",
     "includes_bottom_bracket": false,
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      46,
-      30
-    ],
+    "chainrings_teeth": [46, 30],
     "q_factor_mm": 151,
-    "available_crank_lengths_mm": [
-      160,
-      165,
-      170,
-      172.5,
-      175
-    ],
+    "available_crank_lengths_mm": [160, 165, 170, 172.5, 175],
     "chainring_spider_arms": 4,
     "crankset_construction": "HOLLOWTECH II",
     "bottom_bracket_interface": "HOLLOWTECH II",
-    "compatible_bottom_brackets": [
-      "BB-RS501",
-      "BB-RS500-PB"
-    ],
-    "bolt_circle_diameters_mm": [
-      110,
-      80
-    ]
+    "compatible_bottom_brackets": ["BB-RS501", "BB-RS500-PB"],
+    "bolt_circle_diameters_mm": [110, 80]
   }
 }

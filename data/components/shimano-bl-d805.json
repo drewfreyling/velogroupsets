@@ -3,9 +3,7 @@
   "slug": "bl-d805",
   "name": "Dual Extension Lever 80 brake-lever pair with bracket covers",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-standard-components-1982"
-  ],
+  "groupset_ids": ["shimano-standard-components-1982"],
   "type": "brake-levers",
   "model_number": "BL-D805",
   "weight_g": 484,

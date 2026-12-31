@@ -3,9 +3,7 @@
   "slug": "cs-ig50-7-11-30",
   "name": "Alivio 7-speed 11–30T IG cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc16"
-  ],
+  "groupset_ids": ["shimano-alivio-mc16"],
   "type": "cassette",
   "model_number": "CS-IG50",
   "weight_g": null,
@@ -26,14 +24,6 @@
     "rear_speeds": 7,
     "sprocket_range": "11–30T",
     "cassette_group": "am",
-    "sprockets_teeth": [
-      11,
-      13,
-      15,
-      18,
-      21,
-      24,
-      30
-    ]
+    "sprockets_teeth": [11, 13, 15, 18, 21, 24, 30]
   }
 }

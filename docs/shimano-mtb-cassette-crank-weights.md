@@ -2,13 +2,13 @@
 
 Reviewed on **29 November 2026**. Five additional component records have qualified weights in Shimano’s **2025–2026 specifications v3.5**, dated 15 April 2026. Existing records, positive weights, memberships, IDs and primary documents remain unchanged.
 
-| Component | Exact reference | Weight | Manufacturer weight table |
-| --- | --- | ---: | --- |
-| [CS-M9101-12, 10–45T](../data/components/shimano-cs-m9101-12-10-45.json) | Complete twelve-speed cassette | 357 g | [PDF 63 / printed 60, upper table](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=63) |
-| [CS-M9101-12, 10–51T](../data/components/shimano-cs-m9101-12.json) | Complete twelve-speed cassette | 367 g | Same table |
-| [CS-M8200-12](../data/components/shimano-cs-m8200-12.json) | Complete twelve-speed 10–51T cassette | 463 g | Same table |
-| [RD-M8100-GS](../data/components/shimano-rd-m8100-gs.json) | GS cage, twelve-speed, 1× with 10–45T cassette | 286 g | [PDF 29 / printed 26](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=29) |
-| [FC-M8200](../data/components/shimano-fc-m8200.json) | 170 mm arms, 30T ring, without bottom bracket or chain/bash guard | 582 g | [PDF 49 / printed 46](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=49) |
+| Component                                                                | Exact reference                                                   | Weight | Manufacturer weight table                                                                                                             |
+| ------------------------------------------------------------------------ | ----------------------------------------------------------------- | -----: | ------------------------------------------------------------------------------------------------------------------------------------- |
+| [CS-M9101-12, 10–45T](../data/components/shimano-cs-m9101-12-10-45.json) | Complete twelve-speed cassette                                    |  357 g | [PDF 63 / printed 60, upper table](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=63) |
+| [CS-M9101-12, 10–51T](../data/components/shimano-cs-m9101-12.json)       | Complete twelve-speed cassette                                    |  367 g | Same table                                                                                                                            |
+| [CS-M8200-12](../data/components/shimano-cs-m8200-12.json)               | Complete twelve-speed 10–51T cassette                             |  463 g | Same table                                                                                                                            |
+| [RD-M8100-GS](../data/components/shimano-rd-m8100-gs.json)               | GS cage, twelve-speed, 1× with 10–45T cassette                    |  286 g | [PDF 29 / printed 26](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=29)              |
+| [FC-M8200](../data/components/shimano-fc-m8200.json)                     | 170 mm arms, 30T ring, without bottom bracket or chain/bash guard |  582 g | [PDF 49 / printed 46](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=49)              |
 
 ## Cassette identities and tooth counts
 

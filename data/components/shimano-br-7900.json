@@ -3,10 +3,7 @@
   "slug": "br-7900",
   "name": "Dura-Ace brake caliper pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7900",
-    "shimano-dura-ace-di2-7970"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7900", "shimano-dura-ace-di2-7970"],
   "type": "brake-calipers",
   "model_number": "BR-7900",
   "weight_g": 293,
@@ -63,18 +60,8 @@
     "caliper_quick_release_lever": true,
     "shoe_angle_adjustable": true,
     "spring_tension_adjustable": true,
-    "optional_brake_pads": [
-      "R55C for carbon rim",
-      "R55C for ceramic rim",
-      "R55C3 for carbon rim"
-    ],
-    "available_pivot_nut_lengths_mm": [
-      10.5,
-      12.5,
-      18,
-      27,
-      32
-    ],
+    "optional_brake_pads": ["R55C for carbon rim", "R55C for ceramic rim", "R55C3 for carbon rim"],
+    "available_pivot_nut_lengths_mm": [10.5, 12.5, 18, 27, 32],
     "cartridge_shoe_holder_material": "Aluminum",
     "c_arm_material": "Aluminum",
     "y_arm_material": "Aluminum",

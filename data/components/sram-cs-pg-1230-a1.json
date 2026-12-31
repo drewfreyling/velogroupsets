@@ -3,9 +3,7 @@
   "slug": "cs-pg-1230-a1",
   "name": "Eagle cassette",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-nx-eagle"
-  ],
+  "groupset_ids": ["sram-nx-eagle"],
   "type": "cassette",
   "model_number": "CS-PG-1230-A1",
   "weight_g": 615,

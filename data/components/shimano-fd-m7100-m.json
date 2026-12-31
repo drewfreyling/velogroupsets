@@ -3,9 +3,7 @@
   "slug": "fd-m7100-m",
   "name": "SLX middle clamp front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m7100"
-  ],
+  "groupset_ids": ["shimano-slx-m7100"],
   "type": "front-derailleur",
   "model_number": "FD-M7100-M",
   "weight_g": 114,
@@ -52,24 +50,12 @@
     "clamp_position": "Middle clamp",
     "maximum_front_difference_teeth": 10,
     "chain_compatibility": "HG 12-speed",
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
+    "chainstay_angle_range_degrees": [66, 69],
     "maximum_chainring_teeth": 38,
     "cable_route": "Front pull",
-    "available_chainlines_mm": [
-      48.8,
-      51.8
-    ],
-    "chainline_configurations": [
-      "48.8 mm with 142 mm O.L.D.",
-      "51.8 mm with 148 mm O.L.D."
-    ],
-    "compatible_chainring_combinations": [
-      "38/28T",
-      "36/26T"
-    ],
+    "available_chainlines_mm": [48.8, 51.8],
+    "chainline_configurations": ["48.8 mm with 142 mm O.L.D.", "51.8 mm with 148 mm O.L.D."],
+    "compatible_chainring_combinations": ["38/28T", "36/26T"],
     "minimum_large_chainring_teeth": 36,
     "cage_material": "Steel",
     "bracket_material": "Aluminum"

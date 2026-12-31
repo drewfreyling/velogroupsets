@@ -3,9 +3,7 @@
   "slug": "sl-m760-2",
   "name": "Flat bar shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-xle-10"
-  ],
+  "groupset_ids": ["microshift-xle-10"],
   "type": "shifters",
   "model_number": "SL-M760-2",
   "weight_g": 286,

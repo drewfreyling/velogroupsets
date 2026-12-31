@@ -6,26 +6,26 @@ This focused pass adds **25 components: 19 with qualified manufacturer weights a
 
 It also backfills sourced **BCD or chainring-mount information on 50 existing crankset records**, using the 2021 tables for 43 and the previously reviewed 2017 tables for seven more. All ten new crank records receive documented interface details too.
 
-| Range | Inventory before | Inventory after |
-| --- | --- | --- |
-| XTR M9100 | 19 | 21 |
-| Deore XT M8100 | 12 | 19 |
-| SLX M7100 | 12 | 19 |
-| Deore M6100 | 5 | 7 |
-| Deore M5100 | 3 | 9 |
-| Deore M4100 | 3 | 9 |
+| Range          | Inventory before | Inventory after |
+| -------------- | ---------------- | --------------- |
+| XTR M9100      | 19               | 21              |
+| Deore XT M8100 | 12               | 19              |
+| SLX M7100      | 12               | 19              |
+| Deore M6100    | 5                | 7               |
+| Deore M5100    | 3                | 9               |
+| Deore M4100    | 3                | 9               |
 
 ## Seven weighed crank models
 
 | Exact model | Selected rings | Arm length | Weight | Page |
-| --- | --- | --- | --- | --- |
-| FC-M9130-1 | 30T | 175 mm | 560 g | 253 |
-| FC-M8120-B2 | 36/26T | 175 mm | 662 g | 253 |
-| FC-M8120-1 | 30T | 175 mm | 630 g | 254 |
-| FC-M8130-1 | 30T | 175 mm | 639 g | 254 |
-| FC-M7120-B2 | 36/26T | 175 mm | 684 g | 254 |
-| FC-M7120-1 | 30T | 175 mm | 641 g | 254 |
-| FC-M7130-1 | 30T | 175 mm | 650 g | 255 |
+| ----------- | -------------- | ---------- | ------ | ---- |
+| FC-M9130-1  | 30T            | 175 mm     | 560 g  | 253  |
+| FC-M8120-B2 | 36/26T         | 175 mm     | 662 g  | 253  |
+| FC-M8120-1  | 30T            | 175 mm     | 630 g  | 254  |
+| FC-M8130-1  | 30T            | 175 mm     | 639 g  | 254  |
+| FC-M7120-B2 | 36/26T         | 175 mm     | 684 g  | 254  |
+| FC-M7120-1  | 30T            | 175 mm     | 641 g  | 254  |
+| FC-M7130-1  | 30T            | 175 mm     | 650 g  | 255  |
 
 The weight rows explicitly say **175 mm, without bottom bracket**. No 170 mm estimate is calculated and no mass is transferred to another ring option. All seven model columns identify **Direct** in the PCD row, so their `chainring_mount` is `Direct mount`; a numerical BCD is not invented. Model-specific chainline and ring interfaces must still be checked before assuming interchangeability.
 
@@ -33,12 +33,12 @@ Existing weighed FC-M9100, M9120, M8100 and M7100 references are preserved even 
 
 ## Four complete control pairs and two single controls
 
-| Complete pair | Exact left / right figures | Calculated pair |
-| --- | --- | --- |
-| SL-M8100-L / SL-M8100-R | 78 g + 117 g | 195 g |
-| SL-M8100-IL / SL-M8100-IR | 78 g + 120 g | 198 g |
-| SL-M7100-L / SL-M7100-R | 77 g + 117 g | 194 g |
-| SL-M7100-IL / SL-M7100-IR | 77 g + 117 g | 194 g |
+| Complete pair             | Exact left / right figures | Calculated pair |
+| ------------------------- | -------------------------- | --------------- |
+| SL-M8100-L / SL-M8100-R   | 78 g + 117 g               | 195 g           |
+| SL-M8100-IL / SL-M8100-IR | 78 g + 120 g               | 198 g           |
+| SL-M7100-L / SL-M7100-R   | 77 g + 117 g               | 194 g           |
+| SL-M7100-IL / SL-M7100-IR | 77 g + 117 g               | 194 g           |
 
 Pages **228–229** explicitly name each side, mount and per-unit mass. Each pair stores the exact side codes and masses with `weight_method: "Sum of manufacturer side weights"`. Band-clamp and I-spec EV controls remain separate; pair model labels name the actual side codes rather than inventing a manufacturer pair SKU. These are 2×12 references, without doubling one side or borrowing another mount's figure.
 
@@ -49,13 +49,13 @@ The genuine single right-hand I-spec EV controls are also added: **SL-M8100-IR, 
 All selected weights and complete tooth sequences are printed in the [cassette table, page 266](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=266).
 
 | Exact model | Selected range | Speed count | Weight |
-| --- | --- | --- | --- |
-| CS-M9100-12 | 10–45T | 12 | 357 g |
-| CS-M8100-12 | 10–45T | 12 | 461 g |
-| CS-M7100-12 | 10–45T | 12 | 513 g |
-| CS-M7000-11 | 11–46T | 11 | 482 g |
-| CS-M771-10 | 11–34T | 10 | 323 g |
-| CS-M771-10 | 11–36T | 10 | 343 g |
+| ----------- | -------------- | ----------- | ------ |
+| CS-M9100-12 | 10–45T         | 12          | 357 g  |
+| CS-M8100-12 | 10–45T         | 12          | 461 g  |
+| CS-M7100-12 | 10–45T         | 12          | 513 g  |
+| CS-M7000-11 | 11–46T         | 11          | 482 g  |
+| CS-M771-10  | 11–34T         | 10          | 323 g  |
+| CS-M771-10  | 11–36T         | 10          | 343 g  |
 
 Each range has a distinct stable configuration identity. The three twelve-speed 10–45T sequences are **10/12/14/16/18/21/24/28/32/36/40/45T**. The eleven-speed 11–46T sequence is **11/13/15/17/19/21/24/28/32/37/46T**. The XT ten-speed sequences are **11/13/15/17/19/21/23/26/30/34T** and **11/13/15/17/19/21/24/28/32/36T**. Cassette lockring inclusion follows the contribution convention.
 

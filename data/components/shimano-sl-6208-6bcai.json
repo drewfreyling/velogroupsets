@@ -3,9 +3,7 @@
   "slug": "sl-6208-6bcai",
   "name": "600 EX SIS band a downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6207"
-  ],
+  "groupset_ids": ["shimano-600-ex-6207"],
   "type": "shifters",
   "model_number": "SL-6208-6BCAI",
   "weight_g": null,
@@ -33,9 +31,6 @@
     "mount": "Band A",
     "fixing_bolt_diameter_mm": 5,
     "catalogue_model": "SL-6208-BCAI",
-    "shift_modes": [
-      "SIS",
-      "Friction"
-    ]
+    "shift_modes": ["SIS", "Friction"]
   }
 }

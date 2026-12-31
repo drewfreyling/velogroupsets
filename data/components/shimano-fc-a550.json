@@ -3,9 +3,7 @@
   "slug": "fc-a550",
   "name": "RX100 double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rx100-a550"
-  ],
+  "groupset_ids": ["shimano-rx100-a550"],
   "type": "crankset",
   "model_number": "FC-A550",
   "weight_g": 700,
@@ -17,10 +15,7 @@
   },
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      42
-    ],
+    "chainrings_teeth": [52, 42],
     "bolt_circle_diameter_mm": 130,
     "front_speeds": 2,
     "includes_bottom_bracket": false

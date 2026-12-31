@@ -3,10 +3,7 @@
   "slug": "cs-r9100-11-28",
   "name": "Dura-Ace 11-speed 11–28T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-r9100",
-    "shimano-dura-ace-di2-r9150"
-  ],
+  "groupset_ids": ["shimano-dura-ace-r9100", "shimano-dura-ace-di2-r9150"],
   "type": "cassette",
   "model_number": "CS-R9100",
   "weight_g": 193,
@@ -44,18 +41,6 @@
     "aluminum_spider_count": 1,
     "carbon_spider_count": 1,
     "freehub_interface": "HG spline L",
-    "sprockets_teeth": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      17,
-      19,
-      21,
-      23,
-      25,
-      28
-    ]
+    "sprockets_teeth": [11, 12, 13, 14, 15, 17, 19, 21, 23, 25, 28]
   }
 }

@@ -3,9 +3,7 @@
   "slug": "br-m9220",
   "name": "Hydraulic disc-brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-di2-m9200"
-  ],
+  "groupset_ids": ["shimano-xtr-di2-m9200"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M9220",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "fd-m462b",
   "name": "Marvo LT front derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-marvo-lt"
-  ],
+  "groupset_ids": ["microshift-marvo-lt"],
   "type": "front-derailleur",
   "model_number": "FD-M462B",
   "weight_g": 154,
@@ -52,9 +50,6 @@
     "maximum_chainring_teeth": 42,
     "minimum_large_chainring_teeth": 34,
     "chainline_mm": 48.8,
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ]
+    "chainstay_angle_range_degrees": [66, 69]
   }
 }

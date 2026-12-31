@@ -3,9 +3,7 @@
   "slug": "rd01-da210",
   "name": "Daytona rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-daytona-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-daytona-10-speed"],
   "type": "rear-derailleur",
   "model_number": "RD01-DA210",
   "weight_g": 223,

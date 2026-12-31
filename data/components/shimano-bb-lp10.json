@@ -3,9 +3,7 @@
   "slug": "bb-lp10",
   "name": "Cartridge bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-a10"
-  ],
+  "groupset_ids": ["shimano-altus-a10"],
   "type": "bottom-bracket",
   "model_number": "BB-LP10",
   "weight_g": null,

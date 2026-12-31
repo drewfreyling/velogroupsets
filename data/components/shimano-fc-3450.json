@@ -3,9 +3,7 @@
   "slug": "fc-3450",
   "name": "Sora crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sora-3400"
-  ],
+  "groupset_ids": ["shimano-sora-3400"],
   "type": "crankset",
   "model_number": "FC-3450",
   "weight_g": null,
@@ -35,9 +33,7 @@
   "specifications": {
     "rear_speeds": 9,
     "bolt_circle_diameter_mm": 110,
-    "available_chainring_combinations": [
-      "50/34T"
-    ],
+    "available_chainring_combinations": ["50/34T"],
     "compatible_chain": "Super Narrow HG for 9-speed",
     "front_speeds": 2
   }

@@ -3,9 +3,7 @@
   "slug": "sl-m9000",
   "name": "SL-M9000 control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9000"
-  ],
+  "groupset_ids": ["shimano-xtr-m9000"],
   "type": "shifters",
   "model_number": "SL-M9000",
   "weight_g": 200,
@@ -39,10 +37,7 @@
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "front_speeds": [
-      2,
-      3
-    ],
+    "front_speeds": [2, 3],
     "rear_speeds": 11,
     "left_model": "SL-M9000-L",
     "right_model": "SL-M9000-R",

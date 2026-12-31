@@ -3,10 +3,7 @@
   "slug": "bb-01chcart",
   "name": "Chorus square-taper cartridge bottom bracket",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-8-speed",
-    "campagnolo-chorus-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-chorus-8-speed", "campagnolo-chorus-9-speed"],
   "type": "bottom-bracket",
   "model_number": "BB-01CHCART",
   "weight_g": 226,

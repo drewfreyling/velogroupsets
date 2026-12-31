@@ -3,9 +3,7 @@
   "slug": "fd11-vlb2c2",
   "name": "Veloce ten-speed front derailleur (32 mm clamp)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-veloce-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-veloce-10-speed"],
   "type": "front-derailleur",
   "model_number": "FD11-VLB2C2",
   "weight_g": null,

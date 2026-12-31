@@ -12,17 +12,17 @@ The reviewed archive and official download are not assumed to be byte-identical.
 
 ## Existing records filled
 
-| Model / reference | Type |
-| --- | --- |
-| [SL-M6180-R](../data/components/microshift-sl-m6180-r.json) | shifters |
-| [SL-M6280-R](../data/components/microshift-sl-m6280-r.json) | shifters |
-| [SL-M6285-R](../data/components/microshift-sl-m6285-r.json) | shifters |
-| [RD-M5180M-B](../data/components/microshift-rd-m5180m-b.json) | rear-derailleur |
-| [SL-M6185-ER](../data/components/microshift-sl-m6185-er.json) | shifters |
-| [RD-M5185M-B](../data/components/microshift-rd-m5185m-b.json) | rear-derailleur |
-| [SL-M6285-ER](../data/components/microshift-sl-m6285-er.json) | shifters |
-| [CS-H083 11–42T](../data/components/microshift-cs-h083-11-42.json) | cassette |
-| [CS-H083 12–42T](../data/components/microshift-cs-h083-12-42.json) | cassette |
+| Model / reference                                                  | Type            |
+| ------------------------------------------------------------------ | --------------- |
+| [SL-M6180-R](../data/components/microshift-sl-m6180-r.json)        | shifters        |
+| [SL-M6280-R](../data/components/microshift-sl-m6280-r.json)        | shifters        |
+| [SL-M6285-R](../data/components/microshift-sl-m6285-r.json)        | shifters        |
+| [RD-M5180M-B](../data/components/microshift-rd-m5180m-b.json)      | rear-derailleur |
+| [SL-M6185-ER](../data/components/microshift-sl-m6185-er.json)      | shifters        |
+| [RD-M5185M-B](../data/components/microshift-rd-m5185m-b.json)      | rear-derailleur |
+| [SL-M6285-ER](../data/components/microshift-sl-m6285-er.json)      | shifters        |
+| [CS-H083 11–42T](../data/components/microshift-cs-h083-11-42.json) | cassette        |
+| [CS-H083 12–42T](../data/components/microshift-cs-h083-12-42.json) | cassette        |
 
 Both Ver.2 rear derailleur identities remain distinct from the original RD-M5185M SpringLock model. The five shifters retain their single right-hand 1×8 configurations; the two CS-H083 cassettes retain their separate 11–42T and 12–42T references. All weights, descriptions, specifications, memberships, IDs and source arrays are unchanged.
 

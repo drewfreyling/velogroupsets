@@ -3,9 +3,7 @@
   "slug": "rd-5501-gs",
   "name": "105 nine-speed long-cage rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5500"
-  ],
+  "groupset_ids": ["shimano-105-5500"],
   "type": "rear-derailleur",
   "model_number": "RD-5501-GS",
   "weight_g": 231,

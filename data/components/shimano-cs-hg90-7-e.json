@@ -3,9 +3,7 @@
   "slug": "cs-hg90-7-e",
   "name": "Shimano seven-speed cassette (E group)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m735"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m735"],
   "type": "cassette",
   "model_number": "CS-HG90",
   "weight_g": 325,
@@ -26,14 +24,6 @@
     "rear_speeds": 7,
     "sprocket_group": "E",
     "sprocket_range": "12–28T",
-    "sprockets_teeth": [
-      12,
-      14,
-      16,
-      18,
-      21,
-      24,
-      28
-    ]
+    "sprockets_teeth": [12, 14, 16, 18, 21, 24, 28]
   }
 }

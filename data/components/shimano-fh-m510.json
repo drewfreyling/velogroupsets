@@ -3,9 +3,7 @@
   "slug": "fh-m510",
   "name": "FH-M510 rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510"
-  ],
+  "groupset_ids": ["shimano-deore-m510"],
   "type": "rear-hub",
   "model_number": "FH-M510",
   "weight_g": 396,
@@ -43,10 +41,7 @@
     "center_to_flange_left_mm": 36.8,
     "flange_diameter_mm": 45,
     "rear_speeds": 9,
-    "available_spoke_holes": [
-      32,
-      36
-    ]
+    "available_spoke_holes": [32, 36]
   },
   "weight_excludes_skewers": true
 }

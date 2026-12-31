@@ -2,11 +2,11 @@
 
 Three omitted mechanical rear derailleurs join the existing Super Record, Record and Chorus eleven-speed inventories. They use exactly the existing RD11-AT1 top-level and specification keys. No fields, schemas, existing records or application code change.
 
-| Complete assembly | Existing groupset | Nominal weight | Cage | Total capacity | Largest / smallest sprocket | Front chainring difference |
-| --- | --- | ---: | --- | ---: | --- | ---: |
-| [RD11-SR1](../data/components/campagnolo-rd11-sr1.json) | Super Record 11-speed | 155 g | Short, 55 mm pulley centres | 33T | 29T / 11T | 16T |
-| [RD11-RE1](../data/components/campagnolo-rd11-re1.json) | Record 11-speed | 172 g | Short, 55 mm pulley centres | 33T | 29T / 11T | 16T |
-| [RD11-CH1](../data/components/campagnolo-rd11-ch1.json) | Chorus 11-speed | 186 g | Short, 55 mm pulley centres | 33T | 29T / 11T | 16T |
+| Complete assembly                                       | Existing groupset     | Nominal weight | Cage                        | Total capacity | Largest / smallest sprocket | Front chainring difference |
+| ------------------------------------------------------- | --------------------- | -------------: | --------------------------- | -------------: | --------------------------- | -------------------------: |
+| [RD11-SR1](../data/components/campagnolo-rd11-sr1.json) | Super Record 11-speed |          155 g | Short, 55 mm pulley centres |            33T | 29T / 11T                   |                        16T |
+| [RD11-RE1](../data/components/campagnolo-rd11-re1.json) | Record 11-speed       |          172 g | Short, 55 mm pulley centres |            33T | 29T / 11T                   |                        16T |
+| [RD11-CH1](../data/components/campagnolo-rd11-ch1.json) | Chorus 11-speed       |          186 g | Short, 55 mm pulley centres |            33T | 29T / 11T                   |                        16T |
 
 ## Sources and model identity
 

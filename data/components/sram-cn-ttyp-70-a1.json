@@ -3,9 +3,7 @@
   "slug": "cn-ttyp-70-a1",
   "name": "Eagle 70 Transmission Flattop chain",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-eagle-70-transmission"
-  ],
+  "groupset_ids": ["sram-eagle-70-transmission"],
   "type": "chain",
   "model_number": "CN-TTYP-70-A1",
   "weight_g": 270,

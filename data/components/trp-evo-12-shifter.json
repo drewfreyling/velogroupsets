@@ -3,9 +3,7 @@
   "slug": "evo-12-shifter",
   "name": "EVO 12 right-hand shifter",
   "manufacturer_id": "trp",
-  "groupset_ids": [
-    "trp-evo-12"
-  ],
+  "groupset_ids": ["trp-evo-12"],
   "type": "shifters",
   "model_number": "EVO 12",
   "weight_g": 125,

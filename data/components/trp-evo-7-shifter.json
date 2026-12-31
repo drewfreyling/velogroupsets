@@ -3,9 +3,7 @@
   "slug": "evo-7-shifter",
   "name": "EVO 7 right-hand shifter",
   "manufacturer_id": "trp",
-  "groupset_ids": [
-    "trp-evo-7"
-  ],
+  "groupset_ids": ["trp-evo-7"],
   "type": "shifters",
   "model_number": "EVO 7",
   "weight_g": 139,

@@ -3,9 +3,7 @@
   "slug": "bb-m730",
   "name": "Shimano MTB square-taper bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m735"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m735"],
   "type": "bottom-bracket",
   "model_number": "BB-M730",
   "weight_g": 295,

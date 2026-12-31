@@ -3,9 +3,7 @@
   "slug": "hb-6800",
   "name": "Ultegra front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6800"
-  ],
+  "groupset_ids": ["shimano-ultegra-6800"],
   "type": "front-hub",
   "model_number": "HB-6800",
   "weight_g": 158,
@@ -39,10 +37,7 @@
   ],
   "specifications": {
     "over_locknut_dimension_mm": 100,
-    "spoke_hole_options": [
-      32,
-      36
-    ],
+    "spoke_hole_options": [32, 36],
     "axle_type": "Quick release",
     "brake_type": "Rim brake",
     "flange_distance_mm": 71.6,
@@ -50,10 +45,7 @@
     "flange_pitch_circle_diameter_mm": 40,
     "flange_outer_diameter_mm": 50.4,
     "quick_release_skewer_length_mm": 133,
-    "weight_exclusions": [
-      "Axle",
-      "Lock ring"
-    ]
+    "weight_exclusions": ["Axle", "Lock ring"]
   },
   "weight_excludes_skewers": true
 }

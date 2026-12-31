@@ -3,9 +3,7 @@
   "slug": "hb-7710-r",
   "name": "Dura-Ace track rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-track"
-  ],
+  "groupset_ids": ["shimano-dura-ace-track"],
   "type": "rear-hub",
   "model_number": "HB-7710-R",
   "weight_g": 298,
@@ -34,9 +32,7 @@
   ],
   "specifications": {
     "axle_type": "Solid axle with nuts",
-    "weight_exclusions": [
-      "Axle"
-    ]
+    "weight_exclusions": ["Axle"]
   },
   "weight_excludes_skewers": true
 }

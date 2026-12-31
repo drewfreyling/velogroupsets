@@ -3,9 +3,7 @@
   "slug": "rd-r42",
   "name": "R9 rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-r9"
-  ],
+  "groupset_ids": ["microshift-r9"],
   "type": "rear-derailleur",
   "model_number": "RD-R42",
   "weight_g": 288,
@@ -35,10 +33,7 @@
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": null,
     "compatibility": "Shimano road; compatibility does not imply Shimano groupset membership",
-    "compatible_rear_speeds": [
-      9,
-      10
-    ],
+    "compatible_rear_speeds": [9, 10],
     "front_speeds": 3
   }
 }

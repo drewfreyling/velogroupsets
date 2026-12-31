@@ -3,11 +3,7 @@
   "slug": "pc-1031",
   "name": "PC-1031 ten-speed chain",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-apex-10-speed",
-    "sram-x5-10-speed",
-    "sram-gx-2x10"
-  ],
+  "groupset_ids": ["sram-apex-10-speed", "sram-x5-10-speed", "sram-gx-2x10"],
   "type": "chain",
   "model_number": "PC-1031",
   "weight_g": null,

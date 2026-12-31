@@ -3,9 +3,7 @@
   "slug": "hb-m810",
   "name": "Saint 20 mm Center Lock front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m810"
-  ],
+  "groupset_ids": ["shimano-saint-m810"],
   "type": "front-hub",
   "model_number": "HB-M810",
   "weight_g": 225,
@@ -33,14 +31,8 @@
     "axle_type": "20 mm through axle",
     "rotor_mount": "Center Lock",
     "over_locknut_dimension_mm": 110,
-    "spoke_hole_options": [
-      32,
-      36
-    ],
-    "weight_exclusions": [
-      "Quick release",
-      "Fork through axle"
-    ],
+    "spoke_hole_options": [32, 36],
+    "weight_exclusions": ["Quick release", "Fork through axle"],
     "weight_source_type": "Manufacturer-listed",
     "weight_reference_edition": "2009 Trade Sales Support Manual"
   },

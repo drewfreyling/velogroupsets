@@ -3,9 +3,7 @@
   "slug": "rd-apx-a1",
   "name": "Apex rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-apex-10-speed"
-  ],
+  "groupset_ids": ["sram-apex-10-speed"],
   "type": "rear-derailleur",
   "model_number": "RD-APX-A1",
   "weight_g": 200,

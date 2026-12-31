@@ -3,9 +3,7 @@
   "slug": "gx-2x10-trigger-pair",
   "name": "GX 2×10 trigger-shifter pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-gx-2x10"
-  ],
+  "groupset_ids": ["sram-gx-2x10"],
   "type": "shifters",
   "model_number": "GX 2x10 EXACT ACTUATION Trigger",
   "weight_g": 246,

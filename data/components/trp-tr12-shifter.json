@@ -3,9 +3,7 @@
   "slug": "tr12-shifter",
   "name": "TR12 right-hand shifter",
   "manufacturer_id": "trp",
-  "groupset_ids": [
-    "trp-tr12"
-  ],
+  "groupset_ids": ["trp-tr12"],
   "type": "shifters",
   "model_number": "TR12",
   "weight_g": 120,

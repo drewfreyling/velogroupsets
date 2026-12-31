@@ -3,9 +3,7 @@
   "slug": "br-m555",
   "name": "BR-M555 hydraulic disc-brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510"
-  ],
+  "groupset_ids": ["shimano-deore-m510"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M555",
   "weight_g": null,

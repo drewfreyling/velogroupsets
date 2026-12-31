@@ -3,10 +3,7 @@
   "slug": "rd-m66m",
   "name": "XLE medium-cage non-clutch rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-xle-10",
-    "microshift-xle-11"
-  ],
+  "groupset_ids": ["microshift-xle-10", "microshift-xle-11"],
   "type": "rear-derailleur",
   "model_number": "RD-M66M",
   "weight_g": null,
@@ -36,17 +33,11 @@
   "specifications": {
     "cage": "Medium",
     "clutch": false,
-    "available_rear_speeds": [
-      10,
-      11
-    ],
+    "available_rear_speeds": [10, 11],
     "total_capacity_teeth": 41,
     "maximum_sprocket_teeth": 46,
     "minimum_sprocket_teeth": null,
     "maximum_front_difference_teeth": null,
-    "maximum_sprocket_range_teeth": [
-      40,
-      46
-    ]
+    "maximum_sprocket_range_teeth": [40, 46]
   }
 }

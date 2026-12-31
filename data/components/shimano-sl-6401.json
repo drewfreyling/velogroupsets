@@ -3,9 +3,7 @@
   "slug": "sl-6401",
   "name": "600 Ultegra eight-speed downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ultegra-6400"
-  ],
+  "groupset_ids": ["shimano-600-ultegra-6400"],
   "type": "shifters",
   "model_number": "SL-6401",
   "weight_g": 67,
@@ -28,9 +26,7 @@
     }
   ],
   "specifications": {
-    "rear_speeds": [
-      8
-    ],
+    "rear_speeds": [8],
     "mount": "Braze-on",
     "weight_basis": "Pair"
   }

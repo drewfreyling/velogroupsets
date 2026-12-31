@@ -3,9 +3,7 @@
   "slug": "fc-ct50",
   "name": "Altus crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-ct50"
-  ],
+  "groupset_ids": ["shimano-altus-ct50"],
   "type": "crankset",
   "model_number": "FC-CT50",
   "weight_g": null,
@@ -29,11 +27,7 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      48,
-      38,
-      28
-    ],
+    "chainrings_teeth": [48, 38, 28],
     "front_speeds": 3,
     "includes_bottom_bracket": false
   }

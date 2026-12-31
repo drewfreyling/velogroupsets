@@ -3,9 +3,7 @@
   "slug": "rd7-xexm",
   "name": "Xenon rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-xenon-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-xenon-10-speed"],
   "type": "rear-derailleur",
   "model_number": "RD7-XEXM",
   "weight_g": 258,

@@ -3,9 +3,7 @@
   "slug": "fc-4700",
   "name": "Tiagra crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4700"
-  ],
+  "groupset_ids": ["shimano-tiagra-4700"],
   "type": "crankset",
   "model_number": "FC-4700",
   "weight_g": null,
@@ -50,31 +48,19 @@
   "specifications": {
     "rear_speeds": 10,
     "front_speeds": 2,
-    "available_chainring_combinations": [
-      "50/34T",
-      "52/36T",
-      "48/34T"
-    ],
+    "available_chainring_combinations": ["50/34T", "52/36T", "48/34T"],
     "includes_bottom_bracket": false,
     "bolt_circle_diameter_mm": 110,
     "chainline_mm": 43.5,
     "q_factor_mm": 150,
     "compatible_chain": "HG-X 10-speed",
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      172.5,
-      175
-    ],
+    "available_crank_lengths_mm": [165, 170, 172.5, 175],
     "chainring_spider_arms": 4,
     "crankset_construction": "2-piece",
     "crank_arm_material": "Aluminum",
     "crank_arm_finish": "Anodized",
     "chainring_material": "Aluminum/Resin outer chainring for 48/34T; Aluminum/GFRP outer chainring for 50/34T or 52/36T; aluminum inner chainring",
-    "compatible_bottom_brackets": [
-      "BB-RS501",
-      "BB-RS500-PB"
-    ],
+    "compatible_bottom_brackets": ["BB-RS501", "BB-RS500-PB"],
     "includes_chain_guard": false
   }
 }

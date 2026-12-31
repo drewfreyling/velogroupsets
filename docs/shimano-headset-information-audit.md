@@ -24,37 +24,37 @@ Available thread/race variants remain separate from weighed configurations. No h
 
 ## Existing records updated
 
-| Model | New specification fields | Weight change |
-| --- | ---: | --- |
-| [HP-1050](../data/components/shimano-hp-1050.json) | 8 | Existing reference retained |
-| [HP-1055](../data/components/shimano-hp-1055.json) | 10 | Existing reference retained |
-| [HP-5000](../data/components/shimano-hp-5000.json) | 7 | Existing reference retained |
-| [HP-5501](../data/components/shimano-hp-5501.json) | 11 | Existing reference retained |
-| [HP-6200](../data/components/shimano-hp-6200.json) | 7 | Existing reference retained |
-| [HP-6207](../data/components/shimano-hp-6207.json) | 7 | Existing reference retained |
-| [HP-6400](../data/components/shimano-hp-6400.json) | 8 | Existing reference retained |
-| [HP-6500](../data/components/shimano-hp-6500.json) | 19 | Existing reference retained |
-| [HP-7100](../data/components/shimano-hp-7100.json) | 4 | Existing reference retained |
-| [HP-7200](../data/components/shimano-hp-7200.json) | 13 | Existing reference retained |
-| [HP-7400](../data/components/shimano-hp-7400.json) | 8 | Existing reference retained |
-| [HP-7410](../data/components/shimano-hp-7410.json) | 24 | Existing reference retained |
-| [HP-7500](../data/components/shimano-hp-7500.json) | 5 | Existing reference retained |
-| [HP-7600](../data/components/shimano-hp-7600.json) | 8 | Existing reference retained |
-| [HP-A450](../data/components/shimano-hp-a450.json) | 8 | Existing reference retained |
-| [HP-M563](../data/components/shimano-hp-m563.json) | 16 | Existing reference retained |
-| [HP-M564](../data/components/shimano-hp-m564.json) | 12 | 161 g |
-| [HP-M650](../data/components/shimano-hp-m650.json) | 10 | Existing reference retained |
-| [HP-M651](../data/components/shimano-hp-m651.json) | 8 | Existing reference retained |
-| [HP-M730](../data/components/shimano-hp-m730.json) | 7 | Existing reference retained |
-| [HP-M740](../data/components/shimano-hp-m740.json) | 16 | Existing reference retained |
-| [HP-M741](../data/components/shimano-hp-m741.json) | 11 | Existing reference retained |
-| [HP-M742](../data/components/shimano-hp-m742.json) | 11 | Existing reference retained |
-| [HP-MC30](../data/components/shimano-hp-mc30.json) | 15 | Existing reference retained |
-| [HP-MC31](../data/components/shimano-hp-mc31.json) | 12 | 190 g |
-| [HP-MT60](../data/components/shimano-hp-mt60.json) | 7 | Existing reference retained |
-| [HP-R500](../data/components/shimano-hp-r500.json) | 13 | Existing reference retained |
-| [HP-R501](../data/components/shimano-hp-r501.json) | 10 | Existing reference retained |
-| [UA-110](../data/components/shimano-ua-110.json) | 7 | Existing reference retained |
-| [UB-100](../data/components/shimano-ub-100.json) | 9 | Existing reference retained |
+| Model                                              | New specification fields | Weight change               |
+| -------------------------------------------------- | -----------------------: | --------------------------- |
+| [HP-1050](../data/components/shimano-hp-1050.json) |                        8 | Existing reference retained |
+| [HP-1055](../data/components/shimano-hp-1055.json) |                       10 | Existing reference retained |
+| [HP-5000](../data/components/shimano-hp-5000.json) |                        7 | Existing reference retained |
+| [HP-5501](../data/components/shimano-hp-5501.json) |                       11 | Existing reference retained |
+| [HP-6200](../data/components/shimano-hp-6200.json) |                        7 | Existing reference retained |
+| [HP-6207](../data/components/shimano-hp-6207.json) |                        7 | Existing reference retained |
+| [HP-6400](../data/components/shimano-hp-6400.json) |                        8 | Existing reference retained |
+| [HP-6500](../data/components/shimano-hp-6500.json) |                       19 | Existing reference retained |
+| [HP-7100](../data/components/shimano-hp-7100.json) |                        4 | Existing reference retained |
+| [HP-7200](../data/components/shimano-hp-7200.json) |                       13 | Existing reference retained |
+| [HP-7400](../data/components/shimano-hp-7400.json) |                        8 | Existing reference retained |
+| [HP-7410](../data/components/shimano-hp-7410.json) |                       24 | Existing reference retained |
+| [HP-7500](../data/components/shimano-hp-7500.json) |                        5 | Existing reference retained |
+| [HP-7600](../data/components/shimano-hp-7600.json) |                        8 | Existing reference retained |
+| [HP-A450](../data/components/shimano-hp-a450.json) |                        8 | Existing reference retained |
+| [HP-M563](../data/components/shimano-hp-m563.json) |                       16 | Existing reference retained |
+| [HP-M564](../data/components/shimano-hp-m564.json) |                       12 | 161 g                       |
+| [HP-M650](../data/components/shimano-hp-m650.json) |                       10 | Existing reference retained |
+| [HP-M651](../data/components/shimano-hp-m651.json) |                        8 | Existing reference retained |
+| [HP-M730](../data/components/shimano-hp-m730.json) |                        7 | Existing reference retained |
+| [HP-M740](../data/components/shimano-hp-m740.json) |                       16 | Existing reference retained |
+| [HP-M741](../data/components/shimano-hp-m741.json) |                       11 | Existing reference retained |
+| [HP-M742](../data/components/shimano-hp-m742.json) |                       11 | Existing reference retained |
+| [HP-MC30](../data/components/shimano-hp-mc30.json) |                       15 | Existing reference retained |
+| [HP-MC31](../data/components/shimano-hp-mc31.json) |                       12 | 190 g                       |
+| [HP-MT60](../data/components/shimano-hp-mt60.json) |                        7 | Existing reference retained |
+| [HP-R500](../data/components/shimano-hp-r500.json) |                       13 | Existing reference retained |
+| [HP-R501](../data/components/shimano-hp-r501.json) |                       10 | Existing reference retained |
+| [UA-110](../data/components/shimano-ua-110.json)   |                        7 | Existing reference retained |
+| [UB-100](../data/components/shimano-ub-100.json)   |                        9 | Existing reference retained |
 
 See the [catalogue contract](catalogue.md), [weight guidelines](weights-guidelines.md), [earlier 1994 headset review](shimano-headsets-pedals-1994.md) and [comparison guide](comparison.md).

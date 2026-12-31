@@ -3,9 +3,7 @@
   "slug": "fc-riv-2x11-a1",
   "name": "Rival crankset",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-rival-22"
-  ],
+  "groupset_ids": ["sram-rival-22"],
   "type": "crankset",
   "model_number": "FC-RIV-2X11-A1",
   "weight_g": 857,
@@ -32,10 +30,7 @@
     "spindle_interfaces": "24mm, 30mm, BB30 (68or73orBBRight), English/BSA 68mm, English/BSA 73mm, GXP, PF30 (68-73), PressFit (MTB: 89/91.5mm), PressFit (Road: 86.5mm)",
     "bolt_circle_diameter_mm": 110,
     "crank_length_mm": 172.5,
-    "chainrings_teeth": [
-      52,
-      36
-    ],
+    "chainrings_teeth": [52, 36],
     "includes_bottom_bracket": false,
     "includes_power_meter": false,
     "weight_reference_spindle_interface": "GXP",

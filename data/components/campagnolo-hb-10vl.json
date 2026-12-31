@@ -3,9 +3,7 @@
   "slug": "hb-10vl",
   "name": "Veloce front hub",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-veloce-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-veloce-8-speed"],
   "type": "front-hub",
   "model_number": "HB-10VL",
   "weight_g": null,

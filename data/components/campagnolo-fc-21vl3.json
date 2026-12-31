@@ -3,9 +3,7 @@
   "slug": "fc-21vl3",
   "name": "Veloce Triple crankset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-veloce-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-veloce-9-speed"],
   "type": "crankset",
   "model_number": "FC-21VL3",
   "weight_g": 740,
@@ -30,11 +28,7 @@
   "specifications": {
     "front_speeds": 3,
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      42,
-      30
-    ],
+    "chainrings_teeth": [52, 42, 30],
     "includes_bottom_bracket": false
   }
 }

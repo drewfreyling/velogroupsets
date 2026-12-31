@@ -3,10 +3,7 @@
   "slug": "fc-6750",
   "name": "Ultegra compact crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6700",
-    "shimano-ultegra-di2-6770"
-  ],
+  "groupset_ids": ["shimano-ultegra-6700", "shimano-ultegra-di2-6770"],
   "type": "crankset",
   "model_number": "FC-6750",
   "weight_g": 699,
@@ -45,23 +42,13 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      50,
-      34
-    ],
+    "chainrings_teeth": [50, 34],
     "front_speeds": 2,
     "rear_speeds": 10,
     "includes_bottom_bracket": false,
     "bolt_circle_diameter_mm": 110,
-    "available_chainring_combinations": [
-      "50/34T"
-    ],
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      172.5,
-      175
-    ],
+    "available_chainring_combinations": ["50/34T"],
+    "available_crank_lengths_mm": [165, 170, 172.5, 175],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "chainline_mm": 43.5,
     "compatible_chain": "HG 10-speed",

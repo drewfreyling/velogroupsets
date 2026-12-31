@@ -3,9 +3,7 @@
   "slug": "xg-1080",
   "name": "XG-1080 ten-speed 11–36T cassette",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x0-10-speed"
-  ],
+  "groupset_ids": ["sram-x0-10-speed"],
   "type": "cassette",
   "model_number": "XG-1080",
   "weight_g": null,

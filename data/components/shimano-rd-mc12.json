@@ -3,9 +3,7 @@
   "slug": "rd-mc12",
   "name": "Alivio rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc12"
-  ],
+  "groupset_ids": ["shimano-alivio-mc12"],
   "type": "rear-derailleur",
   "model_number": "RD-MC12",
   "weight_g": null,

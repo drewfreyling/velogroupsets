@@ -2,27 +2,26 @@
 
 **Policy follow-up:** the owner approved components without matching technical-document links on 21 November 2026. The [early Shimano import](shimano-early-catalogue-import.md) now adds 34 components from the reviewed 1973/1978 road spreads. The missing-document blocker described in this historical review no longer applies; source identity, membership and weight-configuration requirements still do.
 
-
 Reviewed on 21 November 2026 from the [owner-supplied original Shimano catalogue](https://drive.google.com/file/d/1zT-QH1v6ODmScB8ZVIetqBqcd49-mPB2/view). The cover explicitly says **’72 Shimano Bicycle Parts**. The file contains **22 PDF pages**, ending with a memo page. Product references below use PDF pages, with printed pages one lower where numbered. Neither file metadata nor later product codes are used to identify this edition.
 
 This is a completed source review, **not a canonical component import**. It identifies early model/weight leads, but exact manufacturer-hosted technical documents were not found for the reviewed pre-prefix models. The catalogue remains unchanged at 262 groupsets and 1,604 components. The original publication is useful supporting evidence; its Drive URL does not satisfy the repository’s current primary-document host rule, and this review does not create an archive exception.
 
 ## Whole-scan coverage
 
-| PDF pages | Section and outcome |
-| --- | --- |
-| 1–2 | Cover and manufacturer introduction; confirms the 1972 edition and Shimano branding |
-| 3 | Crane, Titlist and Tourney rears; six explicit masses and six separately coded adapter-free alternatives |
-| 4 | Eagle, Lark and Sky Lark rears; eight explicit masses with accessory/control descriptions |
-| 5 | Thunderbird and Titlist fronts; cable-entry and clamp-size model distinctions |
-| 6–10 | Controls for derailleurs/internal gears, with top-tube, stem, down-tube, bar-end and twist-grip mountings; codes are not later SL-series identities |
-| 11–14 | Freewheel design and single/multiple threaded freewheel options; not cassette records |
-| 15 | Alloy/steel front and rear hubs, including distinct QR, wing-nut and ordinary solid-axle assemblies; no hub masses given here |
-| 16 | T100/T300 three-speed and A600 automatic two-speed hub assemblies; whole-assembly figures, not bare caliper/derailleur masses |
-| 17 | Dura-Ace-named cotterless chainwheels and an unnumbered hanger axle; no component model code or weight established |
-| 18 | B110/B120 centre-pull brakes, M-series levers, C100 coaster hub and B700 disc brake |
-| 19–21 | Spoke protectors, cables/bands, tools, small parts and promotional material; not complete-component weight references |
-| 22 | Memo page |
+| PDF pages | Section and outcome                                                                                                                                 |
+| --------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1–2       | Cover and manufacturer introduction; confirms the 1972 edition and Shimano branding                                                                 |
+| 3         | Crane, Titlist and Tourney rears; six explicit masses and six separately coded adapter-free alternatives                                            |
+| 4         | Eagle, Lark and Sky Lark rears; eight explicit masses with accessory/control descriptions                                                           |
+| 5         | Thunderbird and Titlist fronts; cable-entry and clamp-size model distinctions                                                                       |
+| 6–10      | Controls for derailleurs/internal gears, with top-tube, stem, down-tube, bar-end and twist-grip mountings; codes are not later SL-series identities |
+| 11–14     | Freewheel design and single/multiple threaded freewheel options; not cassette records                                                               |
+| 15        | Alloy/steel front and rear hubs, including distinct QR, wing-nut and ordinary solid-axle assemblies; no hub masses given here                       |
+| 16        | T100/T300 three-speed and A600 automatic two-speed hub assemblies; whole-assembly figures, not bare caliper/derailleur masses                       |
+| 17        | Dura-Ace-named cotterless chainwheels and an unnumbered hanger axle; no component model code or weight established                                  |
+| 18        | B110/B120 centre-pull brakes, M-series levers, C100 coaster hub and B700 disc brake                                                                 |
+| 19–21     | Spoke protectors, cables/bands, tools, small parts and promotional material; not complete-component weight references                               |
+| 22        | Memo page                                                                                                                                           |
 
 The pages were checked visually for model/weight correspondence. Text extraction alone mixes columns: for example, Crane D500 and Titlist D600 are distinct entries, and Lark D210 is not an Eagle model.
 
@@ -30,22 +29,22 @@ The pages were checked visually for model/weight correspondence. Text extraction
 
 These are **printed manufacturer figures**, preserved as research findings rather than published canonical weights. The source labels the numerical tooth figure simply **“Capacity”**. It does not define the separate modern fields for total capacity, largest sprocket, smallest sprocket and front difference. That one figure must not be copied into several fields or silently treated as a proven largest-sprocket limit.
 
-| Printed name | Model | Listed mass | Printed “Capacity” | PDF page / printed page | Qualification |
-| --- | --- | --- | --- | --- | --- |
-| Crane | D500 | 255 g | 28 teeth | 3 / 2 | Adapter-free alternative D501 is separately named; no separate weight given |
-| Crane G.S. | D510 | 270 g | 34 teeth | 3 / 2 | Adapter-free alternative D511 is separately named; no separate weight given |
-| Titlist | D600 | 280 g | 28 teeth | 3 / 2 | Alloy body with steel cage; adapter-free D601 separately named |
-| Titlist G.S. | D610 | 310 g | 34 teeth | 3 / 2 | Alloy body with steel cage; adapter-free D611 separately named |
-| Tourney | D700 | 300 g | 28 teeth | 3 / 2 | Adapter-free D701 separately named |
-| Tourney G.S. | D710 | 330 g | 34 teeth | 3 / 2 | Adapter-free D711 separately named |
-| Eagle S.S. | D310 | 380 g | 34 teeth | 4 / 3 | Cable saver and derailleur guard described |
-| Eagle G.S. | D330 | 400 g | 38 teeth | 4 / 3 | Cable saver and derailleur guard described |
-| Eagle S.T.O. | D320 | 370 g | 34 teeth | 4 / 3 | Cable saver and derailleur guard described |
-| Eagle G.T.O. | D340 | 400 g | 38 teeth | 4 / 3 | Cable saver and derailleur guard described |
-| Lark S.S. | D210 | 320 g | 34 teeth | 4 / 3 | Cable saver described |
-| Lark S.T.O. | D220 | 310 g | 34 teeth | 4 / 3 | Cable saver described |
-| Lark-W | D280 | 360 g | 34 teeth | 4 / 3 | Special twist-grip control described; inclusion of that control in the mass is not established |
-| Sky Lark (C.P.) | D160 | 320 g | 34 teeth | 4 / 3 | Steel assembly |
+| Printed name    | Model | Listed mass | Printed “Capacity” | PDF page / printed page | Qualification                                                                                  |
+| --------------- | ----- | ----------- | ------------------ | ----------------------- | ---------------------------------------------------------------------------------------------- |
+| Crane           | D500  | 255 g       | 28 teeth           | 3 / 2                   | Adapter-free alternative D501 is separately named; no separate weight given                    |
+| Crane G.S.      | D510  | 270 g       | 34 teeth           | 3 / 2                   | Adapter-free alternative D511 is separately named; no separate weight given                    |
+| Titlist         | D600  | 280 g       | 28 teeth           | 3 / 2                   | Alloy body with steel cage; adapter-free D601 separately named                                 |
+| Titlist G.S.    | D610  | 310 g       | 34 teeth           | 3 / 2                   | Alloy body with steel cage; adapter-free D611 separately named                                 |
+| Tourney         | D700  | 300 g       | 28 teeth           | 3 / 2                   | Adapter-free D701 separately named                                                             |
+| Tourney G.S.    | D710  | 330 g       | 34 teeth           | 3 / 2                   | Adapter-free D711 separately named                                                             |
+| Eagle S.S.      | D310  | 380 g       | 34 teeth           | 4 / 3                   | Cable saver and derailleur guard described                                                     |
+| Eagle G.S.      | D330  | 400 g       | 38 teeth           | 4 / 3                   | Cable saver and derailleur guard described                                                     |
+| Eagle S.T.O.    | D320  | 370 g       | 34 teeth           | 4 / 3                   | Cable saver and derailleur guard described                                                     |
+| Eagle G.T.O.    | D340  | 400 g       | 38 teeth           | 4 / 3                   | Cable saver and derailleur guard described                                                     |
+| Lark S.S.       | D210  | 320 g       | 34 teeth           | 4 / 3                   | Cable saver described                                                                          |
+| Lark S.T.O.     | D220  | 310 g       | 34 teeth           | 4 / 3                   | Cable saver described                                                                          |
+| Lark-W          | D280  | 360 g       | 34 teeth           | 4 / 3                   | Special twist-grip control described; inclusion of that control in the mass is not established |
+| Sky Lark (C.P.) | D160  | 320 g       | 34 teeth           | 4 / 3                   | Steel assembly                                                                                 |
 
 No adapter, guard or control mass is estimated or subtracted. A model’s listed figure is not transferred to its adapter-free alternative. Historical printed product names are retained without inferring modern cage limits from the letters alone.
 
@@ -53,12 +52,12 @@ No adapter, guard or control mass is estimated or subtracted. A model’s listed
 
 PDF page 5 / printed page 4 distinguishes these exact configurations:
 
-| Family | Model codes and configurations | Printed mass | Scope |
-| --- | --- | --- | --- |
-| Thunderbird | E101 upper inlet, 1 inch; E102 lower inlet, 1 inch; E103 upper inlet, 1 1/8 inch; E104 lower inlet, 1 1/8 inch | 190 g | One shared family figure; the actually weighed model/band is not selected |
-| Thunderbird G.T.O. | E111 upper inlet, 1 inch; E112 lower inlet, 1 inch; E113 upper inlet, 1 1/8 inch; E114 lower inlet, 1 1/8 inch | 185 g | One shared family figure; the actually weighed model/band is not selected |
-| Titlist | E302, lower inlet, 1-inch clamp | 140 g | Separate explicitly identified configuration |
-| Titlist | E304, lower inlet, 1 1/8-inch clamp | 140 g | Separate explicitly identified configuration |
+| Family             | Model codes and configurations                                                                                 | Printed mass | Scope                                                                     |
+| ------------------ | -------------------------------------------------------------------------------------------------------------- | ------------ | ------------------------------------------------------------------------- |
+| Thunderbird        | E101 upper inlet, 1 inch; E102 lower inlet, 1 inch; E103 upper inlet, 1 1/8 inch; E104 lower inlet, 1 1/8 inch | 190 g        | One shared family figure; the actually weighed model/band is not selected |
+| Thunderbird G.T.O. | E111 upper inlet, 1 inch; E112 lower inlet, 1 inch; E113 upper inlet, 1 1/8 inch; E114 lower inlet, 1 1/8 inch | 185 g        | One shared family figure; the actually weighed model/band is not selected |
+| Titlist            | E302, lower inlet, 1-inch clamp                                                                                | 140 g        | Separate explicitly identified configuration                              |
+| Titlist            | E304, lower inlet, 1 1/8-inch clamp                                                                            | 140 g        | Separate explicitly identified configuration                              |
 
 One inch converts to 25.4 mm; 1 1/8 inch converts to 28.575 mm. Those are exact unit conversions, not measurements. E302/E304 are useful configuration-specific weight leads, but still need matching primary documents before import. The Thunderbird family figures are not assigned to every clamp/cable-entry variant.
 
@@ -68,13 +67,13 @@ The many **L-number** controls on pages 6–10 include separate five-speed singl
 
 Page 15 / printed page 14 identifies the front and rear hub assemblies separately:
 
-| Construction | Front model | Rear model |
-| --- | --- | --- |
-| Alloy large flange, quick release | H710 | H810 |
-| Alloy large flange, solid axle with wing nuts | H720 | H820 |
-| Alloy large flange, ordinary solid axle | H700 | H800 |
-| Steel large flange | H500 | H600 |
-| Steel semi-large flange | H300 | H400 |
+| Construction                                  | Front model | Rear model |
+| --------------------------------------------- | ----------- | ---------- |
+| Alloy large flange, quick release             | H710        | H810       |
+| Alloy large flange, solid axle with wing nuts | H720        | H820       |
+| Alloy large flange, ordinary solid axle       | H700        | H800       |
+| Steel large flange                            | H500        | H600       |
+| Steel semi-large flange                       | H300        | H400       |
 
 No masses are supplied on this page. A solid-axle identification is not a weight. No old H code is expanded into an assumed later HB/FH identity.
 

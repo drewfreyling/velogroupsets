@@ -3,9 +3,7 @@
   "slug": "sl-m6180-r",
   "name": "Acolyte right-hand Quick Trigger without indicator shifter",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-acolyte"
-  ],
+  "groupset_ids": ["microshift-acolyte"],
   "type": "shifters",
   "model_number": "SL-M6180-R",
   "weight_g": 122,

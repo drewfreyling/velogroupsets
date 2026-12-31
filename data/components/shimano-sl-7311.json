@@ -3,9 +3,7 @@
   "slug": "sl-7311",
   "name": "Dura-Ace AX braze-on b downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ax-7300"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ax-7300"],
   "type": "shifters",
   "model_number": "SL-7311",
   "weight_g": 69,

@@ -3,9 +3,7 @@
   "slug": "rd-a105-gs",
   "name": "105 Golden Arrow long-cage rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-golden-arrow"
-  ],
+  "groupset_ids": ["shimano-105-golden-arrow"],
   "type": "rear-derailleur",
   "model_number": "RD-A105-GS",
   "weight_g": 243,

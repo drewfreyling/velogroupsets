@@ -3,9 +3,7 @@
   "slug": "rd-6208",
   "name": "600 EX SIS rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6207"
-  ],
+  "groupset_ids": ["shimano-600-ex-6207"],
   "type": "rear-derailleur",
   "model_number": "RD-6208",
   "weight_g": 204,

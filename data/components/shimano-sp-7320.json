@@ -3,9 +3,7 @@
   "slug": "sp-7320",
   "name": "Dura-Ace AX made-to-order oval C-tube seatpost",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ax-7300"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ax-7300"],
   "type": "seatpost",
   "model_number": "SP-7320",
   "weight_g": null,
@@ -39,9 +37,6 @@
     "release_mechanism": "Hexagon release",
     "saddle_clamp": "Single fixing bolt with a separate spring-loaded M4 saddle-angle adjustment screw",
     "aerodynamic_profile": true,
-    "tube_dimensions_mm": [
-      18,
-      34.1
-    ]
+    "tube_dimensions_mm": [18, 34.1]
   }
 }

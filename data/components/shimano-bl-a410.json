@@ -3,9 +3,7 @@
   "slug": "bl-a410",
   "name": "RSX aero brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rsx"
-  ],
+  "groupset_ids": ["shimano-rsx"],
   "type": "brake-levers",
   "model_number": "BL-A410",
   "weight_g": null,
@@ -24,9 +22,6 @@
   ],
   "specifications": {
     "lever_style": "Aero",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ]
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2]
   }
 }

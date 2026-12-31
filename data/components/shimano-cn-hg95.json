@@ -3,10 +3,7 @@
   "slug": "cn-hg95",
   "name": "Saint and Zee ten-speed chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m820",
-    "shimano-zee-m640"
-  ],
+  "groupset_ids": ["shimano-saint-m820", "shimano-zee-m640"],
   "type": "chain",
   "model_number": "CN-HG95",
   "weight_g": 273,

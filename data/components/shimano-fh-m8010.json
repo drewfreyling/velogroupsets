@@ -3,10 +3,7 @@
   "slug": "fh-m8010",
   "name": "Deore XT 142 mm Center Lock rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8000",
-    "shimano-deore-xt-di2-m8050"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8000", "shimano-deore-xt-di2-m8050"],
   "type": "rear-hub",
   "model_number": "FH-M8010",
   "weight_g": 359,
@@ -43,10 +40,7 @@
     "axle_type": "12 mm E-THRU",
     "rotor_mount": "Center Lock",
     "over_locknut_dimension_mm": 142,
-    "available_spoke_holes": [
-      32,
-      36
-    ],
+    "available_spoke_holes": [32, 36],
     "flange_distance_mm": 57.4,
     "dish_mm": 6.4,
     "flange_pitch_circle_diameter_left_mm": 44,
@@ -61,19 +55,9 @@
     "hub_shell_material": "Aluminum",
     "hub_shell_finish": "Anodized",
     "axle_material": "Aluminum",
-    "weight_exclusions": [
-      "Axle",
-      "Quick release",
-      "Lock ring"
-    ],
+    "weight_exclusions": ["Axle", "Quick release", "Lock ring"],
     "through_axle_diameter_mm": 12,
-    "available_rear_speeds": [
-      7,
-      8,
-      9,
-      10,
-      11
-    ],
+    "available_rear_speeds": [7, 8, 9, 10, 11],
     "engagement_reference": "More than 36 engagements per 360° (manufacturer wording)",
     "internal_grease_sleeve": true
   }

@@ -3,9 +3,7 @@
   "slug": "hb-ra50-f",
   "name": "Exage Motion front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-motion"
-  ],
+  "groupset_ids": ["shimano-exage-motion"],
   "type": "front-hub",
   "model_number": "HB-RA50-F",
   "weight_g": null,

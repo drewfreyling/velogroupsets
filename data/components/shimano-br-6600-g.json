@@ -3,9 +3,7 @@
   "slug": "br-6600-g",
   "name": "Ultegra SL brake calipers (front and rear pair)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-sl-6600"
-  ],
+  "groupset_ids": ["shimano-ultegra-sl-6600"],
   "type": "brake-calipers",
   "model_number": "BR-6600-G",
   "weight_g": 320,

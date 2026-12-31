@@ -3,9 +3,7 @@
   "slug": "fc-a300",
   "name": "Exage 300EX Biopace crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-300ex"
-  ],
+  "groupset_ids": ["shimano-exage-300ex"],
   "type": "crankset",
   "model_number": "FC-A300",
   "weight_g": 860,
@@ -29,10 +27,7 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      42
-    ],
+    "chainrings_teeth": [52, 42],
     "front_speeds": 2,
     "includes_bottom_bracket": false,
     "bolt_circle_diameter_mm": 130

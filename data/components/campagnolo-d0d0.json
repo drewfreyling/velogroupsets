@@ -3,9 +3,7 @@
   "slug": "d0d0",
   "name": "Athena threaded headset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-d000a"
-  ],
+  "groupset_ids": ["campagnolo-athena-d000a"],
   "type": "headset",
   "model_number": "D0D0",
   "weight_g": null,

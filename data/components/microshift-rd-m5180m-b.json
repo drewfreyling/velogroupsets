@@ -3,9 +3,7 @@
   "slug": "rd-m5180m-b",
   "name": "Acolyte Ver.2 medium-cage non-clutch rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-acolyte"
-  ],
+  "groupset_ids": ["microshift-acolyte"],
   "type": "rear-derailleur",
   "model_number": "RD-M5180M-B",
   "weight_g": 311,
@@ -35,10 +33,7 @@
     "clutch": false,
     "total_capacity_teeth": 41,
     "maximum_sprocket_teeth": 46,
-    "maximum_sprocket_range_teeth": [
-      40,
-      46
-    ],
+    "maximum_sprocket_range_teeth": [40, 46],
     "minimum_sprocket_teeth": null,
     "maximum_front_difference_teeth": null,
     "compatibility": "Acolyte only"

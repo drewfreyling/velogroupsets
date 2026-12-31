@@ -3,9 +3,7 @@
   "slug": "sm-bb80",
   "name": "Saint threaded bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m820"
-  ],
+  "groupset_ids": ["shimano-saint-m820"],
   "type": "bottom-bracket",
   "model_number": "SM-BB80",
   "weight_g": 95,
@@ -41,11 +39,7 @@
     "interface": "HOLLOWTECH II",
     "bottom_bracket_type": "Threaded external cups",
     "shell_width_mm": "68/73",
-    "available_shell_widths_mm": [
-      68,
-      73,
-      83
-    ],
+    "available_shell_widths_mm": [68, 73, 83],
     "adapter_material": "Aluminum",
     "spacer_material": "Resin",
     "adapter_finish": "Anodized"

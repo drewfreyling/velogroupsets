@@ -3,9 +3,7 @@
   "slug": "sl-de21",
   "name": "Deore touring braze-on downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-touring-de10"
-  ],
+  "groupset_ids": ["shimano-deore-touring-de10"],
   "type": "shifters",
   "model_number": "SL-DE21",
   "weight_g": 39,

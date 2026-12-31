@@ -3,9 +3,7 @@
   "slug": "fc-mc32",
   "name": "STX MC32 170 mm 42/32/22T crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-mc32"
-  ],
+  "groupset_ids": ["shimano-stx-mc32"],
   "type": "crankset",
   "model_number": "FC-MC32",
   "weight_g": null,
@@ -29,15 +27,8 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      42,
-      32,
-      22
-    ],
+    "chainrings_teeth": [42, 32, 22],
     "front_speeds": 3,
-    "bolt_circle_diameters_mm": [
-      94,
-      58
-    ]
+    "bolt_circle_diameters_mm": [94, 58]
   }
 }

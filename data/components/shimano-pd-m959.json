@@ -3,9 +3,7 @@
   "slug": "pd-m959",
   "name": "XTR SPD pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m960"
-  ],
+  "groupset_ids": ["shimano-xtr-m960"],
   "type": "pedals",
   "model_number": "PD-M959",
   "weight_g": 350,

@@ -3,9 +3,7 @@
   "slug": "sl-m730",
   "name": "Deore XT thumb-shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m730"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m730"],
   "type": "shifters",
   "model_number": "SL-M730",
   "weight_g": 191,
@@ -35,9 +33,6 @@
   "specifications": {
     "weight_basis": "Pair",
     "clamp_diameter_mm": 22.2,
-    "shift_modes": [
-      "SIS",
-      "Friction"
-    ]
+    "shift_modes": ["SIS", "Friction"]
   }
 }

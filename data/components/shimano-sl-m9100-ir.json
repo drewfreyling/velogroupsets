@@ -3,9 +3,7 @@
   "slug": "sl-m9100-ir",
   "name": "XTR I-spec EV right-hand shifter",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9100"
-  ],
+  "groupset_ids": ["shimano-xtr-m9100"],
   "type": "shifters",
   "model_number": "SL-M9100-IR",
   "weight_g": 112,

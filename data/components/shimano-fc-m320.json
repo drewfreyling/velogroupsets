@@ -3,9 +3,7 @@
   "slug": "fc-m320",
   "name": "Exage LT triple crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-lt-m320"
-  ],
+  "groupset_ids": ["shimano-exage-lt-m320"],
   "type": "crankset",
   "model_number": "FC-M320",
   "weight_g": 877,
@@ -34,33 +32,15 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      175
-    ],
-    "chainrings_teeth": [
-      46,
-      36,
-      26
-    ],
+    "available_crank_lengths_mm": [165, 170, 175],
+    "chainrings_teeth": [46, 36, 26],
     "front_speeds": 3,
-    "bolt_circle_diameters_mm": [
-      110,
-      74
-    ],
+    "bolt_circle_diameters_mm": [110, 74],
     "includes_bottom_bracket": false,
     "rear_speeds": 7,
     "material": "Steel",
     "pedal_thread": "BC 9/16 × 20 TPI",
-    "compatible_bottom_brackets": [
-      "BB-UN51",
-      "BB-LP30",
-      "BB-LP20"
-    ],
-    "chainline_options_mm": [
-      47.5,
-      50
-    ]
+    "compatible_bottom_brackets": ["BB-UN51", "BB-LP30", "BB-LP20"],
+    "chainline_options_mm": [47.5, 50]
   }
 }

@@ -3,9 +3,7 @@
   "slug": "bl-tt79",
   "name": "Dura-Ace time-trial brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7900"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7900"],
   "type": "brake-levers",
   "model_number": "BL-TT79",
   "weight_g": 89,
@@ -30,14 +28,8 @@
   "specifications": {
     "lever_style": "Bar-end time-trial",
     "lever_material": "CFRP",
-    "handlebar_inside_diameter_range_mm": [
-      19.0,
-      22.5
-    ],
-    "handlebar_outside_diameter_range_mm": [
-      22.2,
-      24.0
-    ],
+    "handlebar_inside_diameter_range_mm": [19.0, 22.5],
+    "handlebar_outside_diameter_range_mm": [22.2, 24.0],
     "weight_basis": "Pair"
   }
 }

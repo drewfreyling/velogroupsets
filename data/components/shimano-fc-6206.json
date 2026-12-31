@@ -3,9 +3,7 @@
   "slug": "fc-6206",
   "name": "600 EX Biopace triple crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6207"
-  ],
+  "groupset_ids": ["shimano-600-ex-6207"],
   "type": "crankset",
   "model_number": "FC-6206",
   "weight_g": 700,
@@ -34,16 +32,9 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      48,
-      38,
-      28
-    ],
+    "chainrings_teeth": [48, 38, 28],
     "chainring_shape": "Biopace",
     "includes_bottom_bracket": false,
-    "bolt_circle_diameters_mm": [
-      110,
-      74
-    ]
+    "bolt_circle_diameters_mm": [110, 74]
   }
 }

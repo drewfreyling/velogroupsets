@@ -2,12 +2,12 @@
 
 Reviewed on **30 December 2026**. Four missing hub models gain manufacturer-listed weights using existing fields. Earlier data remains unchanged. Totals become **367 groupsets and 3,246 components**.
 
-| Component | Weight reference | Weight | Manufacturer source |
-| --- | --- | ---: | --- |
-| [FH-M815](../data/components/shimano-fh-m815.json) | Saint rear, 150 mm, 12 mm fitting; without axle or QR | 367 g | [2009 dealer manual, PDF/printed p. 208](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=208) |
-| [FH-M810](../data/components/shimano-fh-m810.json) | Saint rear, 135 mm; selected 12 mm reference, without axle or QR | 355 g | [2009 dealer manual, PDF/printed p. 208](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=208) |
-| [HB-M810](../data/components/shimano-hb-m810.json) | Saint front, 20 mm / 110 mm; without QR, lockring inclusion unspecified | 225 g | [2009 dealer manual, PDF/printed p. 208](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=208) |
-| [HB-M667](../data/components/shimano-hb-m667.json) | SLX front, 20 mm / 110 mm; without QR or lockring | 225 g | [2009 dealer manual, PDF/printed p. 209](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=209) |
+| Component                                          | Weight reference                                                        | Weight | Manufacturer source                                                                                                                                                      |
+| -------------------------------------------------- | ----------------------------------------------------------------------- | -----: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [FH-M815](../data/components/shimano-fh-m815.json) | Saint rear, 150 mm, 12 mm fitting; without axle or QR                   |  367 g | [2009 dealer manual, PDF/printed p. 208](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=208) |
+| [FH-M810](../data/components/shimano-fh-m810.json) | Saint rear, 135 mm; selected 12 mm reference, without axle or QR        |  355 g | [2009 dealer manual, PDF/printed p. 208](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=208) |
+| [HB-M810](../data/components/shimano-hb-m810.json) | Saint front, 20 mm / 110 mm; without QR, lockring inclusion unspecified |  225 g | [2009 dealer manual, PDF/printed p. 208](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=208) |
+| [HB-M667](../data/components/shimano-hb-m667.json) | SLX front, 20 mm / 110 mm; without QR or lockring                       |  225 g | [2009 dealer manual, PDF/printed p. 209](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=209) |
 
 ## Manufacturer axle exclusions
 

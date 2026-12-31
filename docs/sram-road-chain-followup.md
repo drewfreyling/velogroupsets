@@ -2,13 +2,13 @@
 
 Five missing chains add one component to each of five existing groupsets. Two have manufacturer-published weight references; three remain explicitly unknown. One existing Apex rear-derailleur limit is filled. The chain records use exactly the existing CN-EAGL-GX-A1 template, and the Apex record preserves every existing key. No fields, types, schemas, application code or other older catalogue records change.
 
-| Manufacturer model and source | Existing catalogue reference | Weight | Weight-reference length |
-| --- | --- | ---: | --- |
-| [CN-TTYP-70-A1](https://www.sram.com/en/sram/models/cn-ttyp-70-a1) | Eagle 70 Transmission | 270 g, manufacturer engineering estimate | 114 links |
-| [CN-RED-E1](https://www.sram.com/en/sram/models/cn-red-e1) | RED AXS E1, twelve-speed road | 249 g | 114 links |
-| [CN-FRC-E1](https://www.sram.com/en/sram/models/cn-frc-e1) | Force AXS E1, twelve-speed road | Not yet sourced | Unknown |
-| [CN-RIV-E1](https://www.sram.com/en/sram/models/cn-riv-e1) | Rival AXS E1, twelve-speed road | Not yet sourced | Unknown |
-| [CN-APX-D1](https://www.sram.com/en/sram/models/cn-apx-d1) | Apex XPLR D1, mechanical twelve-speed | Not yet sourced | Unknown |
+| Manufacturer model and source                                      | Existing catalogue reference          |                                   Weight | Weight-reference length |
+| ------------------------------------------------------------------ | ------------------------------------- | ---------------------------------------: | ----------------------- |
+| [CN-TTYP-70-A1](https://www.sram.com/en/sram/models/cn-ttyp-70-a1) | Eagle 70 Transmission                 | 270 g, manufacturer engineering estimate | 114 links               |
+| [CN-RED-E1](https://www.sram.com/en/sram/models/cn-red-e1)         | RED AXS E1, twelve-speed road         |                                    249 g | 114 links               |
+| [CN-FRC-E1](https://www.sram.com/en/sram/models/cn-frc-e1)         | Force AXS E1, twelve-speed road       |                          Not yet sourced | Unknown                 |
+| [CN-RIV-E1](https://www.sram.com/en/sram/models/cn-riv-e1)         | Rival AXS E1, twelve-speed road       |                          Not yet sourced | Unknown                 |
+| [CN-APX-D1](https://www.sram.com/en/sram/models/cn-apx-d1)         | Apex XPLR D1, mechanical twelve-speed |                          Not yet sourced | Unknown                 |
 
 ## Source identity and range membership
 

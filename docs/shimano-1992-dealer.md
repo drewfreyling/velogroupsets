@@ -12,16 +12,16 @@ These are MTB ranges, separate from the existing road Exage EX offerings and the
 
 ## Eight manufacturer-listed weights
 
-| Exact reference | Weight | Source and qualification |
-| --- | --- | --- |
-| RD-M500-SGS | 329 g | PDF 33 / printed 30, explicitly SGS |
-| RD-M400-SGS | 330 g | PDF 34 / printed 31, explicitly super-long cage |
-| RD-M300-SGS | 319 g | PDF 35 / printed 32, explicitly super-long cage |
-| FC-M500-SG | 756 g | PDF 33 / printed 30: 170 mm, 48/38/28T |
-| FC-M400-SG | 763 g | PDF 34 / printed 31: 170 mm, 48/38/28T, Biopace SG |
-| FC-M300-SG | 756 g | PDF 35 / printed 32: 170 mm, 48/38/28T, Biopace SG |
-| BB-M550 | 339 g | All three tables: separate bottom-bracket assembly with the documented 122.5 mm square-taper spindle |
-| PD-M450 | 518 g per pair | PDF 33 / printed 30 explicitly prints pair |
+| Exact reference | Weight         | Source and qualification                                                                             |
+| --------------- | -------------- | ---------------------------------------------------------------------------------------------------- |
+| RD-M500-SGS     | 329 g          | PDF 33 / printed 30, explicitly SGS                                                                  |
+| RD-M400-SGS     | 330 g          | PDF 34 / printed 31, explicitly super-long cage                                                      |
+| RD-M300-SGS     | 319 g          | PDF 35 / printed 32, explicitly super-long cage                                                      |
+| FC-M500-SG      | 756 g          | PDF 33 / printed 30: 170 mm, 48/38/28T                                                               |
+| FC-M400-SG      | 763 g          | PDF 34 / printed 31: 170 mm, 48/38/28T, Biopace SG                                                   |
+| FC-M300-SG      | 756 g          | PDF 35 / printed 32: 170 mm, 48/38/28T, Biopace SG                                                   |
+| BB-M550         | 339 g          | All three tables: separate bottom-bracket assembly with the documented 122.5 mm square-taper spindle |
+| PD-M450         | 518 g per pair | PDF 33 / printed 30 explicitly prints pair                                                           |
 
 Each crank weight is printed separately from the **339 g bottom-bracket assembly**, so no bottom-bracket mass is included in the canonical crank weight or removed by subtraction. Available 175 mm cranks are retained as options without receiving the selected 170 mm mass. The FC-M500-SG table offers Biopace and round configurations; the weight explicitly identifies 48/38/28T but does not identify the weighed ring profile, so its description states that limit rather than choosing one.
 
@@ -31,11 +31,11 @@ BB-M550's table lists 68/70 mm shell options, both with the same 122.5 mm spindl
 
 The manufacturer directly gives all four limits. No capacity or front difference is calculated from gear combinations.
 
-| Models / cage | Total capacity | Largest sprocket | Smallest sprocket | Front difference |
-| --- | --- | --- | --- | --- |
-| M500 / M400 / M300 SGS | 38T | 32T | 12T | 20T |
-| M500 / M400 / M300 GS | 36T | 30T | 12T | 20T |
-| M400 SS | 28T | 28T | 12T | 13T |
+| Models / cage          | Total capacity | Largest sprocket | Smallest sprocket | Front difference |
+| ---------------------- | -------------- | ---------------- | ----------------- | ---------------- |
+| M500 / M400 / M300 SGS | 38T            | 32T              | 12T               | 20T              |
+| M500 / M400 / M300 GS  | 36T            | 30T              | 12T               | 20T              |
+| M400 SS                | 28T            | 28T              | 12T               | 13T              |
 
 All seven rear-derailleur identities retain explicit six-/seven-speed compatibility and select a seven-speed reference. Only the three SGS records receive masses. GS and SS weights remain unknown rather than inheriting the nearby SGS figure.
 

@@ -3,9 +3,7 @@
   "slug": "hb-m776-l",
   "name": "Deore XT black 20 mm through-axle front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m770"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m770"],
   "type": "front-hub",
   "model_number": "HB-M776-L",
   "weight_g": 236,
@@ -36,10 +34,7 @@
     "axle_type": "20 mm through axle",
     "rotor_mount": "Center Lock",
     "over_locknut_dimension_mm": 110,
-    "spoke_hole_options": [
-      32,
-      36
-    ],
+    "spoke_hole_options": [32, 36],
     "includes_rotor_lockring": true
   },
   "weight_excludes_skewers": true

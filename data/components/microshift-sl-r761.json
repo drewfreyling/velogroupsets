@@ -3,9 +3,7 @@
   "slug": "sl-r761",
   "name": "Flat bar shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-centos-11"
-  ],
+  "groupset_ids": ["microshift-centos-11"],
   "type": "shifters",
   "model_number": "SL-R761",
   "weight_g": 292,

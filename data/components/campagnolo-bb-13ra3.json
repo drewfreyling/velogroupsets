@@ -3,9 +3,7 @@
   "slug": "bb-13ra3",
   "name": "Racing Triple square-taper cartridge bottom bracket",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-racing-triple-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-racing-triple-8-speed"],
   "type": "bottom-bracket",
   "model_number": "BB-13RA3",
   "weight_g": 294,

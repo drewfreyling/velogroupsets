@@ -3,9 +3,7 @@
   "slug": "tr12-rear-derailleur",
   "name": "TR12 rear derailleur",
   "manufacturer_id": "trp",
-  "groupset_ids": [
-    "trp-tr12"
-  ],
+  "groupset_ids": ["trp-tr12"],
   "type": "rear-derailleur",
   "model_number": "TR12",
   "weight_g": 282,

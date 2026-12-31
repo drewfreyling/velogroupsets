@@ -3,10 +3,7 @@
   "slug": "fc-u6040-2",
   "name": "CUES Drop Bar crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-cues-drop-bar-u6030",
-    "shimano-cues-drop-bar-u3030"
-  ],
+  "groupset_ids": ["shimano-cues-drop-bar-u6030", "shimano-cues-drop-bar-u3030"],
   "type": "crankset",
   "model_number": "FC-U6040-2",
   "weight_g": null,
@@ -49,29 +46,15 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      110,
-      80
-    ],
-    "available_chainring_combinations": [
-      "46/32T",
-      "50/34T"
-    ],
-    "available_crank_lengths_mm": [
-      170,
-      172.5,
-      175
-    ],
+    "bolt_circle_diameters_mm": [110, 80],
+    "available_chainring_combinations": ["46/32T", "50/34T"],
+    "available_crank_lengths_mm": [170, 172.5, 175],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "chainline_mm": 47,
     "chainring_spider_arms": 4,
     "compatible_chain": "LINKGLIDE, HG 11-speed",
     "front_speeds": 2,
     "q_factor_mm": 152,
-    "rear_speeds": [
-      9,
-      10,
-      11
-    ]
+    "rear_speeds": [9, 10, 11]
   }
 }

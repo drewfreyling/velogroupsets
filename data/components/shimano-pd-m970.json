@@ -3,9 +3,7 @@
   "slug": "pd-m970",
   "name": "XTR SPD pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m970"
-  ],
+  "groupset_ids": ["shimano-xtr-m970"],
   "type": "pedals",
   "model_number": "PD-M970",
   "weight_g": 325,
@@ -42,9 +40,7 @@
     "sealed_mechanism": true,
     "cleat_retention_adjustable": true,
     "supplied_cleat_model": "SM-SH51",
-    "optional_cleat_models": [
-      "SM-SH56"
-    ],
+    "optional_cleat_models": ["SM-SH56"],
     "optional_reflector_model": "SM-PD22",
     "body_material": "Aluminum",
     "body_finish": "Painted"

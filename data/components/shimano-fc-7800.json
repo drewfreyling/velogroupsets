@@ -3,9 +3,7 @@
   "slug": "fc-7800",
   "name": "Dura-Ace crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7800"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7800"],
   "type": "crankset",
   "model_number": "FC-7800",
   "weight_g": null,

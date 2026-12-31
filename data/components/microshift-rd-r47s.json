@@ -3,9 +3,7 @@
   "slug": "rd-r47s",
   "name": "R10 rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-r10"
-  ],
+  "groupset_ids": ["microshift-r10"],
   "type": "rear-derailleur",
   "model_number": "RD-R47S",
   "weight_g": 218,
@@ -45,10 +43,7 @@
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": null,
     "compatibility": "Shimano road; compatibility does not imply Shimano groupset membership",
-    "compatible_rear_speeds": [
-      9,
-      10
-    ],
+    "compatible_rear_speeds": [9, 10],
     "minimum_largest_sprocket_teeth": 25,
     "capacity_reference_note": "The exact RD-R47S directory row in the 2026 catalogue specifies 33T capacity (printed page 81), agreeing with its 2016–2017 reference. The detailed R10 table instead names RD-R47S-BK and prints 35T (printed page 48). Equivalence between those model codes is not established here; the 35T figure is not transferred to RD-R47S. Its exact-model directory row supplies the selected 33T capacity and 25–28T largest-sprocket range.",
     "front_speeds": 2

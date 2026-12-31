@@ -3,9 +3,7 @@
   "slug": "sl-m670",
   "name": "SL-M670 control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m670"
-  ],
+  "groupset_ids": ["shimano-slx-m670"],
   "type": "shifters",
   "model_number": "SL-M670",
   "weight_g": 265,
@@ -39,17 +37,11 @@
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "front_speeds": [
-      2,
-      3
-    ],
+    "front_speeds": [2, 3],
     "rear_speeds": 10,
     "control_type": "RAPIDFIRE PLUS",
     "shift_main_lever_material": "GFRP & Steel",
-    "optical_gear_display_options": [
-      "With (removable)",
-      "Without"
-    ],
+    "optical_gear_display_options": ["With (removable)", "Without"],
     "mounting_system": "Band clamp",
     "shift_release_lever_material": "GFRP & Steel",
     "clamp_bolt_material": "Stainless steel",

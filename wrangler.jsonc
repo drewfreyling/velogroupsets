@@ -10,11 +10,7 @@
     "binding": "ASSETS",
     "html_handling": "force-trailing-slash",
     "not_found_handling": "404-page",
-    "run_worker_first": [
-      "/api",
-      "/api/*",
-      "!/api/v1/*"
-    ]
+    "run_worker_first": ["/api", "/api/*", "!/api/v1/*"]
   },
   "vars": {
     "ENVIRONMENT": "local",
@@ -25,9 +21,7 @@
   },
   "build": {
     "command": "node scripts/build-api-catalogue.mjs",
-    "watch_dir": [
-      "data"
-    ]
+    "watch_dir": ["data"]
   },
   "d1_databases": [
     {
@@ -55,8 +49,6 @@
     "binding": "IMAGES"
   },
   "triggers": {
-    "crons": [
-      "17 * * * *"
-    ]
+    "crons": ["17 * * * *"]
   }
 }

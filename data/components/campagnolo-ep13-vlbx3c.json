@@ -3,9 +3,7 @@
   "slug": "ep13-vlbx3c",
   "name": "Veloce Triple shifters pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-veloce-triple-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-veloce-triple-10-speed"],
   "type": "shifters",
   "model_number": "EP13-VLBX3C",
   "weight_g": 376,

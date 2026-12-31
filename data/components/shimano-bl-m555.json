@@ -3,9 +3,7 @@
   "slug": "bl-m555",
   "name": "BL-M555 hydraulic brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510"
-  ],
+  "groupset_ids": ["shimano-deore-m510"],
   "type": "brake-levers",
   "model_number": "BL-M555",
   "weight_g": null,

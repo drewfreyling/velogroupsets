@@ -3,9 +3,7 @@
   "slug": "hb-m8110",
   "name": "MTB disc-brake front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8100"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8100"],
   "type": "front-hub",
   "model_number": "HB-M8110",
   "weight_g": 142,
@@ -37,11 +35,7 @@
     "through_axle_diameter_mm": 15,
     "over_locknut_dimension_mm": 100,
     "rotor_mount": "Center Lock",
-    "available_spoke_holes": [
-      28,
-      32,
-      36
-    ],
+    "available_spoke_holes": [28, 32, 36],
     "flange_distance_mm": 60.2,
     "flange_offset_mm": 5.7,
     "flange_pitch_circle_diameter_left_mm": 44,
@@ -54,10 +48,7 @@
     "hub_shell_finish": "Anodized",
     "axle_material": "Aluminum",
     "quick_release_included": false,
-    "weight_exclusions": [
-      "Quick release",
-      "Disc brake rotor lock ring"
-    ]
+    "weight_exclusions": ["Quick release", "Disc brake rotor lock ring"]
   },
   "weight_excludes_skewers": true
 }

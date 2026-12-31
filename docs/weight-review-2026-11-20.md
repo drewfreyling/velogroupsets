@@ -4,17 +4,17 @@ Reviewed on 20 November 2026, starting from commit `7b9e0ea`. This review fills 
 
 ## Added weights
 
-| Model | Weight | Reference configuration | Weight source |
-| --- | ---: | --- | --- |
-| BR15-SR | 272 g | Complete Super Record pair: dual-pivot front, single-pivot rear | [Campagnolo 2017 product catalogue, PDF p. 35](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2017_Campagnolo%20product%20catalogue.pdf#page=35) |
-| BR15-SRDP | 297 g | Complete Super Record pair: dual-pivot front and rear, the explicitly listed optional configuration | [Same manufacturer table, PDF p. 35](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2017_Campagnolo%20product%20catalogue.pdf#page=35) |
-| BR15-RE | 284 g | Complete Record pair: dual-pivot front, single-pivot rear | [Campagnolo 2017 product catalogue, PDF p. 36](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2017_Campagnolo%20product%20catalogue.pdf#page=36) |
-| BR15-REDP | 309 g | Complete Record pair: dual-pivot front and rear, the explicitly listed optional configuration | [Same manufacturer table, PDF p. 36](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2017_Campagnolo%20product%20catalogue.pdf#page=36) |
-| BR15-CHDP | 302 g | Complete Chorus pair: dual-pivot front and rear | [Campagnolo 2017 product catalogue, PDF p. 37](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2017_Campagnolo%20product%20catalogue.pdf#page=37) |
-| BR16-REDMRBB | 158 g | One Record rear direct-mount caliper, under the bottom bracket | [Campagnolo 2017 product catalogue, PDF p. 36](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2017_Campagnolo%20product%20catalogue.pdf#page=36) |
-| BB-DUB-BSA-A1 | 76 g | DUB BSA standard, with the appropriate spacers for a 68 mm shell | [SRAM exact-model service specifications](https://www.sram.com/en/service/models/bb-dub-bsa-a1) |
-| BB-DUB-PF-A1 | 72 g | DUB PressFit, BB92 reference | [SRAM exact-model service specifications](https://www.sram.com/en/service/models/bb-dub-pf-a1) |
-| CS-M9100-12 | 367 g | Complete 12-speed 10–51T cassette, ICSM9100051 | [Shimano XTR M9100 Series Genuine Parts, June 2018, PDF p. 1](https://si.shimano.com/en/pdfs/sm/XTR_M9100_WOP/XTR_M9100_WOP_v03_ENG.pdf#page=1) |
+| Model         | Weight | Reference configuration                                                                             | Weight source                                                                                                                                                            |
+| ------------- | -----: | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| BR15-SR       |  272 g | Complete Super Record pair: dual-pivot front, single-pivot rear                                     | [Campagnolo 2017 product catalogue, PDF p. 35](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2017_Campagnolo%20product%20catalogue.pdf#page=35) |
+| BR15-SRDP     |  297 g | Complete Super Record pair: dual-pivot front and rear, the explicitly listed optional configuration | [Same manufacturer table, PDF p. 35](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2017_Campagnolo%20product%20catalogue.pdf#page=35)           |
+| BR15-RE       |  284 g | Complete Record pair: dual-pivot front, single-pivot rear                                           | [Campagnolo 2017 product catalogue, PDF p. 36](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2017_Campagnolo%20product%20catalogue.pdf#page=36) |
+| BR15-REDP     |  309 g | Complete Record pair: dual-pivot front and rear, the explicitly listed optional configuration       | [Same manufacturer table, PDF p. 36](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2017_Campagnolo%20product%20catalogue.pdf#page=36)           |
+| BR15-CHDP     |  302 g | Complete Chorus pair: dual-pivot front and rear                                                     | [Campagnolo 2017 product catalogue, PDF p. 37](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2017_Campagnolo%20product%20catalogue.pdf#page=37) |
+| BR16-REDMRBB  |  158 g | One Record rear direct-mount caliper, under the bottom bracket                                      | [Campagnolo 2017 product catalogue, PDF p. 36](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2017_Campagnolo%20product%20catalogue.pdf#page=36) |
+| BB-DUB-BSA-A1 |   76 g | DUB BSA standard, with the appropriate spacers for a 68 mm shell                                    | [SRAM exact-model service specifications](https://www.sram.com/en/service/models/bb-dub-bsa-a1)                                                                          |
+| BB-DUB-PF-A1  |   72 g | DUB PressFit, BB92 reference                                                                        | [SRAM exact-model service specifications](https://www.sram.com/en/service/models/bb-dub-pf-a1)                                                                           |
+| CS-M9100-12   |  367 g | Complete 12-speed 10–51T cassette, ICSM9100051                                                      | [Shimano XTR M9100 Series Genuine Parts, June 2018, PDF p. 1](https://si.shimano.com/en/pdfs/sm/XTR_M9100_WOP/XTR_M9100_WOP_v03_ENG.pdf#page=1)                          |
 
 ## Configuration checks
 

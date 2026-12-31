@@ -3,9 +3,7 @@
   "slug": "eb-red-a1",
   "name": "RED eTap shift/brake control pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-red-etap-11-speed"
-  ],
+  "groupset_ids": ["sram-red-etap-11-speed"],
   "type": "shifters",
   "model_number": "EB-RED-A1",
   "weight_g": 260,

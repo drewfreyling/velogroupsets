@@ -3,9 +3,7 @@
   "slug": "fd-r9101",
   "name": "FD-R9101 front derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-erx"
-  ],
+  "groupset_ids": ["ltwoo-erx"],
   "type": "front-derailleur",
   "model_number": "FD-R9101",
   "weight_g": 135,
@@ -24,11 +22,7 @@
   ],
   "specifications": {
     "front_speeds": 2,
-    "rear_speeds": [
-      10,
-      11,
-      12
-    ],
+    "rear_speeds": [10, 11, 12],
     "mount": "Direct mount",
     "maximum_front_difference_teeth": 16,
     "maximum_chainring_teeth": 56,

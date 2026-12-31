@@ -3,9 +3,7 @@
   "slug": "fd-mc10",
   "name": "Alivio front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc10"
-  ],
+  "groupset_ids": ["shimano-alivio-mc10"],
   "type": "front-derailleur",
   "model_number": "FD-MC10",
   "weight_g": 146,
@@ -34,10 +32,7 @@
   ],
   "specifications": {
     "mount": "Clamp",
-    "clamp_diameter_range_mm": [
-      28.0,
-      28.6
-    ],
+    "clamp_diameter_range_mm": [28.0, 28.6],
     "front_speeds": 3,
     "rear_speeds": 7,
     "cable_route": "Bottom pull",

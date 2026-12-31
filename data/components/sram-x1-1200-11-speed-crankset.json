@@ -3,9 +3,7 @@
   "slug": "x1-1200-11-speed-crankset",
   "name": "X1-1200 single-chainring crankset",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x1-11-speed"
-  ],
+  "groupset_ids": ["sram-x1-11-speed"],
   "type": "crankset",
   "model_number": "X1-1200 X-SYNC",
   "weight_g": null,
@@ -22,20 +20,8 @@
     "front_speeds": 1,
     "rear_speeds": 11,
     "crank_arm_material": "7000-series forged aluminum",
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
-    "available_chainring_combinations": [
-      "30T",
-      "32T",
-      "34T",
-      "36T",
-      "38T"
-    ],
-    "spindle_interfaces": [
-      "GXP",
-      "BB30"
-    ]
+    "available_crank_lengths_mm": [170, 175],
+    "available_chainring_combinations": ["30T", "32T", "34T", "36T", "38T"],
+    "spindle_interfaces": ["GXP", "BB30"]
   }
 }

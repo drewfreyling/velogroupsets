@@ -3,9 +3,7 @@
   "slug": "pd-7410",
   "name": "Dura-Ace pedals",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7400"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7400"],
   "type": "pedals",
   "model_number": "PD-7410",
   "weight_g": 313,

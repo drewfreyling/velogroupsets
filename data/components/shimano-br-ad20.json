@@ -3,9 +3,7 @@
   "slug": "br-ad20",
   "name": "Adamas AX front/rear Para-Pull caliper pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-adamas-ax"
-  ],
+  "groupset_ids": ["shimano-adamas-ax"],
   "type": "brake-calipers",
   "model_number": "BR-AD20",
   "weight_g": 397,

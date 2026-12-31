@@ -3,9 +3,7 @@
   "slug": "fd-4703",
   "name": "Tiagra triple front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4700"
-  ],
+  "groupset_ids": ["shimano-tiagra-4700"],
   "type": "front-derailleur",
   "model_number": "FD-4703",
   "weight_g": null,
@@ -34,9 +32,6 @@
     "maximum_front_difference_teeth": 20,
     "chainline_mm": 45,
     "maximum_chainring_teeth": 50,
-    "available_mount_types": [
-      "Clamp",
-      "Braze-on"
-    ]
+    "available_mount_types": ["Clamp", "Braze-on"]
   }
 }

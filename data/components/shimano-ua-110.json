@@ -3,9 +3,7 @@
   "slug": "ua-110",
   "name": "Dura-Ace EX road headset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ex-7200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ex-7200"],
   "type": "headset",
   "model_number": "UA-110",
   "weight_g": 106,

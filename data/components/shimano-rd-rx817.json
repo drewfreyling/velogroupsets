@@ -3,9 +3,7 @@
   "slug": "rd-rx817",
   "name": "GRX Di2 rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-di2-rx815"
-  ],
+  "groupset_ids": ["shimano-grx-di2-rx815"],
   "type": "rear-derailleur",
   "model_number": "RD-RX817",
   "weight_g": 318,

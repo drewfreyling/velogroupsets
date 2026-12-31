@@ -3,9 +3,7 @@
   "slug": "xg-795",
   "name": "XG-795 seven-speed 10–24T downhill cassette",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x01-dh-7-speed"
-  ],
+  "groupset_ids": ["sram-x01-dh-7-speed"],
   "type": "cassette",
   "model_number": "XG-795",
   "weight_g": 136,
@@ -26,15 +24,7 @@
   "specifications": {
     "rear_speeds": 7,
     "sprocket_range": "10–24T",
-    "sprockets_teeth": [
-      10,
-      12,
-      14,
-      16,
-      18,
-      21,
-      24
-    ],
+    "sprockets_teeth": [10, 12, 14, 16, 18, 21, 24],
     "freehub_interface": "SRAM XD",
     "construction": "MINI BLOCK"
   }

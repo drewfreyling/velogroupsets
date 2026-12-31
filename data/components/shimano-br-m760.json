@@ -3,9 +3,7 @@
   "slug": "br-m760",
   "name": "Deore XT parallel-link V-brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m760"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m760"],
   "type": "brake-calipers",
   "model_number": "BR-M760",
   "weight_g": 502,

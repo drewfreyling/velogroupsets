@@ -3,9 +3,7 @@
   "slug": "x01-dh-10-speed-short-rear-derailleur",
   "name": "X01 DH ten-speed short-cage rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x01-dh-10-speed"
-  ],
+  "groupset_ids": ["sram-x01-dh-10-speed"],
   "type": "rear-derailleur",
   "model_number": "X01 DH X-HORIZON",
   "weight_g": null,

@@ -6,14 +6,14 @@ This selected MTB review adds **four control records** and **six newly sourced w
 
 ## Weights established
 
-| Model | Weight | Exact reference | PDF page |
-| --- | --- | --- | --- |
-| RD-M730 | 265 g | Complete Deore XT rear derailleur | 22 |
-| RD-MT60 | 311 g | Complete Deore rear derailleur | 24 |
-| FD-M730 | 112 g | Normal-band clamp fitting 28.0–28.6 mm, not the 31.8 mm EC clamp | 22 |
-| FD-MT60 | 113 g | Normal-band clamp fitting 28.0–28.6 mm, not the 31.8 mm EC clamp | 24 |
-| BL-M730 | 317 g | Complete left/right brake-lever pair, 22.2 mm handlebar clamps | 23 |
-| BL-MT60 | 310 g | Complete left/right brake-lever pair, 22.2 mm handlebar clamps; corrected transcription, see follow-up | 24 |
+| Model   | Weight | Exact reference                                                                                        | PDF page |
+| ------- | ------ | ------------------------------------------------------------------------------------------------------ | -------- |
+| RD-M730 | 265 g  | Complete Deore XT rear derailleur                                                                      | 22       |
+| RD-MT60 | 311 g  | Complete Deore rear derailleur                                                                         | 24       |
+| FD-M730 | 112 g  | Normal-band clamp fitting 28.0–28.6 mm, not the 31.8 mm EC clamp                                       | 22       |
+| FD-MT60 | 113 g  | Normal-band clamp fitting 28.0–28.6 mm, not the 31.8 mm EC clamp                                       | 24       |
+| BL-M730 | 317 g  | Complete left/right brake-lever pair, 22.2 mm handlebar clamps                                         | 23       |
+| BL-MT60 | 310 g  | Complete left/right brake-lever pair, 22.2 mm handlebar clamps; corrected transcription, see follow-up | 24       |
 
 The front-derailleur tables identify the actual normal band's **28.0–28.6 mm fitting range** and list the separate 31.8 mm EC endless clamp. The canonical records identify `mount: "Clamp"`, `clamp_diameter_range_mm: [28, 28.6]` and the normal-band reference. They do not assign the weight to an arbitrary selection from different clamp sizes. The weighed AL/HS guide option is not identified; that source limitation remains explicit rather than inventing a variant-specific figure.
 
@@ -26,10 +26,10 @@ The catalogue also explicitly lists **PD-M730 at 412 g per pair** on PDF page 22
 
 ## Rear-derailleur limits and fork ends
 
-| Model | Total capacity | Largest sprocket | Smallest sprocket | Separate maximum front difference |
-| --- | --- | --- | --- | --- |
-| RD-M730 | 38T | 28–32T, with source's fork-end condition | 12T | Not stated |
-| RD-MT60 | 38T | 28–32T, with source's fork-end condition | 13T | Not stated |
+| Model   | Total capacity | Largest sprocket                         | Smallest sprocket | Separate maximum front difference |
+| ------- | -------------- | ---------------------------------------- | ----------------- | --------------------------------- |
+| RD-M730 | 38T            | 28–32T, with source's fork-end condition | 12T               | Not stated                        |
+| RD-MT60 | 38T            | 28–32T, with source's fork-end condition | 13T               | Not stated                        |
 
 The source associates the **28–32T largest-sprocket range with Shimano SFR/SF fork ends**. The canonical maximum is 32T with that condition recorded in both specifications and the weight description; it is not presented as an unconditional limit for every frame. The shared cage-help component remains unchanged, and no cage suffix is inferred from capacity or appearance.
 

@@ -3,9 +3,7 @@
   "slug": "x9-10-speed-trigger-pair",
   "name": "X9 ten-speed trigger control pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x9-10-speed"
-  ],
+  "groupset_ids": ["sram-x9-10-speed"],
   "type": "shifters",
   "model_number": "X9 Trigger",
   "weight_g": 230,
@@ -50,10 +48,7 @@
   "specifications": {
     "weight_basis": "Pair",
     "rear_speeds": 10,
-    "available_front_speeds": [
-      2,
-      3
-    ],
+    "available_front_speeds": [2, 3],
     "control_type": "Trigger",
     "cable_pull_ratio": "Exact Actuation",
     "weight_source_type": "Manufacturer-listed"

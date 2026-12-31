@@ -3,10 +3,7 @@
   "slug": "fc-21re",
   "name": "Record double crankset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-8-speed",
-    "campagnolo-record-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-8-speed", "campagnolo-record-9-speed"],
   "type": "crankset",
   "model_number": "FC-21RE",
   "weight_g": 632,
@@ -38,10 +35,7 @@
     "bottom_bracket_spindle_length_mm": 102,
     "chainline_mm": 43.5,
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      39
-    ],
+    "chainrings_teeth": [52, 39],
     "includes_bottom_bracket": false
   }
 }

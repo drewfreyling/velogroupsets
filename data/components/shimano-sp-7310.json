@@ -3,9 +3,7 @@
   "slug": "sp-7310",
   "name": "Dura-Ace AX semi-oval b seatpost",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ax-7300"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ax-7300"],
   "type": "seatpost",
   "model_number": "SP-7310",
   "weight_g": 244,
@@ -38,17 +36,7 @@
     "material": "Light alloy",
     "finish": "Anodized",
     "release_mechanism": "Hexagon release",
-    "available_shaft_diameters_mm": [
-      25.4,
-      26,
-      26.2,
-      26.4,
-      26.6,
-      26.8,
-      27,
-      27.2,
-      27.4
-    ],
+    "available_shaft_diameters_mm": [25.4, 26, 26.2, 26.4, 26.6, 26.8, 27, 27.2, 27.4],
     "saddle_clamp": "Single fixing bolt with a separate spring-loaded M4 saddle-angle adjustment screw",
     "aerodynamic_profile": true
   }

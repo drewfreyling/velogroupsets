@@ -6,11 +6,11 @@ This targeted pass adds **three components and one manufacturer-listed weight**,
 
 ## Missing Ultegra components
 
-| Exact model | Added reference | Source |
-| --- | --- | --- |
-| FD-6503 | Triple front derailleur; 22T front capacity, 10T minimum top/middle difference and 45 mm chainline; band / braze-on options | PDF 85 / printed 84 |
-| RD-6500-GS | Nine-speed GS triple rear derailleur; all four gearing limits below | PDF 81 / printed 80 |
-| BB-6500 | Splined bottom bracket; manufacturer-listed **221.5 g for a 68 mm shell**, with weighed spindle variant unspecified | Weight: PDF 59 / printed 58; exact-model service table: PDF 87 / printed 86 |
+| Exact model | Added reference                                                                                                             | Source                                                                      |
+| ----------- | --------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| FD-6503     | Triple front derailleur; 22T front capacity, 10T minimum top/middle difference and 45 mm chainline; band / braze-on options | PDF 85 / printed 84                                                         |
+| RD-6500-GS  | Nine-speed GS triple rear derailleur; all four gearing limits below                                                         | PDF 81 / printed 80                                                         |
+| BB-6500     | Splined bottom bracket; manufacturer-listed **221.5 g for a 68 mm shell**, with weighed spindle variant unspecified         | Weight: PDF 59 / printed 58; exact-model service table: PDF 87 / printed 86 |
 
 The [FD-6503 service sheet](https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1998_Shimano_STI.pdf#page=85) gives a small-band range of **28.0–28.6 mm** alongside the braze-on option. Those available mounts do not establish an actual weighed clamp or an assembly mass. The overview's **81 g** figure explicitly says **double, braze-on**, so it remains associated with the existing FD-6500-F reference and is not copied into FD-6503.
 

@@ -3,9 +3,7 @@
   "slug": "x5-10-speed-rear-derailleur",
   "name": "X5 ten-speed rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x5-10-speed"
-  ],
+  "groupset_ids": ["sram-x5-10-speed"],
   "type": "rear-derailleur",
   "model_number": "X5",
   "weight_g": 295,
@@ -29,14 +27,8 @@
   ],
   "specifications": {
     "rear_speeds": 10,
-    "available_front_speeds": [
-      2,
-      3
-    ],
-    "cage_variants": [
-      "Medium",
-      "Long"
-    ],
+    "available_front_speeds": [2, 3],
+    "cage_variants": ["Medium", "Long"],
     "cable_pull_ratio": "Exact Actuation",
     "total_capacity_teeth": null,
     "maximum_sprocket_teeth": 36,

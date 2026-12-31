@@ -1,0 +1,49 @@
+{
+  "id": "shimano-br-m775",
+  "slug": "br-m775",
+  "name": "Deore XT hydraulic disc-brake caliper pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-xt-m770"],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-M775",
+  "weight_g": 223,
+  "weight_description": "Manufacturer-listed 223 g for the complete front/rear BR-M775 Deore XT hydraulic caliper pair with factory pads and fixing bolts. The 2009 Trade Sales Support Manual (PDF/printed p. 206) places 223g (F&R) in the shared BR-M775/BR-M776 weight cell under Average Weight (w/fixing bolts); this record selects the explicitly named BR-M775. Shimano’s separate front and rear BR-M775 factory drawings identify complete calipers, pad assemblies and fixing bolts, not two separately weighed references. The exact-model specification lists standard A01S resin pads and optional M06 metal pads; the weight row does not select the compound. The weight heading’s double-asterisk footnote says International standard; adapter inclusion and sizes are not separately itemised. The caliper body is post-mount, and this reference is not asserted to be adapter-free. Levers, hoses and rotors remain separate. The published pair total is not divided or estimated from single-caliper weights.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/BR-M775-F-2691/EV-BR-M775-F-2691D.pdf",
+    "title": "Shimano EV-BR-M775-F-2691D: exact complete factory model and service assemblies; weight independently established by the 2009 manufacturer table"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BR-M775-F-2691/EV-BR-M775-F-2691D.pdf",
+      "title": "Shimano EV-BR-M775-F-2691D: exact complete factory model and service assemblies; weight independently established by the 2009 manufacturer table"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BR-M775-R-2764/EV-BR-M775-R-2764D.pdf",
+      "title": "Shimano EV-BR-M775-R-2764D: exact complete factory model and service assemblies; weight independently established by the 2009 manufacturer table"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=35",
+      "title": "Shimano 2008 specification handbook, dated 12 February 2007, PDF/printed p. 35: distinct BR-M975P and BR-M775 hydraulic two-piston calipers, post-type fitting, mineral oil and factory standard/optional pads; BR-M975P standard M07Ti resin and BR-M775 standard A01S resin"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=206",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed p. 206: ST-M975 442 g and BL-M975A 194 g explicitly under Average Weight (pair); BR-M975P 221 g F&R and BR-M775 223 g F&R under the caliper with-fixing-bolts heading; levers, calipers, hoses and rotors separately identified"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2009 Trade Sales Support Manual",
+    "actuation": "Hydraulic",
+    "mount": "Post mount",
+    "piston_count": 2,
+    "fluid_type": "SHIMANO mineral oil",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "includes_lever": false,
+    "includes_hose": false,
+    "includes_rotor": false,
+    "recommended_lever_model": "ST-M775 / BL-M775",
+    "pad_reference": "Factory pads: standard A01S resin, optional M06 metal; weighed compound unspecified"
+  }
+}

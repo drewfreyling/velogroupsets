@@ -3,9 +3,7 @@
   "slug": "rd-m810",
   "name": "Saint rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m810"
-  ],
+  "groupset_ids": ["shimano-saint-m810"],
   "type": "rear-derailleur",
   "model_number": "RD-M810",
   "weight_g": null,
@@ -43,10 +41,7 @@
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": null,
     "rear_speeds": 9,
-    "available_cage_codes": [
-      "SS",
-      "GS"
-    ],
+    "available_cage_codes": ["SS", "GS"],
     "cage_reference_note": "The 2011 manufacturer table lists SS and GS separately. Both use nine rear speeds and an 11T minimum smallest sprocket. Total capacity depends on cage and mode converter setting (SS: 17/23T; GS: 31/37T); largest sprocket is 28/36T by mode. SS is for a single front chainring; GS has a 14T maximum front difference. No cage or mode is selected for this family record, so the corresponding unconditional limits remain unknown.",
     "replacement_pulley_set_code": "Y5X998150"
   }

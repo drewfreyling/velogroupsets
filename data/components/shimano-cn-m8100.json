@@ -3,11 +3,7 @@
   "slug": "cn-m8100",
   "name": "Deore XT M8100 chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8100",
-    "shimano-deore-xt-di2-m8200",
-    "shimano-grx-di2-rx827"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8100", "shimano-deore-xt-di2-m8200", "shimano-grx-di2-rx827"],
   "type": "chain",
   "model_number": "CN-M8100",
   "weight_g": 252,

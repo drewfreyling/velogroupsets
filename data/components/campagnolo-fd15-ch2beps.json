@@ -3,9 +3,7 @@
   "slug": "fd15-ch2beps",
   "name": "Chorus EPS eleven-speed front derailleur (braze-on)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-eps-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-chorus-eps-11-speed"],
   "type": "front-derailleur",
   "model_number": "FD15-CH2BEPS",
   "weight_g": 149,

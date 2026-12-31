@@ -3,9 +3,7 @@
   "slug": "mb-230",
   "name": "600 EX hooded brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6200"
-  ],
+  "groupset_ids": ["shimano-600-ex-6200"],
   "type": "brake-levers",
   "model_number": "MB-230",
   "weight_g": 209,

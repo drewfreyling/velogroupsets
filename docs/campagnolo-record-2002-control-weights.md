@@ -2,10 +2,10 @@
 
 Reviewed on **20 December 2026** against the original 2002 manufacturer product and spare-parts catalogues. Two omitted complete control pairs are added to the existing Record ten-speed inventory, using the current [shifter](weights-guidelines.md#shifters) and [standalone brake-lever](weights-guidelines.md#standalone-brake-levers) rules. Existing data and schema fields are preserved.
 
-| Model | Assembly | Manufacturer pair weight | Assembly source |
-| --- | --- | ---: | --- |
-| [SL00-BE10CG](../data/components/campagnolo-sl00-be10cg.json) | Left/right ten-speed bar-end shifter set | 163 g | Spare-parts PDF 51 / printed 45 |
-| [BL01-RECGC](../data/components/campagnolo-bl01-recgc.json) | Record Carbon standalone road brake-lever pair | 210 g | Spare-parts PDF 52 / printed 46 |
+| Model                                                         | Assembly                                       | Manufacturer pair weight | Assembly source                 |
+| ------------------------------------------------------------- | ---------------------------------------------- | -----------------------: | ------------------------------- |
+| [SL00-BE10CG](../data/components/campagnolo-sl00-be10cg.json) | Left/right ten-speed bar-end shifter set       |                    163 g | Spare-parts PDF 51 / printed 45 |
+| [BL01-RECGC](../data/components/campagnolo-bl01-recgc.json)   | Record Carbon standalone road brake-lever pair |                    210 g | Spare-parts PDF 52 / printed 46 |
 
 The [original 2002 product catalogue, PDF spread 33 / printed page 65](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2002_Campagnolo%20product%20catalogue.pdf#page=33) lists **bar-end shifting levers, 10s, 163 g** and **Record brake levers, composite body and lever, 210 g** in the Record group table. These are directly published complete-set figures; neither is doubled or calculated from separate sides. Cable and casing inclusion is unspecified in those rows and remains unspecified in the records.
 

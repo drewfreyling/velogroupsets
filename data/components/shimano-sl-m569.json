@@ -3,9 +3,7 @@
   "slug": "sl-m569",
   "name": "SL-M569 3×8 standalone shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m560"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m560"],
   "type": "shifters",
   "model_number": "SL-M569",
   "weight_g": 249,

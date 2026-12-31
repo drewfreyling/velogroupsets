@@ -6,18 +6,18 @@ Reviewed on 3 December 2026. The original review added 273 specification fields 
 
 The current source is Shimano's [2025–2026 specifications v3.5](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf), dated 15 April 2026. Earlier XTR and Deore XT models use the [2017–2018 specifications v2.8](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf), dated 6 February 2018. PDF pages are three greater than printed pages in both publications.
 
-| Edition and PDF / printed page | Existing records enriched |
-| --- | --- |
-| [2025, 33 / 30](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=33) | FD-M9100-D/M and FD-M8100-D/M |
-| [2025, 34 / 31](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=34) | FD-M7100-D/M |
+| Edition and PDF / printed page                                                                                     | Existing records enriched               |
+| ------------------------------------------------------------------------------------------------------------------ | --------------------------------------- |
+| [2025, 33 / 30](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=33) | FD-M9100-D/M and FD-M8100-D/M           |
+| [2025, 34 / 31](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=34) | FD-M7100-D/M                            |
 | [2025, 35 / 32](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=35) | FD-M785, FD-M786, FD-M786-D and FD-M770 |
-| [2025, 37 / 34](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=37) | FD-M6000-D/E |
-| [2025, 38 / 35](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=38) | FD-M5100-D and FD-M4100-D |
-| [2017, 36 / 33](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=36) | FD-M9000-H/L/D and FD-M9020-H/L |
-| [2017, 37 / 34](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=37) | FD-M9020-D and FD-M9025-H/L/D |
-| [2017, 38 / 35](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=38) | FD-M8000-H/L/D and FD-M8020-H/L |
-| [2017, 39 / 36](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=39) | FD-M8020-D and FD-M8025-H/L/D |
-| [2017, 46 / 43](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=46) | FD-M6020-D/E |
+| [2025, 37 / 34](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=37) | FD-M6000-D/E                            |
+| [2025, 38 / 35](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=38) | FD-M5100-D and FD-M4100-D               |
+| [2017, 36 / 33](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=36) | FD-M9000-H/L/D and FD-M9020-H/L         |
+| [2017, 37 / 34](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=37) | FD-M9020-D and FD-M9025-H/L/D           |
+| [2017, 38 / 35](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=38) | FD-M8000-H/L/D and FD-M8020-H/L         |
+| [2017, 39 / 36](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=39) | FD-M8020-D and FD-M8025-H/L/D           |
+| [2017, 46 / 43](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=46) | FD-M6020-D/E                            |
 
 ## Chainlines and frame conditions
 
@@ -33,17 +33,17 @@ The 2017 FD-M6020-D/E entries explicitly print **48.8/51.8 mm** with the special
 
 All 34 reviewed columns specify a **66–69° chainstay-angle range**, recorded as `chainstay_angle_range_degrees`.
 
-| Models / configurations | Manufacturer top-chainring entry |
-| --- | --- |
-| FD-M9100 D/M | 38T |
-| FD-M8100 D/M, FD-M7100 D/M | 36–38T |
-| FD-M9000 H/L/D, FD-M8000 H/L/D | 40T |
-| FD-M9020, FD-M9025, FD-M8020 and FD-M8025 reviewed variants | 34–38T |
-| FD-M785, FD-M786, FD-M786-D | 38–44T |
-| FD-M770 | 44T or 48T |
-| FD-M6000 D/E | 40–42T |
-| FD-M5100-D, FD-M4100-D | 36T |
-| FD-M6020 D/E | 34–38T |
+| Models / configurations                                     | Manufacturer top-chainring entry |
+| ----------------------------------------------------------- | -------------------------------- |
+| FD-M9100 D/M                                                | 38T                              |
+| FD-M8100 D/M, FD-M7100 D/M                                  | 36–38T                           |
+| FD-M9000 H/L/D, FD-M8000 H/L/D                              | 40T                              |
+| FD-M9020, FD-M9025, FD-M8020 and FD-M8025 reviewed variants | 34–38T                           |
+| FD-M785, FD-M786, FD-M786-D                                 | 38–44T                           |
+| FD-M770                                                     | 44T or 48T                       |
+| FD-M6000 D/E                                                | 40–42T                           |
+| FD-M5100-D, FD-M4100-D                                      | 36T                              |
+| FD-M6020 D/E                                                | 34–38T                           |
 
 The upper supported figure is recorded as `maximum_chainring_teeth`. At the owner’s request on 4 December 2026, the duplicate `top_chainring_range_teeth` field was removed; the printed ranges remain in the manufacturer citations and the historical source table above. No intermediate tooth-count options are invented. Single values and explicitly separate 44T/48T choices retain `largest_chainring_options_teeth`.
 

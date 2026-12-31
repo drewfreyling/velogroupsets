@@ -3,9 +3,7 @@
   "slug": "sl-m3000",
   "name": "Acera triple shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-acera-m3000"
-  ],
+  "groupset_ids": ["shimano-acera-m3000"],
   "type": "shifters",
   "model_number": "SL-M3000",
   "weight_g": null,

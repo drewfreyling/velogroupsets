@@ -3,9 +3,7 @@
   "slug": "fh-mc33",
   "name": "STX RC 7-speed rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-rc"
-  ],
+  "groupset_ids": ["shimano-stx-rc"],
   "type": "rear-hub",
   "model_number": "FH-MC33",
   "weight_g": null,

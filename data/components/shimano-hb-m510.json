@@ -3,9 +3,7 @@
   "slug": "hb-m510",
   "name": "HB-M510 front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510"
-  ],
+  "groupset_ids": ["shimano-deore-m510"],
   "type": "front-hub",
   "model_number": "HB-M510",
   "weight_g": 171,

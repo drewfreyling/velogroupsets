@@ -3,11 +3,7 @@
   "slug": "br-rx820",
   "name": "Hydraulic disc-brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-di2-rx827",
-    "shimano-grx-di2-rx825",
-    "shimano-grx-rx820"
-  ],
+  "groupset_ids": ["shimano-grx-di2-rx827", "shimano-grx-di2-rx825", "shimano-grx-rx820"],
   "type": "disc-brake-caliper",
   "model_number": "BR-RX820",
   "weight_g": null,

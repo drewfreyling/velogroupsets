@@ -3,9 +3,7 @@
   "slug": "bb-a550",
   "name": "RX100 bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rx100-a550"
-  ],
+  "groupset_ids": ["shimano-rx100-a550"],
   "type": "bottom-bracket",
   "model_number": "BB-A550",
   "weight_g": 327,

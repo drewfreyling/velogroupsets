@@ -3,9 +3,7 @@
   "slug": "rd-riv-e-d1",
   "name": "Rival eTap AXS rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-rival-etap-axs-d1"
-  ],
+  "groupset_ids": ["sram-rival-etap-axs-d1"],
   "type": "rear-derailleur",
   "model_number": "RD-RIV-E-D1",
   "weight_g": 342,

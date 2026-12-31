@@ -3,9 +3,7 @@
   "slug": "s200-3-0",
   "name": "S200 3.0 triple crankset",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x3-7-speed"
-  ],
+  "groupset_ids": ["sram-x3-7-speed"],
   "type": "crankset",
   "model_number": "S200 3.0",
   "weight_g": 882,
@@ -22,20 +20,11 @@
     "front_speeds": 3,
     "rear_speeds": 8,
     "crank_length_mm": 175,
-    "chainrings_teeth": [
-      42,
-      32,
-      22
-    ],
-    "available_chainring_combinations": [
-      "42/32/22T"
-    ],
+    "chainrings_teeth": [42, 32, 22],
+    "available_chainring_combinations": ["42/32/22T"],
     "includes_bottom_bracket": false,
     "crank_arm_material": "Forged aluminum",
-    "spindle_interfaces": [
-      "Square taper",
-      "PowerSpline"
-    ],
+    "spindle_interfaces": ["Square taper", "PowerSpline"],
     "weight_source_type": "Manufacturer-listed",
     "configuration_reference_note": "The 2011 table explicitly places this named eight-speed-chain crank reference in the X3 seven-speed range. The weighed interface and BCD remain unspecified."
   }

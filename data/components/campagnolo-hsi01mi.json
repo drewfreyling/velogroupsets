@@ -3,9 +3,7 @@
   "slug": "hsi01mi",
   "name": "Mirage threaded headset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-mirage-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-mirage-8-speed"],
   "type": "headset",
   "model_number": "HSI01MI",
   "weight_g": 142,

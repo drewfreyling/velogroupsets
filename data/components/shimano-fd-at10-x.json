@@ -3,9 +3,7 @@
   "slug": "fd-at10-x",
   "name": "Altus A10-X front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-a10"
-  ],
+  "groupset_ids": ["shimano-altus-a10"],
   "type": "front-derailleur",
   "model_number": "FD-AT10-X",
   "weight_g": null,
@@ -27,10 +25,7 @@
     "front_speeds": 3,
     "cable_route": "Bottom pull",
     "maximum_front_difference_teeth": null,
-    "chainstay_angle_range_degrees": [
-      63,
-      66
-    ],
+    "chainstay_angle_range_degrees": [63, 66],
     "compatible_chain": "Shimano narrow HG",
     "stroke_reference": "38–54 mm or 38–58 mm; the shared X-model row does not assign these ranges to individual bands."
   }

@@ -3,9 +3,7 @@
   "slug": "xx-direct-mount-front-derailleur",
   "name": "XX direct-mount double front derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-xx-10-speed"
-  ],
+  "groupset_ids": ["sram-xx-10-speed"],
   "type": "front-derailleur",
   "model_number": "XX",
   "weight_g": 116,

@@ -3,9 +3,7 @@
   "slug": "pd-m450",
   "name": "Exage 500LX platform pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-500lx-m500"
-  ],
+  "groupset_ids": ["shimano-exage-500lx-m500"],
   "type": "pedals",
   "model_number": "PD-M450",
   "weight_g": 518,

@@ -3,10 +3,7 @@
   "slug": "cn-hg700-11",
   "name": "Ultegra HG-X11 chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6800",
-    "shimano-ultegra-di2-6870"
-  ],
+  "groupset_ids": ["shimano-ultegra-6800", "shimano-ultegra-di2-6870"],
   "type": "chain",
   "model_number": "CN-HG700-11",
   "weight_g": 257,

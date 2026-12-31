@@ -3,9 +3,7 @@
   "slug": "fc-31av",
   "name": "Avanti double crankset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-avanti-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-avanti-8-speed"],
   "type": "crankset",
   "model_number": "FC-31AV",
   "weight_g": 730,
@@ -26,10 +24,7 @@
   "specifications": {
     "front_speeds": 2,
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      53,
-      39
-    ],
+    "chainrings_teeth": [53, 39],
     "includes_bottom_bracket": false
   }
 }

@@ -3,10 +3,7 @@
   "slug": "fc-m315-2",
   "name": "MTB crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-acera-m360",
-    "shimano-altus-m310"
-  ],
+  "groupset_ids": ["shimano-acera-m360", "shimano-altus-m310"],
   "type": "crankset",
   "model_number": "FC-M315-2",
   "weight_g": null,
@@ -35,12 +32,7 @@
   ],
   "specifications": {
     "front_speeds": 2,
-    "rear_speeds": [
-      7,
-      8
-    ],
-    "available_chainring_combinations": [
-      "36/22T"
-    ]
+    "rear_speeds": [7, 8],
+    "available_chainring_combinations": ["36/22T"]
   }
 }

@@ -2,10 +2,10 @@
 
 Reviewed on **29 December 2026**. Adds **two groupsets and six component records**, with five references in each inventory. Three tandem records are shared, and the MTB range reuses the existing Bullet control-pair record. The catalogue now contains **eight manufacturers, 357 groupsets and 3,179 components**. Existing records are preserved apart from one sourced Bullet membership and citation; no fields, types or schemas change.
 
-| Range | Recorded year | Category | Original PDF / printed page |
-| --- | ---: | --- | --- |
-| [Croce d’Aune Tandem 7-speed](../data/groupsets/campagnolo-croce-daune-tandem-7-speed.json) | 1991 | Road | 12 / 11 |
-| [Centaur Tandem 7-speed](../data/groupsets/campagnolo-centaur-tandem-7-speed.json) | 1991 | MTB | 13 / 12 |
+| Range                                                                                       | Recorded year | Category | Original PDF / printed page |
+| ------------------------------------------------------------------------------------------- | ------------: | -------- | --------------------------- |
+| [Croce d’Aune Tandem 7-speed](../data/groupsets/campagnolo-croce-daune-tandem-7-speed.json) |          1991 | Road     | 12 / 11                     |
+| [Centaur Tandem 7-speed](../data/groupsets/campagnolo-centaur-tandem-7-speed.json)          |          1991 | MTB      | 13 / 12                     |
 
 ## Manufacturer source and date
 
@@ -17,13 +17,13 @@ The publication names these component families without printing exact individual
 
 ## Inventories and shared records
 
-| Component | Road tandem | MTB tandem |
-| --- | --- | --- |
-| [Tandem timing/drive crankset](../data/components/campagnolo-tandem-1991-crankset.json) | Shared; standard 170 mm, 52/40/28T drive triple | Shared; standard 170 mm, 50/38/28T drive triple |
-| [Tandem front hub](../data/components/campagnolo-tandem-1991-front-hub.json) | Shared illustrated front-hub reference | Shared illustrated front-hub reference |
-| [Tandem double-threaded rear hub](../data/components/campagnolo-tandem-1991-double-threaded-rear-hub.json) | Shared; 140 mm, 40 holes, seven-speed | Shared; 140 mm, 40 holes, seven-speed |
-| Shifter pair | [Standard bar-end controls](../data/components/campagnolo-tandem-croce-daune-1991-bar-end-control-pair.json), friction or indexed operation | Existing [Bullet pair](../data/components/campagnolo-bullet-1991-control-pair.json), explicitly selected in the table |
-| Brake-lever pair | [Power Grade](../data/components/campagnolo-power-grade-1991-tandem-brake-lever-pair.json) | [Centaur Compact](../data/components/campagnolo-centaur-compact-1991-tandem-brake-lever-pair.json), described with provision for an additional brake cable |
+| Component                                                                                                  | Road tandem                                                                                                                                 | MTB tandem                                                                                                                                                 |
+| ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Tandem timing/drive crankset](../data/components/campagnolo-tandem-1991-crankset.json)                    | Shared; standard 170 mm, 52/40/28T drive triple                                                                                             | Shared; standard 170 mm, 50/38/28T drive triple                                                                                                            |
+| [Tandem front hub](../data/components/campagnolo-tandem-1991-front-hub.json)                               | Shared illustrated front-hub reference                                                                                                      | Shared illustrated front-hub reference                                                                                                                     |
+| [Tandem double-threaded rear hub](../data/components/campagnolo-tandem-1991-double-threaded-rear-hub.json) | Shared; 140 mm, 40 holes, seven-speed                                                                                                       | Shared; 140 mm, 40 holes, seven-speed                                                                                                                      |
+| Shifter pair                                                                                               | [Standard bar-end controls](../data/components/campagnolo-tandem-croce-daune-1991-bar-end-control-pair.json), friction or indexed operation | Existing [Bullet pair](../data/components/campagnolo-bullet-1991-control-pair.json), explicitly selected in the table                                      |
+| Brake-lever pair                                                                                           | [Power Grade](../data/components/campagnolo-power-grade-1991-tandem-brake-lever-pair.json)                                                  | [Centaur Compact](../data/components/campagnolo-centaur-compact-1991-tandem-brake-lever-pair.json), described with provision for an additional brake cable |
 
 The crankset has **one canonical record**, with both documented drive-ring combinations as options. Both tables select **42T connecting/timing rings**; those belong to the timing transmission and do not make the drive triple four-speed. The source illustrates the complete four-arm tandem assembly and offers 175 mm arms. Separately listed ring options are not expanded into unsupported cross-combinations. BCD remains unknown.
 

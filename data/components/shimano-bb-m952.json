@@ -3,9 +3,7 @@
   "slug": "bb-m952",
   "name": "XTR eight-spline bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m950"
-  ],
+  "groupset_ids": ["shimano-xtr-m950"],
   "type": "bottom-bracket",
   "model_number": "BB-M952",
   "weight_g": 213,
@@ -40,19 +38,11 @@
   "specifications": {
     "interface": "8-spline",
     "spline_length_mm": 5,
-    "available_spindle_lengths_mm": [
-      112.5,
-      116
-    ],
-    "available_shell_widths_mm": [
-      68,
-      73
-    ],
+    "available_spindle_lengths_mm": [112.5, 116],
+    "available_shell_widths_mm": [68, 73],
     "hollow_spindle": true,
     "adapter_material": "Aluminum",
-    "available_thread_standards": [
-      "BSA"
-    ],
+    "available_thread_standards": ["BSA"],
     "installation_tool": "TL-UN74-S",
     "bottom_bracket_type": "Cartridge",
     "available_spindle_shell_configurations": [
@@ -67,8 +57,6 @@
       "112.5 mm spindle: 47.5 mm chainline",
       "116 mm spindle: 50 mm chainline"
     ],
-    "reference_cranksets": [
-      "FC-M952"
-    ]
+    "reference_cranksets": ["FC-M952"]
   }
 }

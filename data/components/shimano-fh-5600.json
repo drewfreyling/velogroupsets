@@ -3,9 +3,7 @@
   "slug": "fh-5600",
   "name": "105 rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5600"
-  ],
+  "groupset_ids": ["shimano-105-5600"],
   "type": "rear-hub",
   "model_number": "FH-5600",
   "weight_g": 353,
@@ -30,19 +28,12 @@
   "specifications": {
     "axle_type": "Quick release",
     "over_locknut_dimension_mm": 130,
-    "spoke_hole_options": [
-      32,
-      36
-    ],
+    "spoke_hole_options": [32, 36],
     "flange_distance_mm": 59.2,
     "axle_length_mm": 141,
     "flange_pitch_circle_diameter_mm": 45,
     "quick_release_skewer_length_mm": 163,
-    "available_rear_speeds": [
-      8,
-      9,
-      10
-    ],
+    "available_rear_speeds": [8, 9, 10],
     "dish_mm": 8.8,
     "axle_material": "Steel",
     "sealed_hub": true,

@@ -3,9 +3,7 @@
   "slug": "rd-a410-gs",
   "name": "RSX seven-speed GS rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rsx"
-  ],
+  "groupset_ids": ["shimano-rsx"],
   "type": "rear-derailleur",
   "model_number": "RD-A410-GS",
   "weight_g": null,

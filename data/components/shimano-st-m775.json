@@ -3,9 +3,7 @@
   "slug": "st-m775",
   "name": "Deore XT 3×9 combined hydraulic shift/brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m770"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m770"],
   "type": "shifters",
   "model_number": "ST-M775",
   "weight_g": 526,

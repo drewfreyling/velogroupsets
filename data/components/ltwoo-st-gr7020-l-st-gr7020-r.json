@@ -3,9 +3,7 @@
   "slug": "st-gr7020-l-st-gr7020-r",
   "name": "ST-GR7020-L / ST-GR7020-R shifter pair",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-grt"
-  ],
+  "groupset_ids": ["ltwoo-grt"],
   "type": "shifters",
   "model_number": "ST-GR7020-L / ST-GR7020-R",
   "weight_g": 435,

@@ -3,9 +3,7 @@
   "slug": "fc-u8000-1",
   "name": "CUES single-chainring crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-cues-u8000"
-  ],
+  "groupset_ids": ["shimano-cues-u8000"],
   "type": "crankset",
   "model_number": "FC-U8000-1",
   "weight_g": null,
@@ -30,19 +28,9 @@
   "specifications": {
     "front_speeds": 1,
     "rear_speeds": 11,
-    "available_rear_speeds": [
-      9,
-      10,
-      11
-    ],
-    "available_chainring_combinations": [
-      "40T",
-      "42T"
-    ],
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
+    "available_rear_speeds": [9, 10, 11],
+    "available_chainring_combinations": ["40T", "42T"],
+    "available_crank_lengths_mm": [170, 175],
     "chainring_spider_arms": 4,
     "q_factor_mm": 180,
     "compatible_chain": "LINKGLIDE, HG 11-speed",

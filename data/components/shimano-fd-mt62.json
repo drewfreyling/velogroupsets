@@ -3,9 +3,7 @@
   "slug": "fd-mt62",
   "name": "Deore front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-ii"
-  ],
+  "groupset_ids": ["shimano-deore-ii"],
   "type": "front-derailleur",
   "model_number": "FD-MT62",
   "weight_g": 117,
@@ -29,10 +27,7 @@
   ],
   "specifications": {
     "mount": "Clamp",
-    "clamp_diameter_range_mm": [
-      28,
-      28.6
-    ],
+    "clamp_diameter_range_mm": [28, 28.6],
     "reference_mount": "Normal band",
     "maximum_front_difference_teeth": null
   }

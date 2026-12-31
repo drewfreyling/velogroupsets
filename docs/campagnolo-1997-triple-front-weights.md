@@ -2,13 +2,13 @@
 
 Reviewed on **26 December 2026**. The original manufacturer technical tables and matching parts plates establish **five missing weighted model records** for the existing Veloce and Avanti eight-speed inventories. These are additional 1997 component identities, rather than replacement weights for differently coded later models.
 
-| Model | Range | Actual weighed mount | Weight | Technical Specifications V2 PDF / printed page |
-| --- | --- | --- | ---: | --- |
-| [FD-11FVL3](../data/components/campagnolo-fd-11fvl3.json) | Veloce Triple | 28.6 mm clamp | 114 g | 18 / 16 |
-| [FD-12FVL3](../data/components/campagnolo-fd-12fvl3.json) | Veloce Triple | 32 mm clamp | 115 g | 18 / 16 |
-| [FD-13FVL3](../data/components/campagnolo-fd-13fvl3.json) | Veloce Triple | 35 mm clamp | 115 g | 18 / 16 |
-| [FDI01SAV3](../data/components/campagnolo-fdi01sav3.json) | Avanti Triple | Braze-on, without clamp adapter | 116 g | 17 / 15 |
-| [FDI01FAV3](../data/components/campagnolo-fdi01fav3.json) | Avanti Triple | 28.6 mm clamp | 131 g | 18 / 16 |
+| Model                                                     | Range         | Actual weighed mount            | Weight | Technical Specifications V2 PDF / printed page |
+| --------------------------------------------------------- | ------------- | ------------------------------- | -----: | ---------------------------------------------- |
+| [FD-11FVL3](../data/components/campagnolo-fd-11fvl3.json) | Veloce Triple | 28.6 mm clamp                   |  114 g | 18 / 16                                        |
+| [FD-12FVL3](../data/components/campagnolo-fd-12fvl3.json) | Veloce Triple | 32 mm clamp                     |  115 g | 18 / 16                                        |
+| [FD-13FVL3](../data/components/campagnolo-fd-13fvl3.json) | Veloce Triple | 35 mm clamp                     |  115 g | 18 / 16                                        |
+| [FDI01SAV3](../data/components/campagnolo-fdi01sav3.json) | Avanti Triple | Braze-on, without clamp adapter |  116 g | 17 / 15                                        |
+| [FDI01FAV3](../data/components/campagnolo-fdi01fav3.json) | Avanti Triple | 28.6 mm clamp                   |  131 g | 18 / 16                                        |
 
 Each exact technical row separately lists its model code, mass, mount, **triple chainrings**, **22T capacity** and **52T maximum chainring**. The capacity is recorded directly as the maximum front-chainring difference as well as in the existing capacity field. Clamp sizes identify the weighed assemblies; no availability-only clamp lists are added. Rear-speed compatibility and chainline remain unspecified.
 

@@ -3,10 +3,7 @@
   "slug": "fh-r080",
   "name": "8-speed rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc18",
-    "shimano-stx-rc"
-  ],
+  "groupset_ids": ["shimano-alivio-mc18", "shimano-stx-rc"],
   "type": "rear-hub",
   "model_number": "FH-R080",
   "weight_g": null,
@@ -30,10 +27,7 @@
   ],
   "specifications": {
     "rear_speeds": 8,
-    "available_spoke_holes": [
-      32,
-      36
-    ],
+    "available_spoke_holes": [32, 36],
     "over_locknut_dimension_mm": 135
   },
   "weight_excludes_skewers": true

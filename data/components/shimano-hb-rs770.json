@@ -3,10 +3,7 @@
   "slug": "hb-rs770",
   "name": "Ultegra front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-r8000",
-    "shimano-ultegra-di2-r8050"
-  ],
+  "groupset_ids": ["shimano-ultegra-r8000", "shimano-ultegra-di2-r8050"],
   "type": "front-hub",
   "model_number": "HB-RS770",
   "weight_g": 125,
@@ -46,11 +43,7 @@
   "specifications": {
     "axle_type": "12 mm E-THRU",
     "over_locknut_dimension_mm": 100,
-    "spoke_hole_options": [
-      28,
-      32,
-      36
-    ],
+    "spoke_hole_options": [28, 32, 36],
     "brake_type": "Center Lock disc brake",
     "flange_distance_mm": 59.6,
     "flange_offset_mm": 6,

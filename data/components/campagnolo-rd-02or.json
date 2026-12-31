@@ -3,9 +3,7 @@
   "slug": "rd-02or",
   "name": "Record OR medium-cage eight-speed rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-or-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-or-8-speed"],
   "type": "rear-derailleur",
   "model_number": "RD-02OR",
   "weight_g": null,

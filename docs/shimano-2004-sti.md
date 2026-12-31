@@ -8,14 +8,14 @@ This first pass covers the Saint and selected Deore XT/LX drivetrain tables. It 
 
 In the reviewed service sections, **PDF page = printed page + 4**. Both page numbers are included in the data citations; the URL fragment uses the PDF page.
 
-| PDF page | Printed page | Evidence and additions |
-| --- | --- | --- |
-| 118 | 114 | Saint FC-M800-1, FC-M800-2 and FC-M800-3: exact single/double/triple model codes, ring combinations, crank lengths and 50 mm chainline |
-| 120 | 116 | Saint HB-M800 front hub and 32/36-hole options |
-| 122 | 118 | Saint FH-M800 nine-speed freehub and 32/36-hole options |
-| 126 | 122 | Saint RD-M800 SS/GS/SGS limits; new SS and GS references |
-| 129–130 | 125–126 | XT FD-M760-E, FD-M761 and FC-M761; FD-M760 and FC-M760 specification enrichment; bracket-mount illustration |
-| 134 | 130 | Named XT/LX front-drive tables: FD-M751, FD-M750-E, FD-M571, FD-M570-E, FC-M752, FC-M571 and FC-M572 |
+| PDF page | Printed page | Evidence and additions                                                                                                                 |
+| -------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| 118      | 114          | Saint FC-M800-1, FC-M800-2 and FC-M800-3: exact single/double/triple model codes, ring combinations, crank lengths and 50 mm chainline |
+| 120      | 116          | Saint HB-M800 front hub and 32/36-hole options                                                                                         |
+| 122      | 118          | Saint FH-M800 nine-speed freehub and 32/36-hole options                                                                                |
+| 126      | 122          | Saint RD-M800 SS/GS/SGS limits; new SS and GS references                                                                               |
+| 129–130  | 125–126      | XT FD-M760-E, FD-M761 and FC-M761; FD-M760 and FC-M760 specification enrichment; bracket-mount illustration                            |
+| 134      | 130          | Named XT/LX front-drive tables: FD-M751, FD-M750-E, FD-M571, FD-M570-E, FC-M752, FC-M571 and FC-M572                                   |
 
 The generic FC-M800 record remains intact. The explicitly printed FC-M800-1/-2/-3 codes are added as their own manufacturer-identified configurations, rather than silently changing the existing generic identity into one variant. Selected reference configurations use **170 mm arms**: 34T for the single, 32/22T for the double and 44/32/22T for the triple. Other listed single-ring options are 38, 42 and 46T; no weight is inferred for any option.
 
@@ -25,11 +25,11 @@ The table's named XT/LX series columns establish the older drivetrain identities
 
 ## Saint rear-derailleur limits
 
-| Exact cage | Rear speeds | Total capacity | Largest sprocket | Smallest sprocket | Maximum front difference |
-| --- | --- | --- | --- | --- | --- |
-| RD-M800 SS | 9 | 29T | 34T | 11T | 22T |
-| RD-M800 GS | 9 | 33T | 34T | 11T | 22T |
-| RD-M800 SGS | 9 | 45T | 34T | 11T | 22T |
+| Exact cage  | Rear speeds | Total capacity | Largest sprocket | Smallest sprocket | Maximum front difference |
+| ----------- | ----------- | -------------- | ---------------- | ----------------- | ------------------------ |
+| RD-M800 SS  | 9           | 29T            | 34T              | 11T               | 22T                      |
+| RD-M800 GS  | 9           | 33T            | 34T              | 11T               | 22T                      |
+| RD-M800 SGS | 9           | 45T            | 34T              | 11T               | 22T                      |
 
 These are the printed values in the exact cage columns. The existing RD-M800 record already identifies its known weight as SGS; its four unknown limits are filled from that SGS column. Its existing 395 g weight and source remain unchanged. New SS and GS records have unknown weights, rather than borrowing the SGS figure or estimating from cage length.
 

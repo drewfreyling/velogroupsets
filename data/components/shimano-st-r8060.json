@@ -3,9 +3,7 @@
   "slug": "st-r8060",
   "name": "Ultegra Di2 TT/Triathlon control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-di2-r8050"
-  ],
+  "groupset_ids": ["shimano-ultegra-di2-r8050"],
   "type": "shifters",
   "model_number": "ST-R8060",
   "weight_g": 138,
@@ -41,10 +39,7 @@
     "reach_adjustable": true,
     "brake_lever_material": "Aluminum",
     "bracket_material": "GFRP",
-    "handlebar_inner_diameter_range_mm": [
-      19,
-      22.5
-    ],
+    "handlebar_inner_diameter_range_mm": [19, 22.5],
     "di2_wired_shifting": true,
     "di2_wireless_shifting": false,
     "etube_firmware_update": true,

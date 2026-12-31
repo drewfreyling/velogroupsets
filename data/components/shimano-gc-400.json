@@ -3,9 +3,7 @@
   "slug": "gc-400",
   "name": "600 EX double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6200"
-  ],
+  "groupset_ids": ["shimano-600-ex-6200"],
   "type": "crankset",
   "model_number": "GC-400",
   "weight_g": null,
@@ -20,10 +18,7 @@
   ],
   "specifications": {
     "front_speeds": 2,
-    "available_crank_lengths_mm": [
-      165,
-      170
-    ],
+    "available_crank_lengths_mm": [165, 170],
     "includes_bottom_bracket": false
   }
 }

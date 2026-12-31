@@ -3,9 +3,7 @@
   "slug": "euclid-1991-long-rear-derailleur",
   "name": "Euclid 1991 MTB long-cage rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-euclid-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-euclid-8-speed"],
   "type": "rear-derailleur",
   "model_number": "Euclid",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "d-501",
   "name": "Crane rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-original"
-  ],
+  "groupset_ids": ["shimano-dura-ace-original"],
   "type": "rear-derailleur",
   "model_number": "D-501",
   "weight_g": 225,

@@ -3,9 +3,7 @@
   "slug": "hp-m742",
   "name": "Deore XT cartridge headset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m737"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m737"],
   "type": "headset",
   "model_number": "HP-M742",
   "weight_g": 143,

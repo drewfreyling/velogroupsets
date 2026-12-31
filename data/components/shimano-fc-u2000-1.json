@@ -3,10 +3,7 @@
   "slug": "fc-u2000-1",
   "name": "ESSA crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-essa-drop-bar-u2030",
-    "shimano-essa-u2000"
-  ],
+  "groupset_ids": ["shimano-essa-drop-bar-u2030", "shimano-essa-u2000"],
   "type": "crankset",
   "model_number": "FC-U2000-1",
   "weight_g": null,
@@ -40,14 +37,8 @@
   ],
   "specifications": {
     "rear_speeds": 8,
-    "available_chainring_combinations": [
-      "32T",
-      "40T"
-    ],
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
+    "available_chainring_combinations": ["32T", "40T"],
+    "available_crank_lengths_mm": [170, 175],
     "chainring_mount": "Riveted",
     "chainring_spider_arms": 4,
     "compatible_chain": "HG 8/7/6-speed",

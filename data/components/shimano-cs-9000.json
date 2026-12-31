@@ -3,10 +3,7 @@
   "slug": "cs-9000",
   "name": "Dura-Ace cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-9000",
-    "shimano-dura-ace-di2-9070"
-  ],
+  "groupset_ids": ["shimano-dura-ace-9000", "shimano-dura-ace-di2-9070"],
   "type": "cassette",
   "model_number": "CS-9000",
   "weight_g": 165,
@@ -31,18 +28,6 @@
   "specifications": {
     "rear_speeds": 11,
     "sprocket_range": "11–23T",
-    "sprockets_teeth": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      21,
-      23
-    ]
+    "sprockets_teeth": [11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 23]
   }
 }

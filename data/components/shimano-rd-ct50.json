@@ -3,9 +3,7 @@
   "slug": "rd-ct50",
   "name": "Altus rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-ct50"
-  ],
+  "groupset_ids": ["shimano-altus-ct50"],
   "type": "rear-derailleur",
   "model_number": "RD-CT50",
   "weight_g": null,

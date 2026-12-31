@@ -3,9 +3,7 @@
   "slug": "br-m737",
   "name": "Deore XT cantilever brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m737"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m737"],
   "type": "brake-calipers",
   "model_number": "BR-M737",
   "weight_g": 364,

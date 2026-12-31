@@ -3,9 +3,7 @@
   "slug": "ep02-ce10",
   "name": "Centaur shifters pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-centaur-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-centaur-10-speed"],
   "type": "shifters",
   "model_number": "EP02-CE10",
   "weight_g": 399,

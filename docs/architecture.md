@@ -149,15 +149,15 @@ Uploads are private until review; originals are processed in memory and are neve
 
 ## Caching and routing
 
-| Content | Policy |
-| --- | --- |
+| Content                                             | Policy                                                                                                             |
+| --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
 | Catalogue HTML, unversioned assets and search index | `Cache-Control: public, max-age=86400, must-revalidate`; browsers may reuse responses for one day, then revalidate |
-| Catalogue JSON API (`/api/v1/*.json`) | Direct static assets, no Worker execution; same one-day browser policy, ETags and public CORS |
-| Favicon (`/favicon.svg`) | `Cache-Control: public, max-age=86400, must-revalidate`; one day |
-| Hashed JS/CSS and versioned catalogue/search files | Long-lived immutable caching |
-| Approved photo derivatives | Long-lived caching through an R2 custom domain; use new keys when bytes change |
-| Public photo lists | `Cache-Control: no-store` so moderation takes effect immediately; comment lists remain planned |
-| Sessions, private/moderator responses, writes | `Cache-Control: no-store`; no shared caching |
+| Catalogue JSON API (`/api/v1/*.json`)               | Direct static assets, no Worker execution; same one-day browser policy, ETags and public CORS                      |
+| Favicon (`/favicon.svg`)                            | `Cache-Control: public, max-age=86400, must-revalidate`; one day                                                   |
+| Hashed JS/CSS and versioned catalogue/search files  | Long-lived immutable caching                                                                                       |
+| Approved photo derivatives                          | Long-lived caching through an R2 custom domain; use new keys when bytes change                                     |
+| Public photo lists                                  | `Cache-Control: no-store` so moderation takes effect immediately; comment lists remain planned                     |
+| Sessions, private/moderator responses, writes       | `Cache-Control: no-store`; no shared caching                                                                       |
 
 The static-asset `_headers` file owns browser cache headers, including the catalogue JSON API. The favicon and hashed-asset rules detach the inherited `Cache-Control` header before setting their own value, so each response has one cache lifetime. The community Worker sets its own no-store headers.
 
@@ -187,12 +187,12 @@ References: [default CDN cache behaviour](https://developers.cloudflare.com/cach
 
 OpenTofu configuration lives in `infra/opentofu/`, with separate environment inputs and R2 backend keys. GitHub Actions runs the pinned CLI; no external infrastructure-execution service is required. See [the infrastructure guide](../infra/README.md) for setup, credentials, commands, recovery, and the implemented scope.
 
-| Owner | Scope |
-| --- | --- |
-| OpenTofu | D1, application R2 buckets/CORS/lifecycle/public-domain settings, Turnstile, website custom domains, shared zone HTTPS/TLS/HSTS, CAA, imported Google Search Console verification TXT and imported Email Routing DNS/contact rule; future cache/WAF rules |
-| Wrangler + GitHub Actions | Worker definition/code, static assets, bindings, runtime configuration and secret injection |
-| Database migrations | D1 tables, indexes and schema changes |
-| Independent bootstrap | Dedicated private R2 state bucket and its retention/access settings |
+| Owner                     | Scope                                                                                                                                                                                                                                                     |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| OpenTofu                  | D1, application R2 buckets/CORS/lifecycle/public-domain settings, Turnstile, website custom domains, shared zone HTTPS/TLS/HSTS, CAA, imported Google Search Console verification TXT and imported Email Routing DNS/contact rule; future cache/WAF rules |
+| Wrangler + GitHub Actions | Worker definition/code, static assets, bindings, runtime configuration and secret injection                                                                                                                                                               |
+| Database migrations       | D1 tables, indexes and schema changes                                                                                                                                                                                                                     |
+| Independent bootstrap     | Dedicated private R2 state bucket and its retention/access settings                                                                                                                                                                                       |
 
 The state bucket cannot depend on its own state. Create it first, keep it private, and never apply temporary-upload lifecycle rules to it. State uses `state/staging/terraform.tfstate` and `state/production/terraform.tfstate`, with native S3 lockfiles enabled. Both prefixes share a bucket; separate buckets and scoped credentials are needed if stronger environment isolation is required.
 

@@ -3,9 +3,7 @@
   "slug": "rd7-cp9l",
   "name": "Champ Triple rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-champ-triple-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-champ-triple-9-speed"],
   "type": "rear-derailleur",
   "model_number": "RD7-CP9L",
   "weight_g": 263,
