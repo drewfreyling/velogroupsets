@@ -1,0 +1,35 @@
+{
+  "id": "shimano-br-t675",
+  "slug": "br-t675",
+  "name": "Deore LX trekking hydraulic disc-brake caliper",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-lx-t670"],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-T675",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for a qualified front, rear or complete-pair BR-T675 caliper-only reference with pads and mounting bolts. The manufacturer front-800-mm hydraulic-kit figure includes other assemblies and does not establish a caliper-only mass. No lever/hose/rotor deduction is estimated.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=111",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 111 / printed p. 108: BR-T675 post-type two-piston mineral-oil caliper, recommended BL-T675 / SM-RT54 and separate front-800-mm hydraulic-kit weight; not a positioned caliper-only weight"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=111",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 111 / printed p. 108: BR-T675 post-type two-piston mineral-oil caliper, recommended BL-T675 / SM-RT54 and separate front-800-mm hydraulic-kit weight; not a positioned caliper-only weight"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=36",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 36 / printed p. 34: DEORE LX trekking T670 3×10, exact RD-T670-A-SGS, three FD variants, FC-T671 and named shared components; cassette ranges and non-chain-case BB restrictions"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "actuation": "Hydraulic",
+    "mount": "Post mount",
+    "piston_count": 2,
+    "fluid_type": "SHIMANO mineral oil",
+    "includes_lever": false,
+    "includes_hose": false,
+    "includes_rotor": false
+  }
+}

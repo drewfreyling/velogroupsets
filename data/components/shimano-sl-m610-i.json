@@ -1,0 +1,30 @@
+{
+  "id": "shimano-sl-m610-i",
+  "slug": "sl-m610-i",
+  "name": "Deore trekking shifter pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-t610"],
+  "type": "shifters",
+  "model_number": "SL-M610-I",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete left/right SL-M610-I control pair. No band-clamp, individual-side or neighbouring-model figure is transferred to this set.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Line-up_chart_all_v019_en.pdf#page=28",
+      "title": "Shimano 2013–2014 line-up v1.9, dated 13 December 2013, PDF p. 28 / printed p. 26: new Deore T610 trekking 3×10, exact SL-T610 and SL-M610-I controls, three FD variants, RD-T610-SGS, FC-T611 / FC-T521, BBs, rim/disc options, hubs, CS-HG62-10 11–32T, CS-4600 12–28T / 12–30T and CN-HG54"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=37",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 37 / printed p. 35: Deore T610 trekking 3×10, FC-T611 / FC-T521 and optional FC-M610 48/36/26T, exact controls/FD/RD, rim/disc brake and hub options, SM-BB52 / BB-MT500-PA / BB-ES300, CS-HG500-10 11–32T / 11–34T / 12–28T, CN-HG54 and pedals; press-fit BB is excluded for chain-case specifications"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 10,
+    "control_type": "Rapidfire Plus, I-SPEC",
+    "left_model": "SL-M610-IL",
+    "right_model": "SL-M610-IR"
+  }
+}

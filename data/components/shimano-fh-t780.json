@@ -1,0 +1,39 @@
+{
+  "id": "shimano-fh-t780",
+  "slug": "fh-t780",
+  "name": "Deore XT trekking rear freehub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-xt-t8000", "shimano-deore-xt-t780"],
+  "type": "rear-hub",
+  "model_number": "FH-T780",
+  "weight_g": 338,
+  "weight_description": "Manufacturer-listed 338 g for the complete FH-T780 rear-hub reference, explicitly under Average weight, w/o axle, QR nor lockring in the dated 6 February 2018 table, PDF p. 116. This qualifies as a without-skewer reference under the accepted manufacturer hub-heading convention; it does not mean that a physical axle exclusion is only a skewer. The source identifies 135 mm OLD and 32/36-hole options but does not select the weighed drilling. Exact exclusions are preserved without estimating or adding hardware.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=116",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 116 / printed p. 113: exact FH-T780 / T670 / T675 eight-to-ten-speed rear hubs, 135 mm OLD, 32/36-hole options, 338 / 365 / 369 g explicitly under Average weight, w/o axle, QR nor lockring"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=116",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 116 / printed p. 113: exact FH-T780 / T670 / T675 eight-to-ten-speed rear hubs, 135 mm OLD, 32/36-hole options, 338 / 365 / 369 g explicitly under Average weight, w/o axle, QR nor lockring"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=35",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 35 / printed p. 33: new DEORE XT trekking T8000 3×10 controls, crank and derailleur variants; exact rim/disc brake, hub, pedal, chain, BB and cassette options"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_LINE-UP_CAHRT.pdf#page=16",
+      "title": "Shimano 2012 line-up, explicitly updated 1 February 2011, PDF p. 16 / printed p. 14: new DEORE XT trekking T780 3×10 rear/front derailleurs, cranks, rim/disc brakes, hubs and PD-T780; original SL-M780 controls and exact 11–32T / 11–34T MTB and 11–28T road cassette options"
+    }
+  ],
+  "specifications": {
+    "axle_type": "Quick release",
+    "spoke_hole_options": [32, 36],
+    "over_locknut_dimension_mm": 135,
+    "brake_type": "Rim brake",
+    "rear_speeds": 10,
+    "available_rear_speeds": [8, 9, 10],
+    "weight_exclusions": ["Axle", "Quick release", "Lockring"]
+  },
+  "weight_excludes_skewers": true
+}

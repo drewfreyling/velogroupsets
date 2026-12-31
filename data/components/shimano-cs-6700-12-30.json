@@ -3,7 +3,7 @@
   "slug": "cs-6700-12-30",
   "name": "CS-6700 10-speed 12–30T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-ultegra-6700"],
+  "groupset_ids": ["shimano-ultegra-6700", "shimano-deore-lx-t670"],
   "type": "cassette",
   "model_number": "CS-6700",
   "weight_g": 275,
@@ -23,6 +23,10 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=174",
       "title": "Shimano 2025–2026 specifications v3.5, 15 April 2026, PDF page 174 / printed page 171: CS-6700 12–30T 275 g reference and exact sprocket sequence",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=36",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 36 / printed p. 34: DEORE LX trekking T670 3×10, exact RD-T670-A-SGS, three FD variants, FC-T671 and named shared components; cassette ranges and non-chain-case BB restrictions"
     }
   ],
   "specifications": {

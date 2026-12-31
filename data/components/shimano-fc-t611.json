@@ -1,0 +1,37 @@
+{
+  "id": "shimano-fc-t611",
+  "slug": "fc-t611",
+  "name": "Deore trekking triple crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-t610"],
+  "type": "crankset",
+  "model_number": "FC-T611",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for FC-T611 without bottom bracket and with an identified crank length and complete chainring combination. The documented ring combinations are options within one model, not separate component records.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=121",
+    "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 121 / printed p. 115: FC-T611 two-piece and FC-T521 Octalink ten-speed triples, 48/36/26T or 44/32/24T options, 104/64 mm PCD, four arms, 50 mm chainline, 170/175 mm arms and respective 181.7 / 185.8 mm Q-factors; no weights"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=121",
+      "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 121 / printed p. 115: FC-T611 two-piece and FC-T521 Octalink ten-speed triples, 48/36/26T or 44/32/24T options, 104/64 mm PCD, four arms, 50 mm chainline, 170/175 mm arms and respective 181.7 / 185.8 mm Q-factors; no weights"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=37",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 37 / printed p. 35: Deore T610 trekking 3×10, FC-T611 / FC-T521 and optional FC-M610 48/36/26T, exact controls/FD/RD, rim/disc brake and hub options, SM-BB52 / BB-MT500-PA / BB-ES300, CS-HG500-10 11–32T / 11–34T / 12–28T, CN-HG54 and pedals; press-fit BB is excluded for chain-case specifications"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 10,
+    "chainring_count": 3,
+    "bolt_circle_diameters_mm": [104, 64],
+    "chainring_spider_arms": 4,
+    "chainline_mm": 50,
+    "q_factor_mm": 181.7,
+    "available_chainring_combinations": ["48/36/26T", "44/32/24T"],
+    "available_crank_lengths_mm": [170, 175],
+    "bottom_bracket_interface": "Two-piece"
+  }
+}

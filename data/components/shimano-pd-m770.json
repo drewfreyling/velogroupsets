@@ -3,7 +3,7 @@
   "slug": "pd-m770",
   "name": "Deore XT SPD pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-deore-xt-m770"],
+  "groupset_ids": ["shimano-deore-xt-m770", "shimano-deore-xt-t780"],
   "type": "pedals",
   "model_number": "PD-M770",
   "weight_g": 350,
@@ -28,6 +28,10 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2010_SPECIFICATION.pdf#page=143",
       "title": "Shimano 2010 specification handbook, PDF page 143 / printed page 188: exact PD-M770 column, Weight(pair) 350 g",
       "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_LINE-UP_CAHRT.pdf#page=16",
+      "title": "Shimano 2012 line-up, explicitly updated 1 February 2011, PDF p. 16 / printed p. 14: new DEORE XT trekking T780 3×10 rear/front derailleurs, cranks, rim/disc brakes, hubs and PD-T780; original SL-M780 controls and exact 11–32T / 11–34T MTB and 11–28T road cassette options"
     }
   ],
   "specifications": {

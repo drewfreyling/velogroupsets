@@ -3,7 +3,7 @@
   "slug": "pd-m540",
   "name": "SPD pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-slx-m7000"],
+  "groupset_ids": ["shimano-slx-m7000", "shimano-deore-xt-t780", "shimano-deore-lx-t660"],
   "type": "pedals",
   "model_number": "PD-M540",
   "weight_g": 352,
@@ -38,6 +38,14 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=301",
       "title": "Shimano 2025–2026 v3.5 specifications, PDF page 301 (printed page 298): exact pedal model, binding, construction, cleat and dimension rows",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_LINE-UP_CAHRT.pdf#page=16",
+      "title": "Shimano 2012 line-up, explicitly updated 1 February 2011, PDF p. 16 / printed p. 14: new DEORE XT trekking T780 3×10 rear/front derailleurs, cranks, rim/disc brakes, hubs and PD-T780; original SL-M780 controls and exact 11–32T / 11–34T MTB and 11–28T road cassette options"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_LINE-UP_CHART.pdf#page=12",
+      "title": "Shimano 2009 line-up, explicitly updated 10 February 2008, PDF p. 12 / printed p. 11: new DEORE LX T660 nine-speed/27-speed drivetrain, ST/SL/BL-T660, RD-T661-SGS, original FD-T660-3/-6 and FD-T661-3/-6, FC-T661, HB/FH-T660, BR-T660, CS-HG80 11–28T / 11–32T and CN-HG73"
     }
   ],
   "specifications": {

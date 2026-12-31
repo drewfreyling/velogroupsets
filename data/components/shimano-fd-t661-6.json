@@ -1,0 +1,38 @@
+{
+  "id": "shimano-fd-t661-6",
+  "slug": "fd-t661-6",
+  "name": "Deore LX trekking triple clamp front derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-lx-t660"],
+  "type": "front-derailleur",
+  "model_number": "FD-T661-6",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for FD-T661-6 with an identified weighed clamp configuration. The exact model is a down swing triple clamp derailleur for 66–69° chainstay angle, with 50 mm chainline and 22T maximum front chainring difference. Unqualified average figures or another model’s explicitly L-size weight are not transferred; no weighed clamp diameter is selected from availability.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=10",
+    "title": "Shimano 2008–2009 specification handbook, dated 11 February 2008, PDF/printed p. 10: FD-T661-3 / T661-6 nine-speed triple conventional/down-swing clamp derailleurs, dual pull, 50 mm chainline, 44/48T top gear and 22T capacity"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=10",
+      "title": "Shimano 2008–2009 specification handbook, dated 11 February 2008, PDF/printed p. 10: FD-T661-3 / T661-6 nine-speed triple conventional/down-swing clamp derailleurs, dual pull, 50 mm chainline, 44/48T top gear and 22T capacity"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_LINE-UP_CHART.pdf#page=12",
+      "title": "Shimano 2009 line-up, explicitly updated 10 February 2008, PDF p. 12 / printed p. 11: new DEORE LX T660 nine-speed/27-speed drivetrain, ST/SL/BL-T660, RD-T661-SGS, original FD-T660-3/-6 and FD-T661-3/-6, FC-T661, HB/FH-T660, BR-T660, CS-HG80 11–28T / 11–32T and CN-HG73"
+    }
+  ],
+  "specifications": {
+    "mount": "Clamp",
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "maximum_front_difference_teeth": 22,
+    "capacity_teeth": 22,
+    "maximum_chainring_teeth": 48,
+    "chainline_mm": 50,
+    "swing_type": "Down swing",
+    "chainstay_angle_range_degrees": [66, 69],
+    "compatible_chain": "HG 9-speed",
+    "specification_reference_note": "Dual-pull cable routing. Swing type and chainstay-angle range distinguish this model variant."
+  }
+}

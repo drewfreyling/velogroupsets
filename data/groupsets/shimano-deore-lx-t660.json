@@ -1,0 +1,20 @@
+{
+  "id": "shimano-deore-lx-t660",
+  "slug": "deore-lx-t660",
+  "name": "Deore LX",
+  "manufacturer_id": "shimano",
+  "model_number": "T660",
+  "start_year": 2008,
+  "category": "mtb",
+  "generation": "Shimano Trekking triple/9-speed range documented in the factory line-up dated 10 February 2008. Original and later component references retain their distinct model codes and publication dates. Original FD-T660-3 and revised FD-T660A-3 remain separate; later T670/T675 hub options retain their own records.",
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_LINE-UP_CHART.pdf#page=12",
+      "title": "Shimano 2009 line-up, explicitly updated 10 February 2008, PDF p. 12 / printed p. 11: new DEORE LX T660 nine-speed/27-speed drivetrain, ST/SL/BL-T660, RD-T661-SGS, original FD-T660-3/-6 and FD-T661-3/-6, FC-T661, HB/FH-T660, BR-T660, CS-HG80 11–28T / 11–32T and CN-HG73"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=21",
+      "title": "Shimano 2012–2013 line-up v1.7, dated 29 November 2012, PDF p. 21 / printed p. 19: DEORE LX trekking 3×9 with revised FD-T660A-3, later T670/T675 hub options, PD-T400 and named original controls/crank/chain"
+    }
+  ]
+}

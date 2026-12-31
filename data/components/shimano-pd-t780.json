@@ -1,0 +1,38 @@
+{
+  "id": "shimano-pd-t780",
+  "slug": "pd-t780",
+  "name": "Deore XT trekking SPD/Flat pedal pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-xt-t780"],
+  "type": "pedals",
+  "model_number": "PD-T780",
+  "weight_g": 392,
+  "weight_description": "Manufacturer-listed 392 g for the complete PD-T780 left/right SPD/Flat pedal pair under the explicit pair-weight row in the dated 15 September 2015 handbook. The dated 5 December 2014 table agrees on 392 g/pair. Single-sided SPD binding, aluminum body and chromoly axle; SM-SH56 is the supplied cleat model, while cleat/loose-accessory inclusion is not identified by the weight row.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=241",
+    "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 241 / printed p. 235: PD-T780 single-sided SPD/Flat pedal, 392 g explicitly per pair, chromoly axle, aluminum body and SM-SH56 cleats"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=241",
+      "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 241 / printed p. 235: PD-T780 single-sided SPD/Flat pedal, 392 g explicitly per pair, chromoly axle, aluminum body and SM-SH56 cleats"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=19",
+      "title": "Shimano 2012–2013 line-up v1.7, dated 29 November 2012, PDF p. 19 / printed p. 17: DEORE XT trekking 3×10 with later SL-T780 controls, FC-T780 / FC-T781, all three FDs, RD-T780-SGS, CN-HG94 and named equipment"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=105",
+      "title": "Shimano 2014–2015 specifications v2.0, dated 5 December 2014, PDF p. 105 / printed p. 102: earlier PD-T780 392 g explicitly per pair"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "pedal_system": "SPD/Flat",
+    "pedal_binding": "Single sided",
+    "body_material": "Aluminum",
+    "axle_material": "Chromoly steel",
+    "supplied_cleat_model": "SM-SH56",
+    "optional_cleat_models": ["SM-SH51"]
+  }
+}

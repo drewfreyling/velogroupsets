@@ -1,0 +1,34 @@
+{
+  "id": "shimano-br-t4000",
+  "slug": "br-t4000",
+  "name": "Trekking front/rear V-brake pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-alivio-t4000", "shimano-acera-t3000"],
+  "type": "brake-calipers",
+  "model_number": "BR-T4000",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for a complete front/rear BR-T4000 V-brake pair including pads and mounting bolts. An unpositioned catalogue average is not silently doubled or relabelled as a pair. One model record covers front and rear brakes.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=112",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 112 / printed p. 109: BR-T610, BR-T4010 and BR-T4000 V-brakes, 107 mm arms and model-specific cartridge / one-piece shoe equipment; no qualified complete front/rear pair weight"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=112",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 112 / printed p. 109: BR-T610, BR-T4010 and BR-T4000 V-brakes, 107 mm arms and model-specific cartridge / one-piece shoe equipment; no qualified complete front/rear pair weight"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=38",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 38 / printed p. 36: Alivio T4000 trekking 3×9 controls, exact three FD models, RD-T4000, FC-T4060 / FC-T4010, BB options, HB/FH-T4000, rim/disc brakes, CS-HG400-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=39",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 39 / printed p. 37: Acera T3000 trekking 3×9, ST-T3000 / SL-M3000, FD-T3000-TS3/-TS6, RD-T3000, separate square-taper FC-T3010 and Octalink FC-T3010-8, BB-UN26 / BB-ES300, shared T4000 rim brakes, HB/FH-T3000 and HB/FH-M3050, CS-HG300-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "brake_type": "V-brake",
+    "actuation": "Mechanical"
+  }
+}

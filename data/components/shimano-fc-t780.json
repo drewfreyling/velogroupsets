@@ -1,0 +1,42 @@
+{
+  "id": "shimano-fc-t780",
+  "slug": "fc-t780",
+  "name": "Deore XT trekking triple crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-xt-t780"],
+  "type": "crankset",
+  "model_number": "FC-T780",
+  "weight_g": 950,
+  "weight_description": "Manufacturer-listed 950 g for FC-T780, explicitly 175 mm, 48/36/26T and without bottom bracket, in the dated 15 September 2015 table. It supplies 104/64 mm BCD, 50 mm chainline and 175 mm Q-factor. The separately available 170 mm arms do not inherit this weight. The separate FC-T781 code has different documented chain-case compatibility; it is not merged into FC-T780. The optional chain-guard configuration is not selected by the weight row. No BB or guard deduction is estimated.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=121",
+    "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 121 / printed p. 115: FC-T780 950 g and FC-T781 965 g explicitly at 175 mm 48/36/26T without BB; FC-T781 940 g at 44/32/24T; 104/64 mm PCD, 50 mm chainline, 175 / 181.5 mm Q-factors and distinct chain-case compatibility"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=121",
+      "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 121 / printed p. 115: FC-T780 950 g and FC-T781 965 g explicitly at 175 mm 48/36/26T without BB; FC-T781 940 g at 44/32/24T; 104/64 mm PCD, 50 mm chainline, 175 / 181.5 mm Q-factors and distinct chain-case compatibility"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=19",
+      "title": "Shimano 2012–2013 line-up v1.7, dated 29 November 2012, PDF p. 19 / printed p. 17: DEORE XT trekking 3×10 with later SL-T780 controls, FC-T780 / FC-T781, all three FDs, RD-T780-SGS, CN-HG94 and named equipment"
+    }
+  ],
+  "specifications": {
+    "crank_length_mm": 175,
+    "chainrings_teeth": [48, 36, 26],
+    "includes_bottom_bracket": false,
+    "front_speeds": 3,
+    "rear_speeds": 10,
+    "chainring_count": 3,
+    "bolt_circle_diameters_mm": [104, 64],
+    "chainring_spider_arms": 4,
+    "chainline_mm": 50,
+    "q_factor_mm": 175,
+    "available_crank_lengths_mm": [165, 170, 175, 180],
+    "available_chainring_combinations": ["48/36/26T"],
+    "compatible_chain": "HG-X 10-speed",
+    "compatible_bottom_brackets": ["SM-BB70", "SM-BB71-41A"],
+    "specification_reference_note": "FC-T780 is not chain-case compatible; FC-T781 is chain-case compatible, as explicitly distinguished by the factory line-up and specification table."
+  }
+}

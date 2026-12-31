@@ -1,0 +1,35 @@
+{
+  "id": "sram-4-0-pro-2002-3x8-twist-control-pair",
+  "slug": "4-0-pro-2002-3x8-twist-control-pair",
+  "name": "4.0 Pro indexed 3×8 twist-control pair",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-4-0-8-speed"],
+  "type": "shifters",
+  "model_number": "4.0 Pro",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete 4.0 Pro indexed triple-front / eight-speed rear 1:1 twist-control pair. The exact two selected columns in Technical News 2003, released April 2002, both say N/A. The nearby 58 g figure explicitly belongs to the seven-speed rear control, not the eight-speed version or a pair; it is not doubled, transferred or combined with an unknown left weight. The separate micro-adjust front control is not substituted.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/Technical_News_MY03_E.PDF#page=22",
+      "title": "Original SRAM Technical News 2003, released April 2002, PDF p. 22 / printed p. 20: 4.0 Pro indexed triple-front and eight-speed rear 1:1 twist controls, both weights N/A; separate seven-speed rear control is 58 g, 86 mm per control and 22.3 mm clamp"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 8,
+    "control_type": "Twist grip",
+    "shifting": "Indexed",
+    "actuation": "SRAM 1:1 Actuation Ratio (rear)",
+    "release_mechanism": "SRS",
+    "gear_indicator": "Window",
+    "cable_adjuster": "Friction",
+    "handlebar_clamp_diameter_mm": 22.3,
+    "length_mm": 86,
+    "left_model": "4.0 Pro Front / Index (3-speed)",
+    "right_model": "4.0 Pro Rear 1:1 / ESP (8-speed)",
+    "control_assembly": "Complete left/right reference: indexed triple-front control and eight-speed rear control. The published 86 mm length is per control; the optional micro-adjust front and seven-speed rear are different configurations.",
+    "reference_edition": "SRAM Technical News 2003, released April 2002, publication 2008 E"
+  }
+}

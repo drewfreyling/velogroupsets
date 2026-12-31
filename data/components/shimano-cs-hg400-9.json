@@ -3,7 +3,12 @@
   "slug": "cs-hg400-9",
   "name": "Sora cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-sora-r3000", "shimano-alivio-m3100", "shimano-acera-m3000"],
+  "groupset_ids": [
+    "shimano-sora-r3000",
+    "shimano-alivio-m3100",
+    "shimano-acera-m3000",
+    "shimano-alivio-t4000"
+  ],
   "type": "cassette",
   "model_number": "CS-HG400-9",
   "weight_g": null,
@@ -38,6 +43,10 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=31",
       "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 31: Acera nine-speed cassette lineup includes CS-HG400-9",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=38",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 38 / printed p. 36: Alivio T4000 trekking 3×9 controls, exact three FD models, RD-T4000, FC-T4060 / FC-T4010, BB options, HB/FH-T4000, rim/disc brakes, CS-HG400-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
     }
   ],
   "specifications": {

@@ -1,0 +1,31 @@
+{
+  "id": "shimano-bl-t670-b",
+  "slug": "bl-t670-b",
+  "name": "Deore LX trekking V-brake lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-lx-t670"],
+  "type": "brake-levers",
+  "model_number": "BL-T670-B",
+  "weight_g": 211.2,
+  "weight_description": "Manufacturer-listed 211.2 g for the complete BL-T670-B left/right V-brake lever pair in the dated 6 February 2018 handbook, PDF p. 106, under Average weight (pair). This is an explicitly published pair figure, not doubled per-piece mass. The factory trekking reference requires the front brake to use a power modulator; the range chart identifies SM-PM70. Calipers, cables and power modulator are not added to the lever-pair mass.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=106",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 106 / printed p. 103: BL-T780-B / BL-T670-B explicitly 196.6 / 211.2 g per pair, V-brake controls, I-SPEC B and manufacturer requirement for a front-brake power modulator"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=106",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 106 / printed p. 103: BL-T780-B / BL-T670-B explicitly 196.6 / 211.2 g per pair, V-brake controls, I-SPEC B and manufacturer requirement for a front-brake power modulator"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=36",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 36 / printed p. 34: DEORE LX trekking T670 3×10, exact RD-T670-A-SGS, three FD variants, FC-T671 and named shared components; cassette ranges and non-chain-case BB restrictions"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Mechanical",
+    "brake_compatibility": "V-brake",
+    "specification_reference_note": "Manufacturer trekking reference requires a power modulator for the front brake; SM-PM70 is named by the range line-up. I-SPEC B-type control reference."
+  }
+}

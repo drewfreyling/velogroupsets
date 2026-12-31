@@ -1,0 +1,24 @@
+{
+  "id": "shimano-acera-t3000",
+  "slug": "acera-t3000",
+  "name": "Acera",
+  "manufacturer_id": "shimano",
+  "model_number": "T3000",
+  "start_year": 2015,
+  "category": "mtb",
+  "generation": "Shimano Trekking triple/9-speed range documented in a dated manufacturer publication from 2015. Later component and equipment references retain their individual publication dates. The September 2015 handbook already documents the named Acera T3000 components; the June 2016 chart supplies the reviewed inventory. Square-taper FC-T3010 and Octalink FC-T3010-8 are physically different models.",
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=115",
+      "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 115 / printed p. 109: RD-T610-SGS 304 g, ten speeds, SGS, 45T total capacity, 34T maximum / 28T minimum largest sprocket, 11T smallest sprocket and 22T front difference; RD-T4000 and RD-T3000 are nine-speed SGS with the same four limits and unknown weights"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=122",
+      "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 122 / printed p. 116: distinct FC-T3010-8 Octalink and FC-T3010 square-taper nine-speed triples, both 104/64 mm PCD, four arms, 50 mm chainline, 187.3 mm Q-factor, 44/32/22T / 48/36/26T and 165/170/175 mm options; no weights"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=39",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 39 / printed p. 37: Acera T3000 trekking 3×9, ST-T3000 / SL-M3000, FD-T3000-TS3/-TS6, RD-T3000, separate square-taper FC-T3010 and Octalink FC-T3010-8, BB-UN26 / BB-ES300, shared T4000 rim brakes, HB/FH-T3000 and HB/FH-M3050, CS-HG300-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
+    }
+  ]
+}

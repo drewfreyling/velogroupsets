@@ -3,7 +3,7 @@
   "slug": "cs-hg50-10-11-36",
   "name": "Deore 10-speed 11–36T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-deore-m6000"],
+  "groupset_ids": ["shimano-deore-m6000", "shimano-deore-t6000"],
   "type": "cassette",
   "model_number": "CS-HG50-10",
   "weight_g": null,
@@ -23,6 +23,10 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=64",
       "title": "Shimano 2025–2026 specifications v3.5, PDF page 64 (printed page 61): exact cassette gearing, chain, spline and construction columns",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=53",
+      "title": "Shimano 2017–2018 line-up v2.4, dated 7 December 2017, PDF p. 53 / printed p. 51: new Deore T6000 trekking 3×10 with SL-T6000, exact three FD variants, RD-T6000-SGS, FC-T6010, BL-T6000 / BR-M6000 or shared T610 rim brakes/hubs, SM-BB52 / BB-MT500-PA, CS-HG500-10 11–32T / 11–34T and CS-HG50-10 11–36T, CN-HG54 and pedals"
     }
   ],
   "specifications": {

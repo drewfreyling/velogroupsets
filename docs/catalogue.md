@@ -1,5 +1,13 @@
 # Catalogue and UI foundation
 
+The [Deore/Alivio/Acera trekking review](shimano-trekking-deore-alivio-acera.md) adds Deore T610 and T6000, Alivio T4000 and Acera T3000: 49 components, a sourced 304 g RD-T610-SGS weight and 37 memberships across 19 shared records. All four have populated inventories, with sourced derailleur limits, seven crank BCD references, pair controls and explicit unknown weights. Existing fields and schemas are preserved; totals become 382 groupsets and 3,394 components.
+
+The [earlier XT/LX trekking review](shimano-t780-t660.md) adds Deore XT T780 (2011) and Deore LX T660 (2008), 25 components, eight qualified weights and 33 memberships across 26 shared records. It retains nine/ten-speed identities, exact RD limits, 175 mm crankset-only weights, 104/64 mm BCDs and different weighed chain lengths. No schema fields change; totals become 378 groupsets and 3,345 components.
+
+The [XT/LX trekking review](shimano-trekking-xt-lx.md) adds Deore XT T8000 (2016) and Deore LX T670 (2012), 29 components, 20 qualified weights and 20 memberships across 17 shared records. Actual clamp/175 mm crank references, 104/64 mm BCDs, calculated/published shifter pairs and newer dated PD-T8000 weight are retained. Existing fields represent the Trekking ranges under MTB; totals become 376 groupsets and 3,320 components.
+
+The [SRAM decimal-range review](sram-decimal-mtb-ranges.md) adds the missing 4.0 and 5.0 eight-speed MTB ranges, five component records and three qualified weights. The April 2002 availability references, complete 4.0 control pairs and explicit factory PG-850 / former 5.0 cassette association use existing fields. Earlier records and schemas remain unchanged; totals become 374 groupsets and 3,291 components.
+
 The [Alfine review](shimano-alfine.md) adds the missing Shimano mechanical eight-speed (2006 reference) and eleven-speed (2010 reference) ranges, fourteen components, three qualified hub weights and six shared memberships. The existing Road category, generic hub types and single right-hand control exception represent the urban internal-gear systems without schema changes. The catalogue now contains 372 groupsets and 3,286 components.
 
 The [Metrea U5000 review](shimano-metrea.md) adds the missing 2016 Shimano Urban Sport range with thirteen new components, eight qualified weights and five shared memberships. Its H-type and flat-bar 1×11 / 2×11 systems use the existing Road category, control-pair/single exception and schema. The eighteen-reference inventory brings the catalogue to 370 groupsets and 3,272 components.

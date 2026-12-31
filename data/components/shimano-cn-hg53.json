@@ -7,7 +7,9 @@
     "shimano-sora-3400",
     "shimano-deore-m530",
     "shimano-alfine-8-speed",
-    "shimano-alfine-11-speed"
+    "shimano-alfine-11-speed",
+    "shimano-alivio-t4000",
+    "shimano-acera-t3000"
   ],
   "type": "chain",
   "model_number": "CN-HG53",
@@ -46,6 +48,14 @@
     {
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_LINE-UP_CHART.pdf#page=30",
       "title": "Shimano 2011 line-up, explicitly updated 1 February 2010, PDF p. 30 / printed p. 29: new eleven-speed SG-S700 / SL-S700 and eight-speed SG-S501 / SL-S500 paths; shared FC-S500 / FC-S400, BL-S500 / BL-S502, BR-S501, DH-S501, CN-HG53 and PD-A530"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=38",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 38 / printed p. 36: Alivio T4000 trekking 3×9 controls, exact three FD models, RD-T4000, FC-T4060 / FC-T4010, BB options, HB/FH-T4000, rim/disc brakes, CS-HG400-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=39",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 39 / printed p. 37: Acera T3000 trekking 3×9, ST-T3000 / SL-M3000, FD-T3000-TS3/-TS6, RD-T3000, separate square-taper FC-T3010 and Octalink FC-T3010-8, BB-UN26 / BB-ES300, shared T4000 rim brakes, HB/FH-T3000 and HB/FH-M3050, CS-HG300-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
     }
   ],
   "specifications": {

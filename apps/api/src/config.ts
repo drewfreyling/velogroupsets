@@ -36,6 +36,11 @@ export function publicPhotoOrigin(env: Env) {
         : 'https://images.example.test';
   return env.PHOTOS_BASE_URL === expected ? expected : null;
 }
+export function moderatorSubjects(env: Env): string[] {
+  const subjects = (env.MODERATOR_GOOGLE_SUBS || '').split(',').map((value) => value.trim());
+  return subjects.every((subject) => /^[A-Za-z0-9_-]{1,255}$/.test(subject)) ? subjects : [];
+}
+
 export function uploadsReady(env: Env) {
   return (
     signInReady(env) &&
@@ -49,7 +54,7 @@ export function uploadsReady(env: Env) {
       env.IMAGES &&
       env.TURNSTILE_SECRET &&
       env.TURNSTILE_SITE_KEY &&
-      env.MODERATOR_EMAILS?.trim() &&
+      moderatorSubjects(env).length &&
       env.PHOTO_CACHE_PURGE_TOKEN &&
       env.CLOUDFLARE_ZONE_ID,
     )

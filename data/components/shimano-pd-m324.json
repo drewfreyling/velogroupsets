@@ -9,7 +9,14 @@
     "shimano-acera-m3000",
     "shimano-altus-m2000",
     "shimano-acera-m360",
-    "shimano-altus-m310"
+    "shimano-altus-m310",
+    "shimano-deore-lx-t670",
+    "shimano-deore-xt-t780",
+    "shimano-deore-lx-t660",
+    "shimano-deore-t610",
+    "shimano-deore-t6000",
+    "shimano-alivio-t4000",
+    "shimano-acera-t3000"
   ],
   "type": "pedals",
   "model_number": "PD-M324",
@@ -65,6 +72,34 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=37",
       "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 37: Acera/Altus eight/seven-speed pedal lineup: PD-ME700, PD-M520, PD-M505 and PD-M324",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=36",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 36 / printed p. 34: DEORE LX trekking T670 3×10, exact RD-T670-A-SGS, three FD variants, FC-T671 and named shared components; cassette ranges and non-chain-case BB restrictions"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_LINE-UP_CAHRT.pdf#page=16",
+      "title": "Shimano 2012 line-up, explicitly updated 1 February 2011, PDF p. 16 / printed p. 14: new DEORE XT trekking T780 3×10 rear/front derailleurs, cranks, rim/disc brakes, hubs and PD-T780; original SL-M780 controls and exact 11–32T / 11–34T MTB and 11–28T road cassette options"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_LINE-UP_CHART.pdf#page=12",
+      "title": "Shimano 2009 line-up, explicitly updated 10 February 2008, PDF p. 12 / printed p. 11: new DEORE LX T660 nine-speed/27-speed drivetrain, ST/SL/BL-T660, RD-T661-SGS, original FD-T660-3/-6 and FD-T661-3/-6, FC-T661, HB/FH-T660, BR-T660, CS-HG80 11–28T / 11–32T and CN-HG73"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=37",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 37 / printed p. 35: Deore T610 trekking 3×10, FC-T611 / FC-T521 and optional FC-M610 48/36/26T, exact controls/FD/RD, rim/disc brake and hub options, SM-BB52 / BB-MT500-PA / BB-ES300, CS-HG500-10 11–32T / 11–34T / 12–28T, CN-HG54 and pedals; press-fit BB is excluded for chain-case specifications"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=53",
+      "title": "Shimano 2017–2018 line-up v2.4, dated 7 December 2017, PDF p. 53 / printed p. 51: new Deore T6000 trekking 3×10 with SL-T6000, exact three FD variants, RD-T6000-SGS, FC-T6010, BL-T6000 / BR-M6000 or shared T610 rim brakes/hubs, SM-BB52 / BB-MT500-PA, CS-HG500-10 11–32T / 11–34T and CS-HG50-10 11–36T, CN-HG54 and pedals"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=38",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 38 / printed p. 36: Alivio T4000 trekking 3×9 controls, exact three FD models, RD-T4000, FC-T4060 / FC-T4010, BB options, HB/FH-T4000, rim/disc brakes, CS-HG400-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=39",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 39 / printed p. 37: Acera T3000 trekking 3×9, ST-T3000 / SL-M3000, FD-T3000-TS3/-TS6, RD-T3000, separate square-taper FC-T3010 and Octalink FC-T3010-8, BB-UN26 / BB-ES300, shared T4000 rim brakes, HB/FH-T3000 and HB/FH-M3050, CS-HG300-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
     }
   ],
   "specifications": {

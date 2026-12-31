@@ -1,0 +1,31 @@
+{
+  "id": "shimano-bl-t780",
+  "slug": "bl-t780",
+  "name": "Deore XT trekking V-brake lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-xt-t780"],
+  "type": "brake-levers",
+  "model_number": "BL-T780",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete standalone BL-T780 left/right V-brake lever pair. The exact manufacturer specification supplies no qualified pair figure; a later B-suffix lever or integrated ST control weight does not supply it.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=45",
+    "title": "Shimano 2012–2013 specifications v1.8, dated 29 November 2012, PDF p. 45 / printed p. 44: original BL-T780 three-finger V-brake lever, distinct from later BL-T780-B; no qualified complete pair weight"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=45",
+      "title": "Shimano 2012–2013 specifications v1.8, dated 29 November 2012, PDF p. 45 / printed p. 44: original BL-T780 three-finger V-brake lever, distinct from later BL-T780-B; no qualified complete pair weight"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=19",
+      "title": "Shimano 2012–2013 line-up v1.7, dated 29 November 2012, PDF p. 19 / printed p. 17: DEORE XT trekking 3×10 with later SL-T780 controls, FC-T780 / FC-T781, all three FDs, RD-T780-SGS, CN-HG94 and named equipment"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Mechanical",
+    "brake_compatibility": "V-brake",
+    "specification_reference_note": "Factory trekking line-up specifies SM-PM70 front-brake power modulator."
+  }
+}

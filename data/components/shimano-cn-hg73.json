@@ -1,0 +1,29 @@
+{
+  "id": "shimano-cn-hg73",
+  "slug": "cn-hg73",
+  "name": "Deore LX HG 9-speed chain",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-lx-t660"],
+  "type": "chain",
+  "model_number": "CN-HG73",
+  "weight_g": 304,
+  "weight_description": "Manufacturer-listed 304 g for the exact CN-HG73 9-speed chain at 116 links, explicitly printed in the dated 29 November 2012 table. This is the weighed reference length, not an assumed retail length. Joining-link inclusion is not specified by the weight row. No scaling to another link count is performed.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=119",
+    "title": "Shimano 2012–2013 specifications v1.8, dated 29 November 2012, PDF p. 119 / printed p. 118: exact CN-HG94 HG-X ten-speed 273 g at 114 links and CN-HG73 HG nine-speed 304 g at 116 links; both HG73 finish columns use the same 116-link reference"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=119",
+      "title": "Shimano 2012–2013 specifications v1.8, dated 29 November 2012, PDF p. 119 / printed p. 118: exact CN-HG94 HG-X ten-speed 273 g at 114 links and CN-HG73 HG nine-speed 304 g at 116 links; both HG73 finish columns use the same 116-link reference"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_LINE-UP_CHART.pdf#page=12",
+      "title": "Shimano 2009 line-up, explicitly updated 10 February 2008, PDF p. 12 / printed p. 11: new DEORE LX T660 nine-speed/27-speed drivetrain, ST/SL/BL-T660, RD-T661-SGS, original FD-T660-3/-6 and FD-T661-3/-6, FC-T661, HB/FH-T660, BR-T660, CS-HG80 11–28T / 11–32T and CN-HG73"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "link_count": 116
+  }
+}

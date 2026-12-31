@@ -36,17 +36,6 @@ if (!communityEnabled) return Astro.redirect('/catalogue/', 302);
         />
       </label>
       <label class="block">
-        Caption
-        <textarea
-          class="field mt-2"
-          name="caption"
-          maxlength="500"
-          rows="3"
-          required
-          placeholder="What does this photo show?"
-        ></textarea>
-      </label>
-      <label class="block">
         Image description
         <textarea
           class="field mt-2"
@@ -58,7 +47,8 @@ if (!communityEnabled) return Astro.redirect('/catalogue/', 302);
         ></textarea>
       </label>
       <p id="alt-help" class="text-sm text-muted">
-        Describe the visible markings or details for someone who cannot see the photo.
+        Describe the visible markings or details for someone who cannot see the photo. This description
+        becomes public as alternative text when the photo is approved.
       </p>
       <label class="flex items-start gap-3 leading-7">
         <input class="mt-2 size-5 shrink-0" type="checkbox" name="accepted_licence" required />

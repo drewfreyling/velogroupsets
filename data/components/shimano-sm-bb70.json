@@ -3,7 +3,13 @@
   "slug": "sm-bb70",
   "name": "Hollowtech II bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-deore-xt-m770", "shimano-slx-m660"],
+  "groupset_ids": [
+    "shimano-deore-xt-m770",
+    "shimano-slx-m660",
+    "shimano-deore-lx-t670",
+    "shimano-deore-xt-t780",
+    "shimano-deore-lx-t660"
+  ],
   "type": "bottom-bracket",
   "model_number": "SM-BB70",
   "weight_g": 93,
@@ -23,6 +29,26 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=204",
       "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed page 204: SM-BB70 bottom bracket listed with Deore XT FC-M770",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=36",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 36 / printed p. 34: DEORE LX trekking T670 3×10, exact RD-T670-A-SGS, three FD variants, FC-T671 and named shared components; cassette ranges and non-chain-case BB restrictions"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=20",
+      "title": "Shimano 2012–2013 line-up v1.7, explicitly dated 29 November 2012, PDF p. 20 / printed p. 18: DEORE LX trekking 3×10 SL-T670, FC-T671, original RD-T670-SGS, three FD variants, CN-HG74 and named brake/hub/pedal options"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=113",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 113 / printed p. 110: FC-T671 992 g at 175 mm 48/36/26T and 958 g at 44/32/24T, explicitly without BB; 104/64 mm PCD, 50 mm chainline, 181.7 mm Q-factor, SM-BB70 and chain-guard alternatives; earlier FC-T8000 868 g reference"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=121",
+      "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 121 / printed p. 115: FC-T780 950 g and FC-T781 965 g explicitly at 175 mm 48/36/26T without BB; FC-T781 940 g at 44/32/24T; 104/64 mm PCD, 50 mm chainline, 175 / 181.5 mm Q-factors and distinct chain-case compatibility"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=52",
+      "title": "Shimano 2008–2009 specification handbook, dated 11 February 2008, PDF/printed p. 52: FC-T661 nine-speed HOLLOWTECH II crank, 48/36/26T and 44/32/22T options, 104/64 mm PCD and included SM-BB70; no compliant crankset-only weight supplied"
     }
   ],
   "specifications": {

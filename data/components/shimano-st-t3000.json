@@ -1,0 +1,33 @@
+{
+  "id": "shimano-st-t3000",
+  "slug": "st-t3000",
+  "name": "Acera trekking shifting/brake control pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-acera-t3000"],
+  "type": "shifters",
+  "model_number": "ST-T3000",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete left/right ST-T3000 control pair. No band-clamp, individual-side or neighbouring-model figure is transferred to this set.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=107",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 107 / printed p. 104: ST-T4000-R/L and ST-T3000-R/L complete 3×9 TAP FIRE Plus shifting/brake control sets, optical gear display, mechanical V-brake compatibility and unknown weights"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=107",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 107 / printed p. 104: ST-T4000-R/L and ST-T3000-R/L complete 3×9 TAP FIRE Plus shifting/brake control sets, optical gear display, mechanical V-brake compatibility and unknown weights"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=39",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 39 / printed p. 37: Acera T3000 trekking 3×9, ST-T3000 / SL-M3000, FD-T3000-TS3/-TS6, RD-T3000, separate square-taper FC-T3010 and Octalink FC-T3010-8, BB-UN26 / BB-ES300, shared T4000 rim brakes, HB/FH-T3000 and HB/FH-M3050, CS-HG300-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "control_type": "TAP FIRE Plus",
+    "left_model": "ST-T3000-L",
+    "right_model": "ST-T3000-R"
+  }
+}

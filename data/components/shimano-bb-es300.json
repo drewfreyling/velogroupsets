@@ -1,0 +1,36 @@
+{
+  "id": "shimano-bb-es300",
+  "slug": "bb-es300",
+  "name": "Octalink cartridge bottom bracket",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-t610", "shimano-alivio-t4000", "shimano-acera-t3000"],
+  "type": "bottom-bracket",
+  "model_number": "BB-ES300",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for an identified BB-ES300 spindle/shell configuration. The standard model is not merged with separate E, K or AK variants.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=234",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 234 / printed p. 231: BB-ES300 Octalink cartridge model and separate E/K variants; no manufacturer weight"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=234",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 234 / printed p. 231: BB-ES300 Octalink cartridge model and separate E/K variants; no manufacturer weight"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=37",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 37 / printed p. 35: Deore T610 trekking 3×10, FC-T611 / FC-T521 and optional FC-M610 48/36/26T, exact controls/FD/RD, rim/disc brake and hub options, SM-BB52 / BB-MT500-PA / BB-ES300, CS-HG500-10 11–32T / 11–34T / 12–28T, CN-HG54 and pedals; press-fit BB is excluded for chain-case specifications"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=38",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 38 / printed p. 36: Alivio T4000 trekking 3×9 controls, exact three FD models, RD-T4000, FC-T4060 / FC-T4010, BB options, HB/FH-T4000, rim/disc brakes, CS-HG400-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=39",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 39 / printed p. 37: Acera T3000 trekking 3×9, ST-T3000 / SL-M3000, FD-T3000-TS3/-TS6, RD-T3000, separate square-taper FC-T3010 and Octalink FC-T3010-8, BB-UN26 / BB-ES300, shared T4000 rim brakes, HB/FH-T3000 and HB/FH-M3050, CS-HG300-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
+    }
+  ],
+  "specifications": {
+    "spindle_interface": "Octalink"
+  }
+}

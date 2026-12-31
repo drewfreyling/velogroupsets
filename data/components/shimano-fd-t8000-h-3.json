@@ -1,0 +1,44 @@
+{
+  "id": "shimano-fd-t8000-h-3",
+  "slug": "fd-t8000-h-3",
+  "name": "Deore XT trekking triple clamp front derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-xt-t8000"],
+  "type": "front-derailleur",
+  "model_number": "FD-T8000-H-3",
+  "weight_g": 169,
+  "weight_description": "Manufacturer-listed 169 g for FD-T8000-H-3, the L-size 34.9 mm clamp-band weight reference, triple/ten-speed HG-X, down swing and 63–66° chainstay-angle configuration. The weight row explicitly selects the L-size native 34.9 mm band. The recorded clamp diameter identifies that actual weighed reference. The 22T total capacity is maximum front chainring difference; the separate 12T top-to-middle difference is not substituted. The 15 April 2026 figure agrees with the same 6 February 2018 reference.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=93",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 93 / printed p. 90: FD-T8000-H-3 / L-3 / L-6 triple/ten-speed clamp derailleurs: L-size 34.9 mm references 169 / 155 / 155 g, 48T maximum, 22T capacity, 50 mm chainline and distinct swing/chainstay-angle configurations"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=93",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 93 / printed p. 90: FD-T8000-H-3 / L-3 / L-6 triple/ten-speed clamp derailleurs: L-size 34.9 mm references 169 / 155 / 155 g, 48T maximum, 22T capacity, 50 mm chainline and distinct swing/chainstay-angle configurations"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=35",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 35 / printed p. 33: new DEORE XT trekking T8000 3×10 controls, crank and derailleur variants; exact rim/disc brake, hub, pedal, chain, BB and cassette options"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=109",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 109 / printed p. 106: FD-T670-3 / T670-6 / T671-3 triple/ten-speed clamp derailleurs: L-size 34.9 mm references 157 / 157 / 172 g, 44/48T top gear, 22T capacity and 50 mm chainline; earlier T8000 weights agree"
+    }
+  ],
+  "specifications": {
+    "mount": "Clamp",
+    "clamp_diameter_mm": 34.9,
+    "front_speeds": 3,
+    "rear_speeds": 10,
+    "capacity_teeth": 22,
+    "maximum_front_difference_teeth": 22,
+    "maximum_chainring_teeth": 48,
+    "chainline_mm": 50,
+    "chainstay_angle_range_degrees": [63, 66],
+    "swing_type": "Down swing",
+    "specification_reference_note": "Dual-pull cable routing; the 12T applicable top-to-middle difference is separate from 22T total front difference.",
+    "compatible_chain": "HG-X 10-speed",
+    "applicable_top_middle_difference_teeth": 12
+  }
+}

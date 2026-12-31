@@ -1,0 +1,28 @@
+{
+  "id": "shimano-bb-un26",
+  "slug": "bb-un26",
+  "name": "Square-taper cartridge bottom bracket",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-acera-t3000"],
+  "type": "bottom-bracket",
+  "model_number": "BB-UN26",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for BB-UN26 with an identified weighed spindle length. The chart names the square-taper FC-T3010 path; no spindle/shell configuration or related-model weight is assumed.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=78",
+    "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 78 / printed p. 72: BB-UN26 square-taper model and separate E/K variants, spindle/shell choices and unpublished weights"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=78",
+      "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 78 / printed p. 72: BB-UN26 square-taper model and separate E/K variants, spindle/shell choices and unpublished weights"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=39",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 39 / printed p. 37: Acera T3000 trekking 3×9, ST-T3000 / SL-M3000, FD-T3000-TS3/-TS6, RD-T3000, separate square-taper FC-T3010 and Octalink FC-T3010-8, BB-UN26 / BB-ES300, shared T4000 rim brakes, HB/FH-T3000 and HB/FH-M3050, CS-HG300-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
+    }
+  ],
+  "specifications": {
+    "spindle_interface": "Square taper"
+  }
+}

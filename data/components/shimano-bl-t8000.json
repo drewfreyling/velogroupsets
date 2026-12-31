@@ -1,0 +1,31 @@
+{
+  "id": "shimano-bl-t8000",
+  "slug": "bl-t8000",
+  "name": "Deore XT trekking hydraulic brake-lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-xt-t8000"],
+  "type": "brake-levers",
+  "model_number": "BL-T8000",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the standalone left/right BL-T8000 hydraulic lever pair. The manufacturer table does not establish an explicit complete-pair weight; individual lever and complete front-hydraulic-kit figures are not doubled, transferred or reduced to invent that mass.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=90",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 90 / printed p. 87: BL-T8000 hydraulic mineral-oil lever reference, 108 g without an explicitly selected left/right pair weight"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=90",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 90 / printed p. 87: BL-T8000 hydraulic mineral-oil lever reference, 108 g without an explicitly selected left/right pair weight"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=35",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 35 / printed p. 33: new DEORE XT trekking T8000 3×10 controls, crank and derailleur variants; exact rim/disc brake, hub, pedal, chain, BB and cassette options"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Hydraulic",
+    "brake_compatibility": "Hydraulic disc brake",
+    "fluid_type": "SHIMANO mineral oil"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "shimano-cs-hg300-9",
+  "slug": "cs-hg300-9",
+  "name": "Trekking HG cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-acera-t3000"],
+  "type": "cassette",
+  "model_number": "CS-HG300-9",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for CS-HG300-9 with an identified complete tooth range and sprocket count. The named factory gearing options remain distinct from a weighed reference.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=39",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 39 / printed p. 37: Acera T3000 trekking 3×9, ST-T3000 / SL-M3000, FD-T3000-TS3/-TS6, RD-T3000, separate square-taper FC-T3010 and Octalink FC-T3010-8, BB-UN26 / BB-ES300, shared T4000 rim brakes, HB/FH-T3000 and HB/FH-M3050, CS-HG300-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "specification_reference_note": "T3000 chart offers 11–28T, 11–32T or 11–34T."
+  }
+}

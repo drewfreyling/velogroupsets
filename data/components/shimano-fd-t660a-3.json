@@ -1,0 +1,42 @@
+{
+  "id": "shimano-fd-t660a-3",
+  "slug": "fd-t660a-3",
+  "name": "Deore LX trekking triple clamp front derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-lx-t660"],
+  "type": "front-derailleur",
+  "model_number": "FD-T660A-3",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for FD-T660A-3 with an identified weighed clamp configuration. The exact model is a top swing triple clamp derailleur for 63–66° chainstay angle, with 50 mm chainline and 22T maximum front chainring difference. Unqualified average figures or another model’s explicitly L-size weight are not transferred; no weighed clamp diameter is selected from availability.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=10",
+    "title": "Shimano 2012 specifications, dated 1 February 2011, PDF p. 10 / printed p. 9: FD-T660-A3 typesetting of the revised FD-T660A-3 code, distinct from original FD-T660-3; nine speeds, triple, 50 mm chainline, 22T capacity and 48T maximum"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=10",
+      "title": "Shimano 2012 specifications, dated 1 February 2011, PDF p. 10 / printed p. 9: FD-T660-A3 typesetting of the revised FD-T660A-3 code, distinct from original FD-T660-3; nine speeds, triple, 50 mm chainline, 22T capacity and 48T maximum"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_LINE-UP_CHART.pdf#page=12",
+      "title": "Shimano 2009 line-up, explicitly updated 10 February 2008, PDF p. 12 / printed p. 11: new DEORE LX T660 nine-speed/27-speed drivetrain, ST/SL/BL-T660, RD-T661-SGS, original FD-T660-3/-6 and FD-T661-3/-6, FC-T661, HB/FH-T660, BR-T660, CS-HG80 11–28T / 11–32T and CN-HG73"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=21",
+      "title": "Shimano 2012–2013 line-up v1.7, dated 29 November 2012, PDF p. 21 / printed p. 19: DEORE LX trekking 3×9 with revised FD-T660A-3, later T670/T675 hub options, PD-T400 and named original controls/crank/chain"
+    }
+  ],
+  "specifications": {
+    "mount": "Clamp",
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "maximum_front_difference_teeth": 22,
+    "capacity_teeth": 22,
+    "maximum_chainring_teeth": 48,
+    "chainline_mm": 50,
+    "swing_type": "Top swing",
+    "chainstay_angle_range_degrees": [63, 66],
+    "compatible_chain": "HG 9-speed",
+    "specification_reference_note": "The specification typesets the revised A3 code as FD-T660-A3; the later factory line-up prints FD-T660A-3. It is separate from original FD-T660-3. Dual-pull routing."
+  }
+}

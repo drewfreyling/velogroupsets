@@ -1,0 +1,20 @@
+{
+  "id": "shimano-alivio-t4000",
+  "slug": "alivio-t4000",
+  "name": "Alivio",
+  "manufacturer_id": "shimano",
+  "model_number": "T4000",
+  "start_year": 2014,
+  "category": "mtb",
+  "generation": "Shimano Trekking triple/9-speed range documented in a dated manufacturer publication from 2014. Later component and equipment references retain their individual publication dates. Both two-piece and Octalink cranksets, separate or combined controls, and rim/disc alternatives are documented.",
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=34",
+      "title": "Shimano 2014–2015 line-up v1.6, dated 5 September 2014, PDF p. 34 / printed p. 32: Alivio T4000 trekking 3×9, SL-M4000 / ST-T4000, three FD variants, RD-T4000, FC-T4060 / FC-T4010, BB-ES25 / SM-BB52, HB/FH-T4000, rim/disc options, CS-HG400-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=38",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 38 / printed p. 36: Alivio T4000 trekking 3×9 controls, exact three FD models, RD-T4000, FC-T4060 / FC-T4010, BB options, HB/FH-T4000, rim/disc brakes, CS-HG400-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
+    }
+  ]
+}

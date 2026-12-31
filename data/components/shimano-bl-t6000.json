@@ -1,0 +1,30 @@
+{
+  "id": "shimano-bl-t6000",
+  "slug": "bl-t6000",
+  "name": "Deore trekking hydraulic brake-lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-t6000"],
+  "type": "brake-levers",
+  "model_number": "BL-T6000",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for a complete left/right BL-T6000 three-finger hydraulic brake-lever pair. A complete hydraulic system weight is not used as a lever-only figure.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=105",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 105 / printed p. 102: BL-T6000 three-finger hydraulic trekking brake lever, matching BR-M6000 and unknown weight"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=105",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 105 / printed p. 102: BL-T6000 three-finger hydraulic trekking brake lever, matching BR-M6000 and unknown weight"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=53",
+      "title": "Shimano 2017–2018 line-up v2.4, dated 7 December 2017, PDF p. 53 / printed p. 51: new Deore T6000 trekking 3×10 with SL-T6000, exact three FD variants, RD-T6000-SGS, FC-T6010, BL-T6000 / BR-M6000 or shared T610 rim brakes/hubs, SM-BB52 / BB-MT500-PA, CS-HG500-10 11–32T / 11–34T and CS-HG50-10 11–36T, CN-HG54 and pedals"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Hydraulic",
+    "brake_type": "Hydraulic disc"
+  }
+}

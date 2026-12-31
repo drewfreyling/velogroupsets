@@ -1,0 +1,35 @@
+{
+  "id": "sram-4-0-2004-3x8-trigger-control-pair",
+  "slug": "4-0-2004-3x8-trigger-control-pair",
+  "name": "4.0 Uni-Lever indexed 3×8 trigger-control pair",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-4-0-8-speed"],
+  "type": "shifters",
+  "model_number": "4.0",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete 4.0 Uni-Lever indexed triple-front / eight-speed rear 1:1 trigger-control pair. The exact 4.0 columns in New Technical Specifications 2005, released February 2004, explicitly print N/A for both weights. The neighboring Rocket 262 g and Attack 260 g pair figures, and later SX 4 figures, do not belong to this model. Shifter length is also N/A; no neighboring 26 mm dimension is transferred.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY05.pdf#page=26",
+      "title": "Original SRAM New Technical Specifications 2005, publication 2010 E, released February 2004, PDF p. 26 / printed p. 24: new 4.0 Uni-Lever indexed triple-front / eight- or seven-speed rear 1:1 trigger controls; 4.0 weights explicitly N/A, distinct from neighboring Rocket 262 g and Attack 260 g pairs"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 8,
+    "available_rear_speeds": [7, 8],
+    "control_type": "Trigger",
+    "shifting": "Indexed",
+    "actuation": "SRAM 1:1 Actuation Ratio (rear)",
+    "release_mechanism": "Uni-Lever Technology",
+    "gear_indicator": "Window",
+    "cable_adjuster": "Indexing, composite",
+    "handlebar_clamp_diameter_mm": 22.3,
+    "left_model": "4.0 Front / Index (3-speed)",
+    "right_model": "4.0 Rear 1:1 / ESP (8-speed)",
+    "control_assembly": "Complete left/right Uni-Lever reference: indexed triple-front control with the eight-speed rear control. A separately available seven-speed rear is not the selected pair configuration.",
+    "reference_edition": "SRAM New Technical Specifications 2005, released February 2004, publication 2010 E"
+  }
+}

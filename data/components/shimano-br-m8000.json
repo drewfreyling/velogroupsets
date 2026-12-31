@@ -3,7 +3,7 @@
   "slug": "br-m8000",
   "name": "BR-M8000 hydraulic disc-brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-deore-xt-m8000"],
+  "groupset_ids": ["shimano-deore-xt-m8000", "shimano-deore-xt-t8000"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M8000",
   "weight_g": null,
@@ -23,6 +23,10 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=44",
       "title": "Shimano 2025 specifications handbook, PDF p. 44: BR-M8000 caliper and separately labelled complete-kit weights",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=35",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 35 / printed p. 33: new DEORE XT trekking T8000 3×10 controls, crank and derailleur variants; exact rim/disc brake, hub, pedal, chain, BB and cassette options"
     }
   ],
   "specifications": {

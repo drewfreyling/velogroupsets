@@ -15,7 +15,7 @@ import {
   text,
 } from './http.ts';
 import { POLICY_VERSION } from '../../../packages/shared/community.ts';
-import { signInReady } from './config.ts';
+import { moderatorSubjects, signInReady } from './config.ts';
 import { turnstile } from './security.ts';
 import { knownReturnPath } from './catalogue.ts';
 const remoteKeys = createRemoteJWKSet(new URL('https://www.googleapis.com/oauth2/v3/certs'));
@@ -30,18 +30,15 @@ export async function sessionFor(request: Request, env: Env, required = true): P
   const tokenHash = await hash(token);
   const row = await db(env)
     .prepare(
-      'SELECT u.id,u.email,u.display_name,u.role,u.disabled,s.csrf_token,s.created_at FROM sessions s JOIN users u ON u.id=s.user_id WHERE s.token_hash=? AND s.expires_at>? AND u.disabled=0',
+      'SELECT u.id,u.google_sub,u.email,u.display_name,u.role,u.disabled,s.csrf_token,s.created_at FROM sessions s JOIN users u ON u.id=s.user_id WHERE s.token_hash=? AND s.expires_at>? AND s.policy_version=? AND u.disabled=0',
     )
-    .bind(tokenHash, Date.now())
+    .bind(tokenHash, Date.now(), POLICY_VERSION)
     .first();
   if (!row) {
     if (required) throw new HttpError(401, 'Sign in to continue.');
     return null;
   }
-  const allowed = (env.MODERATOR_EMAILS || '')
-    .split(',')
-    .map((email) => email.trim().toLowerCase())
-    .includes(row.email.toLowerCase());
+  const allowed = moderatorSubjects(env).includes(row.google_sub);
   return {
     user: {
       id: row.id,
@@ -165,6 +162,7 @@ export async function verifyGoogleToken(token: string, env: Env, nonce: string, 
     payload.nonce !== nonce ||
     typeof payload.sub !== 'string' ||
     typeof payload.email !== 'string' ||
+    !payload.sub.length ||
     payload.sub.length > 255 ||
     payload.email.length > 254
   )
@@ -212,14 +210,11 @@ export async function finishGoogle(request: Request, env: Env, deps: Dependencie
   if (typeof payload.id_token !== 'string' || payload.id_token.length > 32_000)
     throw new HttpError(401, 'Google sign-in failed.');
   const identity = await verifyGoogleToken(payload.id_token, env, login.nonce, deps.googleKeys || remoteKeys);
-  const moderator = (env.MODERATOR_EMAILS || '')
-    .split(',')
-    .map((e) => e.trim().toLowerCase())
-    .includes(identity.email);
+  const moderator = moderatorSubjects(env).includes(identity.sub);
   const now = Date.now();
-  await db(env)
+  const user = await db(env)
     .prepare(
-      'INSERT INTO users (id,google_sub,email,display_name,role,created_at) VALUES (?,?,?,?,?,?) ON CONFLICT(google_sub) DO UPDATE SET email=excluded.email',
+      'INSERT INTO users (id,google_sub,email,display_name,role,created_at) VALUES (?,?,?,?,?,?) ON CONFLICT(google_sub) DO UPDATE SET email=excluded.email,role=excluded.role RETURNING id,disabled',
     )
     .bind(
       crypto.randomUUID(),
@@ -229,22 +224,17 @@ export async function finishGoogle(request: Request, env: Env, deps: Dependencie
       moderator ? 'moderator' : 'member',
       now,
     )
-    .run();
-  const user = await db(env)
-    .prepare('SELECT id,disabled FROM users WHERE google_sub=?')
-    .bind(identity.sub)
     .first();
   if (!user || user.disabled)
     throw new HttpError(403, 'This account is unavailable. Contact the site operator.');
-  if (moderator) await db(env).prepare("UPDATE users SET role='moderator' WHERE id=?").bind(user.id).run();
   const sessionToken = random(),
     csrf = random();
   await db(env).batch([
     db(env)
       .prepare(
-        'INSERT INTO sessions (token_hash,user_id,csrf_token,created_at,expires_at) VALUES (?,?,?,?,?)',
+        'INSERT INTO sessions (token_hash,user_id,csrf_token,created_at,expires_at,policy_version) VALUES (?,?,?,?,?,?)',
       )
-      .bind(await hash(sessionToken), user.id, csrf, now, now + 30 * 86400_000),
+      .bind(await hash(sessionToken), user.id, csrf, now, now + 30 * 86400_000, POLICY_VERSION),
     db(env)
       .prepare(
         "INSERT INTO consents (id,user_id,action,policy_version,accepted_at) VALUES (?,?,'account',?,?)",

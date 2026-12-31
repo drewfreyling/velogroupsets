@@ -3,7 +3,7 @@
   "slug": "br-m6000",
   "name": "BR-M6000 hydraulic disc-brake caliper",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-deore-m6000"],
+  "groupset_ids": ["shimano-deore-m6000", "shimano-deore-t6000"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M6000",
   "weight_g": null,
@@ -18,6 +18,10 @@
       "url": "https://si.shimano.com/en/pdfs/ev/BR-M6000-4192/EV-BR-M6000-4192F.pdf",
       "title": "BR-M6000 Shimano manufacturer exploded view: model, series and complete assembly",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=53",
+      "title": "Shimano 2017–2018 line-up v2.4, dated 7 December 2017, PDF p. 53 / printed p. 51: new Deore T6000 trekking 3×10 with SL-T6000, exact three FD variants, RD-T6000-SGS, FC-T6010, BL-T6000 / BR-M6000 or shared T610 rim brakes/hubs, SM-BB52 / BB-MT500-PA, CS-HG500-10 11–32T / 11–34T and CS-HG50-10 11–36T, CN-HG54 and pedals"
     }
   ],
   "specifications": {

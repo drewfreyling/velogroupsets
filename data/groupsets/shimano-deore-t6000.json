@@ -1,0 +1,16 @@
+{
+  "id": "shimano-deore-t6000",
+  "slug": "deore-t6000",
+  "name": "Deore",
+  "manufacturer_id": "shimano",
+  "model_number": "T6000",
+  "start_year": 2017,
+  "category": "mtb",
+  "generation": "Shimano Trekking triple/10-speed range documented in a dated manufacturer publication from 2017. Later component and equipment references retain their individual publication dates. The reviewed December 2017 revision, rather than the cover’s original 2016 issue date, establishes this availability reference. The Shadow RD and FD-T6000 models remain distinct from T610.",
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=53",
+      "title": "Shimano 2017–2018 line-up v2.4, dated 7 December 2017, PDF p. 53 / printed p. 51: new Deore T6000 trekking 3×10 with SL-T6000, exact three FD variants, RD-T6000-SGS, FC-T6010, BL-T6000 / BR-M6000 or shared T610 rim brakes/hubs, SM-BB52 / BB-MT500-PA, CS-HG500-10 11–32T / 11–34T and CS-HG50-10 11–36T, CN-HG54 and pedals"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "shimano-bl-t660",
+  "slug": "bl-t660",
+  "name": "Deore LX trekking V-brake lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-lx-t660"],
+  "type": "brake-levers",
+  "model_number": "BL-T660",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete standalone BL-T660 left/right V-brake lever pair. The exact manufacturer specification supplies no qualified pair figure; a later B-suffix lever or integrated ST control weight does not supply it.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=30",
+    "title": "Shimano 2008–2009 specification handbook, dated 11 February 2008, PDF/printed p. 30: exact BL-T660 standalone three-finger V-brake lever and ST-T660 integrated shift/brake alternative; no complete standalone-lever pair weight"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=30",
+      "title": "Shimano 2008–2009 specification handbook, dated 11 February 2008, PDF/printed p. 30: exact BL-T660 standalone three-finger V-brake lever and ST-T660 integrated shift/brake alternative; no complete standalone-lever pair weight"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_LINE-UP_CHART.pdf#page=12",
+      "title": "Shimano 2009 line-up, explicitly updated 10 February 2008, PDF p. 12 / printed p. 11: new DEORE LX T660 nine-speed/27-speed drivetrain, ST/SL/BL-T660, RD-T661-SGS, original FD-T660-3/-6 and FD-T661-3/-6, FC-T661, HB/FH-T660, BR-T660, CS-HG80 11–28T / 11–32T and CN-HG73"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Mechanical",
+    "brake_compatibility": "V-brake",
+    "specification_reference_note": "Factory trekking line-up specifies SM-PM70 front-brake power modulator."
+  }
+}

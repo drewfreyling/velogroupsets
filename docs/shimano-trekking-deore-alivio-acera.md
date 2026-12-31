@@ -1,0 +1,43 @@
+# Shimano Deore, Alivio and Acera trekking ranges
+
+Reviewed on **31 December 2026**. Adds **four missing groupsets**, **49 component records**, **one qualified weight** and **37 memberships across 19 existing components**. The four inventories contain **97 component references** across **68 distinct components**. The catalogue now contains **eight manufacturers, 382 groupsets and 3,394 components**. Existing fields, schemas, IDs and previously recorded component facts are preserved.
+
+## Ranges and dated references
+
+| Range                                                       | Start reference | Inventory | Manufacturer evidence                                                                                                                                                                                                                                                                                                                                                       |
+| ----------------------------------------------------------- | --------------: | --------: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Deore T610](../data/groupsets/shimano-deore-t610.json)     |        **2013** |    **29** | [2013–2014 line-up v1.9, dated 13 December 2013, PDF p. 28 / printed p. 26](https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Line-up_chart_all_v019_en.pdf#page=28); later equipment in the [June 2016 chart, PDF p. 37](https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=37)                                    |
+| [Deore T6000](../data/groupsets/shimano-deore-t6000.json)   |        **2017** |    **21** | [2017–2018 line-up v2.4, dated 7 December 2017, PDF p. 53 / printed p. 51](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=53), marking the T6000 drivetrain as new                                                                                                                                                           |
+| [Alivio T4000](../data/groupsets/shimano-alivio-t4000.json) |        **2014** |    **24** | [2014–2015 line-up v1.6, dated 5 September 2014, PDF p. 34 / printed p. 32](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=34); later equipment in the [June 2016 chart, PDF p. 38](https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=38)                                    |
+| [Acera T3000](../data/groupsets/shimano-acera-t3000.json)   |        **2015** |    **23** | Named Acera T3000 models already appear in the [September 2015 specifications, PDF pp. 115 and 122](https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=115); the [June 2016 chart, PDF p. 39](https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=39) supplies the reviewed inventory |
+
+These are dated availability references, not claims of exact retail launch dates. The T6000 reference uses the reviewed December 2017 revision rather than assigning its contents to the cover’s original September 2016 issue date. Later BB, brake, cassette or pedal references do not imply that every listed part existed at introduction.
+
+Shimano calls these ranges **Trekking**. They use the existing **MTB** category, following the XT/LX trekking records and their mixed-terrain flat-bar drivetrains. The manufacturer’s Trekking description remains explicit; no new category or schema field is introduced.
+
+## Models and specifications
+
+- **Rear derailleurs:** RD-T610-SGS, RD-T6000-SGS, RD-T4000 and RD-T3000. All have sourced SGS cages, speeds and all four required capacity/sprocket/front-difference limits. T6000 is the distinct Shadow design with **47T capacity, 36T largest sprocket, 11T smallest sprocket and 22T front difference**. The other three have **45T, 34T, 11T and 22T** respectively; their minimum largest sprocket is 28T rather than T6000’s 32T. The [2015 table](https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=115) explicitly identifies SGS for T4000/T3000 without adding an invented suffix to either model number. The [April 2026 table](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=92) confirms the continuing models’ limits.
+- **Front derailleurs:** eleven exact swing/angle configurations. Each identifies triple front speeds, nine or ten rear speeds, clamp mounting, 50 mm chainline, 48T maximum chainring, 22T total front difference and the separate 12T top/middle difference. The handbook spells the T6000 models **H3/L3/L6** while the matching line-up writes **H-3/L-3/L-6**; these are the same three references, not six models. No available-clamp-size lists are added.
+- **Cranks:** FC-T611, FC-T521, FC-T6010, FC-T4060, FC-T4010, FC-T3010 and FC-T3010-8. All seven have sourced **104/64 mm BCD**, four-arm spiders, 50 mm chainline, Q-factor, speeds, crank-length options and available ring combinations. Gearing options share one model record. Square-taper FC-T3010 and Octalink FC-T3010-8 remain separate physical models.
+- **Controls:** SL-T610, SL-M610-I, SL-T6000, SL-M4000, ST-T4000 and ST-T3000 are complete left/right pairs. The I-SPEC SL-M610-I pair remains separate from the existing band-clamp SL-M610. The existing SL-M3000 gains Acera trekking membership.
+- **Brakes and hubs:** mechanical and hydraulic lever pairs, one record per rim-brake model, the unpositioned BR-T615 disc caliper, and six exact rim-brake hub models. Hubs retain QR fixing, 32/36-hole options and 100 mm front / 135 mm rear spacing. FH-T610 supports the documented 8–10-speed range; FH-T4000/FH-T3000 list 8/9 speeds.
+- **Shared equipment:** original and later BB/cassette choices, CN-HG54 or CN-HG53, named pedals and existing MTB components follow the actual line-up pages. Compatibility alone does not create a membership. The non-chain-case restriction for applicable press-fit BB choices remains in the source references.
+
+## Weight references
+
+[RD-T610-SGS](../data/components/shimano-rd-t610-sgs.json) gains the manufacturer’s **304 g** figure from the [15 September 2015 table, PDF p. 115](https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=115). The [27 September 2016 edition, PDF p. 108](https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Specifications_v023_en.pdf#page=108), leaves its weight blank. A later omission does not supply a replacement numeric weight. Existing shared-component weights are preserved.
+
+The other **48 new weights remain explicitly unknown**:
+
+- The reviewed tables leave most lower-tier weight cells blank. Figures from neighbouring tiers, similar models or retail listings are not substituted.
+- No crank weight is published without a known weighed length, rings and BB exclusion. The ring combinations describe options, not an assumed weighed configuration.
+- Unknown FD weights do not acquire a clamp size from the available options. Shifter and standalone lever references remain pairs even without known weights.
+- Rim-brake models represent front and rear together; unpositioned averages do not establish complete pair weights with pads and bolts. BR-T615 remains an unpositioned single caliper with unknown weight, separate from its lever, hose and complete systems.
+- Hub weights require the skewer-excluded basis. Available drilling and missing weights do not justify hardware subtractions or a guessed weighed drilling.
+
+## Scope and validation
+
+These are sourced starter inventories, covering the reviewed drivetrain, rim-brake and hub choices plus selected hydraulic equipment and existing named parts. Optional dynamo hubs, several generic hydraulic control/caliper assemblies, rotor diameter variants, power modulators and other accessories are not all included. Absence is not a claim that a manufacturer omitted them.
+
+Validation covers the catalogue schema, relationships and weight rules; all 46 catalogue unit tests; preservation of every earlier fact and schema; a strict committed-input build; generated HTML/API/search/comparison records; manufacturer ordering; and Git-derived component, parent and sitemap modification dates. Browser CI continues to test functionality rather than per-model data snapshots.

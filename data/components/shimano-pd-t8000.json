@@ -1,0 +1,41 @@
+{
+  "id": "shimano-pd-t8000",
+  "slug": "pd-t8000",
+  "name": "Deore XT SPD/Flat pedal pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-xt-t8000"],
+  "type": "pedals",
+  "model_number": "PD-T8000",
+  "weight_g": 433,
+  "weight_description": "Manufacturer-listed 433 g for the complete PD-T8000 left/right SPD/Flat pedal pair, under an explicitly pair-labelled weight row. The newer dated 15 April 2026 publication gives 433 g and supersedes 392 g for the same PD-T8000 pair reference in the older dated 6 February 2018 handbook. Both publications identify the single-sided SPD/Flat assembly with aluminum body, chromoly axle and integrated reflectors; the older figure and its date are retained rather than selecting the lighter number. SM-SH56 is the supplied cleat model; cleat/loose-accessory inclusion is not specified by the pair-weight row.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=302",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 302 / printed p. 299: PD-T8000 SPD/Flat pedal, 433 g explicitly per pair, single-sided SPD, chromoly axle, aluminum body, integrated reflectors and SM-SH56 cleats"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=302",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 302 / printed p. 299: PD-T8000 SPD/Flat pedal, 433 g explicitly per pair, single-sided SPD, chromoly axle, aluminum body, integrated reflectors and SM-SH56 cleats"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=35",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 35 / printed p. 33: new DEORE XT trekking T8000 3×10 controls, crank and derailleur variants; exact rim/disc brake, hub, pedal, chain, BB and cassette options"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=221",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 221 / printed p. 218: PD-T8000 earlier 392 g/pair, PD-T421 418 g/pair and PD-T400 507 g/pair, distinct SPD/Flat and CLICK’R references, actual bindings, body/axle materials and supplied cleats"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "pedal_system": "SPD/Flat",
+    "pedal_binding": "Single sided",
+    "axle_material": "Chromoly steel",
+    "body_material": "Aluminum",
+    "sealed_mechanism": true,
+    "cleat_retention_adjustable": true,
+    "supplied_cleat_model": "SM-SH56",
+    "optional_cleat_models": ["SM-SH51"],
+    "cartridge_axle": true
+  }
+}

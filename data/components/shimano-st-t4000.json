@@ -1,0 +1,33 @@
+{
+  "id": "shimano-st-t4000",
+  "slug": "st-t4000",
+  "name": "Alivio trekking shifting/brake control pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-alivio-t4000"],
+  "type": "shifters",
+  "model_number": "ST-T4000",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete left/right ST-T4000 control pair. No band-clamp, individual-side or neighbouring-model figure is transferred to this set.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=107",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 107 / printed p. 104: ST-T4000-R/L and ST-T3000-R/L complete 3×9 TAP FIRE Plus shifting/brake control sets, optical gear display, mechanical V-brake compatibility and unknown weights"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=107",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 107 / printed p. 104: ST-T4000-R/L and ST-T3000-R/L complete 3×9 TAP FIRE Plus shifting/brake control sets, optical gear display, mechanical V-brake compatibility and unknown weights"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=38",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 38 / printed p. 36: Alivio T4000 trekking 3×9 controls, exact three FD models, RD-T4000, FC-T4060 / FC-T4010, BB options, HB/FH-T4000, rim/disc brakes, CS-HG400-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "control_type": "TAP FIRE Plus",
+    "left_model": "ST-T4000-L",
+    "right_model": "ST-T4000-R"
+  }
+}

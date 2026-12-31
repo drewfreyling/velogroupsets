@@ -1,5 +1,5 @@
 import { Miniflare, convertV4MiniflareOptions } from 'miniflare';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 export async function communityRuntime() {
   const mf = new Miniflare(
     convertV4MiniflareOptions({
@@ -23,7 +23,7 @@ export async function communityRuntime() {
     UPLOADS_ENABLED: 'true',
     CSAM_SCANNING_CONFIRMED: 'true',
     PHOTOS_BASE_URL: 'https://images.example.test',
-    MODERATOR_EMAILS: 'moderator@example.test',
+    MODERATOR_GOOGLE_SUBS: 'approved-sub',
     TURNSTILE_SITE_KEY: 'test-site-key',
     TURNSTILE_SECRET: 'test-secret',
     PHOTO_CACHE_PURGE_TOKEN: 'test-purge-token',
@@ -34,12 +34,17 @@ export async function communityRuntime() {
     EVIDENCE: await mf.getR2Bucket('EVIDENCE'),
     IMAGES: await mf.getImagesBinding('IMAGES'),
   };
-  const sql = readFileSync(new URL('../../db/migrations/0001_community.sql', import.meta.url), 'utf8');
-  // D1 exec does not parse multiline statements in all local runtime versions.
-  for (const statement of sql
-    .split(';')
-    .map((s) => s.trim())
-    .filter(Boolean))
-    await env.COMMUNITY_DB.prepare(statement).run();
+  const migrations = new URL('../../db/migrations/', import.meta.url);
+  for (const name of readdirSync(migrations)
+    .filter((name) => /^\d+.*\.sql$/.test(name))
+    .sort()) {
+    const sql = readFileSync(new URL(name, migrations), 'utf8');
+    // D1 exec does not parse multiline statements in all local runtime versions.
+    for (const statement of sql
+      .split(';')
+      .map((s) => s.trim())
+      .filter(Boolean))
+      await env.COMMUNITY_DB.prepare(statement).run();
+  }
   return { mf, env, close: () => mf.dispose() };
 }

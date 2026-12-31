@@ -3,7 +3,13 @@
   "slug": "bb-mt800",
   "name": "XT / SLX threaded external cups bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-deore-xt-m8000", "shimano-deore-xt-di2-m8050", "shimano-slx-m7000"],
+  "groupset_ids": [
+    "shimano-deore-xt-m8000",
+    "shimano-deore-xt-di2-m8050",
+    "shimano-slx-m7000",
+    "shimano-deore-xt-t8000",
+    "shimano-deore-lx-t670"
+  ],
   "type": "bottom-bracket",
   "model_number": "BB-MT800",
   "weight_g": 83,
@@ -38,6 +44,14 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61",
       "title": "Shimano 2025–2026 specifications, PDF page 61 (printed page 58): exact MTB bottom-bracket models, shell widths and adapter/spacer materials",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=35",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 35 / printed p. 33: new DEORE XT trekking T8000 3×10 controls, crank and derailleur variants; exact rim/disc brake, hub, pedal, chain, BB and cassette options"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=36",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 36 / printed p. 34: DEORE LX trekking T670 3×10, exact RD-T670-A-SGS, three FD variants, FC-T671 and named shared components; cassette ranges and non-chain-case BB restrictions"
     }
   ],
   "specifications": {

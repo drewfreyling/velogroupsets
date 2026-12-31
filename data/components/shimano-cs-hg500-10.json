@@ -3,7 +3,7 @@
   "slug": "cs-hg500-10",
   "name": "HG500 10-speed cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-tiagra-4700", "shimano-deore-m6000"],
+  "groupset_ids": ["shimano-tiagra-4700", "shimano-deore-m6000", "shimano-deore-t610", "shimano-deore-t6000"],
   "type": "cassette",
   "model_number": "CS-HG500-10",
   "weight_g": null,
@@ -33,6 +33,14 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=175",
       "title": "Shimano 2025–2026 specifications v3.5, PDF page 175 (printed page 172): exact cassette gearing, chain, spline and construction columns",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=37",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 37 / printed p. 35: Deore T610 trekking 3×10, FC-T611 / FC-T521 and optional FC-M610 48/36/26T, exact controls/FD/RD, rim/disc brake and hub options, SM-BB52 / BB-MT500-PA / BB-ES300, CS-HG500-10 11–32T / 11–34T / 12–28T, CN-HG54 and pedals; press-fit BB is excluded for chain-case specifications"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=53",
+      "title": "Shimano 2017–2018 line-up v2.4, dated 7 December 2017, PDF p. 53 / printed p. 51: new Deore T6000 trekking 3×10 with SL-T6000, exact three FD variants, RD-T6000-SGS, FC-T6010, BL-T6000 / BR-M6000 or shared T610 rim brakes/hubs, SM-BB52 / BB-MT500-PA, CS-HG500-10 11–32T / 11–34T and CS-HG50-10 11–36T, CN-HG54 and pedals"
     }
   ],
   "specifications": {

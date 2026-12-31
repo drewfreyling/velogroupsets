@@ -1,0 +1,36 @@
+{
+  "id": "shimano-sl-t670",
+  "slug": "sl-t670",
+  "name": "Deore LX trekking 3×10 shifter pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-lx-t670"],
+  "type": "shifters",
+  "model_number": "SL-T670",
+  "weight_g": 260,
+  "weight_description": "Manufacturer-listed 260 g for the complete SL-T670-L / SL-T670-R triple/ten-speed pair. Both exact side columns in the dated 6 February 2018 table explicitly say 260 g/pair; this is one pair total, not 260 g per side.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=103",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 103 / printed p. 100: SL-T670-R/L 3×10 set explicitly 260 g/pair in both side columns; earlier SL-T8000-R 126 g / L 120 g references agree"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=103",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 103 / printed p. 100: SL-T670-R/L 3×10 set explicitly 260 g/pair in both side columns; earlier SL-T8000-R 126 g / L 120 g references agree"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=36",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 36 / printed p. 34: DEORE LX trekking T670 3×10, exact RD-T670-A-SGS, three FD variants, FC-T671 and named shared components; cassette ranges and non-chain-case BB restrictions"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 10,
+    "left_model": "SL-T670-L",
+    "right_model": "SL-T670-R",
+    "control_type": "Rapidfire Plus",
+    "maximum_multiple_rear_shifts": 3,
+    "rear_two_way_release": true,
+    "optical_gear_display": true
+  }
+}

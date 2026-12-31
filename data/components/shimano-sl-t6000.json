@@ -1,0 +1,33 @@
+{
+  "id": "shimano-sl-t6000",
+  "slug": "sl-t6000",
+  "name": "Deore trekking shifter pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-t6000"],
+  "type": "shifters",
+  "model_number": "SL-T6000",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete left/right SL-T6000 control pair. No band-clamp, individual-side or neighbouring-model figure is transferred to this set.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=89",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 89 / printed p. 86: SL-T6000-R ten-speed and SL-T6000-L double/triple Rapidfire Plus controls, 2WAY-RELEASE and optical gear display; side/pair weights unpublished"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=89",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 89 / printed p. 86: SL-T6000-R ten-speed and SL-T6000-L double/triple Rapidfire Plus controls, 2WAY-RELEASE and optical gear display; side/pair weights unpublished"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=53",
+      "title": "Shimano 2017–2018 line-up v2.4, dated 7 December 2017, PDF p. 53 / printed p. 51: new Deore T6000 trekking 3×10 with SL-T6000, exact three FD variants, RD-T6000-SGS, FC-T6010, BL-T6000 / BR-M6000 or shared T610 rim brakes/hubs, SM-BB52 / BB-MT500-PA, CS-HG500-10 11–32T / 11–34T and CS-HG50-10 11–36T, CN-HG54 and pedals"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": [2, 3],
+    "rear_speeds": 10,
+    "control_type": "Rapidfire Plus",
+    "left_model": "SL-T6000-L",
+    "right_model": "SL-T6000-R"
+  }
+}

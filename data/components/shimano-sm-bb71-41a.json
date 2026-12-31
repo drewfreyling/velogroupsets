@@ -8,7 +8,10 @@
     "shimano-deore-xt-m780",
     "shimano-slx-m670",
     "shimano-zee-m640",
-    "shimano-deore-m610"
+    "shimano-deore-m610",
+    "shimano-deore-lx-t670",
+    "shimano-deore-xt-t780",
+    "shimano-deore-t610"
   ],
   "type": "bottom-bracket",
   "model_number": "SM-BB71-41A",
@@ -54,6 +57,18 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61",
       "title": "Shimano 2025–2026 specifications, PDF page 61 (printed page 58): exact MTB bottom-bracket models, shell widths and adapter/spacer materials",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=36",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 36 / printed p. 34: DEORE LX trekking T670 3×10, exact RD-T670-A-SGS, three FD variants, FC-T671 and named shared components; cassette ranges and non-chain-case BB restrictions"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=121",
+      "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 121 / printed p. 115: FC-T780 950 g and FC-T781 965 g explicitly at 175 mm 48/36/26T without BB; FC-T781 940 g at 44/32/24T; 104/64 mm PCD, 50 mm chainline, 175 / 181.5 mm Q-factors and distinct chain-case compatibility"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Line-up_chart_all_v019_en.pdf#page=28",
+      "title": "Shimano 2013–2014 line-up v1.9, dated 13 December 2013, PDF p. 28 / printed p. 26: new Deore T610 trekking 3×10, exact SL-T610 and SL-M610-I controls, three FD variants, RD-T610-SGS, FC-T611 / FC-T521, BBs, rim/disc options, hubs, CS-HG62-10 11–32T, CS-4600 12–28T / 12–30T and CN-HG54"
     }
   ],
   "specifications": {

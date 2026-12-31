@@ -1,0 +1,30 @@
+{
+  "id": "shimano-hb-t660",
+  "slug": "hb-t660",
+  "name": "Deore LX trekking front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-lx-t660"],
+  "type": "front-hub",
+  "model_number": "HB-T660",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for a complete HB-T660 hub with the quick-release skewer explicitly excluded. The reviewed exact-model specification and original range chart establish identity and membership without a compliant numeric hub-only reference; a later T670 hub figure is not transferred.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=67",
+    "title": "Shimano 2008–2009 specification handbook, dated 11 February 2008, PDF/printed p. 67: exact HB-T660 front hub, rim-brake QR reference and drilling/geometry; no qualified without-skewer numeric weight"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=67",
+      "title": "Shimano 2008–2009 specification handbook, dated 11 February 2008, PDF/printed p. 67: exact HB-T660 front hub, rim-brake QR reference and drilling/geometry; no qualified without-skewer numeric weight"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_LINE-UP_CHART.pdf#page=12",
+      "title": "Shimano 2009 line-up, explicitly updated 10 February 2008, PDF p. 12 / printed p. 11: new DEORE LX T660 nine-speed/27-speed drivetrain, ST/SL/BL-T660, RD-T661-SGS, original FD-T660-3/-6 and FD-T661-3/-6, FC-T661, HB/FH-T660, BR-T660, CS-HG80 11–28T / 11–32T and CN-HG73"
+    }
+  ],
+  "specifications": {
+    "axle_type": "Quick release",
+    "brake_type": "Rim brake"
+  },
+  "weight_excludes_skewers": true
+}

@@ -1,6 +1,16 @@
 import type { Context, Dependencies, Env, Session } from './types.ts';
 import { sessionFor } from './auth.ts';
-import { boundedBody, db, HttpError, json, sameOrigin, text, readJson } from './http.ts';
+import {
+  boundedBody,
+  db,
+  HttpError,
+  json,
+  sameOrigin,
+  text,
+  readJson,
+  PUBLIC_PHOTO_CACHE_CONTROL,
+  PUBLIC_COMMUNITY_CACHE_CONTROL,
+} from './http.ts';
 import { componentFor } from './catalogue.ts';
 import { sanitizeImage } from './images.ts';
 import { legalReady, publicPhotoOrigin, uploadsReady } from './config.ts';
@@ -14,12 +24,11 @@ import {
   SITE_DAILY_LIMIT,
   USER_DAILY_LIMIT,
 } from '../../../packages/shared/community.ts';
-const publicFields = 'p.id,p.component_id,p.caption,p.alt_text,p.width,p.height,p.created_at,u.display_name';
+const publicFields = 'p.id,p.component_id,p.alt_text,p.width,p.height,p.created_at,u.display_name';
 export function publicPhoto(row: any) {
   return {
     id: row.id,
     componentId: row.component_id,
-    caption: row.caption,
     alt: row.alt_text,
     width: row.width,
     height: row.height,
@@ -47,20 +56,24 @@ export async function listPhotos(request: Request, env: Env, id: string) {
       throw new HttpError(400, 'Invalid photo cursor.');
     }
   }
-  const query = `SELECT ${publicFields} FROM photos p JOIN users u ON p.user_id=u.id WHERE p.component_id=? AND p.status='approved' ${cursor ? 'AND (p.created_at<? OR (p.created_at=? AND p.id<?))' : ''} ORDER BY p.created_at DESC,p.id DESC LIMIT 25`;
+  const query = `SELECT ${publicFields} FROM photos p JOIN users u ON p.user_id=u.id WHERE p.component_id=? AND p.status='approved' ${cursor ? 'AND (p.created_at,p.id)<(?,?)' : ''} ORDER BY p.created_at DESC,p.id DESC LIMIT 25`;
   const params: any[] = [component.id];
-  if (cursor) params.push(cursor.time, cursor.time, cursor.id);
+  if (cursor) params.push(cursor.time, cursor.id);
   const { results } = await db(env)
     .prepare(query)
     .bind(...params)
     .all();
   const rows = results.slice(0, 24);
   const last = rows.at(-1);
-  return json({
-    photos: rows.map(publicPhoto),
-    nextCursor:
-      results.length > 24 && last ? btoa(JSON.stringify({ time: last.created_at, id: last.id })) : null,
-  });
+  return json(
+    {
+      photos: rows.map(publicPhoto),
+      nextCursor:
+        results.length > 24 && last ? btoa(JSON.stringify({ time: last.created_at, id: last.id })) : null,
+    },
+    200,
+    { 'Cache-Control': PUBLIC_COMMUNITY_CACHE_CONTROL },
+  );
 }
 let activeUploads = 0;
 export async function uploadPhoto(request: Request, env: Env, deps: Dependencies = {}) {
@@ -91,7 +104,6 @@ async function processUpload(request: Request, env: Env, deps: Dependencies, ses
   if (form.get('accepted_licence') !== 'on' || form.get('policy_version') !== POLICY_VERSION)
     throw new HttpError(400, 'Agree to the current upload licence before submitting.');
   const component = componentFor(form.get('component_id'));
-  const caption = text(form.get('caption'), 1, 500, 'a caption');
   const alt = text(form.get('alt_text'), 1, 250, 'an image description');
   const file = form.get('photo');
   if (!(file instanceof File)) throw new HttpError(400, 'Choose a photo.');
@@ -120,11 +132,12 @@ async function processUpload(request: Request, env: Env, deps: Dependencies, ses
   if (reserved.meta.changes !== 1)
     throw new HttpError(429, 'The daily upload limit has been reached. Try another day.');
   const key = `pending/${id}.jpg`;
+  // The D1 schema requires a non-null caption. Only alt text is collected.
   const storage = await db(env)
     .prepare(
-      "INSERT INTO photos (id,user_id,component_id,caption,alt_text,status,pending_key,policy_version,created_at) SELECT ?,?,?,?,?,'processing',?,?,? WHERE (SELECT COUNT(*) FROM photos WHERE status IN ('processing','pending','approved','blocked') OR legal_hold=1)<?",
+      "INSERT INTO photos (id,user_id,component_id,caption,alt_text,status,pending_key,policy_version,created_at) SELECT ?,?,?,'',?,'processing',?,?,? WHERE (SELECT COUNT(*) FROM photos WHERE status IN ('processing','pending','approved','blocked') OR legal_hold=1)<?",
     )
-    .bind(id, session.user.id, component.id, caption, alt, key, POLICY_VERSION, now, MAX_STORED_PHOTOS)
+    .bind(id, session.user.id, component.id, alt, key, POLICY_VERSION, now, MAX_STORED_PHOTOS)
     .run();
   if (storage.meta.changes !== 1)
     throw new HttpError(
@@ -168,8 +181,14 @@ export async function photoFile(
   ctx?: Context,
 ) {
   const viewer = preview ? await sessionFor(request, env) : null;
+  const photoOrigin = preview ? '' : publicPhotoOrigin(env);
+  if (!preview && !photoOrigin) throw new HttpError(404, 'Photo not found.');
   const photo = await db(env)
-    .prepare('SELECT id,user_id,status,pending_key,public_key FROM photos WHERE id=?')
+    .prepare(
+      preview
+        ? 'SELECT user_id,status,pending_key FROM photos WHERE id=?'
+        : "SELECT public_key FROM photos WHERE id=? AND status='approved'",
+    )
     .bind(id)
     .first();
   if (!photo) throw new HttpError(404, 'Photo not found.');
@@ -184,10 +203,11 @@ export async function photoFile(
     if (!object) throw new HttpError(404, 'Preview not available.');
     response = new Response(object.body);
   } else {
-    if (photo.status !== 'approved' || !photo.public_key || !publicPhotoOrigin(env))
-      throw new HttpError(404, 'Photo not found.');
+    if (!photo.public_key) throw new HttpError(404, 'Photo not found.');
     // Fetch through the zone's R2 custom-domain cache, where CSAM scanning runs.
-    response = await (deps.fetcher || fetch)(`${publicPhotoOrigin(env)}/${photo.public_key}`);
+    response = await (deps.fetcher || fetch)(`${photoOrigin}/${photo.public_key}`, {
+      method: request.method,
+    });
     if (!response.ok) {
       if ([403, 451].includes(response.status)) {
         const blocked = db(env)
@@ -212,7 +232,7 @@ export async function photoFile(
     headers: {
       'Content-Type': 'image/jpeg',
       'Content-Disposition': 'inline; filename="component-photo.jpg"',
-      'Cache-Control': 'no-store',
+      'Cache-Control': preview ? 'no-store' : PUBLIC_PHOTO_CACHE_CONTROL,
       'X-Content-Type-Options': 'nosniff',
       'Content-Security-Policy': "default-src 'none'; sandbox",
       'Cross-Origin-Resource-Policy': 'same-origin',
@@ -224,7 +244,7 @@ export async function ownPhotos(request: Request, env: Env) {
   const session = (await sessionFor(request, env))!;
   const { results } = await db(env)
     .prepare(
-      'SELECT id,component_id,caption,alt_text,status,created_at FROM photos WHERE user_id=? ORDER BY created_at DESC,id DESC LIMIT 50',
+      'SELECT id,component_id,alt_text,status,created_at FROM photos WHERE user_id=? ORDER BY created_at DESC,id DESC LIMIT 50',
     )
     .bind(session.user.id)
     .all();
@@ -234,7 +254,6 @@ export async function ownPhotos(request: Request, env: Env) {
       componentModel: componentFor(p.component_id).model,
       componentUrl: componentFor(p.component_id).url,
       componentId: p.component_id,
-      caption: p.caption,
       alt: p.alt_text,
       status: p.status,
       createdAt: p.created_at,
@@ -257,22 +276,24 @@ export async function reportPhoto(request: Request, env: Env, id: string, deps: 
     email = text(body.contact_email, 3, 254, 'a contact email');
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) throw new HttpError(400, 'Enter a valid contact email.');
   }
-  const photo = await db(env)
-    .prepare("SELECT id FROM photos WHERE id=? AND status='approved'")
-    .bind(id)
-    .first();
-  if (!photo) throw new HttpError(404, 'Photo not found.');
   await turnstile(body.turnstile_token, 'report-photo', env, deps);
   const now = Date.now(),
     start = now - (now % 86400_000);
   const result = await db(env)
     .prepare(
-      'INSERT INTO reports (id,photo_id,reason,details,contact_email,created_at) SELECT ?,?,?,?,?,? WHERE (SELECT COUNT(*) FROM reports WHERE photo_id=? AND created_at>=?)<20 AND (SELECT COUNT(*) FROM reports WHERE created_at>=?)<500',
+      "INSERT INTO reports (id,photo_id,reason,details,contact_email,created_at) SELECT ?,?,?,?,?,? WHERE EXISTS (SELECT 1 FROM photos WHERE id=? AND status='approved') AND (SELECT COUNT(*) FROM reports WHERE photo_id=? AND created_at>=?)<20 AND (SELECT COUNT(*) FROM reports WHERE created_at>=?)<500",
     )
-    .bind(crypto.randomUUID(), id, body.reason, details, email, now, id, start, start)
+    .bind(crypto.randomUUID(), id, body.reason, details, email, now, id, id, start, start)
     .run();
-  if (result.meta.changes !== 1)
+  if (result.meta.changes !== 1) {
+    // Distinguish missing/hidden photos from a quota rejection only on the uncommon failure path.
+    const photo = await db(env)
+      .prepare("SELECT id FROM photos WHERE id=? AND status='approved'")
+      .bind(id)
+      .first();
+    if (!photo) throw new HttpError(404, 'Photo not found.');
     throw new HttpError(429, 'The report limit has been reached. Please use the monitored contact email.');
+  }
   return json({ ok: true, message: 'Your report is in the private moderation queue.' }, 201);
 }
 
@@ -280,19 +301,17 @@ export async function removeOwnPhoto(request: Request, env: Env, id: string, dep
   const session = (await sessionFor(request, env))!;
   sameOrigin(request, env, session);
   const photo = await db(env)
-    .prepare('SELECT user_id,pending_key,public_key FROM photos WHERE id=?')
-    .bind(id)
-    .first();
-  if (!photo || photo.user_id !== session.user.id) throw new HttpError(404, 'Photo not found.');
-  await db(env)
-    .prepare("UPDATE photos SET status='removed',reviewed_at=? WHERE id=? AND user_id=?")
+    .prepare(
+      "UPDATE photos SET status='removed',reviewed_at=? WHERE id=? AND user_id=? RETURNING pending_key,public_key",
+    )
     .bind(Date.now(), id, session.user.id)
-    .run();
+    .first();
+  if (!photo) throw new HttpError(404, 'Photo not found.');
   if (photo.pending_key) await env.UPLOADS.delete(photo.pending_key);
   if (photo.public_key) await removePublicCopy(photo.public_key, env, deps);
   return json({
     ok: true,
     message:
-      'Your photo has been removed from public display. A private copy may be retained only where needed for an investigation or legal obligation.',
+      'The site has stopped serving this photo. Browsers can reuse cached photos for up to five minutes. A private copy may remain for an investigation or legal obligation.',
   });
 }

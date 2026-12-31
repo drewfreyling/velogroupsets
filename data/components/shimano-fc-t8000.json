@@ -1,0 +1,46 @@
+{
+  "id": "shimano-fc-t8000",
+  "slug": "fc-t8000",
+  "name": "Deore XT trekking triple crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-xt-t8000"],
+  "type": "crankset",
+  "model_number": "FC-T8000",
+  "weight_g": 868,
+  "weight_description": "Manufacturer-listed 868 g for FC-T8000, explicitly 175 mm, 48/36/26T and without bottom bracket. The 104/64 mm BCD, 50 mm chainline and 176 mm Q-factor describe this actual triple reference. The separately available 170 mm arms are not assigned the 175 mm figure. The 15 April 2026 table agrees with 868 g in the dated 6 February 2018 edition; this exact model is offered with its chain guard. No BB subtraction is estimated.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=96",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 96 / printed p. 93: FC-T8000 868 g explicitly at 175 mm, 48/36/26T, without BB; 104/64 mm PCD, 50 mm chainline, 176 mm Q-factor, chain guard and recommended BB-MT800 / PA"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=96",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 96 / printed p. 93: FC-T8000 868 g explicitly at 175 mm, 48/36/26T, without BB; 104/64 mm PCD, 50 mm chainline, 176 mm Q-factor, chain guard and recommended BB-MT800 / PA"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=35",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 35 / printed p. 33: new DEORE XT trekking T8000 3×10 controls, crank and derailleur variants; exact rim/disc brake, hub, pedal, chain, BB and cassette options"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=113",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 113 / printed p. 110: FC-T671 992 g at 175 mm 48/36/26T and 958 g at 44/32/24T, explicitly without BB; 104/64 mm PCD, 50 mm chainline, 181.7 mm Q-factor, SM-BB70 and chain-guard alternatives; earlier FC-T8000 868 g reference"
+    }
+  ],
+  "specifications": {
+    "crank_length_mm": 175,
+    "chainrings_teeth": [48, 36, 26],
+    "includes_bottom_bracket": false,
+    "front_speeds": 3,
+    "rear_speeds": 10,
+    "chainring_count": 3,
+    "bolt_circle_diameters_mm": [104, 64],
+    "chainring_spider_arms": 4,
+    "chainline_mm": 50,
+    "q_factor_mm": 176,
+    "available_crank_lengths_mm": [170, 175],
+    "available_chainring_combinations": ["48/36/26T"],
+    "compatible_bottom_brackets": ["BB-MT800", "BB-MT800-PA"],
+    "compatible_chain": "HG-X 10-speed",
+    "includes_chain_guard": true
+  }
+}
