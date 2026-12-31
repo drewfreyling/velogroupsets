@@ -18,6 +18,27 @@ Google sign-in, component photo submissions, public galleries, owner removal, an
 
 The source-code licence does **not** apply to user photos. The upload licence is limited to operating the service. See the website’s [Terms of Service](../apps/web/src/pages/policies/terms.astro), [Privacy Policy](../apps/web/src/pages/policies/privacy.astro), [Community Guidelines](../apps/web/src/pages/policies/community.astro) and [Copyright and Takedown Policy](../apps/web/src/pages/policies/copyright.astro). Material policy changes require a new `POLICY_VERSION` in [the shared constants](../packages/shared/community.ts).
 
+## Policy releases, appeals and retention
+
+Version `2026-12-31-v2` updates the retention schedule, appeals and cache wording. Apply migration `0004_session_policy_version.sql` before deploying the Worker. The staging workflow applies migrations. No prior consent is rewritten. Sessions with a missing or outdated version cannot authenticate, including moderator sessions. Verify the new version on all four pages and in the sign-in and upload forms. Sign in again and check moderator access. For future material revisions, use a new `YYYY-MM-DD-vN` value, document changes here and retain the release commit so earlier wording can be retrieved.
+
+### Handling an appeal
+
+Check the monitored mailbox daily for “Moderation appeal” and similar requests. Accept email without a signed-in account, including after suspension. Record the date, case reference, original decision and requested change privately. Aim to acknowledge within seven days and answer within 30 days of receipt. Accept late requests. Prioritise urgent safety or legal deadlines. Verify identity proportionately before discussing private information.
+
+Review the reasons and supporting information, using a different moderator where available. Record the outcome and reasons. Explain any delay and reply without disclosing reporter identities or private moderation notes. Keep restrictions in place during review. A successful appeal does not recover a deleted file. If appropriate, invite a new submission and review it normally.
+
+### Manual retention schedule
+
+Before rollout, assign an operator and maintain a private register of closure dates, holds and due dates. Review it weekly. Check the monitored mailbox as well as D1 and R2. Do not copy case material into GitHub.
+
+- Within 30 days of account closure, delete or anonymise account identifiers. Revoke sessions and address published contributions first.
+- Within 90 days of rejection, expiry or removal, delete or anonymise submission details. A rejected image is normally deleted at rejection. Do not retain the image for the appeal window.
+- Retire consent records within 12 months after account closure or photo removal, whichever applies last. Retire reports, reporter contacts, moderation and appeal records within 12 months of final decision or case closure, whichever is later.
+- Limit exceptions to records needed for a dispute, safety investigation or legal obligation. Document the basis and review each hold at least every 90 days. Release it when no longer needed. Check linked records before deleting or anonymising data and record completion without retaining unnecessary personal details.
+
+These are operator tasks. Scheduled cleanup handles expired sessions and sign-in requests, upload attempts older than two days, temporary images and cleanup retries. It does not delete closed accounts, consent history or case files.
+
 ## Finish the external setup
 
 ### Operator and a monitored contact address

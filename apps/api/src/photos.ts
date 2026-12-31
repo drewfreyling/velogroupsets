@@ -312,6 +312,6 @@ export async function removeOwnPhoto(request: Request, env: Env, id: string, dep
   return json({
     ok: true,
     message:
-      'Your photo has been removed from public display. A private copy may be retained only where needed for an investigation or legal obligation.',
+      'The site has stopped serving this photo. Browsers can reuse cached photos for up to five minutes. A private copy may remain for an investigation or legal obligation.',
   });
 }
