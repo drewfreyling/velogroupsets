@@ -9,8 +9,8 @@ if (!communityEnabled) return Astro.redirect('/catalogue/', 302);
   <div class="wrap max-w-5xl py-12">
     <h1 class="text-4xl font-semibold">Review photos and reports</h1>
     <p class="mt-4 leading-7 text-muted">
-      Moderator access is required. Review captions, image descriptions and permissions before approving a
-      photo. For suspected illegal material, follow the{' '}
+      Moderator access is required. Review photos and permissions before approving a photo. For suspected
+      illegal material, follow the{' '}
       <ExternalLink
         class="text-link"
         href="https://github.com/drewfreyling/velogroupsets/blob/main/docs/photo-uploads.md"
@@ -66,9 +66,8 @@ if (!communityEnabled) return Astro.redirect('/catalogue/', 302);
       for (const photo of result.photos) {
         const article = element('article', 'panel space-y-4 p-5');
         article.append(
-          element('h3', 'text-lg font-semibold', photo.caption),
+          element('h3', 'text-lg font-semibold', photo.componentModel),
           element('p', 'text-sm text-muted', `${photo.display_name} · ${photo.status}`),
-          element('p', 'text-sm', `Image description: ${photo.alt_text}`),
         );
         if (photo.previewUrl) {
           const img = document.createElement('img');

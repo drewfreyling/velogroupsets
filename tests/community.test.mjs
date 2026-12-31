@@ -138,7 +138,6 @@ function uploadForm({
 } = {}) {
   const form = new FormData();
   form.set('component_id', component);
-  form.set('caption', 'Synthetic bicycle-component test photo');
   form.set('alt_text', 'A solid teal rectangle used only for automated tests.');
   form.set('accepted_licence', licence);
   form.set('policy_version', version);
@@ -195,6 +194,12 @@ test('uploads require authentication, origin, CSRF, current licence and a known 
     403,
   );
   assert.equal((await upload({ licence: 'off' })).status, 400);
+  for (const description of [null, '   ', 'x'.repeat(251)]) {
+    const body = uploadForm();
+    if (description === null) body.delete('alt_text');
+    else body.set('alt_text', description);
+    assert.equal((await call('/api/uploads', { method: 'POST', as: owner, body })).status, 400);
+  }
   assert.equal((await upload({ version: 'old-policy' })).status, 400);
   assert.equal((await upload({ component: 'invented-component' })).status, 404);
   assert.equal((await upload({ token: 'wrong-host' })).status, 400);
@@ -571,6 +576,7 @@ test('component aliases resolve to the pair and public pagination never exposes 
       .run();
   const first = await (await call('/api/components/shimano-st-r7000-l/photos')).json();
   assert.equal(first.photos.length, 24);
+  assert.ok(first.photos.every((photo) => !('caption' in photo)));
   assert.ok(first.nextCursor);
   const second = await (
     await call('/api/components/shimano-st-r7000/photos?cursor=' + encodeURIComponent(first.nextCursor))
