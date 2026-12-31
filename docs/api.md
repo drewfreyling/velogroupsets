@@ -83,6 +83,8 @@ The runtime Cache API used by the former query implementation did not eliminate 
 
 Community accounts, uploads, reports and moderation remain separate, authenticated where needed, and no-store. They still use the Worker and their provisioned storage. Never enable a broad cache rule covering them.
 
+Public community galleries/configuration have one-minute browser freshness, and approved photos have five minutes. Fresh browser hits avoid the Worker; network image requests still check approval in D1 and fetch through the scanned CDN. See the [community caching and database audit](community-database.md) for removal delays and query details.
+
 References checked on 10 November 2026: [static assets billing](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/), [asset-first routing](https://developers.cloudflare.com/workers/static-assets/routing/worker-script/) and [Workers Cache billing](https://developers.cloudflare.com/workers/cache/).
 
 ## Maintaining and verifying the API

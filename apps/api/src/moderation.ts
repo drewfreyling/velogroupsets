@@ -1,7 +1,16 @@
 import type { Dependencies, Env } from './types.ts';
 import { componentFor } from './catalogue.ts';
 import { requireModerator } from './auth.ts';
-import { boundedBody, db, HttpError, json, readJson, sameOrigin, text } from './http.ts';
+import {
+  boundedBody,
+  db,
+  HttpError,
+  json,
+  readJson,
+  sameOrigin,
+  text,
+  PUBLIC_PHOTO_CACHE_CONTROL,
+} from './http.ts';
 import { publicPhotoOrigin, uploadsReady } from './config.ts';
 import { purgePhoto } from './security.ts';
 import { MAX_OUTPUT_BYTES } from '../../../packages/shared/community.ts';
@@ -22,16 +31,14 @@ async function event(
 }
 export async function moderationQueue(request: Request, env: Env) {
   await requireModerator(request, env);
-  const { results: photos } = await db(env)
-    .prepare(
-      "SELECT p.id,p.user_id,p.component_id,p.alt_text,p.status,p.created_at,p.review_reason,p.legal_hold,u.display_name FROM photos p JOIN users u ON u.id=p.user_id WHERE p.status IN ('pending','blocked') ORDER BY p.created_at LIMIT 50",
-    )
-    .all();
-  const { results: reports } = await db(env)
-    .prepare(
+  const [{ results: photos }, { results: reports }] = await db(env).batch([
+    db(env).prepare(
+      "SELECT p.id,p.user_id,p.component_id,p.alt_text,p.status,p.created_at,p.review_reason,p.legal_hold,u.display_name FROM photos p JOIN users u ON u.id=p.user_id WHERE p.status IN ('pending','blocked') ORDER BY p.created_at,p.id LIMIT 50",
+    ),
+    db(env).prepare(
       'SELECT id,photo_id,reason,details,contact_email,created_at FROM reports WHERE resolved_at IS NULL ORDER BY created_at LIMIT 50',
-    )
-    .all();
+    ),
+  ]);
   return json({
     photos: photos.map((p: any) => ({
       ...p,
@@ -52,7 +59,10 @@ export async function moderatePhoto(
   sameOrigin(request, env, session);
   const body = await readJson(request);
   const reason = text(body.reason, 5, 1000, 'a moderation reason');
-  const photo = await db(env).prepare('SELECT * FROM photos WHERE id=?').bind(id).first();
+  const photo = await db(env)
+    .prepare('SELECT id,user_id,status,pending_key,public_key,evidence_key FROM photos WHERE id=?')
+    .bind(id)
+    .first();
   if (!photo) throw new HttpError(404, 'Photo not found.');
   if (action === 'approve') {
     if (!uploadsReady(env)) throw new HttpError(503, 'Photo publication is not configured.');
@@ -75,7 +85,7 @@ export async function moderatePhoto(
       const object = await env.UPLOADS.get(photo.pending_key);
       if (!object) throw new HttpError(410, 'The pending photo has expired.');
       await env.PHOTOS.put(publicKey, object.body, {
-        httpMetadata: { contentType: 'image/jpeg', cacheControl: 'public, max-age=300, must-revalidate' },
+        httpMetadata: { contentType: 'image/jpeg', cacheControl: PUBLIC_PHOTO_CACHE_CONTROL },
       });
       const primed = await (deps.fetcher || fetch)(`${publicPhotoOrigin(env)}/${publicKey}`);
       const primedOk = primed.ok && primed.headers.get('Content-Type')?.split(';')[0] === 'image/jpeg';
@@ -128,16 +138,14 @@ export async function moderatePhoto(
     if (!env.EVIDENCE) throw new HttpError(503, 'Private evidence preservation is unavailable.');
     const proposed = photo.evidence_key || `cases/${id}/${crypto.randomUUID()}.jpg`;
     // Reserve one key and hide first; concurrent holds cannot create untracked copies.
-    await db(env)
+    const reserved = await db(env)
       .prepare(
-        "UPDATE photos SET evidence_key=COALESCE(evidence_key,?),legal_hold=1,status='blocked',review_reason=? WHERE id=?",
+        "UPDATE photos SET evidence_key=COALESCE(evidence_key,?),legal_hold=1,status='blocked',review_reason=? WHERE id=? RETURNING evidence_key",
       )
       .bind(proposed, reason, id)
-      .run();
-    const { evidence_key: key } = await db(env)
-      .prepare('SELECT evidence_key FROM photos WHERE id=?')
-      .bind(id)
       .first();
+    if (!reserved) throw new HttpError(404, 'Photo not found.');
+    const key = reserved.evidence_key;
     if (!(await env.EVIDENCE.head(key))) {
       const source =
         (photo.public_key ? await env.PHOTOS.get(photo.public_key) : null) ||
@@ -170,7 +178,7 @@ export async function moderatePhoto(
   if (action === 'reject' && !['pending', 'rejected'].includes(photo.status))
     throw new HttpError(409, 'Only pending photos can be rejected.');
   const status = action === 'reject' ? 'rejected' : 'removed';
-  // Hide first. File requests always check D1, so cached CDN bytes cannot bypass removal.
+  // Hide first: new network requests check D1. Browser copies expire within the public-photo TTL.
   await db(env)
     .prepare('UPDATE photos SET status=?,review_reason=?,reviewed_by=?,reviewed_at=? WHERE id=?')
     .bind(status, reason, session.user.id, Date.now(), id)
@@ -211,6 +219,9 @@ export async function removePublicCopy(key: string, env: Env, deps: Dependencies
     .prepare('INSERT OR IGNORE INTO photo_cleanup (object_key,created_at) VALUES (?,?)')
     .bind(key, Date.now())
     .run();
+  await removeQueuedPublicCopy(key, env, deps);
+}
+async function removeQueuedPublicCopy(key: string, env: Env, deps: Dependencies) {
   await env.PHOTOS.delete(key);
   await purgePhoto(key, env, deps);
   await db(env).prepare('DELETE FROM photo_cleanup WHERE object_key=?').bind(key).run();
@@ -220,7 +231,7 @@ export async function cleanup(env: Env, deps: Dependencies = {}) {
   const now = Date.now();
   const { results: stale } = await db(env)
     .prepare(
-      "SELECT id,public_key,pending_key FROM photos WHERE status='processing' AND COALESCE(reviewed_at,created_at)<? LIMIT 10",
+      "SELECT id,public_key,pending_key FROM photos WHERE status='processing' AND COALESCE(reviewed_at,created_at)<? ORDER BY COALESCE(reviewed_at,created_at),id LIMIT 10",
     )
     .bind(now - 3600_000)
     .all();
@@ -238,22 +249,25 @@ export async function cleanup(env: Env, deps: Dependencies = {}) {
         .run();
   }
   const { results: orphans } = await db(env)
-    .prepare('SELECT object_key FROM photo_cleanup WHERE created_at<? ORDER BY created_at LIMIT 10')
+    .prepare(
+      "SELECT c.object_key,p.public_key AS active_key FROM photo_cleanup c LEFT JOIN photos p ON p.public_key=c.object_key AND p.status='approved' WHERE c.created_at<? ORDER BY c.created_at LIMIT 10",
+    )
     .bind(now - 900_000)
     .all();
   for (const object of orphans) {
-    const active = await db(env)
-      .prepare("SELECT id FROM photos WHERE public_key=? AND status='approved'")
-      .bind(object.object_key)
-      .first();
-    if (active)
-      await db(env).prepare('DELETE FROM photo_cleanup WHERE object_key=?').bind(object.object_key).run();
-    else await removePublicCopy(object.object_key, env, deps).catch(() => {});
+    if (object.active_key)
+      await db(env)
+        .prepare(
+          "DELETE FROM photo_cleanup WHERE object_key=? AND EXISTS (SELECT 1 FROM photos WHERE public_key=? AND status='approved')",
+        )
+        .bind(object.object_key, object.object_key)
+        .run();
+    else await removeQueuedPublicCopy(object.object_key, env, deps).catch(() => {});
   }
   // Bounded work per invocation. Never expire preserved evidence or incident records.
   const { results } = await db(env)
     .prepare(
-      "SELECT id,pending_key FROM photos WHERE status IN ('pending','failed','processing') AND legal_hold=0 AND created_at<? ORDER BY created_at LIMIT 50",
+      "SELECT id,pending_key FROM photos WHERE status IN ('pending','failed','processing') AND legal_hold=0 AND created_at<? ORDER BY created_at,id LIMIT 50",
     )
     .bind(now - 7 * 86400_000)
     .all();

@@ -66,6 +66,38 @@ test('community photos align with the model on desktop and follow details on mob
   }
 });
 
+test('gallery reads allow HTTP caching while account requests bypass it', async ({ page }) => {
+  await page.addInitScript(() => {
+    window.communityFetches = [];
+    const original = window.fetch;
+    window.fetch = (input, options) => {
+      window.communityFetches.push({
+        path: new URL(typeof input === 'string' ? input : input.url, location.href).pathname,
+        cache: options?.cache,
+      });
+      return original(input, options);
+    };
+  });
+  await mockCommunity(page);
+  await page.route('**/api/components/*/photos*', (route) =>
+    route.fulfill({ json: { photos: [], nextCursor: null } }),
+  );
+  await page.goto('/components/shimano/rd-r7000-gs/');
+  for (const path of [`/api/components/${component}/photos`, '/api/community/config']) {
+    await expect
+      .poll(() =>
+        page.evaluate((path) => window.communityFetches.find((entry) => entry.path === path)?.cache, path),
+      )
+      .toBe('default');
+  }
+  await page.goto('/account/');
+  await expect
+    .poll(() =>
+      page.evaluate(() => window.communityFetches.find((entry) => entry.path === '/api/session')?.cache),
+    )
+    .toBe('no-store');
+});
+
 test('async Turnstile loading waits for its provider callback before enabling sign-in', async ({ page }) => {
   const errors = [];
   page.on('pageerror', (error) => errors.push(error.message));

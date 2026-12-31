@@ -42,6 +42,7 @@ const { componentId } = Astro.props;
       try {
         const result = await api(
           `/api/components/${id}/photos${cursor ? '?cursor=' + encodeURIComponent(cursor) : ''}`,
+          { cache: 'default' },
         );
         for (const photo of result.photos) {
           const figure = element('figure', 'space-y-3');
@@ -73,7 +74,7 @@ const { componentId } = Astro.props;
     }
     more.addEventListener('click', load);
     void load();
-    api('/api/community/config')
+    api('/api/community/config', { cache: 'default' })
       .then((config) => {
         if (config.uploadsAvailable) gallery.querySelector<HTMLElement>('[data-add-photo]')!.hidden = false;
         else

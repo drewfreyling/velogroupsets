@@ -1,4 +1,7 @@
 import type { Env, Session } from './types.ts';
+// Browser freshness only: network photo requests still check current approval and the scanned CDN.
+export const PUBLIC_PHOTO_CACHE_CONTROL = 'public, max-age=300, must-revalidate';
+export const PUBLIC_COMMUNITY_CACHE_CONTROL = 'public, max-age=60, must-revalidate';
 export class HttpError extends Error {
   status: number;
   constructor(status: number, message: string) {

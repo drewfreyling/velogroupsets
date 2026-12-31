@@ -140,30 +140,30 @@ sequenceDiagram
     Browser->>API: Read approved metadata and image
     API->>DB: Check current approval before image delivery
     API->>Public: Fetch through cache with CSAM matching enabled
-    API-->>Browser: Approved JPEG, no-store
+    API-->>Browser: Approved JPEG, max-age=300
 ```
 
 CSAM enrolment and its verified notification email are operator setup steps. Hash matching is not a prepublication clean verdict or a complete safety classifier. Human review, a monitored takedown address and private report handling remain required. Public delivery never falls back to private/original R2 data when the CDN blocks an image.
 
-Uploads are private until review; originals are processed in memory and are never stored. The prior signed-URL proposal is superseded by bounded Worker uploads, avoiding reusable client PUT capabilities and strict-ingress-size gaps. Evidence holds use a separate private bucket without the temporary bucket’s expiry. Owner/moderator removal blocks site image delivery first, then deletes public storage and purges the cache, with a persistent retry/reconciliation queue. See [the photo guide](photo-uploads.md) for format limits, retention, evidence handling and incident procedures.
+Uploads are private until review; originals are processed in memory and are never stored. The prior signed-URL proposal is superseded by bounded Worker uploads, avoiding reusable client PUT capabilities and strict-ingress-size gaps. Evidence holds use a separate private bucket without the temporary bucket’s expiry. Owner/moderator removal blocks new network image delivery first, then deletes public storage and purges the CDN cache, with a persistent retry/reconciliation queue. Already cached browser images expire within five minutes. See [the photo guide](photo-uploads.md) for format limits, retention, evidence handling and incident procedures.
 
 ## Caching and routing
 
-| Content                                             | Policy                                                                                                             |
-| --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| Catalogue HTML, unversioned assets and search index | `Cache-Control: public, max-age=86400, must-revalidate`; browsers may reuse responses for one day, then revalidate |
-| Catalogue JSON API (`/api/v1/*.json`)               | Direct static assets, no Worker execution; same one-day browser policy, ETags and public CORS                      |
-| Favicon (`/favicon.svg`)                            | `Cache-Control: public, max-age=86400, must-revalidate`; one day                                                   |
-| Hashed JS/CSS and versioned catalogue/search files  | Long-lived immutable caching                                                                                       |
-| Approved photo derivatives                          | Long-lived caching through an R2 custom domain; use new keys when bytes change                                     |
-| Public photo lists                                  | `Cache-Control: no-store` so moderation takes effect immediately; comment lists remain planned                     |
-| Sessions, private/moderator responses, writes       | `Cache-Control: no-store`; no shared caching                                                                       |
+| Content                                               | Policy                                                                                                                |
+| ----------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| Catalogue HTML, unversioned assets and search index   | `Cache-Control: public, max-age=86400, must-revalidate`; browsers may reuse responses for one day, then revalidate    |
+| Catalogue JSON API (`/api/v1/*.json`)                 | Direct static assets, no Worker execution; same one-day browser policy, ETags and public CORS                         |
+| Favicon (`/favicon.svg`)                              | `Cache-Control: public, max-age=86400, must-revalidate`; one day                                                      |
+| Hashed JS/CSS and versioned catalogue/search files    | Long-lived immutable caching                                                                                          |
+| Approved photo derivatives                            | `Cache-Control: public, max-age=300, must-revalidate`; each network request checks D1 approval and the scanned R2 CDN |
+| Public photo lists and community configuration        | `Cache-Control: public, max-age=60, must-revalidate`; comment lists remain planned                                    |
+| Sessions, private/moderator responses, writes, errors | `Cache-Control: no-store`; no shared caching                                                                          |
 
-The static-asset `_headers` file owns browser cache headers, including the catalogue JSON API. The favicon and hashed-asset rules detach the inherited `Cache-Control` header before setting their own value, so each response has one cache lifetime. The community Worker sets its own no-store headers.
+The static-asset `_headers` file owns browser cache headers, including the catalogue JSON API. The favicon and hashed-asset rules detach the inherited `Cache-Control` header before setting their own value, so each response has one cache lifetime. The community Worker sets its own headers: short public freshness for approved photos, lists and configuration, and `no-store` for other responses. The gallery uses normal HTTP caching for its public requests; the shared API client bypasses caching by default for private requests.
 
 Keep catalogue JSON on the direct Static Assets delivery path. A runtime Cache API lookup still invokes the Worker. Cloudflare's separate Workers Cache feature can avoid execution on a hit but still bills requests; do not enable it globally to replace the free static-asset path. A general zone-wide Cache Everything rule is unnecessary and must not cache community data. A 100% cache-hit ratio is not guaranteed; cache misses and asset eviction do not change the no-application-Worker delivery path for valid files.
 
-Keep personalized information out of public cached responses. Skip shared caching for authenticated requests initially, and never cache a response containing session cookies or private upload data.
+Keep personalized information out of public cached responses. Public gallery/image/configuration responses ignore session cookies and never include private account data or `Set-Cookie`; gallery attribution uses the public contributor name. Never cache a personalized response or private upload data. No shared Worker cache is added; browser hits avoid Worker execution, while network image requests still check approval and the scanned CDN. Removal can leave browser images reusable for five minutes and gallery metadata for one minute. See the [community database audit](community-database.md).
 
 The approved image bucket uses an environment-specific custom domain, `images.staging.velogroupsets.com` or `images.velogroupsets.com`, for zone caching and CSAM matching. `r2.dev` is disabled. Uploads go through the Worker, without presigned client upload URLs.
 

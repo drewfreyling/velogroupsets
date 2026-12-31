@@ -212,9 +212,9 @@ export async function finishGoogle(request: Request, env: Env, deps: Dependencie
   const identity = await verifyGoogleToken(payload.id_token, env, login.nonce, deps.googleKeys || remoteKeys);
   const moderator = moderatorSubjects(env).includes(identity.sub);
   const now = Date.now();
-  await db(env)
+  const user = await db(env)
     .prepare(
-      'INSERT INTO users (id,google_sub,email,display_name,role,created_at) VALUES (?,?,?,?,?,?) ON CONFLICT(google_sub) DO UPDATE SET email=excluded.email,role=excluded.role',
+      'INSERT INTO users (id,google_sub,email,display_name,role,created_at) VALUES (?,?,?,?,?,?) ON CONFLICT(google_sub) DO UPDATE SET email=excluded.email,role=excluded.role RETURNING id,disabled',
     )
     .bind(
       crypto.randomUUID(),
@@ -224,10 +224,6 @@ export async function finishGoogle(request: Request, env: Env, deps: Dependencie
       moderator ? 'moderator' : 'member',
       now,
     )
-    .run();
-  const user = await db(env)
-    .prepare('SELECT id,disabled FROM users WHERE google_sub=?')
-    .bind(identity.sub)
     .first();
   if (!user || user.disabled)
     throw new HttpError(403, 'This account is unavailable. Contact the site operator.');

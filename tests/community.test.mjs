@@ -13,6 +13,7 @@ import { POLICY_VERSION, MAX_UPLOAD_BYTES } from '../packages/shared/community.t
 let runtime, env, fixture, keys, owner, other, moderator;
 let failPurge = false,
   cdnStatus = 200,
+  cdnMethods = [],
   purgeCalls = [];
 const deps = {
   fetcher: async (input, options = {}) => {
@@ -34,10 +35,13 @@ const deps = {
       return Response.json({ success: !failPurge }, { status: failPurge ? 503 : 200 });
     }
     if (url.hostname === 'images.example.test') {
+      cdnMethods.push(options.method || 'GET');
       if (cdnStatus !== 200) return new Response('blocked', { status: cdnStatus });
       const photo = await env.PHOTOS.get(url.pathname.slice(1));
       return photo
-        ? new Response(photo.body, { headers: { 'Content-Type': 'image/jpeg' } })
+        ? new Response(options.method === 'HEAD' ? null : photo.body, {
+            headers: { 'Content-Type': 'image/jpeg' },
+          })
         : new Response('missing', { status: 404 });
     }
     throw new Error('Unexpected test network destination: ' + url.origin);
@@ -85,6 +89,7 @@ async function user(role = 'member') {
 beforeEach(async () => {
   failPurge = false;
   cdnStatus = 200;
+  cdnMethods = [];
   purgeCalls = [];
   for (const table of [
     'moderation_events',
@@ -127,6 +132,21 @@ async function call(
     undefined,
     deps,
   );
+}
+function observeDatabase() {
+  const queries = [],
+    batches = [];
+  const database = {
+    prepare(sql) {
+      queries.push(sql);
+      return env.COMMUNITY_DB.prepare(sql);
+    },
+    batch(statements) {
+      batches.push(statements.length);
+      return env.COMMUNITY_DB.batch(statements);
+    },
+  };
+  return { queries, batches, overrides: { COMMUNITY_DB: database } };
 }
 function uploadForm({
   component = 'shimano-rd-r7000-gs',
@@ -289,7 +309,7 @@ test('only moderators publish and removal blocks delivery before cache removal s
   const image = await call(`/api/photos/${id}/file`);
   assert.equal(image.status, 200);
   assert.equal(image.headers.get('Content-Type'), 'image/jpeg');
-  assert.equal(image.headers.get('Cache-Control'), 'no-store');
+  assert.equal(image.headers.get('Cache-Control'), 'public, max-age=300, must-revalidate');
   assert.equal((await env.UPLOADS.list()).objects.length, 0);
   failPurge = true;
   assert.equal((await moderate(id, 'remove')).status, 503);
@@ -420,10 +440,12 @@ test('Google sign-in requires active current acceptance and binds PKCE, state an
   const callback = new Request(`${env.SITE_ORIGIN}/api/auth/google/callback?state=${state}&code=test-code`, {
     headers: { Cookie: `__Host-vg_oauth=${state}` },
   });
-  const response = await communityApi(callback, env, undefined, authDeps);
+  const observed = observeDatabase();
+  const response = await communityApi(callback, { ...env, ...observed.overrides }, undefined, authDeps);
   assert.equal(response.status, 303);
   assert.equal(response.headers.get('Location'), '/account/');
   assert.ok(exchanged);
+  assert.equal(observed.queries.filter((sql) => /(?:INTO|FROM) users/.test(sql)).length, 1);
   const cookies = response.headers.getSetCookie();
   assert.ok(cookies.some((c) => c.startsWith('__Host-vg_session=') && c.includes('HttpOnly')));
   const googleUser = await env.COMMUNITY_DB.prepare('SELECT * FROM users WHERE google_sub=?')
@@ -644,7 +666,12 @@ test('owners can remove their own photos but cannot remove someone else’s subm
   const id = await pending();
   await moderate(id, 'approve');
   assert.equal((await call(`/api/photos/${id}`, { method: 'DELETE', as: other })).status, 404);
-  assert.equal((await call(`/api/photos/${id}`, { method: 'DELETE', as: owner })).status, 200);
+  const observed = observeDatabase();
+  assert.equal(
+    (await call(`/api/photos/${id}`, { method: 'DELETE', as: owner }, observed.overrides)).status,
+    200,
+  );
+  assert.equal(observed.queries.filter((sql) => /(?:UPDATE|FROM) photos/.test(sql)).length, 1);
   assert.equal((await call(`/api/photos/${id}/file`)).status, 404);
   assert.equal((await env.PHOTOS.list()).objects.length, 0);
 });
@@ -710,4 +737,138 @@ test('evidence preservation survives an interrupted publication with an absent p
   assert.equal(row.legal_hold, 1);
   assert.ok(await env.EVIDENCE.get(row.evidence_key));
   assert.equal((await env.UPLOADS.list()).objects.length, 0);
+});
+
+test('only successful public community reads have bounded cache freshness', async () => {
+  const id = await pending();
+  const preview = await call(`/api/photos/${id}/preview`, { as: owner });
+  assert.equal(preview.headers.get('Cache-Control'), 'no-store');
+  await moderate(id, 'approve');
+  const observed = observeDatabase();
+  for (const method of ['GET', 'HEAD']) {
+    const image = await call(`/api/photos/${id}/file`, { method, as: owner }, observed.overrides);
+    assert.equal(image.status, 200);
+    assert.equal(image.headers.get('Cache-Control'), 'public, max-age=300, must-revalidate');
+    assert.equal(image.headers.has('Set-Cookie'), false);
+    assert.equal(cdnMethods.at(-1), method);
+    if (method === 'HEAD') assert.equal((await image.arrayBuffer()).byteLength, 0);
+    else assert.ok((await image.arrayBuffer()).byteLength > 0);
+  }
+  // Every network image request still checks approval, even with a session cookie.
+  assert.equal(observed.queries.length, 2);
+  for (const path of ['/api/community/config', '/api/components/shimano-rd-r7000-gs/photos']) {
+    const anonymous = await call(path);
+    const signedIn = await call(path, { as: owner });
+    assert.equal(anonymous.headers.get('Cache-Control'), 'public, max-age=60, must-revalidate');
+    assert.equal(signedIn.headers.get('Cache-Control'), 'public, max-age=60, must-revalidate');
+    assert.equal(signedIn.headers.has('Set-Cookie'), false);
+    assert.deepEqual(await signedIn.json(), await anonymous.json());
+  }
+  for (const path of ['/api/session', '/api/account/photos', '/api/moderation']) {
+    const response = await call(path, { as: moderator });
+    assert.equal(response.status, 200);
+    assert.equal(response.headers.get('Cache-Control'), 'no-store');
+  }
+  await moderate(id, 'remove');
+  for (const path of [`/api/photos/${id}/file`, '/api/components/missing-component/photos']) {
+    const response = await call(path);
+    assert.equal(response.status, 404);
+    assert.equal(response.headers.get('Cache-Control'), 'no-store');
+  }
+});
+
+test('report insertion checks approval atomically after Turnstile without a preliminary read', async () => {
+  const id = await pending();
+  await moderate(id, 'approve');
+  const observed = observeDatabase();
+  const body = {
+    reason: 'privacy',
+    details: 'Synthetic private report details.',
+    turnstile_token: 'report-proof',
+  };
+  const accepted = await call(`/api/photos/${id}/reports`, { method: 'POST', body }, observed.overrides);
+  assert.equal(accepted.status, 201);
+  assert.equal(accepted.headers.get('Cache-Control'), 'no-store');
+  assert.equal(observed.queries.length, 1);
+  const response = await communityApi(
+    new Request(`${env.SITE_ORIGIN}/api/photos/${id}/reports`, {
+      method: 'POST',
+      headers: { Origin: env.SITE_ORIGIN, 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
+    }),
+    env,
+    undefined,
+    {
+      ...deps,
+      fetcher: async (input, options) => {
+        if (new URL(input).hostname === 'challenges.cloudflare.com')
+          await env.COMMUNITY_DB.prepare("UPDATE photos SET status='removed' WHERE id=?").bind(id).run();
+        return deps.fetcher(input, options);
+      },
+    },
+  );
+  assert.equal(response.status, 404);
+  assert.equal((await env.COMMUNITY_DB.prepare('SELECT COUNT(*) AS count FROM reports').first()).count, 1);
+});
+
+test('community hot paths use seek, queue and covering quota indexes', async () => {
+  const observed = observeDatabase();
+  const cursor = btoa(JSON.stringify({ time: Date.now(), id: crypto.randomUUID() }));
+  await call(
+    '/api/components/shimano-rd-r7000-gs/photos?cursor=' + encodeURIComponent(cursor),
+    {},
+    observed.overrides,
+  );
+  await call('/api/moderation', { as: moderator }, observed.overrides);
+  await cleanup({ ...env, ...observed.overrides }, deps);
+  assert.equal((await upload({}, owner, observed.overrides)).status, 201);
+  assert.deepEqual(observed.batches, [2, 3, 2]);
+  const expectations = [
+    ['FROM photos p JOIN users u ON p.user_id=u.id', ['public_photos', '(created_at,id)<(?,?)']],
+    ["WHERE p.status IN ('pending','blocked')", ['photos_review_queue']],
+    ['WHERE resolved_at IS NULL', ['reports_queue']],
+    ["WHERE status='processing' AND COALESCE", ['photos_processing_age']],
+    ['LEFT JOIN photos p ON p.public_key', ['cleanup_age', 'photos_approved_key']],
+    ["WHERE status IN ('pending','failed','processing')", ['photos_unpublished_expiry']],
+    ['INSERT INTO photos', ['photos_storage_quota']],
+    ['INSERT INTO upload_attempts', ['attempts_user_day', 'attempts_day']],
+  ];
+  for (const [fragment, indexes] of expectations) {
+    const sql = observed.queries.find((query) => query.includes(fragment));
+    assert.ok(sql, fragment);
+    let statement = env.COMMUNITY_DB.prepare('EXPLAIN QUERY PLAN ' + sql);
+    const parameters = (sql.match(/\?/g) || []).length;
+    if (parameters) statement = statement.bind(...Array(parameters).fill(null));
+    const { results } = await statement.all();
+    const plan = results.map((row) => row.detail).join('\n');
+    for (const index of indexes) assert.ok(plan.includes(index), `${fragment}: ${plan}`);
+    assert.doesNotMatch(plan, /USE TEMP B-TREE/);
+  }
+});
+
+test('cleanup preserves approved images while removing queued orphan copies without re-enqueuing', async () => {
+  const id = await pending();
+  await moderate(id, 'approve');
+  const { public_key: key } = await env.COMMUNITY_DB.prepare('SELECT public_key FROM photos WHERE id=?')
+    .bind(id)
+    .first();
+  await env.PHOTOS.put('photos/orphan.jpg', fixture);
+  for (const objectKey of [key, 'photos/orphan.jpg'])
+    await env.COMMUNITY_DB.prepare('INSERT INTO photo_cleanup (object_key,created_at) VALUES (?,?)')
+      .bind(objectKey, Date.now() - 3600_000)
+      .run();
+  const observed = observeDatabase();
+  await cleanup({ ...env, ...observed.overrides }, deps);
+  assert.ok(await env.PHOTOS.head(key));
+  assert.equal(await env.PHOTOS.head('photos/orphan.jpg'), null);
+  assert.equal(
+    (await env.COMMUNITY_DB.prepare('SELECT COUNT(*) AS count FROM photo_cleanup').first()).count,
+    0,
+  );
+  assert.equal(
+    observed.queries.filter((sql) => sql.includes('INSERT OR IGNORE INTO photo_cleanup')).length,
+    0,
+  );
+  assert.equal(observed.queries.filter((sql) => sql.includes('LEFT JOIN photos')).length, 1);
+  assert.deepEqual(purgeCalls.at(-1).files, ['https://images.example.test/photos/orphan.jpg']);
 });
