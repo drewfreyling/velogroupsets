@@ -1,0 +1,26 @@
+{
+  "id": "shimano-dh-s500",
+  "slug": "dh-s500",
+  "name": "Alfine 6 V / 3 W Center Lock dynamo front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-alfine-8-speed"],
+  "type": "front-hub",
+  "model_number": "DH-S500",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete DH-S500 dynamo front hub with the quick-release skewer explicitly excluded. The original range chart identifies the exact 6 V / 3 W Center Lock dynamo, but does not supply a qualified without-skewer weight. Unqualified catalogue dynamo masses are not assigned to this reference.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2007_LINE-UP_CHART.pdf#page=27",
+    "title": "Shimano 2006–2007 line-up, explicitly updated 20 February 2006, PDF p. 27 / printed p. 26: new ALFINE SG-S500 internal-gear hub, SL-S500, FC-S500, BL/BR-S500, DH-S500 and CN-HG53; separate single-sprocket and chain-tensioner assemblies"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2007_LINE-UP_CHART.pdf#page=27",
+      "title": "Shimano 2006–2007 line-up, explicitly updated 20 February 2006, PDF p. 27 / printed p. 26: new ALFINE SG-S500 internal-gear hub, SL-S500, FC-S500, BL/BR-S500, DH-S500 and CN-HG53; separate single-sprocket and chain-tensioner assemblies"
+    }
+  ],
+  "specifications": {
+    "construction": "Hub dynamo",
+    "rotor_mount": "Center Lock"
+  },
+  "weight_excludes_skewers": true
+}

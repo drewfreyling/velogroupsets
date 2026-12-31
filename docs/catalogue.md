@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [Alfine review](shimano-alfine.md) adds the missing Shimano mechanical eight-speed (2006 reference) and eleven-speed (2010 reference) ranges, fourteen components, three qualified hub weights and six shared memberships. The existing Road category, generic hub types and single right-hand control exception represent the urban internal-gear systems without schema changes. The catalogue now contains 372 groupsets and 3,286 components.
+
 The [Metrea U5000 review](shimano-metrea.md) adds the missing 2016 Shimano Urban Sport range with thirteen new components, eight qualified weights and five shared memberships. Its H-type and flat-bar 1×11 / 2×11 systems use the existing Road category, control-pair/single exception and schema. The eighteen-reference inventory brings the catalogue to 370 groupsets and 3,272 components.
 
 The [XT brake follow-up](shimano-xtr-xt-control-caliper-weights.md#xt-follow-up) adds BL-M775 at the explicitly printed **128 g per lever pair** and BR-M776 at **223 g per front/rear caliper pair**. The banjo-hose caliper variant and source hardware qualifications remain explicit. Two missing models bring the catalogue to 3,259 components; existing data and schemas are preserved.

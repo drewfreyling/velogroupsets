@@ -1,0 +1,38 @@
+{
+  "id": "shimano-sl-s500",
+  "slug": "sl-s500",
+  "name": "Alfine single right-hand 8-speed internal-hub shifter",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-alfine-8-speed"],
+  "type": "shifters",
+  "model_number": "SL-S500",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for this genuine single right-hand internal-hub control. The manufacturer single-chainring line-up and exact rear-control specification establish the existing 1× single-control exception. No left lever, pair weight or doubled single-control weight is invented.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/SL-S500-2631/EV-SL-S500-2631A.pdf",
+    "title": "Shimano SL-S500 Rapidfire Plus exploded view explicitly labelled For Right Hand; separate from SL-S500-L front control"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/SL-S500-2631/EV-SL-S500-2631A.pdf",
+      "title": "Shimano SL-S500 Rapidfire Plus exploded view explicitly labelled For Right Hand; separate from SL-S500-L front control"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=167",
+      "title": "Shimano 2008 specification handbook, page 167 dated 12 February 2007: exact SG-S500 eight-speed internal-gear hub, 1,590 g, 135 mm OLD, original 185 mm axle and 32/36-hole options; SL-S500 eight-speed rear control"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2007_LINE-UP_CHART.pdf#page=27",
+      "title": "Shimano 2006–2007 line-up, explicitly updated 20 February 2006, PDF p. 27 / printed p. 26: new ALFINE SG-S500 internal-gear hub, SL-S500, FC-S500, BL/BR-S500, DH-S500 and CN-HG53; separate single-sprocket and chain-tensioner assemblies"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 8,
+    "control_type": "Rapidfire Plus",
+    "optical_gear_display": true,
+    "specification_reference_note": "Single rear hub-gear control in the factory single-chainring line-up; the 8 speeds select internal hub ratios. Optional front-control availability does not create a left counterpart in this reference."
+  }
+}

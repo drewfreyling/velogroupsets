@@ -1,0 +1,41 @@
+{
+  "id": "shimano-br-s501",
+  "slug": "br-s501",
+  "name": "Alfine hydraulic disc-brake caliper",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-alfine-8-speed", "shimano-alfine-11-speed"],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-S501",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for a qualified front, rear or complete-pair BR-S501 caliper reference including brake pads and mounting bolts. The factory table identifies the two-piston mineral-oil caliper without selecting a compliant positioned weight. Levers, hose and rotor are separate assemblies.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=133",
+    "title": "Shimano 2011 specification handbook, page 133 dated 1 February 2010: FC-S500 / FC-S400, 170 mm, single 45T / 39T options, single/double guards and chainlines, SM-FC4500 / BB-ES25; BL-S500 / BL-S502 and two-piston BR-S501 mineral-oil brake equipment"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=133",
+      "title": "Shimano 2011 specification handbook, page 133 dated 1 February 2010: FC-S500 / FC-S400, 170 mm, single 45T / 39T options, single/double guards and chainlines, SM-FC4500 / BB-ES25; BL-S500 / BL-S502 and two-piston BR-S501 mineral-oil brake equipment"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_LINE-UP_CHART.pdf#page=30",
+      "title": "Shimano 2011 line-up, explicitly updated 1 February 2010, PDF p. 30 / printed p. 29: new eleven-speed SG-S700 / SL-S700 and eight-speed SG-S501 / SL-S500 paths; shared FC-S500 / FC-S400, BL-S500 / BL-S502, BR-S501, DH-S501, CN-HG53 and PD-A530"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/si/8FX0A/SI-8FX0A-004-ENG.pdf",
+      "title": "Shimano BR-S501 technical service instructions: explicitly use adapters for fitting post-type calipers to International Standard mounts; separate front/rear adapters"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "actuation": "Hydraulic",
+    "piston_count": 2,
+    "fluid_type": "SHIMANO mineral oil",
+    "pad_reference": "A01S resin",
+    "includes_lever": false,
+    "includes_hose": false,
+    "includes_rotor": false,
+    "mount": "Post mount",
+    "specification_reference_note": "Factory service instructions specify adapters for fitting the post-type caliper to International Standard frame/fork mounts. The caliper interface is Post mount; frame/fork interface and adapter are not conflated."
+  }
+}

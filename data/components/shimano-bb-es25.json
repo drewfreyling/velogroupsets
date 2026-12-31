@@ -1,0 +1,33 @@
+{
+  "id": "shimano-bb-es25",
+  "slug": "bb-es25",
+  "name": "Alfine OCTALINK bottom bracket",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-alfine-8-speed", "shimano-alfine-11-speed"],
+  "type": "bottom-bracket",
+  "model_number": "BB-ES25",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for a complete BB-ES25 unit with identified spindle length and shell/thread configuration. The Alfine specification names it for FC-S400, without a qualified BB-only weight; no dimension or mass is inferred from a different OCTALINK bottom bracket.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=133",
+    "title": "Shimano 2011 specification handbook, page 133 dated 1 February 2010: FC-S500 / FC-S400, 170 mm, single 45T / 39T options, single/double guards and chainlines, SM-FC4500 / BB-ES25; BL-S500 / BL-S502 and two-piston BR-S501 mineral-oil brake equipment"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=133",
+      "title": "Shimano 2011 specification handbook, page 133 dated 1 February 2010: FC-S500 / FC-S400, 170 mm, single 45T / 39T options, single/double guards and chainlines, SM-FC4500 / BB-ES25; BL-S500 / BL-S502 and two-piston BR-S501 mineral-oil brake equipment"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=168",
+      "title": "Shimano 2008 specification handbook, page 168 dated 12 February 2007: FC-S500 with included SM-FC4500, FC-S400 with BB-ES25, 170 mm, single 45T / 39T options, guard-dependent chainlines; BL-S500 / BL-S502 and BR-S500 hydraulic equipment"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_LINE-UP_CHART.pdf#page=30",
+      "title": "Shimano 2011 line-up, explicitly updated 1 February 2010, PDF p. 30 / printed p. 29: new eleven-speed SG-S700 / SL-S700 and eight-speed SG-S501 / SL-S500 paths; shared FC-S500 / FC-S400, BL-S500 / BL-S502, BR-S501, DH-S501, CN-HG53 and PD-A530"
+    }
+  ],
+  "specifications": {
+    "reference_crankset": "FC-S400",
+    "specification_reference_note": "The exact Alfine FC-S400 column identifies BB-ES25; this does not establish a weighed spindle length, shell width or thread option."
+  }
+}
