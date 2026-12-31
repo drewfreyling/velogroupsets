@@ -3,9 +3,7 @@
   "slug": "sl-m7000-11-b-i",
   "name": "SLX I-spec B shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m7000"
-  ],
+  "groupset_ids": ["shimano-slx-m7000"],
   "type": "shifters",
   "model_number": "SL-M7000-11-B-I",
   "weight_g": 247,

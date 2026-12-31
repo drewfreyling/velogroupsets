@@ -4,15 +4,15 @@ Reviewed on **29 November 2026**. This pass adds **seven weighted components** f
 
 ## Exact reference configurations
 
-| Component | Weighed configuration | Weight | Manufacturer reference |
-| --- | --- | ---: | --- |
-| [FD-M9100-D](../data/components/shimano-fd-m9100-d.json) | XTR, 2×12-speed, direct mount with mounting screw | 110 g | [PDF 33 / printed 30](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=33) |
-| [FD-M9100-M](../data/components/shimano-fd-m9100-m.json) | XTR, 2×12-speed, 34.9 mm middle clamp band | 99 g | Same table |
-| [FD-M8100-D](../data/components/shimano-fd-m8100-d.json) | Deore XT, 2×12-speed, direct mount with mounting screw | 135 g | Same table |
-| [FD-M8100-M](../data/components/shimano-fd-m8100-m.json) | Deore XT, 2×12-speed, 34.9 mm middle clamp band | 114 g | Same table |
-| [FD-M7100-D](../data/components/shimano-fd-m7100-d.json) | SLX, 2×12-speed, direct mount with mounting screw | 135 g | [PDF 34 / printed 31](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=34) |
-| [FD-M7100-M](../data/components/shimano-fd-m7100-m.json) | SLX, 2×12-speed, 34.9 mm middle clamp band | 114 g | Same table |
-| [BB-MT801](../data/components/shimano-bb-mt801.json) | Exact HOLLOWTECH II threaded assembly; 68/73 mm shell options | 84 g | [PDF 61 / printed 58](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61) |
+| Component                                                | Weighed configuration                                         | Weight | Manufacturer reference                                                                                                   |
+| -------------------------------------------------------- | ------------------------------------------------------------- | -----: | ------------------------------------------------------------------------------------------------------------------------ |
+| [FD-M9100-D](../data/components/shimano-fd-m9100-d.json) | XTR, 2×12-speed, direct mount with mounting screw             |  110 g | [PDF 33 / printed 30](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=33) |
+| [FD-M9100-M](../data/components/shimano-fd-m9100-m.json) | XTR, 2×12-speed, 34.9 mm middle clamp band                    |   99 g | Same table                                                                                                               |
+| [FD-M8100-D](../data/components/shimano-fd-m8100-d.json) | Deore XT, 2×12-speed, direct mount with mounting screw        |  135 g | Same table                                                                                                               |
+| [FD-M8100-M](../data/components/shimano-fd-m8100-m.json) | Deore XT, 2×12-speed, 34.9 mm middle clamp band               |  114 g | Same table                                                                                                               |
+| [FD-M7100-D](../data/components/shimano-fd-m7100-d.json) | SLX, 2×12-speed, direct mount with mounting screw             |  135 g | [PDF 34 / printed 31](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=34) |
+| [FD-M7100-M](../data/components/shimano-fd-m7100-m.json) | SLX, 2×12-speed, 34.9 mm middle clamp band                    |  114 g | Same table                                                                                                               |
+| [BB-MT801](../data/components/shimano-bb-mt801.json)     | Exact HOLLOWTECH II threaded assembly; 68/73 mm shell options |   84 g | [PDF 61 / printed 58](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61) |
 
 Both front-derailleur weight headings explicitly specify **band type: L size, direct type w/ screw**. The exact model columns identify direct mounts or middle clamp bands; no E-type figure is copied into either configuration. Every selected front derailleur has a separately published **10T total capacity**, **two front speeds**, **twelve rear speeds** and **SIDE SWING** action, retained in the records.
 

@@ -3,10 +3,7 @@
   "slug": "bl-mt63",
   "name": "Shimano two-finger brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-ii",
-    "shimano-deore-dx-m650"
-  ],
+  "groupset_ids": ["shimano-deore-ii", "shimano-deore-dx-m650"],
   "type": "brake-levers",
   "model_number": "BL-MT63",
   "weight_g": 274,

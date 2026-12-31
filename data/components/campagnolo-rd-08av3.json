@@ -3,9 +3,7 @@
   "slug": "rd-08av3",
   "name": "Avanti triple eight-speed rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-avanti-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-avanti-8-speed"],
   "type": "rear-derailleur",
   "model_number": "RD-08AV3",
   "weight_g": 297,

@@ -3,9 +3,7 @@
   "slug": "srx-pro-11s-rd-50t",
   "name": "SRX PRO eleven-speed rear derailleur, 50T reference",
   "manufacturer_id": "sensah",
-  "groupset_ids": [
-    "sensah-srx-pro-11s"
-  ],
+  "groupset_ids": ["sensah-srx-pro-11s"],
   "type": "rear-derailleur",
   "model_number": "SRX PRO 11S RD",
   "weight_g": 355,

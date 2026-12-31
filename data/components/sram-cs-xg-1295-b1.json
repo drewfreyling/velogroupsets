@@ -3,10 +3,7 @@
   "slug": "cs-xg-1295-b1",
   "name": "Eagle 10\u201352T cassette, black",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x01-eagle",
-    "sram-x01-eagle-axs"
-  ],
+  "groupset_ids": ["sram-x01-eagle", "sram-x01-eagle-axs"],
   "type": "cassette",
   "model_number": "CS-XG-1295-B1",
   "weight_g": 350,
@@ -31,20 +28,7 @@
   "specifications": {
     "rear_speeds": 12,
     "sprocket_range": "10\u201352T",
-    "sprockets_teeth": [
-      10,
-      12,
-      14,
-      16,
-      18,
-      21,
-      24,
-      28,
-      32,
-      36,
-      42,
-      52
-    ],
+    "sprockets_teeth": [10, 12, 14, 16, 18, 21, 24, 28, 32, 36, 42, 52],
     "freehub_interface": "XD",
     "finish": "Black",
     "drivetrain_configuration": "1x",

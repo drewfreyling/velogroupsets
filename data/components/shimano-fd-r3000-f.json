@@ -3,9 +3,7 @@
   "slug": "fd-r3000-f",
   "name": "Sora front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sora-r3000"
-  ],
+  "groupset_ids": ["shimano-sora-r3000"],
   "type": "front-derailleur",
   "model_number": "FD-R3000-F",
   "weight_g": null,
@@ -43,6 +41,10 @@
     "maximum_front_difference_teeth": 16,
     "front_speeds": 2,
     "chainline_mm": 43.5,
-    "maximum_chainring_teeth": 52
+    "maximum_chainring_teeth": 52,
+    "chainstay_angle_range_degrees": [61, 66],
+    "minimum_large_chainring_teeth": 46,
+    "cage_material": "Steel",
+    "swing_type": "Down swing"
   }
 }

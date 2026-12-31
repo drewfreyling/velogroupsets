@@ -3,9 +3,7 @@
   "slug": "sl-7310",
   "name": "Dura-Ace AX braze-on a downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ax-7300"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ax-7300"],
   "type": "shifters",
   "model_number": "SL-7310",
   "weight_g": 50,

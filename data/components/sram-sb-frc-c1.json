@@ -3,9 +3,7 @@
   "slug": "sb-frc-c1",
   "name": "Force shift/brake control pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-force-22"
-  ],
+  "groupset_ids": ["sram-force-22"],
   "type": "shifters",
   "model_number": "SB-FRC-C1",
   "weight_g": 307,

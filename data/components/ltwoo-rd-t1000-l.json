@@ -3,9 +3,7 @@
   "slug": "rd-t1000-l",
   "name": "RD-T1000-L rear derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-t7"
-  ],
+  "groupset_ids": ["ltwoo-t7"],
   "type": "rear-derailleur",
   "model_number": "RD-T1000-L",
   "weight_g": 350,

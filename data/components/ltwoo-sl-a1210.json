@@ -3,9 +3,7 @@
   "slug": "sl-a1210",
   "name": "SL-A1210 shift controls",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-ax"
-  ],
+  "groupset_ids": ["ltwoo-ax"],
   "type": "shifters",
   "model_number": "SL-A1210",
   "weight_g": 139,

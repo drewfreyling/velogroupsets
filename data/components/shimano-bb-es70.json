@@ -3,10 +3,7 @@
   "slug": "bb-es70",
   "name": "Deore XT / LX eight-spline bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m750",
-    "shimano-deore-lx-m570"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m750", "shimano-deore-lx-m570"],
   "type": "bottom-bracket",
   "model_number": "BB-ES70",
   "weight_g": 255,
@@ -42,21 +39,11 @@
     "spindle_interface": "8-spline",
     "spline_length_mm": 9,
     "interface": "8-spline",
-    "available_spindle_lengths_mm": [
-      113,
-      118
-    ],
-    "available_shell_widths_mm": [
-      68,
-      70,
-      73
-    ],
+    "available_spindle_lengths_mm": [113, 118],
+    "available_shell_widths_mm": [68, 70, 73],
     "hollow_spindle": true,
     "adapter_material": "Aluminum",
-    "available_thread_standards": [
-      "BSA",
-      "Italian"
-    ],
+    "available_thread_standards": ["BSA", "Italian"],
     "installation_tool": "TL-UN74-S",
     "bottom_bracket_type": "Cartridge",
     "available_spindle_shell_configurations": [
@@ -71,9 +58,6 @@
       "113 mm spindle: 47.5 mm chainline",
       "118 mm spindle: 50 mm chainline"
     ],
-    "reference_cranksets": [
-      "FC-M751",
-      "FC-M571"
-    ]
+    "reference_cranksets": ["FC-M751", "FC-M571"]
   }
 }

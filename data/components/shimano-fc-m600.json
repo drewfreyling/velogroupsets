@@ -3,9 +3,7 @@
   "slug": "fc-m600",
   "name": "Hone crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-hone-m600"
-  ],
+  "groupset_ids": ["shimano-hone-m600"],
   "type": "crankset",
   "model_number": "FC-M600",
   "weight_g": null,
@@ -28,9 +26,6 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ]
+    "bolt_circle_diameters_mm": [104, 64]
   }
 }

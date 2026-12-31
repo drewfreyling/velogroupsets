@@ -3,9 +3,7 @@
   "slug": "fci01av",
   "name": "Avanti crankset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-avanti-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-avanti-8-speed"],
   "type": "crankset",
   "model_number": "FCI01AV",
   "weight_g": null,

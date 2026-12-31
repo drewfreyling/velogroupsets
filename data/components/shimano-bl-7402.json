@@ -3,9 +3,7 @@
   "slug": "bl-7402",
   "name": "Dura-Ace aero brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7400"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7400"],
   "type": "brake-levers",
   "model_number": "BL-7402",
   "weight_g": 240,
@@ -24,10 +22,7 @@
   ],
   "specifications": {
     "lever_style": "Aero",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "lever_stroke_mm": 88,
     "weight_basis": "Pair"
   }

@@ -3,9 +3,7 @@
   "slug": "rd-m430",
   "name": "Alivio rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-m430"
-  ],
+  "groupset_ids": ["shimano-alivio-m430"],
   "type": "rear-derailleur",
   "model_number": "RD-M430",
   "weight_g": null,

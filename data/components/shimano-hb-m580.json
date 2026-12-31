@@ -3,9 +3,7 @@
   "slug": "hb-m580",
   "name": "Deore LX front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m580"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m580"],
   "type": "front-hub",
   "model_number": "HB-M580",
   "weight_g": 158,
@@ -35,10 +33,7 @@
   "specifications": {
     "axle_type": "Quick release",
     "over_locknut_dimension_mm": 100,
-    "spoke_hole_options": [
-      32,
-      36
-    ],
+    "spoke_hole_options": [32, 36],
     "flange_distance_mm": 71.6,
     "axle_length_mm": 108,
     "flange_pitch_circle_diameter_mm": 38,

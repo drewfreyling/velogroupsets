@@ -3,9 +3,7 @@
   "slug": "hb-r7070",
   "name": "105 Center Lock disc front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-r7000"
-  ],
+  "groupset_ids": ["shimano-105-r7000"],
   "type": "front-hub",
   "model_number": "HB-R7070",
   "weight_g": 165,
@@ -29,10 +27,7 @@
   ],
   "specifications": {
     "over_locknut_dimension_mm": 100,
-    "spoke_hole_options": [
-      32,
-      36
-    ],
+    "spoke_hole_options": [32, 36],
     "axle_type": "12 mm E-THRU",
     "brake_type": "Center Lock disc brake",
     "flange_distance_mm": 59.6,
@@ -41,10 +36,7 @@
     "flange_outer_diameter_mm": 52.8,
     "rotor_mount": "Center Lock",
     "thru_axle_diameter_mm": 12,
-    "weight_exclusions": [
-      "Axle",
-      "Lock ring"
-    ]
+    "weight_exclusions": ["Axle", "Lock ring"]
   },
   "weight_excludes_skewers": true
 }

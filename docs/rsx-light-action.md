@@ -2,7 +2,7 @@
 
 ## RSX A410/A416
 
-The RSX family has a documented start year of **1994**. Shimano’s *Bicycle System Components ’95* catalogue was published in July 1994: [page 51 introduces RSX](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_-_95_page_51.html), and [page 53 lists its components and specifications](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_-_95_page_53.html). The cover’s model year is not substituted for the publication year.
+The RSX family has a documented start year of **1994**. Shimano’s _Bicycle System Components ’95_ catalogue was published in July 1994: [page 51 introduces RSX](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_-_95_page_51.html), and [page 53 lists its components and specifications](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_-_95_page_53.html). The cover’s model year is not substituted for the publication year.
 
 One family record covers original seven-speed A410 equipment and the later eight-speed A416 revision. It includes 26 component identities: four rear-derailleur variants, four double/triple cranks, three front derailleurs, four shifter models, two bottom brackets, four hubs, two cassette configurations, BL-A410 standalone brake levers and BR-A410/BR-A416 caliper pairs. Every component links to Shimano-hosted service instructions or an exploded view.
 
@@ -22,14 +22,14 @@ The ten component records include original RD-L512-SGS, RD-L513-SS/GS and RD-L51
 
 The later references are [Shimano’s December 1987 catalogue, scan 31](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_december_1987_-_scan_31.html) and [SI-P-51B](https://si.shimano.com/en/pdfs/si/P-51B/SI-P-51B-000-00-ENG.pdf):
 
-| Model | Weight | Total capacity | Largest sprocket | Front difference |
-| --- | --- | --- | --- | --- |
-| RD-L532-SS | 272 g | 28T | 28T | 13T |
-| RD-L532-GS | 293 g | 34T | 34T | 14T |
-| RD-L532-SGS | 306 g | 40T | 34T | 20T |
-| RD-L541-SS | 314 g | 28T | 28T | 13T |
-| RD-L541-GS | 342 g | 36T | 30T | 20T |
-| RD-L541-SGS | 345 g | 38T | 32T | 20T |
+| Model       | Weight | Total capacity | Largest sprocket | Front difference |
+| ----------- | ------ | -------------- | ---------------- | ---------------- |
+| RD-L532-SS  | 272 g  | 28T            | 28T              | 13T              |
+| RD-L532-GS  | 293 g  | 34T            | 34T              | 14T              |
+| RD-L532-SGS | 306 g  | 40T            | 34T              | 20T              |
+| RD-L541-SS  | 314 g  | 28T            | 28T              | 13T              |
+| RD-L541-GS  | 342 g  | 36T            | 30T              | 20T              |
+| RD-L541-SGS | 345 g  | 38T            | 32T              | 20T              |
 
 These are manufacturer-listed derailleur-only weights for the named cage, not estimates. The L532 catalogue specifies SIS compatibility only for SS; GS/SGS must not be treated as indexed-compatible merely because the series name matches. All three L541 cages are listed as SIS compatible. Cage codes come from the documents, not from guessed capacities. The smallest sprocket remains null because the cited tables do not specify it.
 

@@ -3,9 +3,7 @@
   "slug": "pd-6402",
   "name": "600 Ultegra clipless pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ultegra-6400"
-  ],
+  "groupset_ids": ["shimano-600-ultegra-6400"],
   "type": "pedals",
   "model_number": "PD-6402",
   "weight_g": 450,

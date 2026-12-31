@@ -3,9 +3,7 @@
   "slug": "rd-ct10-sgs",
   "name": "Altus C10 rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-c10"
-  ],
+  "groupset_ids": ["shimano-altus-c10"],
   "type": "rear-derailleur",
   "model_number": "RD-CT10-SGS",
   "weight_g": 307,

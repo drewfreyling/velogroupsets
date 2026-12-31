@@ -3,9 +3,7 @@
   "slug": "fh-ad65-front",
   "name": "Adamas AX quick-release front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-adamas-ax"
-  ],
+  "groupset_ids": ["shimano-adamas-ax"],
   "type": "front-hub",
   "model_number": "FH-AD65",
   "weight_g": null,

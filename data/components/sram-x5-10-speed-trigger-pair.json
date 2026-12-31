@@ -1,0 +1,31 @@
+{
+  "id": "sram-x5-10-speed-trigger-pair",
+  "slug": "x5-10-speed-trigger-pair",
+  "name": "X5 ten-speed trigger control pair",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x5-10-speed"],
+  "type": "shifters",
+  "model_number": "X5 Trigger",
+  "weight_g": 250,
+  "weight_description": "Manufacturer-listed 250 g explicitly per pair for X5’s ten-speed front/rear trigger set on the 2016 range page. Double and triple front options are listed together; their reference weights are not distinguished. Cable/clamp inclusion is not explicitly identified. Nine-speed figures are not substituted.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=94",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 94: X5 ten-speed Exact Actuation trigger controls, 250 g explicitly per pair; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=146",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 146: X5 control options; double/triple front configurations; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-27"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "rear_speeds": 10,
+    "available_front_speeds": [2, 3],
+    "control_type": "Trigger",
+    "cable_pull_ratio": "Exact Actuation"
+  }
+}

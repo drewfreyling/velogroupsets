@@ -1,0 +1,55 @@
+{
+  "id": "sram-x9-2010-9-speed-long-rear-derailleur",
+  "slug": "x9-2010-9-speed-long-rear-derailleur",
+  "name": "X-9 2010 nine-speed long-cage rear derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x9-9-speed"],
+  "type": "rear-derailleur",
+  "model_number": "X-9",
+  "weight_g": null,
+  "weight_description": "Not yet resolved for the redesigned 2010 X-9 long cage: the detailed 2010 Product Collections plate, PDF page 78, explicitly labels Long as 215 g and Short as 195 g, but page 80 prints 195/204/215 g under an L/M/S header. The Long/Short assignment therefore conflicts within the same publication. The older MY2008 Rev. A publication, released March 2007, lists 230 g for an earlier Long chassis and is not a qualified substitute for this later redesign. No disputed figure is selected or averaged.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=40",
+    "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 40: X-9 2010 nine-speed long-cage rear derailleur: original manufacturer technical data and assembly requirements"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=40",
+      "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 40: X-9 2010 nine-speed long-cage rear derailleur: named component family and exact selected configuration"
+    },
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_RoadMTB_MY08_RevA.pdf#page=25",
+      "title": "Original SRAM New Technical Specifications 2008, Rev. A, released March 2007, publication 95.3115.003.000 E, PDF p. 25 / printed p. 23: X-9 long cage: exact 230 g weight column, eight/nine speeds, capacity and matching construction reference; original manufacturer specification book preserved by nuxx.net",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4129#page=78",
+      "title": "Original SRAM 2010 Product Collections, PDF p. 78: X-9 new slim-chassis rear derailleur: explicit cage captions differ in ordering from the same catalogue’s summary; manufacturer catalogue scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4129#page=80",
+      "title": "Original SRAM 2010 Product Collections, PDF p. 80: X-9 summary L/M/S ordering conflicts with the detailed caption for this long reference; weight retained as unknown; manufacturer catalogue scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "available_rear_speeds": [8, 9],
+    "cage": "Long",
+    "total_capacity_teeth": 45,
+    "maximum_sprocket_teeth": 34,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 22,
+    "actuation": "SRAM 1:1 Actuation Ratio, eight/nine-speed",
+    "spring_type": "Steel parallelogram spring",
+    "pulley_bearing_type": "Cartridge bearing and bushing, hardened (manufacturer wording)",
+    "cage_material": "Stamped, anodized aluminum outer and inner cages",
+    "construction": "Forged aluminum 6061 T6 B-knuckle, painted die-cast aluminum outer link, CNC-machined aluminum inner link; anodized aluminum hanger bolt.",
+    "configuration_reference_note": "The manufacturer explicitly lists eight/nine-speed operation for this family. Nine speeds identifies the selected matching range/control reference, not a later Exact Actuation assembly. Cage names and individual limits are transcribed from the table, not inferred from gearing or Shimano cage codes.",
+    "reference_edition": "SRAM 2010 Technical Manual, English edition, GEN.0000000001482",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_cage": "Long"
+  }
+}

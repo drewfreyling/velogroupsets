@@ -3,9 +3,7 @@
   "slug": "rd-m570",
   "name": "Deore LX rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m570"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m570"],
   "type": "rear-derailleur",
   "model_number": "RD-M570",
   "weight_g": 288,

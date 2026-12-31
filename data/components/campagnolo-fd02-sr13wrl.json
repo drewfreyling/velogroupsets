@@ -3,9 +3,7 @@
   "slug": "fd02-sr13wrl",
   "name": "Super Record front derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-super-record-13-speed"
-  ],
+  "groupset_ids": ["campagnolo-super-record-13-speed"],
   "type": "front-derailleur",
   "model_number": "FD02-SR13WRL",
   "weight_g": 153,

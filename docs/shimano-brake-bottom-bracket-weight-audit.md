@@ -6,6 +6,10 @@ Inventory reviewed on **5 December 2026**, at catalogue revision `d8c03d8`. The 
 
 ## Subsequent source findings
 
+The later [2005–2006 brake review](shimano-2005-2006-brake-weights.md) fills **BR-M525 at 219 g front** and adds two further weighted models: BR-M765 and BR-M760. These additions do not rewrite the historical inventory counts below. The former unpositioned BR-M525 reference now has an explicitly sourced Front basis with factory pads and fixing bolts.
+
+The [30 December cantilever review](shimano-cantilever-pair-weights.md) fills the existing **BR-M900 (340 g)** and **BR-M560 (360 g)** gaps and adds the missing **BR-M737 (364 g)**. Explicit front/rear set labels and complete factory assembly evidence qualify those references. The original audit counts and missing-record lists below remain historical.
+
 The [24 December caliper follow-up](shimano-road-caliper-details-and-weight-bases.md) resolves **BR-7900 at 293 g** and **BR-6700 at 317 g**, using the published figures unchanged and explicitly inferred pair bases approved by the owner. The earlier missing-record counts and lists below remain historical snapshots.
 
 The [20 December Deore control-pair review](shimano-deore-pair-weight-followup.md) resolves BL-MT60 at 310 g per pair: the 1987 scan was previously misread as 300 g, while both original editions print 310 g. The audit counts and missing-record lists below remain historical snapshots; BL-MT60 is no longer a current gap.
@@ -14,27 +18,27 @@ The [2005 hub-weight source review](shimano-2005-hub-weight-references.md#follow
 
 ## Coverage
 
-| Component type | Records | With a usable weight | Without a usable weight |
-| --- | ---: | ---: | ---: |
-| Bottom brackets | 74 | 40 | 34 |
-| Rim brakes / cantilevers / V-brakes | 134 | 69 | 65 |
-| Standalone brake-lever pairs | 74 | 47 | 27 |
-| Disc-brake calipers | 26 | 6 | 20 |
-| Disc-brake rotors | 15 | 10 | 5 |
-| Complete hydraulic brake systems | 2 | 0 | 2 |
+| Component type                      | Records | With a usable weight | Without a usable weight |
+| ----------------------------------- | ------: | -------------------: | ----------------------: |
+| Bottom brackets                     |      74 |                   40 |                      34 |
+| Rim brakes / cantilevers / V-brakes |     134 |                   69 |                      65 |
+| Standalone brake-lever pairs        |      74 |                   47 |                      27 |
+| Disc-brake calipers                 |      26 |                    6 |                      20 |
+| Disc-brake rotors                   |      15 |                   10 |                       5 |
+| Complete hydraulic brake systems    |       2 |                    0 |                       2 |
 
 ### Separate front/rear references are already weights
 
 Eight rim-brake models have null parent `weight_g` values but complete, positive front/rear references. They are included in the usable-weight count above, not the missing-weight list. Do not add the sides together to manufacture a pair weight.
 
-| Model | Front | Rear |
-| --- | ---: | ---: |
-| [BA-200](../data/components/shimano-ba-200.json) | 164 g | 166 g |
-| [BB-330](../data/components/shimano-bb-330.json) | 159 g | 157 g |
-| [BR-6200](../data/components/shimano-br-6200.json) | 159 g | 157 g |
-| [BR-6210](../data/components/shimano-br-6210.json) | 150 g | 147 g |
-| [BR-7200](../data/components/shimano-br-7200.json) | 160 g | 158 g |
-| [BR-7210](../data/components/shimano-br-7210.json) | 180 g | 178 g |
+| Model                                                | Front |  Rear |
+| ---------------------------------------------------- | ----: | ----: |
+| [BA-200](../data/components/shimano-ba-200.json)     | 164 g | 166 g |
+| [BB-330](../data/components/shimano-bb-330.json)     | 159 g | 157 g |
+| [BR-6200](../data/components/shimano-br-6200.json)   | 159 g | 157 g |
+| [BR-6210](../data/components/shimano-br-6210.json)   | 150 g | 147 g |
+| [BR-7200](../data/components/shimano-br-7200.json)   | 160 g | 158 g |
+| [BR-7210](../data/components/shimano-br-7210.json)   | 180 g | 178 g |
 | [BR-R8000](../data/components/shimano-br-r8000.json) | 182 g | 178 g |
 | [BR-R8100](../data/components/shimano-br-r8100.json) | 182 g | 180 g |
 
@@ -42,18 +46,18 @@ Eight rim-brake models have null parent `weight_g` values but complete, positive
 
 The following original manufacturer tables and brochures were revisited. These are specific findings, not a claim that every edition of every catalogue has been exhausted. PDF page numbers are used below.
 
-| Reference | Finding |
-| --- | --- |
-| [2009 TSS manual, PDF p. 125](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=125) | BR-7900 has a 293.3 g brochure figure, but that passage does not explicitly identify a front/rear pair. It was initially retained as a research lead; the 24 December review selects the later 2012 figure of 293 g with an explicitly inferred pair basis. |
+| Reference                                                                                                                                                     | Finding                                                                                                                                                                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [2009 TSS manual, PDF p. 125](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=125) | BR-7900 has a 293.3 g brochure figure, but that passage does not explicitly identify a front/rear pair. It was initially retained as a research lead; the 24 December review selects the later 2012 figure of 293 g with an explicitly inferred pair basis.                                  |
 | [2012 TSS manual, PDF p. 135](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2012_Shimano_Trade-Sales_Manual.pdf#page=135) | BR-6700 has a 317 g brochure figure without an explicit front/rear pair qualifier in that passage. The 24 December review accepts its pair basis by comparison with adjacent Ultegra generations, explicitly identified as inferred; the nearby shifter label is not used as brake evidence. |
-| [2011 specifications, PDF p. 90](https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=90) | Exact BR-7900 and BR-6700 columns establish factory pad and mounting configurations but have no weight row. They cannot resolve the brochure weight basis. |
-| [2014–2015 specifications v2.0, PDF p. 118](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=118) | BR-4600, BR-3500 and BR-2400 average-weight cells are dashed. A neighbouring 175 g/pc reference is not their mass and is not a pair total. |
-| [2017–2018 specifications v2.8, PDF pp. 152–153](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=152) | BR-4700, BR-R650, BR-R451, BR-R3000 and BR-R2000 have no published average weight in these tables. The separate [p. 153 table](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=153) names R3000/R2000 explicitly. |
-| [2018 TSS manual, PDF p. 382](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=382) | BR-R8000 explicitly has 182 g front / 178 g rear, already recorded. The 297 g and 335 g pair figures belong to BR-9000 and BR-6800 respectively, not BR-R8000. |
-| [2009 specifications, PDF p. 118](https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=118) | The road BB table identifies SM-BB7900, SM-FC7801 and BB-7703, but does not give their separate assembly weights. Crankset totals elsewhere do not supply those masses. |
-| [2012 specifications, PDF p. 107](https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=107) | SM-BB7900 and BB-7703 fit references still lack a separate mass. A supported spindle length is not itself a weight measurement. |
-| [2017–2018 specifications v2.8, PDF p. 176](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=176) | BB-RS500-PB already has its explicit 71 g press-fit reference. It is not an outstanding gap or a weight for BB-MT500-PA. |
-| [2025–2026 specifications v3.5, PDF pp. 61–62](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61) | BB-MT500-PA has no average weight in its column; [SM-BB52 on p. 62](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=62) explicitly has a dash. Do not copy weights from neighbouring XTR/XT columns. |
+| [2011 specifications, PDF p. 90](https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=90)                                         | Exact BR-7900 and BR-6700 columns establish factory pad and mounting configurations but have no weight row. They cannot resolve the brochure weight basis.                                                                                                                                   |
+| [2014–2015 specifications v2.0, PDF p. 118](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=118)               | BR-4600, BR-3500 and BR-2400 average-weight cells are dashed. A neighbouring 175 g/pc reference is not their mass and is not a pair total.                                                                                                                                                   |
+| [2017–2018 specifications v2.8, PDF pp. 152–153](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=152)          | BR-4700, BR-R650, BR-R451, BR-R3000 and BR-R2000 have no published average weight in these tables. The separate [p. 153 table](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=153) names R3000/R2000 explicitly.                             |
+| [2018 TSS manual, PDF p. 382](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=382)                                    | BR-R8000 explicitly has 182 g front / 178 g rear, already recorded. The 297 g and 335 g pair figures belong to BR-9000 and BR-6800 respectively, not BR-R8000.                                                                                                                               |
+| [2009 specifications, PDF p. 118](https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=118)                                       | The road BB table identifies SM-BB7900, SM-FC7801 and BB-7703, but does not give their separate assembly weights. Crankset totals elsewhere do not supply those masses.                                                                                                                      |
+| [2012 specifications, PDF p. 107](https://productinfo.shimano.com/pdfs/product/archive/2012_SPECIFICATION.pdf#page=107)                                       | SM-BB7900 and BB-7703 fit references still lack a separate mass. A supported spindle length is not itself a weight measurement.                                                                                                                                                              |
+| [2017–2018 specifications v2.8, PDF p. 176](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=176)               | BB-RS500-PB already has its explicit 71 g press-fit reference. It is not an outstanding gap or a weight for BB-MT500-PA.                                                                                                                                                                     |
+| [2025–2026 specifications v3.5, PDF pp. 61–62](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61)             | BB-MT500-PA has no average weight in its column; [SM-BB52 on p. 62](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=62) explicitly has a dash. Do not copy weights from neighbouring XTR/XT columns.                                          |
 
 ## What would resolve the remaining gaps
 

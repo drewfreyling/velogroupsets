@@ -3,9 +3,7 @@
   "slug": "bb-7703",
   "name": "Dura-Ace triple bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7700"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7700"],
   "type": "bottom-bracket",
   "model_number": "BB-7703",
   "weight_g": 217,
@@ -50,16 +48,10 @@
   "specifications": {
     "interface": "Octalink",
     "spindle_length_mm": 118.5,
-    "available_shell_widths_mm": [
-      68,
-      70
-    ],
+    "available_shell_widths_mm": [68, 70],
     "hollow_spindle": true,
     "bottom_bracket_type": "Cartridge",
-    "available_thread_standards": [
-      "BSA",
-      "Italian"
-    ],
+    "available_thread_standards": ["BSA", "Italian"],
     "available_spindle_shell_configurations": [
       "118.5 mm spindle; 68 mm shell; BC 1.37 × 24 TPI",
       "118.5 mm spindle; 70 mm shell; M36 × 24 TPI"

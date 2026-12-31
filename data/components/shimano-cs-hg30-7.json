@@ -3,9 +3,7 @@
   "slug": "cs-hg30-7",
   "name": "Altus C90 7-speed 11–28T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-c90"
-  ],
+  "groupset_ids": ["shimano-altus-c90"],
   "type": "cassette",
   "model_number": "CS-HG30-7",
   "weight_g": null,

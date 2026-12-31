@@ -1,0 +1,33 @@
+{
+  "id": "sram-nx-11-speed-grip-shift",
+  "slug": "nx-11-speed-grip-shift",
+  "name": "NX eleven-speed right-hand Grip Shift shifter",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-nx-11-speed"],
+  "type": "shifters",
+  "model_number": "NX Grip Shift",
+  "weight_g": 144,
+  "weight_description": "Distributor-listed 144 g for one original NX eleven-speed right-hand rear Grip Shift control in Sport Import’s 2018 catalogue, PDF p. 98 / printed p. 400. The source explicitly lists the eleven-speed rear version under the NX group and illustrates the right-hand control; this is not a pair or an NX Eagle trigger. The figure does not separately identify cable, clamp or lock-on grip inclusion, so those inclusions remain unspecified. This is a distributor reference rather than a claimed manufacturer weight-table figure.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=76",
+    "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 76: NX Grip Shift family, shared service drawing and separately listed grip hardware; no weight assigned by this drawing"
+  },
+  "sources": [
+    {
+      "url": "https://www.sportimport.de/downloads/SI_Kataloge/Sport_Import_Katalog_2018-Seite303_401-SRAM-Teil1-Screen.pdf#page=98",
+      "title": "Sport Import 2018 distributor catalogue, PDF p. 98 / printed p. 400: original NX eleven-speed rear Trigger at 142 g and Grip Shift at 144 g, under the NX group; not NX Eagle"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=76",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 76: NX Grip Shift family, shared service drawing and separately listed grip hardware; no weight assigned by this drawing"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 11,
+    "control_type": "Grip Shift",
+    "cable_pull_ratio": "X-Actuation"
+  }
+}

@@ -3,9 +3,7 @@
   "slug": "fh-ct90-6s",
   "name": "Altus C90 6-speed rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-c90"
-  ],
+  "groupset_ids": ["shimano-altus-c90"],
   "type": "rear-hub",
   "model_number": "FH-CT90-6S",
   "weight_g": null,

@@ -6,12 +6,12 @@ This review adds four missing weighted control pairs using existing record field
 
 The original [2026 manufacturer catalogue, PDF spread 16 / printed page 27](https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf#page=16), retrieved on 18 December, names these exact complete sets separately from the single right-hand and SRAM-compatible controls:
 
-| Model | Mounting style | Rear speeds | Front options | Manufacturer pair weight |
-| --- | --- | ---: | --- | ---: |
-| [SL-M10](../data/components/microshift-sl-m10.json) | Flat bar thumb | 10 | Double / triple | 128 g |
-| [SL-M11](../data/components/microshift-sl-m11.json) | Flat bar thumb | 11 | Double / triple | 128 g |
-| [BS-M10](../data/components/microshift-bs-m10.json) | Bar end | 10 | Double / triple | 150 g |
-| [BS-M11](../data/components/microshift-bs-m11.json) | Bar end | 11 | Double / triple | 150 g |
+| Model                                               | Mounting style | Rear speeds | Front options   | Manufacturer pair weight |
+| --------------------------------------------------- | -------------- | ----------: | --------------- | -----------------------: |
+| [SL-M10](../data/components/microshift-sl-m10.json) | Flat bar thumb |          10 | Double / triple |                    128 g |
+| [SL-M11](../data/components/microshift-sl-m11.json) | Flat bar thumb |          11 | Double / triple |                    128 g |
+| [BS-M10](../data/components/microshift-bs-m10.json) | Bar end        |          10 | Double / triple |                    150 g |
+| [BS-M11](../data/components/microshift-bs-m11.json) | Bar end        |          11 | Double / triple |                    150 g |
 
 All four rows explicitly describe plural shifters, a **2/3×10** or **2/3×11** configuration, **left friction** and **right index/friction**. These supply `weight_basis: "Pair"`, `rear_speeds`, `available_front_speeds: [2, 3]`, `front_shifting` and `right_shifter_mode`. No single front-speed count is chosen for the two supported configurations.
 

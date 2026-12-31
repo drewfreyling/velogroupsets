@@ -3,9 +3,7 @@
   "slug": "bl-m8100-br-m8100-front",
   "name": "BL-M8100 / BR-M8100 front hydraulic system",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8100"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8100"],
   "type": "disc-brake-system",
   "model_number": "BL-M8100 / BR-M8100",
   "weight_g": null,

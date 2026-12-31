@@ -1,0 +1,30 @@
+{
+  "id": "sram-xg-1195",
+  "slug": "xg-1195",
+  "name": "XG-1195 eleven-speed 10–42T cassette",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x01-11-speed"],
+  "type": "cassette",
+  "model_number": "XG-1195",
+  "weight_g": 268,
+  "weight_description": "Manufacturer-listed 268 g for the eleven-sprocket XG-1195 10–42T XD cassette in the original 2016 catalogue. Lockring inclusion is assumed under the catalogue guidelines.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=140",
+      "title": "SRAM 2016 original manufacturer catalogue, PDF/printed p. 140: XG-1195 268 g, eleven-speed, XD interface; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=76",
+      "title": "SRAM 2016 original manufacturer catalogue, PDF/printed p. 76: XG-1195 explicitly listed 10–42T range and X01 membership; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "sprocket_range": "10–42T",
+    "freehub_interface": "SRAM XD",
+    "construction": "X-DOME"
+  }
+}

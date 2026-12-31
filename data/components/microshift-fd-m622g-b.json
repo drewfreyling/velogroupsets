@@ -3,9 +3,7 @@
   "slug": "fd-m622g-b",
   "name": "XLE 11 clamp double front derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-xle-11"
-  ],
+  "groupset_ids": ["microshift-xle-11"],
   "type": "front-derailleur",
   "model_number": "FD-M622G-B",
   "weight_g": null,
@@ -32,14 +30,8 @@
     "front_speeds": 2,
     "rear_speeds": 11,
     "capacity_teeth": 12,
-    "chainstay_angle_range_degrees": [
-      63,
-      66
-    ],
-    "maximum_chainring_range_teeth": [
-      42,
-      46
-    ],
+    "chainstay_angle_range_degrees": [63, 66],
+    "maximum_chainring_range_teeth": [42, 46],
     "chainline_mm": 48.8,
     "cable_route": "Dual pull",
     "clamp_diameter_mm": 34.9,

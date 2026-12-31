@@ -3,10 +3,7 @@
   "slug": "ed-red-e1",
   "name": "RED AXS shift/brake control pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-red-axs-e1",
-    "sram-red-xplr-axs-e1"
-  ],
+  "groupset_ids": ["sram-red-axs-e1", "sram-red-xplr-axs-e1"],
   "type": "shifters",
   "model_number": "ED-RED-E1",
   "weight_g": null,

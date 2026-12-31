@@ -3,9 +3,7 @@
   "slug": "fc13-atb0092",
   "name": "Athena Triple eleven-speed 170 mm crankset (52/39/30T)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-triple-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-athena-triple-11-speed"],
   "type": "crankset",
   "model_number": "FC13-ATB0092",
   "weight_g": null,
@@ -31,11 +29,7 @@
     "reference_edition": "2017 assembly-code table; not necessarily original launch equipment",
     "rear_speeds": 11,
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      39,
-      30
-    ],
+    "chainrings_teeth": [52, 39, 30],
     "bolt_circle_diameter_mm": 135,
     "front_speeds": 3,
     "chainline_mm": 45.6,

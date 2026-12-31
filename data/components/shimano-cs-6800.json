@@ -3,9 +3,7 @@
   "slug": "cs-6800",
   "name": "Ultegra eleven-speed cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6800"
-  ],
+  "groupset_ids": ["shimano-ultegra-6800"],
   "type": "cassette",
   "model_number": "CS-6800",
   "weight_g": 212,
@@ -30,18 +28,6 @@
   "specifications": {
     "rear_speeds": 11,
     "sprocket_range": "11–23T",
-    "sprockets_teeth": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      21,
-      23
-    ]
+    "sprockets_teeth": [11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 23]
   }
 }

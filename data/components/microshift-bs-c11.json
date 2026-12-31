@@ -3,9 +3,7 @@
   "slug": "bs-c11",
   "name": "Bar end shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-arsis-11"
-  ],
+  "groupset_ids": ["microshift-arsis-11"],
   "type": "shifters",
   "model_number": "BS-C11",
   "weight_g": 136,

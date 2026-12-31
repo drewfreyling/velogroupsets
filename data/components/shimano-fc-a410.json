@@ -3,9 +3,7 @@
   "slug": "fc-a410",
   "name": "RSX 7-speed double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rsx"
-  ],
+  "groupset_ids": ["shimano-rsx"],
   "type": "crankset",
   "model_number": "FC-A410",
   "weight_g": null,
@@ -28,10 +26,7 @@
     }
   ],
   "specifications": {
-    "chainrings_teeth": [
-      46,
-      36
-    ],
+    "chainrings_teeth": [46, 36],
     "front_speeds": 2,
     "rear_speeds": 7,
     "bolt_circle_diameter_mm": 110

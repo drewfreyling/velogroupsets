@@ -1,0 +1,27 @@
+{
+  "id": "sram-ex1-8-speed",
+  "slug": "ex1-8-speed",
+  "name": "EX1",
+  "manufacturer_id": "sram",
+  "model_number": "8-speed",
+  "start_year": 2016,
+  "category": "mtb",
+  "sources": [
+    {
+      "url": "https://www.bikeradar.com/news/sram-gives-e-mountain-bikes-a-little-something-extra",
+      "title": "BikeRadar contemporary 2016 EX1 introduction report: first launch of the original 8-speed range",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.sportimport.de/downloads/SI_Kataloge/Sport_Import_Katalog_2018-Seite303_401-SRAM-Teil1-Screen.pdf#page=75",
+      "title": "Sport Import 2018 distributor catalogue, PDF p. 75 / printed p. 377: EX1 eight-speed derailleur 289 g, 48T maximum and rear trigger 122 g",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.sportimport.de/downloads/SI_Kataloge/2019/Sport_Import-Katalog_2019-SRAM.pdf#page=15",
+      "title": "Sport Import 2019 distributor catalogue, PDF p. 15 / printed p. 177: EX1 eight-speed system, XG-899 11–48T cassette and PC EX1 144-link chain",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "generation": "Original eight-speed mid-drive e-MTB drivetrain, distinct from eleven-speed and Eagle systems. Inventory follows the reviewed 2018/2019 distributor catalogues and manufacturer service identities; later documented revisions are not assumed to have existed at launch."
+}

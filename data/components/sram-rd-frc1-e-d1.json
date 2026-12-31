@@ -3,9 +3,7 @@
   "slug": "rd-frc1-e-d1",
   "name": "Force XPLR eTap AXS rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-force-xplr-etap-axs-d1"
-  ],
+  "groupset_ids": ["sram-force-xplr-etap-axs-d1"],
   "type": "rear-derailleur",
   "model_number": "RD-FRC1-E-D1",
   "weight_g": 308,

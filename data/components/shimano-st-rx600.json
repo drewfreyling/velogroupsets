@@ -3,9 +3,7 @@
   "slug": "st-rx600",
   "name": "GRX shifters pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-grx-rx600"
-  ],
+  "groupset_ids": ["shimano-grx-rx600"],
   "type": "shifters",
   "model_number": "ST-RX600",
   "weight_g": 613,
@@ -44,24 +42,15 @@
     "reach_adjustable": true,
     "brake_lever_material": "Aluminum",
     "bracket_material": "Engineering composite",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "front_speeds": 2,
     "rear_speeds": 11,
     "brake_actuation": "Hydraulic",
     "brake_type": "Hydraulic disc",
     "brake_fluid": "Shimano mineral oil",
-    "brake_hose_options": [
-      "SM-BH90-JK-SSR",
-      "SM-BH90-J-SSR"
-    ],
+    "brake_hose_options": ["SM-BH90-JK-SSR", "SM-BH90-J-SSR"],
     "hose_joint": "Straight",
-    "recommended_caliper_models": [
-      "BR-RX810",
-      "BR-RX410"
-    ],
+    "recommended_caliper_models": ["BR-RX810", "BR-RX410"],
     "funnel_bleeding": true,
     "clamp_band_material": "Steel",
     "shift_outer_casing_lever": "OT-SP41",

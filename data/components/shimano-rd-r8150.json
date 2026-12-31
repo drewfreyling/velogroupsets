@@ -3,9 +3,7 @@
   "slug": "rd-r8150",
   "name": "Ultegra Di2 rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-di2-r8100"
-  ],
+  "groupset_ids": ["shimano-ultegra-di2-r8100"],
   "type": "rear-derailleur",
   "model_number": "RD-R8150",
   "weight_g": 262,

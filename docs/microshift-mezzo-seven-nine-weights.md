@@ -10,15 +10,15 @@ The existing RD-M36L and RD-M36S records gain nine-speed Mezzo membership from t
 
 ## Qualified weights
 
-| Exact model or pair | Weighed configuration | Weight |
-| --- | --- | ---: |
-| [TS39-2L / TS39-7R](../data/components/microshift-ts39-2l-ts39-7r.json) | 2×7 Thumb-Tap pair | 140 + 145 = 285 g |
-| [TS39-L / TS39-7R](../data/components/microshift-ts39-l-ts39-7r.json) | 3×7 Thumb-Tap pair | 140 + 145 = 285 g |
-| [TS39-2L / TS39-9R](../data/components/microshift-ts39-2l-ts39-9r.json) | 2×9 Thumb-Tap pair | 140 + 145 = 285 g |
-| [TS39-L / TS39-9R](../data/components/microshift-ts39-l-ts39-9r.json) | 3×9 Thumb-Tap pair | 140 + 145 = 285 g |
-| [CS-H072](../data/components/microshift-cs-h072-12-28.json) | Seven-speed 12–28T, nickel plated | 261 g |
-| [CS-H071](../data/components/microshift-cs-h071-12-28.json) | Seven-speed 12–28T, black plated | 261 g |
-| [FD-M292](../data/components/microshift-fd-m292.json) | 2×9, 34.9 mm band clamp, dual pull | 141 g |
+| Exact model or pair                                                     | Weighed configuration              |            Weight |
+| ----------------------------------------------------------------------- | ---------------------------------- | ----------------: |
+| [TS39-2L / TS39-7R](../data/components/microshift-ts39-2l-ts39-7r.json) | 2×7 Thumb-Tap pair                 | 140 + 145 = 285 g |
+| [TS39-L / TS39-7R](../data/components/microshift-ts39-l-ts39-7r.json)   | 3×7 Thumb-Tap pair                 | 140 + 145 = 285 g |
+| [TS39-2L / TS39-9R](../data/components/microshift-ts39-2l-ts39-9r.json) | 2×9 Thumb-Tap pair                 | 140 + 145 = 285 g |
+| [TS39-L / TS39-9R](../data/components/microshift-ts39-l-ts39-9r.json)   | 3×9 Thumb-Tap pair                 | 140 + 145 = 285 g |
+| [CS-H072](../data/components/microshift-cs-h072-12-28.json)             | Seven-speed 12–28T, nickel plated  |             261 g |
+| [CS-H071](../data/components/microshift-cs-h071-12-28.json)             | Seven-speed 12–28T, black plated   |             261 g |
+| [FD-M292](../data/components/microshift-fd-m292.json)                   | 2×9, 34.9 mm band clamp, dual pull |             141 g |
 
 The four complete control pairs follow the [manufacturer-side weight rule](weights-guidelines.md#shifters). Printed page 25 gives each exact left model at 140 g and each exact right model at 145 g. The records retain the calculation, both model numbers, individual figures, front/rear speeds and pair basis. The triple left code is TS39-L; no TS39-3L model is invented. Cable and housing inclusion remains unspecified.
 

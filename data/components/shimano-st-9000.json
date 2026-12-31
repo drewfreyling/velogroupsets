@@ -3,9 +3,7 @@
   "slug": "st-9000",
   "name": "Dura-Ace shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-9000"
-  ],
+  "groupset_ids": ["shimano-dura-ace-9000"],
   "type": "shifters",
   "model_number": "ST-9000",
   "weight_g": 365,

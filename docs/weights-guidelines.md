@@ -114,17 +114,17 @@ Identify whether a pedal reference describes **one pedal** or a **left/right pai
 
 For a known `weight_g`, the following `specifications` fields identify the actual weight reference. Broader model options remain separate. Descriptions and citations must support these fields; machine checks do not prove a source's truth.
 
-| Type | Required weight-reference fields |
-| --- | --- |
-| Crankset | Positive `crank_length_mm`, positive integer `chainrings_teeth` list, `includes_bottom_bracket: false` |
-| Bottom bracket | `interface`; square-taper assemblies also require positive `spindle_length_mm` |
-| Shifter sets / standalone brake levers | `weight_basis: "Pair"` |
-| Calculated shifter pairs | `weight_basis: "Pair"`, `weight_method: "Sum of manufacturer side weights"`, distinct non-empty `left_model` / `right_model`, positive `left_weight_g` / `right_weight_g`; `weight_g` equals their sum |
-| Calculated pairs from an explicit each/per-lever figure | `weight_basis: "Pair"`, `weight_method: "Twice manufacturer per-lever weight"`, positive `per_lever_weight_g`; `weight_g` equals twice that input |
-| Single right-hand 1× shifters | `weight_basis: "Single"`, `control_side: "Right"`, `front_speeds: 1`, integer `rear_speeds` ≥ 2 |
-| Rim-brake calipers | `weight_basis: "Pair"`, `"Front"` or `"Rear"`; `includes_brake_pads: true` and `includes_mounting_bolts: true` |
-| Front derailleur | `mount: "Braze-on"`, `"Clamp"` or `"Direct mount"`; clamp weights require positive `clamp_diameter_mm` or a two-value increasing `clamp_diameter_range_mm` for one documented band |
-| Cassette | Integer `rear_speeds` of at least two; an increasing `sprocket_range` such as `11–28T` or a complete increasing `sprockets_teeth` list whose length matches the speed count; if both are present they must agree |
+| Type                                                    | Required weight-reference fields                                                                                                                                                                                 |
+| ------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Crankset                                                | Positive `crank_length_mm`, positive integer `chainrings_teeth` list, `includes_bottom_bracket: false`                                                                                                           |
+| Bottom bracket                                          | `interface`; square-taper assemblies also require positive `spindle_length_mm`                                                                                                                                   |
+| Shifter sets / standalone brake levers                  | `weight_basis: "Pair"`                                                                                                                                                                                           |
+| Calculated shifter pairs                                | `weight_basis: "Pair"`, `weight_method: "Sum of manufacturer side weights"`, distinct non-empty `left_model` / `right_model`, positive `left_weight_g` / `right_weight_g`; `weight_g` equals their sum           |
+| Calculated pairs from an explicit each/per-lever figure | `weight_basis: "Pair"`, `weight_method: "Twice manufacturer per-lever weight"`, positive `per_lever_weight_g`; `weight_g` equals twice that input                                                                |
+| Single right-hand 1× shifters                           | `weight_basis: "Single"`, `control_side: "Right"`, `front_speeds: 1`, integer `rear_speeds` ≥ 2                                                                                                                  |
+| Rim-brake calipers                                      | `weight_basis: "Pair"`, `"Front"` or `"Rear"`; `includes_brake_pads: true` and `includes_mounting_bolts: true`                                                                                                   |
+| Front derailleur                                        | `mount: "Braze-on"`, `"Clamp"` or `"Direct mount"`; clamp weights require positive `clamp_diameter_mm` or a two-value increasing `clamp_diameter_range_mm` for one documented band                               |
+| Cassette                                                | Integer `rear_speeds` of at least two; an increasing `sprocket_range` such as `11–28T` or a complete increasing `sprockets_teeth` list whose length matches the speed count; if both are present they must agree |
 
 Hub-skewer exclusions remain mandatory even when the weight is unknown. All records still require a `weight_g` field, description and sources. Unknown weights use null, never zero or an invented number.
 

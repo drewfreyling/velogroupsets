@@ -3,9 +3,7 @@
   "slug": "cn-hg54",
   "name": "Deore ten-speed chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m4100"
-  ],
+  "groupset_ids": ["shimano-deore-m4100"],
   "type": "chain",
   "model_number": "CN-HG54",
   "weight_g": 273,

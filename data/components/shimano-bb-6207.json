@@ -3,9 +3,7 @@
   "slug": "bb-6207",
   "name": "600 EX square-taper bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6207"
-  ],
+  "groupset_ids": ["shimano-600-ex-6207"],
   "type": "bottom-bracket",
   "model_number": "BB-6207",
   "weight_g": null,
@@ -34,23 +32,9 @@
   ],
   "specifications": {
     "interface": "Square taper",
-    "available_spindle_lengths_mm": [
-      116,
-      119,
-      121.5,
-      124.5
-    ],
-    "available_shell_widths_mm": [
-      68,
-      70
-    ],
-    "double_reference_spindle_lengths_mm": [
-      116,
-      119
-    ],
-    "triple_reference_spindle_lengths_mm": [
-      121.5,
-      124.5
-    ]
+    "available_spindle_lengths_mm": [116, 119, 121.5, 124.5],
+    "available_shell_widths_mm": [68, 70],
+    "double_reference_spindle_lengths_mm": [116, 119],
+    "triple_reference_spindle_lengths_mm": [121.5, 124.5]
   }
 }

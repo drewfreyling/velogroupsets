@@ -3,9 +3,7 @@
   "slug": "4031",
   "name": "Super Record bottom bracket",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-super-record-original"
-  ],
+  "groupset_ids": ["campagnolo-super-record-original"],
   "type": "bottom-bracket",
   "model_number": "4031",
   "weight_g": null,

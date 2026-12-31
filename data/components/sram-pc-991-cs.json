@@ -1,0 +1,46 @@
+{
+  "id": "sram-pc-991-cs",
+  "slug": "pc-991-cs",
+  "name": "PC-991 CS nine-speed chain",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x0-9-speed"],
+  "type": "chain",
+  "model_number": "PC-991 CS",
+  "weight_g": 294,
+  "weight_description": "Manufacturer-listed 294 g for the nine-speed PC-991 CS chain at 114 links in the 2011 Product Collections table, PDF page 138 / printed page 143; the 2010 table on PDF page 81 gives the same reference. PowerLink Gold is the specified connecting system, but its inclusion in the weighed figure is not separately stated. The HP and CS variants retain their own published masses and identities; no chain length is scaled and no connector mass is added or subtracted.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=73",
+    "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 73: PC-991 Hollow Pin and PC-991 Cross Step named explicitly, with PowerLink Gold joining instructions",
+    "retrieved_on": "2026-12-29"
+  },
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/4129#page=75",
+      "title": "Original SRAM 2010 Product Collections, PDF p. 75: X.0 nine-speed Select inventory explicitly names PG-990 11–32T / 11–34T and recommends PC-991 CS/HP chains; manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4132#page=138",
+      "title": "Original SRAM 2011 Product Collections, PDF p. 138 / printed p. 143: PC-991 CS: nine speeds, 294 g at 114 links, PowerChain II and PowerLink Gold; manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4129#page=81",
+      "title": "Original SRAM 2010 Product Collections, PDF p. 81: PC-991 CS: nine speeds, 294 g at 114 links, PowerChain II and PowerLink Gold; matching earlier reference, manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=73",
+      "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 73: PC-991 Hollow Pin and PC-991 Cross Step named explicitly, with PowerLink Gold joining instructions",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "link_count": 114,
+    "link_type": "PowerLink Gold",
+    "construction": "Cross Step; chrome-hardened pins",
+    "chain_technology": "PowerChain II",
+    "weight_source_type": "Manufacturer-listed"
+  }
+}

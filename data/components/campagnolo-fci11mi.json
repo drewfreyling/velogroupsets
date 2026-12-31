@@ -3,9 +3,7 @@
   "slug": "fci11mi",
   "name": "Mirage crankset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-mirage-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-mirage-8-speed"],
   "type": "crankset",
   "model_number": "FCI11MI",
   "weight_g": null,

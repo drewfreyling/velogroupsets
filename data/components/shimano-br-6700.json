@@ -3,10 +3,7 @@
   "slug": "br-6700",
   "name": "Ultegra brake calipers (front and rear pair)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6700",
-    "shimano-ultegra-di2-6770"
-  ],
+  "groupset_ids": ["shimano-ultegra-6700", "shimano-ultegra-di2-6770"],
   "type": "brake-calipers",
   "model_number": "BR-6700",
   "weight_g": 317,
@@ -63,18 +60,8 @@
     "caliper_quick_release_lever": true,
     "shoe_angle_adjustable": true,
     "spring_tension_adjustable": true,
-    "optional_brake_pads": [
-      "R55C for carbon rim",
-      "R55C for ceramic rim",
-      "R55C3 for carbon rim"
-    ],
-    "available_pivot_nut_lengths_mm": [
-      10.5,
-      12.5,
-      18,
-      27,
-      32
-    ],
+    "optional_brake_pads": ["R55C for carbon rim", "R55C for ceramic rim", "R55C3 for carbon rim"],
+    "available_pivot_nut_lengths_mm": [10.5, 12.5, 18, 27, 32],
     "cartridge_shoe_holder_material": "Aluminum",
     "c_arm_material": "Aluminum",
     "y_arm_material": "Aluminum",

@@ -3,9 +3,7 @@
   "slug": "rd-m46s",
   "name": "Marvo LT rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-marvo-lt"
-  ],
+  "groupset_ids": ["microshift-marvo-lt"],
   "type": "rear-derailleur",
   "model_number": "RD-M46S",
   "weight_g": 307,
@@ -57,10 +55,7 @@
     "cage": "Short",
     "maximum_sprocket_reference_note": "The 2026 manufacturer model table lists a 28–36T largest sprocket (printed page 24), while its directory lists 32–36T (printed page 82). Both establish the 36T upper limit, replacing the older 2016–2017 reference of 34T. The conflicting lower endpoint is unresolved; no minimum largest-sprocket value is selected.",
     "capacity_reference_note": "The exact RD-M46S row in both the 2026 model table (printed page 24) and directory (printed page 82) specifies 39T total capacity. This replaces the 35T RD-M46S figure in the 2016–2017 illustrated range page; the differently coded RD-M48S technical-table option is not substituted.",
-    "available_front_speeds": [
-      1,
-      2
-    ],
+    "available_front_speeds": [1, 2],
     "front_speed_reference_note": "The exact RD-M46S product heading in the 2018 catalogue, printed page 29, explicitly identifies 1/2×9. These front-speed configurations apply to that published rear-speed configuration, not every separately recorded rear-speed option or chainring/cassette combination. No front-chainring tooth difference is inferred."
   }
 }

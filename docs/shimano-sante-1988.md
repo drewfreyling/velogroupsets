@@ -8,13 +8,13 @@ This batch adds eight Santé component records and fills four existing Santé we
 
 The brochure does contain the hub figures the project owner identified:
 
-| Brochure reference | Published figure | What the publication establishes |
-| --- | --- | --- |
-| FH-7402, eight-speed rear | 460 g | PDF p. 10 says rear without sprockets; it does not establish quick-release exclusion |
-| FH-7400-6/7, 126 mm rear | 439 g | PDF p. 10 says rear without sprockets; it does not establish quick-release exclusion |
-| HB-7400-F, front | 228 g | PDF p. 10 lists a front-hub figure and describes quick-release parts, without specifying skewer exclusion |
-| FH-5000, seven-speed rear | 430 g | PDF p. 15 says rear without sprockets, not without skewers |
-| HB-5000, front | 232 g | PDF p. 15 describes the QR lever and covered QR nut without specifying that they are excluded |
+| Brochure reference        | Published figure | What the publication establishes                                                                          |
+| ------------------------- | ---------------- | --------------------------------------------------------------------------------------------------------- |
+| FH-7402, eight-speed rear | 460 g            | PDF p. 10 says rear without sprockets; it does not establish quick-release exclusion                      |
+| FH-7400-6/7, 126 mm rear  | 439 g            | PDF p. 10 says rear without sprockets; it does not establish quick-release exclusion                      |
+| HB-7400-F, front          | 228 g            | PDF p. 10 lists a front-hub figure and describes quick-release parts, without specifying skewer exclusion |
+| FH-5000, seven-speed rear | 430 g            | PDF p. 15 says rear without sprockets, not without skewers                                                |
+| HB-5000, front            | 232 g            | PDF p. 15 describes the QR lever and covered QR nut without specifying that they are excluded             |
 
 These figures are documented here as source findings, **not published as canonical hub weights**. The [hub guidelines](weights-guidelines.md#hubs) require weights without skewers. No quick-release weight is estimated, subtracted or borrowed from another model. The existing Dura-Ace hub records retain null weights with the source limitation explained. New HB-5000-F and FH-5000-7 records likewise retain unknown weights, while adding the documented 100/126 mm over-locknut dimensions, 28/32/36-hole options and seven-speed rear configuration.
 
@@ -24,16 +24,16 @@ The full Santé model suffixes come from the Shimano-hosted [HB-5000-F drawing](
 
 ## Weights added
 
-| Model | Weight | Exact weighed reference | PDF page |
-| --- | --- | --- | --- |
-| FC-5000 | 689 g | 170 mm arms, 52/42T Biopace double, excluding the separately listed BB set | 15 |
-| BB-5000 | 295 g | Complete square-taper bottom-bracket set, 108 mm spindle | 15 |
-| FD-5000 | 100 g | FD-5000-B band-type reference, 28.6 mm clamp | 15 |
-| HP-5000 | 100 g | Complete threaded headset, 32.5 mm total / 10.5 mm lower stack | 15 |
-| RD-5001-SS | 191 g | Short cage, six/seven-speed SIS | 14 |
-| BR-5000-49 | 310 g | Complete front/rear pair with factory pads and sunken pivot bolts, 39–49 mm reach | 15 |
-| BL-5001 | 266 g | Complete left/right aero brake-lever pair, 97.5 mm lever reach | 15 |
-| CS-5000 | 233 g | Seven-speed 12–21T sprockets and spacers | 15 |
+| Model      | Weight | Exact weighed reference                                                           | PDF page |
+| ---------- | ------ | --------------------------------------------------------------------------------- | -------- |
+| FC-5000    | 689 g  | 170 mm arms, 52/42T Biopace double, excluding the separately listed BB set        | 15       |
+| BB-5000    | 295 g  | Complete square-taper bottom-bracket set, 108 mm spindle                          | 15       |
+| FD-5000    | 100 g  | FD-5000-B band-type reference, 28.6 mm clamp                                      | 15       |
+| HP-5000    | 100 g  | Complete threaded headset, 32.5 mm total / 10.5 mm lower stack                    | 15       |
+| RD-5001-SS | 191 g  | Short cage, six/seven-speed SIS                                                   | 14       |
+| BR-5000-49 | 310 g  | Complete front/rear pair with factory pads and sunken pivot bolts, 39–49 mm reach | 15       |
+| BL-5001    | 266 g  | Complete left/right aero brake-lever pair, 97.5 mm lever reach                    | 15       |
+| CS-5000    | 233 g  | Seven-speed 12–21T sprockets and spacers                                          | 15       |
 
 FC-5000 and BB-5000 have **separate published weights**. The crankset figure is not calculated by subtracting the bottom bracket from a combined assembly. The [FC-5000/BB-5000 drawing](https://si.shimano.com/en/pdfs/ev/FC-5000_BB-5000-0836/EV-FC-5000_BB-5000-0836.pdf) confirms 108 mm spindle entries for both 68 and 70 mm shells, matching the brochure's `68-W108` / `70-W108` notation. The weighed BB thread/shell variant remains unspecified; the required spindle length is established.
 

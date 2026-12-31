@@ -3,11 +3,7 @@
   "slug": "cn6-vl",
   "name": "Veloce Ultra Narrow ten-speed chain",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-veloce-10-speed",
-    "campagnolo-mirage-10-speed",
-    "campagnolo-xenon-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-veloce-10-speed", "campagnolo-mirage-10-speed", "campagnolo-xenon-10-speed"],
   "type": "chain",
   "model_number": "CN6-VL",
   "weight_g": 258,

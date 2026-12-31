@@ -3,9 +3,7 @@
   "slug": "fc-7200",
   "name": "Dura-Ace EX double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ex-7200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ex-7200"],
   "type": "crankset",
   "model_number": "FC-7200",
   "weight_g": null,
@@ -29,29 +27,9 @@
   ],
   "specifications": {
     "front_speeds": 2,
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      172.5,
-      175
-    ],
-    "available_inner_chainrings_teeth": [
-      39,
-      40,
-      41,
-      42,
-      43,
-      44,
-      45
-    ],
-    "available_outer_chainrings_teeth": [
-      48,
-      49,
-      50,
-      51,
-      52,
-      53
-    ],
+    "available_crank_lengths_mm": [165, 170, 172.5, 175],
+    "available_inner_chainrings_teeth": [39, 40, 41, 42, 43, 44, 45],
+    "available_outer_chainrings_teeth": [48, 49, 50, 51, 52, 53],
     "crank_type": "Cotterless",
     "crank_material": "Anodized light alloy",
     "chainring_material": "Anodized light alloy",

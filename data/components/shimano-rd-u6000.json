@@ -1,0 +1,49 @@
+{
+  "id": "shimano-rd-u6000",
+  "slug": "rd-u6000",
+  "name": "CUES rear derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-cues-u6000"],
+  "type": "rear-derailleur",
+  "model_number": "RD-U6000",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the exact manufacturer specification column has no numeric average weight. Published capacity and sprocket limits do not establish a weight or a Shimano SS/GS cage code.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=214",
+    "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 214 / printed p. 211: exact RD-U6000 column: all four tooth limits, smallest supported largest sprocket, chain and pulley references",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=214",
+      "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 214 / printed p. 211: exact RD-U6000 column: all four tooth limits, smallest supported largest sprocket, chain and pulley references",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=82",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 82: CUES U6000 flat-handlebar 1×11 system: SL-U6000-11R, RD-U6000, FC-U6000-1, CS-LG400-11, CN-LG500 and bottom brackets",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=84",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 84: CUES U6000 flat-handlebar 1×10 system: SL-U6000-10R, shared RD-U6000 / FC-U6000-1, CS-LG400-10 and CN-LG500",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "cage": null,
+    "front_speeds": 1,
+    "rear_speeds": 11,
+    "total_capacity_teeth": 39,
+    "maximum_sprocket_teeth": 50,
+    "minimum_largest_sprocket_teeth": 48,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 0,
+    "guide_pulley_teeth": 13,
+    "tension_pulley_teeth": 13,
+    "compatible_chain": "LINKGLIDE, HG 11-speed",
+    "derailleur_technology": "SHIMANO SHADOW RD+",
+    "available_rear_speeds": [10, 11],
+    "reference_configuration": "The 1×11 reference uses an 11–50T cassette. The same named derailleur also serves the documented 1×10 / 11–48T system; the maximum across its supported configurations is not a claim that every cassette works with every shifter."
+  }
+}

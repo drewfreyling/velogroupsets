@@ -3,9 +3,7 @@
   "slug": "st-at10-x",
   "name": "Altus A10-X shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-a10"
-  ],
+  "groupset_ids": ["shimano-altus-a10"],
   "type": "shifters",
   "model_number": "ST-AT10-X",
   "weight_g": null,

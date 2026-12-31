@@ -3,9 +3,7 @@
   "slug": "pd-7401",
   "name": "Dura-Ace clipless pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7400"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7400"],
   "type": "pedals",
   "model_number": "PD-7401",
   "weight_g": 416,

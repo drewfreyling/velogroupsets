@@ -3,13 +3,11 @@
   "slug": "fd-red-b1",
   "name": "RED braze-on front derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-red-b1-10-speed"
-  ],
+  "groupset_ids": ["sram-red-b1-10-speed"],
   "type": "front-derailleur",
   "model_number": "FD-RED-B1",
-  "weight_g": null,
-  "weight_description": "Weight not yet sourced: The service page supplies a braze-on weight basis without a numerical weight. A generic used RED ten-speed listing does not identify the Yaw/revision reference reliably; the 2012 launch sample figures are not adopted as a production B1 weight.",
+  "weight_g": 74,
+  "weight_description": "Manufacturer-listed 74 g for the ten-speed mechanical RED Yaw braze-on front derailleur in the 2013 Product Collections table headed SRAM RED 2012 (PDF p. 14). The chain spotter with hardware is separately listed at 12 g and is not included in this 74 g reference; no combined total is calculated and no clamp adapter is selected. The exact FD-RED-B1 service specifications identify ten-speed Road-Yaw and braze-on mounting, matching this production catalogue reference. It is not the older non-Yaw RED derailleur, eleven-speed RED 22, or a 2012 prototype-sample measurement.",
   "technical_document": {
     "url": "https://www.sram.com/en/service/models/fd-red-b1",
     "title": "SRAM FD-RED-B1 manufacturer service specifications and technical documents",
@@ -25,6 +23,14 @@
       "url": "https://www.sram.com/en/service/models/fd-red-b1",
       "title": "SRAM FD-RED-B1 current manufacturer service-table reference: exact model rear speeds, chain technology, routing, mounting and clamp options; fields explicitly marked n/a are not selected as defaults",
       "retrieved_on": "2026-12-01"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4136#page=14",
+      "title": "Original SRAM 2013 Product Collections, PDF p. 14: SRAM RED 2012 ten-speed Yaw front derailleur, 74 g braze-on; chain spotter with hardware separately 12 g; manufacturer scan preserved by Bike Catalogs"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=17",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 17: FD-RED-B1 among mechanical RED Yaw front assemblies; separate chain spotter, attaching bolt and clamp adapters"
     }
   ],
   "specifications": {
@@ -36,6 +42,8 @@
     "chainring_compatibility": "46/36T, 48/34T, 50/34T, 53/39T",
     "cable_route": "Bottom pull",
     "front_derailleur_technology": "Road-Yaw",
-    "chain_technology": "10 Speed Powerchain"
+    "chain_technology": "10 Speed Powerchain",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2013 Product Collections, SRAM RED 2012 table"
   }
 }

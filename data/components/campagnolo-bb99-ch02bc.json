@@ -3,10 +3,7 @@
   "slug": "bb99-ch02bc",
   "name": "Chorus 102 mm English bottom bracket",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-9-speed",
-    "campagnolo-chorus-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-chorus-9-speed", "campagnolo-chorus-10-speed"],
   "type": "bottom-bracket",
   "model_number": "BB99-CH02BC",
   "weight_g": 220,

@@ -3,9 +3,7 @@
   "slug": "fd-m300-normal-band-1990",
   "name": "Exage 300LX normal-band front derailleur (1990 reference)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-300lx-m300"
-  ],
+  "groupset_ids": ["shimano-exage-300lx-m300"],
   "type": "front-derailleur",
   "model_number": "FD-M300",
   "weight_g": 135,
@@ -25,10 +23,7 @@
   "specifications": {
     "mount": "Clamp",
     "clamp_type": "Normal band",
-    "clamp_diameter_range_mm": [
-      28,
-      28.6
-    ],
+    "clamp_diameter_range_mm": [28, 28.6],
     "front_speeds": 3,
     "capacity_biopace_teeth": 24,
     "capacity_round_chainrings_teeth": 26,

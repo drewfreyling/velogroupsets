@@ -3,9 +3,7 @@
   "slug": "hb-m900-f",
   "name": "XTR front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m900"
-  ],
+  "groupset_ids": ["shimano-xtr-m900"],
   "type": "front-hub",
   "model_number": "HB-M900-F",
   "weight_g": null,
@@ -26,11 +24,7 @@
     "over_locknut_dimension_mm": 100,
     "axle_length_mm": 108,
     "axle_diameter_mm": 9,
-    "available_spoke_holes": [
-      28,
-      32,
-      36
-    ],
+    "available_spoke_holes": [28, 32, 36],
     "flange_pitch_circle_diameter_mm": 38,
     "hub_shell_material": "Aluminum",
     "hub_shell_finish": "Titanium color anodized",

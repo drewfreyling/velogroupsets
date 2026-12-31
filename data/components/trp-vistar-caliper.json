@@ -1,0 +1,39 @@
+{
+  "id": "trp-vistar-caliper",
+  "slug": "vistar-caliper",
+  "name": "VISTAR hydraulic disc-brake caliper",
+  "manufacturer_id": "trp",
+  "groupset_ids": ["trp-vistar-road", "trp-vistar-gravel"],
+  "type": "disc-brake-caliper",
+  "model_number": "VISTAR",
+  "weight_g": null,
+  "weight_description": "One VISTAR hydraulic caliper, excluding the control, hose and rotor. A positional weight including pads and mounting bolts is not established. The 463 g per-wheel complete-system figure is not substituted for this caliper.",
+  "technical_document": {
+    "url": "https://trpcycling.com/products/vistar-caliper",
+    "title": "TRP VISTAR replacement caliper manufacturer listing; mounting and two-piston configuration confirmed by the matching VISTAR system specification",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://trpcycling.com/products/vistar-caliper",
+      "title": "TRP VISTAR replacement caliper manufacturer listing; mounting and two-piston configuration confirmed by the matching VISTAR system specification",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://trpcycling.com/products/vistar-shift-brake-system",
+      "title": "TRP VISTAR shift/brake system: left/right controls and electronic CMD functions; 463 g per-wheel figure describes a hydraulic system, not lever-only mass",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0840/7783/8623/files/VISTARPOWERSHIFT_User_Manuel.pdf?v=1749144350",
+      "title": "Original TRP VISTAR manual: RD-C8000E/RD-G8000E, HD-S8000E controls, FC-C8000/FC-G8000 cranks and twelve-sprocket cassette compatibility",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "actuation": "Hydraulic",
+    "mount": "Flat mount",
+    "piston_count": 2
+  }
+}

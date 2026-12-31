@@ -1,0 +1,44 @@
+{
+  "id": "sram-x4-2010-8-speed-long-rear-derailleur",
+  "slug": "x4-2010-8-speed-long-rear-derailleur",
+  "name": "X-4 8-speed long-cage rear derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x4-8-speed"],
+  "type": "rear-derailleur",
+  "model_number": "X-4",
+  "weight_g": 280,
+  "weight_description": "Manufacturer-listed 280 g specifically for the long-cage X-4 rear derailleur in the 2011 Product Collections table, PDF page 137. The selected 8-speed SRAM 1:1 reference follows the named range; the 2010 manual separately documents seven/eight-speed operation and the exact cage construction. This is the published complete-derailleur figure, not a cage conversion or a weight transferred from X5, an earlier SX 4 or a later Exact Actuation model.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=40",
+    "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 40: X-4 long cage: selected 8-speed reference, shared 34T largest / 11T smallest / 22T front difference, construction and printed capacity"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=40",
+      "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 40: X-4 long cage: selected 8-speed reference, shared 34T largest / 11T smallest / 22T front difference, construction and printed capacity"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4132#page=137",
+      "title": "Original SRAM 2011 Product Collections, PDF p. 137: X4 rear derailleur: explicitly labelled 280 g Long / 270 g Medium, selected 8-speed reference; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-30"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 8,
+    "available_rear_speeds": [7, 8],
+    "cage": "Long",
+    "total_capacity_teeth": 45,
+    "maximum_sprocket_teeth": 34,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 22,
+    "actuation": "SRAM 1:1 Actuation Ratio, seven/eight-speed",
+    "pulley_bearing_type": "Bushing",
+    "cage_material": "E-coated steel outer cage; steel inner cage",
+    "construction": "Aluminum B-knuckle, zinc-alloy outer link, composite inner link and steel hanger bolt.",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_cage": "Long",
+    "configuration_reference_note": "The 2010 manual explicitly lists seven/eight-speed operation. The X4 cage-specific total capacity is printed directly in the technical table.",
+    "spring_type": "Steel parallelogram spring"
+  }
+}

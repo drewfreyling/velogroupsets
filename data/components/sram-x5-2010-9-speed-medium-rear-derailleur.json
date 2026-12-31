@@ -1,0 +1,50 @@
+{
+  "id": "sram-x5-2010-9-speed-medium-rear-derailleur",
+  "slug": "x5-2010-9-speed-medium-rear-derailleur",
+  "name": "X-5 2010 nine-speed medium-cage rear derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x5-9-speed"],
+  "type": "rear-derailleur",
+  "model_number": "X-5",
+  "weight_g": 290,
+  "weight_description": "Manufacturer-listed 290 g for the medium-cage X-5 eight/nine-speed SRAM 1:1 rear derailleur, selected nine-speed reference. The original 2011 Product Collections X5 table, PDF page 137, explicitly assigns 299 g to Long and 290 g to Medium; the 2010 line-up table on PDF page 80 agrees. The older MY2008 Rev. A publication, released March 2007, left Medium as N/A; its long-cage figure is not transferred. No hardware deduction, cage conversion or ten-speed model substitution is made.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=40",
+    "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 40: X-5 2010 nine-speed medium-cage rear derailleur: original manufacturer technical data and assembly requirements"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=40",
+      "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 40: X-5 2010 nine-speed medium-cage rear derailleur: named component family and exact selected configuration"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4129#page=80",
+      "title": "Original SRAM 2010 Product Collections, PDF p. 80: X5 eight/nine-speed rear-derailleur row: 299/290 g in the L/M weight columns; manufacturer catalogue scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4132#page=137",
+      "title": "Original SRAM 2011 Product Collections, PDF p. 137: X5 eight/nine-speed rear derailleur: explicitly labelled 299 g long / 290 g medium; manufacturer catalogue scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "available_rear_speeds": [8, 9],
+    "cage": "Medium",
+    "total_capacity_teeth": 37,
+    "maximum_sprocket_teeth": 34,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 22,
+    "actuation": "SRAM 1:1 Actuation Ratio, eight/nine-speed",
+    "spring_type": "Steel parallelogram spring",
+    "pulley_bearing_type": "Bushing",
+    "cage_material": "E-coated steel outer cage; steel inner cage",
+    "construction": "Aluminum B-knuckle and outer link, E-coated steel inner link; steel hanger bolt.",
+    "configuration_reference_note": "The manufacturer explicitly lists eight/nine-speed operation for this family. Nine speeds identifies the selected matching range/control reference, not a later Exact Actuation assembly. Cage names and individual limits are transcribed from the table, not inferred from gearing or Shimano cage codes.",
+    "reference_edition": "SRAM 2010 Technical Manual, English edition, GEN.0000000001482",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_cage": "Medium"
+  }
+}

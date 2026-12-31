@@ -1,0 +1,42 @@
+{
+  "id": "sram-x01-dh-10-speed-medium-rear-derailleur",
+  "slug": "x01-dh-10-speed-medium-rear-derailleur",
+  "name": "X01 DH ten-speed medium-cage rear derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x01-dh-10-speed"],
+  "type": "rear-derailleur",
+  "model_number": "X01 DH X-HORIZON",
+  "weight_g": null,
+  "weight_description": "Not yet qualified for the specific ten-speed Exact Actuation assembly: the 2016 manufacturer range page/table gives 263 g for the medium cage but covers separate seven-speed X-Actuation and ten-speed Exact Actuation versions without identifying which speed/revision was weighed. The family claim is retained as a lead, not transferred across the different actuation assemblies.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=51",
+    "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 51: X01 DH rear-derailleur family and seven-/ten-speed service assemblies; no unverified complete numeric revision selected"
+  },
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=79",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 79: explicit ten-speed Exact Actuation option alongside seven-speed X-Actuation, separate Short/Medium cages and unassigned cage-weight references; preserved by distributor Propartes"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=141",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 141: 1×10 Exact Actuation / 1×7 X-Actuation family; Short 257 g / Medium 263 g without a selected weighed speed/revision; preserved by distributor Propartes"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=51",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 51: X01 DH rear-derailleur family and seven-/ten-speed service assemblies; no unverified complete numeric revision selected"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "rear_speeds": 10,
+    "cage": "Medium",
+    "cage_material": "Aluminum",
+    "cable_pull_ratio": "Exact Actuation",
+    "clutch": true,
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": null,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null,
+    "configuration_reference_note": "The manufacturer explicitly distinguishes ten-speed Exact Actuation from seven-speed X-Actuation. Cassette tooth ranges and unmatched service-table options do not establish these four absolute limits."
+  }
+}

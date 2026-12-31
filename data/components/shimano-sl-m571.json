@@ -3,9 +3,7 @@
   "slug": "sl-m571",
   "name": "Deore LX 3×9 standalone shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m580"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m580"],
   "type": "shifters",
   "model_number": "SL-M571",
   "weight_g": 240,

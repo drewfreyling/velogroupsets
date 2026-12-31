@@ -3,9 +3,7 @@
   "slug": "fc-m737",
   "name": "Deore XT crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m737"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m737"],
   "type": "crankset",
   "model_number": "FC-M737",
   "weight_g": 694,
@@ -29,15 +27,8 @@
   ],
   "specifications": {
     "crank_length_mm": 175,
-    "chainrings_teeth": [
-      42,
-      32,
-      22
-    ],
+    "chainrings_teeth": [42, 32, 22],
     "includes_bottom_bracket": false,
-    "bolt_circle_diameters_mm": [
-      94,
-      58
-    ]
+    "bolt_circle_diameters_mm": [94, 58]
   }
 }

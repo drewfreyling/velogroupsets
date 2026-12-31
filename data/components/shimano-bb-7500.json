@@ -33,9 +33,26 @@
       "url": "https://drive.google.com/file/d/1nhlBEB76WGQO9qj5PtkOyTIPzvBFie6V/view",
       "title": "Original Shimano Bicycle System Components 1981, PDF page 29: BB-7500 explicitly listed with the conventional-pitch FC-7500 track crankset",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FC-7500-DURA-ACE%20TRACK-0157/EV-FC-7500-DURA-ACE%20TRACK-0157B.pdf",
+      "title": "Shimano FC-7500 / BB-7500 exploded view EV-0157B: exact track assembly, retained-ball bearings, 107/109 mm spindles and English/French/Italian cups",
+      "retrieved_on": "2026-12-30"
+    },
+    {
+      "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
+      "title": "Original Shimano Bicycle System Components, April 1982, PDF page 26 / printed page 23: BB-7500 107 mm/68 mm and 109 mm/70 mm spindle/shell diagram, cup threads and optional super-polished ball race; no bottom-bracket weight",
+      "retrieved_on": "2026-12-30"
     }
   ],
   "specifications": {
-    "interface": "Square taper"
+    "interface": "Square taper",
+    "bearing_type": "Retained balls",
+    "available_spindle_lengths_mm": [107, 109],
+    "available_shell_widths_mm": [68, 70],
+    "available_spindle_shell_configurations": ["107 mm spindle; 68 mm shell", "109 mm spindle; 70 mm shell"],
+    "available_threads": ["English 1.37 inch × 24 TPI", "French 35 × 1.0 mm", "Italian 36 mm × 24 TPI"],
+    "ball_race_finish": "Super polished (catalogue option)",
+    "spindle_reference_note": "The FC-7500 / BB-7500 catalogue diagram pairs the 107 mm spindle with a 68 mm shell and the 109 mm spindle with a 70 mm shell. These are available fittings, not an identification of the spindle used for the separately published 256 g BB-parts figure."
   }
 }

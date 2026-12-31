@@ -3,9 +3,7 @@
   "slug": "st-6770",
   "name": "Ultegra Di2 shift/brake control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-di2-6770"
-  ],
+  "groupset_ids": ["shimano-ultegra-di2-6770"],
   "type": "shifters",
   "model_number": "ST-6770",
   "weight_g": null,

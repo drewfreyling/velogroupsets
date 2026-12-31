@@ -3,10 +3,7 @@
   "slug": "bb-lp26-e",
   "name": "Square-taper bottom bracket (E-type)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-mc34",
-    "shimano-alivio-mc16"
-  ],
+  "groupset_ids": ["shimano-stx-mc34", "shimano-alivio-mc16"],
   "type": "bottom-bracket",
   "model_number": "BB-LP26-E",
   "weight_g": null,
@@ -30,9 +27,6 @@
   ],
   "specifications": {
     "interface": "Square taper",
-    "available_spindle_lengths_mm": [
-      110.5,
-      113
-    ]
+    "available_spindle_lengths_mm": [110.5, 113]
   }
 }

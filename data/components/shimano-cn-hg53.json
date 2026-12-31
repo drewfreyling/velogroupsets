@@ -3,10 +3,7 @@
   "slug": "cn-hg53",
   "name": "Sora and Deore nine-speed chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sora-3400",
-    "shimano-deore-m530"
-  ],
+  "groupset_ids": ["shimano-sora-3400", "shimano-deore-m530"],
   "type": "chain",
   "model_number": "CN-HG53",
   "weight_g": 299,

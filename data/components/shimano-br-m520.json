@@ -3,9 +3,7 @@
   "slug": "br-m520",
   "name": "Exage ES cantilever brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-es-m520"
-  ],
+  "groupset_ids": ["shimano-exage-es-m520"],
   "type": "brake-calipers",
   "model_number": "BR-M520",
   "weight_g": null,

@@ -2,19 +2,19 @@
 
 Reviewed on **25 December 2026** from exact model columns in Shimano's specification handbook. This pass fills **79 absent specification entries across eleven existing records**, using only existing field names and schemas. All weights, existing capacity limits, cage codes, identities, memberships and primary documents remain unchanged.
 
-| Model | Minimum permitted largest sprocket | Construction | Compatible chain | Cage material | Entries added |
-| --- | --- | --- | --- | --- | --- |
-| [RD-R9100](../data/components/shimano-rd-r9100.json), existing SS reference | 25T | SHIMANO SHADOW RD | LINKGLIDE, HG 11-speed | Carbon outer plate; CFRP inner plate | 8 |
-| [RD-R8000-SS](../data/components/shimano-rd-r8000-ss.json) | 25T | SHIMANO SHADOW RD | LINKGLIDE, HG 11-speed | Aluminum, both plates | 7 |
-| [RD-R8000-GS](../data/components/shimano-rd-r8000-gs.json) | 28T | SHIMANO SHADOW RD | LINKGLIDE, HG 11-speed | Aluminum, both plates | 7 |
-| [RD-R7000-SS](../data/components/shimano-rd-r7000-ss.json) | 25T | SHIMANO SHADOW RD | LINKGLIDE, HG 11-speed | Aluminum, both plates | 7 |
-| [RD-R7000-GS](../data/components/shimano-rd-r7000-gs.json) | 28T | SHIMANO SHADOW RD | LINKGLIDE, HG 11-speed | Aluminum, both plates | 7 |
-| [RD-4700-SS](../data/components/shimano-rd-4700-ss.json) | 25T | Double servo | HG-X 10-speed | Steel, both plates | 7 |
-| [RD-4700-GS](../data/components/shimano-rd-4700-gs.json) | 28T, selected front-double reference | Double servo | HG-X 10-speed | Steel, both plates | 8 |
-| [RD-R3000-SS](../data/components/shimano-rd-r3000-ss.json) | 25T | Double servo | HG 9-speed | Steel, both plates | 7 |
-| [RD-R3000-GS](../data/components/shimano-rd-r3000-gs.json) | 28T | Double servo | HG 9-speed | Steel, both plates | 7 |
-| [RD-R2000-SS](../data/components/shimano-rd-r2000-ss.json) | 25T | Double servo | HG 8/7/6-speed | Steel, both plates | 7 |
-| [RD-R2000-GS](../data/components/shimano-rd-r2000-gs.json) | 28T | Double servo | HG 8/7/6-speed | Steel, both plates | 7 |
+| Model                                                                       | Minimum permitted largest sprocket   | Construction      | Compatible chain       | Cage material                        | Entries added |
+| --------------------------------------------------------------------------- | ------------------------------------ | ----------------- | ---------------------- | ------------------------------------ | ------------- |
+| [RD-R9100](../data/components/shimano-rd-r9100.json), existing SS reference | 25T                                  | SHIMANO SHADOW RD | LINKGLIDE, HG 11-speed | Carbon outer plate; CFRP inner plate | 8             |
+| [RD-R8000-SS](../data/components/shimano-rd-r8000-ss.json)                  | 25T                                  | SHIMANO SHADOW RD | LINKGLIDE, HG 11-speed | Aluminum, both plates                | 7             |
+| [RD-R8000-GS](../data/components/shimano-rd-r8000-gs.json)                  | 28T                                  | SHIMANO SHADOW RD | LINKGLIDE, HG 11-speed | Aluminum, both plates                | 7             |
+| [RD-R7000-SS](../data/components/shimano-rd-r7000-ss.json)                  | 25T                                  | SHIMANO SHADOW RD | LINKGLIDE, HG 11-speed | Aluminum, both plates                | 7             |
+| [RD-R7000-GS](../data/components/shimano-rd-r7000-gs.json)                  | 28T                                  | SHIMANO SHADOW RD | LINKGLIDE, HG 11-speed | Aluminum, both plates                | 7             |
+| [RD-4700-SS](../data/components/shimano-rd-4700-ss.json)                    | 25T                                  | Double servo      | HG-X 10-speed          | Steel, both plates                   | 7             |
+| [RD-4700-GS](../data/components/shimano-rd-4700-gs.json)                    | 28T, selected front-double reference | Double servo      | HG-X 10-speed          | Steel, both plates                   | 8             |
+| [RD-R3000-SS](../data/components/shimano-rd-r3000-ss.json)                  | 25T                                  | Double servo      | HG 9-speed             | Steel, both plates                   | 7             |
+| [RD-R3000-GS](../data/components/shimano-rd-r3000-gs.json)                  | 28T                                  | Double servo      | HG 9-speed             | Steel, both plates                   | 7             |
+| [RD-R2000-SS](../data/components/shimano-rd-r2000-ss.json)                  | 25T                                  | Double servo      | HG 8/7/6-speed         | Steel, both plates                   | 7             |
+| [RD-R2000-GS](../data/components/shimano-rd-r2000-gs.json)                  | 28T                                  | Double servo      | HG 8/7/6-speed         | Steel, both plates                   | 7             |
 
 Each exact column also affirms a **cable adjuster** and **11T pulleys**, filling separate guide- and tension-pulley tooth fields. RD-R9100 additionally gains its explicitly listed **aluminum bracket**. RD-4700-GS additionally gains a note preserving its conditional lower largest-sprocket limits.
 

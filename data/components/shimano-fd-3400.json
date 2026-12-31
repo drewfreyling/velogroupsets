@@ -3,9 +3,7 @@
   "slug": "fd-3400",
   "name": "Sora front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sora-3400"
-  ],
+  "groupset_ids": ["shimano-sora-3400"],
   "type": "front-derailleur",
   "model_number": "FD-3400",
   "weight_g": null,
@@ -41,10 +39,7 @@
     "rear_speeds": 9,
     "maximum_front_difference_teeth": 16,
     "front_speeds": 2,
-    "available_mount_types": [
-      "Clamp",
-      "Braze-on"
-    ],
+    "available_mount_types": ["Clamp", "Braze-on"],
     "chainline_mm": 43.5,
     "maximum_chainring_teeth": 53
   }

@@ -3,9 +3,7 @@
   "slug": "ep11-at1c",
   "name": "Athena shifters pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-athena-11-speed"],
   "type": "shifters",
   "model_number": "EP11-AT1C",
   "weight_g": 372,

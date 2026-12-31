@@ -1,0 +1,32 @@
+{
+  "id": "sram-pg-1030",
+  "slug": "pg-1030",
+  "name": "PG-1030 ten-speed 11–36T cassette",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x5-10-speed", "sram-gx-2x10"],
+  "type": "cassette",
+  "model_number": "PG-1030",
+  "weight_g": 395,
+  "weight_description": "Manufacturer-listed 395 g for the PG-1030 ten-sprocket 11–36T cassette on the 2016 X5 range page and exact cassette-table column. Lockring inclusion is assumed under the catalogue guidelines.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=94",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 94: X5 range explicitly includes PG-1030 11–36T cassette, 395 g; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=146",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 146: PG-1030 ten-speed cassette column: 11–36T, 395 g; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=86",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 86: PG-1030 explicitly listed under GX 2×10: ten-speed 11–36T, 395 g; preserved by distributor Propartes"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "sprocket_range": "11–36T"
+  }
+}

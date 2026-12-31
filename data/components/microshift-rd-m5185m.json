@@ -3,9 +3,7 @@
   "slug": "rd-m5185m",
   "name": "Acolyte 1× rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-acolyte"
-  ],
+  "groupset_ids": ["microshift-acolyte"],
   "type": "rear-derailleur",
   "model_number": "RD-M5185M",
   "weight_g": 387.5,

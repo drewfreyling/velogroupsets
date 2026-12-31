@@ -1,0 +1,31 @@
+{
+  "id": "campagnolo-fc-01csor",
+  "slug": "fc-01csor",
+  "name": "Record OR CD triple crankset",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-record-or-8-speed"],
+  "type": "crankset",
+  "model_number": "FC-01CSOR",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the manufacturer identifies FC-01CSOR, 170/175 mm arms and its CD triple-ring options, but gives no numeric crankset-only weight with a complete arm/ring/BB-exclusion reference. No mass is estimated or subtracted.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_2.html",
+      "title": "Original Campagnolo 1992 Off-Road Range, printed November 1991 (11/91), scan 2: FC-01CSOR: Record OR CD triple crankset and explicit group membership; manufacturer brochure preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 8,
+    "available_crank_lengths_mm": [170, 175],
+    "chainring_mount": "CD cassette-type system",
+    "bcd_reference_note": "Manufacturer specifies a CD cassette-type ring system; no numeric BCD is provided in the reviewed plate.",
+    "crank_arm_material": "Heat-forged aeronautical alloy",
+    "chainring_material": "Steel inner/middle rings; aluminum outer ring",
+    "chainring_options": "Inner 20/22T, middle 30/32T, outer 42/44T. These are separately listed ring choices, not an invented list of complete cross-combinations.",
+    "specification_reference_note": "Incorporated extractor; manufacturer CD ring system.",
+    "reference_edition": "Campagnolo 1992 Off-Road Range, printed November 1991 (11/91)"
+  }
+}

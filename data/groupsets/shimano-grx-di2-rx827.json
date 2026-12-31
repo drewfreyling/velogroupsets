@@ -1,0 +1,22 @@
+{
+  "id": "shimano-grx-di2-rx827",
+  "slug": "grx-di2-rx827",
+  "name": "GRX Di2",
+  "manufacturer_id": "shimano",
+  "model_number": "RX827",
+  "start_year": 2025,
+  "category": "gravel",
+  "generation": "Fully wireless 1×12-speed generation using RD-RX827-SGS with documented shared RX825 controls and RX820 cranks/brakes. Distinct from the original RX825 semi-wireless 2×12-speed system; the manufacturer line-up groups this configuration under RX820/RX825.",
+  "sources": [
+    {
+      "url": "https://bike.shimano.com/en-NA/stories/article/shimano-gravel-goes-wireless.html",
+      "title": "Shimano introduces fully wireless GRX RX827 1×12 Di2; original announcement with a manufacturer page-level June 2025 timestamp",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=30",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 30: RX827 named range and explicit component inventory",
+      "retrieved_on": "2026-12-26"
+    }
+  ]
+}

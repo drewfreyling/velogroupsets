@@ -1,0 +1,35 @@
+{
+  "id": "campagnolo-ekar-ergopower",
+  "slug": "ekar-ergopower",
+  "name": "Ekar left/right shift-brake controls",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-ekar-13-speed"],
+  "type": "shifters",
+  "model_number": "Ekar Ergopower",
+  "weight_g": 420,
+  "weight_description": "Manufacturer-listed 420 g for the complete left/right Ekar Ergopower control set, catalogued together in the 2022 manufacturer publication. Accepted as a pair under the existing catalogue-set convention; the separate caliper figures are not included or added. This is not a per-lever figure and is not doubled.",
+  "technical_document": {
+    "url": "https://www.campagnolo.com/gb-en/ekar-ergopower-controls/CCLEKAR1X13S.html",
+    "title": "Campagnolo Ekar Ergopower manufacturer control-set specifications, hydraulic braking and listed 420 g",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://www.campagnolo.com/gb-en/ekar-ergopower-controls/CCLEKAR1X13S.html",
+      "title": "Campagnolo Ekar Ergopower manufacturer control-set specifications, hydraulic braking and listed 420 g",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.campagnolo.com/on/demandware.static/-/Library-Sites-campagnoloLibrary/default/dw12beb808/pdf/035_2482_Campagnolo-catalogue-6-2022-ENG.pdf#page=7",
+      "title": "Campagnolo 2022 manufacturer catalogue, PDF p. 7: Ekar Ergopower left/right controls pictured and catalogued as one 420 g model set",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 1,
+    "rear_speeds": 13,
+    "shifting": "Mechanical",
+    "brake_actuation": "Hydraulic"
+  }
+}

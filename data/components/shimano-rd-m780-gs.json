@@ -3,9 +3,7 @@
   "slug": "rd-m780-gs",
   "name": "Deore XT rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m780"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m780"],
   "type": "rear-derailleur",
   "model_number": "RD-M780-GS",
   "weight_g": 230,

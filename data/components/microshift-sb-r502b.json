@@ -3,9 +3,7 @@
   "slug": "sb-r502b",
   "name": "Drop bar shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-centos-10"
-  ],
+  "groupset_ids": ["microshift-centos-10"],
   "type": "shifters",
   "model_number": "SB-R502B",
   "weight_g": 494,

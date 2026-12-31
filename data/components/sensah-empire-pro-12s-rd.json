@@ -3,9 +3,7 @@
   "slug": "empire-pro-12s-rd",
   "name": "EMPIRE PRO twelve-speed rear derailleur",
   "manufacturer_id": "sensah",
-  "groupset_ids": [
-    "sensah-empire-pro-12s"
-  ],
+  "groupset_ids": ["sensah-empire-pro-12s"],
   "type": "rear-derailleur",
   "model_number": "EMPIRE PRO 12S RD",
   "weight_g": null,

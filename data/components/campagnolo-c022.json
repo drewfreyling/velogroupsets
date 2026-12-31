@@ -3,10 +3,7 @@
   "slug": "c022",
   "name": "Croce d’Aune / Athena clamp-mounted front derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-croce-daune-b000",
-    "campagnolo-athena-d000a"
-  ],
+  "groupset_ids": ["campagnolo-croce-daune-b000", "campagnolo-athena-d000a"],
   "type": "front-derailleur",
   "model_number": "C022",
   "weight_g": null,

@@ -1,0 +1,41 @@
+{
+  "id": "sram-x4-2010-3x8-trigger-pair",
+  "slug": "x4-2010-3x8-trigger-pair",
+  "name": "X-4 3×8 trigger-shifter pair",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x4-8-speed"],
+  "type": "shifters",
+  "model_number": "X-4",
+  "weight_g": 265,
+  "weight_description": "Manufacturer-listed 265 g per complete left/right X-4 trigger-shifter pair in the 2011 Product Collections table, PDF page 137. The original 2010 manual identifies the indexed triple-front/8-speed rear configuration and SRAM 1:1 rear actuation. The figure is explicitly per pair, not a doubled individual weight or a sum of unlabelled sides. Cable and housing inclusion in the weighing is not separately established.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=54",
+    "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 54: X-4 complete indexed triple-front/8-speed rear trigger set, Impulse release, standard cables, window indicators and handlebar clamp range"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=54",
+      "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 54: X-4 complete indexed triple-front/8-speed rear trigger set, Impulse release, standard cables, window indicators and handlebar clamp range"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4132#page=137",
+      "title": "Original SRAM 2011 Product Collections, PDF p. 137: X4 trigger controls: 265 g explicitly per pair, 8 rear speeds, composite body and triple-front pairing; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-30"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 8,
+    "control_type": "Trigger",
+    "shifting": "Indexed",
+    "actuation": "SRAM 1:1 Actuation Ratio (rear)",
+    "release_mechanism": "Impulse Technology",
+    "gear_indicator": "Window",
+    "cable_adjuster": "Indexing",
+    "body_material": "Composite",
+    "handlebar_clamp_diameter_range_mm": [22.1, 22.3],
+    "weight_source_type": "Manufacturer-listed",
+    "control_assembly": "Complete left/right indexed triple-front and 8-speed rear controls. The manual calls the cables Standard without identifying their material; compatibility with other front derailleurs does not establish additional groupset membership."
+  }
+}

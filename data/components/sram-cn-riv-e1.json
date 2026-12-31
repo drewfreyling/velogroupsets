@@ -3,9 +3,7 @@
   "slug": "cn-riv-e1",
   "name": "Rival Flattop chain, twelve-speed reference",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-rival-axs-e1"
-  ],
+  "groupset_ids": ["sram-rival-axs-e1"],
   "type": "chain",
   "model_number": "CN-RIV-E1",
   "weight_g": null,

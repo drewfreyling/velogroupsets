@@ -1,0 +1,41 @@
+{
+  "id": "shimano-hb-m778",
+  "slug": "hb-m778",
+  "name": "Deore XT 15 mm Center Lock front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-xt-m770"],
+  "type": "front-hub",
+  "model_number": "HB-M778",
+  "weight_g": 169,
+  "weight_description": "Manufacturer-listed 169 g for the complete HB-M778 Deore XT Center Lock front hub for a 15 mm fork through axle, with 100 mm over-locknut width, without the rotor lockring or quick release. The exact 2009 Trade Sales Support Manual column (PDF/printed p. 209) explicitly says w/o Lockring and its hub-weight footnote says without QR. The factory internal hub axle remains included; the external fork through axle is supplied with the fork. The weighed drilling is not selected from the listed 32/36-hole options. The adjacent lockring footnote gives a separate 10.5 g figure, but no lockring, axle or skewer mass is added or deducted.",
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HB-M778-2840/EV-HB-M778-2840C.pdf",
+      "title": "Shimano EV-HB-M778-2840C: exact HB-M778 complete factory assembly and service parts; internal axle or control components identified independently from weight"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=209",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed p. 209: Deore XT HB-M758 205 g and HB-M778 169 g without lockring; both 15 mm through-axle models, 100 mm O.L.D.; Average Weight footnote explicitly without QR, distinct from adjacent with-QR hub weights"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2010_SPECIFICATION.pdf#page=71",
+      "title": "Shimano 2010 specification archive, dated 11 January 2009, PDF p. 71 / printed p. 138: Deore XT HB-M778 Center Lock and HB-M758 six-bolt front hubs, both 15 mm / 100 mm, 32/36-hole options; fork supplies their through axles"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "axle_type": "15 mm through axle",
+    "rotor_mount": "Center Lock",
+    "over_locknut_dimension_mm": 100,
+    "spoke_hole_options": [32, 36],
+    "weight_exclusions": ["Quick release", "Fork through axle", "Disc brake rotor lock ring"],
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2009 Trade Sales Support Manual",
+    "includes_rotor_lockring": false
+  },
+  "weight_excludes_skewers": true,
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/HB-M778-2840/EV-HB-M778-2840C.pdf",
+    "title": "Shimano EV-HB-M778-2840C: exact HB-M778 complete factory assembly and service parts; internal axle or control components identified independently from weight"
+  }
+}

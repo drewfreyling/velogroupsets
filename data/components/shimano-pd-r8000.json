@@ -3,10 +3,7 @@
   "slug": "pd-r8000",
   "name": "Ultegra SPD-SL pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-r8000",
-    "shimano-ultegra-di2-r8050"
-  ],
+  "groupset_ids": ["shimano-ultegra-r8000", "shimano-ultegra-di2-r8050"],
   "type": "pedals",
   "model_number": "PD-R8000",
   "weight_g": 248,
@@ -52,18 +49,12 @@
     "sealed_mechanism": true,
     "cleat_retention_adjustable": true,
     "supplied_cleat_model": "SM-SH11",
-    "optional_cleat_models": [
-      "SM-SH10",
-      "SM-SH12"
-    ],
+    "optional_cleat_models": ["SM-SH10", "SM-SH12"],
     "cartridge_axle": true,
     "stack_height_mm": 15.8,
     "body_cover_material": "Special stainless",
     "standard_axle_pedal_center_mm": 53,
     "standard_axle_road_clearance_degrees": 33,
-    "available_axle_types": [
-      "Standard axle",
-      "4 mm longer axle"
-    ]
+    "available_axle_types": ["Standard axle", "4 mm longer axle"]
   }
 }

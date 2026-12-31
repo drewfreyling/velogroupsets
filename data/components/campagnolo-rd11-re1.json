@@ -3,9 +3,7 @@
   "slug": "rd11-re1",
   "name": "Record eleven-speed short-cage rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-11-speed"],
   "type": "rear-derailleur",
   "model_number": "RD11-RE1",
   "weight_g": 172,

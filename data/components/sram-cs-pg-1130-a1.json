@@ -1,12 +1,9 @@
 {
   "id": "sram-cs-pg-1130-a1",
   "slug": "cs-pg-1130-a1",
-  "name": "Rival 1 cassette",
+  "name": "PG-1130 eleven-speed cassette",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-rival-1-11-speed",
-    "sram-apex-1-11-speed"
-  ],
+  "groupset_ids": ["sram-rival-1-11-speed", "sram-apex-1-11-speed", "sram-nx-11-speed"],
   "type": "cassette",
   "model_number": "CS-PG-1130-A1",
   "weight_g": 538,
@@ -36,6 +33,11 @@
       "url": "https://www.worldwidecyclery.com/products/sram-pg-1130-11-42-11spd-cassette",
       "title": "Worldwide Cyclery: PG-1130, 538 g for eleven-speed 11–42T, full sprocket sequence",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://www.bikeradar.com/news/sram-nx-the-most-affordable-1x11-drivetrain-yet",
+      "title": "BikeRadar, 11 February 2016 NX launch report: original eleven-speed component list, manufacturer-supplied product images and configuration details",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {
@@ -43,19 +45,7 @@
     "sprocket_options": "11-26T, 11-28T, 11-32T, 11-36T, 11-42T",
     "freehub_interface": "n/a, Splined 11",
     "sprocket_range": "11–42T",
-    "sprockets_teeth": [
-      11,
-      13,
-      15,
-      17,
-      19,
-      22,
-      25,
-      28,
-      32,
-      36,
-      42
-    ],
+    "sprockets_teeth": [11, 13, 15, 17, 19, 22, 25, 28, 32, 36, 42],
     "weight_source_type": "Retailer-listed"
   }
 }

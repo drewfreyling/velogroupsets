@@ -3,9 +3,7 @@
   "slug": "fc-frc-e1",
   "name": "Force AXS crankset",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-force-axs-e1"
-  ],
+  "groupset_ids": ["sram-force-axs-e1"],
   "type": "crankset",
   "model_number": "FC-FRC-E1",
   "weight_g": 622,
@@ -36,10 +34,7 @@
     "front_speeds": 2,
     "spindle_interfaces": "DUB",
     "crank_length_mm": 172.5,
-    "chainrings_teeth": [
-      48,
-      35
-    ],
+    "chainrings_teeth": [48, 35],
     "includes_bottom_bracket": false,
     "includes_power_meter": false,
     "weight_reference_spindle_interface": "DUB",

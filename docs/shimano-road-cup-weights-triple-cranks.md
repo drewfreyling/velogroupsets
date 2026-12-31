@@ -2,12 +2,12 @@
 
 Reviewed on **25 December 2026** from original manufacturer publications. Four missing models gain **41 specification entries** using existing fields, including two published bottom-bracket weights. Existing records and schemas are unchanged.
 
-| Model | Documented reference | Weight |
-| --- | --- | --- |
+| Model                                                  | Documented reference                                                                      | Weight                        |
+| ------------------------------------------------------ | ----------------------------------------------------------------------------------------- | ----------------------------- |
 | [SM-BB6700](../data/components/shimano-sm-bb6700.json) | Threaded HOLLOWTECH II cups, 68 mm BC 1.37 / 70 mm M36 options; Ultegra 6700 and Di2 6770 | **89 g** manufacturer average |
-| [SM-BB5700](../data/components/shimano-sm-bb5700.json) | Threaded HOLLOWTECH II cups, 68 mm BC 1.37 / 70 mm M36 options; 105 5700 | **89 g** manufacturer average |
-| [FC-4603](../data/components/shimano-fc-4603.json) | Tiagra 3×10-speed, 50/39/30T, **130/92 mm BCDs**, 45 mm chainline | Not yet sourced |
-| [FC-3503](../data/components/shimano-fc-3503.json) | Sora 3×9-speed, 50/39/30T, **130/74 mm BCDs**, 45 mm chainline | Not yet sourced |
+| [SM-BB5700](../data/components/shimano-sm-bb5700.json) | Threaded HOLLOWTECH II cups, 68 mm BC 1.37 / 70 mm M36 options; 105 5700                  | **89 g** manufacturer average |
+| [FC-4603](../data/components/shimano-fc-4603.json)     | Tiagra 3×10-speed, 50/39/30T, **130/92 mm BCDs**, 45 mm chainline                         | Not yet sourced               |
+| [FC-3503](../data/components/shimano-fc-3503.json)     | Sora 3×9-speed, 50/39/30T, **130/74 mm BCDs**, 45 mm chainline                            | Not yet sourced               |
 
 ## Published bottom-bracket averages
 

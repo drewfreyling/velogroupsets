@@ -3,9 +3,7 @@
   "slug": "rd-3400-ss",
   "name": "Sora rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sora-3400"
-  ],
+  "groupset_ids": ["shimano-sora-3400"],
   "type": "rear-derailleur",
   "model_number": "RD-3400-SS",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "st-mc18",
   "name": "Alivio MC18 3×8 combined shift/brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc18"
-  ],
+  "groupset_ids": ["shimano-alivio-mc18"],
   "type": "shifters",
   "model_number": "ST-MC18",
   "weight_g": null,

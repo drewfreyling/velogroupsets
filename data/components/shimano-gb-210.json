@@ -3,9 +3,7 @@
   "slug": "gb-210",
   "name": "600 EX bottom-bracket set",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6200"
-  ],
+  "groupset_ids": ["shimano-600-ex-6200"],
   "type": "bottom-bracket",
   "model_number": "GB-210",
   "weight_g": null,

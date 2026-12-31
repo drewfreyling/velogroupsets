@@ -1,0 +1,40 @@
+{
+  "id": "shimano-st-u5060-r-bl-u5010-l",
+  "slug": "st-u5060-r-bl-u5010-l",
+  "name": "Metrea H-type 1×11 hydraulic shift/brake pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-metrea-u5000"],
+  "type": "shifters",
+  "model_number": "ST-U5060-R / BL-U5010-L",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete H-type 1×11 pair: ST-U5060-R rear shift/brake control with BL-U5010-L brake-only left lever, explicitly paired in the 2016 line-up. The 743 g ST-U5060 left/right figure belongs to the double-shifting set; it is not divided to invent a right-hand weight or transferred to this different left-hand assembly. The separate BL-U5010-L per-piece figure does not establish the missing right-control weight.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=76",
+    "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 76 / printed p. 74: METREA H-type handlebar 1×11 system, ST-U5060-R with BL-U5010-L and FC-U5000-1; no left shifter invented"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=76",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 76 / printed p. 74: METREA H-type handlebar 1×11 system, ST-U5060-R with BL-U5010-L and FC-U5000-1; no left shifter invented"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=195",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 195 / printed p. 192: ST-U5060-R/L complete double/eleven-speed hydraulic H-bar control set, explicitly 743 g/pair in both side columns, 29.8–30.2 mm handlebar clamp range and separate recommended caliper"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=197",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 197 / printed p. 194: BL-U5010-L H-bar brake-only lever and BL-U5000-R/L flat-bar hydraulic levers listed per piece; SL-U5000-R/L 2×11 RAPIDFIRE PLUS set explicitly 220 g/pair, not 220 g per side"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 1,
+    "rear_speeds": 11,
+    "left_model": "BL-U5010-L",
+    "right_model": "ST-U5060-R",
+    "control_type": "Dual control",
+    "brake_compatibility": "Hydraulic disc brake",
+    "actuation": "Hydraulic",
+    "fluid_type": "SHIMANO mineral oil"
+  }
+}

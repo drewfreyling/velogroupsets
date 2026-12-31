@@ -1,0 +1,9 @@
+{
+  "singleQuote": true,
+  "printWidth": 110,
+  "plugins": ["prettier-plugin-astro"],
+  "overrides": [
+    { "files": "wrangler.jsonc", "options": { "parser": "json" } },
+    { "files": "*.astro", "options": { "parser": "astro" } }
+  ]
+}

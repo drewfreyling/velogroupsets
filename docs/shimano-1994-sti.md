@@ -6,14 +6,14 @@ This pass adds **24 components**, enriches **nine existing records** and publish
 
 ## Six sourced weights
 
-| Model | Weight | Reference and qualification |
-| --- | --- | --- |
-| RD-MC10 | 261 g | Dealer page 31, exact seven-speed rear model; STI PDF 30 / printed 5-7 identifies its GS reference |
-| FD-MC10 | 146 g | Dealer page 31, exact bottom-pull clamp model; its sole documented band is 28.0–28.6 mm, also confirmed in STI PDF 24 / printed 5-1 |
-| FC-MC10 | 843 g | Dealer page 31 explicitly selects 170 mm; 42/34/24T is printed in the same model row, with the bottom bracket listed separately |
-| ST-MC10 | 415 g per pair | Dealer page 31 explicitly identifies ST-MC10 and a complete pair, 3×7 and 2.5-finger levers |
-| BB-LP20 | 341 g | Dealer page 29 explicitly selects the 113 mm LL113 square-taper spindle |
-| CS-HG70-C | 299 g | Dealer pages 29/31: seven-speed ac, 11/13/15/18/21/24/28T, including spacers; lockring inclusion follows the contribution convention |
+| Model     | Weight         | Reference and qualification                                                                                                          |
+| --------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| RD-MC10   | 261 g          | Dealer page 31, exact seven-speed rear model; STI PDF 30 / printed 5-7 identifies its GS reference                                   |
+| FD-MC10   | 146 g          | Dealer page 31, exact bottom-pull clamp model; its sole documented band is 28.0–28.6 mm, also confirmed in STI PDF 24 / printed 5-1  |
+| FC-MC10   | 843 g          | Dealer page 31 explicitly selects 170 mm; 42/34/24T is printed in the same model row, with the bottom bracket listed separately      |
+| ST-MC10   | 415 g per pair | Dealer page 31 explicitly identifies ST-MC10 and a complete pair, 3×7 and 2.5-finger levers                                          |
+| BB-LP20   | 341 g          | Dealer page 29 explicitly selects the 113 mm LL113 square-taper spindle                                                              |
+| CS-HG70-C | 299 g          | Dealer pages 29/31: seven-speed ac, 11/13/15/18/21/24/28T, including spacers; lockring inclusion follows the contribution convention |
 
 RD-MC10, FD-MC10 and FC-MC10 are existing records whose previously unknown weights are now filled. The other three are new references. The dealer table's cassette note reads **“ac-group & spacers”**; the model and tooth sequence both identify seven sprockets. CS-HG70-C is retained as its exact historical code rather than aliased to later CS-HG70 or HG70-7 records.
 
@@ -21,11 +21,11 @@ The FD-MC10 weight does not require choosing between several bands: the service 
 
 ## Added inventory
 
-| Range | New component identities / configurations |
-| --- | --- |
+| Range       | New component identities / configurations                                                                                                                                   |
+| ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Alivio MC10 | RD-MC11, FD-MC11, FC-MC11, ST-MC10, ST-MC11, BR-MC10, BR-MC11, BR-MC15, FH-MC10, HB-MC10; shared CS-HG50-C and CS-HG70-C seven-speed 11–28T references, BB-LP20 and BB-LP30 |
-| STX MC30 | FD-MC30, FC-MC30, BR-MC30, BR-MC31, FH-MC30, HB-MC30, CS-HG60-C seven-speed 11–28T; the same CS-HG50-C, CS-HG70-C, BB-LP20 and BB-LP30 identities are shared |
-| Altus CT50 | ST-CT50 3×6 Uni-lever pair, SL-CT50 3×6 thumb-shifter pair, BB-CS11 with the documented 122.5 mm spindle |
+| STX MC30    | FD-MC30, FC-MC30, BR-MC30, BR-MC31, FH-MC30, HB-MC30, CS-HG60-C seven-speed 11–28T; the same CS-HG50-C, CS-HG70-C, BB-LP20 and BB-LP30 identities are shared                |
+| Altus CT50  | ST-CT50 3×6 Uni-lever pair, SL-CT50 3×6 thumb-shifter pair, BB-CS11 with the documented 122.5 mm spindle                                                                    |
 
 The [front-drive sheet, STI PDF 24 / printed 5-1](https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1994_Shimano_STI_ENG_Spanishl.pdf#page=24), and [rear-drive sheet, PDF 30 / printed 5-7](https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1994_Shimano_STI_ENG_Spanishl.pdf#page=30), explicitly identify the STX and Alivio combinations. MC11 options remain within the existing early Alivio range; the 1994 reference does not backdate those options to the range's introduction year.
 

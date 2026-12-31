@@ -3,10 +3,7 @@
   "slug": "rd-09ra3",
   "name": "Racing Triple rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-racing-triple-9-speed",
-    "campagnolo-athena-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-racing-triple-9-speed", "campagnolo-athena-9-speed"],
   "type": "rear-derailleur",
   "model_number": "RD-09RA3",
   "weight_g": 261,

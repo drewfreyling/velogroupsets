@@ -3,9 +3,7 @@
   "slug": "sl-m760",
   "name": "SL-M760 control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m760"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m760"],
   "type": "shifters",
   "model_number": "SL-M760",
   "weight_g": 260,

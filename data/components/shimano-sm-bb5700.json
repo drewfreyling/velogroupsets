@@ -3,9 +3,7 @@
   "slug": "sm-bb5700",
   "name": "105 HOLLOWTECH II bottom-bracket cup unit",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5700"
-  ],
+  "groupset_ids": ["shimano-105-5700"],
   "type": "bottom-bracket",
   "model_number": "SM-BB5700",
   "weight_g": 89,
@@ -30,22 +28,9 @@
   "specifications": {
     "interface": "HOLLOWTECH II external bearing cups",
     "bottom_bracket_type": "Threaded external cups",
-    "available_shell_widths_mm": [
-      68,
-      70
-    ],
-    "available_thread_standards": [
-      "BSA",
-      "Italian"
-    ],
-    "assembly_options": [
-      "68 mm shell; BC 1.37",
-      "70 mm shell; M36"
-    ],
-    "reference_cranksets": [
-      "FC-5700",
-      "FC-5703",
-      "FC-5750"
-    ]
+    "available_shell_widths_mm": [68, 70],
+    "available_thread_standards": ["BSA", "Italian"],
+    "assembly_options": ["68 mm shell; BC 1.37", "70 mm shell; M36"],
+    "reference_cranksets": ["FC-5700", "FC-5703", "FC-5750"]
   }
 }

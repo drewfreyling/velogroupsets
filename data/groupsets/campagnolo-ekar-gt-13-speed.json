@@ -1,0 +1,22 @@
+{
+  "id": "campagnolo-ekar-gt-13-speed",
+  "slug": "ekar-gt-13-speed",
+  "name": "Ekar GT",
+  "manufacturer_id": "campagnolo",
+  "model_number": "13-speed",
+  "start_year": 2024,
+  "category": "gravel",
+  "generation": "Mechanical 1×13 gravel offering with aluminum crank arms, 104 mm crank BCD and 48T-maximum rear derailleur. Distinct from original Ekar; the documented C13 chain and shared Pro-Tech cup equipment are linked once.",
+  "sources": [
+    {
+      "url": "https://www.campagnolo.com/gb-en/ekar-gt-groupset/",
+      "title": "Campagnolo Ekar GT manufacturer groupset page: named controls, rear derailleur, crankset, Ekar caliper, C13 chain and Pro-Tech cups",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.bikeradar.com/news/campagnolo-ekar-gt",
+      "title": "Contemporary 20 February 2024 Ekar GT introduction; chronology only, component facts use manufacturer specifications",
+      "retrieved_on": "2026-12-26"
+    }
+  ]
+}

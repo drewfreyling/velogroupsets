@@ -1,0 +1,36 @@
+{
+  "id": "sram-sx4-8-speed",
+  "slug": "sx4-8-speed",
+  "name": "SX 4",
+  "manufacturer_id": "sram",
+  "model_number": "8-speed",
+  "start_year": 2005,
+  "category": "mtb",
+  "generation": "Historical SRAM SX 4 reference documented in New Technical Specifications 2006, explicitly released February 2005. The recorded year establishes presence by that publication date, not a confirmed first retail introduction or an inferred 2006 marketing-model-year launch. Rear derailleurs support eight/seven speeds; this starter inventory selects indexed triple-front/eight-speed Half Pipe twist and Uni-Lever trigger pairs. The 2008-model-year manual, released March 2007, still names SX 4. Distinct from later X-4 references; no unverified renaming or hardware equivalence is imposed.",
+  "sources": [
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=2",
+      "title": "Original SRAM New Technical Specifications 2006, publication 2011 E, PDF p. 2: explicitly released February 2005, copyright 2005; original manufacturer manual preserved by nuxx.net"
+    },
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=3",
+      "title": "Original SRAM New Technical Specifications 2006, released February 2005, PDF p. 3 / printed p. 1: MTB range contents explicitly name SX 5 and SX 4 rear derailleurs, SX 5 twist controls and SX 4 twist/trigger controls"
+    },
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=19",
+      "title": "Original SRAM New Technical Specifications 2006, released February 2005, PDF p. 19 / printed p. 17: exact SX 5 and SX 4 Long/Medium columns, 45T/37T capacities, 34T largest, 11T smallest, 22T front difference; Long 309 g and Medium N/A in each family"
+    },
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=24",
+      "title": "Original SRAM New Technical Specifications 2006, released February 2005, PDF p. 24 / printed p. 22: SX 4 Half Pipe twist controls; indexed triple-front 87 g and eight-speed 1:1 rear 87 g, 86 mm per control; exact selected pair inputs"
+    },
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=28",
+      "title": "Original SRAM New Technical Specifications 2006, released February 2005, PDF p. 28 / printed p. 26: SX 4 Uni-Lever trigger controls; indexed triple-front 130 g and eight-speed 1:1 rear 130 g, selected 3×8 pair"
+    },
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_RoadMTB_MY08_RevA.pdf#page=25",
+      "title": "Original SRAM New Technical Specifications 2008 Rev. A, released March 2007, PDF p. 25 / printed p. 23: SX 4 remains separately named; Long 309 g, Medium N/A and the same cage capacities, sprocket limits and construction; original manufacturer manual preserved by nuxx.net"
+    }
+  ]
+}

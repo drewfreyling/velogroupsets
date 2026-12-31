@@ -3,9 +3,7 @@
   "slug": "fc-6210",
   "name": "600 EX medium-diameter double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6200"
-  ],
+  "groupset_ids": ["shimano-600-ex-6200"],
   "type": "crankset",
   "model_number": "FC-6210",
   "weight_g": null,
@@ -29,9 +27,7 @@
   ],
   "specifications": {
     "chainring_count": 2,
-    "crank_lengths_mm": [
-      165
-    ],
+    "crank_lengths_mm": [165],
     "includes_bottom_bracket": false
   }
 }

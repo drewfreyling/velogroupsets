@@ -1,0 +1,59 @@
+{
+  "id": "shimano-br-m535",
+  "slug": "br-m535",
+  "name": "Deore front hydraulic disc-brake caliper with IS adapter",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-m530"],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-M535",
+  "weight_g": 180,
+  "weight_description": "Manufacturer-listed 180 g for the front BR-M535 hydraulic caliper with complete factory pads, fixing bolts and International Standard adapter. The 2008 Trade Support Manual p. 193 labels the front reference 180 g and rear 185 g under the with-fixing-bolts heading; its double-asterisk International Standard footnote is on the preceding p. 192. The 2006 edition pp. 184–185 gives the same figures and International A-type footnote. The matching front exploded view shows the separate IS adapter, factory pads and fixing hardware, with the post-mount alternative separately boxed. The weighed adapter size and pad compound are not selected by the weight row. The manufacturer-listed rear 185 g is retained here without summing a pair or creating another model record. Lever, hose and rotor are separate assemblies and excluded.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/BR-M535-F-2469/EV-BR-M535-F-2469.pdf",
+    "title": "Shimano EV-BR-M535-F-2469, revision 0505-2469: front BR-M535 complete caliper, pads, fixing bolts and separate A-standard adapter; post-mount alternative shown separately, rotor and hose distinct"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BR-M535-F-2469/EV-BR-M535-F-2469.pdf",
+      "title": "Shimano EV-BR-M535-F-2469, revision 0505-2469: front BR-M535 complete caliper, pads, fixing bolts and separate A-standard adapter; post-mount alternative shown separately, rotor and hose distinct"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=184",
+      "title": "Shimano 2006 Trade Sales Support Manual, PDF/printed p. 184: International A-type footnote for double-asterisk caliper weight heading, continued on p. 185"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=185",
+      "title": "Shimano 2006 Trade Sales Support Manual, PDF/printed p. 185: BR-M535 hydraulic two-piston caliper, front 180 g / rear 185 g with fixing bolts; SM-RT61 160 mm / 44 mm PCD / 160 g with fixing bolts"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=192",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed p. 192: BR-M770 average 350 g, S70C/M70R2 shoes and fixing-bolt options; disc-caliper double-asterisk footnote identifies International Standard weight references on the continuing spread"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=193",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed p. 193: BR-M535 front 180 g / rear 185 g under the with-fixing-bolts heading, continuing the International Standard footnote from p. 192; SM-RT61 160 mm / six-bolt / 160 g under the rotor with-fixing-bolts heading"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=101",
+      "title": "Shimano 2006 Trade Sales Support Manual, PDF/printed p. 101: named Deore M530 inventory includes BR-M535 hydraulic caliper; opposed two-piston design, mineral-oil controls and separate SM-RT63 rotor / SM-BH59 hose"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Front",
+    "actuation": "Hydraulic",
+    "mount": "International Standard",
+    "piston_count": 2,
+    "fluid_type": "SHIMANO mineral oil",
+    "recommended_lever_model": "ST-M535 / BL-M535",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "includes_adapter": true,
+    "includes_lever": false,
+    "includes_hose": false,
+    "includes_rotor": false,
+    "adapter_reference": "International Standard adapter included; weighed adapter size not identified",
+    "pad_reference": "Complete factory pads; weighed compound not selected in the weight row",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2008 Trade Support Manual"
+  }
+}

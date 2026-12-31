@@ -59,10 +59,7 @@
   "specifications": {
     "interface": "HOLLOWTECH II",
     "bottom_bracket_type": "Press fit",
-    "available_shell_widths_mm": [
-      89.5,
-      92
-    ],
+    "available_shell_widths_mm": [89.5, 92],
     "adapter_material": "Resin",
     "spacer_material": "Resin"
   }

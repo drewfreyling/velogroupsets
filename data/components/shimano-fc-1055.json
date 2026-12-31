@@ -3,9 +3,7 @@
   "slug": "fc-1055",
   "name": "105 SC SG double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-sc-1055"
-  ],
+  "groupset_ids": ["shimano-105-sc-1055"],
   "type": "crankset",
   "model_number": "FC-1055",
   "weight_g": 710,
@@ -35,10 +33,7 @@
   "specifications": {
     "front_speeds": 2,
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      42
-    ],
+    "chainrings_teeth": [52, 42],
     "includes_bottom_bracket": false,
     "bolt_circle_diameter_mm": 130
   }

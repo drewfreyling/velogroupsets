@@ -3,9 +3,7 @@
   "slug": "fh-5501",
   "name": "105 nine-speed rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5500"
-  ],
+  "groupset_ids": ["shimano-105-5500"],
   "type": "rear-hub",
   "model_number": "FH-5501",
   "weight_g": 348,
@@ -30,17 +28,9 @@
   "specifications": {
     "over_locknut_dimension_mm": 130,
     "axle_length_mm": 141,
-    "spoke_hole_options": [
-      32,
-      36
-    ],
-    "rear_speeds": [
-      8,
-      9
-    ],
-    "weight_exclusions": [
-      "Quick-release skewer"
-    ]
+    "spoke_hole_options": [32, 36],
+    "rear_speeds": [8, 9],
+    "weight_exclusions": ["Quick-release skewer"]
   },
   "weight_excludes_skewers": true
 }

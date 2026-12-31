@@ -3,9 +3,7 @@
   "slug": "fh-4600",
   "name": "Tiagra rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4600"
-  ],
+  "groupset_ids": ["shimano-tiagra-4600"],
   "type": "rear-hub",
   "model_number": "FH-4600",
   "weight_g": null,
@@ -30,22 +28,12 @@
   "specifications": {
     "axle_type": "Quick release",
     "over_locknut_dimension_mm": 130,
-    "spoke_hole_options": [
-      32,
-      36
-    ],
+    "spoke_hole_options": [32, 36],
     "flange_pitch_circle_diameter_mm": 45,
-    "available_rear_speeds": [
-      8,
-      9,
-      10
-    ],
+    "available_rear_speeds": [8, 9, 10],
     "flange_distance_mm": 57.9,
     "dish_mm": 8.4,
-    "quick_release_skewer_length_options_mm": [
-      163,
-      168
-    ],
+    "quick_release_skewer_length_options_mm": [163, 168],
     "axle_length_mm": 141,
     "axle_material": "Steel",
     "sealed_hub": true,

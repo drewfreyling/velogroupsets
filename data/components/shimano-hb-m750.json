@@ -3,9 +3,7 @@
   "slug": "hb-m750",
   "name": "HB-M750 front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m750"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m750"],
   "type": "front-hub",
   "model_number": "HB-M750",
   "weight_g": null,

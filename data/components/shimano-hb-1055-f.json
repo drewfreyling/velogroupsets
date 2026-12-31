@@ -3,9 +3,7 @@
   "slug": "hb-1055-f",
   "name": "105 SC front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-sc-1055"
-  ],
+  "groupset_ids": ["shimano-105-sc-1055"],
   "type": "front-hub",
   "model_number": "HB-1055-F",
   "weight_g": null,
@@ -25,18 +23,9 @@
   ],
   "specifications": {
     "axle_type": "Quick release",
-    "over_locknut_dimension_options_mm": [
-      96,
-      100
-    ],
-    "axle_length_options_mm": [
-      104,
-      108
-    ],
-    "spoke_hole_options": [
-      32,
-      36
-    ],
+    "over_locknut_dimension_options_mm": [96, 100],
+    "axle_length_options_mm": [104, 108],
+    "spoke_hole_options": [32, 36],
     "flange_pitch_circle_diameter_mm": 38
   }
 }

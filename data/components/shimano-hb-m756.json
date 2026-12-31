@@ -3,10 +3,7 @@
   "slug": "hb-m756",
   "name": "Deore XT six-bolt front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m760",
-    "shimano-deore-xt-m780"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m760", "shimano-deore-xt-m780"],
   "type": "front-hub",
   "model_number": "HB-M756",
   "weight_g": null,
@@ -42,11 +39,7 @@
   "specifications": {
     "axle_type": "Quick release",
     "over_locknut_dimension_mm": 100,
-    "available_spoke_holes": [
-      24,
-      32,
-      36
-    ],
+    "available_spoke_holes": [24, 32, 36],
     "spoke_hole_variant_note": "The 2022 table marks 32H and 36H in the main rows and separately notes that a 24H specification is available. No actual weighed drilling is selected.",
     "rotor_mount": "6-bolt",
     "flange_distance_mm": 59.4,
@@ -63,9 +56,6 @@
     "internal_grease_sleeve": false,
     "cone_finish": "CBN",
     "quick_release_lever_material": "Aluminum",
-    "available_model_variants": [
-      "HB-M756-L (black)",
-      "HB-M756-S (silver)"
-    ]
+    "available_model_variants": ["HB-M756-L (black)", "HB-M756-S (silver)"]
   }
 }

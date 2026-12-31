@@ -3,9 +3,7 @@
   "slug": "fd-m7005-10-l",
   "name": "SLX low clamp front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m7000"
-  ],
+  "groupset_ids": ["shimano-slx-m7000"],
   "type": "front-derailleur",
   "model_number": "FD-M7005-10-L",
   "weight_g": 155,

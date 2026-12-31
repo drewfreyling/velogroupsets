@@ -3,9 +3,7 @@
   "slug": "rd-mc38",
   "name": "STX RC 8-speed rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-rc"
-  ],
+  "groupset_ids": ["shimano-stx-rc"],
   "type": "rear-derailleur",
   "model_number": "RD-MC38",
   "weight_g": null,

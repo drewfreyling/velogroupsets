@@ -3,10 +3,7 @@
   "slug": "fc-9000",
   "name": "Dura-Ace crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-9000",
-    "shimano-dura-ace-di2-9070"
-  ],
+  "groupset_ids": ["shimano-dura-ace-9000", "shimano-dura-ace-di2-9070"],
   "type": "crankset",
   "model_number": "FC-9000",
   "weight_g": 610,
@@ -155,10 +152,7 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      50,
-      34
-    ],
+    "chainrings_teeth": [50, 34],
     "includes_bottom_bracket": false,
     "bolt_circle_diameter_mm": 110,
     "chainline_mm": 43.5,
@@ -166,25 +160,16 @@
     "compatible_chain": "HG-EV 11-speed, HG-X11",
     "rear_speeds": 11,
     "front_speeds": 2,
-    "available_crank_lengths_mm": [
-      165,
-      167.5,
-      170,
-      172.5,
-      175,
-      177.5,
-      180
-    ],
-    "available_chainring_combinations": [
-      "50/34T",
-      "52/36T",
-      "52/38T",
-      "53/39T",
-      "54/42T",
-      "55/42T"
-    ],
+    "available_crank_lengths_mm": [165, 167.5, 170, 172.5, 175, 177.5, 180],
+    "available_chainring_combinations": ["50/34T", "52/36T", "52/38T", "53/39T", "54/42T", "55/42T"],
     "bottom_bracket_interface": "HOLLOWTECH II",
-    "chainring_spider_arms": 4
+    "chainring_spider_arms": 4,
+    "crankset_construction": "HOLLOWTECH II",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Aluminum+CFRP or GFRP outer chainring (variant not specified); aluminum inner chainring",
+    "compatible_bottom_brackets": ["BB-R9100", "SM-BB92-41B"],
+    "includes_chain_guard": false
   },
   "aliases": [
     {

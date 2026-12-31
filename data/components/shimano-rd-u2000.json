@@ -1,11 +1,9 @@
 {
   "id": "shimano-rd-u2000",
   "slug": "rd-u2000",
-  "name": "ESSA Drop Bar rear derailleur",
+  "name": "ESSA rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-essa-drop-bar-u2030"
-  ],
+  "groupset_ids": ["shimano-essa-drop-bar-u2030", "shimano-essa-u2000"],
   "type": "rear-derailleur",
   "model_number": "RD-U2000",
   "weight_g": null,
@@ -25,6 +23,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=216",
       "title": "Shimano 2025 specification handbook, PDF page 216: RD-U2000 cage-specific capacity, largest/lowest and smallest/top sprocket limits; front difference",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=97",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 97: ESSA flat-handlebar 1×8 system: RD-U2000, SL-M315-8R, FC-U2000-1 / FC-U2001-1, CS-HG400-8, CN-HG40 and BB-UN101",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {

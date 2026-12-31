@@ -3,9 +3,7 @@
   "slug": "hb-mn72-front",
   "name": "Deore XT nut-fastened front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m700"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m700"],
   "type": "front-hub",
   "model_number": "HB-MN72",
   "weight_g": 248,

@@ -3,9 +3,7 @@
   "slug": "sl-l422-ba",
   "name": "Light Action band a downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-light-action"
-  ],
+  "groupset_ids": ["shimano-light-action"],
   "type": "shifters",
   "model_number": "SL-L422-BA",
   "weight_g": 95,

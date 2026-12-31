@@ -1,0 +1,44 @@
+{
+  "id": "sram-rd-ex1-a1",
+  "slug": "rd-ex1-a1",
+  "name": "EX1 eight-speed e-MTB rear derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-ex1-8-speed"],
+  "type": "rear-derailleur",
+  "model_number": "RD-EX1-A1",
+  "weight_g": 289,
+  "weight_description": "Distributor-listed 289 g for the EX1 eight-speed e-MTB rear derailleur in Sport Import’s 2018 catalogue, PDF p. 75 / printed p. 377. This is a distributor reference, not a claimed direct manufacturer weight-table figure. The source explicitly specifies a 48T maximum cassette sprocket.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=51",
+    "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 51: EX1 eight-speed RD-EX1-A1 rear derailleur identity and exploded service assembly",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://www.sportimport.de/downloads/SI_Kataloge/Sport_Import_Katalog_2018-Seite303_401-SRAM-Teil1-Screen.pdf#page=75",
+      "title": "Sport Import 2018 distributor catalogue, PDF p. 75 / printed p. 377: EX1 eight-speed derailleur 289 g, 48T maximum and rear trigger 122 g",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.sportimport.de/downloads/SI_Kataloge/2019/Sport_Import-Katalog_2019-SRAM.pdf#page=15",
+      "title": "Sport Import 2019 distributor catalogue, PDF p. 15 / printed p. 177: EX1 eight-speed system, XG-899 11–48T cassette and PC EX1 144-link chain",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=51",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 51: EX1 eight-speed RD-EX1-A1 rear derailleur identity and exploded service assembly",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "rear_speeds": 8,
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 48,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null,
+    "material": "Aluminum",
+    "cable_pull_ratio": "X-Actuation",
+    "application": "Mid-drive e-MTB"
+  }
+}

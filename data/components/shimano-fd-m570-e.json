@@ -3,9 +3,7 @@
   "slug": "fd-m570-e",
   "name": "Deore LX support-plate front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m570"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m570"],
   "type": "front-derailleur",
   "model_number": "FD-M570-E",
   "weight_g": null,
@@ -39,10 +37,7 @@
     "minimum_top_middle_difference_teeth": 12,
     "mounting_type": "Bottom-bracket support plate",
     "maximum_front_difference_teeth": 22,
-    "available_chainlines_mm": [
-      47.5,
-      50
-    ],
+    "available_chainlines_mm": [47.5, 50],
     "maximum_chainring_teeth": 44
   }
 }

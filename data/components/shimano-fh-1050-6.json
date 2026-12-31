@@ -3,9 +3,7 @@
   "slug": "fh-1050-6",
   "name": "105 six-speed rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-1050"
-  ],
+  "groupset_ids": ["shimano-105-1050"],
   "type": "rear-hub",
   "model_number": "FH-1050-6",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "bb-5500-118-5",
   "name": "105 triple bottom bracket, 118.5 mm spindle",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5500"
-  ],
+  "groupset_ids": ["shimano-105-5500"],
   "type": "bottom-bracket",
   "model_number": "BB-5500",
   "weight_g": 259,
@@ -49,14 +47,8 @@
     "chainline_mm": 45,
     "hollow_spindle": true,
     "bottom_bracket_type": "Cartridge",
-    "available_shell_widths_mm": [
-      68,
-      70
-    ],
-    "available_thread_standards": [
-      "BSA",
-      "Italian"
-    ],
+    "available_shell_widths_mm": [68, 70],
+    "available_thread_standards": ["BSA", "Italian"],
     "installation_tool": "TL-UN74-S",
     "available_spindle_shell_configurations": [
       "118.5 mm spindle; 68 mm shell; BC 1.37 × 24 TPI; triple",

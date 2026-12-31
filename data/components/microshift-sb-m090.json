@@ -3,9 +3,7 @@
   "slug": "sb-m090",
   "name": "ADVENT integrated drop-bar shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent"
-  ],
+  "groupset_ids": ["microshift-advent"],
   "type": "shifters",
   "model_number": "SB-M090",
   "weight_g": 378,

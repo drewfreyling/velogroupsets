@@ -3,9 +3,7 @@
   "slug": "rd-t1210",
   "name": "RD-T1210 rear derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-tx"
-  ],
+  "groupset_ids": ["ltwoo-tx"],
   "type": "rear-derailleur",
   "model_number": "RD-T1210",
   "weight_g": 282,

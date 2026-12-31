@@ -3,9 +3,7 @@
   "slug": "bl-6208",
   "name": "600 EX standard brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6207"
-  ],
+  "groupset_ids": ["shimano-600-ex-6207"],
   "type": "brake-levers",
   "model_number": "BL-6208",
   "weight_g": 214,

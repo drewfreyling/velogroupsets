@@ -3,9 +3,7 @@
   "slug": "fh-08re",
   "name": "Record eight-speed freehub",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-8-speed"],
   "type": "rear-hub",
   "model_number": "FH-08RE",
   "weight_g": null,

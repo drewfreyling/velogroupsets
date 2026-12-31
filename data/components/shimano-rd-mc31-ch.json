@@ -3,9 +3,7 @@
   "slug": "rd-mc31-ch",
   "name": "STX Special Edition rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-special-edition-mc31"
-  ],
+  "groupset_ids": ["shimano-stx-special-edition-mc31"],
   "type": "rear-derailleur",
   "model_number": "RD-MC31-CH",
   "weight_g": null,

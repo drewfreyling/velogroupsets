@@ -3,10 +3,7 @@
   "slug": "fh-6600",
   "name": "Ultegra rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6600",
-    "shimano-ultegra-sl-6600"
-  ],
+  "groupset_ids": ["shimano-ultegra-6600", "shimano-ultegra-sl-6600"],
   "type": "rear-hub",
   "model_number": "FH-6600",
   "weight_g": 347,
@@ -41,26 +38,15 @@
   "weight_excludes_skewers": true,
   "specifications": {
     "over_locknut_dimension_mm": 130,
-    "spoke_hole_options": [
-      24,
-      28,
-      32,
-      36
-    ],
+    "spoke_hole_options": [24, 28, 32, 36],
     "flange_distance_mm": 59.2,
     "axle_type": "Quick release",
     "axle_length_mm": 141,
     "flange_pitch_circle_diameter_mm": 45,
     "quick_release_skewer_length_mm": 163,
-    "available_rear_speeds": [
-      8,
-      9,
-      10
-    ],
+    "available_rear_speeds": [8, 9, 10],
     "dish_mm": 8.8,
-    "aero_spoke_hole_options": [
-      24
-    ],
+    "aero_spoke_hole_options": [24],
     "axle_material": "Steel",
     "sealed_hub": true,
     "hub_seal_type": "Labyrinth and Contact",

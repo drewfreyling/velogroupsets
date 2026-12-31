@@ -3,10 +3,7 @@
   "slug": "pd-mx30",
   "name": "DX flat pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m800",
-    "shimano-hone-m600"
-  ],
+  "groupset_ids": ["shimano-saint-m800", "shimano-hone-m600"],
   "type": "pedals",
   "model_number": "PD-MX30",
   "weight_g": 492,

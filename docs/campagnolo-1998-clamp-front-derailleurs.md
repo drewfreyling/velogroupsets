@@ -2,18 +2,18 @@
 
 Ten omitted double front derailleurs add **ten qualified weights and nineteen memberships across seven existing groupsets**. All specification names already occur in the catalogue. No schemas, application code, old records, model codes or groupset identities change.
 
-| Complete model | Named range | Weighed clamp reference | 1998 weight | Earlier 1997 figure for the identical reference |
-| --- | --- | ---: | ---: | --- |
-| [FD-31FRE](../data/components/campagnolo-fd-31fre.json) | Record | 28.6 mm | 98 g | 102 g |
-| [FD-12FRE](../data/components/campagnolo-fd-12fre.json) | Record | 32 mm | 103 g | 103 g |
-| [FD-13FRE](../data/components/campagnolo-fd-13fre.json) | Record | 35 mm | 104 g | 104 g |
-| [FD-11FCH](../data/components/campagnolo-fd-11fch.json) | Chorus | 28.6 mm | 98 g | 100 g |
-| [FD-12FCH](../data/components/campagnolo-fd-12fch.json) | Chorus | 32 mm | 101 g | 101 g |
-| [FD-03FCH](../data/components/campagnolo-fd-03fch.json) | Chorus | 35 mm | 102 g | 101 g |
-| [FD-41FVL](../data/components/campagnolo-fd-41fvl.json) | Veloce | 28.6 mm | 99 g | Different older model code; no transfer |
-| [FD-22FVL](../data/components/campagnolo-fd-22fvl.json) | Veloce | 32 mm | 101 g | Different older model code; no transfer |
-| [FD-23FVL](../data/components/campagnolo-fd-23fvl.json) | Veloce | 35 mm | 102 g | Different older model code; no transfer |
-| [FD-11FAV](../data/components/campagnolo-fd-11fav.json) | Avanti | 28.6 mm | 116 g | No unambiguous identical-code comparison adopted |
+| Complete model                                          | Named range | Weighed clamp reference | 1998 weight | Earlier 1997 figure for the identical reference  |
+| ------------------------------------------------------- | ----------- | ----------------------: | ----------: | ------------------------------------------------ |
+| [FD-31FRE](../data/components/campagnolo-fd-31fre.json) | Record      |                 28.6 mm |        98 g | 102 g                                            |
+| [FD-12FRE](../data/components/campagnolo-fd-12fre.json) | Record      |                   32 mm |       103 g | 103 g                                            |
+| [FD-13FRE](../data/components/campagnolo-fd-13fre.json) | Record      |                   35 mm |       104 g | 104 g                                            |
+| [FD-11FCH](../data/components/campagnolo-fd-11fch.json) | Chorus      |                 28.6 mm |        98 g | 100 g                                            |
+| [FD-12FCH](../data/components/campagnolo-fd-12fch.json) | Chorus      |                   32 mm |       101 g | 101 g                                            |
+| [FD-03FCH](../data/components/campagnolo-fd-03fch.json) | Chorus      |                   35 mm |       102 g | 101 g                                            |
+| [FD-41FVL](../data/components/campagnolo-fd-41fvl.json) | Veloce      |                 28.6 mm |        99 g | Different older model code; no transfer          |
+| [FD-22FVL](../data/components/campagnolo-fd-22fvl.json) | Veloce      |                   32 mm |       101 g | Different older model code; no transfer          |
+| [FD-23FVL](../data/components/campagnolo-fd-23fvl.json) | Veloce      |                   35 mm |       102 g | Different older model code; no transfer          |
+| [FD-11FAV](../data/components/campagnolo-fd-11fav.json) | Avanti      |                 28.6 mm |       116 g | No unambiguous identical-code comparison adopted |
 
 Every row independently prints **15T capacity** and a **54T maximum chainring**, under the heading **“for double chainrings”**. Those figures populate the existing front-speed, capacity, maximum-front-difference and maximum-chainring fields. No rear-speed count or chainline is inferred.
 

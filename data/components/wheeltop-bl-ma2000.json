@@ -3,9 +3,7 @@
   "slug": "bl-ma2000",
   "name": "BL-MA2000 brake levers",
   "manufacturer_id": "wheeltop",
-  "groupset_ids": [
-    "wheeltop-eds-ox2-0"
-  ],
+  "groupset_ids": ["wheeltop-eds-ox2-0"],
   "type": "brake-levers",
   "model_number": "BL-MA2000",
   "weight_g": null,

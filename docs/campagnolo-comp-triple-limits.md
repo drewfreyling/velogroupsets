@@ -2,12 +2,12 @@
 
 This pass fills four existing unknowns on [RD7-COXL](../data/components/campagnolo-rd7-coxl.json). No fields, records or schemas are added. Its identity, groupset membership, ten-speed rating, long cage, primary document and existing 238 g weight remain unchanged.
 
-| Existing specification | Manufacturer limit |
-| --- | ---: |
-| Total capacity | 39T |
-| Largest rear sprocket | 29T |
-| Smallest rear sprocket | 11T |
-| Maximum front chainring difference | 23T |
+| Existing specification             | Manufacturer limit |
+| ---------------------------------- | -----------------: |
+| Total capacity                     |                39T |
+| Largest rear sprocket              |                29T |
+| Smallest rear sprocket             |                11T |
+| Maximum front chainring difference |                23T |
 
 The source is the original **2012 Components Technical Manual**, English file **2012CampagnoloTechnicalManualEN.pdf**, preserved in the [CampyBike 2012 archive](https://mail.prestacycle.co.uk/campybike/downloads/Campagnolo_2012.zip). PDF page **76 / printed page 75**, section **1.1**, gives these four figures in the **ten-speed long-cage row, expressly for a triple crankset**. Its final column, labelled “Difference between max and min sprocket”, describes the front chainring difference; the rear sprocket limits are separate columns. No capacity is calculated by subtraction, and the independent limits are not a promise that every combination of their maxima works together.
 

@@ -1,0 +1,40 @@
+{
+  "id": "shimano-st-u5060",
+  "slug": "st-u5060",
+  "name": "Metrea H-type 2×11 hydraulic shift/brake pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-metrea-u5000"],
+  "type": "shifters",
+  "model_number": "ST-U5060",
+  "weight_g": 743,
+  "weight_description": "Manufacturer-listed 743 g for the complete ST-U5060-L / ST-U5060-R double-front, eleven-speed-rear hydraulic H-type control pair. Shimano’s 2017–2018 specifications v2.8 (6 February 2018, PDF p. 195) explicitly repeats 743 g/pair in both side columns; this is one pair total, not two figures to add or double. The table identifies the lever assemblies and separately recommends BR-U5000 calipers. Hose, cable and fluid inclusion in the pair figure are not separately itemised; no complete hydraulic-system total or inferred single-side weight is substituted.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=195",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 195 / printed p. 192: ST-U5060-R/L complete double/eleven-speed hydraulic H-bar control set, explicitly 743 g/pair in both side columns, 29.8–30.2 mm handlebar clamp range and separate recommended caliper"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=195",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 195 / printed p. 192: ST-U5060-R/L complete double/eleven-speed hydraulic H-bar control set, explicitly 743 g/pair in both side columns, 29.8–30.2 mm handlebar clamp range and separate recommended caliper"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=75",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 75 / printed p. 73: METREA H-type handlebar 2×11 system, exact controls, crank, derailleurs, brakes, hubs and shared cassette/chain/BB inventory"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 2,
+    "rear_speeds": 11,
+    "left_model": "ST-U5060-L",
+    "right_model": "ST-U5060-R",
+    "control_type": "Dual control",
+    "brake_compatibility": "Hydraulic disc brake",
+    "actuation": "Hydraulic",
+    "fluid_type": "SHIMANO mineral oil",
+    "handlebar_clamp_diameter_range_mm": [29.8, 30.2],
+    "maximum_multiple_rear_shifts": 2,
+    "bracket_material": "Aluminum",
+    "shift_outer_casing_lever": "SP41"
+  }
+}

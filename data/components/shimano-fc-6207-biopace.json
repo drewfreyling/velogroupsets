@@ -3,9 +3,7 @@
   "slug": "fc-6207-biopace",
   "name": "600 EX Biopace double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6207"
-  ],
+  "groupset_ids": ["shimano-600-ex-6207"],
   "type": "crankset",
   "model_number": "FC-6207",
   "weight_g": 667,
@@ -29,10 +27,7 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      42
-    ],
+    "chainrings_teeth": [52, 42],
     "chainring_shape": "Biopace",
     "includes_bottom_bracket": false
   }

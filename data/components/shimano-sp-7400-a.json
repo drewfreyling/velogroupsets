@@ -3,9 +3,7 @@
   "slug": "sp-7400-a",
   "name": "Dura-Ace round tube, a-type seatpost",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7400"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7400"],
   "type": "seatpost",
   "model_number": "SP-7400-A",
   "weight_g": 224,
@@ -42,21 +40,8 @@
     "saddle_clamp": "Single fixing bolt with a separate spring-loaded M4 saddle-angle adjustment screw",
     "material": "Aluminum",
     "special_easton_tubing": false,
-    "available_lengths_mm": [
-      205
-    ],
-    "available_shaft_diameters_mm": [
-      25,
-      25.8,
-      26,
-      26.2,
-      26.4,
-      26.6,
-      26.8,
-      27,
-      27.2,
-      27.4
-    ],
+    "available_lengths_mm": [205],
+    "available_shaft_diameters_mm": [25, 25.8, 26, 26.2, 26.4, 26.6, 26.8, 27, 27.2, 27.4],
     "specification_reference_note": "Shaft options, 205 mm length and material are from the 1997 table; the existing weight retains its earlier catalogue reference and does not identify a weighed length."
   }
 }

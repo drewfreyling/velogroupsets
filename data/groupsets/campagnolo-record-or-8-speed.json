@@ -1,0 +1,27 @@
+{
+  "id": "campagnolo-record-or-8-speed",
+  "slug": "record-or-8-speed",
+  "name": "Record OR",
+  "manufacturer_id": "campagnolo",
+  "model_number": "8-speed",
+  "start_year": 1991,
+  "category": "mtb",
+  "sources": [
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_1.html",
+      "title": "Original Campagnolo 1992 Off-Road Range, printed November 1991 (11/91), scan 1: 1992 model range, actual publication date 11/91 printed on cover; manufacturer brochure preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_2.html",
+      "title": "Original Campagnolo 1992 Off-Road Range, printed November 1991 (11/91), scan 2: Record OR named group, eight-speed drivetrain and explicit component inventory; manufacturer brochure preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_3.html",
+      "title": "Original Campagnolo 1992 Off-Road Range, printed November 1991 (11/91), scan 3: Record OR named group, eight-speed drivetrain and explicit component inventory; manufacturer brochure preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "generation": "Eight-speed MTB range documented in the manufacturer’s November 1991 brochure for model year 1992. The recorded year follows actual publication availability rather than the marketing model year. Inventory uses the brochure’s original complete-assembly codes; later 1993 service revisions remain separate."
+}

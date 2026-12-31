@@ -8,14 +8,14 @@ Reviewed on **21 December 2026** against the original manufacturer specification
 
 All figures below identify **170 mm arms**, include the **integrated power meter** and both chainrings, and explicitly **exclude the bottom bracket**. BCD is **110 mm**, confirmed separately in each model's assembly drawing.
 
-| Real manufacturer model | Chainrings | Manufacturer average | Canonical model (consolidated) |
-| --- | --- | ---: | --- |
-| FC-R9100-P | 52/36T | 695 g | [170 mm, 52/36T](../data/components/shimano-fc-r9100-p.json) |
-| FC-R9100-P | 53/39T | 696 g | [170 mm, 53/39T](../data/components/shimano-fc-r9100-p.json) |
-| FC-R9200-P | 52/36T | 752 g | [170 mm, 52/36T](../data/components/shimano-fc-r9200-p.json) |
-| FC-R9200-P | 54/40T | 774 g | [170 mm, 54/40T](../data/components/shimano-fc-r9200-p.json) |
-| FC-R9200-PX | 52/36T | 752 g | [170 mm, 52/36T](../data/components/shimano-fc-r9200-px.json) |
-| FC-R8100-P | 52/36T | 769 g | [170 mm, 52/36T](../data/components/shimano-fc-r8100-p.json) |
+| Real manufacturer model | Chainrings | Manufacturer average | Canonical model (consolidated)                                |
+| ----------------------- | ---------- | -------------------: | ------------------------------------------------------------- |
+| FC-R9100-P              | 52/36T     |                695 g | [170 mm, 52/36T](../data/components/shimano-fc-r9100-p.json)  |
+| FC-R9100-P              | 53/39T     |                696 g | [170 mm, 53/39T](../data/components/shimano-fc-r9100-p.json)  |
+| FC-R9200-P              | 52/36T     |                752 g | [170 mm, 52/36T](../data/components/shimano-fc-r9200-p.json)  |
+| FC-R9200-P              | 54/40T     |                774 g | [170 mm, 54/40T](../data/components/shimano-fc-r9200-p.json)  |
+| FC-R9200-PX             | 52/36T     |                752 g | [170 mm, 52/36T](../data/components/shimano-fc-r9200-px.json) |
+| FC-R8100-P              | 52/36T     |                769 g | [170 mm, 52/36T](../data/components/shimano-fc-r8100-p.json)  |
 
 The source is the [2025–2026 specification handbook v3.5, dated 15 April 2026, PDF page 170 / printed page 167](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=170). Its four exact model columns print separate totals for every listed ring combination under **“Average weight (g) (170 mm, w/o bottom bracket)”**. These are direct manufacturer averages. No bottom-bracket subtraction, chainring-mass estimate, length conversion or transfer from the 50/34T reference is used. The handbook's separate options for crank assemblies without chainrings do not change these explicitly geared references.
 

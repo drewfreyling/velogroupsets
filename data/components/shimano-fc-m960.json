@@ -3,9 +3,7 @@
   "slug": "fc-m960",
   "name": "XTR crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m960"
-  ],
+  "groupset_ids": ["shimano-xtr-m960"],
   "type": "crankset",
   "model_number": "FC-M960",
   "weight_g": null,
@@ -38,15 +36,8 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      146,
-      102,
-      64
-    ],
-    "available_chainring_combinations": [
-      "44/32/22T",
-      "44/32/24T"
-    ],
+    "bolt_circle_diameters_mm": [146, 102, 64],
+    "available_chainring_combinations": ["44/32/22T", "44/32/24T"],
     "compatible_chain": "Super Narrow HG for 9-speed",
     "front_speeds": 3,
     "rear_speeds": 9

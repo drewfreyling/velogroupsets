@@ -3,9 +3,7 @@
   "slug": "cs-hg70-9-11-32",
   "name": "Deore LX 9-speed 11–32T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m570"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m570"],
   "type": "cassette",
   "model_number": "CS-HG70-9",
   "weight_g": 350,
@@ -31,16 +29,6 @@
     "rear_speeds": 9,
     "sprocket_range": "11–32T",
     "cassette_group": "ar",
-    "sprockets_teeth": [
-      11,
-      12,
-      14,
-      16,
-      18,
-      21,
-      24,
-      28,
-      32
-    ]
+    "sprockets_teeth": [11, 12, 14, 16, 18, 21, 24, 28, 32]
   }
 }

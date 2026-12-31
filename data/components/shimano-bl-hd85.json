@@ -3,9 +3,7 @@
   "slug": "bl-hd85",
   "name": "Hooded brake-lever pair with bracket covers",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-standard-components-1982"
-  ],
+  "groupset_ids": ["shimano-standard-components-1982"],
   "type": "brake-levers",
   "model_number": "BL-HD85",
   "weight_g": 240,

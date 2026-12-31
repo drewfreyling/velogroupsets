@@ -14,10 +14,10 @@ Every added component supports an explicitly listed eight-speed configuration. M
 
 Printed page 25 separately lists **TS39-2L** double and **TS39-L** triple left controls at **140 g**, and the **TS39-8R** eight-speed right control at **145 g**. The two complete references follow the [manufacturer-side weight rule](weights-guidelines.md#shifters):
 
-| Exact left/right models | Configuration | Calculated pair weight |
-| --- | --- | ---: |
-| [TS39-2L / TS39-8R](../data/components/microshift-ts39-2l-ts39-8r.json) | 2×8 Thumb-Tap | 140 + 145 = 285 g |
-| [TS39-L / TS39-8R](../data/components/microshift-ts39-l-ts39-8r.json) | 3×8 Thumb-Tap | 140 + 145 = 285 g |
+| Exact left/right models                                                 | Configuration | Calculated pair weight |
+| ----------------------------------------------------------------------- | ------------- | ---------------------: |
+| [TS39-2L / TS39-8R](../data/components/microshift-ts39-2l-ts39-8r.json) | 2×8 Thumb-Tap |      140 + 145 = 285 g |
+| [TS39-L / TS39-8R](../data/components/microshift-ts39-l-ts39-8r.json)   | 3×8 Thumb-Tap |      140 + 145 = 285 g |
 
 The records retain both exact side models, individual masses, front/rear speeds, `weight_basis: "Pair"` and `weight_method: "Sum of manufacturer side weights"`. The triple left model is **TS39-L**, not an invented TS39-3L. Neither side is doubled, and cable/housing inclusion remains unspecified. The older TS71-8 identity and weight remain unchanged.
 
@@ -25,11 +25,11 @@ The records retain both exact side models, individual masses, front/rear speeds,
 
 Printed page 25 lists both exact RD-M36 models; printed page 26 lists the exact band-mounted FD-M2583B:
 
-| Model | Documented configuration | Weight | Sourced limits |
-| --- | --- | ---: | --- |
-| [RD-M36L](../data/components/microshift-rd-m36l.json) | Long cage, eight/nine-speed | 306 g | 45T total capacity; 28–36T largest sprocket |
-| [RD-M36S](../data/components/microshift-rd-m36s.json) | Short cage, eight/nine-speed | 293 g | 39T total capacity; 28–36T largest sprocket |
-| [FD-M2583B](../data/components/microshift-fd-m2583b.json) | Triple, seven/eight-speed, 34.9 mm band, dual pull | 116 g | 18T front difference; 42T maximum chainring; 66–69° chainstay angle |
+| Model                                                     | Documented configuration                           | Weight | Sourced limits                                                      |
+| --------------------------------------------------------- | -------------------------------------------------- | -----: | ------------------------------------------------------------------- |
+| [RD-M36L](../data/components/microshift-rd-m36l.json)     | Long cage, eight/nine-speed                        |  306 g | 45T total capacity; 28–36T largest sprocket                         |
+| [RD-M36S](../data/components/microshift-rd-m36s.json)     | Short cage, eight/nine-speed                       |  293 g | 39T total capacity; 28–36T largest sprocket                         |
+| [FD-M2583B](../data/components/microshift-fd-m2583b.json) | Triple, seven/eight-speed, 34.9 mm band, dual pull |  116 g | 18T front difference; 42T maximum chainring; 66–69° chainstay angle |
 
 For the rear derailleurs, **28T** is the smallest permitted **largest** sprocket, recorded in `minimum_largest_sprocket_teeth`; **36T** is the upper largest-sprocket limit. The publication does not establish the cassette's smallest sprocket or a maximum front-chainring difference, so those required fields remain explicitly null. Neither is inferred from total capacity or copied from the older RD-M45 models.
 
@@ -39,11 +39,11 @@ FD-M2583B's 18T difference is explicitly manufacturer-listed, rather than calcul
 
 Printed page 26 explicitly lists these black-plated configurations:
 
-| Model | Configuration | Sprockets | Weight |
-| --- | --- | --- | ---: |
-| [CS-H081](../data/components/microshift-cs-h081-11-34.json) | 11–34T | 11/13/15/18/21/24/28/34 | 344 g |
-| [CS-H081](../data/components/microshift-cs-h081-11-32.json) | 11–32T | 11/13/15/18/21/24/28/32 | 318 g |
-| [CS-H081](../data/components/microshift-cs-h081-12-32.json) | 12–32T | 12/13/15/18/21/24/28/32 | 339 g |
+| Model                                                       | Configuration | Sprockets               | Weight |
+| ----------------------------------------------------------- | ------------- | ----------------------- | -----: |
+| [CS-H081](../data/components/microshift-cs-h081-11-34.json) | 11–34T        | 11/13/15/18/21/24/28/34 |  344 g |
+| [CS-H081](../data/components/microshift-cs-h081-11-32.json) | 11–32T        | 11/13/15/18/21/24/28/32 |  318 g |
+| [CS-H081](../data/components/microshift-cs-h081-12-32.json) | 12–32T        | 12/13/15/18/21/24/28/32 |  339 g |
 
 The same table lists the existing nickel-plated **CS-H082 11–34T, 11–32T and 12–32T** records, confirming their exact sequences and existing 344 g, 318 g and 339 g weights. Those canonical records gain Mezzo membership and a citation, preserving R8 membership and every prior weight, specification, description and technical document.
 

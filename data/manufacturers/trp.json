@@ -1,0 +1,23 @@
+{
+  "id": "trp",
+  "slug": "trp",
+  "name": "TRP",
+  "website_url": "https://trpcycling.com/",
+  "sources": [
+    {
+      "url": "https://trpcycling.com/pages/about",
+      "title": "TRP manufacturer identity: Tektro Racing Products, the Tektro brand founded in 2006",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://trpcycling.com/collections/drivetrain",
+      "title": "TRP official drivetrain collection: EVO7 and EVO12 named systems and components",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://trpcycling.com/pages/technical-documents",
+      "title": "TRP official technical-document index linking the reviewed EVO, legacy, VISTAR and E.A.S.I. manuals",
+      "retrieved_on": "2026-12-26"
+    }
+  ]
+}

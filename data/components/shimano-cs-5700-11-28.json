@@ -3,9 +3,7 @@
   "slug": "cs-5700-11-28",
   "name": "CS-5700 10-speed 11–28T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5700"
-  ],
+  "groupset_ids": ["shimano-105-5700"],
   "type": "cassette",
   "model_number": "CS-5700",
   "weight_g": 255,
@@ -30,18 +28,7 @@
   "specifications": {
     "rear_speeds": 10,
     "sprocket_range": "11–28T",
-    "sprockets_teeth": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      17,
-      19,
-      21,
-      24,
-      28
-    ],
+    "sprockets_teeth": [11, 12, 13, 14, 15, 17, 19, 21, 24, 28],
     "cassette_system": "HG",
     "manufacturer_product_code": "ICS570010128"
   }

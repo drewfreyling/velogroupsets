@@ -1,0 +1,27 @@
+{
+  "id": "trp-evo-12-chain",
+  "slug": "evo-12-chain",
+  "name": "EVO12 chain",
+  "manufacturer_id": "trp",
+  "groupset_ids": ["trp-evo-12"],
+  "type": "chain",
+  "model_number": "EVO 12",
+  "weight_g": 234,
+  "weight_description": "Manufacturer-listed EVO12 twelve-speed chain reference: 126 links and 234 g in the product specification table. Connector inclusion is not separately stated. The published length and mass are retained without scaling to another link count.",
+  "technical_document": {
+    "url": "https://trpcycling.com/products/evo-12-chain",
+    "title": "TRP EVO12 chain manufacturer specification: twelve-speed chain, listed 126-link length and 234 g weight",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://trpcycling.com/products/evo-12-chain",
+      "title": "TRP EVO12 chain manufacturer specification: twelve-speed chain, listed 126-link length and 234 g weight",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 12,
+    "link_count": 126
+  }
+}

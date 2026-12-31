@@ -3,9 +3,7 @@
   "slug": "hb-mc32",
   "name": "STX MC32 front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-mc32"
-  ],
+  "groupset_ids": ["shimano-stx-mc32"],
   "type": "front-hub",
   "model_number": "HB-MC32",
   "weight_g": null,
@@ -23,10 +21,7 @@
     }
   ],
   "specifications": {
-    "axle_type_options": [
-      "Quick release",
-      "Bolt-on"
-    ]
+    "axle_type_options": ["Quick release", "Bolt-on"]
   },
   "weight_excludes_skewers": true
 }

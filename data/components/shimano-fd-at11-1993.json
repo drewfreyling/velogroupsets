@@ -3,9 +3,7 @@
   "slug": "fd-at11-1993",
   "name": "Altus A10 front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-a10"
-  ],
+  "groupset_ids": ["shimano-altus-a10"],
   "type": "front-derailleur",
   "model_number": "FD-AT11",
   "weight_g": null,
@@ -46,14 +44,8 @@
     "maximum_front_difference_teeth": null,
     "capacity_teeth_biopace": 24,
     "capacity_teeth_round": 26,
-    "stroke_range_mm": [
-      38,
-      54
-    ],
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
+    "stroke_range_mm": [38, 54],
+    "chainstay_angle_range_degrees": [66, 69],
     "compatible_chain": "Shimano narrow HG",
     "chainline_mm": 47.5
   }

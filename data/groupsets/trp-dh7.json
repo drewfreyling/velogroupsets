@@ -1,0 +1,22 @@
+{
+  "id": "trp-dh7",
+  "slug": "dh7",
+  "name": "DH7",
+  "manufacturer_id": "trp",
+  "model_number": "7-speed",
+  "start_year": 2019,
+  "category": "mtb",
+  "generation": "Original mechanical downhill drivetrain. Introduction year follows contemporary launch coverage; component specifications follow the manufacturer’s named DH7 references.",
+  "sources": [
+    {
+      "url": "https://tektro.eu/trp/featured_item/dh7/",
+      "title": "Tektro Europe original TRP DH7 range: seven-speed control, 120 g single shifter and 272 g rear derailleur",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://bikerumor.com/trp-dh7-drivetrain-debuts-with-gwin-approved-lock-down-lever-ratchet-clutch-more/",
+      "title": "Contemporary 4 September 2019 TRP DH7 introduction; used for launch chronology, not component weight claims",
+      "retrieved_on": "2026-12-26"
+    }
+  ]
+}

@@ -3,9 +3,7 @@
   "slug": "rd-m6195s",
   "name": "ADVENT Super Short rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent"
-  ],
+  "groupset_ids": ["microshift-advent"],
   "type": "rear-derailleur",
   "model_number": "RD-M6195S",
   "weight_g": 361,

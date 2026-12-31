@@ -3,9 +3,7 @@
   "slug": "rd00-ch210",
   "name": "Chorus rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-chorus-10-speed"],
   "type": "rear-derailleur",
   "model_number": "RD00-CH210",
   "weight_g": 207,

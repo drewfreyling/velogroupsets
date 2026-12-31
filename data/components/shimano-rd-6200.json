@@ -3,9 +3,7 @@
   "slug": "rd-6200",
   "name": "600 EX rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6200"
-  ],
+  "groupset_ids": ["shimano-600-ex-6200"],
   "type": "rear-derailleur",
   "model_number": "RD-6200",
   "weight_g": 190,

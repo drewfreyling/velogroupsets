@@ -3,9 +3,7 @@
   "slug": "fd-4400",
   "name": "Tiagra front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4400"
-  ],
+  "groupset_ids": ["shimano-tiagra-4400"],
   "type": "front-derailleur",
   "model_number": "FD-4400",
   "weight_g": 104,
@@ -46,10 +44,7 @@
     "rear_speeds": 9,
     "front_speeds": 2,
     "chainline_mm": 43.5,
-    "available_mount_types": [
-      "Clamp",
-      "Braze-on"
-    ],
+    "available_mount_types": ["Clamp", "Braze-on"],
     "mount": "Clamp",
     "clamp_diameter_mm": 31.8,
     "maximum_front_difference_teeth": 15,

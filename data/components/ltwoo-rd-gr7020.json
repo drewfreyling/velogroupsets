@@ -3,9 +3,7 @@
   "slug": "rd-gr7020",
   "name": "RD-GR7020 rear derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-grt"
-  ],
+  "groupset_ids": ["ltwoo-grt"],
   "type": "rear-derailleur",
   "model_number": "RD-GR7020",
   "weight_g": 268,

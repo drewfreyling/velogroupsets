@@ -3,10 +3,7 @@
   "slug": "cs-xg-1295-a3",
   "name": "Eagle cassette",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x01-eagle",
-    "sram-x01-eagle-axs"
-  ],
+  "groupset_ids": ["sram-x01-eagle", "sram-x01-eagle-axs"],
   "type": "cassette",
   "model_number": "CS-XG-1295-A3",
   "weight_g": null,

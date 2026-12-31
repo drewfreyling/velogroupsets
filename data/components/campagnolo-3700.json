@@ -3,9 +3,7 @@
   "slug": "3700",
   "name": "Nuovo Gran Sport pedals pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-nuovo-gran-sport"
-  ],
+  "groupset_ids": ["campagnolo-nuovo-gran-sport"],
   "type": "pedals",
   "model_number": "3700",
   "weight_g": null,

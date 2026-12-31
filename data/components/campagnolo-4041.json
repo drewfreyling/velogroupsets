@@ -3,9 +3,7 @@
   "slug": "4041",
   "name": "Super Record headset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-super-record-original"
-  ],
+  "groupset_ids": ["campagnolo-super-record-original"],
   "type": "headset",
   "model_number": "4041",
   "weight_g": null,

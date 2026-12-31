@@ -3,9 +3,7 @@
   "slug": "sp-m910",
   "name": "XTR aluminum seatpost",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m950"
-  ],
+  "groupset_ids": ["shimano-xtr-m950"],
   "type": "seatpost",
   "model_number": "SP-M910",
   "weight_g": 215,
@@ -33,10 +31,6 @@
     "one_bolt_clamp": true,
     "easy_adjust": true,
     "special_easton_tubing": true,
-    "available_shaft_diameters_mm": [
-      26.8,
-      27,
-      27.2
-    ]
+    "available_shaft_diameters_mm": [26.8, 27, 27.2]
   }
 }

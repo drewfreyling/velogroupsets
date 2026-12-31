@@ -1,0 +1,31 @@
+{
+  "id": "sram-xg-1099",
+  "slug": "xg-1099",
+  "name": "XG-1099 ten-speed 11–36T cassette",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-xx-10-speed"],
+  "type": "cassette",
+  "model_number": "XG-1099",
+  "weight_g": 208,
+  "weight_description": "Manufacturer-listed 208 g for the XG-1099 ten-sprocket 11–36T cassette in the 2016 catalogue. The separate 11–32T option is listed as 185 g and is not assigned this reference weight. Lockring inclusion is assumed under the catalogue guidelines.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=91",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 91: XX inventory explicitly includes XG-1099, 208 g at 11–36T; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=146",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 146: XG-1099 ten-speed table: 185 g at 11–32T, 208 g at 11–36T; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "sprocket_range": "11–36T",
+    "available_sprocket_ranges": ["11–32T", "11–36T"],
+    "construction": "X-DOME",
+    "lockring_material": "AL-7075-T6"
+  }
+}

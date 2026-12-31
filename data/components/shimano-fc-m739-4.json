@@ -3,9 +3,7 @@
   "slug": "fc-m739-4",
   "name": "Deore XT crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m739"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m739"],
   "type": "crankset",
   "model_number": "FC-M739-4",
   "weight_g": null,
@@ -33,9 +31,6 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ]
+    "bolt_circle_diameters_mm": [104, 64]
   }
 }

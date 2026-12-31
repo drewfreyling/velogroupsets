@@ -1,0 +1,36 @@
+{
+  "id": "shimano-sl-u8000-11ir",
+  "slug": "sl-u8000-11ir",
+  "name": "CUES right-hand shift control",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-cues-u8000"],
+  "type": "shifters",
+  "model_number": "SL-U8000-11IR",
+  "weight_g": 112,
+  "weight_description": "Manufacturer-listed 112 g for one SL-U8000-11IR right-hand 11-speed I-SPEC II control in the documented 1× system; no left control is included.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=193",
+    "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 193 / printed p. 190: exact SL-U8000-11IR control, rear speeds, mounting and model-specific weight cell",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=193",
+      "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 193 / printed p. 190: exact SL-U8000-11IR control, rear speeds, mounting and model-specific weight cell",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=80",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 80: CUES U8000 flat-handlebar 1×11 system: exact controls, RD-U8000, FC-U8000-1, CS-LG700-11, CN-HG701-11 and bottom brackets",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 11,
+    "mount": "I-SPEC II",
+    "shifting": "Mechanical"
+  }
+}

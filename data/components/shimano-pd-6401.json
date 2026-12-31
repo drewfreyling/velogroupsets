@@ -3,9 +3,7 @@
   "slug": "pd-6401",
   "name": "600 Ultegra clipless pedals",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ultegra-6400"
-  ],
+  "groupset_ids": ["shimano-600-ultegra-6400"],
   "type": "pedals",
   "model_number": "PD-6401",
   "weight_g": 450,

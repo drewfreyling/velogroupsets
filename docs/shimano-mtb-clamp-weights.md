@@ -4,16 +4,16 @@ Reviewed on **28 November 2026**. This pass adds **eight weighted components** f
 
 ## Manufacturer references
 
-| Component | Configuration | Weight | Manufacturer weight reference |
-| --- | --- | ---: | --- |
-| [FD-M9000-H](../data/components/shimano-fd-m9000-h.json) | XTR, 3×11-speed, high clamp, 34.9 mm | 130 g | [PDF 36 / printed 33](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=36) |
-| [FD-M9000-L](../data/components/shimano-fd-m9000-l.json) | XTR, 3×11-speed, low clamp, 34.9 mm | 112 g | Same table |
-| [FD-M9020-H](../data/components/shimano-fd-m9020-h.json) | XTR, 2×11-speed, high clamp, 34.9 mm | 129 g | Same table |
-| [FD-M9020-L](../data/components/shimano-fd-m9020-l.json) | XTR, 2×11-speed, low clamp, 34.9 mm | 111 g | Same table |
-| [FD-M8000-H](../data/components/shimano-fd-m8000-h.json) | Deore XT, 3×11-speed, high clamp, 34.9 mm | 151 g | [PDF 38 / printed 35](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=38) |
-| [FD-M8000-L](../data/components/shimano-fd-m8000-l.json) | Deore XT, 3×11-speed, low clamp, 34.9 mm | 135 g | Same table |
-| [FD-M8020-H](../data/components/shimano-fd-m8020-h.json) | Deore XT, 2×11-speed, high clamp, 34.9 mm | 145 g | Same table |
-| [FD-M8020-L](../data/components/shimano-fd-m8020-l.json) | Deore XT, 2×11-speed, low clamp, 34.9 mm | 129 g | Same table |
+| Component                                                | Configuration                             | Weight | Manufacturer weight reference                                                                                            |
+| -------------------------------------------------------- | ----------------------------------------- | -----: | ------------------------------------------------------------------------------------------------------------------------ |
+| [FD-M9000-H](../data/components/shimano-fd-m9000-h.json) | XTR, 3×11-speed, high clamp, 34.9 mm      |  130 g | [PDF 36 / printed 33](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=36) |
+| [FD-M9000-L](../data/components/shimano-fd-m9000-l.json) | XTR, 3×11-speed, low clamp, 34.9 mm       |  112 g | Same table                                                                                                               |
+| [FD-M9020-H](../data/components/shimano-fd-m9020-h.json) | XTR, 2×11-speed, high clamp, 34.9 mm      |  129 g | Same table                                                                                                               |
+| [FD-M9020-L](../data/components/shimano-fd-m9020-l.json) | XTR, 2×11-speed, low clamp, 34.9 mm       |  111 g | Same table                                                                                                               |
+| [FD-M8000-H](../data/components/shimano-fd-m8000-h.json) | Deore XT, 3×11-speed, high clamp, 34.9 mm |  151 g | [PDF 38 / printed 35](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=38) |
+| [FD-M8000-L](../data/components/shimano-fd-m8000-l.json) | Deore XT, 3×11-speed, low clamp, 34.9 mm  |  135 g | Same table                                                                                                               |
+| [FD-M8020-H](../data/components/shimano-fd-m8020-h.json) | Deore XT, 2×11-speed, high clamp, 34.9 mm |  145 g | Same table                                                                                                               |
+| [FD-M8020-L](../data/components/shimano-fd-m8020-l.json) | Deore XT, 2×11-speed, low clamp, 34.9 mm  |  129 g | Same table                                                                                                               |
 
 ## Selecting the weighed clamp
 

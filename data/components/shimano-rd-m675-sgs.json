@@ -3,9 +3,7 @@
   "slug": "rd-m675-sgs",
   "name": "SLX rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m670"
-  ],
+  "groupset_ids": ["shimano-slx-m670"],
   "type": "rear-derailleur",
   "model_number": "RD-M675-SGS",
   "weight_g": 313,

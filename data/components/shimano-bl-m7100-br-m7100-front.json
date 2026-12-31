@@ -3,9 +3,7 @@
   "slug": "bl-m7100-br-m7100-front",
   "name": "BL-M7100 / BR-M7100 front hydraulic system",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m7100"
-  ],
+  "groupset_ids": ["shimano-slx-m7100"],
   "type": "disc-brake-system",
   "model_number": "BL-M7100 / BR-M7100",
   "weight_g": null,

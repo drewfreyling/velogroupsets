@@ -3,9 +3,7 @@
   "slug": "1039",
   "name": "Nuovo Record headset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-nuovo-record-original"
-  ],
+  "groupset_ids": ["campagnolo-nuovo-record-original"],
   "type": "headset",
   "model_number": "1039",
   "weight_g": null,

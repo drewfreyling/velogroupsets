@@ -3,9 +3,7 @@
   "slug": "cs-m7000-11-40",
   "name": "CS-M7000 11-speed 11–40T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m7000"
-  ],
+  "groupset_ids": ["shimano-slx-m7000"],
   "type": "cassette",
   "model_number": "CS-M7000",
   "weight_g": 450,
@@ -35,20 +33,16 @@
   "specifications": {
     "rear_speeds": 11,
     "sprocket_range": "11–40T",
-    "sprockets_teeth": [
-      11,
-      13,
-      15,
-      17,
-      19,
-      21,
-      24,
-      27,
-      31,
-      35,
-      40
-    ],
+    "sprockets_teeth": [11, 13, 15, 17, 19, 21, 24, 27, 31, 35, 40],
     "cassette_system": "HG",
-    "manufacturer_product_code": "ICSM7000140"
+    "manufacturer_product_code": "ICSM7000140",
+    "chain_compatibility": "LINKGLIDE, HG 11-speed",
+    "freehub_interface": "HG spline M",
+    "aluminum_spider_count": 1,
+    "aluminum_sprocket_count": 1,
+    "steel_sprocket_count": 10,
+    "lockring_material": "Steel",
+    "finish": "Shot-Ni steel sprockets; anodized aluminum spider; plated steel lockring",
+    "cassette_group": "bs"
   }
 }

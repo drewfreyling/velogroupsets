@@ -3,9 +3,7 @@
   "slug": "fh-7400-6",
   "name": "Dura-Ace rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7400"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7400"],
   "type": "rear-hub",
   "model_number": "FH-7400-6",
   "weight_g": null,

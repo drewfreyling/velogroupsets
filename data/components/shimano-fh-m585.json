@@ -3,9 +3,7 @@
   "slug": "fh-m585",
   "name": "Deore LX rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m580"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m580"],
   "type": "rear-hub",
   "model_number": "FH-M585",
   "weight_g": 389,
@@ -31,22 +29,13 @@
     "axle_type": "Quick release",
     "disc_brake_compatible": true,
     "over_locknut_dimension_mm": 135,
-    "available_spoke_holes": [
-      32,
-      36
-    ],
+    "available_spoke_holes": [32, 36],
     "flange_pitch_circle_diameter_mm": 45,
-    "available_rear_speeds": [
-      8,
-      9
-    ],
+    "available_rear_speeds": [8, 9],
     "freehub_body_material": "Steel",
     "flange_distance_mm": 57.4,
     "dish_mm": 6.65,
-    "quick_release_skewer_length_options_mm": [
-      168,
-      173
-    ],
+    "quick_release_skewer_length_options_mm": [168, 173],
     "axle_length_mm": 146,
     "axle_thread": "M10",
     "axle_material": "Steel",

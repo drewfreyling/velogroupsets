@@ -3,9 +3,7 @@
   "slug": "fd15-ch2bs2",
   "name": "Chorus eleven-speed front derailleur (braze-on) with S2 system",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-chorus-11-speed"],
   "type": "front-derailleur",
   "model_number": "FD15-CH2BS2",
   "weight_g": 79,

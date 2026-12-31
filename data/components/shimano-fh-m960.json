@@ -3,9 +3,7 @@
   "slug": "fh-m960",
   "name": "XTR rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m960"
-  ],
+  "groupset_ids": ["shimano-xtr-m960"],
   "type": "rear-hub",
   "model_number": "FH-M960",
   "weight_g": 315,
@@ -30,17 +28,10 @@
   "specifications": {
     "axle_type": "Quick release",
     "over_locknut_dimension_mm": 135,
-    "available_spoke_holes": [
-      28,
-      32,
-      36
-    ],
+    "available_spoke_holes": [28, 32, 36],
     "flange_distance_mm": 58.4,
     "dish_mm": 6.15,
-    "available_rear_speeds": [
-      8,
-      9
-    ],
+    "available_rear_speeds": [8, 9],
     "freehub_body_material": "Titanium",
     "hub_shell_material": "Aluminum",
     "hub_shell_finish": "Anodized",
@@ -50,10 +41,7 @@
     "sealed_freehub_body": true,
     "flange_pitch_circle_diameter_mm": 45,
     "axle_thread": "M10",
-    "quick_release_skewer_length_options_mm": [
-      168,
-      173
-    ],
+    "quick_release_skewer_length_options_mm": [168, 173],
     "stainless_steel_ball_bearings": true
   },
   "weight_excludes_skewers": true

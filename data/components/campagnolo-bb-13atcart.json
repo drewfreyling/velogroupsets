@@ -3,9 +3,7 @@
   "slug": "bb-13atcart",
   "name": "Athena square-taper cartridge bottom bracket",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-athena-8-speed"],
   "type": "bottom-bracket",
   "model_number": "BB-13ATCART",
   "weight_g": 276,

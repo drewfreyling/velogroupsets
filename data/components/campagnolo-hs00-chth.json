@@ -3,10 +3,7 @@
   "slug": "hs00-chth",
   "name": "Chorus 1-inch threadless headset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-9-speed",
-    "campagnolo-chorus-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-chorus-9-speed", "campagnolo-chorus-10-speed"],
   "type": "headset",
   "model_number": "HS00-CHTH",
   "weight_g": 111,

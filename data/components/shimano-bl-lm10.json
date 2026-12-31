@@ -3,9 +3,7 @@
   "slug": "bl-lm10",
   "name": "Soft LM brake-lever pair without grips",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-standard-components-1982"
-  ],
+  "groupset_ids": ["shimano-standard-components-1982"],
   "type": "brake-levers",
   "model_number": "BL-LM10",
   "weight_g": 128,

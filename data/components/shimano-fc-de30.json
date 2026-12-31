@@ -3,9 +3,7 @@
   "slug": "fc-de30",
   "name": "Deore touring MD triple crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-touring-de10"
-  ],
+  "groupset_ids": ["shimano-deore-touring-de10"],
   "type": "crankset",
   "model_number": "FC-DE30",
   "weight_g": null,
@@ -30,10 +28,7 @@
   "specifications": {
     "chainring_count": 3,
     "chainring_format": "MD",
-    "crank_lengths_mm": [
-      165,
-      170
-    ],
+    "crank_lengths_mm": [165, 170],
     "includes_bottom_bracket": false,
     "pedal_thread": "BC 1 inch × 24 TPI"
   }

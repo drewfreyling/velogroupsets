@@ -3,9 +3,7 @@
   "slug": "lb-630",
   "name": "600 EX down-tube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6200"
-  ],
+  "groupset_ids": ["shimano-600-ex-6200"],
   "type": "shifters",
   "model_number": "LB-630",
   "weight_g": 58,

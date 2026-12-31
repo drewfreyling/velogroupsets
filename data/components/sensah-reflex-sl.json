@@ -3,9 +3,7 @@
   "slug": "reflex-sl",
   "name": "REFLEX 2x8 shift/brake control pair",
   "manufacturer_id": "sensah",
-  "groupset_ids": [
-    "sensah-reflex-8s"
-  ],
+  "groupset_ids": ["sensah-reflex-8s"],
   "type": "shifters",
   "model_number": "REFLEX 1X8/2X8S SL",
   "weight_g": null,

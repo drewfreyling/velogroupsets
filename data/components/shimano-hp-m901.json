@@ -3,10 +3,7 @@
   "slug": "hp-m901",
   "name": "XTR threaded headset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m950",
-    "shimano-xtr-m900"
-  ],
+  "groupset_ids": ["shimano-xtr-m950", "shimano-xtr-m900"],
   "type": "headset",
   "model_number": "HP-M901",
   "weight_g": 136,

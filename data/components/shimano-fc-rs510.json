@@ -3,9 +3,7 @@
   "slug": "fc-rs510",
   "name": "Road double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5800"
-  ],
+  "groupset_ids": ["shimano-105-5800"],
   "type": "crankset",
   "model_number": "FC-RS510",
   "weight_g": 908,
@@ -44,31 +42,23 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      50,
-      34
-    ],
+    "chainrings_teeth": [50, 34],
     "includes_bottom_bracket": false,
     "bolt_circle_diameter_mm": 110,
     "chainring_spider_arms": 4,
     "front_speeds": 2,
     "rear_speeds": 11,
-    "incompatible_front_derailleur_models": [
-      "FD-5800"
-    ],
+    "incompatible_front_derailleur_models": ["FD-5800"],
     "chainline_mm": 43.5,
     "q_factor_mm": 150,
     "compatible_chain": "HG-EV 11-speed, HG-X11",
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      172.5,
-      175
-    ],
-    "available_chainring_combinations": [
-      "46/36T",
-      "50/34T",
-      "52/36T"
-    ]
+    "available_crank_lengths_mm": [165, 170, 172.5, 175],
+    "available_chainring_combinations": ["46/36T", "50/34T", "52/36T"],
+    "crankset_construction": "2-piece",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Aluminum+Resin outer chainring; aluminum inner chainring",
+    "compatible_bottom_brackets": ["BB-RS501", "BB-RS500-PB"],
+    "includes_chain_guard": false
   }
 }

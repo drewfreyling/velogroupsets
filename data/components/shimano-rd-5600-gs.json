@@ -3,9 +3,7 @@
   "slug": "rd-5600-gs",
   "name": "105 ten-speed GS rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5600"
-  ],
+  "groupset_ids": ["shimano-105-5600"],
   "type": "rear-derailleur",
   "model_number": "RD-5600-GS",
   "weight_g": 232,

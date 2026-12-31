@@ -3,9 +3,7 @@
   "slug": "fc-a417",
   "name": "RSX 8-speed triple crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rsx"
-  ],
+  "groupset_ids": ["shimano-rsx"],
   "type": "crankset",
   "model_number": "FC-A417",
   "weight_g": null,
@@ -28,16 +26,9 @@
     }
   ],
   "specifications": {
-    "chainrings_teeth": [
-      52,
-      42,
-      30
-    ],
+    "chainrings_teeth": [52, 42, 30],
     "front_speeds": 3,
     "rear_speeds": 8,
-    "bolt_circle_diameters_mm": [
-      130,
-      74
-    ]
+    "bolt_circle_diameters_mm": [130, 74]
   }
 }

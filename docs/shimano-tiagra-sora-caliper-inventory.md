@@ -2,12 +2,12 @@
 
 Reviewed on **24 December 2026** from original manufacturer line-ups, specification tables, service instructions and factory parts drawings. This pass adds two missing model records and fills eighteen absent specifications on two existing records, using established fields and unchanged schemas.
 
-| Record | Change | Weight after review |
-| --- | --- | --- |
-| [BR-4500](../data/components/shimano-br-4500.json) | New Tiagra 4500 front/rear caliper-pair record, 20 specification entries | Not yet sourced |
-| [BR-3400](../data/components/shimano-br-3400.json) | New Sora 3400 front/rear caliper-pair record, 21 specification entries | Not yet sourced |
-| [BR-3300](../data/components/shimano-br-3300.json) | 12 missing control, material, pad-option and fixing-nut entries | Existing 348 g pair, unchanged |
-| [BR-4600](../data/components/shimano-br-4600.json) | 6 missing material and titanium-fastener flags | Existing unknown weight, unchanged |
+| Record                                             | Change                                                                   | Weight after review                |
+| -------------------------------------------------- | ------------------------------------------------------------------------ | ---------------------------------- |
+| [BR-4500](../data/components/shimano-br-4500.json) | New Tiagra 4500 front/rear caliper-pair record, 20 specification entries | Not yet sourced                    |
+| [BR-3400](../data/components/shimano-br-3400.json) | New Sora 3400 front/rear caliper-pair record, 21 specification entries   | Not yet sourced                    |
+| [BR-3300](../data/components/shimano-br-3300.json) | 12 missing control, material, pad-option and fixing-nut entries          | Existing 348 g pair, unchanged     |
+| [BR-4600](../data/components/shimano-br-4600.json) | 6 missing material and titanium-fastener flags                           | Existing unknown weight, unchanged |
 
 ## Independently sourced model membership
 

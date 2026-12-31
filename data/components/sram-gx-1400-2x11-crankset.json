@@ -1,0 +1,32 @@
+{
+  "id": "sram-gx-1400-2x11-crankset",
+  "slug": "gx-1400-2x11-crankset",
+  "name": "GX-1400 2×11 double crankset",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-gx-2x11"],
+  "type": "crankset",
+  "model_number": "GX-1400 2x11 X-GLIDE",
+  "weight_g": null,
+  "weight_description": "Not yet qualified as a crankset-only weight: the 2016 manufacturer catalogue lists 727 g with a 24 mm spindle, 175 mm arms and 36/24T chainrings, but does not explicitly establish bottom-bracket exclusion. The published assembly figure is retained as a lead, not a canonical crankset weight. Other ring combinations are options of this model; no gearing-only records or assumed bottom-bracket deductions are created.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=84",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 84: GX-1400 2×11 X-GLIDE double crank, distinct from single-chainring X-SYNC; preserved by distributor Propartes"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=143",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 143: GX-1400 double crank: 170/175 mm, GXP/BB30, 36/24T; 727 g at 175 mm/36/24T, bottom-bracket exclusion not explicit; preserved by distributor Propartes"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "rear_speeds": 11,
+    "crank_arm_material": "Hollow forged aluminum",
+    "chainring_material": "AL-7075-T651",
+    "available_crank_lengths_mm": [170, 175],
+    "available_chainring_combinations": ["36/24T"],
+    "spindle_interfaces": ["GXP", "BB30"],
+    "chainring_profile": "X-GLIDE"
+  }
+}

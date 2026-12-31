@@ -1,0 +1,47 @@
+{
+  "id": "sram-x9-2010-9-speed-indexed-twist-control-pair",
+  "slug": "x9-2010-9-speed-indexed-twist-control-pair",
+  "name": "X-9 2010 Shorty indexed 3×9 twist-shifter pair",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x9-9-speed"],
+  "type": "shifters",
+  "model_number": "X-9",
+  "weight_g": 195,
+  "weight_description": "Manufacturer-listed 195 g for the complete left/right X-9 twist-shifter pair, selected indexed triple-front/nine-speed rear configuration using SRAM 1:1 rear actuation. The original 2010 Product Collections catalogue explicitly labels the figure per pair in its PDF page 80 table, corroborated by the range plate on PDF page 78. This is a directly published pair total, not a doubled individual control or a calculated sum. Additional cable/housing inclusion in the weighing is not defined. Later ten-speed Exact Actuation figures are separate references.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=57",
+    "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 57: X-9 2010 Shorty indexed 3×9 twist-shifter pair: original manufacturer technical data and assembly requirements"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=57",
+      "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 57: X-9 2010 Shorty indexed 3×9 twist-shifter pair: named component family and exact selected configuration"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4129#page=78",
+      "title": "Original SRAM 2010 Product Collections, PDF p. 78: X-9 nine-speed twist controls and exact 195 g reference; separate from later ten-speed equipment; manufacturer catalogue scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4129#page=80",
+      "title": "Original SRAM 2010 Product Collections, PDF p. 80: nine-speed MTB control table explicitly gives X-9 twist controls as 195 g per pair; manufacturer catalogue scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "control_type": "Twist grip",
+    "shifting": "Indexed",
+    "actuation": "SRAM 1:1 Actuation Ratio (rear)",
+    "release_mechanism": "SRS",
+    "gear_indicator": "Window",
+    "cable_adjuster": "Indexing",
+    "length_mm": 70,
+    "control_assembly": "Shorty complete left/right reference: indexed triple-front control plus the nine-speed rear version. The 70 mm shifter length is per control. Separately catalogued micro-adjust front and eight-speed rear variants are not substituted for this configuration.",
+    "specification_reference_note": "The manufacturer lists front compatibility separately from SRAM 1:1 rear actuation. This selected indexed 3×9 pair does not imply universal cross-brand or later-generation compatibility.",
+    "reference_edition": "SRAM 2010 Technical Manual, English edition, GEN.0000000001482",
+    "weight_source_type": "Manufacturer-listed"
+  }
+}

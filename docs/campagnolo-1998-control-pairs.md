@@ -2,12 +2,12 @@
 
 Four omitted Ergopower control pairs extend four existing groupset inventories. They use exactly the existing EC-09ATCG record and specification keys. No fields, schemas, older components, weights or group identities change.
 
-| Complete manufacturer model | Existing groupset | Rear speeds | Weight per left/right pair | 1998 parts-catalogue PDF / printed page |
-| --- | --- | ---: | ---: | --- |
-| [EC-19RECG](../data/components/campagnolo-ec-19recg.json) | Record 9-speed | 9 | 365 g | 44 / 40 |
-| [EC-19CHCG](../data/components/campagnolo-ec-19chcg.json) | Chorus 9-speed | 9 | 380 g | 45 / 41 |
-| [EC-08MICG](../data/components/campagnolo-ec-08micg.json) | Mirage 8-speed | 8 | 464 g | 48 / 44 |
-| [EC-08AVCG](../data/components/campagnolo-ec-08avcg.json) | Avanti 8-speed | 8 | 466 g | 49 / 45 |
+| Complete manufacturer model                               | Existing groupset | Rear speeds | Weight per left/right pair | 1998 parts-catalogue PDF / printed page |
+| --------------------------------------------------------- | ----------------- | ----------: | -------------------------: | --------------------------------------- |
+| [EC-19RECG](../data/components/campagnolo-ec-19recg.json) | Record 9-speed    |           9 |                      365 g | 44 / 40                                 |
+| [EC-19CHCG](../data/components/campagnolo-ec-19chcg.json) | Chorus 9-speed    |           9 |                      380 g | 45 / 41                                 |
+| [EC-08MICG](../data/components/campagnolo-ec-08micg.json) | Mirage 8-speed    |           8 |                      464 g | 48 / 44                                 |
+| [EC-08AVCG](../data/components/campagnolo-ec-08avcg.json) | Avanti 8-speed    |           8 |                      466 g | 49 / 45                                 |
 
 ## Original manufacturer evidence
 

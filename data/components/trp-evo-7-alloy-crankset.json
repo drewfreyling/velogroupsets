@@ -1,0 +1,29 @@
+{
+  "id": "trp-evo-7-alloy-crankset",
+  "slug": "evo-7-alloy-crankset",
+  "name": "EVO 7 Alloy crankset",
+  "manufacturer_id": "trp",
+  "groupset_ids": ["trp-evo-7"],
+  "type": "crankset",
+  "model_number": "EVO 7 Alloy",
+  "weight_g": null,
+  "weight_description": "EVO 7 Alloy crank reference. Published arm/assembly weights do not establish the complete weighed crank length and installed chainring required by the catalogue. A future weight must identify the actual arm and ring configuration and exclude the bottom bracket; no chainring or BB mass is guessed.",
+  "technical_document": {
+    "url": "https://trpcycling.com/products/evo-7-alloy-crankset",
+    "title": "TRP EVO 7 Alloy manufacturer crank reference: actual material/length options; published mass does not identify a complete weighed arm-and-chainring configuration",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://trpcycling.com/products/evo-7-alloy-crankset",
+      "title": "TRP EVO 7 Alloy manufacturer crank reference: actual material/length options; published mass does not identify a complete weighed arm-and-chainring configuration",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "rear_speeds": 7,
+    "crank_arm_material": "Aluminum",
+    "available_crank_lengths_mm": [165]
+  }
+}

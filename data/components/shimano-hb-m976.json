@@ -3,9 +3,7 @@
   "slug": "hb-m976",
   "name": "XTR 20 mm through-axle front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m970"
-  ],
+  "groupset_ids": ["shimano-xtr-m970"],
   "type": "front-hub",
   "model_number": "HB-M976",
   "weight_g": 230,
@@ -41,10 +39,7 @@
     "axle_type": "20 mm through axle",
     "rotor_mount": "Center Lock",
     "over_locknut_dimension_mm": 110,
-    "spoke_hole_options": [
-      32,
-      36
-    ]
+    "spoke_hole_options": [32, 36]
   },
   "weight_excludes_skewers": true
 }

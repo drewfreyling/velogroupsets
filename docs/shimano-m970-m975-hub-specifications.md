@@ -2,15 +2,15 @@
 
 Reviewed on **24 December 2026** against the original [Shimano 2008 specification handbook](https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf). The five reviewed tables are dated **12 February 2007**. This pass fills **77 previously absent specification entries across seven existing hubs**, using established fields and unchanged schemas.
 
-| Model | Entries filled | Existing weight, unchanged | PDF / printed page |
-| --- | ---: | ---: | ---: |
-| [FH-M970](../data/components/shimano-fh-m970.json) | 11 | 270 g | 60 |
-| [HB-M970](../data/components/shimano-hb-m970.json) | 8 | 140 g | 67 |
-| [FH-M975](../data/components/shimano-fh-m975.json) | 20 | 270 g | 63 |
-| [HB-M975](../data/components/shimano-hb-m975.json) | 14 | 145 g | 69 |
-| [FH-M580](../data/components/shimano-fh-m580.json) | 9 | 376 g | 60 |
-| [FH-4500](../data/components/shimano-fh-4500.json) | 8 | Not yet sourced | 124 |
-| [FH-3300](../data/components/shimano-fh-3300.json) | 7 | 355 g | 124 |
+| Model                                              | Entries filled | Existing weight, unchanged | PDF / printed page |
+| -------------------------------------------------- | -------------: | -------------------------: | -----------------: |
+| [FH-M970](../data/components/shimano-fh-m970.json) |             11 |                      270 g |                 60 |
+| [HB-M970](../data/components/shimano-hb-m970.json) |              8 |                      140 g |                 67 |
+| [FH-M975](../data/components/shimano-fh-m975.json) |             20 |                      270 g |                 63 |
+| [HB-M975](../data/components/shimano-hb-m975.json) |             14 |                      145 g |                 69 |
+| [FH-M580](../data/components/shimano-fh-m580.json) |              9 |                      376 g |                 60 |
+| [FH-4500](../data/components/shimano-fh-4500.json) |              8 |            Not yet sourced |                124 |
+| [FH-3300](../data/components/shimano-fh-3300.json) |              7 |                      355 g |                124 |
 
 ## XTR axle, bearing and freehub construction
 

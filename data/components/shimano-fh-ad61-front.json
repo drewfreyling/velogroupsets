@@ -3,9 +3,7 @@
   "slug": "fh-ad61-front",
   "name": "Adamas AX nut-fastened front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-adamas-ax"
-  ],
+  "groupset_ids": ["shimano-adamas-ax"],
   "type": "front-hub",
   "model_number": "FH-AD61",
   "weight_g": 194,

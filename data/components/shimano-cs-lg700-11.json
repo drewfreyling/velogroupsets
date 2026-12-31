@@ -1,0 +1,34 @@
+{
+  "id": "shimano-cs-lg700-11",
+  "slug": "cs-lg700-11",
+  "name": "CUES LINKGLIDE 11–50T cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-cues-u8000"],
+  "type": "cassette",
+  "model_number": "CS-LG700-11",
+  "weight_g": 609,
+  "weight_description": "Manufacturer-listed 609 g for the complete CS-LG700-11 eleven-sprocket 11–50T cassette in the 15 April 2026 specification table. Lockring inclusion follows the catalogue convention; this weight is not assigned to the alternative 11–45T configuration.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=236",
+    "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 236 / printed p. 233: exact CS-LG700-11 cassette column: 11 sprockets, 11–50T combination, tooth sequence, spline and model-specific weight cell",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=236",
+      "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 236 / printed p. 233: exact CS-LG700-11 cassette column: 11 sprockets, 11–50T combination, tooth sequence, spline and model-specific weight cell",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=80",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 80: CUES U8000 flat-handlebar 1×11 system: exact controls, RD-U8000, FC-U8000-1, CS-LG700-11, CN-HG701-11 and bottom brackets",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "sprocket_range": "11–50T",
+    "sprockets_teeth": [11, 13, 15, 17, 20, 23, 26, 30, 36, 43, 50],
+    "freehub_interface": "HG spline M"
+  }
+}

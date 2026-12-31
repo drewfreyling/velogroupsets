@@ -3,9 +3,7 @@
   "slug": "cs-m9100-12",
   "name": "CS-M9100-12 cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9100"
-  ],
+  "groupset_ids": ["shimano-xtr-m9100"],
   "type": "cassette",
   "model_number": "CS-M9100-12",
   "weight_g": 367,
@@ -25,24 +23,23 @@
       "url": "https://si.shimano.com/en/pdfs/sm/XTR_M9100_WOP/XTR_M9100_WOP_v03_ENG.pdf#page=1",
       "title": "Shimano XTR M9100 Series Genuine Parts, June 2018, PDF page 1: complete CS-M9100-12 cassette, 10–51T, 367 g",
       "retrieved_on": "2026-11-20"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=266",
+      "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed page 266: exact CS-M9100-12 column; HYPERGLIDE+, CN-M9100 chain, MICRO SPLINE, one aluminum spider and five titanium / three aluminum / four steel sprockets for its 10–45T and 10–51T references",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {
     "rear_speeds": 12,
     "sprocket_range": "10–51T",
-    "sprockets_teeth": [
-      10,
-      12,
-      14,
-      16,
-      18,
-      21,
-      24,
-      28,
-      33,
-      39,
-      45,
-      51
-    ]
+    "sprockets_teeth": [10, 12, 14, 16, 18, 21, 24, 28, 33, 39, 45, 51],
+    "cassette_system": "HYPERGLIDE+",
+    "chain_compatibility": "CN-M9100",
+    "freehub_interface": "MICRO SPLINE",
+    "aluminum_spider_count": 1,
+    "titanium_sprocket_count": 5,
+    "aluminum_sprocket_count": 3,
+    "steel_sprocket_count": 4
   }
 }

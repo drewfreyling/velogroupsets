@@ -3,9 +3,7 @@
   "slug": "g-520",
   "name": "Original Dura-Ace bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-original"
-  ],
+  "groupset_ids": ["shimano-dura-ace-original"],
   "type": "bottom-bracket",
   "model_number": "G-520",
   "weight_g": 300,

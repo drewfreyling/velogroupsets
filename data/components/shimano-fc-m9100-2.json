@@ -3,9 +3,7 @@
   "slug": "fc-m9100-2",
   "name": "FC-M9100-2 crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9100"
-  ],
+  "groupset_ids": ["shimano-xtr-m9100"],
   "type": "crankset",
   "model_number": "FC-M9100-2",
   "weight_g": 606,
@@ -44,10 +42,7 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      38,
-      28
-    ],
+    "chainrings_teeth": [38, 28],
     "front_speeds": 2,
     "rear_speeds": 12,
     "includes_bottom_bracket": false,
@@ -55,15 +50,15 @@
     "chainline_mm": 48.8,
     "q_factor_mm": 162,
     "compatible_chain": "HG+ 12-speed",
-    "available_chainring_combinations": [
-      "38/28T"
-    ],
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      175
-    ],
+    "available_chainring_combinations": ["38/28T"],
+    "available_crank_lengths_mm": [165, 170, 175],
     "bottom_bracket_interface": "HOLLOWTECH II",
-    "chainring_spider_arms": 4
+    "chainring_spider_arms": 4,
+    "crankset_construction": "HOLLOWTECH II",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Aluminum outer and inner chainrings",
+    "compatible_bottom_brackets": ["SM-BB93", "SM-BB94-41A"],
+    "includes_chain_guard": false
   }
 }

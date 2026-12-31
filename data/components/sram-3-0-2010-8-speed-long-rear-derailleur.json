@@ -1,0 +1,37 @@
+{
+  "id": "sram-3-0-2010-8-speed-long-rear-derailleur",
+  "slug": "3-0-2010-8-speed-long-rear-derailleur",
+  "name": "3.0 eight-speed long-cage rear derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-3-0-8-speed"],
+  "type": "rear-derailleur",
+  "model_number": "3.0",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the original 2010 Technical Manual identifies the 3.0 Long assembly and all four limits but gives no numerical mass. The selected eight-speed SRAM 1:1 reference is not assigned an X3, X4, earlier 3.0 or later Exact Actuation weight.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=40",
+    "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 40: 3.0 Long seven/eight-speed SRAM 1:1 derailleur: 45T total, 34T maximum, 11T minimum, 22T front difference, composite/steel construction"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=40",
+      "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 40: 3.0 Long seven/eight-speed SRAM 1:1 derailleur: 45T total, 34T maximum, 11T minimum, 22T front difference, composite/steel construction"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 8,
+    "available_rear_speeds": [7, 8],
+    "cage": "Long",
+    "total_capacity_teeth": 45,
+    "maximum_sprocket_teeth": 34,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 22,
+    "actuation": "SRAM 1:1 Actuation Ratio, seven/eight-speed",
+    "spring_type": "Steel parallelogram spring",
+    "pulley_bearing_type": "Bushing",
+    "cage_material": "E-coated steel outer cage; composite inner cage",
+    "construction": "Composite B-knuckle and outer link, steel inner link and steel hanger bolt.",
+    "configuration_reference_note": "The 45T total is explicitly printed for 3.0 Long; it is not copied from X4 or calculated from the cassette range."
+  }
+}

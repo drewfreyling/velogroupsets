@@ -3,9 +3,7 @@
   "slug": "hp-6500",
   "name": "600 Ultegra cartridge headset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ultegra-6400"
-  ],
+  "groupset_ids": ["shimano-600-ultegra-6400"],
   "type": "headset",
   "model_number": "HP-6500",
   "weight_g": 108,
@@ -37,10 +35,7 @@
     "stack_height_mm": 37.6,
     "steerer_diameter_inches": 1,
     "sealed_cartridge_bearings": true,
-    "available_headset_standards": [
-      "English",
-      "JIS"
-    ],
+    "available_headset_standards": ["English", "JIS"],
     "locknut_material": "Aluminum",
     "locknut_finish": "Anodized",
     "cup_material": "Aluminum",
@@ -56,10 +51,7 @@
     "english_crown_race_diameter_mm": 26.4,
     "jis_cup_race_diameter_mm": 30,
     "jis_crown_race_diameter_mm": 27,
-    "available_threads": [
-      "BC 1 inch × 24 TPI (English/JIS)",
-      "M25 × 1.0 mm (French, 1995 table)"
-    ],
+    "available_threads": ["BC 1 inch × 24 TPI (English/JIS)", "M25 × 1.0 mm (French, 1995 table)"],
     "bearing_unit_seal": "Rubber"
   }
 }

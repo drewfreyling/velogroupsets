@@ -3,9 +3,7 @@
   "slug": "bl-m510",
   "name": "Deore V-Brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510"
-  ],
+  "groupset_ids": ["shimano-deore-m510"],
   "type": "brake-levers",
   "model_number": "BL-M510",
   "weight_g": 170,

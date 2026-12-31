@@ -2,12 +2,12 @@
 
 Reviewed on **22 December 2026** using original manufacturer publications and matching assembly drawings. This pass fills FC-M780's unknown crankset-only weight and adds three weighted original control or mounting configurations. Existing catalogue identities, known weights, fields and schemas are preserved.
 
-| Reference | Weight | Basis |
-| --- | ---: | --- |
-| FC-M780, 175 mm, 42/32/24T | 767 g | Calculated: 860 g complete assembly minus its 93 g standard SM-BB70, including spacers |
-| SL-M780-I | 227 g | Explicit manufacturer left/right pair, original I-spec, 2/3×10-speed |
-| FD-M781-D | 148 g | Original direct-mount, down-swing 3×10-speed assembly |
-| FD-M985-E2 | 125 g | Direct-mount, top-swing 2×10-speed assembly without BB plate |
+| Reference                  | Weight | Basis                                                                                  |
+| -------------------------- | -----: | -------------------------------------------------------------------------------------- |
+| FC-M780, 175 mm, 42/32/24T |  767 g | Calculated: 860 g complete assembly minus its 93 g standard SM-BB70, including spacers |
+| SL-M780-I                  |  227 g | Explicit manufacturer left/right pair, original I-spec, 2/3×10-speed                   |
+| FD-M781-D                  |  148 g | Original direct-mount, down-swing 3×10-speed assembly                                  |
+| FD-M985-E2                 |  125 g | Direct-mount, top-swing 2×10-speed assembly without BB plate                           |
 
 ## FC-M780: matching assembly and bottom bracket
 

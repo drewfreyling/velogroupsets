@@ -3,9 +3,7 @@
   "slug": "rd-4400-ss",
   "name": "Tiagra rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4400"
-  ],
+  "groupset_ids": ["shimano-tiagra-4400"],
   "type": "rear-derailleur",
   "model_number": "RD-4400-SS",
   "weight_g": 264,

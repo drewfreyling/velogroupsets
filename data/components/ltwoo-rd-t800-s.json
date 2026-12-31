@@ -3,9 +3,7 @@
   "slug": "rd-t800-s",
   "name": "RD-T800-S rear derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-t3"
-  ],
+  "groupset_ids": ["ltwoo-t3"],
   "type": "rear-derailleur",
   "model_number": "RD-T800-S",
   "weight_g": 335,

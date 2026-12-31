@@ -3,10 +3,7 @@
   "slug": "cs-m8000-11-46",
   "name": "Deore XT 11-speed 11–46T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8000",
-    "shimano-deore-xt-di2-m8050"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8000", "shimano-deore-xt-di2-m8050"],
   "type": "cassette",
   "model_number": "CS-M8000",
   "weight_g": 437,
@@ -43,18 +40,6 @@
     "aluminum_sprocket_count": 2,
     "aluminum_spider_count": 2,
     "freehub_interface": "HG spline M",
-    "sprockets_teeth": [
-      11,
-      13,
-      15,
-      17,
-      19,
-      21,
-      24,
-      28,
-      32,
-      37,
-      46
-    ]
+    "sprockets_teeth": [11, 13, 15, 17, 19, 21, 24, 28, 32, 37, 46]
   }
 }

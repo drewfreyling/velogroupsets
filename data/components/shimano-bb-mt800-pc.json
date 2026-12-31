@@ -3,9 +3,7 @@
   "slug": "bb-mt800-pc",
   "name": "Saint wide-shell press-fit bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m820"
-  ],
+  "groupset_ids": ["shimano-saint-m820"],
   "type": "bottom-bracket",
   "model_number": "BB-MT800-PC",
   "weight_g": 71,
@@ -40,10 +38,7 @@
   "specifications": {
     "interface": "HOLLOWTECH II",
     "bottom_bracket_type": "Press fit",
-    "available_shell_widths_mm": [
-      104.5,
-      107
-    ],
+    "available_shell_widths_mm": [104.5, 107],
     "adapter_material": "Resin",
     "spacer_material": "Resin",
     "bearing_type": "Small ball bearings"

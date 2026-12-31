@@ -1,0 +1,37 @@
+{
+  "id": "shimano-sl-u6050-11r",
+  "slug": "sl-u6050-11r",
+  "name": "CUES short-reach right-hand shift control",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-cues-u6000"],
+  "type": "shifters",
+  "model_number": "SL-U6050-11R",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the manufacturer’s SL-U6050-11R weight cell is blank. This is the short-reach, clamp-band, single right-hand eleven-speed control in the documented 1× system; no left control or brake kit is included.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=193",
+    "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 193 / printed p. 190: exact SL-U6050-11R column; single right-hand eleven-speed control, clamp mounting, short-reach note and blank weight cell",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=193",
+      "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 193 / printed p. 190: exact SL-U6050-11R column; single right-hand eleven-speed control, clamp mounting, short-reach note and blank weight cell",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=82",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 82: CUES U6000 flat-handlebar 1×11 system: SL-U6000-11R, RD-U6000, FC-U6000-1, CS-LG400-11, CN-LG500 and bottom brackets",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 11,
+    "mount": "Clamp band",
+    "shifting": "Mechanical",
+    "reference_configuration": "Short-reach right-hand 1×11 control; distinct from standard-reach SL-U6000-11R."
+  }
+}

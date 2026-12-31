@@ -3,10 +3,7 @@
   "slug": "bb-7700",
   "name": "Dura-Ace bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7700",
-    "shimano-dura-ace-track"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7700", "shimano-dura-ace-track"],
   "type": "bottom-bracket",
   "model_number": "BB-7700",
   "weight_g": 173,
@@ -47,21 +44,13 @@
     "interface": "Octalink V1",
     "bb_shell_width_mm": 68,
     "hollow_spindle": true,
-    "available_spindle_lengths_mm": [
-      109.5
-    ],
-    "available_shell_widths_mm": [
-      68,
-      70
-    ],
+    "available_spindle_lengths_mm": [109.5],
+    "available_shell_widths_mm": [68, 70],
     "available_spindle_shell_configurations": [
       "109.5 mm spindle; 68 mm shell; BC1.37",
       "109.5 mm spindle; 70 mm shell; M36"
     ],
-    "available_thread_standards": [
-      "BSA",
-      "Italian"
-    ],
+    "available_thread_standards": ["BSA", "Italian"],
     "installation_tool": "TL-UN74-S and TL-FC31",
     "bearing_type": "Ball and needle bearings",
     "bearing_system": "Adjustable bearing-cone assembly"

@@ -3,9 +3,7 @@
   "slug": "hb-6207-f",
   "name": "600 EX front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6207"
-  ],
+  "groupset_ids": ["shimano-600-ex-6207"],
   "type": "front-hub",
   "model_number": "HB-6207-F",
   "weight_g": null,

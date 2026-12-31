@@ -3,9 +3,7 @@
   "slug": "fc-m510-ko",
   "name": "FC-M510-KO MTB crankset with chaincase support",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510"
-  ],
+  "groupset_ids": ["shimano-deore-m510"],
   "type": "crankset",
   "model_number": "FC-M510-KO",
   "weight_g": null,
@@ -31,9 +29,6 @@
     "bottom_bracket_interface": "Splined",
     "includes_bottom_bracket": false,
     "chaincase_compatible": true,
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ]
+    "bolt_circle_diameters_mm": [104, 64]
   }
 }

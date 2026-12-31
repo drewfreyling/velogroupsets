@@ -3,9 +3,7 @@
   "slug": "br-tc30-cc-l62",
   "name": "Tourney center pull caliper pair (CC-L62, 47–62 mm)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-standard-components-1982"
-  ],
+  "groupset_ids": ["shimano-standard-components-1982"],
   "type": "brake-calipers",
   "model_number": "BR-TC30",
   "weight_g": 378,
@@ -37,10 +35,7 @@
     "includes_brake_pads": true,
     "includes_mounting_bolts": true,
     "manufacturer_type": "CC-L62",
-    "reach_range_mm": [
-      47,
-      62
-    ],
+    "reach_range_mm": [47, 62],
     "actuation": "Center pull",
     "quick_release": true
   }

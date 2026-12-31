@@ -3,9 +3,7 @@
   "slug": "bb-1055",
   "name": "105 SC cup-and-cone bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-sc-1055"
-  ],
+  "groupset_ids": ["shimano-105-sc-1055"],
   "type": "bottom-bracket",
   "model_number": "BB-1055",
   "weight_g": null,

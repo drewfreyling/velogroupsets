@@ -3,9 +3,7 @@
   "slug": "bl-m570",
   "name": "Deore LX V-Brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m570"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m570"],
   "type": "brake-levers",
   "model_number": "BL-M570",
   "weight_g": 188,

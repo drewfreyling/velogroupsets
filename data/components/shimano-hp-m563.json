@@ -3,9 +3,7 @@
   "slug": "hp-m563",
   "name": "Deore LX cartridge headset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m560"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m560"],
   "type": "headset",
   "model_number": "HP-M563",
   "weight_g": 147,

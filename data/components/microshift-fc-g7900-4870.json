@@ -3,9 +3,7 @@
   "slug": "fc-g7900-4870",
   "name": "Sword Black 170 mm 48/31T crankset",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-sword-black"
-  ],
+  "groupset_ids": ["microshift-sword-black"],
   "type": "crankset",
   "model_number": "FC-G7900-4870",
   "weight_g": null,
@@ -29,17 +27,11 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      48,
-      31
-    ],
+    "chainrings_teeth": [48, 31],
     "front_speeds": 2,
     "spindle_interface": "JIS square taper",
     "compatible_bb_spindle_length_mm": 113,
-    "bolt_circle_diameters_mm": [
-      110,
-      80
-    ],
+    "bolt_circle_diameters_mm": [110, 80],
     "chainring_mount": "Asymmetric bolt pattern",
     "chainring_bolt_count": 4
   }

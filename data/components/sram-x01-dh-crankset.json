@@ -1,0 +1,39 @@
+{
+  "id": "sram-x01-dh-crankset",
+  "slug": "x01-dh-crankset",
+  "name": "X01 DH single-chainring crankset",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x01-dh-7-speed", "sram-x01-dh-10-speed"],
+  "type": "crankset",
+  "model_number": "X01 DH X-SYNC",
+  "weight_g": null,
+  "weight_description": "Not yet sourced as a qualified crankset-only weight: the 2016 manufacturer catalogue gives 655 g for a 24 mm spindle, 165 mm arms and one 36T ring, without explicitly establishing BB exclusion. The older 2014 launch report gives a BB-inclusive 740 g claim with no matching arm/ring reference; no deduction or transfer is made.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=79",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 79: X01 DH X-SYNC crankset: 94 mm BCD and 655 g at 165 mm / 36T; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=141",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 141: X01 DH arm/ring options and seven-/ten-speed drivetrain support; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.bikeradar.com/news/sram-x01-dh-downhill-specific-groupset-first-look",
+      "title": "BikeRadar, 4 March 2014: original X01 DH launch with distinct seven- and ten-speed branches",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "rear_speeds": 7,
+    "available_rear_speeds": [7, 10],
+    "bolt_circle_diameter_mm": 94,
+    "available_crank_lengths_mm": [165, 170, 175],
+    "available_chainring_combinations": ["30T", "32T", "34T", "36T", "38T"],
+    "spindle_interfaces": ["GXP", "BB30"],
+    "crank_arm_material": "Carbon composite"
+  }
+}

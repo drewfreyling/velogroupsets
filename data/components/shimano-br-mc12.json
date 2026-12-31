@@ -3,9 +3,7 @@
   "slug": "br-mc12",
   "name": "Alivio cantilever brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc12"
-  ],
+  "groupset_ids": ["shimano-alivio-mc12"],
   "type": "brake-calipers",
   "model_number": "BR-MC12",
   "weight_g": null,
@@ -30,10 +28,7 @@
   "specifications": {
     "weight_basis": "Pair",
     "brake_type": "Cantilever",
-    "available_arm_sizes": [
-      "M",
-      "L"
-    ],
+    "available_arm_sizes": ["M", "L"],
     "link_type": "Unit link (alignment type)"
   }
 }

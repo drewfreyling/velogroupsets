@@ -13,8 +13,15 @@ export default defineConfig({
     { name: 'mobile-chromium', use: { ...devices['Pixel 5'] } },
   ],
   use: {
-    baseURL: 'http://127.0.0.1:8787', headless: true,
-    trace: 'retain-on-failure', screenshot: 'only-on-failure',
+    baseURL: 'http://127.0.0.1:8787',
+    headless: true,
+    trace: 'retain-on-failure',
+    screenshot: 'only-on-failure',
   },
-  webServer: { command: 'npm run worker:dev -- --port 8787 --ip 127.0.0.1', url: 'http://127.0.0.1:8787/api/health', timeout: 60000, reuseExistingServer: !process.env.CI },
+  webServer: {
+    command: 'npm run worker:dev -- --port 8787 --ip 127.0.0.1',
+    url: 'http://127.0.0.1:8787/api/health',
+    timeout: 60000,
+    reuseExistingServer: !process.env.CI,
+  },
 });

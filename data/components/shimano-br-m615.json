@@ -1,0 +1,49 @@
+{
+  "id": "shimano-br-m615",
+  "slug": "br-m615",
+  "name": "Deore hydraulic disc-brake caliper pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-m610"],
+  "type": "disc-brake-caliper",
+  "model_number": "BR-M615",
+  "weight_g": 285,
+  "weight_description": "Manufacturer-listed 285 g for the complete front/rear BR-M615 post-mount caliper pair with resin pads. The 2014–2015 specification handbook v2.0 (5 December 2014, PDF p. 44 / printed p. 41) labels both the Deore-logo and SHIMANO-logo columns 285 g F&R, Resin pad. The 2013–2014 v1.8 handbook (25 October 2013, PDF p. 36 / printed p. 33) also gives 285 g F&R. Includes complete factory pads and caliper-fixing bolts under the factory-caliper convention. The exact weighed pad revision, fixing-bolt length and any adapter allowance are not identified. Optional IS adapters are separate service parts and no hardware mass is adjusted. Lever, hose and rotor are separate assemblies and excluded. This is the caliper-pair average, not a complete-kit figure; no estimated front/rear split or duplicate logo model is created.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/BR-M615-3500/EV-BR-M615-3500.pdf",
+    "title": "Shimano EV-BR-M615-3500: exact BR-M615 complete factory assembly and service hardware; distinct hydraulic components identified separately"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BR-M615-3500/EV-BR-M615-3500.pdf",
+      "title": "Shimano EV-BR-M615-3500: exact BR-M615 complete factory assembly and service hardware; distinct hydraulic components identified separately"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Specifications_v018_en.pdf#page=36",
+      "title": "Shimano 2013–2014 specifications v1.8, 25 October 2013, PDF p. 36 / printed p. 33: Deore BR-M615 285 g F&R with resin pads, post mount, two pistons and fixing hardware"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=44",
+      "title": "Shimano 2014–2015 specifications v2.0, 5 December 2014, PDF p. 44 / printed p. 41: exact BR-M675 264 g F&R resin-pad reference and both Deore/SHIMANO-logo BR-M615 columns at 285 g F&R resin-pad references; caliper averages and fixing hardware"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Line-up_chart_all_v019_en.pdf#page=12",
+      "title": "Shimano 2013–2014 line-up v1.9, 13 December 2013, PDF p. 12 / printed p. 10: Deore M610-family inventory explicitly lists BR-M615 with separate BL-M615 control"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Hydraulic",
+    "mount": "Post mount",
+    "piston_count": 2,
+    "fluid_type": "SHIMANO mineral oil",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "includes_lever": false,
+    "includes_hose": false,
+    "includes_rotor": false,
+    "pad_reference": "Resin pads; exact weighed revision not selected",
+    "adapter_reference": "Post-mount caliper reference; weight row does not identify an adapter allowance",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2014–2015 specifications v2.0, 5 December 2014"
+  }
+}

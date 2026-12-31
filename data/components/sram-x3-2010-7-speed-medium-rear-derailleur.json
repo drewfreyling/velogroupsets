@@ -1,0 +1,43 @@
+{
+  "id": "sram-x3-2010-7-speed-medium-rear-derailleur",
+  "slug": "x3-2010-7-speed-medium-rear-derailleur",
+  "name": "X-3 7-speed medium-cage rear derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x3-7-speed"],
+  "type": "rear-derailleur",
+  "model_number": "X-3",
+  "weight_g": 204,
+  "weight_description": "Manufacturer-listed 204 g specifically for the medium-cage X-3 rear derailleur in the 2011 Product Collections table, PDF page 137. The selected 7-speed SRAM 1:1 reference follows the named range; the 2010 manual separately documents seven/eight-speed operation and the exact cage construction. This is the published complete-derailleur figure, not a cage conversion or a weight transferred from X5, an earlier SX 4 or a later Exact Actuation model.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=40",
+    "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 40: X-3 medium cage: selected 7-speed reference, shared 34T largest / 11T smallest / 22T front difference, construction and unpublished total capacity"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=40",
+      "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 40: X-3 medium cage: selected 7-speed reference, shared 34T largest / 11T smallest / 22T front difference, construction and unpublished total capacity"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4132#page=137",
+      "title": "Original SRAM 2011 Product Collections, PDF p. 137: X3 rear derailleur: explicitly labelled 210 g Long / 204 g Medium, selected 7-speed reference; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-30"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 7,
+    "available_rear_speeds": [7, 8],
+    "cage": "Medium",
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 34,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 22,
+    "actuation": "SRAM 1:1 Actuation Ratio, seven/eight-speed",
+    "pulley_bearing_type": "Bushing",
+    "cage_material": "E-coated steel outer cage; composite inner cage",
+    "construction": "Composite B-knuckle and outer link, steel inner link and steel hanger bolt.",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_cage": "Medium",
+    "configuration_reference_note": "The 2010 manual explicitly lists seven/eight-speed operation. The X3 total-capacity cells are blank; X4 or 3.0 capacities are not copied or calculated. Other three limit rows explicitly span the X3 columns."
+  }
+}

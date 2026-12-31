@@ -3,9 +3,7 @@
   "slug": "rd13-at1eps",
   "name": "Athena EPS rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-eps-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-athena-eps-11-speed"],
   "type": "rear-derailleur",
   "model_number": "RD13-AT1EPS",
   "weight_g": 225,

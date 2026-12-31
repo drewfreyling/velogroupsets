@@ -2,13 +2,13 @@
 
 Reviewed on **7 December 2026**. This pass fills **five weights and two rear-derailleur limits in five existing records**. It only updates existing fields and appends citations. Record and specification key sets, stable identities, memberships, technical documents, schemas, API contracts and presentation code are unchanged.
 
-| Existing record | Weight | Reference |
-| --- | ---: | --- |
-| [RD00-DA209](../data/components/campagnolo-rd00-da209.json) | 237 g | Standard nine-speed Daytona rear derailleur; 27T total capacity, 26T largest sprocket |
-| [EP00-DA09CG](../data/components/campagnolo-ep00-da09cg.json) | 399 g | Complete nine-speed Daytona Ergopower pair, including cables and pre-lubricated casings; excludes brake-housing ferrules |
-| [EP02-CE09](../data/components/campagnolo-ep02-ce09.json) | 399 g | Complete nine-speed Centaur Ergopower pair |
-| [EP02-CE10](../data/components/campagnolo-ep02-ce10.json) | 399 g | Complete ten-speed Centaur Ergopower pair |
-| [EP02-XE09](../data/components/campagnolo-ep02-xe09.json) | 406 g | Complete nine-speed Xenon Ergopower pair |
+| Existing record                                               | Weight | Reference                                                                                                                |
+| ------------------------------------------------------------- | -----: | ------------------------------------------------------------------------------------------------------------------------ |
+| [RD00-DA209](../data/components/campagnolo-rd00-da209.json)   |  237 g | Standard nine-speed Daytona rear derailleur; 27T total capacity, 26T largest sprocket                                    |
+| [EP00-DA09CG](../data/components/campagnolo-ep00-da09cg.json) |  399 g | Complete nine-speed Daytona Ergopower pair, including cables and pre-lubricated casings; excludes brake-housing ferrules |
+| [EP02-CE09](../data/components/campagnolo-ep02-ce09.json)     |  399 g | Complete nine-speed Centaur Ergopower pair                                                                               |
+| [EP02-CE10](../data/components/campagnolo-ep02-ce10.json)     |  399 g | Complete ten-speed Centaur Ergopower pair                                                                                |
+| [EP02-XE09](../data/components/campagnolo-ep02-xe09.json)     |  406 g | Complete nine-speed Xenon Ergopower pair                                                                                 |
 
 ## Manufacturer references
 

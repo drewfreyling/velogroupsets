@@ -3,9 +3,7 @@
   "slug": "rd-m370",
   "name": "Altus rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-m370"
-  ],
+  "groupset_ids": ["shimano-altus-m370"],
   "type": "rear-derailleur",
   "model_number": "RD-M370",
   "weight_g": null,

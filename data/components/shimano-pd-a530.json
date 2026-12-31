@@ -3,10 +3,7 @@
   "slug": "pd-a530",
   "name": "SPD/Flat pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4700",
-    "shimano-sora-r3000"
-  ],
+  "groupset_ids": ["shimano-tiagra-4700", "shimano-sora-r3000"],
   "type": "pedals",
   "model_number": "PD-A530",
   "weight_g": 383,
@@ -57,9 +54,7 @@
     "sealed_mechanism": true,
     "cleat_retention_adjustable": true,
     "supplied_cleat_model": "SM-SH51",
-    "optional_cleat_models": [
-      "SM-SH56"
-    ],
+    "optional_cleat_models": ["SM-SH56"],
     "cartridge_axle": true
   }
 }

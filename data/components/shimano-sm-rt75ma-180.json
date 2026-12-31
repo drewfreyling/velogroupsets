@@ -3,9 +3,7 @@
   "slug": "sm-rt75ma-180",
   "name": "Deore XT 180 mm six-bolt disc rotor",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m760"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m760"],
   "type": "disc-brake-rotor",
   "model_number": "SM-RT75MA",
   "weight_g": 156,

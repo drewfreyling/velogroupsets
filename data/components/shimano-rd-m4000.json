@@ -3,9 +3,7 @@
   "slug": "rd-m4000",
   "name": "Alivio rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-m4000"
-  ],
+  "groupset_ids": ["shimano-alivio-m4000"],
   "type": "rear-derailleur",
   "model_number": "RD-M4000",
   "weight_g": null,

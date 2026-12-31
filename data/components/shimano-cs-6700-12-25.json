@@ -3,10 +3,7 @@
   "slug": "cs-6700-12-25",
   "name": "Ultegra 10-speed cassette (12–25T)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6700",
-    "shimano-ultegra-di2-6770"
-  ],
+  "groupset_ids": ["shimano-ultegra-6700", "shimano-ultegra-di2-6770"],
   "type": "cassette",
   "model_number": "CS-6700",
   "weight_g": 238,
@@ -46,17 +43,6 @@
   "specifications": {
     "rear_speeds": 10,
     "sprocket_range": "12–25T",
-    "sprockets_teeth": [
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      19,
-      21,
-      23,
-      25
-    ]
+    "sprockets_teeth": [12, 13, 14, 15, 16, 17, 19, 21, 23, 25]
   }
 }

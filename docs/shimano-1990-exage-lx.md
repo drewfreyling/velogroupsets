@@ -6,13 +6,13 @@ This pass adds **four component references and five newly sourced weights**, enr
 
 ## Five qualified weights
 
-| Exact reference | Weight | PDF / printed page |
-| --- | --- | --- |
-| FD-M500, normal band 28.0–28.6 mm | 118 g | 55 / 52 |
-| FD-M400, normal band 28.0–28.6 mm | 132 g | 56 / 53 |
-| FD-M300, normal band 28.0–28.6 mm | 135 g | 57 / 54 |
-| RD-M400-GS, long cage | 318 g | 56 / 53 |
-| CS-HG50 E, seven-speed 12–28T | 325 g | 55 / 52; explicitly shared by the 400LX/300LX notes |
+| Exact reference                   | Weight | PDF / printed page                                  |
+| --------------------------------- | ------ | --------------------------------------------------- |
+| FD-M500, normal band 28.0–28.6 mm | 118 g  | 55 / 52                                             |
+| FD-M400, normal band 28.0–28.6 mm | 132 g  | 56 / 53                                             |
+| FD-M300, normal band 28.0–28.6 mm | 135 g  | 57 / 54                                             |
+| RD-M400-GS, long cage             | 318 g  | 56 / 53                                             |
+| CS-HG50 E, seven-speed 12–28T     | 325 g  | 55 / 52; explicitly shared by the 400LX/300LX notes |
 
 The front tables explicitly associate their **normal-band** figures with a sole **28.0–28.6 mm band**. Larger 31.8/34.9 mm clamps are listed as EC-type alternatives. This qualifies the actual weighed band without choosing arbitrarily from several available sizes. All three records use `mount: "Clamp"` and `clamp_diameter_range_mm: [28, 28.6]`.
 

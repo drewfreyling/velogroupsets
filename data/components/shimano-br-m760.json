@@ -1,0 +1,45 @@
+{
+  "id": "shimano-br-m760",
+  "slug": "br-m760",
+  "name": "Deore XT parallel-link V-brake pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-xt-m760"],
+  "type": "brake-calipers",
+  "model_number": "BR-M760",
+  "weight_g": 502,
+  "weight_description": "Manufacturer-listed 502 g for the complete front/rear BR-M760 V-brake pair. The 2006 Deore XT brochure (PDF/printed p. 91) explicitly labels the weight F&R, and the exact table on page 184 repeats 502 g. Includes the factory S70C cartridge shoes and mounting bolts identified in the complete manufacturer specification, following the factory-caliper weight convention. The weighed fixing-bolt length and lead-pipe angle are not selected; no cable or hardware weight is added or deducted. The 2005 table (PDF p. 168 / printed p. 180) also lists 502 g. This is BR-M760, not later BR-M770 or a hydraulic disc-brake assembly.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=36",
+    "title": "Shimano 2006 specification archive, dated 14 March 2005, PDF/printed p. 36: exact BR-M760 V-brake column, standard S70C cartridge shoes, 103 mm arms, 22/25/34 mm fixing-bolt options and parallel linkage"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2006_SPECIFICATION.pdf#page=36",
+      "title": "Shimano 2006 specification archive, dated 14 March 2005, PDF/printed p. 36: exact BR-M760 V-brake column, standard S70C cartridge shoes, 103 mm arms, 22/25/34 mm fixing-bolt options and parallel linkage"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=168",
+      "title": "Shimano 2005 Trade Sales Support Manual, PDF p. 168 / printed p. 180: BR-M965 front 98 g / rear 100 g resin references and BR-M765 353 g F&R with resin pads; caliper heading explicitly with fixing bolts, International A-type footnote; levers, hoses and rotors separate"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=184",
+      "title": "Shimano 2006 Trade Sales Support Manual, PDF/printed p. 184: exact XTR BR-M965 front 98 g / rear 100 g resin references; Deore XT BR-M765 353 g F&R, resin pads; caliper heading with fixing bolts and International A-type footnote"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=91",
+      "title": "Shimano 2006 Trade Sales Support Manual, PDF/printed p. 91: Deore XT named BR-M765 hydraulic and BR-M760 V-brake inventories; 353 g BR-M765 explicitly with adapter and resin pads, 502 g BR-M760 explicitly F&R"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "brake_type": "V-brake",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "standard_brake_pads": "S70C",
+    "cartridge_shoe_holder": true,
+    "material": "Anodized aluminum",
+    "spring_tension_adjustable": true,
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2006 Trade Sales Support Manual"
+  }
+}

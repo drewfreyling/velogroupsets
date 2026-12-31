@@ -3,9 +3,7 @@
   "slug": "fd-m570",
   "name": "Deore LX front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m570"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m570"],
   "type": "front-derailleur",
   "model_number": "FD-M570",
   "weight_g": null,
@@ -45,17 +43,12 @@
   "specifications": {
     "capacity_teeth": 22,
     "minimum_top_middle_difference_teeth": 12,
-    "largest_chainring_options_teeth": [
-      44
-    ],
+    "largest_chainring_options_teeth": [44],
     "rear_speeds": 9,
     "mount": "Clamp",
     "front_speeds": 3,
     "maximum_front_difference_teeth": 22,
     "maximum_chainring_teeth": 44,
-    "available_chainlines_mm": [
-      47.5,
-      50
-    ]
+    "available_chainlines_mm": [47.5, 50]
   }
 }

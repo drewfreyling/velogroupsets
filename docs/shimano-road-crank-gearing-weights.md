@@ -8,17 +8,17 @@ Reviewed on **22 December 2026** against Shimano's dated specification handbooks
 
 Every figure below identifies **170 mm arms**, includes both chainrings and explicitly **excludes the bottom bracket**. The handbook labels the weight row **“Average weight (g) (170 mm, w/o bottom bracket)”**. These are direct manufacturer averages; no mass is estimated from another gearing or arm length. Each record retains the actual manufacturer model number and has **110 mm BCD**.
 
-| Manufacturer model | Chainrings | Weight | Canonical model (consolidated) |
-| --- | --- | ---: | --- |
-| FC-R9200 | 52/36T | 692 g | [170 mm, 52/36T](../data/components/shimano-fc-r9200.json) |
-| FC-R9200 | 54/40T | 714 g | [170 mm, 54/40T](../data/components/shimano-fc-r9200.json) |
-| FC-R8100 | 52/36T | 711 g | [170 mm, 52/36T](../data/components/shimano-fc-r8100.json) |
-| FC-R9100 | 50/34T | 614 g | [170 mm, 50/34T](../data/components/shimano-fc-r9100.json) |
-| FC-R9100 | 52/36T | 624 g | [170 mm, 52/36T](../data/components/shimano-fc-r9100.json) |
-| FC-R8000 | 50/34T | 674 g | [170 mm, 50/34T](../data/components/shimano-fc-r8000.json) |
-| FC-R8000 | 53/39T | 690 g | [170 mm, 53/39T](../data/components/shimano-fc-r8000.json) |
-| FC-R7000 | 52/36T | 742.6 g | [170 mm, 52/36T](../data/components/shimano-fc-r7000.json) |
-| FC-R7000 | 53/39T | 757.8 g | [170 mm, 53/39T](../data/components/shimano-fc-r7000.json) |
+| Manufacturer model | Chainrings |  Weight | Canonical model (consolidated)                             |
+| ------------------ | ---------- | ------: | ---------------------------------------------------------- |
+| FC-R9200           | 52/36T     |   692 g | [170 mm, 52/36T](../data/components/shimano-fc-r9200.json) |
+| FC-R9200           | 54/40T     |   714 g | [170 mm, 54/40T](../data/components/shimano-fc-r9200.json) |
+| FC-R8100           | 52/36T     |   711 g | [170 mm, 52/36T](../data/components/shimano-fc-r8100.json) |
+| FC-R9100           | 50/34T     |   614 g | [170 mm, 50/34T](../data/components/shimano-fc-r9100.json) |
+| FC-R9100           | 52/36T     |   624 g | [170 mm, 52/36T](../data/components/shimano-fc-r9100.json) |
+| FC-R8000           | 50/34T     |   674 g | [170 mm, 50/34T](../data/components/shimano-fc-r8000.json) |
+| FC-R8000           | 53/39T     |   690 g | [170 mm, 53/39T](../data/components/shimano-fc-r8000.json) |
+| FC-R7000           | 52/36T     | 742.6 g | [170 mm, 52/36T](../data/components/shimano-fc-r7000.json) |
+| FC-R7000           | 53/39T     | 757.8 g | [170 mm, 53/39T](../data/components/shimano-fc-r7000.json) |
 
 The source is **2025–2026 Specifications v3.5, dated 15 April 2026**. [PDF page 165 / printed page 162](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=165) contains the exact FC-R9200, FC-R8100 and FC-R9100 columns. [PDF page 166 / printed page 163](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=166) contains FC-R8000 and FC-R7000. Published decimal precision is retained for the two 105 references.
 
@@ -26,12 +26,12 @@ The source is **2025–2026 Specifications v3.5, dated 15 April 2026**. [PDF pag
 
 The [2017–2018 handbook v2.8, dated 6 February 2018, PDF page 170 / printed page 167](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=170) uses the same **170 mm, without BB** basis. Applying the [newest dated manufacturer-publication rule](weights-guidelines.md#recording-a-weight):
 
-| Identical reference configuration | Older figure, 6 February 2018 | Newer figure, 15 April 2026 | Treatment |
-| --- | ---: | ---: | --- |
-| FC-R9100, 170 mm, 53/39T, without BB | 621 g | 626 g | Update the existing record to 626 g; preserve its ID, slug, model, configuration and technical document |
-| FC-R9100, 170 mm, 50/34T, without BB | 609 g | 614 g | New gearing reference uses 614 g and retains the older figure/date in its description |
-| FC-R9100-P, 170 mm, 50/34T, with power meter, without BB | 679 g | 685 g | Existing 685 g is preserved; clarify both publication figures and dates |
-| FC-R9100-P, 170 mm, 53/39T, with power meter, without BB | 691 g | 696 g | Existing 696 g is preserved; clarify both publication figures and dates |
+| Identical reference configuration                        | Older figure, 6 February 2018 | Newer figure, 15 April 2026 | Treatment                                                                                               |
+| -------------------------------------------------------- | ----------------------------: | --------------------------: | ------------------------------------------------------------------------------------------------------- |
+| FC-R9100, 170 mm, 53/39T, without BB                     |                         621 g |                       626 g | Update the existing record to 626 g; preserve its ID, slug, model, configuration and technical document |
+| FC-R9100, 170 mm, 50/34T, without BB                     |                         609 g |                       614 g | New gearing reference uses 614 g and retains the older figure/date in its description                   |
+| FC-R9100-P, 170 mm, 50/34T, with power meter, without BB |                         679 g |                       685 g | Existing 685 g is preserved; clarify both publication figures and dates                                 |
+| FC-R9100-P, 170 mm, 53/39T, with power meter, without BB |                         691 g |                       696 g | Existing 696 g is preserved; clarify both publication figures and dates                                 |
 
 The power-meter figures are in the [2025–2026 handbook's separate FC-R9100-P column, PDF page 170 / printed page 167](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=170). Each affected `weight_description` names the older figure and date, and citations to both editions are retained. The FC-R9100 52/36T reference comes from its explicitly labelled **624 g** cell; the older 621 g 53/39T figure is not relabelled as another gearing.
 

@@ -3,9 +3,7 @@
   "slug": "fh-rs400",
   "name": "Tiagra rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4700"
-  ],
+  "groupset_ids": ["shimano-tiagra-4700"],
   "type": "rear-hub",
   "model_number": "FH-RS400",
   "weight_g": null,
@@ -29,11 +27,7 @@
   ],
   "specifications": {
     "over_locknut_dimension_mm": 130,
-    "spoke_hole_options": [
-      28,
-      32,
-      36
-    ],
+    "spoke_hole_options": [28, 32, 36],
     "axle_type": "Quick release",
     "brake_type": "Rim brake",
     "flange_distance_mm": 56.9,
@@ -42,14 +36,8 @@
     "flange_pitch_circle_diameter_right_mm": 45,
     "flange_outer_diameter_left_mm": 52.8,
     "flange_outer_diameter_right_mm": 53.8,
-    "quick_release_skewer_length_options_mm": [
-      163,
-      168
-    ],
-    "available_rear_speeds": [
-      10,
-      11
-    ],
+    "quick_release_skewer_length_options_mm": [163, 168],
+    "available_rear_speeds": [10, 11],
     "rear_speed_note": "The 2021 manufacturer table permits 10-speed use with an additional spacer; no spacer thickness is inferred."
   },
   "weight_excludes_skewers": true

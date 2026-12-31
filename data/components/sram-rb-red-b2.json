@@ -3,9 +3,7 @@
   "slug": "rb-red-b2",
   "name": "RED brake calipers pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-red-22"
-  ],
+  "groupset_ids": ["sram-red-22"],
   "type": "brake-calipers",
   "model_number": "RB-RED-B2",
   "weight_g": null,

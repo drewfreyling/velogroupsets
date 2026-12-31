@@ -3,9 +3,7 @@
   "slug": "pd-m828",
   "name": "Saint flat pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m820"
-  ],
+  "groupset_ids": ["shimano-saint-m820"],
   "type": "pedals",
   "model_number": "PD-M828",
   "weight_g": 553,

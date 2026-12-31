@@ -3,9 +3,7 @@
   "slug": "sl-m590",
   "name": "SL-M590 control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m590"
-  ],
+  "groupset_ids": ["shimano-deore-m590"],
   "type": "shifters",
   "model_number": "SL-M590",
   "weight_g": null,

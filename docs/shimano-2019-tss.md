@@ -4,26 +4,26 @@ Reviewed on **24 November 2026** from the [manufacturer-hosted 2019 Trade Sales 
 
 This focused pass adds **11 components, all with qualified manufacturer weights**: eight crank variants, two complete control pairs and one genuine single right-hand control. It adds no groupsets. Existing canonical IDs, model numbers, primary documents and positive masses are preserved. These additions take the catalogue from 2,161 to **2,172 components**, before the accompanying [2020 GRX pass](shimano-2020-tss.md).
 
-| Range | Inventory before | Inventory after this pass |
-| --- | --- | --- |
-| XTR M9000 | 10 | 16 |
-| XTR Di2 M9050 | 4 | 13 |
-| XTR M9100 | 12 | 19 |
+| Range         | Inventory before | Inventory after this pass |
+| ------------- | ---------------- | ------------------------- |
+| XTR M9000     | 10               | 16                        |
+| XTR Di2 M9050 | 4                | 13                        |
+| XTR M9100     | 12               | 19                        |
 
 ## Eight crank variants
 
 The [table on page 348](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2019_TRADE_SALES_SUPPORT_MANUAL.pdf#page=348) explicitly labels its mass row **“Average weight (175mm, w/o BB)”**. Each selected figure therefore identifies arm length, ring teeth and bottom-bracket exclusion.
 
 | Exact model | Selected rings | Length | Weight |
-| --- | --- | --- | --- |
-| FC-M9120-1 | 30T | 175 mm | 535 g |
-| FC-M9120-B2 | 38/28T | 175 mm | 616 g |
-| FC-M9000-2 | 34/24T | 175 mm | 611 g |
-| FC-M9020-1 | 30T | 175 mm | 578 g |
-| FC-M9020-B1 | 30T | 175 mm | 593 g |
-| FC-M9020-2 | 34/24T | 175 mm | 629 g |
-| FC-M9020-B2 | 34/24T | 175 mm | 645 g |
-| FC-M9020-3 | 40/30/22T | 175 mm | 656 g |
+| ----------- | -------------- | ------ | ------ |
+| FC-M9120-1  | 30T            | 175 mm | 535 g  |
+| FC-M9120-B2 | 38/28T         | 175 mm | 616 g  |
+| FC-M9000-2  | 34/24T         | 175 mm | 611 g  |
+| FC-M9020-1  | 30T            | 175 mm | 578 g  |
+| FC-M9020-B1 | 30T            | 175 mm | 593 g  |
+| FC-M9020-2  | 34/24T         | 175 mm | 629 g  |
+| FC-M9020-B2 | 34/24T         | 175 mm | 645 g  |
+| FC-M9020-3  | 40/30/22T      | 175 mm | 656 g  |
 
 The two M9120 identities belong to XTR M9100; product page 17 names their assemblies and available configurations. Older M9000/M9020 identities belong to the existing XTR M9000 and Di2 M9050 ranges. Their memberships are explicit in the [2018 mechanical lineup, page 15](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2018_TSS_MANUAL_EN.pdf#page=15), and the [2019 M9050 lineup, page 23](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2019_TRADE_SALES_SUPPORT_MANUAL.pdf#page=23), rather than inferred from compatibility alone.
 
@@ -33,11 +33,11 @@ The existing FC-M9000 record already selects FC-M9000-1, 175 mm, 30T, 586 g. Tha
 
 The [side table on page 328](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2019_TRADE_SALES_SUPPORT_MANUAL.pdf#page=328) names each side, mount and individual mass.
 
-| New record | Reference | Weight |
-| --- | --- | --- |
-| SL-M9100 band-clamp pair | SL-M9100-L 79 g + SL-M9100-R 121 g | 200 g |
-| SL-M9100-I I-spec EV pair | SL-M9100-IL 74 g + SL-M9100-IR 117 g | 191 g |
-| SL-M9100-IR I-spec EV right control | Genuine single right-hand 1×12 reference | 117 g |
+| New record                          | Reference                                | Weight |
+| ----------------------------------- | ---------------------------------------- | ------ |
+| SL-M9100 band-clamp pair            | SL-M9100-L 79 g + SL-M9100-R 121 g       | 200 g  |
+| SL-M9100-I I-spec EV pair           | SL-M9100-IL 74 g + SL-M9100-IR 117 g     | 191 g  |
+| SL-M9100-IR I-spec EV right control | Genuine single right-hand 1×12 reference | 117 g  |
 
 Both pairs use `weight_method: "Sum of manufacturer side weights"` and retain exact side codes and masses. Their selected configuration is double-front twelve-speed. Product page 16 describes the MONO front control, the mounting variants and the right control's 11/12-speed converter. That converter does not establish an undocumented complete drivetrain combination.
 

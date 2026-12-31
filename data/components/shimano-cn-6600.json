@@ -3,10 +3,7 @@
   "slug": "cn-6600",
   "name": "Ultegra ten-speed chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6600",
-    "shimano-ultegra-6700"
-  ],
+  "groupset_ids": ["shimano-ultegra-6600", "shimano-ultegra-6700"],
   "type": "chain",
   "model_number": "CN-6600",
   "weight_g": 273,

@@ -1,0 +1,45 @@
+{
+  "id": "shimano-br-m770",
+  "slug": "br-m770",
+  "name": "Deore XT V-brake pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-xt-m770"],
+  "type": "brake-calipers",
+  "model_number": "BR-M770",
+  "weight_g": 350,
+  "weight_description": "Manufacturer-listed 350 g for the complete BR-M770 V-brake reference in the 2008 Trade Support Manual (PDF/printed p. 192). Pair basis inferred: the same edition (p. 77) explicitly describes BR-M770 as 152 g lighter than the previous model, and Shimano lists the preceding Deore XT BR-M760 at 502 g F&R in its 2006 brochure (p. 91). This supports a complete front/rear pair interpretation; the 350 g figure itself is printed, not calculated. Includes the complete factory cartridge shoes and mounting bolts under the factory-caliper convention. S70C/M70R2 shoes are listed, but the weighed pad choice, fixing-bolt length and finish are not selected. No lever, cable or estimated hardware mass is added.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=33",
+    "title": "Shimano 2008 specification archive, dated 12 February 2007, PDF/printed p. 33: exact BR-M770 V-brake column, complete cartridge shoes, S70C/M70R2 pads, mounting bolts and spring adjustment"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=33",
+      "title": "Shimano 2008 specification archive, dated 12 February 2007, PDF/printed p. 33: exact BR-M770 V-brake column, complete cartridge shoes, S70C/M70R2 pads, mounting bolts and spring adjustment"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=192",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed p. 192: BR-M770 average 350 g, S70C/M70R2 shoes and fixing-bolt options; disc-caliper double-asterisk footnote identifies International Standard weight references on the continuing spread"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=77",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed p. 77: named Deore XT BR-M770 V-brake inventory, cartridge shoe holder and explicit 152 g reduction compared with the previous model"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=91",
+      "title": "Shimano 2006 Trade Sales Support Manual, PDF/printed p. 91: preceding Deore XT BR-M760 V-brake explicitly 502 g F&R; supports the later BR-M770 pair-basis inference"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "brake_type": "V-brake",
+    "includes_brake_pads": true,
+    "includes_mounting_bolts": true,
+    "standard_brake_pads": "S70C / M70R2",
+    "cartridge_shoe_holder": true,
+    "spring_tension_adjustable": true,
+    "weight_method": "Manufacturer-listed figure; pair basis inferred",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2008 Trade Support Manual"
+  }
+}

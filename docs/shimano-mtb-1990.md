@@ -6,21 +6,21 @@ This batch adds **ten records** and establishes **thirteen manufacturer-listed w
 
 ## Qualified weight references
 
-| Model | Weight | Exact reference configuration | PDF / printed page |
-| --- | --- | --- | --- |
-| FD-M735 | 116 g | Normal-band front derailleur, actual band fitting 28.0–28.6 mm | 41 / 38 |
-| FD-M650 | 117 g | Normal-band front derailleur, actual band fitting 28.0–28.6 mm | 47 / 44 |
-| FD-M550 | 119 g | Normal-band front derailleur, actual band fitting 28.0–28.6 mm | 51 / 48 |
-| BB-M730 | 295 g | Complete square-taper BB set, 68 mm shell reference, 122.5 mm spindle | 41 / 38 |
-| FC-MT60-SG | 740 g | SG triple crankset, 170 mm, 48/38/28T, excluding the separately listed BB-MT60 | 47 / 44 |
-| BB-MT60 | 320 g | Complete square-taper BB set, 68 mm shell reference, 122.5 mm spindle | 47 / 44 |
-| BB-M500 | 339 g | Complete square-taper BB set, 121.1 mm spindle, listed with FC-M550 | 51 / 48 |
-| HP-M650 | 121 g | Complete off-road threaded headset | 47 / 44 |
-| HP-M651 | 149 g | Separate complete off-road threaded headset | 47 / 44 |
-| PD-MT60 | 412 g | Complete left/right pedal pair | 47 / 44 |
-| PD-M650 | 385 g | Complete left/right pedal pair including toe clips | 47 / 44 |
-| CS-HG90, E group | 325 g | Seven-speed 12–28T sprockets and spacers | 41 / 38 |
-| ST-M060 | 326 g | Complete four-finger Rapidfire combined shift/brake pair, 22.2 mm clamps | 51 / 48 |
+| Model            | Weight | Exact reference configuration                                                  | PDF / printed page |
+| ---------------- | ------ | ------------------------------------------------------------------------------ | ------------------ |
+| FD-M735          | 116 g  | Normal-band front derailleur, actual band fitting 28.0–28.6 mm                 | 41 / 38            |
+| FD-M650          | 117 g  | Normal-band front derailleur, actual band fitting 28.0–28.6 mm                 | 47 / 44            |
+| FD-M550          | 119 g  | Normal-band front derailleur, actual band fitting 28.0–28.6 mm                 | 51 / 48            |
+| BB-M730          | 295 g  | Complete square-taper BB set, 68 mm shell reference, 122.5 mm spindle          | 41 / 38            |
+| FC-MT60-SG       | 740 g  | SG triple crankset, 170 mm, 48/38/28T, excluding the separately listed BB-MT60 | 47 / 44            |
+| BB-MT60          | 320 g  | Complete square-taper BB set, 68 mm shell reference, 122.5 mm spindle          | 47 / 44            |
+| BB-M500          | 339 g  | Complete square-taper BB set, 121.1 mm spindle, listed with FC-M550            | 51 / 48            |
+| HP-M650          | 121 g  | Complete off-road threaded headset                                             | 47 / 44            |
+| HP-M651          | 149 g  | Separate complete off-road threaded headset                                    | 47 / 44            |
+| PD-MT60          | 412 g  | Complete left/right pedal pair                                                 | 47 / 44            |
+| PD-M650          | 385 g  | Complete left/right pedal pair including toe clips                             | 47 / 44            |
+| CS-HG90, E group | 325 g  | Seven-speed 12–28T sprockets and spacers                                       | 41 / 38            |
+| ST-M060          | 326 g  | Complete four-finger Rapidfire combined shift/brake pair, 22.2 mm clamps       | 51 / 48            |
 
 Each new primary technical-document URL points directly to the relevant **manufacturer-hosted specification table**, which identifies the model, group and reference configuration. These are complete technical tables, not retailer descriptions or generic manufacturer homepages. No source images or PDF bytes are committed.
 

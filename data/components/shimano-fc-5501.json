@@ -3,9 +3,7 @@
   "slug": "fc-5501",
   "name": "105 nine-speed double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5500"
-  ],
+  "groupset_ids": ["shimano-105-5500"],
   "type": "crankset",
   "model_number": "FC-5501",
   "weight_g": 663,
@@ -29,10 +27,7 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      53,
-      39
-    ],
+    "chainrings_teeth": [53, 39],
     "rear_speeds": 9,
     "includes_bottom_bracket": false,
     "bolt_circle_diameter_mm": 130

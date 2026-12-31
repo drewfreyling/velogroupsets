@@ -1,0 +1,29 @@
+{
+  "id": "sram-x01-11-speed-grip-shift",
+  "slug": "x01-11-speed-grip-shift",
+  "name": "X01 eleven-speed right-hand grip shift shifter",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x01-11-speed"],
+  "type": "shifters",
+  "model_number": "X01 X-ACTUATION Grip Shift",
+  "weight_g": 143,
+  "weight_description": "Manufacturer-listed 143 g for one X01 eleven-speed X-ACTUATION right-hand grip shift control in the original 2016 catalogue; not a left/right pair or a later Eagle control. The published figure explicitly includes clamps, cable and the JAWS lock-on grip.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=140",
+      "title": "SRAM 2016 original manufacturer catalogue, PDF/printed p. 140: X01 eleven-speed X-ACTUATION Grip Shift, 143 g; single 1×11 control; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 11,
+    "control_type": "Grip Shift",
+    "cable_pull_ratio": "X-Actuation",
+    "includes_cables": true,
+    "includes_grips": true
+  }
+}

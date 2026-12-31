@@ -3,9 +3,7 @@
   "slug": "sl-m7000-10",
   "name": "SLX Band clamp shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m7000"
-  ],
+  "groupset_ids": ["shimano-slx-m7000"],
   "type": "shifters",
   "model_number": "SL-M7000-10",
   "weight_g": 265,
@@ -46,10 +44,7 @@
     "bracket_material": "Aluminum",
     "shift_outer_casing_lever": "OT-SP41",
     "shift_main_lever_material": "Steel+GFRP",
-    "optical_gear_display_options": [
-      "With (removable)",
-      "Without"
-    ],
+    "optical_gear_display_options": ["With (removable)", "Without"],
     "shift_release_lever_material": "Steel+GFRP",
     "shift_cable_adjustable": true,
     "clamp_bolt_material": "Stainless steel",

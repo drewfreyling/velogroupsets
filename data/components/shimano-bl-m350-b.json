@@ -3,9 +3,7 @@
   "slug": "bl-m350-b",
   "name": "Exage 400LX four-finger brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-400lx-m400"
-  ],
+  "groupset_ids": ["shimano-exage-400lx-m400"],
   "type": "brake-levers",
   "model_number": "BL-M350-B",
   "weight_g": 294,

@@ -3,9 +3,7 @@
   "slug": "ec-19recg",
   "name": "Record nine-speed Ergopower control pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-9-speed"],
   "type": "shifters",
   "model_number": "EC-19RECG",
   "weight_g": 365,

@@ -3,9 +3,7 @@
   "slug": "sl-7400",
   "name": "Dura-Ace shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7400"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7400"],
   "type": "shifters",
   "model_number": "SL-7400",
   "weight_g": 72,

@@ -4,16 +4,16 @@ Reviewed on **20 December 2026** against the original Campagnolo 2002 product an
 
 ## Qualified references
 
-| Model | Groupset | Complete pair | Product catalogue | Spare-parts catalogue |
-| --- | --- | ---: | --- | --- |
-| [BR02-RED](../data/components/campagnolo-br02-red.json) | Record 10-speed, D differentiated | 308 g | PDF spread 33 / printed 65 | PDF 45 / printed 39 |
-| [BR00-RE](../data/components/campagnolo-br00-re.json) | Record 10-speed, conventional | 348 g | PDF spread 33 / printed 65 | PDF 45 / printed 39 |
-| [BR02-CHD](../data/components/campagnolo-br02-chd.json) | Chorus 10-speed, D differentiated | 340 g | PDF spread 34 / printed 67 | PDF 46 / printed 40 |
-| [BR01-CH](../data/components/campagnolo-br01-ch.json) | Chorus 10-speed, conventional | 380 g | PDF spread 34 / printed 67 | PDF 46 / printed 40 |
-| [BR02-CE](../data/components/campagnolo-br02-ce.json) | Centaur 10-speed | 376 g | PDF spread 35 / printed 68–69 | PDF 47 / printed 41 |
-| [BR02-VL](../data/components/campagnolo-br02-vl.json) | Veloce 9-speed | 368 g | PDF spread 36 / printed 70 | PDF 48 / printed 42 |
-| [BR02-MI](../data/components/campagnolo-br02-mi.json) | Mirage 9-speed | 380 g | PDF spread 36 / printed 71 | PDF 49 / printed 43 |
-| [BR02-XE](../data/components/campagnolo-br02-xe.json) | Xenon 9-speed | 380 g | PDF spread 37 / printed 72 | PDF 50 / printed 44 |
+| Model                                                   | Groupset                          | Complete pair | Product catalogue             | Spare-parts catalogue |
+| ------------------------------------------------------- | --------------------------------- | ------------: | ----------------------------- | --------------------- |
+| [BR02-RED](../data/components/campagnolo-br02-red.json) | Record 10-speed, D differentiated |         308 g | PDF spread 33 / printed 65    | PDF 45 / printed 39   |
+| [BR00-RE](../data/components/campagnolo-br00-re.json)   | Record 10-speed, conventional     |         348 g | PDF spread 33 / printed 65    | PDF 45 / printed 39   |
+| [BR02-CHD](../data/components/campagnolo-br02-chd.json) | Chorus 10-speed, D differentiated |         340 g | PDF spread 34 / printed 67    | PDF 46 / printed 40   |
+| [BR01-CH](../data/components/campagnolo-br01-ch.json)   | Chorus 10-speed, conventional     |         380 g | PDF spread 34 / printed 67    | PDF 46 / printed 40   |
+| [BR02-CE](../data/components/campagnolo-br02-ce.json)   | Centaur 10-speed                  |         376 g | PDF spread 35 / printed 68–69 | PDF 47 / printed 41   |
+| [BR02-VL](../data/components/campagnolo-br02-vl.json)   | Veloce 9-speed                    |         368 g | PDF spread 36 / printed 70    | PDF 48 / printed 42   |
+| [BR02-MI](../data/components/campagnolo-br02-mi.json)   | Mirage 9-speed                    |         380 g | PDF spread 36 / printed 71    | PDF 49 / printed 43   |
+| [BR02-XE](../data/components/campagnolo-br02-xe.json)   | Xenon 9-speed                     |         380 g | PDF spread 37 / printed 72    | PDF 50 / printed 44   |
 
 The [original 2002 product catalogue](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2002_Campagnolo%20product%20catalogue.pdf#page=35), preserved by a Campagnolo distributor, supplies each groupset's complete **brakes** reference, 39–50 mm reach and its own manufacturer-listed set weight. Veloce explicitly has black-anodized shoe holders. Its 368 g figure is not copied to Centaur, Mirage or Xenon.
 

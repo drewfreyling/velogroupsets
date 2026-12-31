@@ -3,9 +3,7 @@
   "slug": "hb-m570",
   "name": "HB-M570 front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m570"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m570"],
   "type": "front-hub",
   "model_number": "HB-M570",
   "weight_g": null,

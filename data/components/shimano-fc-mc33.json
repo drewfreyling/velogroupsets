@@ -3,9 +3,7 @@
   "slug": "fc-mc33",
   "name": "STX RC triple crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-rc"
-  ],
+  "groupset_ids": ["shimano-stx-rc"],
   "type": "crankset",
   "model_number": "FC-MC33",
   "weight_g": 764,
@@ -29,20 +27,10 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
-    "chainrings_teeth": [
-      42,
-      32,
-      22
-    ],
+    "available_crank_lengths_mm": [170, 175],
+    "chainrings_teeth": [42, 32, 22],
     "front_speeds": 3,
-    "bolt_circle_diameters_mm": [
-      94,
-      58
-    ],
+    "bolt_circle_diameters_mm": [94, 58],
     "includes_bottom_bracket": false
   }
 }

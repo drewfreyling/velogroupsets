@@ -3,9 +3,7 @@
   "slug": "br-a416",
   "name": "RSX brake calipers (front and rear pair)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rsx"
-  ],
+  "groupset_ids": ["shimano-rsx"],
   "type": "brake-calipers",
   "model_number": "BR-A416",
   "weight_g": null,

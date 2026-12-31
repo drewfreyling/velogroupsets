@@ -3,9 +3,7 @@
   "slug": "sl-m8195-r",
   "name": "ADVENT Xpress right-hand shifter",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent"
-  ],
+  "groupset_ids": ["microshift-advent"],
   "type": "shifters",
   "model_number": "SL-M8195-R",
   "weight_g": 116,

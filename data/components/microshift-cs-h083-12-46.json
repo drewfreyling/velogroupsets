@@ -3,9 +3,7 @@
   "slug": "cs-h083-12-46",
   "name": "CS-H083 12–46T cassette",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-acolyte"
-  ],
+  "groupset_ids": ["microshift-acolyte"],
   "type": "cassette",
   "model_number": "CS-H083",
   "weight_g": 576,
@@ -35,15 +33,6 @@
   "specifications": {
     "rear_speeds": 8,
     "sprocket_range": "12–46T",
-    "sprockets_teeth": [
-      12,
-      15,
-      18,
-      21,
-      24,
-      30,
-      37,
-      46
-    ]
+    "sprockets_teeth": [12, 15, 18, 21, 24, 30, 37, 46]
   }
 }

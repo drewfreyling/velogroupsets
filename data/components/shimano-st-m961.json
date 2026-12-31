@@ -3,9 +3,7 @@
   "slug": "st-m961",
   "name": "XTR 3×9 combined shift/brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m960"
-  ],
+  "groupset_ids": ["shimano-xtr-m960"],
   "type": "shifters",
   "model_number": "ST-M961",
   "weight_g": 412,

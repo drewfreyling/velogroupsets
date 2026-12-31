@@ -2,11 +2,11 @@
 
 Reviewed on **29 November 2026**. Three previously unknown weights are filled from the original Shimano dealer manual. The cited scan pages were checked visually, including model columns and cage labels. Stable identities, existing positive weights and primary technical documents are preserved.
 
-| Component | Reference configuration | Weight | Manufacturer evidence |
-| --- | --- | ---: | --- |
-| [RD-M972-GS](../data/components/shimano-rd-m972-gs.json) | XTR nine-speed Shimano Shadow, GS cage, 2008 weight reference | 180 g | [2008 Trade Support Manual, PDF/printed page 65](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=65) |
-| [RD-M972-SGS](../data/components/shimano-rd-m972-sgs.json) | XTR nine-speed Shimano Shadow, SGS cage | 182 g | Same page |
-| [RD-M530](../data/components/shimano-rd-m530.json) | Deore nine-speed, SGS cage, low-normal spring | 316 g | [2008 manual, PDF/printed page 195](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=195) |
+| Component                                                  | Reference configuration                                       | Weight | Manufacturer evidence                                                                                                                                                     |
+| ---------------------------------------------------------- | ------------------------------------------------------------- | -----: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [RD-M972-GS](../data/components/shimano-rd-m972-gs.json)   | XTR nine-speed Shimano Shadow, GS cage, 2008 weight reference |  180 g | [2008 Trade Support Manual, PDF/printed page 65](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=65) |
+| [RD-M972-SGS](../data/components/shimano-rd-m972-sgs.json) | XTR nine-speed Shimano Shadow, SGS cage                       |  182 g | Same page                                                                                                                                                                 |
+| [RD-M530](../data/components/shimano-rd-m530.json)         | Deore nine-speed, SGS cage, low-normal spring                 |  316 g | [2008 manual, PDF/printed page 195](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=195)             |
 
 ## Model and cage distinctions
 

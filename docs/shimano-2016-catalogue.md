@@ -8,11 +8,11 @@ This pass adds **ten components and three sourced weights**, enriches **five exi
 
 The table records this 2016 publication's figures. The [25 December edition review](shimano-bottom-bracket-weight-editions.md) selects the newer 69 g SM-BB72-41B average while retaining this older 63 g reference in its description and sources.
 
-| Exact reference | Weight | PDF / printed page |
-| --- | --- | --- |
-| SM-BB92-41B | 54 g | 139: exact Dura-Ace press-fit bottom bracket, separately named from SM-BB9000 threaded cups |
-| SM-BB72-41B | 63 g | 147 and 155: exact press-fit bottom bracket independently listed with Ultegra 6800 and 105 5800 |
-| CS-5800, 11-speed 11–28T | 284 g | 156: explicit gearing and sprocket count |
+| Exact reference          | Weight | PDF / printed page                                                                              |
+| ------------------------ | ------ | ----------------------------------------------------------------------------------------------- |
+| SM-BB92-41B              | 54 g   | 139: exact Dura-Ace press-fit bottom bracket, separately named from SM-BB9000 threaded cups     |
+| SM-BB72-41B              | 63 g   | 147 and 155: exact press-fit bottom bracket independently listed with Ultegra 6800 and 105 5800 |
+| CS-5800, 11-speed 11–28T | 284 g  | 156: explicit gearing and sprocket count                                                        |
 
 The bottom brackets record their HOLLOWTECH II interface and press-fit assembly type. No threaded-cup weight is transferred, and no shell dimension is invented. The CS-5800 11–28T reference remains separate from the existing **12–25T / 269 g** reference; the catalogue names and weighs the 11–28T configuration directly. Cassette lockring inclusion follows the contribution convention.
 
@@ -22,14 +22,14 @@ SM-BB72-41B is shared across the explicitly named Ultegra/105 references rather 
 
 The [control/front-drive page, PDF/printed 160](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2016_Bicycle_Components_usa.pdf#page=160), explicitly identifies:
 
-| Added model | Manufacturer reference |
-| --- | --- |
-| ST-4703 | Complete 3×10 Dual Control reference |
-| SL-4700 | Complete 2×10 RAPIDFIRE Plus reference |
-| SL-4703 | Complete 3×10 RAPIDFIRE Plus reference |
-| FD-4703 | Triple front-derailleur family, 20T capacity |
-| FC-4703 | Triple crankset, 50/39/30T, with the bottom bracket listed separately |
-| BB-RS500-PB | Separately named press-fit bottom bracket |
+| Added model | Manufacturer reference                                                |
+| ----------- | --------------------------------------------------------------------- |
+| ST-4703     | Complete 3×10 Dual Control reference                                  |
+| SL-4700     | Complete 2×10 RAPIDFIRE Plus reference                                |
+| SL-4703     | Complete 3×10 RAPIDFIRE Plus reference                                |
+| FD-4703     | Triple front-derailleur family, 20T capacity                          |
+| FC-4703     | Triple crankset, 50/39/30T, with the bottom bracket listed separately |
+| BB-RS500-PB | Separately named press-fit bottom bracket                             |
 
 The [rear-drive/brake page, PDF/printed 161](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2016_Bicycle_Components_usa.pdf#page=161), adds **BL-4700** as a standalone left/right flat-bar brake-lever pair, with explicitly listed V-brake, mechanical-disc, caliper and cantilever compatibility.
 

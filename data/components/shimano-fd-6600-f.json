@@ -3,9 +3,7 @@
   "slug": "fd-6600-f",
   "name": "Ultegra ten-speed braze-on double front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6600"
-  ],
+  "groupset_ids": ["shimano-ultegra-6600"],
   "type": "front-derailleur",
   "model_number": "FD-6600-F",
   "weight_g": 89,

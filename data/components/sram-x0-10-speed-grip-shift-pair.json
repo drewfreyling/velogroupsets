@@ -1,0 +1,28 @@
+{
+  "id": "sram-x0-10-speed-grip-shift-pair",
+  "slug": "x0-10-speed-grip-shift-pair",
+  "name": "X0 ten-speed grip shift control pair",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x0-10-speed"],
+  "type": "shifters",
+  "model_number": "X0 Grip Shift",
+  "weight_g": 287,
+  "weight_description": "Manufacturer-listed 287 g for the complete left/right X0 ten-speed Grip Shift set in the 2016 catalogue, including clamps, cable and JAWS lock-on grips. The model is catalogued as a front/rear set, so its per-model figure is accepted as the pair reference; it is not doubled. Double and triple front options are listed together; the table does not distinguish their reference weights.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=145",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 145: X0 Grip Shift: complete ten-speed front/rear controls, 287 g, including clamps, cable and JAWS grips; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "rear_speeds": 10,
+    "control_type": "Grip Shift",
+    "cable_pull_ratio": "Exact Actuation",
+    "available_front_speeds": [2, 3],
+    "includes_cables": true,
+    "includes_grips": true
+  }
+}

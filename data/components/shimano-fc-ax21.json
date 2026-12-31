@@ -3,9 +3,7 @@
   "slug": "fc-ax21",
   "name": "Integer AX double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ax-road"
-  ],
+  "groupset_ids": ["shimano-ax-road"],
   "type": "crankset",
   "model_number": "FC-AX21",
   "weight_g": null,

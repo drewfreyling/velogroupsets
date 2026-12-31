@@ -1,0 +1,34 @@
+{
+  "id": "sram-xg-1150",
+  "slug": "xg-1150",
+  "name": "XG-1150 eleven-speed 10–42T cassette",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-gx-11-speed", "sram-gx-2x11"],
+  "type": "cassette",
+  "model_number": "XG-1150",
+  "weight_g": 394,
+  "weight_description": "Manufacturer-listed 394 g for the eleven-sprocket XG-1150 10–42T XD cassette in the original 2016 catalogue. Lockring inclusion is assumed under the catalogue guidelines.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=142",
+      "title": "SRAM 2016 original manufacturer catalogue, PDF/printed p. 142: XG-1150 394 g, eleven-speed, XD interface; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=83",
+      "title": "SRAM 2016 original manufacturer catalogue, PDF/printed p. 83: XG-1150 explicitly listed 10–42T range and GX membership; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=85",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 85: XG-1150 explicitly listed under GX 2×11: 394 g, eleven-speed 10–42T; preserved by distributor Propartes"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 11,
+    "sprocket_range": "10–42T",
+    "freehub_interface": "SRAM XD",
+    "construction": "FULL PIN"
+  }
+}

@@ -3,9 +3,7 @@
   "slug": "rd-t1100",
   "name": "RD-T1100 rear derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-t9"
-  ],
+  "groupset_ids": ["ltwoo-t9"],
   "type": "rear-derailleur",
   "model_number": "RD-T1100",
   "weight_g": 350,

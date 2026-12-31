@@ -3,9 +3,7 @@
   "slug": "cs-hg50-8i-11-30",
   "name": "Alivio 8-speed 11–30T IG cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc18"
-  ],
+  "groupset_ids": ["shimano-alivio-mc18"],
   "type": "cassette",
   "model_number": "CS-HG50-8I",
   "weight_g": null,

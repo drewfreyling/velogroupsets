@@ -3,9 +3,7 @@
   "slug": "fd-r2000-f",
   "name": "Claris front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-claris-r2000"
-  ],
+  "groupset_ids": ["shimano-claris-r2000"],
   "type": "front-derailleur",
   "model_number": "FD-R2000-F",
   "weight_g": null,
@@ -43,6 +41,11 @@
     "maximum_front_difference_teeth": 16,
     "front_speeds": 2,
     "chainline_mm": 43.5,
-    "maximum_chainring_teeth": 52
+    "maximum_chainring_teeth": 52,
+    "chainstay_angle_range_degrees": [61, 66],
+    "minimum_large_chainring_teeth": 46,
+    "cage_material": "Steel",
+    "compatible_chain": "HG 8/7/6-speed",
+    "swing_type": "Down swing"
   }
 }

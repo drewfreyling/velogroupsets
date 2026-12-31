@@ -3,9 +3,7 @@
   "slug": "fc-5504",
   "name": "105 nine-speed triple crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5500"
-  ],
+  "groupset_ids": ["shimano-105-5500"],
   "type": "crankset",
   "model_number": "FC-5504",
   "weight_g": 742,
@@ -29,16 +27,9 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      42,
-      30
-    ],
+    "chainrings_teeth": [52, 42, 30],
     "rear_speeds": 9,
     "includes_bottom_bracket": false,
-    "bolt_circle_diameters_mm": [
-      130,
-      74
-    ]
+    "bolt_circle_diameters_mm": [130, 74]
   }
 }

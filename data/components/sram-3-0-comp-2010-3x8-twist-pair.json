@@ -1,0 +1,37 @@
+{
+  "id": "sram-3-0-comp-2010-3x8-twist-pair",
+  "slug": "3-0-comp-2010-3x8-twist-pair",
+  "name": "3.0 Comp indexed 3×8 twist-shifter pair",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-3-0-8-speed"],
+  "type": "shifters",
+  "model_number": "3.0 Comp",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete indexed 3×8 3.0 Comp left/right set. The 2010 manual identifies its actual control version, length and speeds but gives no numerical pair mass. The standard 3.0 Shorty 162 g reference is not transferred to this distinct 67 mm Comp Shorty set; no individual-side figure is doubled.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=64",
+    "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 64: 3.0 Comp Shorty complete indexed triple-front / eight-speed rear control reference; 67 mm per control, printed indicators, cable and adjuster details"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=64",
+      "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 64: 3.0 Comp Shorty complete indexed triple-front / eight-speed rear control reference; 67 mm per control, printed indicators, cable and adjuster details"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 8,
+    "available_rear_speeds": [6, 7, 8],
+    "control_type": "Twist",
+    "shifting": "Indexed",
+    "actuation": "SRAM 1:1 Actuation Ratio (rear)",
+    "release_mechanism": "SRS",
+    "shift_inner_cable_material": "Standard steel",
+    "gear_indicator": "Printed",
+    "cable_adjuster": "Friction",
+    "handlebar_clamp_diameter_range_mm": [22.1, 22.3],
+    "length_mm": 67,
+    "control_assembly": "Complete indexed triple-front and eight-speed rear pair. Each Shorty control is 67 mm long; this is not a summed pair length. Separately listed front micro-adjust and other rear-speed options are not the selected configuration."
+  }
+}

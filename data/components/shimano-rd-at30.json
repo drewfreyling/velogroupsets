@@ -3,9 +3,7 @@
   "slug": "rd-at30",
   "name": "Altus rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-ax-road"
-  ],
+  "groupset_ids": ["shimano-altus-ax-road"],
   "type": "rear-derailleur",
   "model_number": "RD-AT30",
   "weight_g": null,

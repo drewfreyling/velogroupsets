@@ -3,9 +3,7 @@
   "slug": "rd-3300-gs",
   "name": "Sora rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sora-3300"
-  ],
+  "groupset_ids": ["shimano-sora-3300"],
   "type": "rear-derailleur",
   "model_number": "RD-3300-GS",
   "weight_g": 280,

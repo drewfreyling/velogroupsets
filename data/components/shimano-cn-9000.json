@@ -3,10 +3,7 @@
   "slug": "cn-9000",
   "name": "Dura-Ace eleven-speed chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-9000",
-    "shimano-dura-ace-di2-9070"
-  ],
+  "groupset_ids": ["shimano-dura-ace-9000", "shimano-dura-ace-di2-9070"],
   "type": "chain",
   "model_number": "CN-9000",
   "weight_g": 243,

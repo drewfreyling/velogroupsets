@@ -3,9 +3,7 @@
   "slug": "rd-2400-gs",
   "name": "Claris rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-claris-2400"
-  ],
+  "groupset_ids": ["shimano-claris-2400"],
   "type": "rear-derailleur",
   "model_number": "RD-2400-GS",
   "weight_g": null,

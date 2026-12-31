@@ -3,9 +3,7 @@
   "slug": "fd-4603-b",
   "name": "Tiagra clamp-mounted triple front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4600"
-  ],
+  "groupset_ids": ["shimano-tiagra-4600"],
   "type": "front-derailleur",
   "model_number": "FD-4603-B",
   "weight_g": 132,

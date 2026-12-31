@@ -3,9 +3,7 @@
   "slug": "pd-6207",
   "name": "600 EX pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6207"
-  ],
+  "groupset_ids": ["shimano-600-ex-6207"],
   "type": "pedals",
   "model_number": "PD-6207",
   "weight_g": 440,

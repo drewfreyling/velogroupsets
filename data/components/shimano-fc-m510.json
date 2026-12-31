@@ -3,9 +3,7 @@
   "slug": "fc-m510",
   "name": "FC-M510 MTB crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510"
-  ],
+  "groupset_ids": ["shimano-deore-m510"],
   "type": "crankset",
   "model_number": "FC-M510",
   "weight_g": 715,
@@ -40,24 +38,11 @@
   "specifications": {
     "bottom_bracket_interface": "Square taper",
     "includes_bottom_bracket": false,
-    "available_chainring_combinations": [
-      "44/32/22T",
-      "48/36/26T"
-    ],
+    "available_chainring_combinations": ["44/32/22T", "48/36/26T"],
     "crank_length_mm": 175,
-    "chainrings_teeth": [
-      44,
-      32,
-      22
-    ],
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
+    "chainrings_teeth": [44, 32, 22],
+    "available_crank_lengths_mm": [170, 175],
     "front_speeds": 3,
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ]
+    "bolt_circle_diameters_mm": [104, 64]
   }
 }

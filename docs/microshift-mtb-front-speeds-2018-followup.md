@@ -4,16 +4,16 @@ This review fills eleven missing specifications across eight existing rear derai
 
 ## Explicit product headings
 
-| Model | PDF / printed page | Manufacturer heading | Recorded front speeds |
-| --- | --- | --- | --- |
-| [RD-M78L](../data/components/microshift-rd-m78l.json) | 26 / 25 | 1×11-speed | `front_speeds: 1` |
-| [RD-M62L](../data/components/microshift-rd-m62l.json) | 29 / 28 | 1×10/11-speed | `front_speeds: 1` |
-| [RD-M61L](../data/components/microshift-rd-m61l.json) | 29 / 28 | 2/3×10-speed | `available_front_speeds: [2, 3]` |
-| [RD-M61S](../data/components/microshift-rd-m61s.json) | 29 / 28 | 1/2×10-speed | `available_front_speeds: [1, 2]` |
-| [RD-M46L](../data/components/microshift-rd-m46l.json) | 30 / 29 | 2/3×9-speed | `available_front_speeds: [2, 3]` |
-| [RD-M46S](../data/components/microshift-rd-m46s.json) | 30 / 29 | 1/2×9-speed | `available_front_speeds: [1, 2]` |
-| [RD-M36L](../data/components/microshift-rd-m36l.json) | 31 / 30 | 2/3×8/9-speed | `available_front_speeds: [2, 3]` |
-| [RD-M36S](../data/components/microshift-rd-m36s.json) | 31 / 30 | 1/2×8/9-speed | `available_front_speeds: [1, 2]` |
+| Model                                                 | PDF / printed page | Manufacturer heading | Recorded front speeds            |
+| ----------------------------------------------------- | ------------------ | -------------------- | -------------------------------- |
+| [RD-M78L](../data/components/microshift-rd-m78l.json) | 26 / 25            | 1×11-speed           | `front_speeds: 1`                |
+| [RD-M62L](../data/components/microshift-rd-m62l.json) | 29 / 28            | 1×10/11-speed        | `front_speeds: 1`                |
+| [RD-M61L](../data/components/microshift-rd-m61l.json) | 29 / 28            | 2/3×10-speed         | `available_front_speeds: [2, 3]` |
+| [RD-M61S](../data/components/microshift-rd-m61s.json) | 29 / 28            | 1/2×10-speed         | `available_front_speeds: [1, 2]` |
+| [RD-M46L](../data/components/microshift-rd-m46l.json) | 30 / 29            | 2/3×9-speed          | `available_front_speeds: [2, 3]` |
+| [RD-M46S](../data/components/microshift-rd-m46s.json) | 30 / 29            | 1/2×9-speed          | `available_front_speeds: [1, 2]` |
+| [RD-M36L](../data/components/microshift-rd-m36l.json) | 31 / 30            | 2/3×8/9-speed        | `available_front_speeds: [2, 3]` |
+| [RD-M36S](../data/components/microshift-rd-m36s.json) | 31 / 30            | 1/2×8/9-speed        | `available_front_speeds: [1, 2]` |
 
 Each record retains the edition and exact heading in `front_speed_reference_note`. These are the configurations explicitly documented in that publication, rather than an inference from cage length or total capacity. A heading scoped to ten-speed use does not establish the same front options for every separately documented rear-speed option. Neither an arbitrary single front-speed count nor a maximum chainring tooth difference is calculated for the multi-option models.
 

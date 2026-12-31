@@ -3,9 +3,7 @@
   "slug": "ec-32atcg",
   "name": "Athena 8-speed Ergopower lever pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-athena-8-speed"],
   "type": "shifters",
   "model_number": "EC-32ATCG",
   "weight_g": null,

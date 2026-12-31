@@ -3,9 +3,7 @@
   "slug": "rd-t900-s",
   "name": "RD-T900-S rear derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-t5"
-  ],
+  "groupset_ids": ["ltwoo-t5"],
   "type": "rear-derailleur",
   "model_number": "RD-T900-S",
   "weight_g": 335,

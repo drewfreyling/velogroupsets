@@ -3,10 +3,7 @@
   "slug": "sm-rt86-180",
   "name": "SM-RT86 180 mm rotor",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8000",
-    "shimano-saint-m820"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8000", "shimano-saint-m820"],
   "type": "disc-brake-rotor",
   "model_number": "SM-RT86",
   "weight_g": null,

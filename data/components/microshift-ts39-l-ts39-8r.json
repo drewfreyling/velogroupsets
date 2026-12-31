@@ -3,9 +3,7 @@
   "slug": "ts39-l-ts39-8r",
   "name": "Mezzo 3×8 Thumb-Tap shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-mezzo-8"
-  ],
+  "groupset_ids": ["microshift-mezzo-8"],
   "type": "shifters",
   "model_number": "TS39-L / TS39-8R",
   "weight_g": 285,

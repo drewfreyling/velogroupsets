@@ -1,0 +1,29 @@
+{
+  "id": "campagnolo-rd-03or",
+  "slug": "rd-03or",
+  "name": "Record OR long-cage eight-speed rear derailleur",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-record-or-8-speed"],
+  "type": "rear-derailleur",
+  "model_number": "RD-03OR",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the manufacturer identifies RD-03OR, its long cage, 44T total capacity and 32T maximum sprocket, but supplies no numeric weight for this assembly in the reviewed brochure.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_2.html",
+      "title": "Original Campagnolo 1992 Off-Road Range, printed November 1991 (11/91), scan 2: RD-03OR: Record OR long-cage eight-speed rear derailleur and explicit group membership; manufacturer brochure preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 8,
+    "cage": "Long",
+    "total_capacity_teeth": 44,
+    "maximum_sprocket_teeth": 32,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null,
+    "reference_edition": "Campagnolo 1992 Off-Road Range, printed November 1991 (11/91)"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "shimano-fh-m810",
+  "slug": "fh-m810",
+  "name": "Saint 135 mm rear hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-saint-m810"],
+  "type": "rear-hub",
+  "model_number": "FH-M810",
+  "weight_g": 355,
+  "weight_description": "Manufacturer-listed 355 g for the Saint FH-M810 rear hub, 135 mm over-locknut width, using the explicitly selected 12 mm, w/o axle weight reference. The exact 2009 Trade Sales Support Manual column (PDF/printed p. 208) labels 355 g for 12 mm w/o axle; its general FH/HB weight footnote explicitly excludes quick release. The matching factory drawing separately identifies 10 mm and 12 mm axle assemblies, but this weight is not transferred to the 10 mm configuration. The axle exclusion is retained verbatim under the catalogue’s accepted manufacturer convention and is not equated with removal of only a skewer. No axle or other hardware mass is added or deducted. The weighed drilling and rotor-lockring inclusion are unspecified.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/FH-M810-2825/EV-FH-M810-2825A.pdf",
+    "title": "Shimano EV-FH-M810-2825A: exact FH-M810 factory hub identity and axle/service-part assemblies, independent of the manufacturer weight exclusions"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/FH-M810-2825/EV-FH-M810-2825A.pdf",
+      "title": "Shimano EV-FH-M810-2825A: exact FH-M810 factory hub identity and axle/service-part assemblies, independent of the manufacturer weight exclusions"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=208",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed p. 208: exact Saint FH-M815 367 g w/o axle, FH-M810 355 g for 12 mm w/o axle, HB-M810 front 225 g; Average Weight of FH/HB footnote explicitly without QR"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2010_SPECIFICATION.pdf#page=61",
+      "title": "Shimano 2010 specification archive, dated 11 January 2009, PDF p. 61 / printed p. 119: Saint FH-M815 150 mm and FH-M810 135 mm rear-hub columns, respective 12 mm and 12/10 mm axle configurations, Center Lock mounting and factory assemblies"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "axle_type": "12 mm axle",
+    "rotor_mount": "Center Lock",
+    "over_locknut_dimension_mm": 135,
+    "spoke_hole_options": [32, 36],
+    "weight_exclusions": ["Axle", "Quick release"],
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2009 Trade Sales Support Manual"
+  },
+  "weight_excludes_skewers": true
+}

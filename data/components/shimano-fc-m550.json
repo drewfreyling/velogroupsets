@@ -3,9 +3,7 @@
   "slug": "fc-m550",
   "name": "Deore LX crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m550"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m550"],
   "type": "crankset",
   "model_number": "FC-M550",
   "weight_g": 752,
@@ -34,16 +32,9 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      48,
-      38,
-      28
-    ],
+    "chainrings_teeth": [48, 38, 28],
     "includes_bottom_bracket": false,
     "weight_reference_edition": "1991 dealer product manual",
-    "bolt_circle_diameters_mm": [
-      110,
-      74
-    ]
+    "bolt_circle_diameters_mm": [110, 74]
   }
 }

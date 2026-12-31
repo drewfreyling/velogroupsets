@@ -3,9 +3,7 @@
   "slug": "rd-red-b1",
   "name": "RED rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-red-b1-10-speed"
-  ],
+  "groupset_ids": ["sram-red-b1-10-speed"],
   "type": "rear-derailleur",
   "model_number": "RD-RED-B1",
   "weight_g": 145,

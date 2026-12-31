@@ -2,22 +2,22 @@
 
 The [component weight guidelines](weights-guidelines.md) set the contribution standard. Canonical weights have been audited against those rules. Noncompliant figures are withheld as explicit unknowns; the source notes below distinguish the selected replacement references from older publications.
 
-The catalogue covers all nine Shimano 105 road-series generations, from Golden Arrow to R7100. R7100 has separate mechanical and Di2 groupset records because Shimano offers two shifting systems with different levers and derailleurs. That gives ten browsable groupsets, with 102 component identities and 107 memberships. This is generation coverage with sourced component variants; it does not claim every finish, revision, crank length or sprocket combination.
+The catalogue covers all nine Shimano 105 road-series generations, from Golden Arrow to R7100. R7100 has separate mechanical and Di2 groupset records because Shimano offers two shifting systems with different levers and derailleurs. That gives ten browsable groupsets, with 156 component identities and 163 memberships. This is generation coverage with sourced component variants; it does not claim every finish, revision, crank length or sprocket combination.
 
 ## Generations and dates
 
-| Catalogue groupset | Documented start | Components | Coverage |
-| --- | --- | --- | --- |
-| 105 Golden Arrow A105 | 1982 | 4 | Short/long-cage rear derailleurs, double front derailleur and Band A friction levers |
-| 105 1050 | 1986 | 14 | Six-speed SIS, Biopace crank, bottom bracket, levers, cassette, headset, pedals and rear freehub |
-| 105 SC 1055 | 1989 | 19 | Original seven-speed equipment and the eight-speed RD-1056, ST-1055, FD-1056, cassette and freehub update |
-| 105 5500 | 1998 | 12 | Nine-speed double/triple cranks and front derailleurs, SS/GS rear derailleurs and the 2001 component revisions |
-| 105 5600 | 2005 | 14 | Ten-speed double/triple cranks, front derailleurs, SS/GS rear derailleurs, levers, cassette, pedals, hubs and SM-FC5600 bottom-bracket cups |
-| 105 5700 | 2010 | 11 | Ten-speed double/compact/triple cranks and levers, front derailleurs, later RD-5701 SS/GS revisions and cassette |
-| 105 5800 | 2014 | 8 | Eleven-speed crank, front derailleur, SS/GS rear derailleurs, levers, cassette and pedals |
-| 105 R7000 | 2018 | 11 | Existing crank, cassette and GS derailleur, plus SS derailleur, front derailleur, a left/right lever pair and pedals |
-| 105 Di2 R7100 | 2022 | 7 | Electronic twelve-speed shifting, hydraulic brake levers and shared drivetrain parts |
-| 105 R7100 | 2023 | 7 | Mechanical twelve-speed shifting, hydraulic brake levers and shared drivetrain parts |
+| Catalogue groupset    | Documented start | Components | Coverage                                                                                                                                    |
+| --------------------- | ---------------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| 105 Golden Arrow A105 | 1982             | 4          | Short/long-cage rear derailleurs, double front derailleur and Band A friction levers                                                        |
+| 105 1050              | 1986             | 20         | Six-speed SIS, Biopace crank, bottom bracket, levers, cassette, headset, pedals and rear freehub                                            |
+| 105 SC 1055           | 1989             | 23         | Original seven-speed equipment and the eight-speed RD-1056, ST-1055, FD-1056, cassette and freehub update                                   |
+| 105 5500              | 1998             | 25         | Nine-speed double/triple drivetrain with CS-HG70-9 cassette, CN-HG72 chain and HP-5500 headset; original and later component revisions      |
+| 105 5600              | 2005             | 19         | Ten-speed double/triple cranks, front derailleurs, SS/GS rear derailleurs, levers, cassette, pedals, hubs and SM-FC5600 bottom-bracket cups |
+| 105 5700              | 2010             | 19         | Ten-speed double/compact/triple cranks and levers, front derailleurs, later RD-5701 SS/GS revisions and cassette                            |
+| 105 5800              | 2014             | 18         | Eleven-speed crank, front derailleur, SS/GS rear derailleurs, levers, cassette and pedals                                                   |
+| 105 R7000             | 2018             | 21         | Existing crank, cassette and GS derailleur, plus SS derailleur, front derailleur, a left/right lever pair and pedals                        |
+| 105 Di2 R7100         | 2022             | 7          | Electronic twelve-speed shifting, hydraulic brake levers and shared drivetrain parts                                                        |
+| 105 R7100             | 2023             | 7          | Mechanical twelve-speed shifting, hydraulic brake levers and shared drivetrain parts                                                        |
 
 [Shimano's 105 history](https://www.shimano.com/en/100th/history/products/result.html?id=30) supplies the first eight introduction years. Its chronology is loaded from the manufacturer's [product-history data](https://www.shimano.com/en/100th/history/products/products.csv). These are introduction years, which can precede a catalogue's model-year label: 105 SC is listed under 1989, for example, and appears in the dealer manual published in August 1989 for 1990.
 
@@ -27,17 +27,19 @@ Only documented start years are recorded; end years are not collected. The 1051 
 
 ## Component evidence
 
-| Source | Use |
-| --- | --- |
-| [June 1984 catalogue, page 29](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_june_1984_-_page_29.html), [page 44](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_june_1984_-_page_44.html), [page 55](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_june_1984_-_page_55.html) | Golden Arrow rear/front derailleur and lever reference weights |
-| [December 1987 catalogue, scan 22](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_december_1987_-_scan_22.html) and [scan 23](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_december_1987_-_scan_23.html) | 1050 configurations, weights and system membership |
-| [1990 dealer manual, page 24](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_24.html) | Original seven-speed 105 SC specifications and weights |
-| [1993 catalogue, pages 39–40](https://www.charlie-taylor.net/bikes/library/shimano/1993/39-40.htm) | Eight-speed 105 SC update, 495 g lever pair, 105 g band front derailleur and U-group cassette |
-| [2001 catalogue, pages 32–33](https://www.charlie-taylor.net/bikes/library/shimano/2001/32-33.htm) | 5500 reference configurations, including FC-5501/5504 and ST-5500-CA revisions |
-| [2008 Road consumer catalogue, PDF page 11](https://sportresort.ru/pdf/eng2008_Consumer_Road.pdf#page=11) | 5600 reference weights, crank/bottom-bracket inclusions and separate hub/skewer figures |
-| [2014–2015 specifications](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf) | 5700 and 5800 model-specific weights, configurations and derailleur limits |
-| [2025–2026 specifications](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf) | Current R7000/R7100/R7150 facts and later RD-5701 limits; exact PDF pages are cited in each record |
-| [Damon Rinard's Component Weights](https://sheldonbrown.com/rinard/weights.htm) | Published measurement of the painted-champagne eight-speed RD-1056: 251 g |
+The [5500 chain/headset review](shimano-105-5500-chain-headset.md) identifies the original CN-HG72 chain and HP-5500 headset in the manufacturer's 2001 105 specification column. Both are now listed alongside the existing CS-HG70-9 cassette, with their exact weight references.
+
+| Source                                                                                                                                                                                                                                                                                                                                                  | Use                                                                                                |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| [June 1984 catalogue, page 29](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_june_1984_-_page_29.html), [page 44](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_june_1984_-_page_44.html), [page 55](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_june_1984_-_page_55.html) | Golden Arrow rear/front derailleur and lever reference weights                                     |
+| [December 1987 catalogue, scan 22](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_december_1987_-_scan_22.html) and [scan 23](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_december_1987_-_scan_23.html)                                                                                              | 1050 configurations, weights and system membership                                                 |
+| [1990 dealer manual, page 24](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_24.html)                                                                                                                                                                                                                                | Original seven-speed 105 SC specifications and weights                                             |
+| [1993 catalogue, pages 39–40](https://www.charlie-taylor.net/bikes/library/shimano/1993/39-40.htm)                                                                                                                                                                                                                                                      | Eight-speed 105 SC update, 495 g lever pair, 105 g band front derailleur and U-group cassette      |
+| [2001 catalogue, pages 32–33](https://www.charlie-taylor.net/bikes/library/shimano/2001/32-33.htm)                                                                                                                                                                                                                                                      | 5500 reference configurations, including FC-5501/5504 and ST-5500-CA revisions                     |
+| [2008 Road consumer catalogue, PDF page 11](https://sportresort.ru/pdf/eng2008_Consumer_Road.pdf#page=11)                                                                                                                                                                                                                                               | 5600 reference weights, crank/bottom-bracket inclusions and separate hub/skewer figures            |
+| [2014–2015 specifications](https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf)                                                                                                                                                                                                                                   | 5700 and 5800 model-specific weights, configurations and derailleur limits                         |
+| [2025–2026 specifications](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf)                                                                                                                                                                                                                                   | Current R7000/R7100/R7150 facts and later RD-5701 limits; exact PDF pages are cited in each record |
+| [Damon Rinard's Component Weights](https://sheldonbrown.com/rinard/weights.htm)                                                                                                                                                                                                                                                                         | Published measurement of the painted-champagne eight-speed RD-1056: 251 g                          |
 
 Original manufacturer catalogues hosted by independent archives remain manufacturer evidence. All component technical-document links point to Shimano-hosted service documents or specification PDFs. Service drawings establish identity; weight citations identify the actual publication or measurement used. The existing R7000 crank, cassette and GS rear derailleur retain their original IDs, URLs and weight configurations.
 
@@ -65,7 +67,7 @@ The catalogue uses this direct measurement instead of the 1993 catalogue’s 427
 
 ## Additional brake calipers
 
-1050 now includes the original BR-1050-49 and BR-1050-57 single-pivot pairs; the December 1987 manufacturer catalogue gives **335 g for the 49 type only**. 105 SC includes the separate BR-1055-49 and BR-1055-57 Super SLR single-pivot pairs, with **360 g for the 49 type only** in the 1990 dealer manual. Both 57-type weights remain unknown. Shimano EV-BR-1055-1031A gives 39–50 mm adjustment for the nominal 49-type and 47–58 mm for the nominal 57-type.
+1050 now includes the original BR-1050-49 and BR-1050-57 single-pivot pairs; the December 1987 manufacturer catalogue gives **335 g for the 49 type only**. 105 SC includes the separate BR-1055-49 and BR-1055-57 Super SLR dual-pivot pairs, explicitly listed under “Dual Pivot Brake” in the [1990 dealer manual, page 24](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_24.html), with **360 g for the 49 type only**. Both 57-type weights remain unknown. Shimano EV-BR-1055-1031A gives 39–50 mm adjustment for the nominal 49-type and 47–58 mm for the nominal 57-type.
 
 BR-5700 retains an unknown pair weight because the selected 2010–2011 specification table has no weight row. BR-5800 uses the explicit **388 g/pair** reference with standard R55C4 pads from the 2014–2015 specifications. Both include factory mounting hardware in the intended reference configuration. The [caliper source guide](brake-calipers.md#additional-shimano-road-calipers) records the exact publications and remaining gaps, including the later 105 SC BR-1056 revision.
 

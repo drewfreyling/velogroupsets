@@ -1,0 +1,32 @@
+{
+  "id": "sram-gx-2x11-high-direct-mount-front-derailleur",
+  "slug": "gx-2x11-high-direct-mount-front-derailleur",
+  "name": "GX 2×11 high direct-mount front derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-gx-2x11"],
+  "type": "front-derailleur",
+  "model_number": "GX 11-speed",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the selected high direct-mount GX 2×11 assembly. The 2016 catalogue gives a 123–153 g family range covering several mounts without matching a mass to this configuration. The public GX 11-speed designation is retained; no unverified assembly code, clamp size or mount-specific weight is invented.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=84",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 84: GX 11-speed front derailleur, high direct-mount option and unassigned 123–153 g mount-family range; preserved by distributor Propartes"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=143",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 143: GX 2×11, high direct mount, aluminum body/steel cage, X-Actuation and X-GLIDE; no maximum front difference; preserved by distributor Propartes"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "rear_speeds": 11,
+    "mount": "Direct mount",
+    "mounting_type_detail": "High direct mount",
+    "body_material": "Aluminum",
+    "cage_material": "Steel",
+    "cable_pull_ratio": "X-Actuation",
+    "maximum_front_difference_teeth": null
+  }
+}

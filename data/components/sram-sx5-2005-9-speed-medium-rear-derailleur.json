@@ -1,0 +1,35 @@
+{
+  "id": "sram-sx5-2005-9-speed-medium-rear-derailleur",
+  "slug": "sx5-2005-9-speed-medium-rear-derailleur",
+  "name": "SX 5 9-speed medium-cage rear derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-sx5-9-speed"],
+  "type": "rear-derailleur",
+  "model_number": "SX 5",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the exact SX 5 Medium rear-derailleur column explicitly lists N/A in the original New Technical Specifications 2006, released February 2005 (PDF p. 19 / printed p. 17). The separately published 309 g Long figure is not transferred to this cage.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=19",
+      "title": "Original SRAM New Technical Specifications 2006, released February 2005, PDF p. 19 / printed p. 17: exact SX 5 and SX 4 Long/Medium columns, 45T/37T capacities, 34T largest, 11T smallest, 22T front difference; Long 309 g and Medium N/A in each family"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "available_rear_speeds": [8, 9],
+    "cage": "Medium",
+    "total_capacity_teeth": 37,
+    "maximum_sprocket_teeth": 34,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 22,
+    "actuation": "SRAM 1:1 Actuation Ratio, nine/eight-speed",
+    "pulley_bearing_type": "Bushing",
+    "spring_type": "Steel parallelogram spring",
+    "cage_material": "E-coated steel outer cage; steel inner cage",
+    "construction": "Aluminum B-knuckle and outer link; E-coated steel inner link and steel hanger bolt.",
+    "weight_reference_cage": "Medium",
+    "reference_edition": "SRAM New Technical Specifications 2006, released February 2005, publication 2011 E"
+  }
+}

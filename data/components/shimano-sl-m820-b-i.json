@@ -3,9 +3,7 @@
   "slug": "sl-m820-b-i",
   "name": "Saint I-spec right-hand shifter",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m820"
-  ],
+  "groupset_ids": ["shimano-saint-m820"],
   "type": "shifters",
   "model_number": "SL-M820-B-I",
   "weight_g": 114,

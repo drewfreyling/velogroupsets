@@ -1,0 +1,34 @@
+{
+  "id": "campagnolo-tandem-1991-double-threaded-rear-hub",
+  "slug": "tandem-1991-double-threaded-rear-hub",
+  "name": "Tandem 1991 double-threaded seven-speed rear hub",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-croce-daune-tandem-7-speed", "campagnolo-centaur-tandem-7-speed"],
+  "type": "rear-hub",
+  "model_number": "Tandem",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: standard January 1991 Tandem double-threaded rear hub, 140 mm over-locknut width, 40 holes and seven-speed screw-on freewheel configuration. No numeric weight explicitly excluding the skewer is published. The external freewheel and optional third brake are separately identified hardware; no guessed hardware subtraction is made.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=12",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 12 / printed p. 11: Tandem 1991 double-threaded seven-speed rear hub: named range inventory and illustrated assembly; January 1991 configuration, not an inferred later numerical model code; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=13",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 13 / printed p. 12: Tandem 1991 double-threaded seven-speed rear hub: named range inventory and illustrated assembly; January 1991 configuration, not an inferred later numerical model code; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 7,
+    "over_locknut_dimension_mm": 140,
+    "spoke_holes": 40,
+    "bearing_type": "Two radial ball bearings with an oversized axle, as described in the road-group text",
+    "system": "Double-threaded rear hub for a screw-on seven-speed freewheel and an additional drum or disc brake",
+    "configuration_reference_note": "Standard rear-hub reference in both January 1991 tandem tables: 140 mm width, 40 holes and seven speeds. The road table specifies a separately supplied Regina freewheel, not a Campagnolo cassette. The second threading permits a third brake; it does not establish a modern disc-rotor mounting standard. Distinct from the later eight-speed FH-00TD cassette-body assembly.",
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)"
+  },
+  "weight_excludes_skewers": true
+}

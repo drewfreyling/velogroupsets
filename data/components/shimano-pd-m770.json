@@ -3,9 +3,7 @@
   "slug": "pd-m770",
   "name": "Deore XT SPD pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m770"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m770"],
   "type": "pedals",
   "model_number": "PD-M770",
   "weight_g": 350,
@@ -41,9 +39,7 @@
     "sealed_mechanism": true,
     "cleat_retention_adjustable": true,
     "supplied_cleat_model": "SM-SH51",
-    "optional_cleat_models": [
-      "SM-SH56"
-    ],
+    "optional_cleat_models": ["SM-SH56"],
     "optional_reflector_model": "SM-PD22",
     "body_material": "Aluminum",
     "body_finish": "Anodized"

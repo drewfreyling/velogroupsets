@@ -3,9 +3,7 @@
   "slug": "rd-6600-gs",
   "name": "Ultegra ten-speed GS rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6600"
-  ],
+  "groupset_ids": ["shimano-ultegra-6600"],
   "type": "rear-derailleur",
   "model_number": "RD-6600-GS",
   "weight_g": 219,

@@ -3,9 +3,7 @@
   "slug": "fc-cx50",
   "name": "Cyclocross double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4700"
-  ],
+  "groupset_ids": ["shimano-tiagra-4700"],
   "type": "crankset",
   "model_number": "FC-CX50",
   "weight_g": 798,
@@ -44,10 +42,7 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      46,
-      36
-    ],
+    "chainrings_teeth": [46, 36],
     "includes_bottom_bracket": false,
     "bolt_circle_diameter_mm": 110,
     "chainring_spider_arms": 5,
@@ -56,13 +51,13 @@
     "chainline_mm": 43.5,
     "q_factor_mm": 150,
     "compatible_chain": "HG 10-speed",
-    "available_crank_lengths_mm": [
-      170,
-      172.5,
-      175
-    ],
-    "available_chainring_combinations": [
-      "46/36T"
-    ]
+    "available_crank_lengths_mm": [170, 172.5, 175],
+    "available_chainring_combinations": ["46/36T"],
+    "crankset_construction": "2-piece",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Aluminum",
+    "compatible_bottom_brackets": ["BB-RS501", "SM-BB71-41B"],
+    "includes_chain_guard": false
   }
 }

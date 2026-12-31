@@ -3,9 +3,7 @@
   "slug": "sl-m6285-r",
   "name": "Acolyte right-hand Quick Trigger Pro with rubber pad and indicator shifter",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-acolyte"
-  ],
+  "groupset_ids": ["microshift-acolyte"],
   "type": "shifters",
   "model_number": "SL-M6285-R",
   "weight_g": 130,

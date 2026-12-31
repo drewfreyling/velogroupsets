@@ -3,9 +3,7 @@
   "slug": "rd-riv-e-e1",
   "name": "Rival AXS rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-rival-axs-e1"
-  ],
+  "groupset_ids": ["sram-rival-axs-e1"],
   "type": "rear-derailleur",
   "model_number": "RD-RIV-E-E1",
   "weight_g": 306,

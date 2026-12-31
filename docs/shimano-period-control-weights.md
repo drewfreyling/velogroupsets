@@ -4,27 +4,27 @@ The [20 December follow-up](shimano-dura-ace-control-saint-weights.md) adds SL-7
 
 Reviewed on 6 December 2026. This pass fills **19 existing unknown weights**, using original Shimano publications and the [catalogue-set rule](weights-guidelines.md). Each record represents the documented complete left/right control set. These are published per-model figures accepted for their sets, not calculated doubles of unlabelled individual levers.
 
-| Model | Pair weight | Weighed reference | Source page |
-| --- | ---: | --- | --- |
-| [SL-6310](../data/components/shimano-sl-6310.json) | 50 g | Braze-on A | June 1984, PDF 55 / printed 54 |
-| [SL-6311](../data/components/shimano-sl-6311.json) | 64 g | Braze-on B | June 1984, PDF 55 / printed 54 |
-| [SL-6321](../data/components/shimano-sl-6321.json) | 63 g | Braze-on B, oval E tube | June 1984, PDF 55 / printed 54 |
-| [SL-7300](../data/components/shimano-sl-7300.json) | 61 g | Band A | June 1984, PDF 52 / printed 51 |
-| [SL-7310](../data/components/shimano-sl-7310.json) | 50 g | Braze-on A | April 1982, PDF 30 / printed 27 |
-| [SL-7311](../data/components/shimano-sl-7311.json) | 69 g | Braze-on B | June 1984, PDF 52 / printed 51 |
-| [SL-7321](../data/components/shimano-sl-7321.json) | 69 g | Braze-on B, oval E tube | June 1984, PDF 52 / printed 51 |
-| [SL-7401-FCAI](../data/components/shimano-sl-7401-fcai.json) | 65 g | Seven-speed, braze-on A, Italian 5 mm fixing | 1991, PDF 21 / printed 18 |
-| [SL-7402-FCAI](../data/components/shimano-sl-7402-fcai.json) | 67 g | Eight-speed, braze-on A, Italian 5 mm fixing | 1991, PDF 21 / printed 18 |
-| [SL-5000](../data/components/shimano-sl-5000.json) | 70 g | Seven-speed FCAI, braze-on A, Italian 5 mm fixing | 1989 edition, PDF 14 |
-| [ST-M071](../data/components/shimano-st-m071.json) | 535 g | Seven-speed combined controls, two-finger brake levers, 22.2 mm clamps | 1991, PDF 59 / printed 56 |
-| [SL-AT11](../data/components/shimano-sl-at11.json) | 93 g | Stem clamp | June 1984, PDF 61 / printed 60 |
-| [SL-AT21](../data/components/shimano-sl-at21.json) | 85 g | Band mount on down tube | June 1984, PDF 61 / printed 60 |
-| [SL-L422-BA](../data/components/shimano-sl-l422-ba.json) | 95 g | Band A on down tube | August 1986, PDF 17 |
-| [SL-L422-S](../data/components/shimano-sl-l422-s.json) | 145 g | Stem clamp | August 1986, PDF 17 |
-| [SL-DE20](../data/components/shimano-sl-de20.json) | 82 g | Band mount on down tube, 1⅛-inch clamp | June 1984, PDF 60 / printed 59 |
-| [SL-DE21](../data/components/shimano-sl-de21.json) | 39 g | Braze-on down tube | June 1984, PDF 60 / printed 59 |
-| [SL-7400](../data/components/shimano-sl-7400.json) | 72 g | BCAI band A, 28.6 mm clamp | January 1985 brochure, scan 6 |
-| [SL-1056](../data/components/shimano-sl-1056.json) | 70 g | Eight-speed SL-1056-8, braze-on down tube | Shimano ’97 catalogue, PDF/printed 56 and 60 |
+| Model                                                        | Pair weight | Weighed reference                                                      | Source page                                  |
+| ------------------------------------------------------------ | ----------: | ---------------------------------------------------------------------- | -------------------------------------------- |
+| [SL-6310](../data/components/shimano-sl-6310.json)           |        50 g | Braze-on A                                                             | June 1984, PDF 55 / printed 54               |
+| [SL-6311](../data/components/shimano-sl-6311.json)           |        64 g | Braze-on B                                                             | June 1984, PDF 55 / printed 54               |
+| [SL-6321](../data/components/shimano-sl-6321.json)           |        63 g | Braze-on B, oval E tube                                                | June 1984, PDF 55 / printed 54               |
+| [SL-7300](../data/components/shimano-sl-7300.json)           |        61 g | Band A                                                                 | June 1984, PDF 52 / printed 51               |
+| [SL-7310](../data/components/shimano-sl-7310.json)           |        50 g | Braze-on A                                                             | April 1982, PDF 30 / printed 27              |
+| [SL-7311](../data/components/shimano-sl-7311.json)           |        69 g | Braze-on B                                                             | June 1984, PDF 52 / printed 51               |
+| [SL-7321](../data/components/shimano-sl-7321.json)           |        69 g | Braze-on B, oval E tube                                                | June 1984, PDF 52 / printed 51               |
+| [SL-7401-FCAI](../data/components/shimano-sl-7401-fcai.json) |        65 g | Seven-speed, braze-on A, Italian 5 mm fixing                           | 1991, PDF 21 / printed 18                    |
+| [SL-7402-FCAI](../data/components/shimano-sl-7402-fcai.json) |        67 g | Eight-speed, braze-on A, Italian 5 mm fixing                           | 1991, PDF 21 / printed 18                    |
+| [SL-5000](../data/components/shimano-sl-5000.json)           |        70 g | Seven-speed FCAI, braze-on A, Italian 5 mm fixing                      | 1989 edition, PDF 14                         |
+| [ST-M071](../data/components/shimano-st-m071.json)           |       535 g | Seven-speed combined controls, two-finger brake levers, 22.2 mm clamps | 1991, PDF 59 / printed 56                    |
+| [SL-AT11](../data/components/shimano-sl-at11.json)           |        93 g | Stem clamp                                                             | June 1984, PDF 61 / printed 60               |
+| [SL-AT21](../data/components/shimano-sl-at21.json)           |        85 g | Band mount on down tube                                                | June 1984, PDF 61 / printed 60               |
+| [SL-L422-BA](../data/components/shimano-sl-l422-ba.json)     |        95 g | Band A on down tube                                                    | August 1986, PDF 17                          |
+| [SL-L422-S](../data/components/shimano-sl-l422-s.json)       |       145 g | Stem clamp                                                             | August 1986, PDF 17                          |
+| [SL-DE20](../data/components/shimano-sl-de20.json)           |        82 g | Band mount on down tube, 1⅛-inch clamp                                 | June 1984, PDF 60 / printed 59               |
+| [SL-DE21](../data/components/shimano-sl-de21.json)           |        39 g | Braze-on down tube                                                     | June 1984, PDF 60 / printed 59               |
+| [SL-7400](../data/components/shimano-sl-7400.json)           |        72 g | BCAI band A, 28.6 mm clamp                                             | January 1985 brochure, scan 6                |
+| [SL-1056](../data/components/shimano-sl-1056.json)           |        70 g | Eight-speed SL-1056-8, braze-on down tube                              | Shimano ’97 catalogue, PDF/printed 56 and 60 |
 
 ## Original publications
 

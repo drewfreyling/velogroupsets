@@ -3,9 +3,7 @@
   "slug": "sb-r493",
   "name": "Drop bar shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-r9"
-  ],
+  "groupset_ids": ["microshift-r9"],
   "type": "shifters",
   "model_number": "SB-R493",
   "weight_g": 430,

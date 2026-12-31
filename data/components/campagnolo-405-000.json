@@ -3,9 +3,7 @@
   "slug": "405-000",
   "name": "Victory pedal pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-victory-269"
-  ],
+  "groupset_ids": ["campagnolo-victory-269"],
   "type": "pedals",
   "model_number": "405/000",
   "weight_g": null,

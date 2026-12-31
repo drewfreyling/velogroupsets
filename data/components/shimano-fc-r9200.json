@@ -3,9 +3,7 @@
   "slug": "fc-r9200",
   "name": "Dura-Ace crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-di2-r9200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-di2-r9200"],
   "type": "crankset",
   "model_number": "FC-R9200",
   "weight_g": 685,
@@ -64,34 +62,24 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      50,
-      34
-    ],
+    "chainrings_teeth": [50, 34],
     "includes_bottom_bracket": false,
     "bolt_circle_diameter_mm": 110,
-    "available_chainring_combinations": [
-      "50/34T",
-      "46/36T",
-      "52/36T",
-      "54/40T"
-    ],
-    "available_crank_lengths_mm": [
-      160,
-      165,
-      167.5,
-      170,
-      172.5,
-      175,
-      177.5
-    ],
+    "available_chainring_combinations": ["50/34T", "46/36T", "52/36T", "54/40T"],
+    "available_crank_lengths_mm": [160, 165, 167.5, 170, 172.5, 175, 177.5],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "chainline_mm": 44.5,
     "chainring_spider_arms": 4,
     "compatible_chain": "HG 12-speed",
     "front_speeds": 2,
     "q_factor_mm": 148,
-    "rear_speeds": 12
+    "rear_speeds": 12,
+    "crankset_construction": "HOLLOWTECH II",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Aluminum/CFRP outer chainring (aluminum for 46/36T); aluminum inner chainring",
+    "compatible_bottom_brackets": ["BB-R9100", "SM-BB92-41B"],
+    "includes_chain_guard": false
   },
   "aliases": [
     {

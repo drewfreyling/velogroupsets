@@ -3,9 +3,7 @@
   "slug": "pc-1170",
   "name": "PC-1170 eleven-speed chain",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-force-22"
-  ],
+  "groupset_ids": ["sram-force-22"],
   "type": "chain",
   "model_number": "PC-1170",
   "weight_g": 256,

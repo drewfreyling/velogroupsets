@@ -3,9 +3,7 @@
   "slug": "rd-m700-sp",
   "name": "Deore XT Superplate rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m700"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m700"],
   "type": "rear-derailleur",
   "model_number": "RD-M700-SP",
   "weight_g": 285,

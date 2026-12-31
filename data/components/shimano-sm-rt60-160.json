@@ -3,9 +3,7 @@
   "slug": "sm-rt60-160",
   "name": "Deore 160 mm six-bolt rotor",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510"
-  ],
+  "groupset_ids": ["shimano-deore-m510"],
   "type": "disc-brake-rotor",
   "model_number": "SM-RT60",
   "weight_g": null,

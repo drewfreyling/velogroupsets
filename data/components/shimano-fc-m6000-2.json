@@ -3,9 +3,7 @@
   "slug": "fc-m6000-2",
   "name": "FC-M6000-2 crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m6000"
-  ],
+  "groupset_ids": ["shimano-deore-m6000"],
   "type": "crankset",
   "model_number": "FC-M6000-2",
   "weight_g": null,
@@ -38,23 +36,13 @@
     }
   ],
   "specifications": {
-    "bolt_circle_diameters_mm": [
-      96,
-      64
-    ],
+    "bolt_circle_diameters_mm": [96, 64],
     "chainline_mm": 48.8,
     "q_factor_mm": 176,
     "compatible_chain": "HG-X 10-speed",
     "rear_speeds": 10,
-    "available_chainring_combinations": [
-      "34/24T",
-      "36/26T",
-      "38/28T"
-    ],
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
+    "available_chainring_combinations": ["34/24T", "36/26T", "38/28T"],
+    "available_crank_lengths_mm": [170, 175],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "chainring_spider_arms": 4,
     "front_speeds": 2

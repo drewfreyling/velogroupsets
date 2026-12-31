@@ -3,9 +3,7 @@
   "slug": "rd7-coxl",
   "name": "Comp Triple rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-comp-triple-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-comp-triple-10-speed"],
   "type": "rear-derailleur",
   "model_number": "RD7-COXL",
   "weight_g": 238,

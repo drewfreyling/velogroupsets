@@ -3,9 +3,7 @@
   "slug": "st-r9270",
   "name": "Dura-Ace shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-di2-r9200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-di2-r9200"],
   "type": "shifters",
   "model_number": "ST-R9270",
   "weight_g": 350,
@@ -50,10 +48,7 @@
     "reach_adjustable": true,
     "brake_lever_material": "Carbon",
     "bracket_material": "CFRP",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "di2_wired_shifting": true,
     "di2_wireless_shifting": true,
     "etube_firmware_update": true,
@@ -68,13 +63,9 @@
     "brake_actuation": "Hydraulic",
     "brake_type": "Hydraulic disc",
     "brake_fluid": "Shimano mineral oil",
-    "brake_hose_options": [
-      "SM-BH90-JK-SSR"
-    ],
+    "brake_hose_options": ["SM-BH90-JK-SSR"],
     "hose_joint": "Straight",
-    "recommended_caliper_models": [
-      "BR-R9270"
-    ],
+    "recommended_caliper_models": ["BR-R9270"],
     "funnel_bleeding": true,
     "free_stroke_adjustable": true,
     "servo_wave": true,

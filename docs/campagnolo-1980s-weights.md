@@ -6,11 +6,11 @@ Campagnolo’s period publications need review by edition and model. Numbered ca
 
 The [original manufacturer scan archived by Campy Only](https://www.campyonly.com/history/catalogs/1982_olympic_catalog.pdf) has 50 PDF pages. The Campagnolo branding, Campagnolo-USA publisher details, copyright and Form 989 appear in the book. Its [archive index](https://www.campyonly.com/history/catalogs.html) identifies this as the 1982 Olympic catalogue. The component facts below were checked against the scanned pages, rather than taken from archive commentary or a retailer listing.
 
-| Model | Period family | Manufacturer-listed weight | Reference |
-| --- | --- | --- | --- |
-| 0102018 | Super Record | 182 g | PDF p. 14 / printed p. 12 |
-| 1020/A | Nuovo Record | 199 g | Same table |
-| 3500 | Nuovo Gran Sport | 220 g | Same table |
+| Model   | Period family    | Manufacturer-listed weight | Reference                 |
+| ------- | ---------------- | -------------------------- | ------------------------- |
+| 0102018 | Super Record     | 182 g                      | PDF p. 14 / printed p. 12 |
+| 1020/A  | Nuovo Record     | 199 g                      | Same table                |
+| 3500    | Nuovo Gran Sport | 220 g                      | Same table                |
 
 The table labels its weight row **“Weight Grams”**. It identifies the Super Record’s previous number **4001** alongside the newer **0102018**; these are one record, not two components. The Nuovo Record 1020/A and later Gran Sport 3500 remain distinct identities. The [December 1986 printing of catalogue n.18](https://ebykr.com/library/campagnolo-catalogue-18/) explicitly calls 3500 the **Nuovo Gran Sport** gear, corroborating the family identity; it is not assigned to the earlier 1950s Gran Sport group.
 

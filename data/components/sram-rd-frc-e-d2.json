@@ -3,9 +3,7 @@
   "slug": "rd-frc-e-d2",
   "name": "Force AXS rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-force-axs-d2"
-  ],
+  "groupset_ids": ["sram-force-axs-d2"],
   "type": "rear-derailleur",
   "model_number": "RD-FRC-E-D2",
   "weight_g": 301,

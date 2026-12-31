@@ -4,12 +4,12 @@ Reviewed on **20 December 2026** against the original 2006, 2008 and 2009 Trade 
 
 ## Added references
 
-| Model | Weight | Weighed configuration | Manufacturer weight source |
-| --- | ---: | --- | --- |
-| [BR-M966](../data/components/shimano-br-m966.json) | 104 g | Front-only post-mount caliper, factory pad assembly and fixing bolts | [2006 PDF/printed p. 184](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=184) |
-| [BR-M975](../data/components/shimano-br-m975.json) | 217 g | Complete front/rear International Standard A-type caliper pair, factory pads and fixing bolts | [2009 PDF/printed p. 206](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=206) |
-| [BR-M800](../data/components/shimano-br-m800.json) | 380 g | Complete front/rear caliper pair, factory pads, fixing bolts and International Standard adapters | [2008 PDF/printed p. 192](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=192) |
-| [BR-M810](../data/components/shimano-br-m810.json) | 324 g | Complete front/rear four-piston post-mount caliper pair, metal pads and fixing bolts, **without adapters** | 2009 p. 206 |
+| Model                                              | Weight | Weighed configuration                                                                                      | Manufacturer weight source                                                                                                                                |
+| -------------------------------------------------- | -----: | ---------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [BR-M966](../data/components/shimano-br-m966.json) |  104 g | Front-only post-mount caliper, factory pad assembly and fixing bolts                                       | [2006 PDF/printed p. 184](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=184) |
+| [BR-M975](../data/components/shimano-br-m975.json) |  217 g | Complete front/rear International Standard A-type caliper pair, factory pads and fixing bolts              | [2009 PDF/printed p. 206](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=206) |
+| [BR-M800](../data/components/shimano-br-m800.json) |  380 g | Complete front/rear caliper pair, factory pads, fixing bolts and International Standard adapters           | [2008 PDF/printed p. 192](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=192)       |
+| [BR-M810](../data/components/shimano-br-m810.json) |  324 g | Complete front/rear four-piston post-mount caliper pair, metal pads and fixing bolts, **without adapters** | 2009 p. 206                                                                                                                                               |
 
 These are directly published manufacturer figures, not contributor measurements or sums of individual calipers. Each pair uses one canonical model record with `weight_basis: "Pair"`. BR-M966 retains its existing ID and `weight_basis: "Front"`; its front-only figure is not doubled or copied to a rear reference.
 

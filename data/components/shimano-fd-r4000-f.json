@@ -3,9 +3,7 @@
   "slug": "fd-r4000-f",
   "name": "Tiagra front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-r4000"
-  ],
+  "groupset_ids": ["shimano-tiagra-r4000"],
   "type": "front-derailleur",
   "model_number": "FD-R4000-F",
   "weight_g": null,
@@ -51,10 +49,7 @@
     "maximum_chainring_teeth": 52,
     "minimum_large_chainring_teeth": 50,
     "compatible_chain": "LINKGLIDE, HG 11-speed",
-    "chainstay_angle_range_degrees": [
-      61,
-      66
-    ],
+    "chainstay_angle_range_degrees": [61, 66],
     "cable_adjuster": true,
     "swing_type": "Down swing"
   }

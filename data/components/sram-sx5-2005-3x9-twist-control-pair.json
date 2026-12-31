@@ -1,0 +1,33 @@
+{
+  "id": "sram-sx5-2005-3x9-twist-control-pair",
+  "slug": "sx5-2005-3x9-twist-control-pair",
+  "name": "SX 5 indexed 3×9 twist-control pair",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-sx5-9-speed"],
+  "type": "shifters",
+  "model_number": "SX 5",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the original SX 5 Shorty table (New Technical Specifications 2006, released February 2005, PDF p. 22 / printed p. 20) lists N/A for the selected indexed triple-front and nine-speed rear controls. This record represents their complete left/right pair; no weight from Centera or a later X-5 control is substituted.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=22",
+      "title": "Original SRAM New Technical Specifications 2006, released February 2005, PDF p. 22 / printed p. 20: SX 5 Shorty twist controls, indexed triple-front and nine/eight-speed 1:1 rear options, 65 mm per control; selected 3×9 pair, weights N/A"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "control_type": "Twist grip",
+    "shifting": "Indexed",
+    "actuation": "SRAM 1:1 Actuation Ratio (rear)",
+    "release_mechanism": "FFS (front); Standard (rear)",
+    "gear_indicator": "Printed",
+    "cable_adjuster": "Indexing",
+    "handlebar_clamp_diameter_mm": 22.3,
+    "reference_edition": "SRAM New Technical Specifications 2006, released February 2005, publication 2011 E",
+    "length_mm": 65,
+    "control_assembly": "Shorty complete left/right reference: indexed triple-front control plus the 9-speed rear version. The published 65 mm length is per control. Other micro-adjust front or differently indexed rear variants are not substituted."
+  }
+}

@@ -3,9 +3,7 @@
   "slug": "rd-at10-sgs",
   "name": "Altus A10 rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-a10"
-  ],
+  "groupset_ids": ["shimano-altus-a10"],
   "type": "rear-derailleur",
   "model_number": "RD-AT10-SGS",
   "weight_g": 307,

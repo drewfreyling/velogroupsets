@@ -3,9 +3,7 @@
   "slug": "rd-m510",
   "name": "Deore rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m510"
-  ],
+  "groupset_ids": ["shimano-deore-m510"],
   "type": "rear-derailleur",
   "model_number": "RD-M510",
   "weight_g": 300,

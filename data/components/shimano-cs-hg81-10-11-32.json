@@ -3,9 +3,7 @@
   "slug": "cs-hg81-10-11-32",
   "name": "SLX 10-speed 11–32T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m670"
-  ],
+  "groupset_ids": ["shimano-slx-m670"],
   "type": "cassette",
   "model_number": "CS-HG81-10",
   "weight_g": 317,

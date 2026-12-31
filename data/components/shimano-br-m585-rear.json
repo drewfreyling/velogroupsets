@@ -3,9 +3,7 @@
   "slug": "br-m585-rear",
   "name": "Deore LX rear hydraulic disc-brake caliper with adapter",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m580"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m580"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M585",
   "weight_g": 188,

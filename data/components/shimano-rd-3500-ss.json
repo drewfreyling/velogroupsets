@@ -3,9 +3,7 @@
   "slug": "rd-3500-ss",
   "name": "Sora rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sora-3500"
-  ],
+  "groupset_ids": ["shimano-sora-3500"],
   "type": "rear-derailleur",
   "model_number": "RD-3500-SS",
   "weight_g": null,

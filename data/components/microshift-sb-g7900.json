@@ -3,9 +3,7 @@
   "slug": "sb-g7900",
   "name": "Sword Black 1×9 drop-bar control pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-sword-black"
-  ],
+  "groupset_ids": ["microshift-sword-black"],
   "type": "shifters",
   "model_number": "SB-G7900",
   "weight_g": 488,

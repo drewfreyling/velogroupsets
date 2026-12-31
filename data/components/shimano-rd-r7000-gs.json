@@ -3,9 +3,7 @@
   "slug": "rd-r7000-gs",
   "name": "105 rear derailleur (GS)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-r7000"
-  ],
+  "groupset_ids": ["shimano-105-r7000"],
   "type": "rear-derailleur",
   "sources": [
     {

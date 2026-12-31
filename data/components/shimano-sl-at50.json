@@ -3,9 +3,7 @@
   "slug": "sl-at50",
   "name": "AT 50 friction thumb-shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-at50"
-  ],
+  "groupset_ids": ["shimano-at50"],
   "type": "shifters",
   "model_number": "SL-AT50",
   "weight_g": 143,

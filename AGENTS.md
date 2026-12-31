@@ -37,7 +37,7 @@ Merge commits with two or more parents are exempt from the Conventional Commits 
 
 After each code or infrastructure edit, run `npm run check:changed` from the repository root and fix reported errors before continuing. The trusted-project Codex `PostToolUse` hook in [`.codex/hooks.json`](.codex/hooks.json) runs the same check after patches and shell commands, including shell-based edits. If the AI client does not support or load project hooks, run the command explicitly; do not wait for CI feedback.
 
-The check lints changed Astro/JavaScript/TypeScript files with the shared ESLint configuration and a content cache. Dependency or ESLint configuration edits trigger a full lint. Changes to `.tf`/`.tf.json` files, the OpenTofu version or provider lock trigger backend-free `tofu fmt -check`, initialization with the committed lock and `tofu validate` in a disposable copy. No plans or applies run. Install the locked npm dependencies and the pinned OpenTofu CLI/provider first. Do not weaken rules or suppress a failed hook to finish a task. Run `npm run lint` before committing code/tooling changes, plus the existing checks relevant to the change. See [local AI checks](docs/local-ai-checks.md) for setup and limitations.
+The check runs Prettier on changed Astro, JavaScript, TypeScript, CSS, JSON (including JSONC/JSON5) and Markdown (including MDX) files, using the same configuration and ignores as `npm run format`, then lints changed Astro/JavaScript/TypeScript files with the shared ESLint configuration and a content cache. Catalogue-only and documentation-only edits run the formatter without invoking ESLint or OpenTofu. Dependency or ESLint configuration edits trigger a full lint. Changes to `.tf`/`.tf.json` files, the OpenTofu version or provider lock trigger backend-free `tofu fmt -check`, initialization with the committed lock and `tofu validate` in a disposable copy. No plans or applies run. Install the locked npm dependencies and the pinned OpenTofu CLI/provider first. Do not weaken rules or suppress a failed hook to finish a task. Run `npm run lint` before committing code/tooling changes, plus the existing checks relevant to the change. See [local AI checks](docs/local-ai-checks.md) for setup and limitations.
 
 ## Project context
 
@@ -112,7 +112,6 @@ Use the shared `ExternalLink` component for off-site links: only these links sho
 ## Colour and themes
 
 Read [docs/design.md](docs/design.md) before changing visual styles. Use the shared semantic colour tokens for both light and dark modes. Base teal `#3DCFC2` takes `#10201F` ink, never white text; small links on light backgrounds use `#0B6B65`. Preserve system-theme fallback, the accessible persistent dark-mode toggle and the external pre-paint script without weakening CSP. Check responsive pages and contrast in both themes.
-
 
 ## Public catalogue API
 

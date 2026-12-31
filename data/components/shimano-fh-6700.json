@@ -3,10 +3,7 @@
   "slug": "fh-6700",
   "name": "Ultegra rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6700",
-    "shimano-ultegra-di2-6770"
-  ],
+  "groupset_ids": ["shimano-ultegra-6700", "shimano-ultegra-di2-6770"],
   "type": "rear-hub",
   "model_number": "FH-6700",
   "weight_g": 354,
@@ -42,16 +39,9 @@
   "specifications": {
     "axle_type": "Quick release",
     "over_locknut_dimension_mm": 130,
-    "spoke_hole_options": [
-      32,
-      36
-    ],
+    "spoke_hole_options": [32, 36],
     "flange_pitch_circle_diameter_mm": 45,
-    "available_rear_speeds": [
-      8,
-      9,
-      10
-    ],
+    "available_rear_speeds": [8, 9, 10],
     "flange_distance_mm": 59.2,
     "dish_mm": 8.9,
     "quick_release_skewer_length_mm": 163,

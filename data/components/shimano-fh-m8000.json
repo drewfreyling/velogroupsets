@@ -3,10 +3,7 @@
   "slug": "fh-m8000",
   "name": "Deore XT 135 mm Center Lock rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8000",
-    "shimano-deore-xt-di2-m8050"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8000", "shimano-deore-xt-di2-m8050"],
   "type": "rear-hub",
   "model_number": "FH-M8000",
   "weight_g": 331,
@@ -43,9 +40,7 @@
     "axle_type": "Quick release",
     "rotor_mount": "Center Lock",
     "over_locknut_dimension_mm": 135,
-    "available_spoke_holes": [
-      32
-    ],
+    "available_spoke_holes": [32],
     "flange_distance_mm": 57.4,
     "dish_mm": 6.9,
     "flange_pitch_circle_diameter_left_mm": 44,
@@ -60,22 +55,9 @@
     "hub_shell_material": "Aluminum",
     "hub_shell_finish": "Anodized",
     "axle_material": "Aluminum",
-    "weight_exclusions": [
-      "Axle",
-      "Quick release",
-      "Lock ring"
-    ],
-    "quick_release_skewer_length_options_mm": [
-      168,
-      173
-    ],
-    "available_rear_speeds": [
-      7,
-      8,
-      9,
-      10,
-      11
-    ],
+    "weight_exclusions": ["Axle", "Quick release", "Lock ring"],
+    "quick_release_skewer_length_options_mm": [168, 173],
+    "available_rear_speeds": [7, 8, 9, 10, 11],
     "engagement_reference": "More than 36 engagements per 360° (manufacturer wording)",
     "internal_grease_sleeve": true
   }

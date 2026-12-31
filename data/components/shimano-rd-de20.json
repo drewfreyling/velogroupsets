@@ -3,9 +3,7 @@
   "slug": "rd-de20",
   "name": "Deore touring long-cage rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-touring-de10"
-  ],
+  "groupset_ids": ["shimano-deore-touring-de10"],
   "type": "rear-derailleur",
   "model_number": "RD-DE20",
   "weight_g": 265,

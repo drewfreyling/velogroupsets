@@ -3,9 +3,7 @@
   "slug": "fd-mc12",
   "name": "Alivio front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc12"
-  ],
+  "groupset_ids": ["shimano-alivio-mc12"],
   "type": "front-derailleur",
   "model_number": "FD-MC12",
   "weight_g": null,
@@ -39,14 +37,8 @@
     "total_capacity_teeth": 18,
     "maximum_chainring_teeth": 42,
     "minimum_top_middle_difference_teeth": 8,
-    "small_band_range_mm": [
-      28.0,
-      28.6
-    ],
-    "available_chainlines_mm": [
-      47.5,
-      50
-    ],
+    "small_band_range_mm": [28.0, 28.6],
+    "available_chainlines_mm": [47.5, 50],
     "maximum_front_difference_teeth": 18
   }
 }

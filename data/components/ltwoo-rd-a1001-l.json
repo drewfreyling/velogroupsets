@@ -3,9 +3,7 @@
   "slug": "rd-a1001-l",
   "name": "RD-A1001-L rear derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-a7"
-  ],
+  "groupset_ids": ["ltwoo-a7"],
   "type": "rear-derailleur",
   "model_number": "RD-A1001-L",
   "weight_g": 335,

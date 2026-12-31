@@ -3,9 +3,7 @@
   "slug": "fd-6703-f",
   "name": "Ultegra braze-on triple front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6700"
-  ],
+  "groupset_ids": ["shimano-ultegra-6700"],
   "type": "front-derailleur",
   "model_number": "FD-6703-F",
   "weight_g": 114,

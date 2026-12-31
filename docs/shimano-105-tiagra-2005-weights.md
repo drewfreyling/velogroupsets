@@ -4,14 +4,14 @@ Reviewed on **21 December 2026** against the original manufacturer dealer tables
 
 ## Added references
 
-| Model | Weight | Identifying configuration | Group |
-| --- | ---: | --- | --- |
-| [FC-5502](../data/components/shimano-fc-5502.json) | 654 g | 170 mm, 53/39T, 130 mm BCD; excludes bottom bracket | 105 5500 |
-| [FC-5505](../data/components/shimano-fc-5505.json) | 745 g | 170 mm, 52/42/30T, 130/74 mm BCDs; excludes bottom bracket | 105 5500 |
-| [HB-5501-A](../data/components/shimano-hb-5501-a.json) | 148 g | 100 mm O.L.D. front hub, without QR; weighed drilling unspecified | 105 5500 |
-| [FH-5501](../data/components/shimano-fh-5501.json) | 348 g | 130 mm O.L.D. rear freehub, without QR; weighed drilling unspecified | 105 5500 |
-| [BB-5500](../data/components/shimano-bb-5500-118-5.json) | 259 g | Complete triple Octalink assembly, 118.5 mm spindle; weighed shell/thread unspecified | 105 5500 |
-| [BL-R440](../data/components/shimano-bl-r440.json) | 175 g | Complete left/right flat-bar lever pair, 22.2 mm clamps, 2.5-finger blades | Tiagra 4400 |
+| Model                                                    | Weight | Identifying configuration                                                             | Group       |
+| -------------------------------------------------------- | -----: | ------------------------------------------------------------------------------------- | ----------- |
+| [FC-5502](../data/components/shimano-fc-5502.json)       |  654 g | 170 mm, 53/39T, 130 mm BCD; excludes bottom bracket                                   | 105 5500    |
+| [FC-5505](../data/components/shimano-fc-5505.json)       |  745 g | 170 mm, 52/42/30T, 130/74 mm BCDs; excludes bottom bracket                            | 105 5500    |
+| [HB-5501-A](../data/components/shimano-hb-5501-a.json)   |  148 g | 100 mm O.L.D. front hub, without QR; weighed drilling unspecified                     | 105 5500    |
+| [FH-5501](../data/components/shimano-fh-5501.json)       |  348 g | 130 mm O.L.D. rear freehub, without QR; weighed drilling unspecified                  | 105 5500    |
+| [BB-5500](../data/components/shimano-bb-5500-118-5.json) |  259 g | Complete triple Octalink assembly, 118.5 mm spindle; weighed shell/thread unspecified | 105 5500    |
+| [BL-R440](../data/components/shimano-bl-r440.json)       |  175 g | Complete left/right flat-bar lever pair, 22.2 mm clamps, 2.5-finger blades            | Tiagra 4400 |
 
 The original [2005 Trade Sales Support Manual, PDF page 177 / printed page 189](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=177), explicitly groups these crank, front-hub and BB references under **Shimano 105**, and BL-R440 under **Tiagra**. The [rear-freehub table, PDF page 178 / printed page 190](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2005_Trade_Sales_Support_Manual.pdf#page=178), explicitly places FH-5501 under 105. These are documented reference-edition options; no original launch membership or start year is inferred.
 

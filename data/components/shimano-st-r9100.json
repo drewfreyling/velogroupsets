@@ -3,9 +3,7 @@
   "slug": "st-r9100",
   "name": "Dura-Ace shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-r9100"
-  ],
+  "groupset_ids": ["shimano-dura-ace-r9100"],
   "type": "shifters",
   "model_number": "ST-R9100",
   "weight_g": 365,
@@ -50,10 +48,7 @@
     "reach_adjustable": true,
     "brake_lever_material": "Carbon",
     "bracket_material": "CFRP",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "front_speeds": 2,
     "brake_actuation": "Cable",
     "brake_system": "SLR-EV",

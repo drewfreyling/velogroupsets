@@ -3,9 +3,7 @@
   "slug": "rd-sx-1-b1",
   "name": "SX Eagle rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-sx-eagle"
-  ],
+  "groupset_ids": ["sram-sx-eagle"],
   "type": "rear-derailleur",
   "model_number": "RD-SX-1-B1",
   "weight_g": null,

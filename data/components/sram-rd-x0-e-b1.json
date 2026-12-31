@@ -3,9 +3,7 @@
   "slug": "rd-x0-e-b1",
   "name": "X0 Eagle Transmission rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-x0-eagle-transmission"
-  ],
+  "groupset_ids": ["sram-x0-eagle-transmission"],
   "type": "rear-derailleur",
   "model_number": "RD-X0-E-B1",
   "weight_g": 466,

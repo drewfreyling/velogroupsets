@@ -1,0 +1,27 @@
+{
+  "id": "shimano-grx-rx610",
+  "slug": "grx-rx610",
+  "name": "GRX",
+  "manufacturer_id": "shimano",
+  "model_number": "RX610",
+  "start_year": 2023,
+  "category": "gravel",
+  "generation": "Mechanical twelve-speed GRX tier from Shimano’s 2023 GRX introduction. Both 2× controls and the documented brake-only left / rear-shifting right 1× control pair are represented; gearing choices do not create extra groupset identities.",
+  "sources": [
+    {
+      "url": "https://bike.shimano.com/en-NA/stories/article/grx-12-speed-mechanical.html",
+      "title": "Shimano 2023 GRX twelve-speed mechanical announcement: RX610 controls, 46/30T double and 38T/40T single cranksets",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=34",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 34: RX610 named range and explicit component inventory",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=35",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 35: RX610 named range and explicit component inventory",
+      "retrieved_on": "2026-12-26"
+    }
+  ]
+}

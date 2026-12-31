@@ -3,9 +3,7 @@
   "slug": "fd-m400-normal-band-1990",
   "name": "Exage 400LX normal-band front derailleur (1990 reference)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-400lx-m400"
-  ],
+  "groupset_ids": ["shimano-exage-400lx-m400"],
   "type": "front-derailleur",
   "model_number": "FD-M400",
   "weight_g": 132,
@@ -25,10 +23,7 @@
   "specifications": {
     "mount": "Clamp",
     "clamp_type": "Normal band",
-    "clamp_diameter_range_mm": [
-      28,
-      28.6
-    ],
+    "clamp_diameter_range_mm": [28, 28.6],
     "front_speeds": 3,
     "capacity_biopace_teeth": 24,
     "capacity_round_chainrings_teeth": 26,

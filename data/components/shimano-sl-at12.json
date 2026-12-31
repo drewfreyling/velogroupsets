@@ -3,9 +3,7 @@
   "slug": "sl-at12",
   "name": "Altus-LT stem shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-selecta-road"
-  ],
+  "groupset_ids": ["shimano-altus-selecta-road"],
   "type": "shifters",
   "model_number": "SL-AT12",
   "weight_g": 94,

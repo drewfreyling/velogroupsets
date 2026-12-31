@@ -1,0 +1,27 @@
+{
+  "id": "sram-gx-11-speed-trigger",
+  "slug": "gx-11-speed-trigger",
+  "name": "GX eleven-speed right-hand trigger shifter",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-gx-11-speed"],
+  "type": "shifters",
+  "model_number": "GX X-ACTUATION Trigger",
+  "weight_g": 122,
+  "weight_description": "Manufacturer-listed 122 g for one GX eleven-speed X-ACTUATION right-hand trigger control in the original 2016 catalogue; not a left/right pair or a later Eagle control. The table does not identify cable or clamp inclusion in this weight reference.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=142",
+      "title": "SRAM 2016 original manufacturer catalogue, PDF/printed p. 142: GX eleven-speed X-ACTUATION Trigger, 122 g; single 1×11 control; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 11,
+    "control_type": "Trigger",
+    "cable_pull_ratio": "X-Actuation"
+  }
+}

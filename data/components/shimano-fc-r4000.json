@@ -3,9 +3,7 @@
   "slug": "fc-r4000",
   "name": "Tiagra crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-r4000"
-  ],
+  "groupset_ids": ["shimano-tiagra-r4000"],
   "type": "crankset",
   "model_number": "FC-R4000",
   "weight_g": null,
@@ -40,20 +38,18 @@
   "specifications": {
     "rear_speeds": 11,
     "bolt_circle_diameter_mm": 110,
-    "available_chainring_combinations": [
-      "50/34T",
-      "52/36T"
-    ],
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      172.5,
-      175
-    ],
+    "available_chainring_combinations": ["50/34T", "52/36T"],
+    "available_crank_lengths_mm": [165, 170, 172.5, 175],
     "chainline_mm": 43.5,
     "chainring_spider_arms": 4,
     "compatible_chain": "LINKGLIDE, HG 11-speed",
     "front_speeds": 2,
-    "q_factor_mm": 150
+    "q_factor_mm": 150,
+    "crankset_construction": "2-piece",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Aluminum+Resin outer chainring; aluminum inner chainring",
+    "compatible_bottom_brackets": ["BB-RS501", "BB-RS500-PB"],
+    "includes_chain_guard": false
   }
 }

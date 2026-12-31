@@ -3,10 +3,7 @@
   "slug": "ed-frc-d1",
   "name": "Force eTap AXS shift/brake control pair",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-force-etap-axs-d1",
-    "sram-force-xplr-etap-axs-d1"
-  ],
+  "groupset_ids": ["sram-force-etap-axs-d1", "sram-force-xplr-etap-axs-d1"],
   "type": "shifters",
   "model_number": "ED-FRC-D1",
   "weight_g": null,

@@ -3,9 +3,7 @@
   "slug": "304-104",
   "name": "C-Record threaded headset",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-c-record-180"
-  ],
+  "groupset_ids": ["campagnolo-c-record-180"],
   "type": "headset",
   "model_number": "304/104",
   "weight_g": null,

@@ -1,0 +1,27 @@
+{
+  "id": "sram-x9-10-speed",
+  "slug": "x9-10-speed",
+  "name": "X9",
+  "manufacturer_id": "sram",
+  "model_number": "10-speed",
+  "start_year": 2010,
+  "category": "mtb",
+  "sources": [
+    {
+      "url": "https://www.bikeradar.com/news/sram-x9-and-x0-components-first-look",
+      "title": "BikeRadar, 16 April 2010: original X9 ten-speed introduction, previously unveiled X7 ten-speed, exact X9 component list and shared GXP references",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=53",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 53: X9 non-clutch rear derailleur explicitly identified as 2×10 / 3×10",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=74",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 74: X9 two-/three-by-ten trigger-control family",
+      "retrieved_on": "2026-12-27"
+    }
+  ],
+  "generation": "Pre-Eagle X9 ten-speed mountain-bike generation, distinct from earlier nine-speed versions. Inventory includes later documented service revisions where stated; not every revision is assumed to have existed at launch."
+}

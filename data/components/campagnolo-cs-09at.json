@@ -3,9 +3,7 @@
   "slug": "cs-09at",
   "name": "Athena nine-speed MK2 steel cassette",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-athena-9-speed"],
   "type": "cassette",
   "model_number": "CS-09AT",
   "weight_g": 197,

@@ -3,9 +3,7 @@
   "slug": "cs-hg70-8-u",
   "name": "105 SC eight-speed cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-sc-1055"
-  ],
+  "groupset_ids": ["shimano-105-sc-1055"],
   "type": "cassette",
   "model_number": "CS-HG70-8",
   "weight_g": 278,
@@ -30,16 +28,7 @@
   "specifications": {
     "rear_speeds": 8,
     "sprocket_group": "U",
-    "sprockets_teeth": [
-      12,
-      13,
-      14,
-      15,
-      17,
-      19,
-      21,
-      23
-    ],
+    "sprockets_teeth": [12, 13, 14, 15, 17, 19, 21, 23],
     "sprocket_range": "12–23T"
   }
 }

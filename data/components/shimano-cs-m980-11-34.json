@@ -3,9 +3,7 @@
   "slug": "cs-m980-11-34",
   "name": "XTR 10-speed 11–34T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m980"
-  ],
+  "groupset_ids": ["shimano-xtr-m980"],
   "type": "cassette",
   "model_number": "CS-M980",
   "weight_g": 255,

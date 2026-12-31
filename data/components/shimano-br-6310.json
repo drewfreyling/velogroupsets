@@ -3,9 +3,7 @@
   "slug": "br-6310",
   "name": "600 AX short-reach front/rear Para-Pull caliper pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ax-6300"
-  ],
+  "groupset_ids": ["shimano-600-ax-6300"],
   "type": "brake-calipers",
   "model_number": "BR-6310",
   "weight_g": null,

@@ -3,10 +3,7 @@
   "slug": "fc-6700",
   "name": "Ultegra double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-6700",
-    "shimano-ultegra-di2-6770"
-  ],
+  "groupset_ids": ["shimano-ultegra-6700", "shimano-ultegra-di2-6770"],
   "type": "crankset",
   "model_number": "FC-6700",
   "weight_g": null,
@@ -40,23 +37,12 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      53,
-      39
-    ],
+    "chainrings_teeth": [53, 39],
     "front_speeds": 2,
     "rear_speeds": 10,
     "bolt_circle_diameter_mm": 130,
-    "available_chainring_combinations": [
-      "52/39T",
-      "53/39T"
-    ],
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      172.5,
-      175
-    ],
+    "available_chainring_combinations": ["52/39T", "53/39T"],
+    "available_crank_lengths_mm": [165, 170, 172.5, 175],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "chainline_mm": 43.5,
     "compatible_chain": "HG 10-speed"

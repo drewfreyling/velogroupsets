@@ -4,12 +4,12 @@ Reviewed on **24 November 2026** from the [manufacturer-hosted 2020 Trade Sales 
 
 This focused pass adds **12 components: ten with qualified manufacturer weights and two calipers with unknown weights**. Four existing bottom-bracket records gain explicitly documented GRX memberships. No groupsets are added. Existing IDs, model numbers, primary documents and positive masses are preserved. After the accompanying [2019 XTR pass](shimano-2019-tss.md), the catalogue contains four manufacturers, **277 groupsets and 2,184 components**.
 
-| Range | Inventory before | Inventory after |
-| --- | --- | --- |
-| GRX RX810 | 2 | 9 |
-| GRX Di2 RX815 | 3 | 10 |
-| GRX RX600 | 2 | 8 |
-| GRX RX400 | 2 | 7 |
+| Range         | Inventory before | Inventory after |
+| ------------- | ---------------- | --------------- |
+| GRX RX810     | 2                | 9               |
+| GRX Di2 RX815 | 3                | 10              |
+| GRX RX600     | 2                | 8               |
+| GRX RX400     | 2                | 7               |
 
 ## Five cranksets at 170 mm
 
@@ -17,13 +17,13 @@ The [GRX table on page 369](https://na.s-tec.shimano.com/s3_assets/filelibrary/C
 
 The table below records the historical 2020 figures. The [25 December GRX crank edition review](shimano-grx-crank-details-and-weight-editions.md) selects newer dated manufacturer weights of **754 g for FC-RX600-1**, **817 g for FC-RX600-11** and **821 g for FC-RX600-10**, retaining these older figures in the component descriptions. RX810's selected weights remain unchanged.
 
-| Exact model | Weighed rings | Length | Weight | Membership |
-| --- | --- | --- | --- | --- |
-| FC-RX810-1 | 40T | 170 mm | 644 g | RX810 and Di2 RX815 |
-| FC-RX810-2 | 48/31T | 170 mm | 710 g | RX810 and Di2 RX815 |
-| FC-RX600-1 | 40T | 170 mm | 743 g | RX600 |
-| FC-RX600-11 | 46/30T | 170 mm | 806 g | RX600 |
-| FC-RX600-10 | 46/30T | 170 mm | 810 g | RX400 |
+| Exact model | Weighed rings | Length | Weight | Membership          |
+| ----------- | ------------- | ------ | ------ | ------------------- |
+| FC-RX810-1  | 40T           | 170 mm | 644 g  | RX810 and Di2 RX815 |
+| FC-RX810-2  | 48/31T        | 170 mm | 710 g  | RX810 and Di2 RX815 |
+| FC-RX600-1  | 40T           | 170 mm | 743 g  | RX600               |
+| FC-RX600-11 | 46/30T        | 170 mm | 806 g  | RX600               |
+| FC-RX600-10 | 46/30T        | 170 mm | 810 g  | RX400               |
 
 Membership follows the [named lineup on page 168](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2020_TRADE_SALES_SUPPORT_MANUAL.pdf#page=168). In particular, FC-RX600-10 belongs to the ten-speed RX400 configuration despite its RX600 model prefix. The single-ring RX810 record selects 40T; the separately listed 42T option does not inherit 644 g. Other available lengths do not receive the selected masses.
 
@@ -35,11 +35,11 @@ The existing ST-RX600 613 g calculated pair and ST-RX815 373 g manufacturer pair
 
 ## Three braze-on front derailleurs
 
-| Exact model | Mount | Weight | Total capacity | Source page |
-| --- | --- | --- | --- | --- |
-| FD-RX810-F | Braze-on | 96 g | 17T | 369 |
-| FD-RX400-F | Braze-on | 96 g | 16T | 369 |
-| FD-RX815-F | Braze-on | 135 g | 17T | 423 |
+| Exact model | Mount    | Weight | Total capacity | Source page |
+| ----------- | -------- | ------ | -------------- | ----------- |
+| FD-RX810-F  | Braze-on | 96 g   | 17T            | 369         |
+| FD-RX400-F  | Braze-on | 96 g   | 16T            | 369         |
+| FD-RX815-F  | Braze-on | 135 g  | 17T            | 423         |
 
 The mounting rows explicitly mark **Brazed-On**, so these are not inferred solely from the F suffix. The records do not include a presumed clamp-band adapter. The lineup directly supports FD-RX810-F in both RX810 and RX600 mechanical configurations, FD-RX400-F in RX400 and FD-RX815-F in Di2 RX815.
 

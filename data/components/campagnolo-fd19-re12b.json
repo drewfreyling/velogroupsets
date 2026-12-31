@@ -3,9 +3,7 @@
   "slug": "fd19-re12b",
   "name": "Record front derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-12-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-12-speed"],
   "type": "front-derailleur",
   "model_number": "FD19-RE12B",
   "weight_g": 81,

@@ -3,9 +3,7 @@
   "slug": "fd15-re2bs2",
   "name": "Record eleven-speed front derailleur (braze-on) with S2 system",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-11-speed"],
   "type": "front-derailleur",
   "model_number": "FD15-RE2BS2",
   "weight_g": 78,

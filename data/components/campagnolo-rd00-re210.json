@@ -3,9 +3,7 @@
   "slug": "rd00-re210",
   "name": "Record rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-10-speed"],
   "type": "rear-derailleur",
   "model_number": "RD00-RE210",
   "weight_g": 187,

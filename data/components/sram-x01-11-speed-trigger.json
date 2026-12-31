@@ -1,0 +1,36 @@
+{
+  "id": "sram-x01-11-speed-trigger",
+  "slug": "x01-11-speed-trigger",
+  "name": "X01 eleven-speed right-hand trigger shifter",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x01-11-speed"],
+  "type": "shifters",
+  "model_number": "X01 X-ACTUATION Trigger",
+  "weight_g": 125,
+  "weight_description": "Manufacturer-listed 125 g for one X01 eleven-speed X-ACTUATION right-hand trigger control in the original 2016 catalogue; not a left/right pair or a later Eagle control. The table does not identify cable or clamp inclusion in this weight reference.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=71",
+    "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 71: X01 original eleven-speed trigger family and service assembly",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=140",
+      "title": "SRAM 2016 original manufacturer catalogue, PDF/printed p. 140: X01 eleven-speed X-ACTUATION Trigger, 125 g; single 1×11 control; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=71",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 71: X01 original eleven-speed trigger family and service assembly",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 11,
+    "control_type": "Trigger",
+    "cable_pull_ratio": "X-Actuation"
+  }
+}

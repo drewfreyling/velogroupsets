@@ -3,9 +3,7 @@
   "slug": "rd-m640",
   "name": "ZEE rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-zee-m640"
-  ],
+  "groupset_ids": ["shimano-zee-m640"],
   "type": "rear-derailleur",
   "model_number": "RD-M640",
   "weight_g": 275,

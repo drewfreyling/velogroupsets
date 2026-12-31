@@ -3,9 +3,7 @@
   "slug": "bb-6400",
   "name": "600 Ultegra bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ultegra-6400"
-  ],
+  "groupset_ids": ["shimano-600-ultegra-6400"],
   "type": "bottom-bracket",
   "model_number": "BB-6400",
   "weight_g": null,

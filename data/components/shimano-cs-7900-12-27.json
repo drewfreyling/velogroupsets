@@ -3,10 +3,7 @@
   "slug": "cs-7900-12-27",
   "name": "Dura-Ace 10-speed cassette (12–27T)",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7900",
-    "shimano-dura-ace-di2-7970"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7900", "shimano-dura-ace-di2-7970"],
   "type": "cassette",
   "model_number": "CS-7900",
   "weight_g": 189,
@@ -36,17 +33,6 @@
   "specifications": {
     "rear_speeds": 10,
     "sprocket_range": "12–27T",
-    "sprockets_teeth": [
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      19,
-      21,
-      24,
-      27
-    ]
+    "sprockets_teeth": [12, 13, 14, 15, 16, 17, 19, 21, 24, 27]
   }
 }

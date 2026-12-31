@@ -1,0 +1,44 @@
+{
+  "id": "sram-x0-10-speed-clutch-rear-derailleur",
+  "slug": "x0-10-speed-clutch-rear-derailleur",
+  "name": "X0 ten-speed clutch rear derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x0-10-speed"],
+  "type": "rear-derailleur",
+  "model_number": "X0",
+  "weight_g": 235,
+  "weight_description": "Manufacturer-listed 235 g for the X0 ten-speed rear-derailleur Roller Bearing Clutch option in the 2016 table. Short, medium and long cages are available, but the weighed cage is not identified; this is a family reference, not a weight transferred to an exact unverified numeric revision.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=52",
+    "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 52: X0 ten-speed Type 2 / 2.1 clutch family and service parts; no exact revision assigned to the 2016 weight",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=145",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 145: X0 ten-speed rear derailleur: 203 g without clutch / 235 g with Roller Bearing Clutch, 36T maximum; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=52",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 52: X0 ten-speed Type 2 / 2.1 clutch family and service parts; no exact revision assigned to the 2016 weight",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=93",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 93: X0 rear derailleur family, 235 g reference and short/medium/long cage options; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "available_front_speeds": [2, 3],
+    "cage_variants": ["Short", "Medium", "Long"],
+    "clutch": true,
+    "cable_pull_ratio": "Exact Actuation",
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 36,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null
+  }
+}

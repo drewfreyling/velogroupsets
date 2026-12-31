@@ -3,9 +3,7 @@
   "slug": "fc-2350",
   "name": "Road crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-2300"
-  ],
+  "groupset_ids": ["shimano-2300"],
   "type": "crankset",
   "model_number": "FC-2350",
   "weight_g": null,

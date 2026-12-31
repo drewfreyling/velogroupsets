@@ -1,0 +1,46 @@
+{
+  "id": "sram-x9-10-speed-type-2-rear-derailleur",
+  "slug": "x9-10-speed-type-2-rear-derailleur",
+  "name": "X9 ten-speed Type 2 clutch rear derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x9-10-speed"],
+  "type": "rear-derailleur",
+  "model_number": "RD-X9-T2-A1",
+  "weight_g": 250,
+  "weight_description": "Manufacturer-listed 250 g for the X9 ten-speed Type 2 medium-cage rear derailleur in the 2013 Product Collections catalogue, PDF/printed page 41. The page explicitly identifies the medium cage and 36T cassette support; the 2014 catalogue (page 19) repeats 250 g for the Type 2 family without selecting a weighed cage. This reference includes the original Roller Bearing Clutch and Cage Lock assembly, not the non-clutch X9, nine-speed models or later Type 2.1. No weight is calculated from the brochure’s approximate clutch-weight comparison.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=52",
+    "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 52: RD-X9-T2-A1: explicit X9 ten-speed Type 2 clutch assembly",
+    "retrieved_on": "2026-12-27"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=52",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 52: RD-X9-T2-A1: explicit X9 ten-speed Type 2 clutch assembly",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4136#page=41",
+      "title": "Original SRAM 2013 Product Collections, PDF/printed p. 41: X9 Type 2 ten-speed: explicit 250 g medium cage, 36T cassette support and original clutch/Cage Lock assembly; manufacturer catalogue scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4139#page=19",
+      "title": "Original SRAM 2014 Product Collections, PDF/printed p. 19: X9 Type 2 ten-speed: 250 g family reference and 36T maximum; weighed cage unselected on this later page; manufacturer catalogue scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "clutch": true,
+    "cable_pull_ratio": "Exact Actuation",
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 36,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null,
+    "front_speeds": 2,
+    "cage": "Medium",
+    "weight_reference_cage": "Medium",
+    "weight_source_type": "Manufacturer-listed"
+  }
+}

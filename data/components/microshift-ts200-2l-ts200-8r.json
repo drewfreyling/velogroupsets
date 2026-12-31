@@ -3,9 +3,7 @@
   "slug": "ts200-2l-ts200-8r",
   "name": "Estes 2×8 Thumb Tap shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-estes"
-  ],
+  "groupset_ids": ["microshift-estes"],
   "type": "shifters",
   "model_number": "TS200-2L / TS200-8R",
   "weight_g": 249,

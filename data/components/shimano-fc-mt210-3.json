@@ -3,11 +3,7 @@
   "slug": "fc-mt210-3",
   "name": "MTB crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-m3100",
-    "shimano-acera-m3000",
-    "shimano-altus-m2000"
-  ],
+  "groupset_ids": ["shimano-alivio-m3100", "shimano-acera-m3000", "shimano-altus-m2000"],
   "type": "crankset",
   "model_number": "FC-MT210-3",
   "weight_g": null,
@@ -42,10 +38,7 @@
   "specifications": {
     "front_speeds": 3,
     "rear_speeds": 9,
-    "available_chainring_combinations": [
-      "44/32/22T",
-      "40/30/22T"
-    ],
+    "available_chainring_combinations": ["44/32/22T", "40/30/22T"],
     "crankset_construction": "2-piece",
     "crank_arm_finish": "Anodized"
   }

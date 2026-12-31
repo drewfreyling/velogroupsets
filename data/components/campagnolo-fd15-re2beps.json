@@ -3,9 +3,7 @@
   "slug": "fd15-re2beps",
   "name": "Record EPS eleven-speed front derailleur (braze-on)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-eps-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-eps-11-speed"],
   "type": "front-derailleur",
   "model_number": "FD15-RE2BEPS",
   "weight_g": 133,

@@ -3,9 +3,7 @@
   "slug": "ts71-8",
   "name": "Flat bar shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-mezzo-8"
-  ],
+  "groupset_ids": ["microshift-mezzo-8"],
   "type": "shifters",
   "model_number": "TS71-8",
   "weight_g": 282,

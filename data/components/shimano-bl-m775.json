@@ -1,0 +1,41 @@
+{
+  "id": "shimano-bl-m775",
+  "slug": "bl-m775",
+  "name": "Deore XT hydraulic brake-lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-xt-m770"],
+  "type": "brake-levers",
+  "model_number": "BL-M775",
+  "weight_g": 128,
+  "weight_description": "Manufacturer-listed 128 g for the complete left/right BL-M775 Deore XT hydraulic brake-lever pair, recorded exactly as printed under Average Weight (pair) in the 2009 Trade Sales Support Manual (PDF/printed p. 206). The 2008 edition p. 192 prints the same 128 g in the matching pair-weight row. This is the manufacturer’s stated pair reference, not a doubled single-lever figure, an inferred correction or a complete hydraulic-system weight. Hose and fluid inclusion are unspecified by the weight row. BL-M775 remains distinct from the ST-M775 combined shift/brake control pair and from the separately identified BL-M775-A assembly in the factory drawing.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/BL-M775-2689/EV-BL-M775-2689B.pdf",
+    "title": "Shimano EV-BL-M775-2689B: exact BL-M775 factory assembly and replacement parts, independently of the weight reference"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BL-M775-2689/EV-BL-M775-2689B.pdf",
+      "title": "Shimano EV-BL-M775-2689B: exact BL-M775 factory assembly and replacement parts, independently of the weight reference"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=206",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed p. 206: Deore XT BL-M775 128 g explicitly under Average Weight (pair); shared BR-M775/BR-M776 cell 223 g F&R under the caliper with-fixing-bolts heading; International standard weight footnote and BR-M776-specific banjo-joint / SM-BH63 hose footnote"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=192",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed p. 192: exact BL-M775 column, 128 g under Average Weight (pair); hydraulic lever, hose and caliper rows remain separate"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=73",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed p. 73: Deore XT inventory separately names BL-M775 hydraulic disc-brake levers, ST-M775 Dual Control levers and BR-M775 calipers"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Hydraulic",
+    "fluid_type": "SHIMANO mineral oil",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2009 Trade Sales Support Manual",
+    "brake_compatibility": "Hydraulic disc brake"
+  }
+}

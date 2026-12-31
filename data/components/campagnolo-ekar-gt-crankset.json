@@ -1,0 +1,43 @@
+{
+  "id": "campagnolo-ekar-gt-crankset",
+  "slug": "ekar-gt-crankset",
+  "name": "Ekar GT single-chainring crankset",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-ekar-gt-13-speed"],
+  "type": "crankset",
+  "model_number": "Ekar GT",
+  "weight_g": 850,
+  "weight_description": "Manufacturer-listed 850 g for the Ekar GT crankset with 172.5 mm arms and one 38T chainring. Includes its integrated semi-axles and crank-mounted bearings; excludes the separate Pro-Tech bottom-bracket cups. The published configuration is retained rather than estimated at 170 mm. Other ring sizes remain options within this one model record.",
+  "technical_document": {
+    "url": "https://www.campagnolo.com/gb-en/ekar-gt-crankset/CFCEKAR1X13SGT.html",
+    "title": "Campagnolo Ekar GT manufacturer crankset: 850 g at 172.5 mm / 38T, 104 mm BCD, 151 mm Q-factor and actual ring/arm options",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://www.campagnolo.com/gb-en/ekar-gt-crankset/CFCEKAR1X13SGT.html",
+      "title": "Campagnolo Ekar GT manufacturer crankset: 850 g at 172.5 mm / 38T, 104 mm BCD, 151 mm Q-factor and actual ring/arm options",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.campagnolo.com/gb-en/ekar-gt-groupset/",
+      "title": "Campagnolo Ekar GT manufacturer groupset page: named controls, rear derailleur, crankset, Ekar caliper, C13 chain and Pro-Tech cups",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "rear_speeds": 13,
+    "crank_length_mm": 172.5,
+    "chainrings_teeth": [38],
+    "includes_bottom_bracket": false,
+    "includes_crank_bearings": true,
+    "bolt_circle_diameter_mm": 104,
+    "chainring_spider_arms": 4,
+    "q_factor_mm": 151,
+    "available_crank_lengths_mm": [170, 172.5, 175],
+    "available_chainring_combinations": ["36T", "38T", "40T", "42T", "44T"],
+    "crank_arm_material": "Aluminum",
+    "chainring_material": "7075 aluminum"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "campagnolo-ekar-cassette-10-44",
+  "slug": "ekar-cassette-10-44",
+  "name": "Ekar 10–44T cassette",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-ekar-13-speed"],
+  "type": "cassette",
+  "model_number": "Ekar 13s",
+  "weight_g": 415,
+  "weight_description": "Manufacturer-listed 415 g for the complete thirteen-sprocket 10–44T Ekar cassette, published in the 2022 catalogue. Lockring inclusion follows the existing convention. This is the original Ekar reference, not an assumed Ekar GT cassette weight. Its full tooth sequence remains omitted because the later spare-parts illustration and earlier catalogue disagree on intermediate teeth.",
+  "technical_document": {
+    "url": "https://www.campagnolo.com/gb-en/ekar-13-speed-sprockets/CCSEKAR1X13S.html",
+    "title": "Campagnolo original Ekar thirteen-speed cassettes: separate 9–36T / 340 g, 9–42T / 390 g and 10–44T / 415 g references",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://www.campagnolo.com/gb-en/ekar-13-speed-sprockets/CCSEKAR1X13S.html",
+      "title": "Campagnolo original Ekar thirteen-speed cassettes: separate 9–36T / 340 g, 9–42T / 390 g and 10–44T / 415 g references",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.campagnolo.com/on/demandware.static/-/Library-Sites-campagnoloLibrary/default/dw12beb808/pdf/035_2482_Campagnolo-catalogue-6-2022-ENG.pdf#page=9",
+      "title": "Campagnolo 2022 manufacturer catalogue, PDF p. 9: original Ekar cassette ranges and separate weights; C13 chain connector-specific length references",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.campagnolo-sirer.cz/img/cms/Katalogy_nahradnich_dilu/Katalog%20nahradnich%20dilu%20Campagnolo%202024.pdf#page=28",
+      "title": "Original Campagnolo 2024 spare-parts catalogue preserved by its distributor, PDF p. 28 / printed p. 44: Ekar 10–44T intermediate-tooth illustration differs from the 2022 catalogue; sequence left unresolved",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 13,
+    "sprocket_range": "10–44T",
+    "freehub_interface": "N3W"
+  }
+}

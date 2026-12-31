@@ -31,6 +31,12 @@ The component types are Crankset, Bottom Bracket, Front Derailleur, Rear Deraill
 
 [Chains](docs/chains.md) have sourced groupset memberships, speed ratings and weights qualified by their reference link count. Shared chains have one canonical record across groupsets.
 
+The [Metrea U5000 review](docs/shimano-metrea.md) adds Shimano's missing Urban Sport range with H-type and flat-bar controls, single/double cranks, complete derailleur limits, eight qualified weights and documented shared equipment, using the existing schema.
+
+The [Dura-Ace Track 7500 audit](docs/dura-ace-7500-audit.md) fills missing crank, bottom-bracket and hub specifications and documents the remaining fixed-sprocket and weight gaps, using the existing schema.
+
+The [XTR / XT control and caliper review](docs/shimano-xtr-xt-control-caliper-weights.md) documents six missing weighted models with explicit manufacturer pair references, preserving distinct revisions and the existing schema. Its [XT follow-up](docs/shimano-xtr-xt-control-caliper-weights.md#xt-follow-up) adds the BL-M775 lever pair and BR-M776 banjo-hose caliper pair.
+
 [Brake calipers](docs/brake-calipers.md) support sourced front/rear pair weights or separate front and rear weights in one model record, including pads and mounting bolts. Unknown weights remain explicit.
 
 [Disc brakes](docs/disc-brakes.md) distinguish calipers, diameter-specific rotors and complete hydraulic systems. Their weights identify the actual included hardware; a complete system weight is never presented as a caliper weight. The [MTB inventory review](docs/mtb-inventory-review.md) documents the expanded Shimano inventories, Eagle AXS controls and newly sourced crank references.
@@ -42,6 +48,60 @@ The [component comparison tool](docs/comparison.md) selects up to four parts fro
 The [design guide](docs/design.md) documents the teal palette, self-hosted Source Sans 3 typography, contrast rules and dark-mode behaviour.
 
 The [Shimano component coverage audit](docs/shimano-component-coverage.md) fills 57 previously empty ranges with 141 sourced components. The [Campagnolo coverage audit](docs/campagnolo-component-coverage.md) adds 61 identities and fills the remaining 30 empty Campagnolo groupsets. The [inventory and specification review](docs/catalogue-gaps.md) adds another 68 identities and 201 derailleur limit fields, including Campagnolo/SRAM calipers and SRAM bottom brackets. Every catalogued groupset has at least two sourced components; individual inventories and weights remain incomplete.
+
+The [flat-bar and gravel range review](docs/flatbar-cues-essa-and-ekar-ranges.md) adds Shimano CUES U8000/U6000/U4000, original ESSA U2000, and Campagnolo Ekar/Ekar GT. Their sourced starter inventories use shared component records, retain exact weight configurations and preserve the distinct drop-bar ranges.
+
+The [SRAM pre-Eagle MTB review](docs/sram-pre-eagle-mtb.md) adds the original XX1, X01, X1, GX and NX eleven-speed ranges and EX1 eight-speed, with 32 new component records and 19 weights. These remain separate from Eagle and Transmission.
+
+The [NX/EX1 weight follow-up](docs/sram-nx-ex1-service-weights.md) fills the original NX eleven-speed rear derailleur at 322 g, PC-1110 at 259 g for 114 links and XG-899 at 320 g for eight-speed 11–48T, directly from SRAM's service specifications. Existing identities and schemas are preserved.
+
+The [XX, X0 and X01 DH follow-up](docs/sram-xx-x0-and-x01-dh.md) adds three more SRAM MTB generations, 19 components and 13 weights, including sourced crank BCDs and shared chain memberships.
+
+The [X9/X7/X5 follow-up](docs/sram-x9-x7-x5.md) adds their ten-speed MTB generations, 17 components and five manufacturer-listed weights, preserving shared parts and documenting the smaller verified X7 inventory.
+
+The [original X7 weight follow-up](docs/sram-original-x7-ten-speed-weights.md) adds a 239 g carbon long-cage rear-derailleur reference and a 232 g 2×10 trigger-pair reference. Manufacturer 36T limits and unresolved X9 weight figures are documented without transferring nine-speed or Type 2 weights.
+
+The [X9/X7 Type 2 follow-up](docs/sram-x9-x7-type2-weight-followup.md) fills four further weights from the original 2013/2014 books: X9's original 204 g medium rear derailleur and 230 g trigger pair, the 250 g X9 Type 2 medium cage and the 239 g X7 Type 2 model reference with unspecified cage length. Older figures, redesign boundaries and two new 36T limits are documented using existing fields.
+
+The [earlier nine-speed MTB review](docs/sram-nine-speed-mtb.md) adds X0, X9, X7 and X5 with nine cage-specific rear derailleurs and seven complete control pairs from SRAM’s 2010 Technical Manual. All four derailleur limits are sourced; unpublished weights remain unknown, and the original family/control configurations stay separate from the ten-speed generations.
+
+The [X4/X3 MTB review](docs/sram-x4-x3-mtb.md) adds the missing eight-speed X4 and seven-speed X3 ranges with five listed components each. Nine new component records include seven manufacturer-listed weights and one shared 3.0 front derailleur; uncertain first-introduction dates and unpublished limits are documented without changing the schemas.
+
+The [SX 5 / SX 4 review](docs/sram-sx4-sx5-mtb-ranges.md) adds two historical SRAM MTB ranges with seven component configurations and four sourced weights. Dates follow the manufacturer's February 2005 publication; the control-pair sums retain both published side weights and their arithmetic.
+
+The [Saint / SLX hub review](docs/shimano-saint-slx-hub-weights.md) adds four weighted hub models with explicit axle, quick-release and lockring references. The Saint rear figures retain the manufacturer's axle exclusions under the existing weight guidelines.
+
+The [Saint control / XT-XTR hub review](docs/shimano-saint-control-xt-xtr-hub-weights.md) adds three skewer-free 15 mm front-hub weights and the BL-M810 lever pair. Lockring exclusions and complete internal hub assemblies remain explicit, using existing fields.
+
+The [Deore / SLX brake review](docs/shimano-deore-slx-brake-pair-weights.md) adds three missing caliper models and the BL-M665 lever pair with explicit manufacturer pair weights. Pad, fixing-hardware and adapter references use existing fields and retain source limitations.
+
+The [XTR / XT / SLX caliper review](docs/shimano-xtr-xt-slx-caliper-pair-weights.md) adds four missing model records with explicit manufacturer pair weights and identified finned/unfinned resin-pad references, using existing fields.
+
+The [XT V-brake / Deore rotor review](docs/shimano-xt-vbrake-rotor-weights.md) adds BR-M770 at 350 g per pair with an explicitly inferred pair basis, BR-M535 at 180 g for the front IS-adapter assembly, and SM-RT61 at 160 g including rotor-fixing bolts. It uses existing fields and preserves earlier catalogue data.
+
+The [2005–2006 Shimano brake review](docs/shimano-2005-2006-brake-weights.md) fills one existing caliper weight and adds two missing weighted models. Front references and complete pairs identify their actual pad, bolt and adapter configurations while preserving one record per added model.
+
+The [Shimano cantilever review](docs/shimano-cantilever-pair-weights.md) fills two existing weights and adds the missing BR-M737. All three references are complete front/rear sets with documented factory shoes and mounting hardware; ambiguous single-wheel figures stay unknown.
+
+The [NX controls / RED Yaw weight review](docs/sram-nx-controls-red-yaw-weights.md) fills two existing weights and adds the missing original NX eleven-speed Grip Shift control. It records the actual single-control and braze-on configurations without changing the schema.
+
+The [GX double-chainring review](docs/sram-gx-double-ranges.md) adds the missing 2015 GX 2×11 and 2×10 ranges with eight listed components each. Nine new component identities, seven shared parts and five qualified weights preserve the distinct actuation systems and the original GX 1×11 range; unresolved source contradictions remain documented.
+
+The [3.0/X01 DH ten-speed review](docs/sram-30-x01-dh-ten-speed.md) adds two further MTB ranges with five listed components each, seven new component identities and three shared existing parts. Indexed 3.0 control versions and ten-speed DH Exact Actuation remain distinct from neighboring systems; uncertain weights and cassette details stay documented.
+
+The [X0 chain/cassette follow-up](docs/sram-x0-nine-speed-chain-cassette-weights.md) adds the explicitly recommended PC-991 HP and CS chains at 279 g and 294 g for 114 links, plus PG-990 at 272 g for 11–32T. X0's nine-speed inventory now has eight models; all existing data and schemas remain unchanged.
+
+The [nine-speed weight follow-up](docs/sram-nine-speed-weight-references.md) fills five missing weights from the original MY2008 specification book: X9 Long/Medium, X7 Long, X5 Long and the X5 trigger pair. Dated source references, exact cage/control configurations and remaining model differences are documented.
+
+The [2010–2011 product-catalogue follow-up](docs/sram-2010-2011-weight-review.md) supersedes some earlier weight references: it fills seven missing weights, corrects two older-design figures and leaves two newly disputed cage weights unknown. Ten of the sixteen nine-speed references now have qualified weights, with explicit pair totals and the remaining source conflicts documented.
+
+The [1991 Campagnolo MTB review](docs/campagnolo-mtb-1991.md) adds Olympus, Centaur MTB and Euclid with sourced derailleur/crank configurations and one shared Bullet control-pair reference. The original manufacturer's dated edition establishes their reference year; weights and unverified numerical part codes remain unknown.
+
+The [Record OR/Icarus follow-up](docs/campagnolo-record-or-icarus.md) adds their eight-speed MTB ranges with 35 complete-model references, eight shared records and sourced rear-derailleur limits. The manufacturer's November 1991 brochure establishes the recorded year despite its 1992 model-range title; unresolved weights remain unknown.
+
+The [1991 tandem review](docs/campagnolo-tandem-1991.md) adds the Croce d’Aune road and Centaur MTB tandem ranges with shared timing/drive cranks and hubs, their standard control pairs and six new component references. The earlier seven-speed threaded rear hub remains distinct from later eight-speed cassette equipment; unsourced weights stay unknown.
+
+**TRP** coverage includes DH7, TR12, EVO7, EVO12, E.A.S.I. A12 and VISTAR road/gravel systems, with 23 component references and 13 manufacturer-listed weights. See the [source review](docs/trp.md) for exact models, single/pair control references, Classified hub integration, chronology and remaining gaps.
 
 **SENSAH** coverage starts with six road/gravel ranges, seventeen component references and seven qualified rear-derailleur weights from archived original manufacturer pages. See the [source review](docs/sensah.md) for material variants, separate SRX PRO configurations, further MTB/control findings, unresolved control-pair weights and date provenance.
 
@@ -58,7 +118,6 @@ The [Shimano MTB and GRX review](docs/shimano-mtb.md) adds 65 MTB series, four G
 The [catalogue source review](docs/dealer-catalogues.md) indexes manufacturer scans and specification handbooks used to fill weights and derailleur limits, including exact pages, reference configurations and unresolved conflicts.
 
 The [catalogue weight review](docs/catalogue-weight-review.md) fills 78 further weight gaps from Shimano and Campagnolo publications and records the remaining configuration and source gaps.
-
 
 ## Catalogue API
 
@@ -136,19 +195,19 @@ See [the architecture document](docs/architecture.md) for request flows, upload 
 
 ### Responsibilities
 
-| Area | Proposed implementation |
-| --- | --- |
-| Curated groupset and component data | Versioned JSON in GitHub: manufacturers, groupsets and components, validated in CI |
-| Catalogue pages and search | Generated HTML, Tailwind CSS and a static search index |
-| Community API | TypeScript Worker for reads, comments, upload authorization, and moderation |
-| Community records | D1 for user references, comments, photo metadata, and moderation state |
-| Incoming originals | Bounded processing in memory; not retained in R2 |
-| Pending photos | Sanitised JPEGs in private temporary R2 storage |
-| Incident holds | Separate private R2 evidence bucket, only for justified cases |
-| Published photos | Approved image derivatives in a separate public R2 bucket, served through a custom domain |
-| Abuse prevention | Server-validated Turnstile, authentication, per-user quotas, and rate limits |
-| Infrastructure | OpenTofu in `infra/opentofu/` for Cloudflare resources and settings |
-| Delivery | GitHub Actions deploying trusted changes from `main` through Wrangler |
+| Area                                | Proposed implementation                                                                   |
+| ----------------------------------- | ----------------------------------------------------------------------------------------- |
+| Curated groupset and component data | Versioned JSON in GitHub: manufacturers, groupsets and components, validated in CI        |
+| Catalogue pages and search          | Generated HTML, Tailwind CSS and a static search index                                    |
+| Community API                       | TypeScript Worker for reads, comments, upload authorization, and moderation               |
+| Community records                   | D1 for user references, comments, photo metadata, and moderation state                    |
+| Incoming originals                  | Bounded processing in memory; not retained in R2                                          |
+| Pending photos                      | Sanitised JPEGs in private temporary R2 storage                                           |
+| Incident holds                      | Separate private R2 evidence bucket, only for justified cases                             |
+| Published photos                    | Approved image derivatives in a separate public R2 bucket, served through a custom domain |
+| Abuse prevention                    | Server-validated Turnstile, authentication, per-user quotas, and rate limits              |
+| Infrastructure                      | OpenTofu in `infra/opentofu/` for Cloudflare resources and settings                       |
+| Delivery                            | GitHub Actions deploying trusted changes from `main` through Wrangler                     |
 
 ## Repository layout
 
@@ -209,7 +268,7 @@ Set `SITE_URL` during builds to generate environment-specific canonical URLs and
 
 Infrastructure uses OpenTofu 1.13.9 and Cloudflare provider 5.28.1. CI checks ESLint, documentation, catalogue schemas/relationships, automation tests, OpenTofu formatting/validation/mocked tests, and workflow syntax. See [the infrastructure guide](infra/README.md) for local check commands, private R2 backend setup, environment configuration, and the manual plan/approval/apply workflow. CI also builds the static site, tests generated links and Worker routing, checks the Wrangler bundle, and runs Playwright in desktop and mobile Chromium configurations.
 
-The [local AI checks guide](docs/local-ai-checks.md) describes the Codex post-edit hook: changed code is linted locally, and Terraform edits receive isolated, backend-free OpenTofu validation. Run `npm run check:changed` manually in other AI clients. Conventional Commits remain required for contributors and AI agents; commit subjects and PR titles are not checked in CI.
+The [local AI checks guide](docs/local-ai-checks.md) describes the Codex post-edit hook: Prettier formats changed code, JSON and Markdown using the same configuration and ignores as `npm run format` before ESLint runs on code. Terraform edits receive isolated, backend-free OpenTofu validation. Run `npm run check:changed` manually in other AI clients. Conventional Commits remain required for contributors and AI agents; commit subjects and PR titles are not checked in CI.
 
 ### Browser functionality checks
 
@@ -223,11 +282,11 @@ The CI application jobs use the official Playwright Ubuntu Noble image, pinned b
 
 The suite exercises catalogue browsing, combined search/type/groupset filters, reload and browser Back navigation, model-number links, shared component navigation, difference filtering and accessible cage-code help, 404 recovery, navigation without JavaScript, cache/security headers, external links and theme behaviour including cross-tab changes. Photo/sign-in/report/moderation form tests use explicit local provider/API fixtures; separate integration tests exercise D1/R2 and real local image processing. They do not prove live Google credentials, CSAM enrolment or external inbox monitoring. Comments remain unimplemented.
 
-| Stage | Browser checks |
-| --- | --- |
-| Pull requests and pushes to `main` | Full Playwright suite in the staging matrix job, required by **Application build and tests** |
-| Manual website deployment | Reuses the same CI suite for the selected commit; a browser-test failure blocks environment approval and deployment |
-| Live staging verification | Separate manual **Verify staging HTTPS** smoke workflow checks public HTTP/TLS behaviour; it does not replace the local functionality suite |
+| Stage                              | Browser checks                                                                                                                              |
+| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Pull requests and pushes to `main` | Full Playwright suite in the staging matrix job, required by **Application build and tests**                                                |
+| Manual website deployment          | Reuses the same CI suite for the selected commit; a browser-test failure blocks environment approval and deployment                         |
+| Live staging verification          | Separate manual **Verify staging HTTPS** smoke workflow checks public HTTP/TLS behaviour; it does not replace the local functionality suite |
 
 Browser failures fail CI. On failure, GitHub retains the HTML report, screenshots and Playwright traces for seven days under the `playwright-failures-…` artifact. Locally, use `npx --no-install playwright show-report` to inspect the report. These generated files are ignored by Git; CI tests use local public catalogue fixtures and no deployment credentials.
 
@@ -235,11 +294,11 @@ Browser failures fail CI. On failure, GitHub retains the HTML report, screenshot
 
 Keep OpenTofu alongside the application in `infra/opentofu/` so infrastructure and code changes can be reviewed together.
 
-| Owner | Scope |
-| --- | --- |
-| OpenTofu | D1 databases, R2 buckets and their CORS/lifecycle/public-domain settings, DNS, zone cache/WAF rules supported by the plan/provider, Turnstile widgets, and explicitly assigned route/domain resources |
-| Wrangler + GitHub Actions | Worker definition and code, static assets, runtime bindings/configuration, and application deployment |
-| Database migration tooling | D1 tables, indexes, and schema changes in `db/migrations/` |
+| Owner                      | Scope                                                                                                                                                                                                 |
+| -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| OpenTofu                   | D1 databases, R2 buckets and their CORS/lifecycle/public-domain settings, DNS, zone cache/WAF rules supported by the plan/provider, Turnstile widgets, and explicitly assigned route/domain resources |
+| Wrangler + GitHub Actions  | Worker definition and code, static assets, runtime bindings/configuration, and application deployment                                                                                                 |
+| Database migration tooling | D1 tables, indexes, and schema changes in `db/migrations/`                                                                                                                                            |
 
 Each resource or setting must have one owner. OpenTofu provisions databases and buckets. Wrangler references them as bindings. Private R2 buckets store encrypted OpenTofu state, plans, and snapshots with separate credentials for staging and production. Commit the OpenTofu dependency lock file and non-secret environment inputs. GitHub Actions verifies backend locking and uses GitHub environment approvals for credential-bearing planning jobs and applies. See [the bootstrap guide](infra/README.md#bootstrap-the-state-buckets).
 
@@ -267,13 +326,13 @@ The goal is low ongoing cost, not an unconditional promise of free hosting. Doma
 
 Indicative Cloudflare allowances checked on **7 November 2026**:
 
-| Service | Included free usage |
-| --- | --- |
-| Workers Static Assets | Free, unlimited requests served directly as static assets; platform file limits apply |
-| Workers API | 100,000 requests per day and 10 ms CPU time per invocation |
-| Images Free optimization | 5,000 unique transformations/month; raw-byte Images binding with R2 storage |
-| D1 | 5 million rows read/day, 100,000 rows written/day, 5 GB total storage; 500 MB maximum per database on Free |
-| R2 Standard | 10 GB-month storage, 1 million Class A operations/month, 10 million Class B operations/month; no egress bandwidth fees |
+| Service                  | Included free usage                                                                                                    |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------- |
+| Workers Static Assets    | Free, unlimited requests served directly as static assets; platform file limits apply                                  |
+| Workers API              | 100,000 requests per day and 10 ms CPU time per invocation                                                             |
+| Images Free optimization | 5,000 unique transformations/month; raw-byte Images binding with R2 storage                                            |
+| D1                       | 5 million rows read/day, 100,000 rows written/day, 5 GB total storage; 500 MB maximum per database on Free             |
+| R2 Standard              | 10 GB-month storage, 1 million Class A operations/month, 10 million Class B operations/month; no egress bandwidth fees |
 
 D1 usage counts rows scanned/written, not just API calls. Add indexes and pagination. Pending/approved derivatives and justified evidence holds consume storage; original uploads are not retained. The app caps attempts and active/preserved photo records before transformation. See the [photo limits and pricing](docs/photo-uploads.md#limits-and-cost-controls).
 

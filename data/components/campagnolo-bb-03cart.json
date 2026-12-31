@@ -1,0 +1,27 @@
+{
+  "id": "campagnolo-bb-03cart",
+  "slug": "bb-03cart",
+  "name": "CART 111 bottom bracket — English BC 1.37×24 TPI",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-icarus-8-speed"],
+  "type": "bottom-bracket",
+  "model_number": "BB-03CART",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the manufacturer identifies BB-03CART, English BC 1.37×24 TPI and its 111 mm spindle, but provides no qualified numeric weight in the reviewed group plate.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_4.html",
+      "title": "Original Campagnolo 1992 Off-Road Range, printed November 1991 (11/91), scan 4: BB-03CART: CART 111 bottom bracket — English BC 1.37×24 TPI and explicit group membership; manufacturer brochure preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "interface": "Square taper",
+    "thread": "English BC 1.37×24 TPI",
+    "spindle_length_mm": 111,
+    "bearing_type": "Cartridge assembly with sealed bearings",
+    "spindle_configuration_note": "Symmetric 111 mm spindle, as specified in the original brochure.",
+    "reference_edition": "Campagnolo 1992 Off-Road Range, printed November 1991 (11/91)"
+  }
+}

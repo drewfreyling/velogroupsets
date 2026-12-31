@@ -1,0 +1,37 @@
+{
+  "id": "sram-x5-10-speed-clamp-front-derailleur",
+  "slug": "x5-10-speed-clamp-front-derailleur",
+  "name": "X5 ten-speed clamp-mount front derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x5-10-speed"],
+  "type": "front-derailleur",
+  "model_number": "X5",
+  "weight_g": null,
+  "weight_description": "Not yet qualified: the 2016 manufacturer catalogue gives 179 g for the clamp-mount X5 family but does not identify the weighed clamp diameter or exact front-speed variant. The unqualified figure remains a lead rather than a canonical weight. No available clamp-diameter list is published.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=94",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 94: X5 ten-speed front-derailleur family and unqualified 179 g reference; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=146",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 146: X5 high-/low-clamp family, front-speed and routing options; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.bikeradar.com/news/sram-x5-goes-2x10-for-2012",
+      "title": "BikeRadar, 31 August 2011: X5 ten-speed update announced for late autumn 2011 availability, exact drivetrain list and GXP XR bottom bracket",
+      "retrieved_on": "2026-12-27"
+    }
+  ],
+  "specifications": {
+    "mount": "Clamp",
+    "rear_speeds": 10,
+    "available_front_speeds": [2, 3],
+    "maximum_front_difference_teeth": null,
+    "cable_route": "Dual pull",
+    "front_derailleur_technology": "X-Glide"
+  }
+}

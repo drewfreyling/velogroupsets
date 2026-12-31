@@ -3,9 +3,7 @@
   "slug": "pd-6620-g",
   "name": "Ultegra SL SPD-SL pedals",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-sl-6600"
-  ],
+  "groupset_ids": ["shimano-ultegra-sl-6600"],
   "type": "pedals",
   "model_number": "PD-6620-G",
   "weight_g": 317,
@@ -41,9 +39,7 @@
     "sealed_mechanism": true,
     "cleat_retention_adjustable": true,
     "supplied_cleat_model": "SM-SH11",
-    "optional_cleat_models": [
-      "SM-SH10"
-    ],
+    "optional_cleat_models": ["SM-SH10"],
     "optional_reflector_model": "SM-PD58",
     "body_material": "Aluminum",
     "body_finish": "Polished / clear-coated",

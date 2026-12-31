@@ -10,10 +10,10 @@ The previously cited 2010–2011 table had no weight row. This later source fill
 
 ## STX and STX-RC BCDs
 
-| Existing record | Outer/middle BCD | Inner BCD | Exact manufacturer drawing |
-| --- | ---: | ---: | --- |
-| [FC-MC34-B](../data/components/shimano-fc-mc34-b.json) | 94 mm | 58 mm | [EV-FC-MC34-B-1616, June 1996, page 1](https://si.shimano.com/en/pdfs/ev/FC-MC34-B-1616/EV-FC-MC34-B-1616.pdf#page=1) |
-| [FC-MC36-S](../data/components/shimano-fc-mc36-s.json) | 94 mm | 58 mm | [EV-FC-MC36-S-1615, June 1996, page 1](https://si.shimano.com/en/pdfs/ev/FC-MC36-S-1615/EV-FC-MC36-S-1615.pdf#page=1) |
+| Existing record                                        | Outer/middle BCD | Inner BCD | Exact manufacturer drawing                                                                                            |
+| ------------------------------------------------------ | ---------------: | --------: | --------------------------------------------------------------------------------------------------------------------- |
+| [FC-MC34-B](../data/components/shimano-fc-mc34-b.json) |            94 mm |     58 mm | [EV-FC-MC34-B-1616, June 1996, page 1](https://si.shimano.com/en/pdfs/ev/FC-MC34-B-1616/EV-FC-MC34-B-1616.pdf#page=1) |
+| [FC-MC36-S](../data/components/shimano-fc-mc36-s.json) |            94 mm |     58 mm | [EV-FC-MC36-S-1615, June 1996, page 1](https://si.shimano.com/en/pdfs/ev/FC-MC36-S-1615/EV-FC-MC36-S-1615.pdf#page=1) |
 
 Both original drawings were downloaded from Shimano and visually inspected. Each names the actual suffixed model, illustrates its chain-guard option and explicitly gives both mounting circles. The values use `bolt_circle_diameters_mm: [94, 58]`; they are simultaneous ring-mounting dimensions, not alternative spider options. Existing crank weights remain unknown because the drawings do not establish compliant weighed configurations. Matching BCDs do not establish interchangeability.
 

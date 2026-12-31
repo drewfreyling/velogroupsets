@@ -14,8 +14,8 @@ The introduction on **PDF spread 4 / printed pages 3–4** identifies both one-b
 
 **PDF spread 13 / printed page 22** individually lists the double-chainring **TS200-2L** left shifter at **126 g** and each seven-, eight- or nine-speed right control at **123 g**. These exact sides form the following double-chainring references within the documented Estes two-by range:
 
-| Pair | Configuration | Calculated weight |
-| --- | --- | ---: |
+| Pair                                                                        | Configuration                       |     Calculated weight |
+| --------------------------------------------------------------------------- | ----------------------------------- | --------------------: |
 | [TS200-2L / TS200-7R](../data/components/microshift-ts200-2l-ts200-7r.json) | 2×7 Thumb Tap pair, with indicators | 126 + 123 = **249 g** |
 | [TS200-2L / TS200-8R](../data/components/microshift-ts200-2l-ts200-8r.json) | 2×8 Thumb Tap pair, with indicators | 126 + 123 = **249 g** |
 | [TS200-2L / TS200-9R](../data/components/microshift-ts200-2l-ts200-9r.json) | 2×9 Thumb Tap pair, with indicators | 126 + 123 = **249 g** |
@@ -26,13 +26,13 @@ Each record follows the [manufacturer side-weight rule](weights-guidelines.md#sh
 
 The continuation table on **PDF spread 14 / printed page 23** identifies these exact models:
 
-| Model | Manufacturer configuration | Weight | Documented largest-sprocket range |
-| --- | --- | ---: | --- |
-| [RD-M220M](../data/components/microshift-rd-m220m.json) | 1×, medium cage, 7/8/9-speed | **265 g** | Not given in this row |
-| [RD-M200SS](../data/components/microshift-rd-m200ss.json) | 1×, super-short cage, 7/8/9-speed | **265 g** | Not given in this row |
-| [RD-M200L](../data/components/microshift-rd-m200l.json) | Long cage, 7/8/9-speed | **Unknown: blank weight cell** | **28–32T** |
-| [RD-M220L](../data/components/microshift-rd-m220l.json) | Long cage, 7/8/9-speed | **310 g** | **34–40T** |
-| [CS-H074 12–40T](../data/components/microshift-cs-h074-12-40.json) | Seven-speed cassette, **12/15/18/22/28/34/40T** | **384 g** | Not applicable |
+| Model                                                              | Manufacturer configuration                      |                         Weight | Documented largest-sprocket range |
+| ------------------------------------------------------------------ | ----------------------------------------------- | -----------------------------: | --------------------------------- |
+| [RD-M220M](../data/components/microshift-rd-m220m.json)            | 1×, medium cage, 7/8/9-speed                    |                      **265 g** | Not given in this row             |
+| [RD-M200SS](../data/components/microshift-rd-m200ss.json)          | 1×, super-short cage, 7/8/9-speed               |                      **265 g** | Not given in this row             |
+| [RD-M200L](../data/components/microshift-rd-m200l.json)            | Long cage, 7/8/9-speed                          | **Unknown: blank weight cell** | **28–32T**                        |
+| [RD-M220L](../data/components/microshift-rd-m220l.json)            | Long cage, 7/8/9-speed                          |                      **310 g** | **34–40T**                        |
+| [CS-H074 12–40T](../data/components/microshift-cs-h074-12-40.json) | Seven-speed cassette, **12/15/18/22/28/34/40T** |                      **384 g** | Not applicable                    |
 
 All four rear derailleurs retain explicit sourced-or-null values for the four required limits. The long-cage ranges describe the permitted **largest** sprocket: their upper values populate `maximum_sprocket_teeth`, while the lower values populate the existing `minimum_largest_sprocket_teeth` field. They do not establish a smallest sprocket, total capacity or maximum front-chainring difference. The one-by designation is recorded only for the two rows that explicitly print it; no front-speed count is inferred for the long-cage models.
 

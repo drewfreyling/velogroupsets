@@ -7,11 +7,11 @@ This focused pass adds **eight components, all with qualified manufacturer weigh
 ## Four XTR cage variants and a cassette
 
 | Exact model | Weight | Total capacity | Largest sprocket | Smallest sprocket | Maximum front difference |
-| --- | --- | --- | --- | --- | --- |
-| RD-M981-GS | 179 g | 35T | 36T | 11T | 18T |
-| RD-M981-SGS | 181 g | 41T | 36T | 11T | 18T |
-| RD-M986-GS | 211 g | 35T | 36T | 11T | 18T |
-| RD-M986-SGS | 213 g | 41T | 36T | 11T | 18T |
+| ----------- | ------ | -------------- | ---------------- | ----------------- | ------------------------ |
+| RD-M981-GS  | 179 g  | 35T            | 36T              | 11T               | 18T                      |
+| RD-M981-SGS | 181 g  | 41T            | 36T              | 11T               | 18T                      |
+| RD-M986-GS  | 211 g  | 35T            | 36T              | 11T               | 18T                      |
+| RD-M986-SGS | 213 g  | 41T            | 36T              | 11T               | 18T                      |
 
 The [XTR product page, 20](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2014_Bicycle_Components_usa.pdf#page=20), identifies these ten-speed models and their cage-specific masses and capacities. The [specification table, 196](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2014_Bicycle_Components_usa.pdf#page=196), independently repeats those figures and supplies the sprocket/front-difference limits. Its “Low sprocket Max.” is the largest permitted sprocket; “Top sprocket Min.” is the smallest permitted sprocket. The other endpoints in those two rows are not confused with the required limits.
 
@@ -22,10 +22,10 @@ Page 20 also explicitly assigns **255 g to CS-M980, ten-speed 11–34T**. Its se
 ## Three Deore rear variants
 
 | Exact model | Weight | Total capacity | Largest sprocket | Smallest sprocket | Maximum front difference |
-| --- | --- | --- | --- | --- | --- |
-| RD-M610-SGS | 308 g | 43T | 36T | 11T | 22T |
-| RD-M615-GS | 330 g | 35T | 36T | 11T | 18T |
-| RD-M615-SGS | 339 g | 43T | 36T | 11T | 22T |
+| ----------- | ------ | -------------- | ---------------- | ----------------- | ------------------------ |
+| RD-M610-SGS | 308 g  | 43T            | 36T              | 11T               | 22T                      |
+| RD-M615-GS  | 330 g  | 35T            | 36T              | 11T               | 18T                      |
+| RD-M615-SGS | 339 g  | 43T            | 36T              | 11T               | 22T                      |
 
 The [Deore product page, 51](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2014_Bicycle_Components_usa.pdf#page=51), names both GS/SGS families and prints each mass explicitly. The [table, 197](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2014_Bicycle_Components_usa.pdf#page=197), supplies all four limits and agrees on the weights. All are ten-speed. Membership comes from the named Deore product spread, rather than compatibility alone. Deore M610 inventory grows from three to six components; the existing 299 g RD-M610-GS remains unchanged.
 
@@ -33,14 +33,14 @@ The [Deore product page, 51](https://na.s-tec.shimano.com/s3_assets/filelibrary/
 
 These records retain their selected [2015 weight references](shimano-2015-tss.md). Pages 196 (XT) and 197 (SLX) fill the largest sprocket, smallest sprocket and maximum front difference fields. The already recorded capacities agree with the 2014 table.
 
-| Model | Selected 2015 weight | 2014 table weight | Capacity | Largest / smallest sprocket | Front difference |
-| --- | --- | --- | --- | --- | --- |
-| RD-M781-GS | 234 g | 230 g | 35T | 36T / 11T | 18T |
-| RD-M781-SGS | 238 g | 234 g | 43T | 36T / 11T | 22T |
-| RD-M786-GS | 262 g | 249 g | 35T | 36T / 11T | 18T |
-| RD-M786-SGS | 266 g | 253 g | 43T | 36T / 11T | 22T |
-| RD-M675-GS | 306 g | 306 g | 35T | 36T / 11T | 18T |
-| RD-M675-SGS | 313 g | 311 g | 43T | 36T / 11T | 22T |
+| Model       | Selected 2015 weight | 2014 table weight | Capacity | Largest / smallest sprocket | Front difference |
+| ----------- | -------------------- | ----------------- | -------- | --------------------------- | ---------------- |
+| RD-M781-GS  | 234 g                | 230 g             | 35T      | 36T / 11T                   | 18T              |
+| RD-M781-SGS | 238 g                | 234 g             | 43T      | 36T / 11T                   | 22T              |
+| RD-M786-GS  | 262 g                | 249 g             | 35T      | 36T / 11T                   | 18T              |
+| RD-M786-SGS | 266 g                | 253 g             | 43T      | 36T / 11T                   | 22T              |
+| RD-M675-GS  | 306 g                | 306 g             | 35T      | 36T / 11T                   | 18T              |
+| RD-M675-SGS | 313 g                | 311 g             | 43T      | 36T / 11T                   | 22T              |
 
 The sources document edition differences, not a known cause or a newly established hardware revision. The different figures do not justify duplicate identities or silently replacing the selected masses. Both the weight reference and the separate limit reference are retained in each record.
 

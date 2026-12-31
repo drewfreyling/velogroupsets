@@ -6,12 +6,12 @@ Reviewed on **30 November 2026**. This batch adds **four complete caliper-pair w
 
 The original **SRAM Road Bicycle 2011 Catalogue**, published by distributor Monza Imports, supplies the following complete factory brake-set references:
 
-| Record | Front/rear pair | Catalogue viewer / printed page |
-| --- | ---: | --- |
-| [RB-RED-A1](../data/components/sram-rb-red-a1.json) | 265 g | [17 / 21](https://issuu.com/monzaimports/docs/sram_road_11/17) |
-| [RB-FRC-A1](../data/components/sram-rb-frc-a1.json) | 280 g | [21 / 25](https://issuu.com/monzaimports/docs/sram_road_11/21) |
-| [RB-RIV-A1](../data/components/sram-rb-riv-a1.json) | 287 g | [25 / 29](https://issuu.com/monzaimports/docs/sram_road_11/25) |
-| [RB-APX-A1](../data/components/sram-rb-apx-a1.json) | 308 g | [29 / 33](https://issuu.com/monzaimports/docs/sram_road_11/29) |
+| Record                                              | Front/rear pair | Catalogue viewer / printed page                                |
+| --------------------------------------------------- | --------------: | -------------------------------------------------------------- |
+| [RB-RED-A1](../data/components/sram-rb-red-a1.json) |           265 g | [17 / 21](https://issuu.com/monzaimports/docs/sram_road_11/17) |
+| [RB-FRC-A1](../data/components/sram-rb-frc-a1.json) |           280 g | [21 / 25](https://issuu.com/monzaimports/docs/sram_road_11/21) |
+| [RB-RIV-A1](../data/components/sram-rb-riv-a1.json) |           287 g | [25 / 29](https://issuu.com/monzaimports/docs/sram_road_11/25) |
+| [RB-APX-A1](../data/components/sram-rb-apx-a1.json) |           308 g | [29 / 33](https://issuu.com/monzaimports/docs/sram_road_11/29) |
 
 Each original page was visually inspected using the publication's page images: [RED](https://image.isu.pub/110624023228-b1a1b76f5d0f4628a2ed27836f8c1694/jpg/page_17.jpg), [Force](https://image.isu.pub/110624023228-b1a1b76f5d0f4628a2ed27836f8c1694/jpg/page_21.jpg), [Rival](https://image.isu.pub/110624023228-b1a1b76f5d0f4628a2ed27836f8c1694/jpg/page_25.jpg) and [Apex](https://image.isu.pub/110624023228-b1a1b76f5d0f4628a2ed27836f8c1694/jpg/page_29.jpg). These are manufacturer specification pages in a dealer publication, not distributor descriptions or third-party measurements. Issuu's viewer currently fails direct retrieval here; the original page images remain accessible, and their tables match the previously retrieved catalogue text.
 
@@ -33,10 +33,10 @@ The [original Potenza 11 MY2017 Power-Torque+ technical manual, Rev. 02 / July 2
 
 ## Campagnolo Power-Torque triples
 
-| Record | Published BCD | Documented chainline |
-| --- | ---: | ---: |
-| [FC13-ATB0092](../data/components/campagnolo-fc13-atb0092.json), Athena 11-speed 52/39/30T | 135 mm | 45.6 mm |
-| [FC13-CEB0092](../data/components/campagnolo-fc13-ceb0092.json), Centaur 10-speed 52/39/30T | 135 mm | 45.2 mm |
+| Record                                                                                      | Published BCD | Documented chainline |
+| ------------------------------------------------------------------------------------------- | ------------: | -------------------: |
+| [FC13-ATB0092](../data/components/campagnolo-fc13-atb0092.json), Athena 11-speed 52/39/30T  |        135 mm |              45.6 mm |
+| [FC13-CEB0092](../data/components/campagnolo-fc13-ceb0092.json), Centaur 10-speed 52/39/30T |        135 mm |              45.2 mm |
 
 The original [Power-Torque System Triple Crankset manual, Rev. 01 / February 2014, p. 1](https://www.bikecatalogs.com/download/2950#page=1) has distinct ten- and eleven-speed tables. Both state **135 mm**; neither gives a separate inner-ring diameter. Records therefore use the single sourced `bolt_circle_diameter_mm: 135` plus `bcd_reference_note` stating that the inner-ring BCD is not established by this table. The note is displayed in component details and the comparison table alongside the numerical BCD. No 74 mm value is inferred from a different generation or a secondary transcript. Both records explicitly identify three front speeds.
 

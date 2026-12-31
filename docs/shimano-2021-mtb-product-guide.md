@@ -8,16 +8,16 @@ This pass adds **17 components**, including **11 qualified weight references**, 
 
 The guide's **PDF spread 36 / printed pages 69–70** identifies the front-hub families and reference masses. The [2025–2026 specifications v3.5](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf), dated **15 April 2026**, supplies the exact model columns, dimensions, hole options and weight configurations on PDF pages 66–68 / printed pages 63–65.
 
-| Model | Weight | Axle / O.L.D. | Available spoke holes | Latest specification PDF page |
-| --- | ---: | --- | --- | ---: |
-| HB-M9110 | 132 g | 15 mm E-THRU / 100 mm | 28, 32 | 66 |
-| HB-M9110-B | 137 g | 15 mm E-THRU / 110 mm | 28, 32 | 66 |
-| HB-M9110-BS | 146 g | 15 mm E-THRU / 110 mm | 28 | 66 |
-| HB-M8110 | 142 g | 15 mm E-THRU / 100 mm | 28, 32, 36 | 67 |
-| HB-M8110-B | 147 g | 15 mm E-THRU / 110 mm | 28, 32, 36 | 67 |
-| HB-M8110-BS | 158 g | 15 mm E-THRU / 110 mm | 28 | 67 |
-| HB-M7110 | 142 g | 15 mm E-THRU / 100 mm | 28, 32 | 68 |
-| HB-M7110-B | 147 g | 15 mm E-THRU / 110 mm | 28, 32 | 68 |
+| Model       | Weight | Axle / O.L.D.         | Available spoke holes | Latest specification PDF page |
+| ----------- | -----: | --------------------- | --------------------- | ----------------------------: |
+| HB-M9110    |  132 g | 15 mm E-THRU / 100 mm | 28, 32                |                            66 |
+| HB-M9110-B  |  137 g | 15 mm E-THRU / 110 mm | 28, 32                |                            66 |
+| HB-M9110-BS |  146 g | 15 mm E-THRU / 110 mm | 28                    |                            66 |
+| HB-M8110    |  142 g | 15 mm E-THRU / 100 mm | 28, 32, 36            |                            67 |
+| HB-M8110-B  |  147 g | 15 mm E-THRU / 110 mm | 28, 32, 36            |                            67 |
+| HB-M8110-BS |  158 g | 15 mm E-THRU / 110 mm | 28                    |                            67 |
+| HB-M7110    |  142 g | 15 mm E-THRU / 100 mm | 28, 32                |                            68 |
+| HB-M7110-B  |  147 g | 15 mm E-THRU / 110 mm | 28, 32                |                            68 |
 
 These are manufacturer average weights without quick-release hardware or the rotor lock ring. No skewer weight is subtracted. The mass row does not identify a particular spoke-hole count, so available hole counts are not represented as separate weighed configurations. No additional external-axle exclusion is inferred. All use Center Lock; the BS variants explicitly use straight-pull spokes. Geometry, materials and bearings follow the exact columns. A blank XT sealing row does not become a claimed seal type.
 
@@ -27,11 +27,11 @@ Group membership is separately supported by the [2021 TSS manual](https://na.s-t
 
 The guide's **PDF spread 39 / printed pages 75–76** gives the platform references. The newer handbook's **PDF page 305 / printed page 302** explicitly establishes the pair-weight basis.
 
-| Model and reference | Weight per pair | Platform | Pins per side |
-| --- | ---: | --- | ---: |
-| PD-M8140, SM | 461 g | 100 × 105 mm | 10 |
-| PD-M8140, ML | 505 g | 110 × 115 mm | 10 |
-| PD-M828 | 553 g | Concave platform | 12 |
+| Model and reference | Weight per pair | Platform         | Pins per side |
+| ------------------- | --------------: | ---------------- | ------------: |
+| PD-M8140, SM        |           461 g | 100 × 105 mm     |            10 |
+| PD-M8140, ML        |           505 g | 110 × 115 mm     |            10 |
+| PD-M828             |           553 g | Concave platform |            12 |
 
 Records distinguish platform sizes and document the available pin arrangements without claiming that the mass row specifies the fitted pin length or loose accessories. PD-M8140 has a cartridge axle; PD-M828's newer table does not mark that feature. TSS pages **16 and 45** establish Deore XT and Saint membership respectively.
 
@@ -55,11 +55,11 @@ Ten existing XTR, Deore XT and SLX rear hubs gain their **cup-and-cone angular-c
 
 The newer handbook's **PDF page 14 / printed page 11**, dated **15 April 2026**, lists each side separately: **SL-M9100-R 117 g, SL-M9100-IR 112 g, SL-M9100-L 79 g and SL-M9100-IL 74 g**. The calculated pair records retain both side model codes, both inputs and the method.
 
-| Reference | Older 2019 TSS figure | Selected newer figure |
-| --- | --- | --- |
-| Band-clamp SL-M9100 pair | 79 + 121 = 200 g | 79 + 117 = **196 g** |
-| I-SPEC EV SL-M9100 pair | 74 + 117 = 191 g | 74 + 112 = **186 g** |
-| Single right SL-M9100-IR | 117 g | **112 g** |
+| Reference                | Older 2019 TSS figure | Selected newer figure |
+| ------------------------ | --------------------- | --------------------- |
+| Band-clamp SL-M9100 pair | 79 + 121 = 200 g      | 79 + 117 = **196 g**  |
+| I-SPEC EV SL-M9100 pair  | 74 + 117 = 191 g      | 74 + 112 = **186 g**  |
+| Single right SL-M9100-IR | 117 g                 | **112 g**             |
 
 The old figures, publication and citations remain in each weight description. Guide **spread 14 / printed pages 25–26** also lists the 112 g IR reference; **spread 28 / printed pages 53–54** distinguishes the left-hand mounts. No sides or mount configurations are mixed across editions.
 

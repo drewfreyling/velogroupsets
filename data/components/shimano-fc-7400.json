@@ -3,9 +3,7 @@
   "slug": "fc-7400",
   "name": "Dura-Ace crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7400"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7400"],
   "type": "crankset",
   "model_number": "FC-7400",
   "weight_g": 637,
@@ -34,10 +32,7 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      52,
-      42
-    ],
+    "chainrings_teeth": [52, 42],
     "includes_bottom_bracket": false
   }
 }

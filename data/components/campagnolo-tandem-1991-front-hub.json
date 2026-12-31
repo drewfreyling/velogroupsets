@@ -1,0 +1,29 @@
+{
+  "id": "campagnolo-tandem-1991-front-hub",
+  "slug": "tandem-1991-front-hub",
+  "name": "Tandem 1991 front hub",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-croce-daune-tandem-7-speed", "campagnolo-centaur-tandem-7-speed"],
+  "type": "front-hub",
+  "model_number": "Tandem",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the January 1991 manufacturer tandem inventories illustrate a front hub but provide no numeric weight excluding its quick-release skewer. Front spacing, actual drilling and exact numerical assembly code remain unresolved. Any future canonical weight must exclude the skewer; no hardware mass is estimated.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=12",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 12 / printed p. 11: Tandem 1991 front hub: named range inventory and illustrated assembly; January 1991 configuration, not an inferred later numerical model code; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=13",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 13 / printed p. 12: Tandem 1991 front hub: named range inventory and illustrated assembly; January 1991 configuration, not an inferred later numerical model code; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "configuration_reference_note": "Front hub explicitly illustrated in both tandem group inventories. The tables’ 140 mm width, seven-speed freewheel and 40-hole reference identify the rear hub; no front spacing or drilling is inferred from them. No equivalence to the later HB-00TD assembly is established.",
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)"
+  },
+  "weight_excludes_skewers": true
+}

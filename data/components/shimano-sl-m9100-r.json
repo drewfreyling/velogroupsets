@@ -3,9 +3,7 @@
   "slug": "sl-m9100-r",
   "name": "SL-M9100-R right-hand trigger shifter",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9100"
-  ],
+  "groupset_ids": ["shimano-xtr-m9100"],
   "type": "shifters",
   "model_number": "SL-M9100-R",
   "weight_g": 117,

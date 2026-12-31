@@ -3,9 +3,7 @@
   "slug": "fd-m7020-11-d",
   "name": "SLX direct-mount front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m7000"
-  ],
+  "groupset_ids": ["shimano-slx-m7000"],
   "type": "front-derailleur",
   "model_number": "FD-M7020-11-D",
   "weight_g": 136,

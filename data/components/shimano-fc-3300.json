@@ -3,9 +3,7 @@
   "slug": "fc-3300",
   "name": "Sora crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sora-3300"
-  ],
+  "groupset_ids": ["shimano-sora-3300"],
   "type": "crankset",
   "model_number": "FC-3300",
   "weight_g": null,
@@ -35,16 +33,10 @@
   "specifications": {
     "rear_speeds": 8,
     "front_speeds": 2,
-    "chainrings_teeth": [
-      52,
-      39
-    ],
+    "chainrings_teeth": [52, 39],
     "bolt_circle_diameter_mm": 130,
     "includes_bottom_bracket": false,
-    "available_chainring_combinations": [
-      "52/39T",
-      "50/39T"
-    ],
+    "available_chainring_combinations": ["52/39T", "50/39T"],
     "compatible_chain": "HG"
   }
 }

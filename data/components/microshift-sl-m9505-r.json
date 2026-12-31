@@ -3,9 +3,7 @@
   "slug": "sl-m9505-r",
   "name": "ADVENT X right-hand trigger shifter",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent-x"
-  ],
+  "groupset_ids": ["microshift-advent-x"],
   "type": "shifters",
   "model_number": "SL-M9505-R",
   "weight_g": 119,

@@ -3,9 +3,7 @@
   "slug": "fd-5703-f",
   "name": "105 triple front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5700"
-  ],
+  "groupset_ids": ["shimano-105-5700"],
   "type": "front-derailleur",
   "model_number": "FD-5703-F",
   "weight_g": 114,

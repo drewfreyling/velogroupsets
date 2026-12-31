@@ -3,9 +3,7 @@
   "slug": "fd-m43",
   "name": "Marvo LT front derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-marvo-lt"
-  ],
+  "groupset_ids": ["microshift-marvo-lt"],
   "type": "front-derailleur",
   "model_number": "FD-M43",
   "weight_g": 150,
@@ -46,14 +44,8 @@
     "chainring_capacity_teeth": 22,
     "maximum_chainring_teeth": 44,
     "maximum_front_difference_teeth": 22,
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
-    "available_chainlines_mm": [
-      47.5,
-      50
-    ],
+    "chainstay_angle_range_degrees": [66, 69],
+    "available_chainlines_mm": [47.5, 50],
     "chainline_reference_note": "The 2016–2017 manufacturer table prints 50.0/47.5 mm for this model without assigning one value to a particular frame or crankset configuration."
   }
 }

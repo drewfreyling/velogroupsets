@@ -1,0 +1,28 @@
+{
+  "id": "sram-xg-1080",
+  "slug": "xg-1080",
+  "name": "XG-1080 ten-speed 11–36T cassette",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x0-10-speed"],
+  "type": "cassette",
+  "model_number": "XG-1080",
+  "weight_g": null,
+  "weight_description": "Weight unresolved within the same manufacturer publication: the 2016 X0 range page 93 gives 315 g for XG-1080 at 11–36T, while the cassette table on page 146 gives 239 g at the same ten-speed 11–36T configuration. No documented revision resolves the difference, so neither number becomes the canonical weight.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=93",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 93: X0 inventory: XG-1080 11–36T cassette, conflicting 315 g; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=146",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 146: XG-1080 exact cassette column, ten speeds, 11–36T, conflicting 239 g; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "sprocket_range": "11–36T"
+  }
+}

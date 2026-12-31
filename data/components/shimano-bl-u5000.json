@@ -1,0 +1,37 @@
+{
+  "id": "shimano-bl-u5000",
+  "slug": "bl-u5000",
+  "name": "Metrea flat-bar hydraulic brake-lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-metrea-u5000"],
+  "type": "brake-levers",
+  "model_number": "BL-U5000",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete BL-U5000-L / BL-U5000-R hydraulic lever pair. The 2017–2018 table lists 133 g/pc for each exact flat-bar lever, but the standalone-brake-lever rule requires a published or measured pair figure; the per-piece figure is not doubled. This pair is separate from the H-type BL-U5010-L brake-only lever and ST-U5060 controls.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=197",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 197 / printed p. 194: BL-U5010-L H-bar brake-only lever and BL-U5000-R/L flat-bar hydraulic levers listed per piece; SL-U5000-R/L 2×11 RAPIDFIRE PLUS set explicitly 220 g/pair, not 220 g per side"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=197",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 197 / printed p. 194: BL-U5010-L H-bar brake-only lever and BL-U5000-R/L flat-bar hydraulic levers listed per piece; SL-U5000-R/L 2×11 RAPIDFIRE PLUS set explicitly 220 g/pair, not 220 g per side"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=77",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 77 / printed p. 75: METREA flat-handlebar 2×11 system, SL-U5000 left/right set, BL-U5000, FC-U5000-2 and exact shared equipment"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=78",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 78 / printed p. 76: METREA flat-handlebar 1×11 system, single SL-U5000-R, BL-U5000 pair and FC-U5000-1 with exact shared equipment"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "left_model": "BL-U5000-L",
+    "right_model": "BL-U5000-R",
+    "actuation": "Hydraulic",
+    "brake_compatibility": "Hydraulic disc brake",
+    "fluid_type": "SHIMANO mineral oil"
+  }
+}

@@ -3,9 +3,7 @@
   "slug": "sl-6100",
   "name": "600 down-tube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-original"
-  ],
+  "groupset_ids": ["shimano-600-original"],
   "type": "shifters",
   "model_number": "SL-6100",
   "weight_g": 88,

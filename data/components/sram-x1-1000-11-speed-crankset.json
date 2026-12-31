@@ -1,0 +1,27 @@
+{
+  "id": "sram-x1-1000-11-speed-crankset",
+  "slug": "x1-1000-11-speed-crankset",
+  "name": "X1-1000 single-chainring crankset",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x1-11-speed"],
+  "type": "crankset",
+  "model_number": "X1-1000 X-SYNC",
+  "weight_g": null,
+  "weight_description": "Not yet sourced as a qualified crankset-only weight: the original 2016 manufacturer catalogue lists 745 g for a 24 mm spindle, 175 mm arms and one 32T chainring, but does not explicitly establish bottom-bracket exclusion. The numeric figure is retained here rather than published as a compliant weight or reduced by an assumed BB weight.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=141",
+      "title": "SRAM 2016 original manufacturer catalogue, PDF/printed p. 141: X1-1000 X-SYNC crankset: 745 g at 24 mm spindle, 175 mm and 32T; BB inclusion unqualified; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "rear_speeds": 11,
+    "crank_arm_material": "6000-series forged aluminum",
+    "available_crank_lengths_mm": [170, 175],
+    "available_chainring_combinations": ["30T", "32T", "34T", "36T", "38T"],
+    "spindle_interfaces": ["GXP", "BB30"]
+  }
+}

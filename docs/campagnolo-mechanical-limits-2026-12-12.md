@@ -2,14 +2,14 @@
 
 This review fills **22 existing null specification values across six components**. Every record and specification key is preserved. No fields, models, schemas, weights, groupset memberships or primary technical-document links change; previous citations remain intact.
 
-| Existing assembly | Reference cage | Total capacity | Largest sprocket | Smallest sprocket | Front chainring difference |
-| --- | --- | ---: | ---: | ---: | ---: |
-| [RD15-SR1](../data/components/campagnolo-rd15-sr1.json) | Short | 34T | 29T | 11T | 16T |
-| [RD15-RE1](../data/components/campagnolo-rd15-re1.json) | Short | 34T | 29T | 11T | 16T |
-| [RD15-CH1](../data/components/campagnolo-rd15-ch1.json) | Short | 34T | 29T | 11T | 16T |
-| [RD17-POB1S](../data/components/campagnolo-rd17-pob1s.json) | Short | 34T | 29T | 11T | 16T |
-| [RD17-POB1M](../data/components/campagnolo-rd17-pob1m.json) | Medium | 37T | 32T | 11T | 16T |
-| [RD18-CEB1M](../data/components/campagnolo-rd18-ceb1m.json) | Medium | 37T | 32T | 11T | 16T |
+| Existing assembly                                           | Reference cage | Total capacity | Largest sprocket | Smallest sprocket | Front chainring difference |
+| ----------------------------------------------------------- | -------------- | -------------: | ---------------: | ----------------: | -------------------------: |
+| [RD15-SR1](../data/components/campagnolo-rd15-sr1.json)     | Short          |            34T |              29T |               11T |                        16T |
+| [RD15-RE1](../data/components/campagnolo-rd15-re1.json)     | Short          |            34T |              29T |               11T |                        16T |
+| [RD15-CH1](../data/components/campagnolo-rd15-ch1.json)     | Short          |            34T |              29T |               11T |                        16T |
+| [RD17-POB1S](../data/components/campagnolo-rd17-pob1s.json) | Short          |            34T |              29T |               11T |                        16T |
+| [RD17-POB1M](../data/components/campagnolo-rd17-pob1m.json) | Medium         |            37T |              32T |               11T |                        16T |
+| [RD18-CEB1M](../data/components/campagnolo-rd18-ceb1m.json) | Medium         |            37T |              32T |               11T |                        16T |
 
 The Potenza medium and Centaur records already had their 32T maximum. Only their other three limits are filled. The other four records receive all four limits. The first three records do not receive a new cage field: the reference cage is explained by the source and this review, preserving their existing field sets.
 

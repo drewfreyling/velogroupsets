@@ -4,14 +4,14 @@ Reviewed on **28 November 2026**, after the GitHub Actions pin update. This pass
 
 ## References added
 
-| Component | Position/configuration | Weight | Manufacturer weight reference |
-| --- | --- | ---: | --- |
-| [BR-M601](../data/components/shimano-br-m601-front.json) | Front; pads, bolts and IS adapter | 198 g | [2007 dealer manual, PDF 211; corroborated by 2008 PDF 193](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2007_Trade_Sales_Support_Manual.pdf#page=211) |
-| [BR-M601](../data/components/shimano-br-m601-rear.json) | Rear; pads, bolts and IS adapter | 207 g | [2007 dealer manual, PDF 211; corroborated by 2008 PDF 193](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2007_Trade_Sales_Support_Manual.pdf#page=211) |
-| [BR-M585](../data/components/shimano-br-m585-front.json) | Front; pads, bolts and IS adapter | 183 g | [2007 dealer manual, PDF 211; corroborated by 2008 PDF 193](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2007_Trade_Sales_Support_Manual.pdf#page=211) |
-| [BR-M585](../data/components/shimano-br-m585-rear.json) | Rear; pads, bolts and IS adapter | 188 g | [2007 dealer manual, PDF 211; corroborated by 2008 PDF 193](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2007_Trade_Sales_Support_Manual.pdf#page=211) |
-| [SM-RT75MA](../data/components/shimano-sm-rt75ma-180.json) | 180 mm, six bolts included | 156 g | [2007 dealer manual, PDF 210](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2007_Trade_Sales_Support_Manual.pdf#page=210) |
-| [RD-M952-GS](../data/components/shimano-rd-m952-gs.json) | Nine-speed GS middle cage | 207 g | [2006 dealer manual, PDF 186](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=186) |
+| Component                                                  | Position/configuration            | Weight | Manufacturer weight reference                                                                                                                                                               |
+| ---------------------------------------------------------- | --------------------------------- | -----: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [BR-M601](../data/components/shimano-br-m601-front.json)   | Front; pads, bolts and IS adapter |  198 g | [2007 dealer manual, PDF 211; corroborated by 2008 PDF 193](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2007_Trade_Sales_Support_Manual.pdf#page=211) |
+| [BR-M601](../data/components/shimano-br-m601-rear.json)    | Rear; pads, bolts and IS adapter  |  207 g | [2007 dealer manual, PDF 211; corroborated by 2008 PDF 193](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2007_Trade_Sales_Support_Manual.pdf#page=211) |
+| [BR-M585](../data/components/shimano-br-m585-front.json)   | Front; pads, bolts and IS adapter |  183 g | [2007 dealer manual, PDF 211; corroborated by 2008 PDF 193](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2007_Trade_Sales_Support_Manual.pdf#page=211) |
+| [BR-M585](../data/components/shimano-br-m585-rear.json)    | Rear; pads, bolts and IS adapter  |  188 g | [2007 dealer manual, PDF 211; corroborated by 2008 PDF 193](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2007_Trade_Sales_Support_Manual.pdf#page=211) |
+| [SM-RT75MA](../data/components/shimano-sm-rt75ma-180.json) | 180 mm, six bolts included        |  156 g | [2007 dealer manual, PDF 210](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2007_Trade_Sales_Support_Manual.pdf#page=210)                               |
+| [RD-M952-GS](../data/components/shimano-rd-m952-gs.json)   | Nine-speed GS middle cage         |  207 g | [2006 dealer manual, PDF 186](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2006_Trade_Sales_Support_Manual.pdf#page=186)                               |
 
 ## Caliper assembly boundaries
 
@@ -21,7 +21,7 @@ The exact front/rear exploded views linked on each record establish the complete
 
 The chosen mount describes the **International Standard adapter assembly**. The same caliper body also supports post mounting, but the adapter-inclusive mass is not assigned to a bare post-mount configuration. The weight tables do not select an adapter diameter, so none is inferred from optional service-drawing adapters. Front/rear IDs distinguish the sourced assemblies while retaining the actual manufacturer model numbers **BR-M601** and **BR-M585**; no manufacturer positional suffix is invented.
 
-BR-M535’s 180 g front / 185 g rear values remain outside this pass: its table lists International Standard and post-mount options without selecting adapter inclusion for the weighed reference. A neighboring model’s adapter statement is not transferred.
+BR-M535’s 180 g front / 185 g rear values remained outside this initial pass: its table lists International Standard and post-mount options, and the weighed adapter reference had not been established. The [30 December follow-up](shimano-xt-vbrake-rotor-weights.md#br-m535-mounting-reference) reviews the caliper-weight footnotes across the 2006 and 2008 spreads together with the matching factory drawing, qualifying the front IS-adapter assembly at 180 g. A neighboring model’s adapter statement is not transferred.
 
 ## Rotor identity and hardware
 

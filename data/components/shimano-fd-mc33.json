@@ -3,9 +3,7 @@
   "slug": "fd-mc33",
   "name": "STX RC 7-speed front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-rc"
-  ],
+  "groupset_ids": ["shimano-stx-rc"],
   "type": "front-derailleur",
   "model_number": "FD-MC33",
   "weight_g": null,
@@ -34,14 +32,8 @@
     "maximum_chainring_teeth": 42,
     "minimum_top_middle_difference_teeth": 10,
     "mount": "Clamp",
-    "small_band_range_mm": [
-      28.0,
-      28.6
-    ],
-    "available_chainlines_mm": [
-      47.5,
-      50
-    ],
+    "small_band_range_mm": [28.0, 28.6],
+    "available_chainlines_mm": [47.5, 50],
     "maximum_front_difference_teeth": 22
   }
 }

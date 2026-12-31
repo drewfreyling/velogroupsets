@@ -1,0 +1,33 @@
+{
+  "id": "sram-pc-1091",
+  "slug": "pc-1091",
+  "name": "PC-1091 ten-speed chain",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x0-10-speed", "sram-x01-dh-10-speed"],
+  "type": "chain",
+  "model_number": "PC-1091",
+  "weight_g": 260,
+  "weight_description": "Manufacturer-listed 260 g for the PC-1091 chain at 114 links in both the 2016 X0 range page and ten-speed chain table. PowerLock is identified as the connecting system, but its inclusion in the weighed reference is not specified; no retail-length scaling is applied.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=93",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 93: X0 inventory: PC-1091 chain, 260 g at 114 links; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=146",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 146: PC-1091 ten-speed chain column: 260 g at 114 links; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.bikeradar.com/news/sram-x01-dh-downhill-specific-groupset-first-look",
+      "title": "BikeRadar, 4 March 2014 X01 DH launch: separate seven-/ten-speed branches; ten-speed uses X0 trigger and PC-1091 chain; shared DH crank"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "link_count": 114,
+    "link_type": "PowerLock"
+  }
+}

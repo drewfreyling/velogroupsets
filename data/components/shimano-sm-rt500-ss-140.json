@@ -1,0 +1,39 @@
+{
+  "id": "shimano-sm-rt500-ss-140",
+  "slug": "sm-rt500-ss-140",
+  "name": "Metrea 140 mm Center Lock disc rotor",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-metrea-u5000"],
+  "type": "disc-brake-rotor",
+  "model_number": "SM-RT500-SS",
+  "weight_g": 102.9,
+  "weight_description": "Manufacturer-listed average 102.9 g for one SM-RT500-SS 140 mm Center Lock rotor without its lockring. The exact column in Shimano’s 2017–2018 specifications v2.8, dated 6 February 2018 (PDF p. 204), lists only 140 mm and prints 102.9 g under Average weight (w/o lock ring). The lockring is neither assumed included nor added back; no six-bolt-hardware convention or caliper mass is substituted.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=204",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 204 / printed p. 201: exact SM-RT500-SS Center Lock rotor, 140 mm only, 102.9 g under Average weight (w/o lock ring)"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=204",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 204 / printed p. 201: exact SM-RT500-SS Center Lock rotor, 140 mm only, 102.9 g under Average weight (w/o lock ring)"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=75",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 75 / printed p. 73: METREA H-type handlebar 2×11 system, exact controls, crank, derailleurs, brakes, hubs and shared cassette/chain/BB inventory"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=77",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 77 / printed p. 75: METREA flat-handlebar 2×11 system, SL-U5000 left/right set, BL-U5000, FC-U5000-2 and exact shared equipment"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=78",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 78 / printed p. 76: METREA flat-handlebar 1×11 system, single SL-U5000-R, BL-U5000 pair and FC-U5000-1 with exact shared equipment"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "diameter_mm": 140,
+    "mount": "Center Lock",
+    "includes_mounting_hardware": false
+  }
+}

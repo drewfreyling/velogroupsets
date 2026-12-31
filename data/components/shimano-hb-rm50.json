@@ -3,12 +3,7 @@
   "slug": "hb-rm50",
   "name": "RM50 front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-lt-m320",
-    "shimano-altus-a10",
-    "shimano-altus-a20",
-    "shimano-altus-c10"
-  ],
+  "groupset_ids": ["shimano-exage-lt-m320", "shimano-altus-a10", "shimano-altus-a20", "shimano-altus-c10"],
   "type": "front-hub",
   "model_number": "HB-RM50",
   "weight_g": null,
@@ -41,10 +36,7 @@
     }
   ],
   "specifications": {
-    "available_spoke_holes": [
-      32,
-      36
-    ],
+    "available_spoke_holes": [32, 36],
     "over_locknut_dimension_mm": 100
   },
   "weight_excludes_skewers": true

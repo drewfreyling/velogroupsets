@@ -1,0 +1,27 @@
+{
+  "id": "sram-x5-10-speed",
+  "slug": "x5-10-speed",
+  "name": "X5",
+  "manufacturer_id": "sram",
+  "model_number": "10-speed",
+  "start_year": 2011,
+  "category": "mtb",
+  "sources": [
+    {
+      "url": "https://www.bikeradar.com/news/sram-x5-goes-2x10-for-2012",
+      "title": "BikeRadar, 31 August 2011: X5 ten-speed update announced for late autumn 2011 availability, exact drivetrain list and GXP XR bottom bracket",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=94",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 94: X5 ten-speed range, named drivetrain components and weights; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-27"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=146",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 146: X5 specification table, cassette/chain references and GXP XR weight; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-27"
+    }
+  ],
+  "generation": "Announced in August 2011 for late-autumn 2011 availability, despite the 2012 marketing model year. Pre-Eagle X5 ten-speed mountain-bike generation, distinct from earlier nine-speed versions. Inventory includes later documented service revisions where stated; not every revision is assumed to have existed at launch."
+}

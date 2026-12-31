@@ -1,0 +1,33 @@
+{
+  "id": "trp-tr12-shifter",
+  "slug": "tr12-shifter",
+  "name": "TR12 right-hand shifter",
+  "manufacturer_id": "trp",
+  "groupset_ids": ["trp-tr12"],
+  "type": "shifters",
+  "model_number": "TR12",
+  "weight_g": 120,
+  "weight_description": "Manufacturer-listed 120 g for one complete TR12 right-hand rear-shift control, represented in the manual’s single-chainring 12-speed drivetrain configuration. This is one control, not a fictitious left/right pair; cable/housing inclusion is unspecified.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://tektro.eu/trp/featured_item/tr12/",
+      "title": "Tektro Europe manufacturer TR12 range: exact rear derailleur and one 12-speed control, 282 g derailleur reference and 120 g single shifter",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://tektro.eu/wp-content/uploads/TRP-Schaltung-DH7-TR12-IM_Bedienungsanleitung.pdf",
+      "title": "Original TRP DH7/TR12 installation manual distributed by Tektro Europe: complete controls, derailleur and single-chainring reference diagrams",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 12,
+    "shifting": "Mechanical",
+    "control_type": "Trigger shifter",
+    "reference_configuration": "One right-hand 12-speed control in the documented 1× system."
+  }
+}

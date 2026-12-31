@@ -3,9 +3,7 @@
   "slug": "fd-a416",
   "name": "RSX eight-speed double front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rsx"
-  ],
+  "groupset_ids": ["shimano-rsx"],
   "type": "front-derailleur",
   "model_number": "FD-A416",
   "weight_g": null,
@@ -32,9 +30,6 @@
     "rear_speeds": 8,
     "maximum_front_difference_teeth": null,
     "chainline_mm": 43.5,
-    "available_mount_types": [
-      "Clamp",
-      "Braze-on"
-    ]
+    "available_mount_types": ["Clamp", "Braze-on"]
   }
 }

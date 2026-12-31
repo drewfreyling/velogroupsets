@@ -1,0 +1,37 @@
+{
+  "id": "campagnolo-cs-8sr",
+  "slug": "cs-8sr",
+  "name": "Super Record aluminum eight-speed cassette",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-record-or-8-speed", "campagnolo-icarus-8-speed"],
+  "type": "cassette",
+  "model_number": "CS-8SR",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: CS-8SR is recorded with the explicitly listed eight-sprocket 13–23T combination, not a manufacturer-designated default or a weighed reference. The brochure supplies no numeric weight. Relative weight claims are not converted to an estimated mass.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_3.html",
+      "title": "Original Campagnolo 1992 Off-Road Range, printed November 1991 (11/91), scan 3: CS-8SR: Super Record aluminum eight-speed cassette and explicit group membership; manufacturer brochure preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_5.html",
+      "title": "Original Campagnolo 1992 Off-Road Range, printed November 1991 (11/91), scan 5: CS-8SR: Super Record aluminum eight-speed cassette and explicit group membership; manufacturer brochure preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 8,
+    "sprocket_range": "13–23T",
+    "sprockets_teeth": [13, 14, 15, 16, 17, 19, 21, 23],
+    "material": "Aluminum-alloy sprockets",
+    "available_sprocket_combinations": [
+      "13/14/15/16/17/18/19/21T",
+      "13/14/15/16/17/19/21/23T",
+      "14/15/16/17/18/20/22/24T"
+    ],
+    "freehub_interface": "Campagnolo eight-speed cassette freewheelbody, 1992 range",
+    "reference_edition": "Campagnolo 1992 Off-Road Range, printed November 1991 (11/91)"
+  }
+}

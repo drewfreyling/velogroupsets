@@ -1,0 +1,36 @@
+{
+  "id": "campagnolo-fd-01tpor",
+  "slug": "fd-01tpor",
+  "name": "Record OR fixed-clamp top-pull front derailleur",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-record-or-8-speed", "campagnolo-icarus-8-speed"],
+  "type": "front-derailleur",
+  "model_number": "FD-01TPOR",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: FD-01TPOR is the manufacturer’s fixed 28.6 mm clip-on assembly with top-tube cable routing. The actual clamp dimension identifies this model, not an available-diameter list or a documented weighing; no qualified numeric weight is published.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_2.html",
+      "title": "Original Campagnolo 1992 Off-Road Range, printed November 1991 (11/91), scan 2: FD-01TPOR: Record OR fixed-clamp top-pull front derailleur and explicit group membership; manufacturer brochure preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_4.html",
+      "title": "Original Campagnolo 1992 Off-Road Range, printed November 1991 (11/91), scan 4: FD-01TPOR: Record OR fixed-clamp top-pull front derailleur and explicit group membership; manufacturer brochure preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 8,
+    "mount": "Clamp",
+    "clamp_diameter_mm": 28.6,
+    "capacity_teeth": 16,
+    "maximum_front_difference_teeth": null,
+    "front_derailleur_technology": "Frontal operation parallelogram",
+    "capacity_reference_note": "The source labels capacity as 16T without defining the applicable ring-difference condition. Its CD crank options span 20–24T between outer and inner rings; the separate maximum front-difference limit is therefore retained as unresolved rather than inferred.",
+    "cable_route": "Top pull",
+    "reference_edition": "Campagnolo 1992 Off-Road Range, printed November 1991 (11/91)"
+  }
+}

@@ -3,9 +3,7 @@
   "slug": "st-at20",
   "name": "Altus A20 combined control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-a20"
-  ],
+  "groupset_ids": ["shimano-altus-a20"],
   "type": "shifters",
   "model_number": "ST-AT20",
   "weight_g": null,

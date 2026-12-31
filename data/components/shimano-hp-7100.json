@@ -3,9 +3,7 @@
   "slug": "hp-7100",
   "name": "Dura-Ace road headset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-original"
-  ],
+  "groupset_ids": ["shimano-dura-ace-original"],
   "type": "headset",
   "model_number": "HP-7100",
   "weight_g": null,
@@ -27,9 +25,6 @@
     "headset_type": "Threaded",
     "material": "Chromium bearing steel (main parts)",
     "bearing_type": "Retained balls",
-    "available_thread_standards": [
-      "English",
-      "French"
-    ]
+    "available_thread_standards": ["English", "French"]
   }
 }

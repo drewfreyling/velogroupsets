@@ -3,9 +3,7 @@
   "slug": "st-r7170",
   "name": "105 twelve-speed Di2 hydraulic Dual Control lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-di2-r7100"
-  ],
+  "groupset_ids": ["shimano-105-di2-r7100"],
   "type": "shifters",
   "model_number": "ST-R7170",
   "weight_g": 423,
@@ -47,10 +45,7 @@
     "reach_adjustable": true,
     "brake_lever_material": "Aluminum",
     "bracket_material": "GFRP",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "di2_wired_shifting": false,
     "di2_wireless_shifting": true,
     "etube_firmware_update": true,
@@ -63,14 +58,9 @@
     "battery_specification_per_lever": "CR1632 × 2",
     "brake_actuation": "Hydraulic",
     "brake_fluid": "Shimano mineral oil",
-    "brake_hose_options": [
-      "SM-BH90-J-SSR",
-      "SM-BH90-JK-SSR"
-    ],
+    "brake_hose_options": ["SM-BH90-J-SSR", "SM-BH90-JK-SSR"],
     "hose_joint": "Straight",
-    "recommended_caliper_models": [
-      "BR-R7170"
-    ],
+    "recommended_caliper_models": ["BR-R7170"],
     "funnel_bleeding": true,
     "free_stroke_adjustable": true,
     "left_model": "ST-R7170-L",

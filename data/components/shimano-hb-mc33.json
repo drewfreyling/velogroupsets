@@ -3,9 +3,7 @@
   "slug": "hb-mc33",
   "name": "STX RC front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-stx-rc"
-  ],
+  "groupset_ids": ["shimano-stx-rc"],
   "type": "front-hub",
   "model_number": "HB-MC33",
   "weight_g": null,

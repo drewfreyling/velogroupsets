@@ -3,9 +3,7 @@
   "slug": "pd-mx15",
   "name": "Deore XT reflector pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m700"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m700"],
   "type": "pedals",
   "model_number": "PD-MX15",
   "weight_g": 530,

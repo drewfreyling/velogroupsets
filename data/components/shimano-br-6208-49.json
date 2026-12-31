@@ -3,9 +3,7 @@
   "slug": "br-6208-49",
   "name": "600 EX 49 mm front/rear caliper pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-ex-6207"
-  ],
+  "groupset_ids": ["shimano-600-ex-6207"],
   "type": "brake-calipers",
   "model_number": "BR-6208-49",
   "weight_g": null,

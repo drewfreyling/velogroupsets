@@ -2,11 +2,11 @@
 
 Three omitted ten-speed chains add six documented memberships to existing groupsets, bringing chain coverage to **41 records**. One existing Avanti front-derailleur capacity is filled. All records use existing fields and schemas; earlier identities, memberships, primary documents and positive weights are preserved.
 
-| Complete chain code | Publisher's nominal example | Weight-reference links | Documented groupsets |
-| --- | ---: | ---: | --- |
-| [CN6-REX](../data/components/campagnolo-cn6-rex.json) | 242 g | 108 | Record 10-speed |
-| [CN6-CHX](../data/components/campagnolo-cn6-chx.json) | 255 g | 108 | Chorus 10-speed; Centaur 10-speed |
-| [CN6-VL](../data/components/campagnolo-cn6-vl.json) | 258 g | 108 | Veloce 10-speed; Mirage 10-speed; Xenon 10-speed |
+| Complete chain code                                   | Publisher's nominal example | Weight-reference links | Documented groupsets                             |
+| ----------------------------------------------------- | --------------------------: | ---------------------: | ------------------------------------------------ |
+| [CN6-REX](../data/components/campagnolo-cn6-rex.json) |                       242 g |                    108 | Record 10-speed                                  |
+| [CN6-CHX](../data/components/campagnolo-cn6-chx.json) |                       255 g |                    108 | Chorus 10-speed; Centaur 10-speed                |
+| [CN6-VL](../data/components/campagnolo-cn6-vl.json)   |                       258 g |                    108 | Veloce 10-speed; Mirage 10-speed; Xenon 10-speed |
 
 ## Exact model codes and published weight examples
 
@@ -20,11 +20,11 @@ These are quoted publisher examples, not calculations performed by this project 
 
 The same archive's original **2008SuggestedPricesGroupIT.pdf**, a manufacturer component list effective **1 June 2007**, establishes exact complete codes independently of the weight tables:
 
-| Code | Checked PDF pages |
-| --- | --- |
-| CN6-REX | 1: `catena RECORD Ultra Narrow 10s` |
+| Code    | Checked PDF pages                                  |
+| ------- | -------------------------------------------------- |
+| CN6-REX | 1: `catena RECORD Ultra Narrow 10s`                |
 | CN6-CHX | 3: Chorus; 4: the same exact chain code in Centaur |
-| CN6-VL | 5: Veloce; 6: Veloce Infinite and Mirage; 7: Xenon |
+| CN6-VL  | 5: Veloce; 6: Veloce Infinite and Mirage; 7: Xenon |
 
 The Veloce Infinite listing does not create another groupset or duplicate chain identity. These six memberships are explicit manufacturer inventory entries, not inferred from compatibility. Later **CN11-RE1**, **CN9-CH1** and **CN11-VLX** remain distinct canonical records; similar names or masses do not establish identical models or speed ratings.
 

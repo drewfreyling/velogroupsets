@@ -1,0 +1,27 @@
+{
+  "id": "sram-x9-10-speed-direct-mount-front-derailleur",
+  "slug": "x9-10-speed-direct-mount-front-derailleur",
+  "name": "X9 ten-speed direct-mount front derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x9-10-speed"],
+  "type": "front-derailleur",
+  "model_number": "X9",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the original launch report identifies a direct-mount X9 2×10 front derailleur but supplies no qualified numeric weight. Clamp-mount figures are not transferred to this direct-mount assembly.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikeradar.com/news/sram-x9-and-x0-components-first-look",
+      "title": "BikeRadar, 16 April 2010: original X9 ten-speed introduction, previously unveiled X7 ten-speed, exact X9 component list and shared GXP references",
+      "retrieved_on": "2026-12-27"
+    }
+  ],
+  "specifications": {
+    "mount": "Direct mount",
+    "front_speeds": 2,
+    "rear_speeds": 10,
+    "maximum_front_difference_teeth": null,
+    "mounting_type_detail": "High and low direct-mount versions documented at launch",
+    "front_derailleur_technology": "X-Glide"
+  }
+}

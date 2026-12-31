@@ -1,0 +1,47 @@
+{
+  "id": "sram-x01-dh-7-speed-trigger",
+  "slug": "x01-dh-7-speed-trigger",
+  "name": "X01 DH seven-speed right-hand trigger shifter",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x01-dh-7-speed"],
+  "type": "shifters",
+  "model_number": "X01 DH X-ACTUATION Trigger",
+  "weight_g": 125,
+  "weight_description": "Manufacturer-listed 125 g for one X01 DH seven-speed right-hand trigger in the 2016 catalogue, not a left/right pair. The range page lists a discrete clamp but does not explicitly identify cable inclusion in the weighed reference. The older 4 March 2014 launch report attributed a 91 g claim to SRAM; the dated 2016 manufacturer reference is retained and no exact numeric revision equivalence is assumed.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=71",
+    "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 71: X01 DH original SL-X0-DH-A1 seven-speed trigger family and service parts",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=79",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 79: X01 DH seven-speed trigger: 125 g, includes discrete clamp in listed product configuration; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=141",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 141: X01 DH seven-speed X-Actuation trigger 125 g; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=71",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 71: X01 DH original SL-X0-DH-A1 seven-speed trigger family and service parts",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.bikeradar.com/news/sram-x01-dh-downhill-specific-groupset-first-look",
+      "title": "BikeRadar, 4 March 2014: original X01 DH launch with distinct seven- and ten-speed branches",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 7,
+    "control_type": "Trigger",
+    "cable_pull_ratio": "X-Actuation",
+    "mount": "Discrete clamp"
+  }
+}

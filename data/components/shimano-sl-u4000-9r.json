@@ -1,0 +1,36 @@
+{
+  "id": "shimano-sl-u4000-9r",
+  "slug": "sl-u4000-9r",
+  "name": "CUES right-hand shift control",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-cues-u4000"],
+  "type": "shifters",
+  "model_number": "SL-U4000-9R",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the manufacturer’s SL-U4000-9R weight cell is blank. This reference is one right-hand 9-speed Clamp band control in the documented 1× system; it is not a left/right pair.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=194",
+    "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 194 / printed p. 191: exact SL-U4000-9R control, rear speeds, mounting and model-specific weight cell",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=194",
+      "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 194 / printed p. 191: exact SL-U4000-9R control, rear speeds, mounting and model-specific weight cell",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=94",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 94: CUES U4000 flat-handlebar 1×9 system: SL-U4000-9R, RD-U4000, FC-U4000-1, CS-LG400-9, CN-LG500 and square bottom-bracket option",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 9,
+    "mount": "Clamp band",
+    "shifting": "Mechanical"
+  }
+}

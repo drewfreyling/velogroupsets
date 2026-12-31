@@ -3,9 +3,7 @@
   "slug": "rd-m950-sgs",
   "name": "XTR rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m950"
-  ],
+  "groupset_ids": ["shimano-xtr-m950"],
   "type": "rear-derailleur",
   "model_number": "RD-M950-SGS",
   "weight_g": null,

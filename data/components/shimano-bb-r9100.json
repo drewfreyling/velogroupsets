@@ -3,11 +3,7 @@
   "slug": "bb-r9100",
   "name": "Dura-Ace bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-r9100",
-    "shimano-dura-ace-di2-r9150",
-    "shimano-dura-ace-di2-r9200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-r9100", "shimano-dura-ace-di2-r9150", "shimano-dura-ace-di2-r9200"],
   "type": "bottom-bracket",
   "model_number": "BB-R9100",
   "weight_g": 65,
@@ -42,20 +38,11 @@
   "specifications": {
     "interface": "HOLLOWTECH II",
     "adapter_material": "Aluminum",
-    "available_shell_widths_mm": [
-      68,
-      70
-    ],
+    "available_shell_widths_mm": [68, 70],
     "adapter_finish": "Anodized",
     "bottom_bracket_type": "Threaded external cups",
     "bearing_type": "Small ball bearings",
-    "available_thread_standards": [
-      "BSA",
-      "Italian"
-    ],
-    "assembly_options": [
-      "68 mm shell; BSA",
-      "70 mm shell; Italian"
-    ]
+    "available_thread_standards": ["BSA", "Italian"],
+    "assembly_options": ["68 mm shell; BSA", "70 mm shell; Italian"]
   }
 }

@@ -3,9 +3,7 @@
   "slug": "ep15-ch1c",
   "name": "Chorus eleven-speed Ergopower control pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-chorus-11-speed"],
   "type": "shifters",
   "model_number": "EP15-CH1C",
   "weight_g": 350,

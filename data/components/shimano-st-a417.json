@@ -3,9 +3,7 @@
   "slug": "st-a417",
   "name": "RSX 8-speed Dual Control lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rsx"
-  ],
+  "groupset_ids": ["shimano-rsx"],
   "type": "shifters",
   "model_number": "ST-A417",
   "weight_g": null,

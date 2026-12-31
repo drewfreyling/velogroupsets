@@ -3,9 +3,7 @@
   "slug": "fd-4600-b",
   "name": "Tiagra clamp-mounted double front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4600"
-  ],
+  "groupset_ids": ["shimano-tiagra-4600"],
   "type": "front-derailleur",
   "model_number": "FD-4600-B",
   "weight_g": 105,

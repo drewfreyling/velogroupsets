@@ -1,0 +1,29 @@
+{
+  "id": "sram-xx-10-speed-crankset",
+  "slug": "xx-10-speed-crankset",
+  "name": "XX ten-speed crankset",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-xx-10-speed"],
+  "type": "crankset",
+  "model_number": "XX",
+  "weight_g": null,
+  "weight_description": "Not yet sourced as a qualified crankset-only weight: the 2016 catalogue gives 754 g with a GXP bottom bracket, 24 mm spindle, 175 mm arms and 39/26T rings. It does not identify the exact weighed GXP bearing variant; no ceramic/Team/XR deduction is assumed. Ring combinations remain options on one model record.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=145",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 145: XX crankset configurations and BB-inclusive reference; 120/80 mm BCD; preserved by distributor Propartes",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "available_chainring_combinations": ["39/26T", "42/28T"],
+    "available_crank_lengths_mm": [170, 175],
+    "spindle_interfaces": ["GXP", "BB30"],
+    "crank_arm_material": "Carbon composite",
+    "chainring_material": "Aluminum",
+    "front_speeds": 2,
+    "bolt_circle_diameters_mm": [120, 80]
+  }
+}

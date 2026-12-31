@@ -3,9 +3,7 @@
   "slug": "sl-7402-fcai",
   "name": "Dura-Ace braze-on downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7400"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7400"],
   "type": "shifters",
   "model_number": "SL-7402-FCAI",
   "weight_g": 67,

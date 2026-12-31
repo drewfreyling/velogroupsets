@@ -8,16 +8,16 @@ Existing positive masses, IDs, model numbers and primary technical documents are
 
 ## Eight newly qualified weights
 
-| Model | Weight | PDF / printed page and actual reference |
-| --- | --- | --- |
-| FC-M500 | 756 g | 71 / 68: exact unsuffixed model, 170 mm, 48/38/28T, separately listed bottom bracket |
-| FC-M400 | 763 g | 72 / 69: exact unsuffixed model, 170 mm, 48/38/28T, Biopace SG, separately listed bottom bracket |
-| FC-M300 | 756 g | 73 / 70: exact unsuffixed model, 170 mm, 48/38/28T, Biopace SG, separately listed bottom bracket |
-| BL-M451-A | 340 g per pair | 71 / 68: explicitly paired four-finger brake levers, 22.2 mm clamps |
-| BL-M350-B | 294 g per pair | 72 / 69: explicitly paired four-finger brake levers, 22.2 mm clamps |
-| BL-M250-C | 362 g per pair | 73 / 70: explicitly paired four-finger brake levers, 22.2 mm clamps |
-| SL-M453 | 184 g per pair | 72 / 69: explicit pair, seven-speed controls, 22.2 mm clamps |
-| ST-M050 | 305 g per pair | 72 / 69: explicitly **“4-Finger Type Pair”** |
+| Model     | Weight         | PDF / printed page and actual reference                                                          |
+| --------- | -------------- | ------------------------------------------------------------------------------------------------ |
+| FC-M500   | 756 g          | 71 / 68: exact unsuffixed model, 170 mm, 48/38/28T, separately listed bottom bracket             |
+| FC-M400   | 763 g          | 72 / 69: exact unsuffixed model, 170 mm, 48/38/28T, Biopace SG, separately listed bottom bracket |
+| FC-M300   | 756 g          | 73 / 70: exact unsuffixed model, 170 mm, 48/38/28T, Biopace SG, separately listed bottom bracket |
+| BL-M451-A | 340 g per pair | 71 / 68: explicitly paired four-finger brake levers, 22.2 mm clamps                              |
+| BL-M350-B | 294 g per pair | 72 / 69: explicitly paired four-finger brake levers, 22.2 mm clamps                              |
+| BL-M250-C | 362 g per pair | 73 / 70: explicitly paired four-finger brake levers, 22.2 mm clamps                              |
+| SL-M453   | 184 g per pair | 72 / 69: explicit pair, seven-speed controls, 22.2 mm clamps                                     |
+| ST-M050   | 305 g per pair | 72 / 69: explicitly **“4-Finger Type Pair”**                                                     |
 
 The [1991 400LX table](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1991_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=72) resolves the ST-M050 qualification gap left by the [1992 review](shimano-1992-dealer.md). It prints both the exact model and the four-finger pair basis. No side is doubled, and the mass is not assigned to the three-finger **ST-M050-S**.
 
@@ -29,11 +29,11 @@ The 1991 model cells say **FC-M500, FC-M400 and FC-M300**, while the 1992 cells 
 
 The named tables at [PDF 71 / printed 68](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1991_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=71), [PDF 72 / printed 69](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1991_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=72) and [PDF 73 / printed 70](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1991_Shimano_Bicycle_System_Component_Dealer_Product_Manual.pdf#page=73) establish all three Exage LX ranges in 1991. Their start references and generation notes are revised accordingly; the 1992 citations remain as subsequent evidence.
 
-| Range | Added components | Inventory after this pass |
-| --- | --- | --- |
-| Exage 500LX M500 | FC-M500, BL-M451-A, BR-M454 | 20 |
-| Exage 400LX M400 | FC-M400, BL-M350-B, SL-M453, BR-M351 | 22 |
-| Exage 300LX M300 | FC-M300, BL-M250-C, SL-M300-B, SL-M300-C, BR-M250 | 22 |
+| Range            | Added components                                  | Inventory after this pass |
+| ---------------- | ------------------------------------------------- | ------------------------- |
+| Exage 500LX M500 | FC-M500, BL-M451-A, BR-M454                       | 20                        |
+| Exage 400LX M400 | FC-M400, BL-M350-B, SL-M453, BR-M351              | 22                        |
+| Exage 300LX M300 | FC-M300, BL-M250-C, SL-M300-B, SL-M300-C, BR-M250 | 22                        |
 
 SL-M300-B and SL-M300-C preserve the manufacturer's **Separate type / Unit type** labels and seven-speed indexing. Their records represent complete left/right references with unknown weights; no SL-M453 mass or unprinted front-speed configuration is assigned.
 

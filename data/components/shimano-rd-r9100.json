@@ -3,9 +3,7 @@
   "slug": "rd-r9100",
   "name": "Dura-Ace rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-r9100"
-  ],
+  "groupset_ids": ["shimano-dura-ace-r9100"],
   "type": "rear-derailleur",
   "model_number": "RD-R9100",
   "weight_g": 158,

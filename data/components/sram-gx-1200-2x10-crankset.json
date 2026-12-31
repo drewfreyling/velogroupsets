@@ -1,0 +1,32 @@
+{
+  "id": "sram-gx-1200-2x10-crankset",
+  "slug": "gx-1200-2x10-crankset",
+  "name": "GX-1200 2×10 double crankset",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-gx-2x10"],
+  "type": "crankset",
+  "model_number": "GX-1200 2x10 X-GLIDE",
+  "weight_g": null,
+  "weight_description": "Not yet qualified as a crankset-only weight: the 2016 manufacturer catalogue lists 779 g with a 24 mm spindle, 175 mm arms and 36/22T chainrings, but does not explicitly establish bottom-bracket exclusion. The published assembly figure is retained as a lead, not a canonical crankset weight. Other ring combinations are options of this model; no gearing-only records or assumed bottom-bracket deductions are created.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=86",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 86: GX-1200 2×10 X-GLIDE double crank, distinct from single-chainring X-SYNC; preserved by distributor Propartes"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=144",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 144: GX-1200 double crank: 170/175 mm, GXP/BB30, 34/22T, 36/22T, 38/24T; 779 g at 175 mm/36/22T, bottom-bracket exclusion not explicit; preserved by distributor Propartes"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "rear_speeds": 10,
+    "crank_arm_material": "7000-series aluminum",
+    "chainring_material": "AL-7075-T651",
+    "available_crank_lengths_mm": [170, 175],
+    "available_chainring_combinations": ["34/22T", "36/22T", "38/24T"],
+    "spindle_interfaces": ["GXP", "BB30"],
+    "chainring_profile": "X-GLIDE"
+  }
+}

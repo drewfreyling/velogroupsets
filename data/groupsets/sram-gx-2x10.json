@@ -1,0 +1,24 @@
+{
+  "id": "sram-gx-2x10",
+  "slug": "gx-2x10",
+  "name": "GX",
+  "manufacturer_id": "sram",
+  "model_number": "2×10",
+  "start_year": 2015,
+  "category": "mtb",
+  "generation": "Original double-chainring ten-speed GX branch introduced in April 2015, with dedicated Exact Actuation derailleurs and paired trigger controls. Separate from eleven-speed X-Actuation GX. The 2016 range page explicitly lists PG-1050/PG-1030 cassettes and PC-1051/PC-1031 chains; contradictory model names in its summary table are not used to infer memberships. The introduction year does not imply every 2016 crank option was offered at launch.",
+  "sources": [
+    {
+      "url": "https://www.bikeradar.com/news/sram-gx-groupset-first-look-2",
+      "title": "BikeRadar, 2 April 2015 GX launch: distinct 1×11, 2×11 and 2×10 branches; separate actuation systems, double cranksets and controls"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=86",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 86: GX 2×10 double crank, dedicated derailleurs and paired trigger controls; PG-1050/PG-1030 and PC-1051/PC-1031 inventory; preserved by distributor Propartes"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=144",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 144: GX 2×10 specification table: actuation, Long rear reference, crank options and paired trigger weight; cassette/chain heading errors retained as unresolved source discrepancies; preserved by distributor Propartes"
+    }
+  ]
+}

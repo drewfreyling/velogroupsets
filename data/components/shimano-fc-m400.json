@@ -3,9 +3,7 @@
   "slug": "fc-m400",
   "name": "Exage 400LX triple crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-400lx-m400"
-  ],
+  "groupset_ids": ["shimano-exage-400lx-m400"],
   "type": "crankset",
   "model_number": "FC-M400",
   "weight_g": 763,
@@ -29,21 +27,11 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
-    "chainrings_teeth": [
-      48,
-      38,
-      28
-    ],
+    "available_crank_lengths_mm": [170, 175],
+    "chainrings_teeth": [48, 38, 28],
     "front_speeds": 3,
     "includes_bottom_bracket": false,
     "chainring_profile": "Biopace SG",
-    "bolt_circle_diameters_mm": [
-      110,
-      74
-    ]
+    "bolt_circle_diameters_mm": [110, 74]
   }
 }

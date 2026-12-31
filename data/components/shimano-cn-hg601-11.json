@@ -3,10 +3,7 @@
   "slug": "cn-hg601-11",
   "name": "105 and Deore chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-r7000",
-    "shimano-deore-m5100"
-  ],
+  "groupset_ids": ["shimano-105-r7000", "shimano-deore-m5100", "shimano-metrea-u5000"],
   "type": "chain",
   "model_number": "CN-HG601-11",
   "weight_g": 257,
@@ -31,6 +28,10 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=34",
       "title": "Shimano 2021 Trade Sales Support Manual, PDF page 34: Deore M5100 eleven-speed lineup lists CN-HG601-11",
       "retrieved_on": "2026-12-07"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=77",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 77 / printed p. 75: METREA flat-handlebar 2×11 system, SL-U5000 left/right set, BL-U5000, FC-U5000-2 and exact shared equipment"
     }
   ],
   "specifications": {

@@ -1,5 +1,7 @@
 # Chains
 
+The [25 December 105 5500 review](shimano-105-5500-chain-headset.md) adds the missing **CN-HG72**, explicitly listed in Shimano's 2001 105 lineup at **304 g for 116 links**. Its reference length is retained without conversion to 114 links; joining-pin inclusion remains unspecified.
+
 The [21 December Campagnolo 1999 review](campagnolo-1999-cassette-chain-weights.md#chains) adds CN-19RE and CN-09VL at 300 g and CN-11AV at 330 g, each at the manufacturer’s explicit 114-link reference length. Memberships follow the exact group tables.
 
 Reviewed on **7 December 2026**. `chain` is an additive component type with the UI label **Chains**, ordered after cassettes in the [type schema](../data/schemas/component-type.schema.json). Groupset navigation, catalogue and comparison filters, static pages, search and the generated v1 API/OpenAPI specification use that shared taxonomy. Existing component IDs, types and API paths are preserved.
@@ -12,17 +14,17 @@ Known chain weights require positive integer `specifications.link_count` and `re
 
 Nine chains cover twelve existing Shimano and SRAM groupsets. These are sourced starter inventories; other groupsets and manufacturers still need chain records. A missing entry does not establish that a chain was never offered. Compatibility alone is not evidence of groupset membership, and cross-manufacturer compatibility is not stored as membership.
 
-| Model | Speeds | Weight at 114 links | Documented groupsets |
-| --- | ---: | ---: | --- |
-| CN-M9100 | 12 | 242 g | XTR M9100 |
-| CN-M8100 | 12 | 252 g | Deore XT M8100 |
-| CN-M7100 | 12 | 252 g | SLX M7100 |
-| CN-M6100 | 12 | 252 g | Deore M6100 |
-| CN-HG901-11 | 11 | 247 g | Dura-Ace R9100, XTR M9000 |
-| CN-HG701-11 | 11 | 257 g | Ultegra R8000, Deore XT M8000 |
-| CN-HG601-11 | 11 | 257 g | 105 R7000, Deore M5100 |
-| CN-EAGL-XX1-A1 | 12 | 239 g | SRAM XX1 Eagle |
-| CN-EAGL-GX-A1 | 12 | 244 g | SRAM GX Eagle |
+| Model          | Speeds | Weight at 114 links | Documented groupsets          |
+| -------------- | -----: | ------------------: | ----------------------------- |
+| CN-M9100       |     12 |               242 g | XTR M9100                     |
+| CN-M8100       |     12 |               252 g | Deore XT M8100                |
+| CN-M7100       |     12 |               252 g | SLX M7100                     |
+| CN-M6100       |     12 |               252 g | Deore M6100                   |
+| CN-HG901-11    |     11 |               247 g | Dura-Ace R9100, XTR M9000     |
+| CN-HG701-11    |     11 |               257 g | Ultegra R8000, Deore XT M8000 |
+| CN-HG601-11    |     11 |               257 g | 105 R7000, Deore M5100        |
+| CN-EAGL-XX1-A1 |     12 |               239 g | SRAM XX1 Eagle                |
+| CN-EAGL-GX-A1  |     12 |               244 g | SRAM GX Eagle                 |
 
 Shimano's [2025–2026 specifications v3.5, dated 15 April 2026, PDF page 277 / printed 274](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277) explicitly bases every listed weight on 114 links. The [2021 Original Parts catalogue, PDF page 4](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_ORIGINAL_PARTS_Catalog.pdf#page=4) associates the four twelve-speed chains with their exact series. Its blank CN-M6100 weight is not used; the newer specification table supplies 252 g.
 
@@ -34,14 +36,14 @@ The official SRAM [XX1 Eagle](https://www.sram.com/en/sram/models/cn-eagl-xx1-a1
 
 Six missing Shimano chain models are added using the existing chain record format. That batch brought the catalogue to **15 chain records**, including **13 Shimano models**. No field, type, schema, application or API contract is introduced or changed. All six references use **114 links**; all previous component records are unchanged.
 
-| Model | Speeds | Manufacturer reference weight | Documented groupsets |
-| --- | ---: | ---: | --- |
-| [CN-6701](../data/components/shimano-cn-6701.json) | 10 | 267 g | Ultegra 6700, double |
-| [CN-6600](../data/components/shimano-cn-6600.json) | 10 | 273 g | Ultegra 6600; Ultegra 6700 triple |
-| [CN-HG93](../data/components/shimano-cn-hg93.json) | 9 | 299 g | Deore XT M770; Saint M800 |
-| [CN-HG53](../data/components/shimano-cn-hg53.json) | 9 | 299 g | Sora 3400; Deore M530 |
-| [CN-HG95](../data/components/shimano-cn-hg95.json) | 10 | 273 g | Saint M820; Zee M640 |
-| [CN-HG54](../data/components/shimano-cn-hg54.json) | 10 | 273 g | Deore M4100 |
+| Model                                              | Speeds | Manufacturer reference weight | Documented groupsets              |
+| -------------------------------------------------- | -----: | ----------------------------: | --------------------------------- |
+| [CN-6701](../data/components/shimano-cn-6701.json) |     10 |                         267 g | Ultegra 6700, double              |
+| [CN-6600](../data/components/shimano-cn-6600.json) |     10 |                         273 g | Ultegra 6600; Ultegra 6700 triple |
+| [CN-HG93](../data/components/shimano-cn-hg93.json) |      9 |                         299 g | Deore XT M770; Saint M800         |
+| [CN-HG53](../data/components/shimano-cn-hg53.json) |      9 |                         299 g | Sora 3400; Deore M530             |
+| [CN-HG95](../data/components/shimano-cn-hg95.json) |     10 |                         273 g | Saint M820; Zee M640              |
+| [CN-HG54](../data/components/shimano-cn-hg54.json) |     10 |                         273 g | Deore M4100                       |
 
 The shared [2025–2026 manufacturer specification table, PDF p. 277 / printed p. 274](https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=277) supplies every weight and explicitly labels the reference **114 links**. The model columns and weight row were visually checked. It identifies CN-6701 as the double ten-speed reference and CN-6600 as the triple ten-speed reference. Joining-link inclusion is unspecified; no connector mass is assumed or subtracted.
 
@@ -62,15 +64,15 @@ A field audit checks that every new record uses exactly the same top-level keys 
 
 Seven more missing Shimano chains brought coverage to **22 chain records**, including **20 Shimano models**. They supply twelve manufacturer-documented memberships across nine existing groupsets. All new records reuse exactly the existing chain keys and the existing `rear_speeds` / `link_count` specification keys; previous records, schemas, types, application code and API contracts are unchanged.
 
-| Model | Published speed rating | Weight | Reference links | Documented groupsets |
-| --- | --- | ---: | ---: | --- |
-| [CN-7701](../data/components/shimano-cn-7701.json) | 9 | 304 g | 116 | XTR M970 |
-| [CN-7801](../data/components/shimano-cn-7801.json) | 10 | 280 g | 116 | Dura-Ace 7800 |
-| [CN-5600](../data/components/shimano-cn-5600.json) | 10 | 280 g | 116 | 105 5600; 105 5700 triple |
-| [CN-7901](../data/components/shimano-cn-7901.json) | 10 | 252 g | 114 | Dura-Ace 7900 |
-| [CN-5701](../data/components/shimano-cn-5701.json) | 10 | 267 g | 114 | 105 5700 double |
-| [CN-HG71](../data/components/shimano-cn-hg71.json) | 8 / 7 / 6 | 324 g | 114 | Claris R2000; Altus M310; Acera M360 |
-| [CN-HG40](../data/components/shimano-cn-hg40.json) | 8 / 7 / 6 | 324 g | 114 | Tourney A070; Altus M310; Acera M360 |
+| Model                                              | Published speed rating | Weight | Reference links | Documented groupsets                 |
+| -------------------------------------------------- | ---------------------- | -----: | --------------: | ------------------------------------ |
+| [CN-7701](../data/components/shimano-cn-7701.json) | 9                      |  304 g |             116 | XTR M970                             |
+| [CN-7801](../data/components/shimano-cn-7801.json) | 10                     |  280 g |             116 | Dura-Ace 7800                        |
+| [CN-5600](../data/components/shimano-cn-5600.json) | 10                     |  280 g |             116 | 105 5600; 105 5700 triple            |
+| [CN-7901](../data/components/shimano-cn-7901.json) | 10                     |  252 g |             114 | Dura-Ace 7900                        |
+| [CN-5701](../data/components/shimano-cn-5701.json) | 10                     |  267 g |             114 | 105 5700 double                      |
+| [CN-HG71](../data/components/shimano-cn-hg71.json) | 8 / 7 / 6              |  324 g |             114 | Claris R2000; Altus M310; Acera M360 |
+| [CN-HG40](../data/components/shimano-cn-hg40.json) | 8 / 7 / 6              |  324 g |             114 | Tourney A070; Altus M310; Acera M360 |
 
 ### Exact sources and edition choices
 
@@ -89,12 +91,12 @@ Validation checks the unchanged field sets, all known-weight reference lengths, 
 
 Four missing Campagnolo chain records add ten exact manufacturer-documented memberships across ten existing groupsets. That batch brought chain coverage to **26 records**: 20 Shimano, two SRAM and four Campagnolo. All four new records reuse the existing chain fields, including just `rear_speeds` and `link_count` in specifications. No schemas, fields, types, application code or existing component records change.
 
-| Exact complete-assembly model | Speed rating | Manufacturer's printed example | Reference links | Documented groupsets |
-| --- | ---: | ---: | ---: | --- |
-| [CN11-RE1](../data/components/campagnolo-cn11-re1.json) | 11 | 227 g | 108 | Super Record 11; Super Record EPS 11; Record 11; Record EPS 11 |
-| [CN9-CH1](../data/components/campagnolo-cn9-ch1.json) | 11 | 242 g | 108 | Chorus 11; Chorus EPS 11 |
-| [CN11-VLX](../data/components/campagnolo-cn11-vlx.json) | 10 | 258 g | 108 | Veloce 10; Xenon 10 |
-| [CN17-1114](../data/components/campagnolo-cn17-1114.json) | 11 | 240 g | 108 | Potenza 11; Athena triple 11 |
+| Exact complete-assembly model                             | Speed rating | Manufacturer's printed example | Reference links | Documented groupsets                                           |
+| --------------------------------------------------------- | -----------: | -----------------------------: | --------------: | -------------------------------------------------------------- |
+| [CN11-RE1](../data/components/campagnolo-cn11-re1.json)   |           11 |                          227 g |             108 | Super Record 11; Super Record EPS 11; Record 11; Record EPS 11 |
+| [CN9-CH1](../data/components/campagnolo-cn9-ch1.json)     |           11 |                          242 g |             108 | Chorus 11; Chorus EPS 11                                       |
+| [CN11-VLX](../data/components/campagnolo-cn11-vlx.json)   |           10 |                          258 g |             108 | Veloce 10; Xenon 10                                            |
+| [CN17-1114](../data/components/campagnolo-cn17-1114.json) |           11 |                          240 g |             108 | Potenza 11; Athena triple 11                                   |
 
 ### Published examples, not calculated retail-length weights
 
@@ -112,12 +114,12 @@ The separately reviewed 2022 catalogue gives a Campagnolo 11 reference at **114 
 
 The [original 2017 spare-parts catalogue, part D](https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%202017%20-%20Part%20D.pdf), identifies complete assemblies and their actual group membership:
 
-| Code | Checked PDF pages and rows |
-| --- | --- |
-| CN11-RE1 | 2: Super Record; 5: Super Record EPS; 8: Record; 11: Record EPS; each calls it **RECORD 11s chain** |
-| CN9-CH1 | 13: Chorus; 15: Chorus EPS; each explicitly calls this code **CHORUS 11s chain**, so the digit in its code is not used to infer a nine-speed rating |
-| CN11-VLX | 21/23: Veloce black/silver; 25: Xenon; each identifies **VELOCE 10s chain**; the separately listed CN99-RE09 nine-speed chain is not merged into it |
-| CN17-1114 | 17/19: Potenza black/silver; 25: Athena triple; each identifies **CAMPAGNOLO 11s chain – 114 links** |
+| Code      | Checked PDF pages and rows                                                                                                                          |
+| --------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| CN11-RE1  | 2: Super Record; 5: Super Record EPS; 8: Record; 11: Record EPS; each calls it **RECORD 11s chain**                                                 |
+| CN9-CH1   | 13: Chorus; 15: Chorus EPS; each explicitly calls this code **CHORUS 11s chain**, so the digit in its code is not used to infer a nine-speed rating |
+| CN11-VLX  | 21/23: Veloce black/silver; 25: Xenon; each identifies **VELOCE 10s chain**; the separately listed CN99-RE09 nine-speed chain is not merged into it |
+| CN17-1114 | 17/19: Potenza black/silver; 25: Athena triple; each identifies **CAMPAGNOLO 11s chain – 114 links**                                                |
 
 Each chain has one canonical identity shared across the documented groupsets. Group membership is not inferred from compatibility. The source copies are original English/Italian Campagnolo publications archived by a distributor and an assembly-diagram archive; they are not retailer-authored specifications. Model rows, speed labels, four chain specification rows and all four example footnotes were visually reviewed.
 
@@ -129,15 +131,15 @@ Field audits require the exact existing chain key sets and no modifications to o
 
 Seven chain records add documented memberships to seven existing SRAM road groupsets. Five have manufacturer-listed weights with explicit **114-link references**. Two retain unknown weights because the manufacturer publication contradicts itself. That batch brought coverage to **33 chain records**: 20 Shimano, nine SRAM and four Campagnolo. Only the existing chain fields are used, with `rear_speeds` and `link_count` in specifications; existing component records and all schemas remain unchanged.
 
-| Model designation | Speeds | Weight at 114 links | Documented groupset |
-| --- | ---: | ---: | --- |
-| [RED 22](../data/components/sram-red-22-chain.json) | 11 | 242 g | RED 22 |
-| [PC-1170](../data/components/sram-pc-1170.json) | 11 | 256 g | Force 22 |
-| [PC-1091R](../data/components/sram-pc-1091r.json) | 10 | 251 g | RED 10-speed |
-| [PC-1071](../data/components/sram-pc-1071.json) | 10 | 260 g | Force 10-speed |
-| [PC-1051](../data/components/sram-pc-1051.json) | 10 | 272 g | Rival 10-speed |
-| [PC-1130](../data/components/sram-pc-1130.json) | 11 | Unknown: conflicting figures | Rival 22 |
-| [PC-1031](../data/components/sram-pc-1031.json) | 10 | Unknown: conflicting figures | Apex 10-speed |
+| Model designation                                   | Speeds |          Weight at 114 links | Documented groupset |
+| --------------------------------------------------- | -----: | ---------------------------: | ------------------- |
+| [RED 22](../data/components/sram-red-22-chain.json) |     11 |                        242 g | RED 22              |
+| [PC-1170](../data/components/sram-pc-1170.json)     |     11 |                        256 g | Force 22            |
+| [PC-1091R](../data/components/sram-pc-1091r.json)   |     10 |                        251 g | RED 10-speed        |
+| [PC-1071](../data/components/sram-pc-1071.json)     |     10 |                        260 g | Force 10-speed      |
+| [PC-1051](../data/components/sram-pc-1051.json)     |     10 |                        272 g | Rival 10-speed      |
+| [PC-1130](../data/components/sram-pc-1130.json)     |     11 | Unknown: conflicting figures | Rival 22            |
+| [PC-1031](../data/components/sram-pc-1031.json)     |     10 | Unknown: conflicting figures | Apex 10-speed       |
 
 ### Exact sources and edition choices
 
@@ -164,13 +166,13 @@ Field audits check the exact existing chain key sets and preservation of older c
 
 Five omitted Shimano chains add **ten documented memberships across six existing groupsets**, bringing coverage to **38 chains**: 25 Shimano, nine SRAM and four Campagnolo. Each uses the existing chain record format and only `rear_speeds` / `link_count` in specifications. One existing CN-HG53 description gains an older manufacturer reference; its selected weight and all specifications remain unchanged. No fields, schemas or application code are added.
 
-| Model | Manufacturer average at 114 links | Documented groupsets |
-| --- | ---: | --- |
-| [CN-9000](../data/components/shimano-cn-9000.json) | 243 g | Dura-Ace 9000; Di2 9070 |
-| [CN-6800](../data/components/shimano-cn-6800.json) | 253 g | Ultegra 6800; Di2 6870 |
-| [CN-HG900-11](../data/components/shimano-cn-hg900-11.json) | 247 g | XTR M9000; Dura-Ace 9000; Di2 9070 |
-| [CN-HG700-11](../data/components/shimano-cn-hg700-11.json) | 257 g | Ultegra 6800; Di2 6870 |
-| [CN-HG600-11](../data/components/shimano-cn-hg600-11.json) | 257 g | 105 5800 |
+| Model                                                      | Manufacturer average at 114 links | Documented groupsets               |
+| ---------------------------------------------------------- | --------------------------------: | ---------------------------------- |
+| [CN-9000](../data/components/shimano-cn-9000.json)         |                             243 g | Dura-Ace 9000; Di2 9070            |
+| [CN-6800](../data/components/shimano-cn-6800.json)         |                             253 g | Ultegra 6800; Di2 6870             |
+| [CN-HG900-11](../data/components/shimano-cn-hg900-11.json) |                             247 g | XTR M9000; Dura-Ace 9000; Di2 9070 |
+| [CN-HG700-11](../data/components/shimano-cn-hg700-11.json) |                             257 g | Ultegra 6800; Di2 6870             |
+| [CN-HG600-11](../data/components/shimano-cn-hg600-11.json) |                             257 g | 105 5800                           |
 
 ### Weights and model distinctions
 
@@ -199,14 +201,14 @@ Field audits compare the new records with the existing chain template and confir
 
 Six missing twelve-speed chains add one documented component to each of six existing groupsets, bringing chain coverage to **47 records**. The records use exactly the existing CN-EAGL-GX-A1 template, including only `rear_speeds` and `link_count` in specifications. No fields, types, schemas, application code or older component records change.
 
-| Manufacturer model and source | Existing groupset | Weight | Published reference |
-| --- | --- | ---: | --- |
-| [CN-EAGL-X01-A1](https://www.sram.com/en/sram/models/cn-eagl-x01-a1) | X01 Eagle | 239 g | 114 links; PowerLock inclusion unspecified |
-| [CN-EAGL-NX-A1](https://www.sram.com/en/sram/models/cn-eagl-nx-a1) | NX Eagle | 252 g | 114 links; PowerLock inclusion unspecified |
-| [CN-TTYP-XXSL-A1](https://www.sram.com/en/sram/models/cn-ttyp-xxsl-a1) | XX SL Eagle Transmission | 240 g | Manufacturer engineering estimate at 114 links; PowerLock inclusion unspecified |
-| [CN-TTYP-XX-A1](https://www.sram.com/en/sram/models/cn-ttyp-xx-a1) | XX Eagle Transmission | 247 g | Manufacturer engineering estimate at 114 links; PowerLock inclusion unspecified |
-| [CN-TTYP-X0-A1](https://www.sram.com/en/sram/models/cn-ttyp-x0-a1) | X0 Eagle Transmission | 256 g | Manufacturer engineering estimate at 114 links; PowerLock inclusion unspecified |
-| [CN-TTYP-GX-A1](https://www.sram.com/en/sram/models/cn-ttyp-gx-a1) | GX Eagle Transmission | 285 g | **126 links including PowerLock** |
+| Manufacturer model and source                                          | Existing groupset        | Weight | Published reference                                                             |
+| ---------------------------------------------------------------------- | ------------------------ | -----: | ------------------------------------------------------------------------------- |
+| [CN-EAGL-X01-A1](https://www.sram.com/en/sram/models/cn-eagl-x01-a1)   | X01 Eagle                |  239 g | 114 links; PowerLock inclusion unspecified                                      |
+| [CN-EAGL-NX-A1](https://www.sram.com/en/sram/models/cn-eagl-nx-a1)     | NX Eagle                 |  252 g | 114 links; PowerLock inclusion unspecified                                      |
+| [CN-TTYP-XXSL-A1](https://www.sram.com/en/sram/models/cn-ttyp-xxsl-a1) | XX SL Eagle Transmission |  240 g | Manufacturer engineering estimate at 114 links; PowerLock inclusion unspecified |
+| [CN-TTYP-XX-A1](https://www.sram.com/en/sram/models/cn-ttyp-xx-a1)     | XX Eagle Transmission    |  247 g | Manufacturer engineering estimate at 114 links; PowerLock inclusion unspecified |
+| [CN-TTYP-X0-A1](https://www.sram.com/en/sram/models/cn-ttyp-x0-a1)     | X0 Eagle Transmission    |  256 g | Manufacturer engineering estimate at 114 links; PowerLock inclusion unspecified |
+| [CN-TTYP-GX-A1](https://www.sram.com/en/sram/models/cn-ttyp-gx-a1)     | GX Eagle Transmission    |  285 g | **126 links including PowerLock**                                               |
 
 Each original manufacturer page explicitly identifies its model ID, named Eagle or Eagle Transmission range, twelve-speed compatibility and numerical weight basis. The model name establishes the corresponding range membership; general compatibility does not add memberships to other groupsets or AXS variants. The matching manufacturer specification pages also fill the new records' existing technical-document field.
 

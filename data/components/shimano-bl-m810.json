@@ -1,0 +1,37 @@
+{
+  "id": "shimano-bl-m810",
+  "slug": "bl-m810",
+  "name": "Saint hydraulic brake-lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-saint-m810"],
+  "type": "brake-levers",
+  "model_number": "BL-M810",
+  "weight_g": 266,
+  "weight_description": "Manufacturer-listed 266 g for the complete left/right BL-M810 Saint hydraulic brake-lever pair. The 2009 Trade Sales Support Manual (PDF/printed p. 206) explicitly labels Average Weight (pair), and its upper BL-M810 brake-lever row independently repeats 266 g. The factory drawing identifies the lever/bracket and master-cylinder assemblies. Hose and fluid inclusion are not specified by the weight row. This is the standalone lever-pair reference, separate from the BR-M810 caliper and rotor figures; no hydraulic-system total or doubled single-side figure is substituted. BL-M810 is distinct from the later BL-M8100 model.",
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BL-M810-2831/EV-BL-M810-2831B.pdf",
+      "title": "Shimano EV-BL-M810-2831B: exact BL-M810 complete factory assembly and service parts; internal axle or control components identified independently from weight"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=206",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed p. 206: Saint BL-M810 explicitly 266 g under Average Weight (pair), repeated in the upper brake-lever row; BR-M810 caliper and rotors listed separately"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2010_SPECIFICATION.pdf#page=41",
+      "title": "Shimano 2010 specification archive, dated 11 January 2009, PDF p. 41 / printed p. 79: exact Saint BL-M810 hydraulic brake-lever column, mineral oil and separate BR-M810 caliper reference"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Hydraulic",
+    "brake_compatibility": "Hydraulic disc brake",
+    "fluid_type": "SHIMANO mineral oil",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2009 Trade Sales Support Manual"
+  },
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/BL-M810-2831/EV-BL-M810-2831B.pdf",
+    "title": "Shimano EV-BL-M810-2831B: exact BL-M810 complete factory assembly and service parts; internal axle or control components identified independently from weight"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "shimano-sl-m315-8r",
+  "slug": "sl-m315-8r",
+  "name": "ESSA-compatible right-hand shift control",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-essa-u2000"],
+  "type": "shifters",
+  "model_number": "SL-M315-8R",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the manufacturer’s SL-M315-8R weight cell is blank. This reference is one right-hand 8-speed Clamp band control in the documented 1× system; it is not a left/right pair.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=196",
+    "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 196 / printed p. 193: exact SL-M315-8R control, rear speeds, mounting and model-specific weight cell",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=196",
+      "title": "Shimano 2025–2026 specifications, version 3.5 dated 15 April 2026, PDF p. 196 / printed p. 193: exact SL-M315-8R control, rear speeds, mounting and model-specific weight cell",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=97",
+      "title": "Shimano 2025–2026 line-up, version 3.3 dated 15 April 2026, PDF p. 97: ESSA flat-handlebar 1×8 system: RD-U2000, SL-M315-8R, FC-U2000-1 / FC-U2001-1, CS-HG400-8, CN-HG40 and BB-UN101",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 8,
+    "mount": "Clamp band",
+    "shifting": "Mechanical"
+  }
+}

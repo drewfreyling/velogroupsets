@@ -3,9 +3,7 @@
   "slug": "rd-nx-1-b1",
   "name": "NX Eagle rear derailleur",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-nx-eagle"
-  ],
+  "groupset_ids": ["sram-nx-eagle"],
   "type": "rear-derailleur",
   "model_number": "RD-NX-1-B1",
   "weight_g": 339,

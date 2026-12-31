@@ -1,0 +1,33 @@
+{
+  "id": "shimano-bl-m975a",
+  "slug": "bl-m975a",
+  "name": "XTR revised hydraulic brake-lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-xtr-m970"],
+  "type": "brake-levers",
+  "model_number": "BL-M975A",
+  "weight_g": 194,
+  "weight_description": "Manufacturer-listed 194 g for the complete left/right BL-M975A XTR hydraulic disc-brake lever pair. The 2009 Trade Sales Support Manual (PDF/printed p. 206) explicitly labels this Average Weight (pair), separately from the 442 g ST-M975 controls and the caliper/rotor weights. Shimano labels the matching factory drawing BL-M975-A. Hose and fluid inclusion are unspecified by the weight row. This revised model remains separate from the earlier BL-M975, whose existing 192 g reference is preserved; no individual lever is doubled and no hydraulic-system total is substituted.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/BL-M975-A-2772/EV-BL-M975-A-2772B.pdf",
+    "title": "Shimano EV-BL-M975-A-2772B: exact complete factory model and service assemblies; weight independently established by the 2009 manufacturer table"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/BL-M975-A-2772/EV-BL-M975-A-2772B.pdf",
+      "title": "Shimano EV-BL-M975-A-2772B: exact complete factory model and service assemblies; weight independently established by the 2009 manufacturer table"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=206",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed p. 206: ST-M975 442 g and BL-M975A 194 g explicitly under Average Weight (pair); BR-M975P 221 g F&R and BR-M775 223 g F&R under the caliper with-fixing-bolts heading; levers, calipers, hoses and rotors separately identified"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2009 Trade Sales Support Manual",
+    "actuation": "Hydraulic",
+    "brake_compatibility": "Hydraulic disc brake",
+    "fluid_type": "SHIMANO mineral oil"
+  }
+}

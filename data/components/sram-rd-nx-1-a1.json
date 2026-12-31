@@ -1,0 +1,47 @@
+{
+  "id": "sram-rd-nx-1-a1",
+  "slug": "rd-nx-1-a1",
+  "name": "NX eleven-speed rear derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-nx-11-speed"],
+  "type": "rear-derailleur",
+  "model_number": "RD-NX-1-A1",
+  "weight_g": 322,
+  "weight_description": "Manufacturer-listed 322 g for the original NX 1×11 X-HORIZON rear derailleur, model RD-NX-1-A1, on SRAM’s undated exact-model service specifications: long steel cage and 42T maximum sprocket. This independently confirms the 322 g quoted by the 11 February 2016 launch report. It is a complete eleven-speed mechanical assembly reference, not a twelve-speed NX Eagle weight; no cage or revision transfer or hardware deduction is made.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=13",
+    "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 13: NX eleven-speed RD-NX-1-A1 rear derailleur, distinct from twelve-speed NX Eagle",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/spare-parts/spare-parts-catalog-archive/2020-sram-spare-parts-catalog.pdf#page=13",
+      "title": "SRAM 2020 Spare Parts Catalog Rev J, PDF/printed p. 13: NX eleven-speed RD-NX-1-A1 rear derailleur, distinct from twelve-speed NX Eagle",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.bikeradar.com/news/sram-nx-the-most-affordable-1x11-drivetrain-yet",
+      "title": "BikeRadar, 11 February 2016 NX launch report: original eleven-speed component list, manufacturer-supplied product images and configuration details",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.sram.com/en/service/models/rd-nx-1-a1",
+      "title": "SRAM RD-NX-1-A1 official service specifications: original NX 1×11 X-HORIZON, 322 g, Long steel cage and 42T maximum; undated manufacturer page",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "rear_speeds": 11,
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 42,
+    "minimum_sprocket_teeth": null,
+    "maximum_front_difference_teeth": null,
+    "cage_material": "Steel",
+    "guide_pulley_teeth": 12,
+    "tension_pulley_teeth": 12,
+    "cage": "Long",
+    "weight_reference_cage": "Long",
+    "weight_source_type": "Manufacturer-listed"
+  }
+}

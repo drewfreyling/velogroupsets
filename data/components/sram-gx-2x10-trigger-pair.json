@@ -1,0 +1,30 @@
+{
+  "id": "sram-gx-2x10-trigger-pair",
+  "slug": "gx-2x10-trigger-pair",
+  "name": "GX 2×10 trigger-shifter pair",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-gx-2x10"],
+  "type": "shifters",
+  "model_number": "GX 2x10 EXACT ACTUATION Trigger",
+  "weight_g": 246,
+  "weight_description": "Manufacturer-listed 246 g for the complete GX 2×10 left/right Trigger control set in the original 2016 catalogue. The source explicitly labels this figure per pair. Cable and clamp inclusion is not specified; this is not a doubled single-control figure.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=86",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 86: GX 2x10 EXACT ACTUATION Trigger, 246 g explicitly per pair; preserved by distributor Propartes"
+    },
+    {
+      "url": "https://propartes.com/wp-content/uploads/2021/06/Catalogo-SRAM.pdf#page=144",
+      "title": "Original SRAM 2016 manufacturer catalogue, PDF/printed p. 144: GX 2x10 EXACT ACTUATION Trigger complete 2×10 front/rear set, 246 g per pair; preserved by distributor Propartes"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 2,
+    "rear_speeds": 10,
+    "control_type": "Trigger",
+    "cable_pull_ratio": "Exact Actuation",
+    "weight_source_type": "Manufacturer-listed"
+  }
+}

@@ -3,9 +3,7 @@
   "slug": "rd-m619m",
   "name": "ADVENT original medium-cage non-clutch rear derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-advent"
-  ],
+  "groupset_ids": ["microshift-advent"],
   "type": "rear-derailleur",
   "model_number": "RD-M619M",
   "weight_g": 314,
@@ -28,10 +26,7 @@
     "rear_speeds": 9,
     "total_capacity_teeth": 41,
     "maximum_sprocket_teeth": 46,
-    "maximum_sprocket_range_teeth": [
-      42,
-      46
-    ],
+    "maximum_sprocket_range_teeth": [42, 46],
     "minimum_sprocket_teeth": null,
     "maximum_front_difference_teeth": null,
     "compatibility": "ADVENT only"

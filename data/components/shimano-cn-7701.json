@@ -3,9 +3,7 @@
   "slug": "cn-7701",
   "name": "XTR nine-speed chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m970"
-  ],
+  "groupset_ids": ["shimano-xtr-m970"],
   "type": "chain",
   "model_number": "CN-7701",
   "weight_g": 304,

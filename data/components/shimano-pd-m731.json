@@ -3,9 +3,7 @@
   "slug": "pd-m731",
   "name": "Deore XT II Comp pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m732"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m732"],
   "type": "pedals",
   "model_number": "PD-M731",
   "weight_g": 363,

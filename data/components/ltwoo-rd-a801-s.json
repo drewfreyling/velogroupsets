@@ -3,9 +3,7 @@
   "slug": "rd-a801-s",
   "name": "RD-A801-S rear derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-a3"
-  ],
+  "groupset_ids": ["ltwoo-a3"],
   "type": "rear-derailleur",
   "model_number": "RD-A801-S",
   "weight_g": 313,

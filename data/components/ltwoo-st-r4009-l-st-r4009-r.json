@@ -3,9 +3,7 @@
   "slug": "st-r4009-l-st-r4009-r",
   "name": "ST-R4009-L / ST-R4009-R shifter pair",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-r5"
-  ],
+  "groupset_ids": ["ltwoo-r5"],
   "type": "shifters",
   "model_number": "ST-R4009-L / ST-R4009-R",
   "weight_g": 550,

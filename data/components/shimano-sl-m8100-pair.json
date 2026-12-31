@@ -3,9 +3,7 @@
   "slug": "sl-m8100-pair",
   "name": "M8100 Band clamp shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8100"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8100"],
   "type": "shifters",
   "model_number": "SL-M8100-L / SL-M8100-R",
   "weight_g": 195,

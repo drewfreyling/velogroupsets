@@ -3,9 +3,7 @@
   "slug": "ec-axs-pod-d1-right",
   "name": "AXS Pod rear-shift controller, right-hand configuration",
   "manufacturer_id": "sram",
-  "groupset_ids": [
-    "sram-gx-eagle-transmission"
-  ],
+  "groupset_ids": ["sram-gx-eagle-transmission"],
   "type": "shifters",
   "model_number": "EC-AXS-POD-D1",
   "weight_g": null,

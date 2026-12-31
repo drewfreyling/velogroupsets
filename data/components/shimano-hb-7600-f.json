@@ -3,9 +3,7 @@
   "slug": "hb-7600-f",
   "name": "Dura-Ace track front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-track"
-  ],
+  "groupset_ids": ["shimano-dura-ace-track"],
   "type": "front-hub",
   "model_number": "HB-7600-F",
   "weight_g": 241,
@@ -31,12 +29,7 @@
     "axle_type": "Bolt-on with hub nuts; 1991 hollow-axle reference",
     "flange_type": "Large flange",
     "over_locknut_dimension_mm": 100,
-    "spoke_hole_options": [
-      24,
-      28,
-      32,
-      36
-    ]
+    "spoke_hole_options": [24, 28, 32, 36]
   },
   "weight_excludes_skewers": true
 }

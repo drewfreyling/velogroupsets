@@ -1,0 +1,27 @@
+{
+  "id": "trp-evo-12",
+  "slug": "evo-12",
+  "name": "EVO",
+  "manufacturer_id": "trp",
+  "model_number": "12",
+  "start_year": 2023,
+  "category": "mtb",
+  "generation": "Mechanical twelve-speed MTB EVO system with documented long/medium derailleur options and separate carbon/alloy crank hardware; ring tooth counts do not create separate crank identities.",
+  "sources": [
+    {
+      "url": "https://trpcycling.com/collections/evo-12",
+      "title": "TRP official EVO12 drivetrain collection: controls, derailleurs, cassette, crank options and chain",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0840/7783/8623/files/EVO7-and-EVO12-RD-SL-WEB.pdf?v=1705447579",
+      "title": "TRP EVO7/EVO12 original setup manual: named RD-M9070 and RD-M9050-L/M models, cassette maxima and illustrated single right-hand controls",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://bikerumor.com/trp-evo-mountain-bike-drivetrains-hit-the-trails/",
+      "title": "Contemporary 21 March 2023 introduction explicitly names both EVO7 downhill and EVO12 MTB systems; chronology only",
+      "retrieved_on": "2026-12-26"
+    }
+  ]
+}

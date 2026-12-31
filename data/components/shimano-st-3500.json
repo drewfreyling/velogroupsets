@@ -3,9 +3,7 @@
   "slug": "st-3500",
   "name": "Sora shift/brake control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-sora-3500"
-  ],
+  "groupset_ids": ["shimano-sora-3500"],
   "type": "shifters",
   "model_number": "ST-3500",
   "weight_g": null,
@@ -37,10 +35,7 @@
     "reach_adjustable": true,
     "brake_lever_material": "Aluminum",
     "bracket_material": "GFRP",
-    "handlebar_clamp_diameter_range_mm": [
-      23.8,
-      24.2
-    ],
+    "handlebar_clamp_diameter_range_mm": [23.8, 24.2],
     "front_speeds": 2,
     "brake_actuation": "Cable",
     "brake_system": "New Super SLR",

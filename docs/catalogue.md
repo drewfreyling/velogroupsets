@@ -1,5 +1,103 @@
 # Catalogue and UI foundation
 
+The [Metrea U5000 review](shimano-metrea.md) adds the missing 2016 Shimano Urban Sport range with thirteen new components, eight qualified weights and five shared memberships. Its H-type and flat-bar 1×11 / 2×11 systems use the existing Road category, control-pair/single exception and schema. The eighteen-reference inventory brings the catalogue to 370 groupsets and 3,272 components.
+
+The [XT brake follow-up](shimano-xtr-xt-control-caliper-weights.md#xt-follow-up) adds BL-M775 at the explicitly printed **128 g per lever pair** and BR-M776 at **223 g per front/rear caliper pair**. The banjo-hose caliper variant and source hardware qualifications remain explicit. Two missing models bring the catalogue to 3,259 components; existing data and schemas are preserved.
+
+The [XTR / XT control and caliper review](shimano-xtr-xt-control-caliper-weights.md) adds ST-M975 at 442 g, BL-M975A at 194 g, BR-M975P at 221 g and BR-M775 at 223 g, each an explicitly published complete pair. Distinct model revisions, caliper mounting references and unspecified pad/adapter allowances are preserved. Four missing records bring the catalogue to 3,257 components without schema changes.
+
+The [Dura-Ace Track 7500 audit](dura-ace-7500-audit.md) fills 39 missing crank, bottom-bracket and hub specification entries across four existing records. It confirms the five-record inventory and existing hub weights, and documents the missing SS-7500 fixed sprockets and fork ends that the current component types cannot represent. Weights, identities and schemas are preserved.
+
+The [SX 5 / SX 4 review](sram-sx4-sx5-mtb-ranges.md) adds two missing SRAM MTB ranges with seven sourced component configurations. Both Long rear derailleurs weigh 309 g; SX 4 control-pair sums are 174 g for Half Pipe twist and 260 g for Uni-Lever triggers. Medium-cage and SX 5 control weights stay unknown. The 2005 reference year follows the manufacturer's explicit publication date. Totals become 369 groupsets and 3,253 components without schema changes.
+
+The [Saint / SLX hub review](shimano-saint-slx-hub-weights.md) adds FH-M815 at 367 g and FH-M810 at 355 g with the manufacturer's axle/QR exclusions, plus HB-M810 and HB-M667 at 225 g each without QR. The SLX front weight explicitly excludes its lockring; the Saint front row leaves lockring inclusion unspecified. Four unique model additions bring the catalogue to 367 groupsets and 3,246 components, preserving earlier data and existing schemas.
+
+The [Saint control / XT-XTR hub review](shimano-saint-control-xt-xtr-hub-weights.md) adds HB-M758 at 205 g, HB-M778 at 169 g and HB-M978 at 165 g as skewer-free 15 mm front-hub references, with the two Center Lock weights explicitly excluding lockrings. It also adds the BL-M810 hydraulic lever pair at 266 g. Four unique model additions bring the catalogue to 367 groupsets and 3,242 components; earlier records and schemas are preserved.
+
+The [Deore / SLX brake review](shimano-deore-slx-brake-pair-weights.md) adds BR-M675 at 264 g, BR-M615 at 285 g and BR-M665 at 300 g as explicitly published front/rear caliper pairs, plus BL-M665 at 262 g for the hydraulic lever pair. Source-backed pads, fixing hardware and adapter limits stay explicit. Totals become 367 groupsets and 3,238 components, with all earlier data and schemas preserved.
+
+The [XTR / XT / SLX caliper review](shimano-xtr-xt-slx-caliper-pair-weights.md) adds four missing models with explicit manufacturer F&R weights: BR-M985 at 190 g, BR-M987 at 186 g, BR-M785 at 262 g and BR-M666 at 260 g. Factory pad references distinguish finned and unfinned assemblies; adapter allowances remain explicitly unspecified. All earlier data is preserved, with 367 groupsets and 3,234 components using existing fields.
+
+The [XT V-brake / Deore rotor review](shimano-xt-vbrake-rotor-weights.md) adds BR-M770 at 350 g per pair with its pair basis explicitly inferred, BR-M535 at 180 g for the front IS-adapter assembly, and SM-RT61 at 160 g for the 160 mm rotor including fixing bolts. All earlier data is preserved; totals become 367 groupsets and 3,230 components using existing fields.
+
+The [2005–2006 Shimano brake review](shimano-2005-2006-brake-weights.md) fills BR-M525's 219 g front reference and adds BR-M765 at 353 g per pair and BR-M760 at 502 g per pair. Published pad, bolt and adapter configurations stay explicit, with one record per added model. Totals become 367 groupsets and 3,227 components without schema changes.
+
+The [Shimano cantilever review](shimano-cantilever-pair-weights.md) fills BR-M900 at 340 g and BR-M560 at 360 g, and adds the missing BR-M737 at 364 g. Each is an explicitly published front/rear set with documented factory shoes and fixing hardware. Existing specifications and ambiguous single-wheel figures are preserved; totals become 367 groupsets and 3,225 components using the existing schema.
+
+The [NX controls / RED Yaw review](sram-nx-controls-red-yaw-weights.md) fills the original NX eleven-speed trigger at 142 g and FD-RED-B1 at 74 g braze-on, and adds the missing NX eleven-speed Grip Shift at 144 g. The two single rear controls and separately listed RED chain spotter are qualified explicitly. Existing specifications and unresolved weights are preserved; totals become 367 groupsets and 3,224 components without schema changes.
+
+The [GX double-chainring review](sram-gx-double-ranges.md) adds the missing 2015 GX 2×11 and 2×10 ranges with eight components each. Nine new identities, seven shared existing parts and five qualified weights bring the catalogue to 367 groupsets and 3,223 components. Existing fields and source prefixes are preserved; disputed chain weights and unqualified crank/front-derailleur masses remain unknown. No schema changes are needed.
+
+The [3.0/X01 DH ten-speed review](sram-30-x01-dh-ten-speed.md) adds two missing SRAM ranges with five listed components each. Seven new identities and three sourced shared memberships preserve distinct actuation systems, control versions and existing weights; the standard 3.0 set gains its 162 g catalogue reference under the existing pair rule. Totals become 365 groupsets and 3,214 components without schema changes.
+
+The [X4/X3 MTB review](sram-x4-x3-mtb.md) adds two missing SRAM ranges with five listed components each, nine new identities and seven manufacturer-listed weights. The shared 3.0 front derailleur has one record; X3's unpublished capacities and the unqualified S600 mass remain unknown. The catalogue now contains 363 groupsets and 3,207 components, using the existing schemas.
+
+The [X0 nine-speed chain/cassette review](sram-x0-nine-speed-chain-cassette-weights.md) adds PC-991 HP at 279 g and PC-991 CS at 294 g, both at 114 links, plus PG-990 at 272 g for 11–32T. Original manufacturer inventories establish membership, and dated tables establish the weights. Three new component records bring the total to 3,198; every prior data file and schema is preserved.
+
+The [NX/EX1 service-page review](sram-nx-ex1-service-weights.md) fills the original NX eleven-speed rear derailleur at 322 g, PC-1110 at 259 g for 114 links and XG-899 at 320 g for eight-speed 11–48T. It also adds NX's 42T maximum and two manufacturer technical links while preserving the dated-publication rule and existing schemas.
+
+The [X9/X7 Type 2 weight follow-up](sram-x9-x7-type2-weight-followup.md) fills four existing weights from the original 2013/2014 books: the original X9 medium rear derailleur and trigger pair, plus the X9/X7 Type 2 rear derailleurs. It preserves cage/configuration limits and earlier figures, distinguishes the redesigned triggers and adds two sourced 36T maxima without schema changes.
+
+The [original X7 ten-speed weight review](sram-original-x7-ten-speed-weights.md) fills the 239 g carbon long-cage RD-X7-A1 reference and the 232 g 2×10 trigger pair from the manufacturer's 2011 catalogue. It also adds separate X7/X9 36T sprocket limits and documents unresolved X9 weight figures. Four existing records change, using existing fields and schemas.
+
+The [2010–2011 SRAM weight review](sram-2010-2011-weight-review.md) fills seven missing weights, corrects two earlier-chassis references and withdraws two incorrectly matched older weights. Explicit pair totals, cage-specific X5 figures and same-publication X9/X7 ordering conflicts are documented across 13 existing records. Existing identities, other specifications and schemas are preserved.
+
+The [SRAM nine-speed weight review](sram-nine-speed-weight-references.md) fills five missing weights: four cage-specific X9/X7/X5 rear derailleurs and the X5 trigger pair. The original MY2008 specification book was released in March 2007; exact configurations were checked against the later manual, whose empty weight entries do not replace the older figures. Existing identities, other specifications and schemas are preserved.
+
+The [SRAM nine-speed MTB review](sram-nine-speed-mtb.md) adds X0, X9, X7 and X5 with 16 component references, including nine cage-specific rear derailleurs with all four sourced limits and seven complete control pairs. These are dated 2010 manual references, separate from the later ten-speed generations. The [product-catalogue follow-up](sram-2010-2011-weight-review.md) now qualifies ten weights while retaining unresolved variants. Existing data, fields and schemas are preserved.
+
+The [1991 Campagnolo tandem review](campagnolo-tandem-1991.md) adds the Croce d’Aune road and Centaur MTB tandem ranges, with six new component references, three shared tandem identities and a sourced membership for the existing Bullet pair. Seven-speed threaded-hub references remain separate from later eight-speed cassette equipment; all new weights are unknown. Existing fields and schemas are preserved.
+
+The [Record OR/Icarus review](campagnolo-record-or-icarus.md) adds two eight-speed MTB ranges from the original 1992 Off-Road Range brochure printed in November 1991: 35 component records, eight shared identities and six rear-derailleur models with sourced capacities/sprocket maxima. All new weights remain unknown. Existing fields, schemas and records are preserved.
+
+The [January 1991 Campagnolo MTB review](campagnolo-mtb-1991.md) adds Olympus, Centaur MTB and Euclid with ten component references and one shared Bullet control pair. The cover's 1/91 publication date establishes the recorded reference year; earlier introductions and exact assembly codes remain qualified. All new weights remain unknown, using the existing fields and schemas.
+
+The [27 December X9/X7/X5 review](sram-x9-x7-x5.md) adds three missing SRAM ten-speed MTB ranges, 17 component records and five manufacturer-listed weights. Shared GXP Team and PC-1031 identities and their existing weights are preserved; X7's smaller verified inventory and remaining configuration gaps are documented. No fields or schemas change.
+
+The [XX, X0 and X01 DH follow-up](sram-xx-x0-and-x01-dh.md) adds three earlier SRAM MTB generations, 19 component records and 13 weights. It preserves shared chain identities, records XX/X01 DH BCDs and retains unresolved same-publication weight conflicts as unknowns. Existing fields and schemas are unchanged.
+
+The [SRAM pre-Eagle review](sram-pre-eagle-mtb.md) adds XX1, X01, X1, GX and NX eleven-speed plus EX1 eight-speed: six MTB groupsets, 32 new component records and 19 weights. Shared chains retain one identity and the existing PG-1130 cassette gains NX membership. No fields or schemas change.
+
+The [flat-bar and gravel range review](flatbar-cues-essa-and-ekar-ranges.md) adds CUES U8000/U6000/U4000, original ESSA U2000, Ekar and Ekar GT: six groupsets, 30 new components and 15 sourced or explicitly calculated weights. Ten existing Shimano records gain documented memberships while retaining their identities, weights and specifications. Existing fields and schemas are preserved.
+
+The [26 December 105 5700 hub review](shimano-105-5700-hubs.md) adds HB-5700 and FH-5700 with sourced drilling, spacing, axle, flange and construction details. Their skewer-excluded weights remain unknown. It also confirms HP-5500 is already linked to 105 5500 at 109 g; existing records and schemas are preserved.
+
+The [TRP source review](trp.md) adds TRP as the eighth manufacturer, with seven DH/MTB, e-MTB, road and gravel ranges, 23 component identities and 13 manufacturer-listed weights. VISTAR's physical cassette speeds, shared controls and separate Classified hub ratios use existing fields; earlier catalogue records and schemas are preserved.
+
+The [26 December 105 5500 hub review](shimano-105-5500-hubs.md) adds the missing HB-5500 and HB-5501 front hubs, preserves the distinct HB-5501-A and rear-hub records, and fills FH-5500's spacing and axle details. Existing weights and schemas are unchanged.
+
+The [26 December Shimano range expansion](shimano-wireless-mtb-grx-ranges.md) adds XTR M9200, XT M8200 and Deore M6200 Di2 plus GRX RX610, RX827 and RX717, with 34 components, 21 qualified weights and documented shared parts. The catalogue now contains 325 groupsets and 3,003 components across seven manufacturers; existing fields and schemas are preserved.
+
+The [26 December 1997 Veloce/Avanti Triple weight review](campagnolo-1997-triple-front-weights.md) adds five missing model records at 114, 115, 115, 116 and 131 g, with exact clamp/braze-on references and sourced 22T capacity / 52T largest-chainring limits. Existing records, later model codes and schemas are preserved.
+
+The [26 December original RED control-weight review](sram-original-red-control-weight.md) fills SB-RED-A1 at 280 g for the complete left/right ten-speed DoubleTap set, using the original 2011 manufacturer catalogue and the existing catalogue-set pair rule. The 2008–2011 model identity, later revisions and existing schemas are preserved.
+
+The [26 December XTR/SLX cassette review](shimano-mtb-cassette-construction.md) fills 67 missing chain, freehub, system, material-count, finish, group-code and tooth-sequence entries across eight existing references. Exact CS-M9100-12 model identity, SLX range-dependent material counts, qualified weights and existing schemas are preserved.
+
+The [26 December MTB crank construction review](shimano-mtb-crank-construction.md) fills 108 missing construction, material, finish, recommended-bottom-bracket and guard entries across eighteen existing XTR, XT, SLX and Deore records. Exact composite-ring materials, two-piece versus HOLLOWTECH II construction, known/null weights and existing schemas are preserved.
+
+The [26 December Claris and shared road bottom-bracket review](shimano-claris-bottom-brackets.md) fills six memberships across three existing bottom brackets and the Claris R2000, Sora R3000 and Tiagra 4700 ranges. Shimano's dated line-up charts identify the original BB-RS500 options and newer BB-RS501 alternative; existing identities, weights, specifications and schemas are preserved.
+
+The [26 December 105/Tiagra/Sora/Claris crank review](shimano-road-crank-construction-followup.md) fills 58 missing construction, material, finish, recommended-bottom-bracket and guard entries across ten existing records, and adds FC-4700's 48/34T option. Qualified ring materials, triple BCDs, known/null weights, FC-R3030's unresolved chainline and existing schemas are preserved.
+
+The [26 December road-crank construction review](shimano-road-crank-construction.md) fills 60 missing construction, material, finish, recommended-bottom-bracket and guard entries across ten existing records. Conditional outer-ring materials, full BB model codes, 170 mm 50/34T weights and existing schemas are preserved.
+
+The [26 December XTR/XT/SLX/Deore front-derailleur review](shimano-modern-mtb-front-details.md) fills 52 missing minimum-large-chainring, guide/bracket-material, chain, angle, routing and top-to-middle-difference entries across thirteen existing records. Exact XTR materials, FD-M7025-11-L's down-pull routing, weights, mounts and existing schemas are preserved.
+
+The [26 December XT/SLX front-derailleur review](shimano-xt-slx-front-details.md) fills 52 missing chain, chainstay-angle, minimum-large-chainring, guide/bracket-material, routing, action and top-to-middle-difference entries across ten existing records. FD-M772A's distinct angle range, qualified routing, weights, actual mounts and existing schemas are preserved.
+
+The [25 December Deore/SLX/Saint rear-derailleur review](shimano-deore-slx-saint-rear-details.md) fills 68 missing chain, minimum-largest-sprocket, cage/bracket-material, pulley and construction entries across ten existing records. It corrects RD-M5120-SGS's conditional 46T note to include 1×11, preserving all weights, Saint's mode-dependent unknowns and the existing schemas.
+
+The [25 December MTB rear-derailleur review](shimano-mtb-rear-details-and-weight-editions.md) fills 56 missing chain, minimum-largest-sprocket, cage-material, pulley, construction and front-speed entries across eleven existing records. It selects newer dated RD-M8120-SGS 287 g, RD-M7100-SGS 313 g and RD-M7120-SGS 307 g figures, preserving older values, conditional limits and schemas.
+
+The [25 December road Di2 front-derailleur review](shimano-road-di2-front-details.md) fills 42 missing chain, swing, chainstay-angle, minimum-large-chainring, guide/bracket-material and firmware entries across six existing records. Exact model limits, weights, identities and schemas are preserved.
+
+The [25 December mechanical road front-derailleur review](shimano-mechanical-road-front-details.md) fills 51 missing chain, swing, chainstay-angle, minimum-large-chainring, guide-material and adjuster entries across ten existing records. Exact Dura-Ace material differences, unknowns, weights, identities and schemas are preserved.
+
+The [25 December 105 5500 inventory review](shimano-105-5500-chain-headset.md) adds CN-HG72 at 304 g for 116 links and HP-5500 at 109 g, and corroborates the existing CS-HG70-9 cassette with an official dealer table. The 1998 introduction year, existing models, weights and schemas are preserved.
+
+The [25 December road rear-derailleur follow-up](shimano-road-rear-specifications-followup.md) fills 49 missing chain, construction, adjuster, cage-material, pulley and lower-largest-sprocket entries across seven existing records. RD-5701-GS's double/triple conditions, known/null weights, identities and schemas are preserved.
+
 The [25 December mechanical road rear-derailleur review](shimano-mechanical-road-rear-details.md) fills 79 missing chain, construction, adjuster, cage-material, pulley and lower-largest-sprocket entries across eleven existing records. RD-4700-GS's conditional double/triple limits, known/null weights, identities and schemas are preserved.
 
 The [25 December road/GRX Di2 rear-derailleur review](shimano-road-gravel-di2-rear-details.md) fills 86 missing construction, material, pulley, connectivity, firmware and lower-largest-sprocket entries across nine existing models. Exact cage-material and bearing distinctions, weights, identities and schemas are preserved.
@@ -318,25 +416,25 @@ The [road and gravel crankset follow-up](shimano-road-crankset-geometry.md) fill
 
 The ordered [component-type schema](../data/schemas/component-type.schema.json) is the single source for valid IDs and UI labels. Its `oneOf` entries provide `const` and `title`; the catalogue schema references it directly.
 
-| Stable type ID | UI label |
-| --- | --- |
-| `crankset` | Crankset |
-| `bottom-bracket` | Bottom Bracket |
-| `front-derailleur` | Front Derailleur |
-| `rear-derailleur` | Rear Derailleur |
-| `shifters` | Shifters |
-| `brake-levers` | Brake Levers |
-| `brake-calipers` | Brake Calipers |
+| Stable type ID       | UI label            |
+| -------------------- | ------------------- |
+| `crankset`           | Crankset            |
+| `bottom-bracket`     | Bottom Bracket      |
+| `front-derailleur`   | Front Derailleur    |
+| `rear-derailleur`    | Rear Derailleur     |
+| `shifters`           | Shifters            |
+| `brake-levers`       | Brake Levers        |
+| `brake-calipers`     | Brake Calipers      |
 | `disc-brake-caliper` | Disc Brake Calipers |
-| `disc-brake-rotor` | Disc Brake Rotors |
-| `disc-brake-system` | Disc Brake Systems |
-| `cassette` | Cassettes |
-| `chain` | Chains |
-| `headset` | Headset |
-| `seatpost` | Seatpost |
-| `pedals` | Pedals |
-| `front-hub` | Front Hub |
-| `rear-hub` | Rear Hub |
+| `disc-brake-rotor`   | Disc Brake Rotors   |
+| `disc-brake-system`  | Disc Brake Systems  |
+| `cassette`           | Cassettes           |
+| `chain`              | Chains              |
+| `headset`            | Headset             |
+| `seatpost`           | Seatpost            |
+| `pedals`             | Pedals              |
+| `front-hub`          | Front Hub           |
+| `rear-hub`           | Rear Hub            |
 
 These are the supported categories. A groupset need not contain every category, and membership must be sourced rather than inferred. In the UI, a missing category means **not yet catalogued**, not proof that the manufacturer never offered it. Additional categories can be added through a schema/documentation change without renaming existing IDs.
 
@@ -360,7 +458,7 @@ Manufacturer, saved as `data/manufacturers/example-maker.json`:
   "slug": "example-maker",
   "name": "Example Manufacturer",
   "website_url": "https://example.com/",
-  "sources": [{"url": "https://example.com/catalogue", "title": "Example catalogue"}]
+  "sources": [{ "url": "https://example.com/catalogue", "title": "Example catalogue" }]
 }
 ```
 
@@ -376,7 +474,7 @@ Groupset, saved as `data/groupsets/example-group.json`:
   "model_number": "ER-100",
   "start_year": 2000,
   "category": "road",
-  "sources": [{"url": "https://example.com/catalogue", "title": "Example catalogue"}]
+  "sources": [{ "url": "https://example.com/catalogue", "title": "Example catalogue" }]
 }
 ```
 
@@ -393,9 +491,16 @@ Component, saved as `data/components/example-crankset.json`:
   "model_number": "EC-100",
   "weight_g": 500,
   "weight_description": "170 mm crank arms, 50/34T chainrings; excludes bottom bracket",
-  "technical_document": {"url": "https://docs.example.com/specification.pdf", "title": "Example manufacturer technical specification"},
-  "specifications": {"crank_length_mm": 170, "chainrings_teeth": [50, 34], "includes_bottom_bracket": false},
-  "sources": [{"url": "https://example.com/catalogue", "title": "Example catalogue"}]
+  "technical_document": {
+    "url": "https://docs.example.com/specification.pdf",
+    "title": "Example manufacturer technical specification"
+  },
+  "specifications": {
+    "crank_length_mm": 170,
+    "chainrings_teeth": [50, 34],
+    "includes_bottom_bracket": false
+  },
+  "sources": [{ "url": "https://example.com/catalogue", "title": "Example catalogue" }]
 }
 ```
 
@@ -418,24 +523,24 @@ The [catalogue schema](../data/schemas/catalogue.schema.json) validates an aggre
 
 ## Historical Shimano Exage 500EX
 
-The road groupset is **Exage 500EX, A500 series**, distinct from the Exage 500LX mountain-bike group. Its record starts in **1989**, the first documented appearance in the evidence cited here: Shimano's *Dealers’ 1990 Product Manual*, published in August 1989. The cover's 1990 model year is not used as an inferred release date. This establishes a documented listing, not an exact retail launch date.
+The road groupset is **Exage 500EX, A500 series**, distinct from the Exage 500LX mountain-bike group. Its record starts in **1989**, the first documented appearance in the evidence cited here: Shimano's _Dealers’ 1990 Product Manual_, published in August 1989. The cover's 1990 model year is not used as an inferred release date. This establishes a documented listing, not an exact retail launch date.
 
 Original Shimano material is preserved by Disraeli Gears: [page 30 introduces the group](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_30.html), [page 31 shows the group](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_31.html), and [page 32 lists its components, configurations and weights](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_32.html). These are manufacturer documents hosted by an independent archive. Component `sources` cite that specification page; each `technical_document` separately links to the relevant original exploded drawing on Shimano's own service site. Exploded drawings identify parts and variants; the dealer manual supplies the manufacturer-listed weights. The front hub instead uses a contributor-reported weight, cited in its component record.
 
-| Component | Model | Weight and basis |
-| --- | --- | --- |
-| Crankset | FC-A500 | 720 g; 170 mm, 52/42T Biopace; bottom bracket separate |
-| Bottom bracket | BB-A450 | 333 g; set with 113 mm spindle; weight's thread variant unspecified |
-| Front derailleur | FD-A500-B | 115 g; band-on, 28.0–28.6 mm |
-| Rear derailleur | RD-A500 | 279 g; SS short cage, double-chainset version, 28T total capacity |
-| Shifters | SL-A500-FCAI | 76 g; seven-speed braze-on downtube lever set, M5 Italian-type bosses |
-| Brake calipers | BR-A500-49 / BR-A500-57 | 326 g per complete 49-type front/rear pair; 57-type weight unknown |
-| Brake levers | BL-A500 | 258 g; pair of aero levers for 23.8–24.2 mm handlebars |
-| Cassette | CS-HG50 | 268 g; seven-speed I group, 13–23T sprockets and spacers |
-| Headset | HP-R500 | 121 g; 22/11.5 mm upper/lower cones; weight's thread variant unspecified |
-| Pedals | PD-A550 | 407 g; pair including size L toe clips |
-| Front hub | HB-RM50-F | 139 g; contributor measurement, 36-hole hub without skewer |
-| Rear hub | FH-HG50 | Not yet sourced; weight without skewer required |
+| Component        | Model                   | Weight and basis                                                         |
+| ---------------- | ----------------------- | ------------------------------------------------------------------------ |
+| Crankset         | FC-A500                 | 720 g; 170 mm, 52/42T Biopace; bottom bracket separate                   |
+| Bottom bracket   | BB-A450                 | 333 g; set with 113 mm spindle; weight's thread variant unspecified      |
+| Front derailleur | FD-A500-B               | 115 g; band-on, 28.0–28.6 mm                                             |
+| Rear derailleur  | RD-A500                 | 279 g; SS short cage, double-chainset version, 28T total capacity        |
+| Shifters         | SL-A500-FCAI            | 76 g; seven-speed braze-on downtube lever set, M5 Italian-type bosses    |
+| Brake calipers   | BR-A500-49 / BR-A500-57 | 326 g per complete 49-type front/rear pair; 57-type weight unknown       |
+| Brake levers     | BL-A500                 | 258 g; pair of aero levers for 23.8–24.2 mm handlebars                   |
+| Cassette         | CS-HG50                 | 268 g; seven-speed I group, 13–23T sprockets and spacers                 |
+| Headset          | HP-R500                 | 121 g; 22/11.5 mm upper/lower cones; weight's thread variant unspecified |
+| Pedals           | PD-A550                 | 407 g; pair including size L toe clips                                   |
+| Front hub        | HB-RM50-F               | 139 g; contributor measurement, 36-hole hub without skewer               |
+| Rear hub         | FH-HG50                 | Not yet sourced; weight without skewer required                          |
 
 Known weights other than the contributor-measured front hub are manufacturer-listed references, not new measurements or claims about every available option. The rear hub and 57-type brake pair retain unknown weights. BB-A450, CS-HG50, HP-R500 and PD-A550 retain their own component identities; membership is documented by the group specification table, even where a service drawing labels a shared part as another series.
 
@@ -451,20 +556,20 @@ This cage designation is a contributor clarification. The reviewed [Shimano 1990
 
 The **RX100 A550** record covers the original seven-speed road group with downtube shifters. [Shimano's RX100 history](https://www.shimano.com/en/100th/history/products/result.html?id=50) dates its introduction to **1989** and describes later dual-control levers. Later STI, triple-chainset and other revisions are not implied by the initial component list.
 
-The original *Dealers’ 1990 Product Manual*, published in August 1989, provides the evidence: [page 26 introduces RX100](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_26.html), [page 27 shows the group](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_27.html), and [page 28 lists its components and weights](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_28.html). These original Shimano scans are hosted by Disraeli Gears. Each component also links to its relevant technical drawing on Shimano's service site.
+The original _Dealers’ 1990 Product Manual_, published in August 1989, provides the evidence: [page 26 introduces RX100](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_26.html), [page 27 shows the group](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_27.html), and [page 28 lists its components and weights](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_28.html). These original Shimano scans are hosted by Disraeli Gears. Each component also links to its relevant technical drawing on Shimano's service site.
 
-| Component | Model | Weight and basis |
-| --- | --- | --- |
-| Crankset | FC-A550 | 700 g; 170 mm, 52/42T double; bottom bracket separate |
-| Bottom bracket | BB-A550 | 327 g; set with 113 mm spindle; weight's thread variant unspecified |
-| Front derailleur | FD-A550-B | 100 g; band-on, 28.0–28.6 mm |
-| Rear derailleur | RD-A550 | 280 g; double-chainset version, 28T total capacity |
-| Shifters | SL-A550-FCAI | 72 g; seven-speed braze-on downtube lever set, M5 Italian-type bosses |
-| Brake levers | BL-A550 | 252 g; pair of aero levers for 23.8–24.2 mm handlebars |
-| Cassette | CS-HG70 | Weight withheld: seven-speed I group, 13–23T; conflicting 286/325 g references in the 1991 catalogue |
-| Headset | HP-R500 | 121 g; shared with Exage 500EX |
-| Pedals | PD-A550 | Shared record retains the Exage table's 407 g; RX100 table lists 400 g, both including size L toe clips |
-| Rear hub | FH-A550 | Not yet sourced without skewer; seven-speed quick release, 126 mm over locknuts, 137 mm axle |
+| Component        | Model        | Weight and basis                                                                                        |
+| ---------------- | ------------ | ------------------------------------------------------------------------------------------------------- |
+| Crankset         | FC-A550      | 700 g; 170 mm, 52/42T double; bottom bracket separate                                                   |
+| Bottom bracket   | BB-A550      | 327 g; set with 113 mm spindle; weight's thread variant unspecified                                     |
+| Front derailleur | FD-A550-B    | 100 g; band-on, 28.0–28.6 mm                                                                            |
+| Rear derailleur  | RD-A550      | 280 g; double-chainset version, 28T total capacity                                                      |
+| Shifters         | SL-A550-FCAI | 72 g; seven-speed braze-on downtube lever set, M5 Italian-type bosses                                   |
+| Brake levers     | BL-A550      | 252 g; pair of aero levers for 23.8–24.2 mm handlebars                                                  |
+| Cassette         | CS-HG70      | Weight withheld: seven-speed I group, 13–23T; conflicting 286/325 g references in the 1991 catalogue    |
+| Headset          | HP-R500      | 121 g; shared with Exage 500EX                                                                          |
+| Pedals           | PD-A550      | Shared record retains the Exage table's 407 g; RX100 table lists 400 g, both including size L toe clips |
+| Rear hub         | FH-A550      | Not yet sourced without skewer; seven-speed quick release, 126 mm over locknuts, 137 mm axle            |
 
 The two pedal weights conflict for the same nominal model/configuration. Preserve one component identity and the existing 407 g reference value, cite both tables and disclose the 400 g listing in the weight description. Do not average the values or invent a variant to explain the difference.
 
@@ -490,11 +595,11 @@ The [microSHIFT front-derailleur review](microshift-front-derailleur-limits.md) 
 
 Every `rear-derailleur` requires these keys inside `specifications`:
 
-| Key | Display label | Known value |
-| --- | --- | --- |
-| `total_capacity_teeth` | Total capacity | Positive integer |
-| `maximum_sprocket_teeth` | Largest sprocket | Positive integer |
-| `minimum_sprocket_teeth` | Smallest sprocket | Positive integer |
+| Key                              | Display label                    | Known value          |
+| -------------------------------- | -------------------------------- | -------------------- |
+| `total_capacity_teeth`           | Total capacity                   | Positive integer     |
+| `maximum_sprocket_teeth`         | Largest sprocket                 | Positive integer     |
+| `minimum_sprocket_teeth`         | Smallest sprocket                | Positive integer     |
 | `maximum_front_difference_teeth` | Front chainring tooth difference | Non-negative integer |
 
 Use explicit `null` when a limit has not been sourced; the page displays “Not yet sourced”. Known values display a `T` suffix. Smallest sprocket cannot exceed largest sprocket. Zero front difference is valid for a single-chainring configuration. Individual maxima need not be usable together: chain take-up is the front chainring difference plus the rear sprocket difference, and must remain within total capacity. Cite the exact model, cage variant and specification edition. See [Ultegra source notes](ultegra.md#rear-derailleur-limits) for the older Shimano records. Cassette sprocket limits do not apply to front derailleurs.
@@ -542,7 +647,6 @@ The [Exage road source guide](exage.md) covers Sport A450/A451, Motion A250, 300
 ## RSX, Light Action and Campagnolo Record
 
 The [RSX and Light Action guide](rsx-light-action.md) documents 26 RSX components across seven- and eight-speed revisions and ten Light Action rear-derailleur variants. The [Campagnolo Record guide](campagnolo-record.md) records separate eight- and nine-speed family starts and 17 component identities, using the approved archived manufacturer documents.
-
 
 ## Shifter configurations and aliases
 

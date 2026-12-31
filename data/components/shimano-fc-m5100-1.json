@@ -3,10 +3,7 @@
   "slug": "fc-m5100-1",
   "name": "Deore crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m5100",
-    "shimano-deore-m4100"
-  ],
+  "groupset_ids": ["shimano-deore-m5100", "shimano-deore-m4100"],
   "type": "crankset",
   "model_number": "FC-M5100-1",
   "weight_g": null,
@@ -53,23 +50,17 @@
     "chainline_mm": 52,
     "q_factor_mm": 178.5,
     "compatible_chain": "HG-X11 11-speed; HG-X 10-speed",
-    "available_rear_speeds": [
-      10,
-      11
-    ],
-    "available_chainring_combinations": [
-      "30T",
-      "32T"
-    ],
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
+    "available_rear_speeds": [10, 11],
+    "available_chainring_combinations": ["30T", "32T"],
+    "available_crank_lengths_mm": [170, 175],
     "chainring_spider_arms": 4,
     "front_speeds": 1,
-    "rear_speeds": [
-      10,
-      11
-    ]
+    "rear_speeds": [10, 11],
+    "crankset_construction": "2-piece",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Painted",
+    "chainring_material": "Steel",
+    "compatible_bottom_brackets": ["BB-MT501", "BB-MT500-PA"],
+    "includes_chain_guard": false
   }
 }

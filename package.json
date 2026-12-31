@@ -18,10 +18,12 @@
     "api:spec:check": "node scripts/build-openapi.mjs --check",
     "lint": "eslint . --max-warnings 0 --cache --cache-strategy content --cache-location .cache/eslint/",
     "lint:changed": "node scripts/check-changed.mjs --lint-only",
-    "check:changed": "node scripts/check-changed.mjs"
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check:changed": "node scripts/check-changed.mjs --format"
   },
   "dependencies": {
-    "@fontsource-variable/source-sans-3": "~5.3.2",
+    "@fontsource-variable/source-sans-3": "~6.0.0",
     "@tailwindcss/vite": "~4.3.5",
     "astro": "~7.5.2",
     "jose": "~6.3.1",
@@ -31,16 +33,18 @@
     "@apidevtools/swagger-parser": "~13.1.0",
     "@eslint/js": "~10.0.1",
     "@playwright/test": "~1.66.1",
-    "ajv": "~8.20.0",
+    "ajv": "^8.20.0",
     "ajv-formats": "~3.0.1",
     "eslint": "~10.17.0",
     "eslint-plugin-astro": "~3.2.3",
     "globals": "~17.15.0",
     "miniflare": "~5.20261217.1",
     "parse5": "~8.1.1",
+    "prettier": "^3.10.3",
+    "prettier-plugin-astro": "^1.1.2",
     "sharp": "~0.35.6",
-    "typescript-eslint": "~8.77.0",
-    "wrangler": "~4.176.0"
+    "typescript-eslint": "^8.77.0",
+    "wrangler": "~4.177.0"
   },
   "allowScripts": {
     "workerd@1.20261104.1": true,

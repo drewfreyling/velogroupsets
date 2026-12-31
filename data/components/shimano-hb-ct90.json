@@ -3,9 +3,7 @@
   "slug": "hb-ct90",
   "name": "Altus C90 front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-c90"
-  ],
+  "groupset_ids": ["shimano-altus-c90"],
   "type": "front-hub",
   "model_number": "HB-CT90",
   "weight_g": null,
@@ -23,10 +21,7 @@
     }
   ],
   "specifications": {
-    "axle_type_options": [
-      "Quick release",
-      "Bolt-on"
-    ]
+    "axle_type_options": ["Quick release", "Bolt-on"]
   },
   "weight_excludes_skewers": true
 }

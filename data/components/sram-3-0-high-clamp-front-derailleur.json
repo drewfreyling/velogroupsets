@@ -1,0 +1,43 @@
+{
+  "id": "sram-3-0-high-clamp-front-derailleur",
+  "slug": "3-0-high-clamp-front-derailleur",
+  "name": "3.0 high-clamp triple front derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x4-8-speed", "sram-x3-7-speed", "sram-3-0-8-speed"],
+  "type": "front-derailleur",
+  "model_number": "3.0",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the 2011 X4 and X3 product lines explicitly share the 3.0 front derailleur but leave its weight cells blank. The 2010 manual identifies the high-clamp triple assembly and dimensions without a numeric mass. No clamp size is selected from available mounting options to manufacture a weighed configuration.",
+  "technical_document": {
+    "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=46",
+    "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 46: 3.0 high-clamp triple front derailleur: seven/eight-speed rear compatibility, 20T total capacity, minimum 10T top-middle difference, 42T / 48T top-ring versions, dual pull, 47.5–51 mm chainline and materials"
+  },
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=46",
+      "title": "Original SRAM 2010 Technical Manual, PDF/printed p. 46: 3.0 high-clamp triple front derailleur: seven/eight-speed rear compatibility, 20T total capacity, minimum 10T top-middle difference, 42T / 48T top-ring versions, dual pull, 47.5–51 mm chainline and materials"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/4132#page=137",
+      "title": "Original SRAM 2011 Product Collections, PDF p. 137: X4 and X3 inventory columns explicitly name the shared 3.0 triple front derailleur; no numeric weight supplied; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-30"
+    }
+  ],
+  "specifications": {
+    "mount": "Clamp",
+    "mounting_type_detail": "High clamp",
+    "front_speeds": 3,
+    "available_rear_speeds": [7, 8],
+    "capacity_teeth": 20,
+    "maximum_front_difference_teeth": 20,
+    "minimum_top_middle_difference_teeth": 10,
+    "maximum_chainring_teeth": 48,
+    "cable_route": "Dual pull",
+    "chainline_min_mm": 47.5,
+    "chainline_max_mm": 51,
+    "chainstay_angle_range_degrees": [66, 69],
+    "clamp_band_material": "Steel",
+    "cage_material": "Chrome-plated steel",
+    "configuration_reference_note": "Manufacturer separately lists 42T and 48T top-chainring versions. Maximum 48T describes the family ceiling, not a guarantee for every cage version."
+  }
+}

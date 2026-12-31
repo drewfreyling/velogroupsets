@@ -3,9 +3,7 @@
   "slug": "fd-m6000-e",
   "name": "Deore front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-m6000"
-  ],
+  "groupset_ids": ["shimano-deore-m6000"],
   "type": "front-derailleur",
   "model_number": "FD-M6000-E",
   "weight_g": null,
@@ -39,14 +37,14 @@
     "maximum_front_difference_teeth": 18,
     "swing_type": "Side swing",
     "chain_compatibility": "HG-X 10-speed",
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
+    "chainstay_angle_range_degrees": [66, 69],
     "maximum_chainring_teeth": 42,
     "cable_route": "Front pull",
     "chainline_mm": 50,
     "applicable_top_middle_difference_teeth": 10,
-    "mounting_type": "E-type without bottom-bracket plate"
+    "mounting_type": "E-type without bottom-bracket plate",
+    "minimum_large_chainring_teeth": 40,
+    "cage_material": "Steel",
+    "bracket_material": "Aluminum"
   }
 }

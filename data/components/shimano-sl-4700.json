@@ -3,9 +3,7 @@
   "slug": "sl-4700",
   "name": "Tiagra 2×10 rapidfire plus control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4700"
-  ],
+  "groupset_ids": ["shimano-tiagra-4700"],
   "type": "shifters",
   "model_number": "SL-4700",
   "weight_g": null,

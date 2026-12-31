@@ -1,0 +1,38 @@
+{
+  "id": "shimano-sl-u5000",
+  "slug": "sl-u5000",
+  "name": "Metrea flat-bar 2×11 Rapidfire Plus shifter pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-metrea-u5000"],
+  "type": "shifters",
+  "model_number": "SL-U5000",
+  "weight_g": 220,
+  "weight_description": "Manufacturer-listed 220 g for the complete SL-U5000-L / SL-U5000-R two-front, eleven-rear-speed RAPIDFIRE PLUS set. The 2017–2018 specification table v2.8, dated 6 February 2018 (PDF p. 197), explicitly repeats 220 g/pair in the left and right columns. It is one pair total, not 220 g per control. Cable/housing inclusion is not selected by the weight row. No portion of this pair weight is assigned to the single right-hand 1× reference.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=197",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 197 / printed p. 194: BL-U5010-L H-bar brake-only lever and BL-U5000-R/L flat-bar hydraulic levers listed per piece; SL-U5000-R/L 2×11 RAPIDFIRE PLUS set explicitly 220 g/pair, not 220 g per side"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=197",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 197 / printed p. 194: BL-U5010-L H-bar brake-only lever and BL-U5000-R/L flat-bar hydraulic levers listed per piece; SL-U5000-R/L 2×11 RAPIDFIRE PLUS set explicitly 220 g/pair, not 220 g per side"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=77",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 77 / printed p. 75: METREA flat-handlebar 2×11 system, SL-U5000 left/right set, BL-U5000, FC-U5000-2 and exact shared equipment"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 2,
+    "rear_speeds": 11,
+    "left_model": "SL-U5000-L",
+    "right_model": "SL-U5000-R",
+    "control_type": "Rapidfire Plus",
+    "maximum_multiple_rear_shifts": 4,
+    "rear_instant_release": true,
+    "rear_multi_release": true,
+    "rear_two_way_release": true,
+    "optical_gear_display": false
+  }
+}

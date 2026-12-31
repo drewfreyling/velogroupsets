@@ -3,9 +3,7 @@
   "slug": "sl-m732",
   "name": "Deore XT II seven-speed thumb-shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m732"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m732"],
   "type": "shifters",
   "model_number": "SL-M732",
   "weight_g": 182,
@@ -22,9 +20,6 @@
     "weight_basis": "Pair",
     "rear_speeds": 7,
     "clamp_diameter_mm": 22.2,
-    "shift_modes": [
-      "SIS",
-      "Friction"
-    ]
+    "shift_modes": ["SIS", "Friction"]
   }
 }

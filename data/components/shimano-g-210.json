@@ -3,9 +3,7 @@
   "slug": "g-210",
   "name": "Original Dura-Ace crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-original"
-  ],
+  "groupset_ids": ["shimano-dura-ace-original"],
   "type": "crankset",
   "model_number": "G-210",
   "weight_g": null,

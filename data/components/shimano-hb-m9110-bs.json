@@ -3,9 +3,7 @@
   "slug": "hb-m9110-bs",
   "name": "MTB disc-brake front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m9100"
-  ],
+  "groupset_ids": ["shimano-xtr-m9100"],
   "type": "front-hub",
   "model_number": "HB-M9110-BS",
   "weight_g": 146,
@@ -37,9 +35,7 @@
     "through_axle_diameter_mm": 15,
     "over_locknut_dimension_mm": 110,
     "rotor_mount": "Center Lock",
-    "available_spoke_holes": [
-      28
-    ],
+    "available_spoke_holes": [28],
     "flange_distance_mm": 62.76,
     "flange_offset_mm": 3.63,
     "flange_pitch_circle_diameter_left_mm": 45,
@@ -52,10 +48,7 @@
     "hub_shell_finish": "Anodized",
     "axle_material": "Aluminum",
     "quick_release_included": false,
-    "weight_exclusions": [
-      "Quick release",
-      "Disc brake rotor lock ring"
-    ],
+    "weight_exclusions": ["Quick release", "Disc brake rotor lock ring"],
     "hub_seal_type": "Labyrinth + Contact",
     "spoke_type": "Straight pull"
   },

@@ -3,9 +3,7 @@
   "slug": "ep13-cebx3c",
   "name": "Centaur Triple shifters pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-centaur-triple-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-centaur-triple-10-speed"],
   "type": "shifters",
   "model_number": "EP13-CEBX3C",
   "weight_g": 376,

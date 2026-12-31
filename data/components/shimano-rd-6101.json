@@ -3,9 +3,7 @@
   "slug": "rd-6101",
   "name": "600 long-cage rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-600-original"
-  ],
+  "groupset_ids": ["shimano-600-original"],
   "type": "rear-derailleur",
   "model_number": "RD-6101",
   "weight_g": null,

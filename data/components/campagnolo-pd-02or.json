@@ -1,0 +1,27 @@
+{
+  "id": "campagnolo-pd-02or",
+  "slug": "pd-02or",
+  "name": "Record OR cage pedal pair",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-record-or-8-speed"],
+  "type": "pedals",
+  "model_number": "PD-02OR",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the manufacturer identifies the complete PD-02OR assembly and its reference configuration, but the reviewed group plates provide no qualified numeric weight for this exact model.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_2.html",
+      "title": "Original Campagnolo 1992 Off-Road Range, printed November 1991 (11/91), scan 2: PD-02OR: Record OR cage pedal pair and explicit group membership; manufacturer brochure preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "axle_material": "Special steel",
+    "bearing_type": "Ball bearings with adjustable cups/cones protected by an O-ring seal",
+    "specification_reference_note": "Removable cage; dual-side usage; compatible with all toe-clips as stated by the manufacturer.",
+    "finish": "Hard-anodized removable cage",
+    "reference_edition": "Campagnolo 1992 Off-Road Range, printed November 1991 (11/91)"
+  }
+}

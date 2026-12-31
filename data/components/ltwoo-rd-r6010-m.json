@@ -3,9 +3,7 @@
   "slug": "rd-r6010-m",
   "name": "RD-R6010-M rear derailleur",
   "manufacturer_id": "ltwoo",
-  "groupset_ids": [
-    "ltwoo-r7"
-  ],
+  "groupset_ids": ["ltwoo-r7"],
   "type": "rear-derailleur",
   "model_number": "RD-R6010-M",
   "weight_g": 255,

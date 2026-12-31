@@ -6,11 +6,11 @@ This review uses the original [2026 manufacturer catalogue](https://www.microshi
 
 **PDF spread 25 / printed page 45** identifies Centos 10 as the Tiagra 4700-compatible road range and lists the following complete sets:
 
-| Model | Controls | Right mode | Left mode | Pair weight |
-| --- | --- | --- | --- | ---: |
-| [BS-T10B](../data/components/microshift-bs-t10b.json) | Bar end | Index / Friction | Friction for double/triple | 141 g |
-| [SL-T10B](../data/components/microshift-sl-t10b.json) | Flat bar thumb | Index / Friction | Friction for double/triple | 112 g |
-| [SL-A10B](../data/components/microshift-sl-a10b.json) | Flat bar thumb | Index | Friction for double/triple | 111 g |
+| Model                                                 | Controls       | Right mode       | Left mode                  | Pair weight |
+| ----------------------------------------------------- | -------------- | ---------------- | -------------------------- | ----------: |
+| [BS-T10B](../data/components/microshift-bs-t10b.json) | Bar end        | Index / Friction | Friction for double/triple |       141 g |
+| [SL-T10B](../data/components/microshift-sl-t10b.json) | Flat bar thumb | Index / Friction | Friction for double/triple |       112 g |
+| [SL-A10B](../data/components/microshift-sl-a10b.json) | Flat bar thumb | Index            | Friction for double/triple |       111 g |
 
 The plural shifter descriptions explicitly identify both left and right functions and a 2/3×10 configuration under each model code. Following the [shifter weight guidelines](weights-guidelines.md#shifters), their per-model set weights are accepted directly, without doubling. The existing `available_front_speeds` field retains both front configurations rather than selecting one. Cable and housing inclusion remains unspecified.
 
@@ -30,10 +30,10 @@ Its existing canonical ID, model number, memberships and speed configuration are
 
 The same page explicitly associates two missing CS-G100 variants with Centos 10:
 
-| Configuration | Sprockets | Weight |
-| --- | --- | ---: |
-| [11–28T](../data/components/microshift-cs-g100-11-28.json) | 11/12/13/14/15/17/19/21/24/28 | 225 g |
-| [11–25T](../data/components/microshift-cs-g100-11-25.json) | 11/12/13/14/15/17/19/21/23/25 | 239 g |
+| Configuration                                              | Sprockets                     | Weight |
+| ---------------------------------------------------------- | ----------------------------- | -----: |
+| [11–28T](../data/components/microshift-cs-g100-11-28.json) | 11/12/13/14/15/17/19/21/24/28 |  225 g |
+| [11–25T](../data/components/microshift-cs-g100-11-25.json) | 11/12/13/14/15/17/19/21/23/25 |  239 g |
 
 Both are ten-speed, chrome-plated cassettes with an alloy spider. The listed weights are retained against their exact rows, including the lighter published 11–28T figure; they are not reordered based on expectations. Lockring inclusion follows the existing cassette convention. No unlisted freehub or lockring-material specification is inferred, and the existing 11–36T record is unchanged.
 

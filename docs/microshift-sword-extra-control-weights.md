@@ -2,10 +2,10 @@
 
 The original [2026 manufacturer catalogue](https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf), retrieved on 18 December, supplies two missing weighted configurations on **PDF spread 19 / printed page 34**. The exact bar-end model also appears in its directory on **PDF spread 36 / printed page 68**. Both new records use existing fields and schemas.
 
-| Model or complete pair | Reference | Weight |
-| --- | --- | ---: |
-| [SB-G7000-R-B / SB-G7000-LD-B](../data/components/microshift-sb-g7000-r-b-sb-g7000-ld-b.json) | Complete 1×10 drop-bar pair with left brake/dropper control | Calculated 240 + 256 = 496 g |
-| [BS-G10-R](../data/components/microshift-bs-g10-r.json) | One complete right-hand ten-speed bar-end control; no left shifter | Manufacturer-listed 75 g |
+| Model or complete pair                                                                        | Reference                                                          |                       Weight |
+| --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ | ---------------------------: |
+| [SB-G7000-R-B / SB-G7000-LD-B](../data/components/microshift-sb-g7000-r-b-sb-g7000-ld-b.json) | Complete 1×10 drop-bar pair with left brake/dropper control        | Calculated 240 + 256 = 496 g |
+| [BS-G10-R](../data/components/microshift-bs-g10-r.json)                                       | One complete right-hand ten-speed bar-end control; no left shifter |     Manufacturer-listed 75 g |
 
 ## Complete brake/dropper pair
 

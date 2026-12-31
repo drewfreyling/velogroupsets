@@ -1,0 +1,30 @@
+{
+  "id": "campagnolo-cn-ca68s",
+  "slug": "cn-ca68s",
+  "name": "Contax eight-speed chain",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-record-or-8-speed", "campagnolo-icarus-8-speed"],
+  "type": "chain",
+  "model_number": "CN-CA68S",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the manufacturer identifies CN-CA68S at 116 supplied links and 6.85 mm width, but provides no numeric weight. Supplied length is retained as a configuration note rather than asserted as a weighed reference; no mass is scaled.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_3.html",
+      "title": "Original Campagnolo 1992 Off-Road Range, printed November 1991 (11/91), scan 3: CN-CA68S: Contax eight-speed chain and explicit group membership; manufacturer brochure preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.disraeligears.co.uk/site/campagnolo_-_1992_off-road_range_scan_5.html",
+      "title": "Original Campagnolo 1992 Off-Road Range, printed November 1991 (11/91), scan 5: CN-CA68S: Contax eight-speed chain and explicit group membership; manufacturer brochure preserved by Disraeli Gears",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 8,
+    "chain_size": "6.85 mm narrow chain",
+    "configuration_reference_note": "Manufacturer lists 116 links as supplied. This is a retail/catalogue configuration; no numeric weight or weighed-length reference is published.",
+    "reference_edition": "Campagnolo 1992 Off-Road Range, printed November 1991 (11/91)"
+  }
+}

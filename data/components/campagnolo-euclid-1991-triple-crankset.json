@@ -1,0 +1,29 @@
+{
+  "id": "campagnolo-euclid-1991-triple-crankset",
+  "slug": "euclid-1991-triple-crankset",
+  "name": "Euclid 1991 MTB triple crankset",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-euclid-8-speed"],
+  "type": "crankset",
+  "model_number": "Euclid",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: the manufacturer’s standard configuration is 170 mm arms with 46/36/26T chainrings, but the reviewed plate gives no numeric crankset-only weight. The configuration identifies the catalogued reference, not an actual weighing. No BB mass is included or deducted by inference. The original publication identifies the named family rather than printing an individual complete-assembly code; later service-book codes are not inferred.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=11",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 11 / printed p. 10: Euclid crankset: standard 170 mm, 46/36/26T, optional 175 mm arms and separately listed ring options; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-27"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 8,
+    "crank_length_mm": 170,
+    "chainrings_teeth": [46, 36, 26],
+    "available_crank_lengths_mm": [170, 175],
+    "available_chainring_combinations": ["46/36/26T"],
+    "chainring_options": "The original table lists inner 24/26/28/30/34T, middle 36/38/40/42T and outer 46/48/50/52T rings separately. These are individual options, not a claim that every cross-combination is supported.",
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)"
+  }
+}

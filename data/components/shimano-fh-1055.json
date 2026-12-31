@@ -3,9 +3,7 @@
   "slug": "fh-1055",
   "name": "105 SC seven-speed rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-sc-1055"
-  ],
+  "groupset_ids": ["shimano-105-sc-1055"],
   "type": "rear-hub",
   "model_number": "FH-1055",
   "weight_g": null,

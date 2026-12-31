@@ -3,9 +3,7 @@
   "slug": "sl-m770-a",
   "name": "SL-M770-A control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m770"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m770"],
   "type": "shifters",
   "model_number": "SL-M770-A",
   "weight_g": 255,
@@ -46,10 +44,7 @@
     "bracket_material": "Aluminum",
     "shift_outer_casing_lever": "OT-SP41",
     "shift_main_lever_material": "Aluminum",
-    "optical_gear_display_options": [
-      "With (removable)",
-      "Without"
-    ],
+    "optical_gear_display_options": ["With (removable)", "Without"],
     "shift_release_lever_material": "Steel+GFRP",
     "shift_cable_adjustable": true,
     "clamp_bolt_material": "Stainless steel",

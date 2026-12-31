@@ -3,9 +3,7 @@
   "slug": "rd20-ch12",
   "name": "Chorus twelve-speed rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-12-speed"
-  ],
+  "groupset_ids": ["campagnolo-chorus-12-speed"],
   "type": "rear-derailleur",
   "model_number": "RD20-CH12",
   "weight_g": 220,

@@ -3,9 +3,7 @@
   "slug": "fd-7320",
   "name": "Dura-Ace AX oval E-tube braze-on front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ax-7300"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ax-7300"],
   "type": "front-derailleur",
   "model_number": "FD-7320",
   "weight_g": null,
@@ -31,10 +29,7 @@
     "mount": "Braze-on",
     "capacity_teeth": 14,
     "tube_profile": "Oval E",
-    "tube_dimensions_mm": [
-      18.5,
-      29
-    ],
+    "tube_dimensions_mm": [18.5, 29],
     "maximum_front_difference_teeth": 14
   }
 }

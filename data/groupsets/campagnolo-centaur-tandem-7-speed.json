@@ -1,0 +1,22 @@
+{
+  "id": "campagnolo-centaur-tandem-7-speed",
+  "slug": "centaur-tandem-7-speed",
+  "name": "Centaur Tandem",
+  "manufacturer_id": "campagnolo",
+  "model_number": "7-speed",
+  "start_year": 1991,
+  "category": "mtb",
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=1",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 1: manufacturer publication date 1/91 and English-language GB edition; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=13",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 13 / printed p. 12: Tandem Centaur / Mountain Bike Tandem: explicitly named tandem group, seven-speed standard rear hub, triple drivetrain and standard/optional build table; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-29"
+    }
+  ],
+  "generation": "January 1991 manufacturer catalogue reference: start_year records documented availability, not a first-introduction claim. Seven-speed screw-on-freewheel tandem configuration, distinct from the later eight-speed cassette-body tandem equipment. The manufacturer calls the table an exemplifying composition supplied to customer requirements."
+}

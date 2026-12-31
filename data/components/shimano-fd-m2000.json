@@ -3,9 +3,7 @@
   "slug": "fd-m2000",
   "name": "Altus front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-m2000"
-  ],
+  "groupset_ids": ["shimano-altus-m2000"],
   "type": "front-derailleur",
   "model_number": "FD-M2000",
   "weight_g": null,

@@ -1,0 +1,39 @@
+{
+  "id": "campagnolo-ekar-gt-rear-derailleur",
+  "slug": "ekar-gt-rear-derailleur",
+  "name": "Ekar GT rear derailleur",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-ekar-gt-13-speed"],
+  "type": "rear-derailleur",
+  "model_number": "Ekar GT",
+  "weight_g": 310,
+  "weight_description": "Manufacturer-listed 310 g for one complete Ekar GT mechanical 1×13 rear derailleur with the manufacturer-described medium-length cage, supporting a 48T largest sprocket. This is a model reference, not a contributor measurement; original Ekar and GT weights are not interchanged.",
+  "technical_document": {
+    "url": "https://www.campagnolo.com/gb-en/ekar-gt-rear-derailleur/CRDEKAR1X13SGT.html",
+    "title": "Campagnolo Ekar GT manufacturer rear-derailleur specifications: 310 g, dedicated 1×13 system and cassette options from 9–36T to 10–48T",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://www.campagnolo.com/gb-en/ekar-gt-rear-derailleur/CRDEKAR1X13SGT.html",
+      "title": "Campagnolo Ekar GT manufacturer rear-derailleur specifications: 310 g, dedicated 1×13 system and cassette options from 9–36T to 10–48T",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.campagnolo.com/gb-en/ekar-gt-groupset/",
+      "title": "Campagnolo Ekar GT manufacturer groupset page: named controls, rear derailleur, crankset, Ekar caliper, C13 chain and Pro-Tech cups",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "cage": null,
+    "cage_description": "Manufacturer-described medium-length cage; no Shimano SS/GS code is assigned.",
+    "front_speeds": 1,
+    "rear_speeds": 13,
+    "total_capacity_teeth": null,
+    "maximum_sprocket_teeth": 48,
+    "minimum_sprocket_teeth": 9,
+    "maximum_front_difference_teeth": null,
+    "shifting": "Mechanical"
+  }
+}

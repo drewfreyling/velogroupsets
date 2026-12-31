@@ -3,9 +3,7 @@
   "slug": "ma-200",
   "name": "Dura-Ace EX hooded brake-lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-ex-7200"
-  ],
+  "groupset_ids": ["shimano-dura-ace-ex-7200"],
   "type": "brake-levers",
   "model_number": "MA-200",
   "weight_g": 206,

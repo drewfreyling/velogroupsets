@@ -3,9 +3,7 @@
   "slug": "sl-m780-i",
   "name": "SL-M780-I control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m780"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m780"],
   "type": "shifters",
   "model_number": "SL-M780-I",
   "weight_g": 227,
@@ -39,10 +37,7 @@
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "front_speeds": [
-      2,
-      3
-    ],
+    "front_speeds": [2, 3],
     "rear_speeds": 10,
     "mounting_system": "I-spec",
     "control_type": "RAPIDFIRE PLUS"

@@ -3,9 +3,7 @@
   "slug": "fd-2200",
   "name": "Road front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-2200"
-  ],
+  "groupset_ids": ["shimano-2200"],
   "type": "front-derailleur",
   "model_number": "FD-2200",
   "weight_g": null,
@@ -48,9 +46,6 @@
     "front_speeds": 2,
     "chainline_mm": 43.5,
     "maximum_chainring_teeth": 53,
-    "available_mount_types": [
-      "Clamp",
-      "Braze-on"
-    ]
+    "available_mount_types": ["Clamp", "Braze-on"]
   }
 }

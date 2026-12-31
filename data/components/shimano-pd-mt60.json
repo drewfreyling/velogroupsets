@@ -3,10 +3,7 @@
   "slug": "pd-mt60",
   "name": "Deore / Deore DX pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-dx-m650",
-    "shimano-deore-ii"
-  ],
+  "groupset_ids": ["shimano-deore-dx-m650", "shimano-deore-ii"],
   "type": "pedals",
   "model_number": "PD-MT60",
   "weight_g": null,

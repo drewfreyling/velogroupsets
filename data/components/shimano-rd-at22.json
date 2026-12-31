@@ -3,9 +3,7 @@
   "slug": "rd-at22",
   "name": "Altus LT long-cage rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-altus-selecta-road"
-  ],
+  "groupset_ids": ["shimano-altus-selecta-road"],
   "type": "rear-derailleur",
   "model_number": "RD-AT22",
   "weight_g": 277,

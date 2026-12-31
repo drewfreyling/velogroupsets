@@ -3,9 +3,7 @@
   "slug": "fhi20mi",
   "name": "Mirage 8-speed freehub",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-mirage-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-mirage-8-speed"],
   "type": "rear-hub",
   "model_number": "FHI20MI",
   "weight_g": null,

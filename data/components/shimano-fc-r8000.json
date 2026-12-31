@@ -3,10 +3,7 @@
   "slug": "fc-r8000",
   "name": "Ultegra eleven-speed double crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ultegra-r8000",
-    "shimano-ultegra-di2-r8050"
-  ],
+  "groupset_ids": ["shimano-ultegra-r8000", "shimano-ultegra-di2-r8050"],
   "type": "crankset",
   "model_number": "FC-R8000",
   "weight_g": 674,
@@ -80,10 +77,7 @@
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      50,
-      34
-    ],
+    "chainrings_teeth": [50, 34],
     "includes_bottom_bracket": false,
     "rear_speeds": 11,
     "front_speeds": 2,
@@ -91,20 +85,16 @@
     "chainline_mm": 43.5,
     "q_factor_mm": 146,
     "compatible_chain": "HG-EV 11-speed, HG-X11",
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      172.5,
-      175
-    ],
-    "available_chainring_combinations": [
-      "50/34T",
-      "46/36T",
-      "52/36T",
-      "53/39T"
-    ],
+    "available_crank_lengths_mm": [165, 170, 172.5, 175],
+    "available_chainring_combinations": ["50/34T", "46/36T", "52/36T", "53/39T"],
     "bottom_bracket_interface": "HOLLOWTECH II",
-    "chainring_spider_arms": 4
+    "chainring_spider_arms": 4,
+    "crankset_construction": "HOLLOWTECH II",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Aluminum+CFRP outer chainring (aluminum for 46/36T); aluminum inner chainring",
+    "compatible_bottom_brackets": ["SM-BBR60", "SM-BB72-41B"],
+    "includes_chain_guard": false
   },
   "aliases": [
     {

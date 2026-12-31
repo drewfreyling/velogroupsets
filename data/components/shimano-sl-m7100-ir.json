@@ -3,9 +3,7 @@
   "slug": "sl-m7100-ir",
   "name": "M7100 I-spec EV right-hand shifter",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-slx-m7100"
-  ],
+  "groupset_ids": ["shimano-slx-m7100"],
   "type": "shifters",
   "model_number": "SL-M7100-IR",
   "weight_g": 117,

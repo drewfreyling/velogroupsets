@@ -2,10 +2,10 @@
 
 This review fills the existing BL-MT60 brake-lever weight and adds the previously omitted SL-M732 shifter pair. It uses the existing schema and original manufacturer catalogue scans already reviewed for the [1987](shimano-mtb-1987.md) and [1989](shimano-mtb-1989.md) inventories. Both cached publications were retrieved on 21 November and visually rechecked for this follow-up.
 
-| Model | Configuration | Manufacturer weight | Original source |
-| --- | --- | ---: | --- |
-| [BL-MT60](../data/components/shimano-bl-mt60.json) | Complete left/right brake-lever pair, 22.2 mm clamps | 310 g | 1987 PDF page 24; 1989 PDF page 27 |
-| [SL-M732](../data/components/shimano-sl-m732.json) | Complete left/right seven-speed thumb-shifter set, 22.2 mm clamps, SIS/friction switching | 182 g | 1989 PDF page 24 |
+| Model                                              | Configuration                                                                             | Manufacturer weight | Original source                    |
+| -------------------------------------------------- | ----------------------------------------------------------------------------------------- | ------------------: | ---------------------------------- |
+| [BL-MT60](../data/components/shimano-bl-mt60.json) | Complete left/right brake-lever pair, 22.2 mm clamps                                      |               310 g | 1987 PDF page 24; 1989 PDF page 27 |
+| [SL-M732](../data/components/shimano-sl-m732.json) | Complete left/right seven-speed thumb-shifter set, 22.2 mm clamps, SIS/friction switching |               182 g | 1989 PDF page 24                   |
 
 ## BL-MT60 transcription correction
 

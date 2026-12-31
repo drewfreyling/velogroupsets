@@ -3,9 +3,7 @@
   "slug": "rd-5500-gs",
   "name": "105 nine-speed GS rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5500"
-  ],
+  "groupset_ids": ["shimano-105-5500"],
   "type": "rear-derailleur",
   "model_number": "RD-5500-GS",
   "weight_g": 232,

@@ -3,10 +3,7 @@
   "slug": "rd-u6020-10",
   "name": "CUES Drop Bar rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-cues-drop-bar-u6030",
-    "shimano-cues-drop-bar-u3030"
-  ],
+  "groupset_ids": ["shimano-cues-drop-bar-u6030", "shimano-cues-drop-bar-u3030"],
   "type": "rear-derailleur",
   "model_number": "RD-U6020-10",
   "weight_g": null,

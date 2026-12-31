@@ -3,9 +3,7 @@
   "slug": "bb-11vlcart",
   "name": "Veloce square-taper cartridge bottom bracket",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-veloce-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-veloce-8-speed"],
   "type": "bottom-bracket",
   "model_number": "BB-11VLCART",
   "weight_g": 303,

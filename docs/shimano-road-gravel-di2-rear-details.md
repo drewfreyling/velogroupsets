@@ -2,17 +2,17 @@
 
 Reviewed on **25 December 2026** from original manufacturer specification tables and RD-RX825's factory drawing. This pass fills **86 absent specification entries across nine existing records**, using only existing field names and schemas. All weights, core capacity limits, existing cage codes, identities and memberships remain unchanged.
 
-| Model | Minimum permitted largest sprocket | Bracket | Cage plates | Guide / tension pulley | Wireless Di2 shifting | Entries added |
-| --- | --- | --- | --- | --- | --- | --- |
-| [RD-R9250](../data/components/shimano-rd-r9250.json) | 30T | Aluminum | Carbon, both plates | 11T / 11T | Yes | 9 |
-| [RD-R8150](../data/components/shimano-rd-r8150.json) | 30T, already recorded | Aluminum | Aluminum, both plates | 11T / 11T | Yes | 8 |
-| [RD-R7150](../data/components/shimano-rd-r7150.json) | 34T | Steel | Aluminum, both plates | 11T / 11T | Yes | 9 |
-| [RD-R9150](../data/components/shimano-rd-r9150.json) | 25T | Aluminum | Carbon, both plates | 11T / 11T | No | 9 |
-| [RD-R8050-SS](../data/components/shimano-rd-r8050-ss.json) | 25T | Aluminum | Aluminum, both plates | 11T / 11T | No | 9 |
-| [RD-R8050-GS](../data/components/shimano-rd-r8050-gs.json) | 28T | Aluminum | Aluminum, both plates | 11T / 11T | No | 9 |
-| [RD-RX815](../data/components/shimano-rd-rx815.json) | 30T, already recorded | Aluminum | Aluminum, both plates | 13T / 13T | No | 10 |
-| [RD-RX817](../data/components/shimano-rd-rx817.json) | 40T | Aluminum | GFRP outer; aluminum inner | 11T / 11T | No | 11 |
-| [RD-RX825](../data/components/shimano-rd-rx825.json) | 34T | Aluminum | Aluminum, both plates | 11T / 13T | Yes | 12 |
+| Model                                                      | Minimum permitted largest sprocket | Bracket  | Cage plates                | Guide / tension pulley | Wireless Di2 shifting | Entries added |
+| ---------------------------------------------------------- | ---------------------------------- | -------- | -------------------------- | ---------------------- | --------------------- | ------------- |
+| [RD-R9250](../data/components/shimano-rd-r9250.json)       | 30T                                | Aluminum | Carbon, both plates        | 11T / 11T              | Yes                   | 9             |
+| [RD-R8150](../data/components/shimano-rd-r8150.json)       | 30T, already recorded              | Aluminum | Aluminum, both plates      | 11T / 11T              | Yes                   | 8             |
+| [RD-R7150](../data/components/shimano-rd-r7150.json)       | 34T                                | Steel    | Aluminum, both plates      | 11T / 11T              | Yes                   | 9             |
+| [RD-R9150](../data/components/shimano-rd-r9150.json)       | 25T                                | Aluminum | Carbon, both plates        | 11T / 11T              | No                    | 9             |
+| [RD-R8050-SS](../data/components/shimano-rd-r8050-ss.json) | 25T                                | Aluminum | Aluminum, both plates      | 11T / 11T              | No                    | 9             |
+| [RD-R8050-GS](../data/components/shimano-rd-r8050-gs.json) | 28T                                | Aluminum | Aluminum, both plates      | 11T / 11T              | No                    | 9             |
+| [RD-RX815](../data/components/shimano-rd-rx815.json)       | 30T, already recorded              | Aluminum | Aluminum, both plates      | 13T / 13T              | No                    | 10            |
+| [RD-RX817](../data/components/shimano-rd-rx817.json)       | 40T                                | Aluminum | GFRP outer; aluminum inner | 11T / 11T              | No                    | 11            |
+| [RD-RX825](../data/components/shimano-rd-rx825.json)       | 34T                                | Aluminum | Aluminum, both plates      | 11T / 13T              | Yes                   | 12            |
 
 Every reviewed model also gains affirmative **wired Di2 shifting** and **E-TUBE PROJECT firmware-update** entries. Wireless shifting and power-supply wiring are distinct; wireless-capable models are not described as having an integrated battery.
 

@@ -3,9 +3,7 @@
   "slug": "rd-mc11",
   "name": "Alivio rear derailleur with options",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-mc10"
-  ],
+  "groupset_ids": ["shimano-alivio-mc10"],
   "type": "rear-derailleur",
   "model_number": "RD-MC11",
   "weight_g": null,

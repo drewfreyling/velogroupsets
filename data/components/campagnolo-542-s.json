@@ -3,9 +3,7 @@
   "slug": "542-s",
   "name": "Chorus braze-on downtube shifter pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-700"
-  ],
+  "groupset_ids": ["campagnolo-chorus-700"],
   "type": "shifters",
   "model_number": "542/S",
   "weight_g": null,

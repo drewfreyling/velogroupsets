@@ -3,9 +3,7 @@
   "slug": "sb-r512b",
   "name": "Drop bar shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-centos-11"
-  ],
+  "groupset_ids": ["microshift-centos-11"],
   "type": "shifters",
   "model_number": "SB-R512B",
   "weight_g": 494,

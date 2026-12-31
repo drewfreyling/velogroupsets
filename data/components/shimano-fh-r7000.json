@@ -3,9 +3,7 @@
   "slug": "fh-r7000",
   "name": "105 rim-brake rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-r7000"
-  ],
+  "groupset_ids": ["shimano-105-r7000"],
   "type": "rear-hub",
   "model_number": "FH-R7000",
   "weight_g": 368,
@@ -29,10 +27,7 @@
   ],
   "specifications": {
     "over_locknut_dimension_mm": 130,
-    "spoke_hole_options": [
-      32,
-      36
-    ],
+    "spoke_hole_options": [32, 36],
     "axle_type": "Quick release",
     "brake_type": "Rim brake",
     "flange_distance_mm": 56.9,
@@ -41,20 +36,10 @@
     "flange_pitch_circle_diameter_right_mm": 45,
     "flange_outer_diameter_left_mm": 52.8,
     "flange_outer_diameter_right_mm": 53.8,
-    "quick_release_skewer_length_options_mm": [
-      163,
-      168
-    ],
-    "available_rear_speeds": [
-      10,
-      11
-    ],
+    "quick_release_skewer_length_options_mm": [163, 168],
+    "available_rear_speeds": [10, 11],
     "rear_speed_note": "The 2021 manufacturer table permits 10-speed use with an additional spacer; no spacer thickness is inferred.",
-    "weight_exclusions": [
-      "Axle",
-      "Quick release",
-      "Lock ring"
-    ]
+    "weight_exclusions": ["Axle", "Quick release", "Lock ring"]
   },
   "weight_excludes_skewers": true
 }

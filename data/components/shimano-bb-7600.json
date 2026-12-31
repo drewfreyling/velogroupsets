@@ -3,9 +3,7 @@
   "slug": "bb-7600",
   "name": "Dura-Ace bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-track"
-  ],
+  "groupset_ids": ["shimano-dura-ace-track"],
   "type": "bottom-bracket",
   "model_number": "BB-7600",
   "weight_g": 305,

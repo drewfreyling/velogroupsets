@@ -3,9 +3,7 @@
   "slug": "fc-m8200",
   "name": "Deore XT single-ring crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8100"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8100", "shimano-deore-xt-di2-m8200"],
   "type": "crankset",
   "model_number": "FC-M8200",
   "weight_g": 582,
@@ -35,31 +33,23 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=49",
       "title": "Shimano 2025 specification archive, PDF p. 49: exact FC-M8200 column; chainring choices, available arm lengths, HOLLOWTECH II designation, chain reference, Q-factor",
       "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=9",
+      "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 9: FC-M8200 explicitly listed in the M8200 range",
+      "retrieved_on": "2026-12-26"
     }
   ],
   "specifications": {
     "crank_length_mm": 170,
-    "chainrings_teeth": [
-      30
-    ],
+    "chainrings_teeth": [30],
     "includes_bottom_bracket": false,
     "front_speeds": 1,
     "rear_speeds": 12,
     "chainring_mount": "Direct mount",
     "chain_line_mm": 55,
-    "available_chainring_combinations": [
-      "28T",
-      "30T",
-      "32T",
-      "34T",
-      "36T"
-    ],
-    "available_crank_lengths_mm": [
-      160,
-      165,
-      170,
-      175
-    ],
+    "available_chainring_combinations": ["28T", "30T", "32T", "34T", "36T"],
+    "available_crank_lengths_mm": [160, 165, 170, 175],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "compatible_chain": "HG 12-speed",
     "q_factor_mm": 176

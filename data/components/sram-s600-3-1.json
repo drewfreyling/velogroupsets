@@ -1,0 +1,27 @@
+{
+  "id": "sram-s600-3-1",
+  "slug": "s600-3-1",
+  "name": "S600 3.1 triple crankset",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-x4-8-speed"],
+  "type": "crankset",
+  "model_number": "S600 3.1",
+  "weight_g": null,
+  "weight_description": "Not yet qualified: the 2011 X4 crank column names S600 3.1 and gives 801 g for 175 mm arms excluding the bottom bracket, but does not identify the weighed chainring teeth. That figure is retained as a research lead rather than a compliant canonical weight. Square-taper and PowerSpline options are not treated as a selected weighed interface; no ring or bottom-bracket deduction is estimated.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/4132#page=137",
+      "title": "Original SRAM 2011 Product Collections, PDF p. 137: X4 crank explicitly named S600 3.1: 801 g at 175 mm, No BB, eight-/nine-speed chain reference, forged arms and square/PowerSpline options; weighed rings not identified; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2026-12-30"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 8,
+    "available_rear_speeds": [8, 9],
+    "crank_arm_material": "Forged aluminum",
+    "spindle_interfaces": ["Square taper", "PowerSpline"],
+    "configuration_reference_note": "The manufacturer assigns S600 3.1 to the X4 range and separately lists eight-/nine-speed chain compatibility. The exact weighed rings and spindle interface remain unselected; BCD is not inferred."
+  }
+}

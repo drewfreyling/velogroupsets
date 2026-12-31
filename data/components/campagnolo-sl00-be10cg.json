@@ -3,9 +3,7 @@
   "slug": "sl00-be10cg",
   "name": "Record ten-speed bar-end shifter pair",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-10-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-10-speed"],
   "type": "shifters",
   "model_number": "SL00-BE10CG",
   "weight_g": 163,

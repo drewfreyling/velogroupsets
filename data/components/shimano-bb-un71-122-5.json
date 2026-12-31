@@ -3,9 +3,7 @@
   "slug": "bb-un71-122-5",
   "name": "BB-UN71 122.5 mm bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m730"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m730"],
   "type": "bottom-bracket",
   "model_number": "BB-UN71",
   "weight_g": 280,

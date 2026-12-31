@@ -1,0 +1,40 @@
+{
+  "id": "shimano-hb-m810",
+  "slug": "hb-m810",
+  "name": "Saint 20 mm Center Lock front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-saint-m810"],
+  "type": "front-hub",
+  "model_number": "HB-M810",
+  "weight_g": 225,
+  "weight_description": "Manufacturer-listed 225 g for the complete Saint HB-M810 Center Lock front hub for a 20 mm fork through axle, with 110 mm over-locknut width. The exact 2009 Trade Sales Support Manual column (PDF/printed p. 208) lists 225 g under the FH/HB footnote explicitly excluding quick release. The complete factory internal hub axle remains part of the assembly; the external through axle is supplied with the fork. The weight row does not select rotor-lockring inclusion or a weighed drilling from the listed 32/36-hole options. No axle, lockring or skewer mass is added or deducted.",
+  "technical_document": {
+    "url": "https://si.shimano.com/en/pdfs/ev/HB-M810-2824/EV-HB-M810-2824B.pdf",
+    "title": "Shimano EV-HB-M810-2824B: exact HB-M810 factory hub identity and axle/service-part assemblies, independent of the manufacturer weight exclusions"
+  },
+  "sources": [
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/HB-M810-2824/EV-HB-M810-2824B.pdf",
+      "title": "Shimano EV-HB-M810-2824B: exact HB-M810 factory hub identity and axle/service-part assemblies, independent of the manufacturer weight exclusions"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=208",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed p. 208: exact Saint FH-M815 367 g w/o axle, FH-M810 355 g for 12 mm w/o axle, HB-M810 front 225 g; Average Weight of FH/HB footnote explicitly without QR"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2010_SPECIFICATION.pdf#page=70",
+      "title": "Shimano 2010 specification archive, dated 11 January 2009, PDF p. 70 / printed p. 137: Saint HB-M810 20 mm / 110 mm Center Lock front hub, 32/36-hole options; fork supplies the external through axle"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "axle_type": "20 mm through axle",
+    "rotor_mount": "Center Lock",
+    "over_locknut_dimension_mm": 110,
+    "spoke_hole_options": [32, 36],
+    "weight_exclusions": ["Quick release", "Fork through axle"],
+    "weight_source_type": "Manufacturer-listed",
+    "weight_reference_edition": "2009 Trade Sales Support Manual"
+  },
+  "weight_excludes_skewers": true
+}

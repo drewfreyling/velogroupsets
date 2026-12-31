@@ -3,9 +3,7 @@
   "slug": "fd11-at2b",
   "name": "Athena front derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-athena-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-athena-11-speed"],
   "type": "front-derailleur",
   "model_number": "FD11-AT2B",
   "weight_g": null,

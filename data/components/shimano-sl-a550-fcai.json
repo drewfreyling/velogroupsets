@@ -3,9 +3,7 @@
   "slug": "sl-a550-fcai",
   "name": "RX100 braze-on downtube shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-rx100-a550"
-  ],
+  "groupset_ids": ["shimano-rx100-a550"],
   "type": "shifters",
   "model_number": "SL-A550-FCAI",
   "weight_g": 72,
@@ -18,10 +16,7 @@
   "specifications": {
     "rear_speeds": 7,
     "mount": "Braze-on, Italian type (M5)",
-    "shifting_modes": [
-      "SIS",
-      "Friction"
-    ],
+    "shifting_modes": ["SIS", "Friction"],
     "weight_basis": "Pair"
   },
   "sources": [

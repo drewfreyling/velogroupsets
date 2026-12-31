@@ -3,9 +3,7 @@
   "slug": "sl-r769-2",
   "name": "Flat bar shifter pair",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-r9"
-  ],
+  "groupset_ids": ["microshift-r9"],
   "type": "shifters",
   "model_number": "SL-R769-2",
   "weight_g": 282,

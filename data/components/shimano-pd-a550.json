@@ -3,12 +3,7 @@
   "slug": "pd-a550",
   "name": "Shimano road pedals with toe clips",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-500ex",
-    "shimano-rx100-a550",
-    "shimano-exage-400ex",
-    "shimano-exage-300ex"
-  ],
+  "groupset_ids": ["shimano-exage-500ex", "shimano-rx100-a550", "shimano-exage-400ex", "shimano-exage-300ex"],
   "type": "pedals",
   "model_number": "PD-A550",
   "weight_g": 407,

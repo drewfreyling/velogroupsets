@@ -3,9 +3,7 @@
   "slug": "st-u2030-r-bl-u2030-l",
   "name": "ESSA Drop Bar shifters pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-essa-drop-bar-u2030"
-  ],
+  "groupset_ids": ["shimano-essa-drop-bar-u2030"],
   "type": "shifters",
   "model_number": "ST-U2030-R / BL-U2030-L",
   "weight_g": null,

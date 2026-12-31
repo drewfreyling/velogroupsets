@@ -3,9 +3,7 @@
   "slug": "fd-4603-f",
   "name": "Tiagra braze-on triple front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4600"
-  ],
+  "groupset_ids": ["shimano-tiagra-4600"],
   "type": "front-derailleur",
   "model_number": "FD-4603-F",
   "weight_g": 114,

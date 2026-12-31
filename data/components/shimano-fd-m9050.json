@@ -3,9 +3,7 @@
   "slug": "fd-m9050",
   "name": "XTR Di2 front derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-di2-m9050"
-  ],
+  "groupset_ids": ["shimano-xtr-di2-m9050"],
   "type": "front-derailleur",
   "model_number": "FD-M9050",
   "weight_g": 125,

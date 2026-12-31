@@ -1,0 +1,34 @@
+{
+  "id": "campagnolo-ekar-cassette-9-42",
+  "slug": "ekar-cassette-9-42",
+  "name": "Ekar 9–42T cassette",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-ekar-13-speed"],
+  "type": "cassette",
+  "model_number": "Ekar 13s",
+  "weight_g": 390,
+  "weight_description": "Manufacturer-listed 390 g for the complete thirteen-sprocket 9–42T Ekar cassette, published in the 2022 catalogue. Lockring inclusion follows the existing convention. This is the original Ekar reference, not an assumed Ekar GT cassette weight.",
+  "technical_document": {
+    "url": "https://www.campagnolo.com/gb-en/ekar-13-speed-sprockets/CCSEKAR1X13S.html",
+    "title": "Campagnolo original Ekar thirteen-speed cassettes: separate 9–36T / 340 g, 9–42T / 390 g and 10–44T / 415 g references",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://www.campagnolo.com/gb-en/ekar-13-speed-sprockets/CCSEKAR1X13S.html",
+      "title": "Campagnolo original Ekar thirteen-speed cassettes: separate 9–36T / 340 g, 9–42T / 390 g and 10–44T / 415 g references",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.campagnolo.com/on/demandware.static/-/Library-Sites-campagnoloLibrary/default/dw12beb808/pdf/035_2482_Campagnolo-catalogue-6-2022-ENG.pdf#page=9",
+      "title": "Campagnolo 2022 manufacturer catalogue, PDF p. 9: original Ekar cassette ranges and separate weights; C13 chain connector-specific length references",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 13,
+    "sprocket_range": "9–42T",
+    "freehub_interface": "N3W",
+    "sprockets_teeth": [9, 10, 11, 12, 13, 14, 16, 18, 21, 25, 30, 36, 42]
+  }
+}

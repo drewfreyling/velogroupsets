@@ -3,9 +3,7 @@
   "slug": "pd-5500",
   "name": "PD-5500 SPD-R pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-105-5500"
-  ],
+  "groupset_ids": ["shimano-105-5500"],
   "type": "pedals",
   "model_number": "PD-5500",
   "weight_g": null,

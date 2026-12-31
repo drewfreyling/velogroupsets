@@ -10,29 +10,29 @@ For an identical model and configuration, the newest dated manufacturer publicat
 
 ## Existing records filled
 
-| Model | Weight | Reference basis |
-| --- | ---: | --- |
-| [CS-EG106](../data/components/microshift-cs-eg106-11-48.json) | 417 g | Dated publication |
-| [CS-EG116](../data/components/microshift-cs-eg116-11-50.json) | 497 g | Dated publication |
-| [CS-H114](../data/components/microshift-cs-h114-11-50.json) | 664 g | Dated publication |
-| [CS-H093A](../data/components/microshift-cs-h093a-11-42.json) | 440 g | Dated publication |
-| [RD-M6195L](../data/components/microshift-rd-m6195l.json) | 388 g | Dated publication |
-| [RD-M619L](../data/components/microshift-rd-m619l.json) | 318 g | Dated publication |
-| [SL-M9195-R](../data/components/microshift-sl-m9195-r.json) | 120 g | Dated publication |
-| [CS-HG90](../data/components/shimano-cs-hg90-7-i.json) | 325 g | Dated publication |
-| [L-284](../data/components/shimano-l-284.json) | 75 g | Catalogue shifter set |
-| [LA-110](../data/components/shimano-la-110.json) | 57 g | Catalogue shifter set |
-| [LB-630](../data/components/shimano-lb-630.json) | 58 g | Catalogue shifter set |
-| [SL-6100](../data/components/shimano-sl-6100.json) | 88 g | Catalogue shifter set |
-| [SL-QB11](../data/components/shimano-sl-qb11.json) | 88 g | Catalogue shifter set |
-| [SL-6200](../data/components/shimano-sl-6200.json) | 58 g | Catalogue shifter set |
-| [SL-6207-BA](../data/components/shimano-sl-6207-ba.json) | 63 g | Catalogue shifter set |
-| [SL-6208-6FCAI](../data/components/shimano-sl-6208-6fcai.json) | 69 g | Catalogue shifter set |
-| [SL-M730](../data/components/shimano-sl-m730.json) | 191 g | Catalogue shifter set |
-| [SL-MT60](../data/components/shimano-sl-mt60.json) | 210 g | Catalogue shifter set |
-| [SL-AT12](../data/components/shimano-sl-at12.json) | 94 g | Catalogue shifter set |
-| [SL-AT22](../data/components/shimano-sl-at22.json) | 85 g | Catalogue shifter set |
-| [SL-AT23](../data/components/shimano-sl-at23.json) | 46.8 g | Catalogue shifter set |
+| Model                                                          | Weight | Reference basis       |
+| -------------------------------------------------------------- | -----: | --------------------- |
+| [CS-EG106](../data/components/microshift-cs-eg106-11-48.json)  |  417 g | Dated publication     |
+| [CS-EG116](../data/components/microshift-cs-eg116-11-50.json)  |  497 g | Dated publication     |
+| [CS-H114](../data/components/microshift-cs-h114-11-50.json)    |  664 g | Dated publication     |
+| [CS-H093A](../data/components/microshift-cs-h093a-11-42.json)  |  440 g | Dated publication     |
+| [RD-M6195L](../data/components/microshift-rd-m6195l.json)      |  388 g | Dated publication     |
+| [RD-M619L](../data/components/microshift-rd-m619l.json)        |  318 g | Dated publication     |
+| [SL-M9195-R](../data/components/microshift-sl-m9195-r.json)    |  120 g | Dated publication     |
+| [CS-HG90](../data/components/shimano-cs-hg90-7-i.json)         |  325 g | Dated publication     |
+| [L-284](../data/components/shimano-l-284.json)                 |   75 g | Catalogue shifter set |
+| [LA-110](../data/components/shimano-la-110.json)               |   57 g | Catalogue shifter set |
+| [LB-630](../data/components/shimano-lb-630.json)               |   58 g | Catalogue shifter set |
+| [SL-6100](../data/components/shimano-sl-6100.json)             |   88 g | Catalogue shifter set |
+| [SL-QB11](../data/components/shimano-sl-qb11.json)             |   88 g | Catalogue shifter set |
+| [SL-6200](../data/components/shimano-sl-6200.json)             |   58 g | Catalogue shifter set |
+| [SL-6207-BA](../data/components/shimano-sl-6207-ba.json)       |   63 g | Catalogue shifter set |
+| [SL-6208-6FCAI](../data/components/shimano-sl-6208-6fcai.json) |   69 g | Catalogue shifter set |
+| [SL-M730](../data/components/shimano-sl-m730.json)             |  191 g | Catalogue shifter set |
+| [SL-MT60](../data/components/shimano-sl-mt60.json)             |  210 g | Catalogue shifter set |
+| [SL-AT12](../data/components/shimano-sl-at12.json)             |   94 g | Catalogue shifter set |
+| [SL-AT22](../data/components/shimano-sl-at22.json)             |   85 g | Catalogue shifter set |
+| [SL-AT23](../data/components/shimano-sl-at23.json)             | 46.8 g | Catalogue shifter set |
 
 The microSHIFT references use the [2026 catalogue](https://www.microshift.com/wp-content/uploads/2026/11/2026_-Microshift_Catalog_261105.pdf), a dated manufacturer publication whose file is identified as 261105 and whose PDF metadata gives 5 November 2026. PDF spreads **7–8** establish CS-H114, CS-EG116 and CS-EG106. PDF spread **10**, printed pp. 15–16, establishes the ADVENT controls, long-cage derailleurs and CS-H093A. The exact speed counts, tooth ranges, clutch distinctions and single-right-hand shifter basis remain unchanged.
 
@@ -44,14 +44,14 @@ The thirteen Shimano control references are documented two-lever sets, not masse
 
 ## Previously missing weighted models
 
-| Model | Weight |
-| --- | ---: |
-| [HP-M900](../data/components/shimano-hp-m900.json) | 119 g |
-| [HP-M901](../data/components/shimano-hp-m901.json) | 136 g |
-| [HP-M902](../data/components/shimano-hp-m902.json) | 167 g |
-| [SP-M910](../data/components/shimano-sp-m910.json) | 215 g |
-| [SP-M900](../data/components/shimano-sp-m900.json) | 270 g |
-| [SP-M730](../data/components/shimano-sp-m730.json) | 296 g |
+| Model                                              | Weight |
+| -------------------------------------------------- | -----: |
+| [HP-M900](../data/components/shimano-hp-m900.json) |  119 g |
+| [HP-M901](../data/components/shimano-hp-m901.json) |  136 g |
+| [HP-M902](../data/components/shimano-hp-m902.json) |  167 g |
+| [SP-M910](../data/components/shimano-sp-m910.json) |  215 g |
+| [SP-M900](../data/components/shimano-sp-m900.json) |  270 g |
+| [SP-M730](../data/components/shimano-sp-m730.json) |  296 g |
 
 All six come from the [1997 dealer sales/support manual, PDF/printed p. 34](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=34). The continuous range columns on [p. 32](https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=32) identify the XTR M950 and Deore XT M739 offerings. The catalogue is the manufacturer-hosted technical reference; no guessed service-document link or equivalence with a similarly numbered model is introduced.
 

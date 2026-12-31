@@ -3,9 +3,7 @@
   "slug": "pd-m747",
   "name": "Dual-sided SPD pedal pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m950"
-  ],
+  "groupset_ids": ["shimano-xtr-m950"],
   "type": "pedals",
   "model_number": "PD-M747",
   "weight_g": 393,

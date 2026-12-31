@@ -1,0 +1,24 @@
+{
+  "id": "sram-x7-9-speed",
+  "slug": "x7-9-speed",
+  "name": "X7",
+  "manufacturer_id": "sram",
+  "model_number": "9-speed",
+  "start_year": 2010,
+  "category": "mtb",
+  "sources": [
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=40",
+      "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 40: X-7 named off-road rear-derailleur range, eight/nine-speed SRAM 1:1 actuation, cage options and limits; 2010 publication footer"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=54",
+      "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 54: X-7 matching named front/rear trigger controls: three front and nine rear indexed speeds"
+    },
+    {
+      "url": "https://www.sram.com/globalassets/document-hierarchy/user-manuals/sram-mtb/drivetrain/2010-sram-technical-manual.pdf#page=57",
+      "title": "Original SRAM 2010 Technical Manual, English edition, GEN.0000000001482, PDF/printed p. 57: X-7 Shorty twist controls, separately catalogued indexed triple-front and nine-speed rear versions"
+    }
+  ],
+  "generation": "Nine-speed X-7 MTB reference documented in the SRAM 2010 Technical Manual. The recorded year establishes availability in this dated edition, not the range’s first introduction. SRAM 1:1 eight/nine-speed rear-derailleur family with a selected triple/nine-speed control configuration, separate from later ten-speed Exact Actuation and Eagle generations."
+}

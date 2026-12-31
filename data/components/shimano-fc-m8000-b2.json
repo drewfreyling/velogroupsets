@@ -3,9 +3,7 @@
   "slug": "fc-m8000-b2",
   "name": "Deore XT crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8000"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8000"],
   "type": "crankset",
   "model_number": "FC-M8000-B2",
   "weight_g": 721.6,
@@ -39,28 +37,16 @@
   ],
   "specifications": {
     "crank_length_mm": 175,
-    "chainrings_teeth": [
-      36,
-      26
-    ],
+    "chainrings_teeth": [36, 26],
     "includes_bottom_bracket": false,
     "front_speeds": 2,
     "rear_speeds": 11,
     "chain_line_mm": 51.8,
-    "bolt_circle_diameters_mm": [
-      96,
-      64
-    ],
+    "bolt_circle_diameters_mm": [96, 64],
     "q_factor_mm": 176,
     "compatible_chain": "HG-X11",
-    "available_chainring_combinations": [
-      "34/24T",
-      "36/26T"
-    ],
-    "available_crank_lengths_mm": [
-      170,
-      175
-    ],
+    "available_chainring_combinations": ["34/24T", "36/26T"],
+    "available_crank_lengths_mm": [170, 175],
     "bottom_bracket_interface": "HOLLOWTECH II",
     "chainring_spider_arms": 4
   }

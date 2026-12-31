@@ -3,9 +3,7 @@
   "slug": "rd-m806-gs",
   "name": "Saint GS-cage nine-speed rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-saint-m800"
-  ],
+  "groupset_ids": ["shimano-saint-m800"],
   "type": "rear-derailleur",
   "model_number": "RD-M806-GS",
   "weight_g": 339,

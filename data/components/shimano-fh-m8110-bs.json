@@ -3,9 +3,7 @@
   "slug": "fh-m8110-bs",
   "name": "Deore XT 148 mm straight-pull Center Lock rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m8100"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m8100"],
   "type": "rear-hub",
   "model_number": "FH-M8110-BS",
   "weight_g": 306,
@@ -37,9 +35,7 @@
     "axle_type": "12 mm E-THRU",
     "rotor_mount": "Center Lock",
     "over_locknut_dimension_mm": 148,
-    "available_spoke_holes": [
-      28
-    ],
+    "available_spoke_holes": [28],
     "flange_distance_mm": 55.95,
     "dish_mm": 6.78,
     "flange_pitch_circle_diameter_left_mm": 45,
@@ -54,24 +50,14 @@
     "hub_shell_material": "Aluminum",
     "hub_shell_finish": "Anodized",
     "axle_material": "Aluminum",
-    "weight_exclusions": [
-      "Axle",
-      "Quick release",
-      "Lock ring"
-    ],
+    "weight_exclusions": ["Axle", "Quick release", "Lock ring"],
     "through_axle_diameter_mm": 12,
     "rear_speeds": 12,
     "ten_tooth_cog_compatible": true,
     "maximum_engagement_angle_degrees": 7,
     "spoke_type": "Straight pull",
-    "compatible_effective_rim_diameter_range_mm": [
-      550,
-      610
-    ],
-    "compatible_rim_offset_range_mm": [
-      0,
-      3
-    ],
+    "compatible_effective_rim_diameter_range_mm": [550, 610],
+    "compatible_rim_offset_range_mm": [0, 3],
     "lacing_note": "3 cross only, counting intersections including spoke heads inside the hub shell. Some calculators call this 2 cross; consult Shimano for details.",
     "bearing_system": "Cup and cone angular contact"
   }

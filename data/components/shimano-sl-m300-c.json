@@ -3,9 +3,7 @@
   "slug": "sl-m300-c",
   "name": "Exage 300LX 7-speed shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-exage-300lx-m300"
-  ],
+  "groupset_ids": ["shimano-exage-300lx-m300"],
   "type": "shifters",
   "model_number": "SL-M300-C",
   "weight_g": null,

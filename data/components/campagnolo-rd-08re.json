@@ -3,9 +3,7 @@
   "slug": "rd-08re",
   "name": "Record eight-speed rear derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-record-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-record-8-speed"],
   "type": "rear-derailleur",
   "model_number": "RD-08RE",
   "weight_g": 234,

@@ -3,9 +3,7 @@
   "slug": "hp-7410",
   "name": "Dura-Ace headset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-dura-ace-7400"
-  ],
+  "groupset_ids": ["shimano-dura-ace-7400"],
   "type": "headset",
   "model_number": "HP-7410",
   "weight_g": 101,
@@ -48,10 +46,7 @@
     "headset_type": "Threaded cartridge",
     "sealed_cartridge_bearings": true,
     "stack_height_mm": 37.6,
-    "available_headset_standards": [
-      "English",
-      "JIS"
-    ],
+    "available_headset_standards": ["English", "JIS"],
     "locknut_material": "Aluminum",
     "locknut_finish": "Anodized",
     "cup_material": "Aluminum",
@@ -70,10 +65,7 @@
     "jis_crown_race_diameter_mm": 27,
     "upper_cone_height_mm": 24.1,
     "lower_cone_height_mm": 13.5,
-    "available_threads": [
-      "BC 1 inch × 24 TPI (English/JIS)",
-      "M25 × 1.0 mm (French, 1995 table)"
-    ],
+    "available_threads": ["BC 1 inch × 24 TPI (English/JIS)", "M25 × 1.0 mm (French, 1995 table)"],
     "bearing_unit_seal": "Rubber"
   }
 }

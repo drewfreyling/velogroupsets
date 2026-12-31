@@ -1,0 +1,43 @@
+{
+  "id": "campagnolo-ekar-c13",
+  "slug": "ekar-c13",
+  "name": "Ekar / Ekar GT C13 chain",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-ekar-13-speed", "campagnolo-ekar-gt-13-speed"],
+  "type": "chain",
+  "model_number": "Ekar C13",
+  "weight_g": 242,
+  "weight_description": "Manufacturer-listed 242 g for the Ekar C13 117-link C-Link reference. The manufacturer separately lists the pin-fastened 118-link reference at the same 242 g; that is an alternative assembly, not a reason to rescale either weight. The named C13 chain is documented for original Ekar and Ekar GT.",
+  "technical_document": {
+    "url": "https://www.campagnolo.com/gb-en/ekar-c13-chain/CCNEKAR1X13S.html",
+    "title": "Campagnolo Ekar C13 chain: exact 242 g at 117 links with C-Link / 118 links with pin; shared Ekar/Ekar GT technical-manual reference",
+    "retrieved_on": "2026-12-26"
+  },
+  "sources": [
+    {
+      "url": "https://www.campagnolo.com/gb-en/ekar-c13-chain/CCNEKAR1X13S.html",
+      "title": "Campagnolo Ekar C13 chain: exact 242 g at 117 links with C-Link / 118 links with pin; shared Ekar/Ekar GT technical-manual reference",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.campagnolo.com/on/demandware.static/-/Library-Sites-campagnoloLibrary/default/dw12beb808/pdf/035_2482_Campagnolo-catalogue-6-2022-ENG.pdf#page=9",
+      "title": "Campagnolo 2022 manufacturer catalogue, PDF p. 9: C13 chain: 242 g, 117 links / C-Link or 118 links / pin",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.campagnolo.com/gb-en/ekar-gt-c13-chain/CCNEKAR1X13SGT.html",
+      "title": "Campagnolo Ekar GT C13 chain: same named C13 connector-specific references and shared Ekar/Ekar GT chain manual",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.campagnolo.com/gb-en/ekar-gt-groupset/",
+      "title": "Campagnolo Ekar GT manufacturer groupset page: named controls, rear derailleur, crankset, Ekar caliper, C13 chain and Pro-Tech cups",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 13,
+    "link_count": 117,
+    "reference_configuration": "117 links, C-Link fastening; separate manufacturer 118-link / pin option retained in the description."
+  }
+}

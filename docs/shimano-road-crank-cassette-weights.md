@@ -4,11 +4,11 @@ Reviewed on **28 November 2026**. This pass adds **four weighted components**: t
 
 ## Crankset references
 
-| Component | Weighed configuration | Weight | BCD / spider | Manufacturer weight reference |
-| --- | --- | ---: | --- | --- |
-| [FC-RS510](../data/components/shimano-fc-rs510.json) | 170 mm, 50/34T, excludes bottom bracket | 908 g | 110 mm / four arms | [2017–2018 specifications v2.8, PDF 171 / printed 168](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=171) |
-| [FC-RS500](../data/components/shimano-fc-rs500.json) | 170 mm, 46/36T, excludes bottom bracket | 790 g | 110 mm / five arms | Same table |
-| [FC-CX50](../data/components/shimano-fc-cx50.json) | 170 mm, 46/36T, excludes bottom bracket | 798 g | 110 mm / five arms | [PDF 172 / printed 169](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=172) |
+| Component                                            | Weighed configuration                   | Weight | BCD / spider       | Manufacturer weight reference                                                                                                                              |
+| ---------------------------------------------------- | --------------------------------------- | -----: | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [FC-RS510](../data/components/shimano-fc-rs510.json) | 170 mm, 50/34T, excludes bottom bracket |  908 g | 110 mm / four arms | [2017–2018 specifications v2.8, PDF 171 / printed 168](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=171) |
+| [FC-RS500](../data/components/shimano-fc-rs500.json) | 170 mm, 46/36T, excludes bottom bracket |  790 g | 110 mm / five arms | Same table                                                                                                                                                 |
+| [FC-CX50](../data/components/shimano-fc-cx50.json)   | 170 mm, 46/36T, excludes bottom bracket |  798 g | 110 mm / five arms | [PDF 172 / printed 169](https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=172)                                |
 
 Both pages explicitly define their weight row as **170 mm, w/o BB**. The selected tooth counts are retained beside each mass. The exact manufacturer drawings linked on the records confirm the model identities, chainring combinations and 110 mm bolt circles. The four-arm and five-arm patterns remain distinct; matching BCD alone does not establish chainring interchangeability. These are actual 170 mm references under the [crankset guidelines](weights-guidelines.md#cranksets), with no length conversion or bottom-bracket subtraction.
 

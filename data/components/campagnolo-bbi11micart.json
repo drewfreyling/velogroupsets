@@ -3,9 +3,7 @@
   "slug": "bbi11micart",
   "name": "Mirage square-taper cartridge bottom bracket",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-mirage-8-speed"
-  ],
+  "groupset_ids": ["campagnolo-mirage-8-speed"],
   "type": "bottom-bracket",
   "model_number": "BBI11MICART",
   "weight_g": 374,

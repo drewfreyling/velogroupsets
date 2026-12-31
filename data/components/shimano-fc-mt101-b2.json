@@ -3,10 +3,7 @@
   "slug": "fc-mt101-b2",
   "name": "MTB crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-alivio-m3100",
-    "shimano-altus-m2000"
-  ],
+  "groupset_ids": ["shimano-alivio-m3100", "shimano-altus-m2000"],
   "type": "crankset",
   "model_number": "FC-MT101-B2",
   "weight_g": null,
@@ -36,9 +33,7 @@
   "specifications": {
     "front_speeds": 2,
     "rear_speeds": 9,
-    "available_chainring_combinations": [
-      "36/22T"
-    ],
+    "available_chainring_combinations": ["36/22T"],
     "chainline_mm": 51.8
   }
 }

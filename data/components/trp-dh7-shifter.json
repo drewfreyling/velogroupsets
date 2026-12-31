@@ -1,0 +1,33 @@
+{
+  "id": "trp-dh7-shifter",
+  "slug": "dh7-shifter",
+  "name": "DH7 right-hand shifter",
+  "manufacturer_id": "trp",
+  "groupset_ids": ["trp-dh7"],
+  "type": "shifters",
+  "model_number": "DH7",
+  "weight_g": 120,
+  "weight_description": "Manufacturer-listed 120 g for one complete DH7 right-hand rear-shift control, represented in the manual’s single-chainring 7-speed drivetrain configuration. This is one control, not a fictitious left/right pair; cable/housing inclusion is unspecified.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://tektro.eu/trp/featured_item/dh7/",
+      "title": "Tektro Europe manufacturer DH7 range: exact rear derailleur and one 7-speed control, 272 g derailleur reference and 120 g single shifter",
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://tektro.eu/wp-content/uploads/TRP-Schaltung-DH7-TR12-IM_Bedienungsanleitung.pdf",
+      "title": "Original TRP DH7/TR12 installation manual distributed by Tektro Europe: complete controls, derailleur and single-chainring reference diagrams",
+      "retrieved_on": "2026-12-26"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Single",
+    "control_side": "Right",
+    "front_speeds": 1,
+    "rear_speeds": 7,
+    "shifting": "Mechanical",
+    "control_type": "Trigger shifter",
+    "reference_configuration": "One right-hand 7-speed control in the documented 1× system."
+  }
+}

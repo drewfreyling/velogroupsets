@@ -2,12 +2,12 @@
 
 Reviewed on **24 December 2026** using original Shimano catalogues, specification tables and factory service documents. Three missing models gain 50 specification entries; the existing BR-R650 gains seven construction entries and four documented groupset memberships. All fields already exist in the catalogue, and schemas are unchanged.
 
-| Model | Addition | Weight |
-| --- | --- | --- |
-| [SP-R600](../data/components/shimano-sp-r600.json) | Round 27.2 mm × 330 mm seatpost, one-bolt clamp, easy adjustment, anodized aluminum construction | **250 g** |
-| [BR-R560](../data/components/shimano-br-r560.json) | 49 mm short-reach caliper pair, R55C2 cartridge shoes, controls, materials, lever and fixing-nut references | Not yet sourced |
-| [BR-R450](../data/components/shimano-br-r450.json) | 57 mm long-reach caliper pair, R50T2 shoes, SUPER SLR compatibility, controls, materials, lever and fixing-nut references | Not yet sourced |
-| [BR-R650](../data/components/shimano-br-r650.json) | Aluminum holder/arms/gate/QR construction, titanium-fastener flags and earlier road-range memberships | Existing unknown weight, unchanged |
+| Model                                              | Addition                                                                                                                  | Weight                             |
+| -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
+| [SP-R600](../data/components/shimano-sp-r600.json) | Round 27.2 mm × 330 mm seatpost, one-bolt clamp, easy adjustment, anodized aluminum construction                          | **250 g**                          |
+| [BR-R560](../data/components/shimano-br-r560.json) | 49 mm short-reach caliper pair, R55C2 cartridge shoes, controls, materials, lever and fixing-nut references               | Not yet sourced                    |
+| [BR-R450](../data/components/shimano-br-r450.json) | 57 mm long-reach caliper pair, R50T2 shoes, SUPER SLR compatibility, controls, materials, lever and fixing-nut references | Not yet sourced                    |
+| [BR-R650](../data/components/shimano-br-r650.json) | Aluminum holder/arms/gate/QR construction, titanium-fastener flags and earlier road-range memberships                     | Existing unknown weight, unchanged |
 
 ## SP-R600 weight and construction
 

@@ -3,9 +3,7 @@
   "slug": "rd-ax10",
   "name": "Positron AX rear derailleur",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ax-road"
-  ],
+  "groupset_ids": ["shimano-ax-road"],
   "type": "rear-derailleur",
   "model_number": "RD-AX10",
   "weight_g": 283,

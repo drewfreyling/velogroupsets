@@ -3,9 +3,7 @@
   "slug": "fc-m570-4",
   "name": "Deore LX crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-lx-m570"
-  ],
+  "groupset_ids": ["shimano-deore-lx-m570"],
   "type": "crankset",
   "model_number": "FC-M570-4",
   "weight_g": 718,
@@ -34,15 +32,8 @@
   ],
   "specifications": {
     "crank_length_mm": 175,
-    "chainrings_teeth": [
-      44,
-      32,
-      22
-    ],
+    "chainrings_teeth": [44, 32, 22],
     "includes_bottom_bracket": false,
-    "bolt_circle_diameters_mm": [
-      104,
-      64
-    ]
+    "bolt_circle_diameters_mm": [104, 64]
   }
 }

@@ -3,9 +3,7 @@
   "slug": "fc-4703",
   "name": "Tiagra triple crankset",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-tiagra-4700"
-  ],
+  "groupset_ids": ["shimano-tiagra-4700"],
   "type": "crankset",
   "model_number": "FC-4703",
   "weight_g": null,
@@ -40,28 +38,20 @@
   "specifications": {
     "front_speeds": 3,
     "rear_speeds": 10,
-    "chainrings_teeth": [
-      50,
-      39,
-      30
-    ],
+    "chainrings_teeth": [50, 39, 30],
     "includes_bottom_bracket": false,
-    "bolt_circle_diameters_mm": [
-      110,
-      74
-    ],
+    "bolt_circle_diameters_mm": [110, 74],
     "chainline_mm": 45,
     "q_factor_mm": 158.8,
     "compatible_chain": "HG-X 10-speed",
-    "available_crank_lengths_mm": [
-      165,
-      170,
-      172.5,
-      175
-    ],
-    "available_chainring_combinations": [
-      "50/39/30T"
-    ],
-    "chainring_spider_arms": 4
+    "available_crank_lengths_mm": [165, 170, 172.5, 175],
+    "available_chainring_combinations": ["50/39/30T"],
+    "chainring_spider_arms": 4,
+    "crankset_construction": "2-piece",
+    "crank_arm_material": "Aluminum",
+    "crank_arm_finish": "Anodized",
+    "chainring_material": "Aluminum+GFRP outer chainring; aluminum middle chainring; steel inner chainring",
+    "compatible_bottom_brackets": ["BB-RS501", "BB-RS500-PB"],
+    "includes_chain_guard": false
   }
 }

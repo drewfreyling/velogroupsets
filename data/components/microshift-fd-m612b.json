@@ -3,9 +3,7 @@
   "slug": "fd-m612b",
   "name": "XLE front derailleur",
   "manufacturer_id": "microshift",
-  "groupset_ids": [
-    "microshift-xle-10"
-  ],
+  "groupset_ids": ["microshift-xle-10"],
   "type": "front-derailleur",
   "model_number": "FD-M612B",
   "weight_g": 156,
@@ -52,10 +50,7 @@
     "maximum_chainring_teeth": 44,
     "chainline_mm": 48.8,
     "maximum_front_difference_teeth": 14,
-    "chainstay_angle_range_degrees": [
-      66,
-      69
-    ],
+    "chainstay_angle_range_degrees": [66, 69],
     "minimum_large_chainring_teeth": 38,
     "specification_reference_note": "The 2018 catalogue gives conflicting cable routing for FD-M612B: the FD-M612-B/D product block on printed page 27 says dual pull, while the exact FD-M612B band-model technical column on printed page 36 says down pull. No configuration distinction resolves the conflict, so cable routing remains unknown. The separately named fat-tire FD-M612-D-T top-pull option is not assigned to this band-mounted model."
   }

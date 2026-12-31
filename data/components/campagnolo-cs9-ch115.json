@@ -3,10 +3,7 @@
   "slug": "cs9-ch115",
   "name": "Chorus eleven-speed cassette (11–25T)",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-chorus-11-speed",
-    "campagnolo-chorus-eps-11-speed"
-  ],
+  "groupset_ids": ["campagnolo-chorus-11-speed", "campagnolo-chorus-eps-11-speed"],
   "type": "cassette",
   "model_number": "CS9-CH115",
   "weight_g": 247,

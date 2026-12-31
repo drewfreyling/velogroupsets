@@ -3,9 +3,7 @@
   "slug": "bb-sl32",
   "name": "Integer AX Octa Joint bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-ax-road"
-  ],
+  "groupset_ids": ["shimano-ax-road"],
   "type": "bottom-bracket",
   "model_number": "BB-SL32",
   "weight_g": 325,

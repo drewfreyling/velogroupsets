@@ -3,9 +3,7 @@
   "slug": "st-m950",
   "name": "Rapidfire combined shift/brake lever pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-xtr-m950"
-  ],
+  "groupset_ids": ["shimano-xtr-m950"],
   "type": "shifters",
   "model_number": "ST-M950",
   "weight_g": 327,

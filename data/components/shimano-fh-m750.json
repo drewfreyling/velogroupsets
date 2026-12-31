@@ -3,9 +3,7 @@
   "slug": "fh-m750",
   "name": "FH-M750 rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m750"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m750"],
   "type": "rear-hub",
   "model_number": "FH-M750",
   "weight_g": null,

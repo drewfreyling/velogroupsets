@@ -3,9 +3,7 @@
   "slug": "fd-22fvl3",
   "name": "Veloce Triple 32 mm clamp front derailleur",
   "manufacturer_id": "campagnolo",
-  "groupset_ids": [
-    "campagnolo-veloce-9-speed"
-  ],
+  "groupset_ids": ["campagnolo-veloce-9-speed"],
   "type": "front-derailleur",
   "model_number": "FD-22FVL3",
   "weight_g": 115,

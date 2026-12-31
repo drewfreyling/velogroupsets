@@ -3,9 +3,7 @@
   "slug": "hb-m760",
   "name": "Deore XT front hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": [
-    "shimano-deore-xt-m760"
-  ],
+  "groupset_ids": ["shimano-deore-xt-m760"],
   "type": "front-hub",
   "model_number": "HB-M760",
   "weight_g": 150,
@@ -35,10 +33,7 @@
   "specifications": {
     "axle_type": "Quick release",
     "over_locknut_dimension_mm": 100,
-    "available_spoke_holes": [
-      32,
-      36
-    ],
+    "available_spoke_holes": [32, 36],
     "flange_pitch_circle_diameter_mm": 38,
     "flange_distance_mm": 71.6,
     "quick_release_skewer_length_mm": 133,
@@ -50,10 +45,7 @@
     "hub_shell_finish": "Anodized",
     "cone_finish": "CBN",
     "quick_release_lever_material": "Aluminum",
-    "available_model_variants": [
-      "HB-M760-L (black)",
-      "HB-M760-S (silver)"
-    ]
+    "available_model_variants": ["HB-M760-L (black)", "HB-M760-S (silver)"]
   },
   "weight_excludes_skewers": true
 }
