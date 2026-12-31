@@ -129,12 +129,12 @@ jobs:
             failed=1
           }
           exit "$failed"
-      - name: Production catalogue-only build and browser checks
+      - name: Production community build and browser checks with uploads disabled
         if: matrix.target == 'production'
         id: production-tests
         env:
           SITE_URL: https://velogroupsets.com
-          PUBLIC_COMMUNITY_ENABLED: 'false'
+          PUBLIC_COMMUNITY_ENABLED: 'true'
           PUBLIC_SITE_OPERATOR: Drew Freyling
           PUBLIC_CONTACT_EMAIL: contact@velogroupsets.com
           CONTACT_READY: 'true'

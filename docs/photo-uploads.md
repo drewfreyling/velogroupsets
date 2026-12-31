@@ -103,7 +103,7 @@ The approved-photo origin and Turnstile site key are derived from reviewed OpenT
 
 ## Infrastructure and rollout
 
-OpenTofu adds `velogroupsets-<environment>-evidence` as private R2 storage with `prevent_destroy`, public `r2.dev` disabled and no automatic expiry. No custom domain is attached to evidence or temporary uploads. Staging configuration requests `images.staging.velogroupsets.com` for the approved-photo bucket with TLS 1.3. Production remains opt-in.
+OpenTofu adds `velogroupsets-<environment>-evidence` as private R2 storage with `prevent_destroy`, public `r2.dev` disabled and no automatic expiry. No custom domain is attached to evidence or temporary uploads. Staging configuration requests `images.staging.velogroupsets.com` for the approved-photo bucket with TLS 1.3. Production requests `images.velogroupsets.com` with the same restrictions. Follow the [production rollout](production-launch.md#rollout) before deploying. The production Worker blocks uploads and publication even when staging readiness flags are set.
 
 1. Validate the change and review an environment-specific OpenTofu plan. Apply that exact saved plan through the protected [infrastructure workflow](../.github/workflows/opentofu.yml). Inspect any unexpected change before approving. The application does not create or adopt resources outside this ownership boundary.
 2. Complete the operator/mailbox, Google, Turnstile, purge token and CSAM setup above. Keep `UPLOADS_ENABLED=false` while working through setup.

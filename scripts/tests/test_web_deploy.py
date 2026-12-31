@@ -5,22 +5,40 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from prepare_web_deploy import make_config
 
 class DeploymentConfigTests(unittest.TestCase):
-    def test_production_is_catalogue_only_even_if_upload_settings_are_supplied(self):
-        config=make_config('production','a'*40,{}, {'UPLOADS_ENABLED':'true','GOOGLE_CLIENT_ID':'unused',
-            'GOOGLE_CLIENT_SECRET':'must not escape','CSAM_SCANNING_CONFIRMED':'true'})
+    def test_production_uses_isolated_bindings_and_locks_uploads(self):
+        settings = {'UPLOADS_ENABLED':'true','GOOGLE_CLIENT_ID':'example','TURNSTILE_SITE_KEY':'fixture',
+                    'GOOGLE_CLIENT_SECRET':'must not escape','CSAM_SCANNING_CONFIRMED':'true',
+                    'PHOTOS_BASE_URL':'https://images.velogroupsets.com'}
+        config = make_config('production','a'*40,self.bindings('production'),settings)
         self.assertEqual(config['name'],'velogroupsets-production')
-        self.assertEqual(config['vars']['COMMUNITY_ENABLED'],'false')
+        self.assertEqual(config['vars']['COMMUNITY_ENABLED'],'true')
         self.assertEqual(config['vars']['UPLOADS_ENABLED'],'false')
         self.assertEqual(config['vars']['SITE_ORIGIN'],'https://velogroupsets.com')
-        self.assertEqual(config['triggers']['crons'],[])
-        for key in ('d1_databases','r2_buckets','images','routes'):
-            self.assertNotIn(key,config)
+        self.assertEqual(config['vars']['GOOGLE_CLIENT_ID'],'example')
+        self.assertEqual(config['triggers']['crons'],['17 * * * *'])
+        self.assertEqual(config['images']['binding'],'IMAGES')
+        self.assertEqual(config['d1_databases'][0]['database_name'],'velogroupsets-production-community')
+        self.assertEqual(config['d1_databases'][0]['migrations_dir'],'db/migrations')
+        self.assertEqual([b['binding'] for b in config['r2_buckets']],['UPLOADS','PHOTOS','EVIDENCE'])
+        self.assertNotIn('routes',config)
         self.assertNotIn('must not escape',str(config))
-        self.assertNotIn('GOOGLE_CLIENT_ID',config['vars'])
+        for field in ('PHOTOS_BASE_URL','TURNSTILE_SITE_KEY'):
+            with self.assertRaises(ValueError):
+                make_config('production','a'*40,self.bindings('production'),{**settings,field:''})
+        with self.assertRaises(ValueError):
+            make_config('production','a'*40,self.bindings('production'),{**settings,'PHOTOS_BASE_URL':'https://images.staging.velogroupsets.com'})
+        wrong = self.bindings('production')
+        wrong['r2_buckets'][0]['bucket_name'] = 'velogroupsets-staging-uploads'
+        for bindings in (self.bindings(), wrong, {**wrong,'r2_buckets':wrong['r2_buckets'][:2]}):
+            with self.assertRaises(ValueError):
+                make_config('production','a'*40,bindings,settings)
 
     def bindings(self,env='staging'):
+        buckets = [('UPLOADS','uploads'),('PHOTOS','photos')]
+        if env == 'production':
+            buckets.append(('EVIDENCE','evidence'))
         return {'d1_databases':[{'binding':'COMMUNITY_DB','database_name':f'velogroupsets-{env}-community','database_id':'01234567-0123-0123-0123-0123456789ab'}],
-                'r2_buckets':[{'binding':key,'bucket_name':f'velogroupsets-{env}-{suffix}'} for key,suffix in [('UPLOADS','uploads'),('PHOTOS','photos')]]}
+                'r2_buckets':[{'binding':key,'bucket_name':f'velogroupsets-{env}-{suffix}'} for key,suffix in buckets]}
 
     def test_existing_bindings_are_environment_checked_and_allowlisted(self):
         bindings=self.bindings()
@@ -51,23 +69,27 @@ class DeploymentConfigTests(unittest.TestCase):
 
 class EncryptedOutputTests(unittest.TestCase):
     bindings = DeploymentConfigTests.bindings
-    def test_production_bootstrap_checks_reviewers_without_accessing_state(self):
+    def test_production_checks_reviewers_and_reads_existing_state(self):
         import tempfile
         from unittest.mock import patch
         import prepare_web_deploy as deploy
         template=(deploy.ROOT/'wrangler.jsonc').read_text()
         env={'TARGET_ENVIRONMENT':'production','GITHUB_SHA':'a'*40,'GITHUB_REF':'refs/heads/main',
              'GITHUB_REPOSITORY':'owner/repo','GH_TOKEN':'synthetic'}
+        outputs = {name:{'sensitive':False,'value':value} for name,value in {
+            'wrangler_bindings':self.bindings('production'), 'turnstile_site_key':'fixture',
+            'photos_base_url':'https://images.velogroupsets.com'}.items()}
         with tempfile.TemporaryDirectory() as temp:
             root=Path(temp);(root/'wrangler.jsonc').write_text(template)
             with patch.dict(deploy.os.environ,env,clear=True), patch.object(deploy,'ROOT',root), \
                  patch.object(deploy,'require_reviewers') as reviewers, patch.object(deploy,'s3_client') as storage, \
-                 patch.object(deploy,'encryption_env') as encryption:
+                 patch.object(deploy,'encryption_env'), patch.object(deploy,'read_state_outputs',return_value=outputs):
                 self.assertEqual(deploy.main(),0)
                 reviewers.assert_called_once_with('owner/repo','production','synthetic')
-                storage.assert_not_called();encryption.assert_not_called()
+                self.assertEqual(storage.return_value.get_object.call_args.kwargs['Key'],'state/production/terraform.tfstate')
                 config=__import__('json').loads((root/'wrangler.generated.json').read_text())
-                self.assertEqual(config['vars']['COMMUNITY_ENABLED'],'false')
+                self.assertEqual(config['vars']['COMMUNITY_ENABLED'],'true')
+                self.assertEqual(config['vars']['UPLOADS_ENABLED'],'false')
 
     def test_downloaded_ciphertext_uses_only_local_output_command(self):
         import json
