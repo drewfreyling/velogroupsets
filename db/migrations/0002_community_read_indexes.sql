@@ -1,6 +1,6 @@
 -- Ordered review and cleanup queues avoid scanning/sorting unrelated photo states.
-DROP INDEX moderation_queue;
-DROP INDEX preserved_photos;
+DROP INDEX IF EXISTS moderation_queue;
+DROP INDEX IF EXISTS preserved_photos;
 CREATE INDEX photos_review_queue ON photos(created_at,id)
   WHERE status IN ('pending','blocked');
 CREATE INDEX photos_processing_age ON photos(COALESCE(reviewed_at,created_at),id)
