@@ -19,7 +19,7 @@ export interface Env {
   COMMUNITY_ENABLED?: string;
   CSAM_SCANNING_CONFIRMED?: string;
   PHOTOS_BASE_URL?: string;
-  MODERATOR_EMAILS?: string;
+  MODERATOR_GOOGLE_SUBS?: string;
   PHOTO_CACHE_PURGE_TOKEN?: string;
   CLOUDFLARE_ZONE_ID?: string;
 }

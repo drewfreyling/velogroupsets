@@ -23,7 +23,7 @@ export async function communityRuntime() {
     UPLOADS_ENABLED: 'true',
     CSAM_SCANNING_CONFIRMED: 'true',
     PHOTOS_BASE_URL: 'https://images.example.test',
-    MODERATOR_EMAILS: 'moderator@example.test',
+    MODERATOR_GOOGLE_SUBS: 'approved-sub',
     TURNSTILE_SITE_KEY: 'test-site-key',
     TURNSTILE_SECRET: 'test-secret',
     PHOTO_CACHE_PURGE_TOKEN: 'test-purge-token',

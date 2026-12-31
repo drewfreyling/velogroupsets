@@ -66,7 +66,14 @@ async function user(role = 'member') {
   await env.COMMUNITY_DB.prepare(
     'INSERT INTO users (id,google_sub,email,display_name,role,created_at) VALUES (?,?,?,?,?,?)',
   )
-    .bind(id, id, email, role === 'moderator' ? 'Test moderator' : 'Test contributor', role, Date.now())
+    .bind(
+      id,
+      role === 'moderator' ? 'approved-sub' : id,
+      email,
+      role === 'moderator' ? 'Test moderator' : 'Test contributor',
+      role,
+      Date.now(),
+    )
     .run();
   await env.COMMUNITY_DB.prepare(
     'INSERT INTO sessions (token_hash,user_id,csrf_token,created_at,expires_at) VALUES (?,?,?,?,?)',
@@ -351,6 +358,7 @@ test('Google tokens require valid signatures, issuer, audience, nonce and verifi
     'google-test@example.test',
   );
   for (const claims of [
+    { sub: '' },
     { nonce: 'wrong' },
     { email_verified: false },
     { aud: 'wrong-client' },
@@ -425,6 +433,44 @@ test('Google sign-in requires active current acceptance and binds PKCE, state an
   assert.equal(consent.policy_version, POLICY_VERSION);
   const replay = await communityApi(callback, env, undefined, authDeps);
   assert.equal(replay.headers.get('Location'), '/account/?signIn=failed');
+});
+
+test('Google sign-in grants only the approved subject, even when email is reused', async () => {
+  const googleKeys = await localKeys();
+  async function signIn(sub, email) {
+    const started = await call('/api/auth/google/start', {
+      method: 'POST',
+      body: { policy_version: POLICY_VERSION, accepted_terms: true, turnstile_token: 'signin-proof' },
+    });
+    const params = new URL(started.headers.get('Location')).searchParams;
+    const state = params.get('state');
+    const signed = await token({ sub, email, nonce: params.get('nonce') });
+    const callback = new Request(
+      env.SITE_ORIGIN + '/api/auth/google/callback?state=' + state + '&code=test',
+      {
+        headers: { Cookie: '__Host-vg_oauth=' + state },
+      },
+    );
+    const response = await communityApi(callback, env, undefined, {
+      googleKeys,
+      fetcher: async () => Response.json({ id_token: signed }),
+    });
+    assert.equal(response.headers.get('Location'), '/account/');
+    const cookie = response.headers.getSetCookie().find((value) => value.startsWith('__Host-vg_session='));
+    const session = { token: cookie.split(';')[0].split('=')[1] };
+    return (await call('/api/moderation', { as: session })).status;
+  }
+
+  env.MODERATOR_GOOGLE_SUBS = 'another-sub, google-test-sub';
+  try {
+    assert.equal(await signIn('google-test-sub', 'first@example.test'), 200);
+    assert.equal(await signIn('google-test-sub', 'changed@example.test'), 200);
+    assert.equal(await signIn('different-sub', 'first@example.test'), 403);
+    env.MODERATOR_GOOGLE_SUBS = 'another-sub';
+    assert.equal(await signIn('google-test-sub', 'changed@example.test'), 403);
+  } finally {
+    env.MODERATOR_GOOGLE_SUBS = 'approved-sub';
+  }
 });
 
 test('per-user and site upload quotas are atomic under concurrent requests', async () => {
@@ -597,9 +643,25 @@ test('owners can remove their own photos but cannot remove someone else’s subm
   assert.equal((await env.PHOTOS.list()).objects.length, 0);
 });
 
+test('moderation follows the approved Google subject across email changes and legacy roles', async () => {
+  await env.COMMUNITY_DB.prepare('UPDATE users SET email=? WHERE id=?')
+    .bind('changed@example.test', moderator.id)
+    .run();
+  await env.COMMUNITY_DB.prepare("UPDATE users SET email=?,role='moderator' WHERE id=?")
+    .bind(moderator.email, other.id)
+    .run();
+  assert.equal((await call('/api/moderation', { as: moderator })).status, 200);
+  assert.equal((await call('/api/moderation', { as: other })).status, 403);
+  for (const value of [undefined, '[]', 'APPROVED-SUB', moderator.email, 'approved-sub,']) {
+    const overrides = { MODERATOR_GOOGLE_SUBS: value, MODERATOR_EMAILS: moderator.email };
+    assert.equal((await call('/api/moderation', { as: moderator }, overrides)).status, 403);
+    assert.equal((await call('/api/moderation', { as: other }, overrides)).status, 403);
+  }
+});
+
 test('removing a moderator allowlist entry immediately removes moderator privileges', async () => {
   assert.equal((await call('/api/moderation', { as: moderator })).status, 200);
-  assert.equal((await call('/api/moderation', { as: moderator }, { MODERATOR_EMAILS: '' })).status, 403);
+  assert.equal((await call('/api/moderation', { as: moderator }, { MODERATOR_GOOGLE_SUBS: '' })).status, 403);
 });
 
 test('concurrent preservation requests share one private evidence key', async () => {

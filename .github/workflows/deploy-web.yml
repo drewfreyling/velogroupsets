@@ -121,7 +121,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: 5ccb67114ff0fa1a13cb46ef3d08cb49
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
           TURNSTILE_SECRET: ${{ secrets.TURNSTILE_SECRET }}
-          MODERATOR_EMAILS: ${{ secrets.MODERATOR_EMAILS }}
+          MODERATOR_GOOGLE_SUBS: ${{ secrets.MODERATOR_GOOGLE_SUBS }}
           PHOTO_CACHE_PURGE_TOKEN: ${{ secrets.PHOTO_CACHE_PURGE_TOKEN }}
         run: python3 scripts/configure_worker_secrets.py
       - name: Deploy code and assets with Wrangler
