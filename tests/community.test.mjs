@@ -486,11 +486,11 @@ test('Google sign-in requires active current acceptance and binds PKCE, state an
     .bind('google-test-sub')
     .first();
   assert.equal(googleUser.display_name, 'Chosen public alias');
-  const token = cookies
+  const sessionToken = cookies
     .find((c) => c.startsWith('__Host-vg_session='))
     .split(';')[0]
     .split('=')[1];
-  const session = await (await call('/api/session', { as: { token } })).json();
+  const session = await (await call('/api/session', { as: { token: sessionToken } })).json();
   assert.equal(session.user.id, googleUser.id);
   const consent = await env.COMMUNITY_DB.prepare(
     "SELECT * FROM consents WHERE user_id=? AND action='account'",
