@@ -191,6 +191,40 @@ test('each photo upload requires fresh licence acceptance and preserves the sele
   }
 });
 
+test('community photos open at screen fit and zoom to the approved image size', async ({ page }) => {
+  await mockCommunity(page, { user: null });
+  const imageUrl = `/api/photos/${photoId}/file`;
+  const alt = 'Rear derailleur model markings';
+  const large = await sharp(jpeg).resize(1800, 1350).jpeg().toBuffer();
+  await page.route(`**${imageUrl}`, (route) => route.fulfill({ contentType: 'image/jpeg', body: large }));
+  await page.route('**/api/components/*/photos*', (route) =>
+    route.fulfill({
+      json: {
+        photos: [{ id: photoId, imageUrl, alt, contributor: 'Test contributor', width: 1800, height: 1350 }],
+      },
+    }),
+  );
+  await page.goto('/components/shimano/rd-r7000-gs/');
+  const open = page.getByRole('button', { name: /Enlarge photo/ });
+  await open.click();
+  const viewer = page.getByRole('dialog', { name: 'Community photo' });
+  const image = viewer.getByRole('img', { name: alt });
+  await expect(image).toBeVisible();
+  await expect(image).toHaveJSProperty('naturalWidth', 1800);
+  const fit = await image.boundingBox();
+  expect(fit.width).toBeLessThanOrEqual(page.viewportSize().width);
+  expect(fit.height).toBeLessThanOrEqual(page.viewportSize().height);
+  await viewer.getByRole('button', { name: 'Full size' }).click();
+  await expect(image).toHaveCSS('width', '1800px');
+  await expect(image).toHaveCSS('height', '1350px');
+  await viewer.getByRole('button', { name: 'Fit to screen' }).click();
+  await page.keyboard.press('Escape');
+  await expect(open).toBeFocused();
+  await open.press('Enter');
+  await viewer.getByRole('button', { name: 'Close' }).click();
+  await expect(viewer).toBeHidden();
+});
+
 test('approved photos use descriptions only as alt text and anonymous visitors can send a private report', async ({
   page,
 }) => {
