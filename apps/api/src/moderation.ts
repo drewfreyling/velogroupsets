@@ -1,5 +1,5 @@
 import type { Dependencies, Env } from './types.ts';
-import { componentFor } from './catalogue.ts';
+import { findComponent } from './catalogue.ts';
 import { requireModerator } from './auth.ts';
 import {
   boundedBody,
@@ -29,23 +29,58 @@ async function event(
     .bind(crypto.randomUUID(), actor, photoId, userId, action, reason, Date.now())
     .run();
 }
+const pageSize = 50;
+
+function queueCursor(value: string | null): [number, string] {
+  if (value === null) return [-1, ''];
+  const match = /^(\d{1,16}):([a-zA-Z0-9_-]{1,64})$/.exec(value);
+  if (!match || !Number.isSafeInteger(Number(match[1]))) throw new HttpError(400, 'Invalid queue cursor.');
+  return [Number(match[1]), match[2]];
+}
+
+function nextCursor(rows: { created_at: number; id: string }[]) {
+  const last = rows[pageSize - 1];
+  return rows.length > pageSize ? `${last.created_at}:${last.id}` : null;
+}
+
 export async function moderationQueue(request: Request, env: Env) {
   await requireModerator(request, env);
+  const params = new URL(request.url).searchParams;
   const [{ results: photos }, { results: reports }] = await db(env).batch([
-    db(env).prepare(
-      "SELECT p.id,p.user_id,p.component_id,p.alt_text,p.status,p.created_at,p.review_reason,p.legal_hold,u.display_name FROM photos p JOIN users u ON u.id=p.user_id WHERE p.status IN ('pending','blocked') ORDER BY p.created_at,p.id LIMIT 50",
-    ),
-    db(env).prepare(
-      'SELECT id,photo_id,reason,details,contact_email,created_at FROM reports WHERE resolved_at IS NULL ORDER BY created_at LIMIT 50',
-    ),
+    db(env)
+      .prepare(
+        `SELECT p.id,p.user_id,p.component_id,p.alt_text,p.status,p.created_at,p.review_reason,p.legal_hold,u.display_name
+       FROM photos p JOIN users u ON u.id=p.user_id
+       WHERE p.status IN ('pending','blocked') AND (p.created_at,p.id)>(?,?)
+       ORDER BY p.created_at,p.id LIMIT ?`,
+      )
+      .bind(...queueCursor(params.get('photoCursor')), pageSize + 1),
+    db(env)
+      .prepare(
+        `SELECT r.id,r.photo_id,r.reason,r.details,r.contact_email,r.created_at,
+              p.component_id,p.alt_text,p.status,p.legal_hold,u.display_name,
+              EXISTS (SELECT 1 FROM reports flag WHERE flag.photo_id=r.photo_id
+                      AND flag.resolved_at IS NULL AND flag.reason IN ('illegal','inappropriate')) AS restricted
+       FROM reports r JOIN photos p ON p.id=r.photo_id JOIN users u ON u.id=p.user_id
+       WHERE resolved_at IS NULL AND (r.created_at,r.id)>(?,?)
+       ORDER BY r.created_at,r.id LIMIT ?`,
+      )
+      .bind(...queueCursor(params.get('reportCursor')), pageSize + 1),
   ]);
   return json({
-    photos: photos.map((p: any) => ({
+    nextPhotoCursor: nextCursor(photos),
+    nextReportCursor: nextCursor(reports),
+    photos: photos.slice(0, pageSize).map((p: any) => ({
       ...p,
-      componentModel: componentFor(p.component_id).model,
-      previewUrl: p.status === 'pending' ? `/api/photos/${p.id}/preview` : null,
+      componentModel: findComponent(p.component_id)?.model ?? p.component_id,
+      previewUrl: p.status === 'pending' && !p.legal_hold ? `/api/photos/${p.id}/preview` : null,
     })),
-    reports,
+    reports: reports.slice(0, pageSize).map((r: any) => ({
+      ...r,
+      componentModel: findComponent(r.component_id)?.model ?? r.component_id,
+      previewUrl:
+        r.status === 'approved' && !r.legal_hold && !r.restricted ? `/api/photos/${r.photo_id}/file` : null,
+    })),
   });
 }
 export async function moderatePhoto(

@@ -306,7 +306,13 @@ test('moderators review a private pending preview and submit a reason before app
   });
   await page.goto('/moderation/');
   await expect(page.getByRole('img', { name: 'A teal test rectangle.' })).toBeVisible();
-  await expect(page.locator('#pending-photos')).not.toContainText('A teal test rectangle.');
+  await expect(page.locator('#pending-photos')).toContainText('Image description: A teal test rectangle.');
+  await page.getByRole('button', { name: /Enlarge photo/ }).click();
+  const viewer = page.getByRole('dialog');
+  await expect(viewer.getByRole('img')).toHaveAttribute('src', new RegExp(`/api/photos/${photoId}/preview$`));
+  await viewer.getByRole('button', { name: 'Full size' }).click();
+  await expect(viewer.getByRole('button', { name: 'Fit to screen' })).toBeVisible();
+  await page.keyboard.press('Escape');
   await page.getByRole('button', { name: 'Approve photo', exact: true }).click();
   expect(approved).toBe(false);
   await expect(page.getByRole('alert')).toContainText('Enter a review reason');
@@ -341,4 +347,72 @@ test('disabled setup never presents a working sign-in or upload invitation, and 
   }
   const config = await (await request.get('/api/community/config')).json();
   expect(config.uploadsAvailable).toBe(false);
+});
+
+test('moderators page each queue independently and inspect reported photos on demand', async ({ page }) => {
+  await mockCommunity(page, { user: { ...member, moderator: true } });
+  const image = `/api/photos/${photoId}/file`;
+  let fetched = false;
+  await page.route('**' + image, (route) => {
+    fetched = true;
+    return route.fulfill({ contentType: 'image/jpeg', body: jpeg });
+  });
+  await page.route('**/api/moderation*', (route) => {
+    const params = new URL(route.request().url()).searchParams;
+    const laterPhoto = params.get('photoCursor') === '100:a';
+    const laterReport = params.get('reportCursor') === '200:b';
+    const common = {
+      componentModel: 'RD-R7000-GS',
+      display_name: 'Test contributor',
+      alt_text: 'Visible model stamp',
+    };
+    return route.fulfill({
+      json: {
+        photos: [
+          {
+            ...common,
+            id: photoId,
+            status: 'blocked',
+            alt_text: laterPhoto ? 'Second submission' : 'First submission',
+          },
+        ],
+        reports: [
+          {
+            ...common,
+            id: 'report',
+            photo_id: photoId,
+            reason: 'privacy',
+            details: 'Test concern',
+            status: laterReport ? 'removed' : 'approved',
+            previewUrl: laterReport ? null : image,
+          },
+        ],
+        nextPhotoCursor: laterPhoto ? null : '100:a',
+        nextReportCursor: laterReport ? null : '200:b',
+      },
+    });
+  });
+  await page.goto('/moderation/');
+  const reports = page.locator('#photo-reports');
+  for (const text of [photoId, 'RD-R7000-GS', 'Test contributor', 'approved', 'Visible model stamp'])
+    await expect(reports).toContainText(text);
+  expect(fetched).toBe(false);
+  await page.getByRole('button', { name: 'View reported photo' }).click();
+  await expect(page.getByRole('dialog').getByRole('img')).toHaveJSProperty('naturalWidth', 64);
+  await page.keyboard.press('Escape');
+  await page.getByLabel('Resolution or action reason').fill('Draft reason');
+  await page.getByRole('button', { name: 'Next photos' }).click();
+  const photos = page.locator('#pending-photos');
+  await expect(photos).toContainText('Second submission');
+  await expect(photos.locator('img')).toHaveCount(0);
+  await expect(page.getByLabel('Resolution or action reason')).toHaveValue('Draft reason');
+  await page.getByRole('button', { name: 'Next reports' }).click();
+  await expect(reports).toContainText('removed');
+  await expect(reports.getByRole('button', { name: 'View reported photo' })).toHaveCount(0);
+  await expect(photos).toContainText('Second submission');
+  await page.getByRole('button', { name: 'Previous photos' }).click();
+  await expect(photos).toContainText('First submission');
+  await expect(reports).toContainText('removed');
+  await page.getByRole('button', { name: 'Previous reports' }).click();
+  await expect(reports).toContainText('approved');
 });

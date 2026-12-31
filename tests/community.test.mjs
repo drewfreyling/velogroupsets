@@ -361,8 +361,18 @@ test('anonymous reports stay private and evidence holds have no public image rou
   assert.equal(report.status, 201);
   assert.equal((await call('/api/moderation', { as: owner })).status, 403);
   const queue = await (await call('/api/moderation', { as: moderator })).json();
+  assert.equal(queue.reports[0].status, 'approved');
+  assert.equal(queue.reports[0].photo_id, id);
+  assert.equal(queue.reports[0].previewUrl, `/api/photos/${id}/file`);
+  assert.ok(queue.reports[0].componentModel);
+  assert.ok(queue.reports[0].alt_text);
   assert.equal(queue.reports[0].contact_email, 'reporter@example.test');
   assert.equal((await moderate(id, 'hold')).status, 200);
+  const held = await (await call('/api/moderation', { as: moderator })).json();
+  assert.equal(held.reports[0].previewUrl, null);
+  assert.equal(held.photos[0].previewUrl, null);
+  assert.equal(held.reports[0].status, 'blocked');
+  assert.equal(held.reports[0].legal_hold, 1);
   assert.equal((await env.EVIDENCE.list()).objects.length, 1);
   assert.equal((await env.PHOTOS.list()).objects.length, 0);
   assert.equal((await call(`/api/photos/${id}/file`)).status, 404);
@@ -871,4 +881,58 @@ test('cleanup preserves approved images while removing queued orphan copies with
   );
   assert.equal(observed.queries.filter((sql) => sql.includes('LEFT JOIN photos')).length, 1);
   assert.deepEqual(purgeCalls.at(-1).files, ['https://images.example.test/photos/orphan.jpg']);
+});
+
+test('moderation queues seek independently across tied timestamps and completed work', async () => {
+  const database = env.COMMUNITY_DB;
+  await database
+    .prepare(
+      `WITH RECURSIVE items(n) AS (VALUES(1) UNION ALL SELECT n+1 FROM items WHERE n<51)
+    INSERT INTO photos (id,user_id,component_id,caption,alt_text,status,policy_version,created_at)
+    SELECT printf('photo-%02d',n),?,'shimano-rd-r7000-gs','','Test description','pending',?,100 FROM items`,
+    )
+    .bind(owner.id, POLICY_VERSION)
+    .run();
+  await database
+    .prepare(
+      `INSERT INTO reports(id, photo_id,reason,details,created_at)
+    SELECT 'report-'||id,id,'privacy','Test concern',100 FROM photos`,
+    )
+    .run();
+  const queue = async (params = {}) => {
+    const res = await call('/api/moderation?' + new URLSearchParams(params), { as: moderator });
+    assert.equal(res.status, 200);
+    assert.equal(res.headers.get('cache-control'), 'no-store');
+    return res.json();
+  };
+  const first = await queue();
+  assert.equal(first.photos.length, 50);
+  assert.equal(first.reports.length, 50);
+  const photos = await queue({ photoCursor: first.nextPhotoCursor });
+  assert.deepEqual(
+    photos.photos.map((p) => p.id),
+    ['photo-51'],
+  );
+  assert.equal(photos.nextPhotoCursor, null);
+  assert.deepEqual(photos.reports, first.reports);
+  await database.prepare("UPDATE photos SET status='approved' WHERE id='photo-51'").run();
+  await database.prepare("UPDATE reports SET resolved_at=200 WHERE id='report-photo-01'").run();
+  const params = { reportCursor: first.nextReportCursor };
+  const reports = await queue(params);
+  assert.equal(reports.nextReportCursor, null);
+  assert.deepEqual(
+    reports.reports.map((r) => r.photo_id),
+    ['photo-51'],
+  );
+  assert.ok(reports.reports[0].previewUrl);
+  await database
+    .prepare(
+      "INSERT INTO reports(id,photo_id,reason,details,created_at) VALUES ('warning','photo-51','illegal','Test concern',101)",
+    )
+    .run();
+  assert.ok((await queue(params)).reports.every((r) => r.previewUrl === null));
+  for (const key of ['photoCursor', 'reportCursor']) {
+    assert.equal((await call('/api/moderation?' + key + '=bad', { as: moderator })).status, 400);
+    assert.equal((await call('/api/moderation?' + key + '=bad', { as: owner })).status, 403);
+  }
 });

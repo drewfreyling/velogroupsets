@@ -146,6 +146,12 @@ Node integration tests use real local D1, R2 and Images bindings (Sharp-based of
 
 All writes use parameterised SQL. Component IDs are checked against a generated allowlist shipped with the Worker; historical aliases resolve to the canonical component. Private/provider identifiers, cookies, original filenames, image bytes and report details are not logged or committed. The generated allowlist contains only curated public catalogue identifiers/URLs and is rebuilt before the app/Worker build.
 
+## Reviewing photos and reports
+
+The moderator console shows up to 50 entries per queue, oldest first. Use Previous and Next separately for photos and reports. The API accepts `photoCursor` and `reportCursor` from the corresponding `nextPhotoCursor` and `nextReportCursor` response fields. Migration `0003_report_pagination.sql` indexes reports by resolution, creation time and ID.
+
+Check the submitted description against the pending photo. Select the preview and choose **Full size** to inspect the sanitised image. Descriptions remain alternative text in the public gallery. Match reports by photo ID, component, contributor and current status. The console loads reported images only on request, through the approved photo endpoint. It withholds previews for blocked or held photos and for photos with unresolved illegal or inappropriate content reports. Record the action and resolve the report separately.
+
 ## Incident, takedown and privacy procedure
 
 1. Review the monitored inbox, Cloudflare notices and private moderation queue daily. Identify the exact photo ID/URL. A Cloudflare notice may identify its R2 custom-domain path; match `public_key` in D1 privately. Do not put reports, emails, evidence or database exports into GitHub issues, source files, CI artifacts or public logs.

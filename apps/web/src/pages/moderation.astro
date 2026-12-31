@@ -1,4 +1,5 @@
 ---
+import PhotoViewer from '../components/PhotoViewer.astro';
 import Layout from '../layouts/Layout.astro';
 import ExternalLink from '../components/ExternalLink.astro';
 import { communityEnabled } from '../lib/features.mjs';
@@ -9,8 +10,8 @@ if (!communityEnabled) return Astro.redirect('/catalogue/', 302);
   <div class="wrap max-w-5xl py-12">
     <h1 class="text-4xl font-semibold">Review photos and reports</h1>
     <p class="mt-4 leading-7 text-muted">
-      Moderator access is required. Review photos and permissions before approving a photo. For suspected
-      illegal material, follow the{' '}
+      Moderator access is required. Review photos, image descriptions and permissions before approving a
+      photo. For suspected illegal material, follow the{' '}
       <ExternalLink
         class="text-link"
         href="https://github.com/drewfreyling/velogroupsets/blob/main/docs/photo-uploads.md"
@@ -23,10 +24,13 @@ if (!communityEnabled) return Astro.redirect('/catalogue/', 302);
       Checking moderator access…
     </p>
     <div id="moderation-content" hidden>
+      <PhotoViewer />
       <h2 class="mt-10 text-2xl font-semibold">Pending and blocked photos</h2>
       <div id="pending-photos" class="mt-6 grid gap-6 md:grid-cols-2"></div>
+      <nav id="photo-pages" aria-label="Photo queue" class="mt-4 flex items-center gap-4"></nav>
       <h2 class="mt-12 text-2xl font-semibold">Unresolved reports</h2>
       <div id="photo-reports" class="mt-6 space-y-6"></div>
+      <nav id="report-pages" aria-label="Report queue" class="mt-4 flex items-center gap-4"></nav>
     </div>
     <noscript>
       <p class="mt-6">The moderation console requires JavaScript and a signed-in moderator account.</p>
@@ -37,6 +41,7 @@ if (!communityEnabled) return Astro.redirect('/catalogue/', 302);
   window.addEventListener('pageshow', (event) => {
     if (event.persisted) location.reload();
   });
+  import { photoButton } from '../scripts/photo-viewer';
   import { api, element, jsonOptions, message } from '../scripts/community';
   const status = document.querySelector<HTMLElement>('#moderation-message')!;
   function reasonField(id: string, label: string) {
@@ -56,166 +61,244 @@ if (!communityEnabled) return Astro.redirect('/catalogue/', 302);
       throw new Error('Sign in with a moderator account to review photos and reports.');
     document.querySelector<HTMLElement>('#moderation-content')!.hidden = false;
     message(status, '');
-    async function load() {
-      const result = await api('/api/moderation');
-      const photos = document.querySelector('#pending-photos')!,
-        reports = document.querySelector('#photo-reports')!;
-      photos.replaceChildren();
-      reports.replaceChildren();
-      if (!result.photos.length) photos.append(element('p', 'text-muted', 'No photos are awaiting review.'));
-      for (const photo of result.photos) {
-        const article = element('article', 'panel space-y-4 p-5');
-        article.append(
-          element('h3', 'text-lg font-semibold', photo.componentModel),
-          element('p', 'text-sm text-muted', `${photo.display_name} · ${photo.status}`),
-        );
-        if (photo.previewUrl) {
-          const img = document.createElement('img');
-          img.src = photo.previewUrl;
-          img.alt = photo.alt_text;
-          img.className = 'max-h-80 w-full rounded-lg object-contain';
-          article.append(img);
-        }
-        if (photo.review_reason) article.append(element('p', 'text-sm', photo.review_reason));
-        const reason = reasonField(`reason-${photo.id}`, 'Review reason');
-        article.append(reason.wrap);
-        const controls = element('div', 'flex flex-wrap gap-3');
-        const actions =
-          photo.status === 'pending'
-            ? [
-                ['approve', 'Approve photo'],
-                ['reject', 'Reject photo'],
-                ['hold', 'Preserve privately and hide'],
-              ]
-            : [
-                ['remove', 'Remove public photo'],
-                ['hold', 'Preserve privately and hide'],
-              ];
-        for (const [action, label] of actions) {
-          const button = element('button', 'button', label) as HTMLButtonElement;
-          button.type = 'button';
-          button.addEventListener('click', async () => {
-            if (reason.input.value.trim().length < 5) {
-              message(status, 'Enter a review reason of at least five characters.', true);
-              reason.input.focus();
-              return;
-            }
-            button.disabled = true;
-            try {
-              await api(
-                `/api/moderation/photos/${photo.id}/${action}`,
-                jsonOptions({ reason: reason.input.value }, session.csrfToken),
-              );
-              message(
-                status,
-                action === 'approve'
-                  ? 'Photo approved.'
-                  : action === 'hold'
-                    ? 'Photo hidden and held in private evidence storage.'
-                    : 'Photo removed.',
-              );
-              await load();
-            } catch (error) {
-              message(status, (error as Error).message, true);
-            } finally {
-              button.disabled = false;
-            }
-          });
-          controls.append(button);
-        }
-        if (photo.user_id !== session.user.id) {
-          const disable = element(
-            'button',
-            'text-link text-sm',
-            'Disable uploader account',
-          ) as HTMLButtonElement;
-          disable.type = 'button';
-          disable.addEventListener('click', async () => {
-            if (reason.input.value.trim().length < 5) {
-              message(status, 'Enter a suspension reason first.', true);
-              return;
-            }
-            if (
-              !confirm(
-                'Disable this uploader’s account and end their sessions? Approved photos must be removed separately.',
-              )
-            )
-              return;
-            disable.disabled = true;
-            try {
-              await api(
-                `/api/moderation/users/${photo.user_id}/disable`,
-                jsonOptions({ reason: reason.input.value }, session.csrfToken),
-              );
-              message(status, 'Account disabled and sessions revoked.');
-              await load();
-            } catch (error) {
-              message(status, (error as Error).message, true);
-            } finally {
-              disable.disabled = false;
-            }
-          });
-          controls.append(disable);
-        }
-        article.append(
-          controls,
-          element(
-            'p',
-            'text-xs text-muted',
-            'Use preservation only for a justified legal request or investigation. Held copies are private and have no automatic expiry; review them under the incident procedure.',
-          ),
-        );
-        photos.append(article);
+    const photos = document.querySelector<HTMLElement>('#pending-photos')!;
+    const reports = document.querySelector<HTMLElement>('#photo-reports')!;
+    const pages = { photo: [] as string[], report: [] as string[] };
+    type Queue = keyof typeof pages;
+    function paginate(queue: Queue, next: string | null) {
+      const nav = document.querySelector<HTMLElement>(`#${queue}-pages`)!;
+      const history = pages[queue];
+      nav.replaceChildren();
+      if (!next && !history.length) return;
+      for (const direction of ['Previous', 'Next']) {
+        const forward = direction === 'Next';
+        if (forward ? !next : !history.length) continue;
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'text-link min-h-11';
+        button.textContent = `${direction} ${queue}s`;
+        button.addEventListener('click', async () => {
+          try {
+            await load(queue, forward ? [...history, next!] : history.slice(0, -1));
+            const list = queue === 'photo' ? photos : reports;
+            list.tabIndex = -1;
+            list.focus();
+            list.scrollIntoView({ block: 'start' });
+          } catch (error) {
+            message(status, (error as Error).message, true);
+          }
+        });
+        nav.append(button);
       }
-      if (!result.reports.length) reports.append(element('p', 'text-muted', 'No unresolved reports.'));
-      for (const report of result.reports) {
-        const article = element('article', 'panel space-y-4 p-5');
-        article.append(
-          element('h3', 'text-lg font-semibold', `Report: ${report.reason}`),
-          element('p', 'text-sm', report.details),
-        );
-        if (report.contact_email)
-          article.append(element('p', 'text-sm text-muted', `Reply contact: ${report.contact_email}`));
-        const reason = reasonField(`report-${report.id}`, 'Resolution or action reason');
-        article.append(reason.wrap);
-        const controls = element('div', 'flex flex-wrap gap-3');
-        for (const [action, label] of [
-          ['remove', 'Hide and remove photo'],
-          ['hold', 'Preserve privately and hide'],
-          ['resolve', 'Resolve report'],
-        ]) {
-          const button = element('button', 'button', label) as HTMLButtonElement;
-          button.type = 'button';
-          button.addEventListener('click', async () => {
-            if (reason.input.value.trim().length < 5) {
-              message(status, 'Enter an action reason of at least five characters.', true);
-              reason.input.focus();
-              return;
-            }
-            button.disabled = true;
-            try {
-              if (action === 'resolve')
+    }
+    let latest = 0;
+    async function load(queue?: Queue, history: string[] = []) {
+      const request = ++latest;
+      const params = new URLSearchParams();
+      for (const key of ['photo', 'report'] as const) {
+        const cursor = (key === queue ? history : pages[key]).at(-1);
+        if (cursor) params.set(key + 'Cursor', cursor);
+      }
+      const result = await api('/api/moderation' + (params.size ? '?' + params : ''));
+      if (request !== latest) return;
+      if (queue) pages[queue] = history;
+      if (queue !== 'report') {
+        photos.replaceChildren();
+        paginate('photo', result.nextPhotoCursor);
+        if (!result.photos.length)
+          photos.append(
+            element(
+              'p',
+              'text-muted',
+              pages.photo.length ? 'No more photos on this page.' : 'No photos are awaiting review.',
+            ),
+          );
+        for (const photo of result.photos) {
+          const article = element('article', 'panel space-y-4 p-5');
+          article.append(
+            element('h3', 'text-lg font-semibold', photo.componentModel),
+            element(
+              'p',
+              'text-sm text-muted break-words',
+              `${photo.display_name} · ${photo.status}${photo.legal_hold ? ' · on hold' : ''}`,
+            ),
+            element('p', 'text-sm text-muted break-all', `Photo ID: ${photo.id}`),
+          );
+          article.append(element('p', 'text-sm break-words', `Image description: ${photo.alt_text}`));
+          if (photo.previewUrl && photo.status === 'pending' && !photo.legal_hold) {
+            const img = document.createElement('img');
+            img.src = photo.previewUrl;
+            img.alt = photo.alt_text;
+            img.className = 'max-h-80 w-full rounded-lg object-contain';
+            img.loading = 'lazy';
+            article.append(photoButton(img.src, img.alt, img));
+          }
+          if (photo.review_reason) article.append(element('p', 'text-sm', photo.review_reason));
+          const reason = reasonField(`reason-${photo.id}`, 'Review reason');
+          article.append(reason.wrap);
+          const controls = element('div', 'flex flex-wrap gap-3');
+          const actions =
+            photo.status === 'pending'
+              ? [
+                  ['approve', 'Approve photo'],
+                  ['reject', 'Reject photo'],
+                  ['hold', 'Preserve privately and hide'],
+                ]
+              : [
+                  ['remove', 'Remove public photo'],
+                  ['hold', 'Preserve privately and hide'],
+                ];
+          for (const [action, label] of actions) {
+            const button = element('button', 'button', label) as HTMLButtonElement;
+            button.type = 'button';
+            button.addEventListener('click', async () => {
+              if (reason.input.value.trim().length < 5) {
+                message(status, 'Enter a review reason of at least five characters.', true);
+                reason.input.focus();
+                return;
+              }
+              button.disabled = true;
+              try {
                 await api(
-                  `/api/moderation/reports/${report.id}/resolve`,
-                  jsonOptions({ resolution: reason.input.value }, session.csrfToken),
-                );
-              else
-                await api(
-                  `/api/moderation/photos/${report.photo_id}/${action}`,
+                  `/api/moderation/photos/${photo.id}/${action}`,
                   jsonOptions({ reason: reason.input.value }, session.csrfToken),
                 );
-              message(status, 'Moderation action recorded.');
-              await load();
-            } catch (error) {
-              message(status, (error as Error).message, true);
-            } finally {
-              button.disabled = false;
-            }
-          });
-          controls.append(button);
+                message(
+                  status,
+                  action === 'approve'
+                    ? 'Photo approved.'
+                    : action === 'hold'
+                      ? 'Photo hidden and held in private evidence storage.'
+                      : 'Photo removed.',
+                );
+                await load();
+              } catch (error) {
+                message(status, (error as Error).message, true);
+              } finally {
+                button.disabled = false;
+              }
+            });
+            controls.append(button);
+          }
+          if (photo.user_id !== session.user.id) {
+            const disable = element(
+              'button',
+              'text-link text-sm',
+              'Disable uploader account',
+            ) as HTMLButtonElement;
+            disable.type = 'button';
+            disable.addEventListener('click', async () => {
+              if (reason.input.value.trim().length < 5) {
+                message(status, 'Enter a suspension reason first.', true);
+                return;
+              }
+              if (
+                !confirm(
+                  'Disable this uploader’s account and end their sessions? Approved photos must be removed separately.',
+                )
+              )
+                return;
+              disable.disabled = true;
+              try {
+                await api(
+                  `/api/moderation/users/${photo.user_id}/disable`,
+                  jsonOptions({ reason: reason.input.value }, session.csrfToken),
+                );
+                message(status, 'Account disabled and sessions revoked.');
+                await load();
+              } catch (error) {
+                message(status, (error as Error).message, true);
+              } finally {
+                disable.disabled = false;
+              }
+            });
+            controls.append(disable);
+          }
+          article.append(
+            controls,
+            element(
+              'p',
+              'text-xs text-muted',
+              'Use preservation only for a justified legal request or investigation. Held copies are private and have no automatic expiry; review them under the incident procedure.',
+            ),
+          );
+          photos.append(article);
         }
-        article.append(controls);
-        reports.append(article);
+      }
+      if (queue !== 'photo') {
+        reports.replaceChildren();
+        paginate('report', result.nextReportCursor);
+        if (!result.reports.length)
+          reports.append(
+            element(
+              'p',
+              'text-muted',
+              pages.report.length ? 'No more reports on this page.' : 'No unresolved reports.',
+            ),
+          );
+        for (const report of result.reports) {
+          const article = element('article', 'panel space-y-4 p-5');
+          article.append(
+            element('h3', 'text-lg font-semibold', `Report: ${report.reason}`),
+            element('p', 'font-mono break-words', report.componentModel),
+            element(
+              'p',
+              'text-sm text-muted break-words',
+              `${report.display_name} · ${report.status}${report.legal_hold ? ' · on hold' : ''}`,
+            ),
+            element('p', 'text-sm text-muted break-all', `Photo ID: ${report.photo_id}`),
+            element('p', 'text-sm break-words', `Image description: ${report.alt_text}`),
+            element('p', 'text-sm break-words', report.details),
+          );
+          if (report.previewUrl) article.append(photoButton(report.previewUrl, report.alt_text));
+          else if (report.restricted)
+            article.append(
+              element('p', 'text-sm text-muted', 'Preview withheld. Follow the incident procedure.'),
+            );
+          if (report.contact_email)
+            article.append(element('p', 'text-sm text-muted', `Reply contact: ${report.contact_email}`));
+          const reason = reasonField(`report-${report.id}`, 'Resolution or action reason');
+          article.append(reason.wrap);
+          const controls = element('div', 'flex flex-wrap gap-3');
+          for (const [action, label] of [
+            ['remove', 'Hide and remove photo'],
+            ['hold', 'Preserve privately and hide'],
+            ['resolve', 'Resolve report'],
+          ]) {
+            if (report.status === 'removed' && action !== 'resolve') continue;
+            const button = element('button', 'button', label) as HTMLButtonElement;
+            button.type = 'button';
+            button.addEventListener('click', async () => {
+              if (reason.input.value.trim().length < 5) {
+                message(status, 'Enter an action reason of at least five characters.', true);
+                reason.input.focus();
+                return;
+              }
+              button.disabled = true;
+              try {
+                if (action === 'resolve')
+                  await api(
+                    `/api/moderation/reports/${report.id}/resolve`,
+                    jsonOptions({ resolution: reason.input.value }, session.csrfToken),
+                  );
+                else
+                  await api(
+                    `/api/moderation/photos/${report.photo_id}/${action}`,
+                    jsonOptions({ reason: reason.input.value }, session.csrfToken),
+                  );
+                message(status, 'Moderation action recorded.');
+                await load();
+              } catch (error) {
+                message(status, (error as Error).message, true);
+              } finally {
+                button.disabled = false;
+              }
+            });
+            controls.append(button);
+          }
+          article.append(controls);
+          reports.append(article);
+        }
       }
     }
     await load();
