@@ -11,20 +11,25 @@ NAMES = ('GOOGLE_CLIENT_SECRET', 'TURNSTILE_SECRET', 'MODERATOR_GOOGLE_SUBS', 'P
 
 def activation_errors(config, values):
     settings = config.get('vars', {})
-    if settings.get('UPLOADS_ENABLED') != 'true':
+    production = settings.get('ENVIRONMENT') == 'production'
+    uploads = settings.get('UPLOADS_ENABLED') == 'true'
+    if not production and not uploads:
         return []
-    missing = [name for name in NAMES if not values.get(name)]
+    missing = [name for name in NAMES if not values.get(name, '').strip()]
+    if production and settings.get('UPLOADS_ENABLED') != 'false':
+        missing.append('production upload lock')
     subjects = values.get('MODERATOR_GOOGLE_SUBS', '')
-    if subjects and any(not re.fullmatch(r'[A-Za-z0-9_-]{1,255}', item.strip()) for item in subjects.split(',')):
+    if subjects.strip() and any(not re.fullmatch(r'[A-Za-z0-9_-]{1,255}', item.strip()) for item in subjects.split(',')):
         missing.append('MODERATOR_GOOGLE_SUBS')
     for name in ('PUBLIC_SITE_OPERATOR', 'GOOGLE_CLIENT_ID', 'TURNSTILE_SITE_KEY', 'PHOTOS_BASE_URL'):
-        if not settings.get(name):
+        if not settings.get(name, '').strip():
             missing.append(name)
     if not re.fullmatch(r'[^\s@]+@[^\s@]+\.[^\s@]+', settings.get('PUBLIC_CONTACT_EMAIL', '')):
         missing.append('PUBLIC_CONTACT_EMAIL')
-    for flag in ('CONTACT_READY', 'CSAM_SCANNING_CONFIRMED'):
-        if settings.get(flag) != 'true':
-            missing.append(flag)
+    if settings.get('CONTACT_READY') != 'true':
+        missing.append('CONTACT_READY')
+    if uploads and settings.get('CSAM_SCANNING_CONFIRMED') != 'true':
+        missing.append('CSAM_SCANNING_CONFIRMED')
     if 'EVIDENCE' not in {b['binding'] for b in config.get('r2_buckets', [])}:
         missing.append('EVIDENCE binding')
     return missing
@@ -38,8 +43,10 @@ def main():
         return 0
     missing = activation_errors(config, values)
     if missing:
-        print('Uploads were requested but setup is incomplete: ' + ', '.join(missing), file=sys.stderr)
+        print('Community deployment setup is incomplete: ' + ', '.join(missing), file=sys.stderr)
         return 1
+    if sys.argv[1:] == ['--check']:
+        return 0
     # Wrangler bulk updates retain omitted secrets. Explicitly clear stale grants.
     values.setdefault('MODERATOR_GOOGLE_SUBS', '[]')
     result = subprocess.run(['npx', '--no-install', 'wrangler', 'secret', 'bulk', '--config', 'wrangler.generated.json'],

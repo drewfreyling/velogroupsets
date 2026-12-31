@@ -256,3 +256,22 @@ run "reject_duplicate_google_verification_ownership" {
   }
   expect_failures = [cloudflare_dns_record.google_site_verification]
 }
+
+run "production_community_exposes_only_approved_photos" {
+  command = plan
+  variables {
+    environment          = "production"
+    site_hostname        = "velogroupsets.com"
+    photos_hostname      = "images.velogroupsets.com"
+    zone_id              = "0123456789abcdef0123456789abcdef"
+    enable_public_photos = true
+  }
+  assert {
+    condition     = cloudflare_r2_custom_domain.photos[0].domain == "images.velogroupsets.com" && cloudflare_r2_custom_domain.photos[0].bucket_name == "velogroupsets-production-photos" && cloudflare_r2_custom_domain.photos[0].min_tls == "1.3"
+    error_message = "Only approved production photos may use the public image hostname."
+  }
+  assert {
+    condition     = !cloudflare_r2_managed_domain.photos.enabled && !cloudflare_r2_managed_domain.uploads.enabled && !cloudflare_r2_managed_domain.evidence.enabled
+    error_message = "Keep every r2.dev endpoint disabled."
+  }
+}

@@ -16,11 +16,14 @@ def make_config(environment, sha, bindings, settings=None):
     if environment not in ('staging', 'production') or not re.fullmatch(r'[a-f0-9]{40}', sha):
         raise ValueError('Invalid deployment environment or commit.')
     if environment == 'production':
-        return catalogue_only_config(sha, settings)
+        # A separate reviewed release is required to accept photos.
+        settings = {**settings, 'UPLOADS_ENABLED': 'false'}
     d1 = bindings['d1_databases']
     buckets = bindings['r2_buckets']
     if len(d1) != 1 or len(buckets) not in (2, 3):
         raise ValueError('Expected one community database and two or three application buckets.')
+    if environment == 'production' and len(buckets) != 3:
+        raise ValueError('Production requires private evidence storage.')
     expected = f'velogroupsets-{environment}'
     db = d1[0]
     if db['binding'] != 'COMMUNITY_DB' or db['database_name'] != expected+'-community' or not re.fullmatch(r'[a-f0-9-]{36}', db['database_id']):
@@ -44,6 +47,8 @@ def make_config(environment, sha, bindings, settings=None):
             raise ValueError('Community readiness flags must be true or false.')
     photos_url = settings.get('PHOTOS_BASE_URL') or ''
     expected_photos = f'https://images.{"staging." if environment == "staging" else ""}velogroupsets.com'
+    if environment == 'production' and (not photos_url or not public_settings['TURNSTILE_SITE_KEY'].strip()):
+        raise ValueError('Apply the production photo domain and Turnstile configuration first.')
     if photos_url and photos_url != expected_photos:
         raise ValueError('Unexpected approved-photo hostname.')
     public_settings.update(SITE_ORIGIN=f'https://{"staging." if environment == "staging" else ""}velogroupsets.com',
@@ -53,26 +58,6 @@ def make_config(environment, sha, bindings, settings=None):
                   d1_databases=[{**{key: db[key] for key in ('binding', 'database_name', 'database_id')}, 'migrations_dir': 'db/migrations'}],
                   r2_buckets=safe_buckets,
                   vars={'ENVIRONMENT': environment, 'RELEASE_SHA': sha, 'COMMUNITY_ENABLED': 'true', **public_settings})
-    return config
-
-
-def catalogue_only_config(sha, settings):
-    """Bootstrap production without community state, bindings or credentials."""
-    if not re.fullmatch(r'[a-f0-9]{40}', sha):
-        raise ValueError('Invalid deployment commit.')
-    config = json.loads((ROOT/'wrangler.jsonc').read_text())
-    for key in ('d1_databases', 'r2_buckets', 'images'):
-        config.pop(key, None)
-    config.update(name='velogroupsets-production', account_id='5ccb67114ff0fa1a13cb46ef3d08cb49',
-                  triggers={'crons': []}, vars={
-                      'ENVIRONMENT': 'production', 'RELEASE_SHA': sha,
-                      'SITE_ORIGIN': 'https://velogroupsets.com',
-                      'COMMUNITY_ENABLED': 'false', 'UPLOADS_ENABLED': 'false',
-                      'CSAM_SCANNING_CONFIRMED': 'false',
-                      'PUBLIC_SITE_OPERATOR': settings.get('PUBLIC_SITE_OPERATOR', ''),
-                      'PUBLIC_CONTACT_EMAIL': settings.get('PUBLIC_CONTACT_EMAIL', ''),
-                      'CONTACT_READY': 'true' if settings.get('CONTACT_READY') == 'true' else 'false',
-                  })
     return config
 
 
@@ -144,13 +129,6 @@ def main():
             'PUBLIC_SITE_OPERATOR', 'PUBLIC_CONTACT_EMAIL', 'GOOGLE_CLIENT_ID',
             'CONTACT_READY', 'UPLOADS_ENABLED', 'CSAM_SCANNING_CONFIRMED',
         )}
-        if environment == 'production':
-            # This release has no community bindings: it can create the Worker
-            # before OpenTofu attaches the apex hostname, without a fake state.
-            config = catalogue_only_config(sha, settings)
-            (ROOT/'wrangler.generated.json').write_text(json.dumps(config, indent=2)+'\n')
-            print('Prepared catalogue-only production configuration; community services are disabled.')
-            return 0
         stage = 'state encryption configuration'
         env = encryption_env(os.environ.get('TOFU_ENCRYPTION_PASSPHRASE'))
         stage = 'encrypted state download'

@@ -44,6 +44,7 @@ export function moderatorSubjects(env: Env): string[] {
 export function uploadsReady(env: Env) {
   return (
     signInReady(env) &&
+    env.ENVIRONMENT !== 'production' &&
     env.UPLOADS_ENABLED === 'true' &&
     env.CSAM_SCANNING_CONFIRMED === 'true' &&
     Boolean(

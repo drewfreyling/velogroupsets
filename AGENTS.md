@@ -55,7 +55,7 @@ Import the existing Google verification TXT without changes. Preserve its conten
 
 Keep website deployment manual through `workflow_dispatch`. The deploy job must depend on successful reusable CI for the same commit, with an explicit success condition before GitHub environment approval.
 
-Production currently launches as a read-only catalogue. Preserve the build-time community UI gate and forced `COMMUNITY_ENABLED=false` / `UPLOADS_ENABLED=false` in production deployment configuration, with no D1/R2/Images bindings, community secrets, migrations or scheduled jobs. Deny community requests before accessing any binding. Run the separate production-origin build/browser suite as well as normal desktop/mobile CI. Do not enable community features through a GitHub variable alone; follow the reviewed activation procedure in [the production launch guide](docs/production-launch.md).
+Preserve the explicit production community build gate, required approvals and forced `UPLOADS_ENABLED=false` in the deployment and Worker. Opening submissions or publishing photos requires a separate reviewed release. Run the production-origin build/browser suite as well as normal desktop/mobile CI. Follow [the production launch guide](docs/production-launch.md).
 
 Run Playwright functionality tests in credential-free CI for both desktop and mobile Chromium; manual website deployment reuses that CI result. Browser failures must fail CI and block deployment. Keep failure artifacts limited to generated Playwright reports/screenshots/traces from the local test server, never infrastructure state, plans or credentials.
 

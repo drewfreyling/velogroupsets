@@ -966,3 +966,26 @@ test('moderation queues seek independently across tied timestamps and completed 
     assert.equal((await call('/api/moderation?' + key + '=bad', { as: owner })).status, 403);
   }
 });
+
+test('production permits sign-in and moderation but refuses submissions and publication even with upload flags set', async () => {
+  const production = {
+    ENVIRONMENT: 'production',
+    COMMUNITY_ENABLED: 'true',
+    UPLOADS_ENABLED: 'true',
+    PHOTOS_BASE_URL: 'https://images.velogroupsets.com',
+  };
+  const config = await (await call('/api/community/config', {}, production)).json();
+  assert.equal(config.communityAvailable, true);
+  assert.equal(config.signInAvailable, true);
+  assert.equal(config.uploadsAvailable, false);
+  assert.equal((await call('/api/moderation', { as: moderator }, production)).status, 200);
+  assert.equal((await upload({}, owner, production)).status, 503);
+  const id = await pending();
+  const decision = await call(
+    `/api/moderation/photos/${id}/approve`,
+    { method: 'POST', as: moderator, body: { reason: 'Test publication' } },
+    production,
+  );
+  assert.equal(decision.status, 503);
+  assert.equal((await env.PHOTOS.list()).objects.length, 0);
+});

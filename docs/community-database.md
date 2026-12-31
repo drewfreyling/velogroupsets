@@ -1,6 +1,6 @@
 # Community database and caching
 
-This audit covers the implemented Google sign-in, sessions, photo galleries, uploads, reports, moderation and scheduled cleanup. Curated catalogue pages and `/api/v1/*.json` remain static assets without D1 queries. Production community features remain disabled.
+This audit covers the implemented Google sign-in, sessions, photo galleries, uploads, reports, moderation and scheduled cleanup. Curated catalogue pages and `/api/v1/*.json` remain static assets without D1 queries. Production activation runs these migrations with submissions disabled.
 
 ## Public caching
 
