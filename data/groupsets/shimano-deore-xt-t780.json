@@ -1,0 +1,20 @@
+{
+  "id": "shimano-deore-xt-t780",
+  "slug": "deore-xt-t780",
+  "name": "Deore XT",
+  "manufacturer_id": "shimano",
+  "model_number": "T780",
+  "start_year": 2011,
+  "category": "mtb",
+  "generation": "Shimano Trekking triple/10-speed range documented in the factory line-up dated 1 February 2011. Original and later component references retain their distinct model codes and publication dates. Original SL-M780 controls and later SL-T780 controls are both documented.",
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_LINE-UP_CAHRT.pdf#page=16",
+      "title": "Shimano 2012 line-up, explicitly updated 1 February 2011, PDF p. 16 / printed p. 14: new DEORE XT trekking T780 3×10 rear/front derailleurs, cranks, rim/disc brakes, hubs and PD-T780; original SL-M780 controls and exact 11–32T / 11–34T MTB and 11–28T road cassette options"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=19",
+      "title": "Shimano 2012–2013 line-up v1.7, dated 29 November 2012, PDF p. 19 / printed p. 17: DEORE XT trekking 3×10 with later SL-T780 controls, FC-T780 / FC-T781, all three FDs, RD-T780-SGS, CN-HG94 and named equipment"
+    }
+  ]
+}

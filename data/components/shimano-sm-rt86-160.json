@@ -3,7 +3,7 @@
   "slug": "sm-rt86-160",
   "name": "SM-RT86 160 mm rotor",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-deore-xt-m8000", "shimano-saint-m820"],
+  "groupset_ids": ["shimano-deore-xt-m8000", "shimano-saint-m820", "shimano-deore-xt-t780"],
   "type": "disc-brake-rotor",
   "model_number": "SM-RT86",
   "weight_g": null,
@@ -28,6 +28,10 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=279",
       "title": "Shimano 2025 specifications handbook, PDF p. 279: SM-RT86 diameter options and six-bolt mount",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_LINE-UP_CAHRT.pdf#page=16",
+      "title": "Shimano 2012 line-up, explicitly updated 1 February 2011, PDF p. 16 / printed p. 14: new DEORE XT trekking T780 3×10 rear/front derailleurs, cranks, rim/disc brakes, hubs and PD-T780; original SL-M780 controls and exact 11–32T / 11–34T MTB and 11–28T road cassette options"
     }
   ],
   "specifications": {

@@ -3,7 +3,7 @@
   "slug": "sl-m780",
   "name": "SL-M780 control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-deore-xt-m780"],
+  "groupset_ids": ["shimano-deore-xt-m780", "shimano-deore-xt-t780"],
   "type": "shifters",
   "model_number": "SL-M780",
   "weight_g": 255,
@@ -38,6 +38,10 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=6",
       "title": "Shimano 2014 specification archive, PDF p. 6: exact SL-M780-L, SL-M780-R control columns; shift inner cable material",
       "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_LINE-UP_CAHRT.pdf#page=16",
+      "title": "Shimano 2012 line-up, explicitly updated 1 February 2011, PDF p. 16 / printed p. 14: new DEORE XT trekking T780 3×10 rear/front derailleurs, cranks, rim/disc brakes, hubs and PD-T780; original SL-M780 controls and exact 11–32T / 11–34T MTB and 11–28T road cassette options"
     }
   ],
   "specifications": {

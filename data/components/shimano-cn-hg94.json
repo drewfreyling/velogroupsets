@@ -1,0 +1,29 @@
+{
+  "id": "shimano-cn-hg94",
+  "slug": "cn-hg94",
+  "name": "Deore XT HG-X 10-speed chain",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-xt-t780"],
+  "type": "chain",
+  "model_number": "CN-HG94",
+  "weight_g": 273,
+  "weight_description": "Manufacturer-listed 273 g for the exact CN-HG94 10-speed chain at 114 links, explicitly printed in the dated 29 November 2012 table. This is the weighed reference length, not an assumed retail length. Joining-link inclusion is not specified by the weight row. No scaling to another link count is performed.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=119",
+    "title": "Shimano 2012–2013 specifications v1.8, dated 29 November 2012, PDF p. 119 / printed p. 118: exact CN-HG94 HG-X ten-speed 273 g at 114 links and CN-HG73 HG nine-speed 304 g at 116 links; both HG73 finish columns use the same 116-link reference"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=119",
+      "title": "Shimano 2012–2013 specifications v1.8, dated 29 November 2012, PDF p. 119 / printed p. 118: exact CN-HG94 HG-X ten-speed 273 g at 114 links and CN-HG73 HG nine-speed 304 g at 116 links; both HG73 finish columns use the same 116-link reference"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=19",
+      "title": "Shimano 2012–2013 line-up v1.7, dated 29 November 2012, PDF p. 19 / printed p. 17: DEORE XT trekking 3×10 with later SL-T780 controls, FC-T780 / FC-T781, all three FDs, RD-T780-SGS, CN-HG94 and named equipment"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "link_count": 114
+  }
+}

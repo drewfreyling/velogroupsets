@@ -1,0 +1,38 @@
+{
+  "id": "shimano-cs-hg80-9-11-32",
+  "slug": "cs-hg80-9-11-32",
+  "name": "Deore LX nine-speed 11–32T cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-lx-t660"],
+  "type": "cassette",
+  "model_number": "CS-HG80-9",
+  "weight_g": 292,
+  "weight_description": "Manufacturer-listed 292 g for CS-HG80-9, nine sprockets and 11–32T: 11–12–14–16–18–21–24–28–32T, ar group. The exact dated 15 September 2015 column agrees with the dated 5 December 2014 292 g reference. The 231 g 11–28T and 315 g 11–34T columns are different configurations and do not supply this mass. Lockring inclusion follows the catalogue convention with no hardware subtraction. The original range chart explicitly names the 11–28T / 11–32T cassette options.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=82",
+    "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 82 / printed p. 76: CS-HG80-9 exact 11–32T column, 292 g, nine sprockets 11–12–14–16–18–21–24–28–32T, ar group, HG nine-speed chain, one anodized aluminum spider and steel lockring; distinct 11–28T / 11–34T columns"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=82",
+      "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 82 / printed p. 76: CS-HG80-9 exact 11–32T column, 292 g, nine sprockets 11–12–14–16–18–21–24–28–32T, ar group, HG nine-speed chain, one anodized aluminum spider and steel lockring; distinct 11–28T / 11–34T columns"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_LINE-UP_CHART.pdf#page=12",
+      "title": "Shimano 2009 line-up, explicitly updated 10 February 2008, PDF p. 12 / printed p. 11: new DEORE LX T660 nine-speed/27-speed drivetrain, ST/SL/BL-T660, RD-T661-SGS, original FD-T660-3/-6 and FD-T661-3/-6, FC-T661, HB/FH-T660, BR-T660, CS-HG80 11–28T / 11–32T and CN-HG73"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=63",
+      "title": "Shimano 2014–2015 specifications v2.0, dated 5 December 2014, PDF p. 63 / printed p. 60: CS-HG80-9 same 11–32T ar configuration at 292 g, separate 231 g / 315 g configurations"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "sprocket_range": "11–32T",
+    "sprockets_teeth": [11, 12, 14, 16, 18, 21, 24, 28, 32],
+    "compatible_chain": "HG 9-speed",
+    "lockring_material": "Steel",
+    "construction": "One anodized aluminum spider",
+    "sprocket_group": "ar"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "shimano-fc-t661",
+  "slug": "fc-t661",
+  "name": "Deore LX trekking nine-speed triple crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-lx-t660"],
+  "type": "crankset",
+  "model_number": "FC-T661",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for a crankset-only FC-T661 weight with actual arm length, rings and BB exclusion. The selected catalogue configuration is 170 mm / 48/36/26T; 44/32/22T is a separate gearing option in the same model record. The range chart bundles the crank with a BB unit; that does not establish a qualified crankset-only mass and no deduction is estimated.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=52",
+    "title": "Shimano 2008–2009 specification handbook, dated 11 February 2008, PDF/printed p. 52: FC-T661 nine-speed HOLLOWTECH II crank, 48/36/26T and 44/32/22T options, 104/64 mm PCD and included SM-BB70; no compliant crankset-only weight supplied"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=52",
+      "title": "Shimano 2008–2009 specification handbook, dated 11 February 2008, PDF/printed p. 52: FC-T661 nine-speed HOLLOWTECH II crank, 48/36/26T and 44/32/22T options, 104/64 mm PCD and included SM-BB70; no compliant crankset-only weight supplied"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_LINE-UP_CHART.pdf#page=12",
+      "title": "Shimano 2009 line-up, explicitly updated 10 February 2008, PDF p. 12 / printed p. 11: new DEORE LX T660 nine-speed/27-speed drivetrain, ST/SL/BL-T660, RD-T661-SGS, original FD-T660-3/-6 and FD-T661-3/-6, FC-T661, HB/FH-T660, BR-T660, CS-HG80 11–28T / 11–32T and CN-HG73"
+    }
+  ],
+  "specifications": {
+    "crank_length_mm": 170,
+    "chainrings_teeth": [48, 36, 26],
+    "includes_bottom_bracket": false,
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "chainring_count": 3,
+    "bolt_circle_diameters_mm": [104, 64],
+    "chainring_spider_arms": 4,
+    "chainline_mm": 50,
+    "available_crank_lengths_mm": [170, 175],
+    "available_chainring_combinations": ["48/36/26T", "44/32/22T"],
+    "compatible_chain": "Super Narrow HG for 9-speed",
+    "compatible_bottom_brackets": ["SM-BB70"]
+  }
+}

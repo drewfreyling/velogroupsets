@@ -9,7 +9,8 @@
     "shimano-slx-m670",
     "shimano-zee-m640",
     "shimano-deore-m610",
-    "shimano-deore-lx-t670"
+    "shimano-deore-lx-t670",
+    "shimano-deore-xt-t780"
   ],
   "type": "bottom-bracket",
   "model_number": "SM-BB71-41A",
@@ -59,6 +60,10 @@
     {
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=36",
       "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 36 / printed p. 34: DEORE LX trekking T670 3×10, exact RD-T670-A-SGS, three FD variants, FC-T671 and named shared components; cassette ranges and non-chain-case BB restrictions"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=121",
+      "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 121 / printed p. 115: FC-T780 950 g and FC-T781 965 g explicitly at 175 mm 48/36/26T without BB; FC-T781 940 g at 44/32/24T; 104/64 mm PCD, 50 mm chainline, 175 / 181.5 mm Q-factors and distinct chain-case compatibility"
     }
   ],
   "specifications": {

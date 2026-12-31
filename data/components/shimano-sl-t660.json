@@ -1,0 +1,33 @@
+{
+  "id": "shimano-sl-t660",
+  "slug": "sl-t660",
+  "name": "Deore LX trekking 3×9 shifter pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-lx-t660"],
+  "type": "shifters",
+  "model_number": "SL-T660",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete SL-T660 left/right triple/9-speed control pair. The exact specification establishes front and rear indexing without a qualified complete-pair weight or matching numeric side weights. Standalone brake levers are separate assemblies.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=15",
+    "title": "Shimano 2011 specification handbook, dated 1 February 2010, PDF/printed p. 15: exact ST-T660 integrated shift/brake and SL-T660 separate RAPIDFIRE PLUS references, triple/nine-speed controls, 2-Way Release and optical display; no numeric weights"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=15",
+      "title": "Shimano 2011 specification handbook, dated 1 February 2010, PDF/printed p. 15: exact ST-T660 integrated shift/brake and SL-T660 separate RAPIDFIRE PLUS references, triple/nine-speed controls, 2-Way Release and optical display; no numeric weights"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_LINE-UP_CHART.pdf#page=12",
+      "title": "Shimano 2009 line-up, explicitly updated 10 February 2008, PDF p. 12 / printed p. 11: new DEORE LX T660 nine-speed/27-speed drivetrain, ST/SL/BL-T660, RD-T661-SGS, original FD-T660-3/-6 and FD-T661-3/-6, FC-T661, HB/FH-T660, BR-T660, CS-HG80 11–28T / 11–32T and CN-HG73"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "control_type": "Rapidfire Plus",
+    "rear_two_way_release": true,
+    "optical_gear_display": true
+  }
+}

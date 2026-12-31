@@ -9,7 +9,8 @@
     "shimano-acera-m3000",
     "shimano-altus-m2000",
     "shimano-acera-m360",
-    "shimano-altus-m310"
+    "shimano-altus-m310",
+    "shimano-deore-lx-t660"
   ],
   "type": "pedals",
   "model_number": "PD-M520",
@@ -65,6 +66,10 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=37",
       "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 37: Acera/Altus eight/seven-speed pedal lineup: PD-ME700, PD-M520, PD-M505 and PD-M324",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_LINE-UP_CHART.pdf#page=12",
+      "title": "Shimano 2009 line-up, explicitly updated 10 February 2008, PDF p. 12 / printed p. 11: new DEORE LX T660 nine-speed/27-speed drivetrain, ST/SL/BL-T660, RD-T661-SGS, original FD-T660-3/-6 and FD-T661-3/-6, FC-T661, HB/FH-T660, BR-T660, CS-HG80 11–28T / 11–32T and CN-HG73"
     }
   ],
   "specifications": {

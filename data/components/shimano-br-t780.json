@@ -3,7 +3,7 @@
   "slug": "br-t780",
   "name": "Deore XT trekking V-brake pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-deore-xt-t8000"],
+  "groupset_ids": ["shimano-deore-xt-t8000", "shimano-deore-xt-t780"],
   "type": "brake-calipers",
   "model_number": "BR-T780",
   "weight_g": null,
@@ -20,6 +20,10 @@
     {
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=35",
       "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 35 / printed p. 33: new DEORE XT trekking T8000 3×10 controls, crank and derailleur variants; exact rim/disc brake, hub, pedal, chain, BB and cassette options"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_LINE-UP_CAHRT.pdf#page=16",
+      "title": "Shimano 2012 line-up, explicitly updated 1 February 2011, PDF p. 16 / printed p. 14: new DEORE XT trekking T780 3×10 rear/front derailleurs, cranks, rim/disc brakes, hubs and PD-T780; original SL-M780 controls and exact 11–32T / 11–34T MTB and 11–28T road cassette options"
     }
   ],
   "specifications": {

@@ -3,7 +3,7 @@
   "slug": "fh-t670",
   "name": "Deore LX trekking rear freehub",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-deore-lx-t670"],
+  "groupset_ids": ["shimano-deore-lx-t670", "shimano-deore-lx-t660"],
   "type": "rear-hub",
   "model_number": "FH-T670",
   "weight_g": 365,
@@ -20,6 +20,10 @@
     {
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=36",
       "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 36 / printed p. 34: DEORE LX trekking T670 3×10, exact RD-T670-A-SGS, three FD variants, FC-T671 and named shared components; cassette ranges and non-chain-case BB restrictions"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=21",
+      "title": "Shimano 2012–2013 line-up v1.7, dated 29 November 2012, PDF p. 21 / printed p. 19: DEORE LX trekking 3×9 with revised FD-T660A-3, later T670/T675 hub options, PD-T400 and named original controls/crank/chain"
     }
   ],
   "specifications": {

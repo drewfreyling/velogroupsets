@@ -3,7 +3,7 @@
   "slug": "br-m785",
   "name": "Deore XT post-mount hydraulic disc-brake caliper pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-deore-xt-m780"],
+  "groupset_ids": ["shimano-deore-xt-m780", "shimano-deore-xt-t780"],
   "type": "disc-brake-caliper",
   "model_number": "BR-M785",
   "weight_g": 262,
@@ -32,6 +32,10 @@
     {
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=44",
       "title": "Shimano 2014–2015 specifications v2.0, 5 December 2014, PDF p. 44 / printed p. 41: BR-M785 factory caliper/pad/fixing-hardware column retained with a blank weight cell"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_LINE-UP_CAHRT.pdf#page=16",
+      "title": "Shimano 2012 line-up, explicitly updated 1 February 2011, PDF p. 16 / printed p. 14: new DEORE XT trekking T780 3×10 rear/front derailleurs, cranks, rim/disc brakes, hubs and PD-T780; original SL-M780 controls and exact 11–32T / 11–34T MTB and 11–28T road cassette options"
     }
   ],
   "specifications": {

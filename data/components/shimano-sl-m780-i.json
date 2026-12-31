@@ -3,7 +3,7 @@
   "slug": "sl-m780-i",
   "name": "SL-M780-I control pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-deore-xt-m780"],
+  "groupset_ids": ["shimano-deore-xt-m780", "shimano-deore-xt-t780"],
   "type": "shifters",
   "model_number": "SL-M780-I",
   "weight_g": 227,
@@ -33,6 +33,10 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=28",
       "title": "Shimano 2012–2013 specification handbook v1.8, PDF page 28 / printed page 27: exact original SL-M780-I column, explicitly 227 g Average Weight (pair)",
       "retrieved_on": "2026-12-22"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_LINE-UP_CAHRT.pdf#page=16",
+      "title": "Shimano 2012 line-up, explicitly updated 1 February 2011, PDF p. 16 / printed p. 14: new DEORE XT trekking T780 3×10 rear/front derailleurs, cranks, rim/disc brakes, hubs and PD-T780; original SL-M780 controls and exact 11–32T / 11–34T MTB and 11–28T road cassette options"
     }
   ],
   "specifications": {
