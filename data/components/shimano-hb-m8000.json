@@ -1,0 +1,30 @@
+{
+  "id": "shimano-hb-m8000",
+  "slug": "hb-m8000",
+  "name": "Deore XT Center Lock QR front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-xt-t8000"],
+  "type": "front-hub",
+  "model_number": "HB-M8000",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for HB-M8000 with the quick-release skewer explicitly excluded. The exact dated 6 February 2018 column gives an unqualified average of 164 g; it is not assumed to be without skewer and is not transferred from the differently fixed HB-M8010 variants.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=80",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 80 / printed p. 77: exact HB-M8000 QR Center Lock front hub, distinct from M8010 thru-axle models; 164 g average lacks a without-skewer qualifier"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=80",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 80 / printed p. 77: exact HB-M8000 QR Center Lock front hub, distinct from M8010 thru-axle models; 164 g average lacks a without-skewer qualifier"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=35",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 35 / printed p. 33: new DEORE XT trekking T8000 3×10 controls, crank and derailleur variants; exact rim/disc brake, hub, pedal, chain, BB and cassette options"
+    }
+  ],
+  "specifications": {
+    "axle_type": "Quick release",
+    "rotor_mount": "Center Lock"
+  },
+  "weight_excludes_skewers": true
+}

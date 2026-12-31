@@ -3,7 +3,12 @@
   "slug": "cn-hg95",
   "name": "Saint and Zee ten-speed chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-saint-m820", "shimano-zee-m640"],
+  "groupset_ids": [
+    "shimano-saint-m820",
+    "shimano-zee-m640",
+    "shimano-deore-xt-t8000",
+    "shimano-deore-lx-t670"
+  ],
   "type": "chain",
   "model_number": "CN-HG95",
   "weight_g": 273,
@@ -28,6 +33,14 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_TRADE_SALES_SUPPORT_MANUAL_U_v04.pdf#page=49",
       "title": "Shimano 2021 Trade Sales Support Manual, PDF/printed page 49: Zee M640 ten-speed lineup explicitly lists CN-HG95",
       "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=35",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 35 / printed p. 33: new DEORE XT trekking T8000 3×10 controls, crank and derailleur variants; exact rim/disc brake, hub, pedal, chain, BB and cassette options"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=36",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 36 / printed p. 34: DEORE LX trekking T670 3×10, exact RD-T670-A-SGS, three FD variants, FC-T671 and named shared components; cassette ranges and non-chain-case BB restrictions"
     }
   ],
   "specifications": {

@@ -1,0 +1,31 @@
+{
+  "id": "shimano-bl-t675-b",
+  "slug": "bl-t675-b",
+  "name": "Deore LX trekking hydraulic brake-lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-lx-t670"],
+  "type": "brake-levers",
+  "model_number": "BL-T675-B",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the standalone left/right BL-T675-B hydraulic lever pair. The manufacturer table does not establish an explicit complete-pair weight; individual lever and complete front-hydraulic-kit figures are not doubled, transferred or reduced to invent that mass.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=105",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 105 / printed p. 102: BL-T675-B exact hydraulic mineral-oil lever; separate per-piece and front-kit references do not establish a standalone left/right lever-pair weight"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=105",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 105 / printed p. 102: BL-T675-B exact hydraulic mineral-oil lever; separate per-piece and front-kit references do not establish a standalone left/right lever-pair weight"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=36",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 36 / printed p. 34: DEORE LX trekking T670 3×10, exact RD-T670-A-SGS, three FD variants, FC-T671 and named shared components; cassette ranges and non-chain-case BB restrictions"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Hydraulic",
+    "brake_compatibility": "Hydraulic disc brake",
+    "fluid_type": "SHIMANO mineral oil"
+  }
+}

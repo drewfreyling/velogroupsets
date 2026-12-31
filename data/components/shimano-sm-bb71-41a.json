@@ -8,7 +8,8 @@
     "shimano-deore-xt-m780",
     "shimano-slx-m670",
     "shimano-zee-m640",
-    "shimano-deore-m610"
+    "shimano-deore-m610",
+    "shimano-deore-lx-t670"
   ],
   "type": "bottom-bracket",
   "model_number": "SM-BB71-41A",
@@ -54,6 +55,10 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=61",
       "title": "Shimano 2025–2026 specifications, PDF page 61 (printed page 58): exact MTB bottom-bracket models, shell widths and adapter/spacer materials",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=36",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 36 / printed p. 34: DEORE LX trekking T670 3×10, exact RD-T670-A-SGS, three FD variants, FC-T671 and named shared components; cassette ranges and non-chain-case BB restrictions"
     }
   ],
   "specifications": {

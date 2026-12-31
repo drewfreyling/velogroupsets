@@ -1,0 +1,42 @@
+{
+  "id": "shimano-rd-t8000-sgs",
+  "slug": "rd-t8000-sgs",
+  "name": "Deore XT Shadow trekking rear derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-xt-t8000"],
+  "type": "rear-derailleur",
+  "model_number": "RD-T8000-SGS",
+  "weight_g": 253,
+  "weight_description": "Manufacturer-listed 253 g for the exact RD-T8000-SGS ten-speed SGS rear derailleur, with 47T total capacity, 36T maximum largest sprocket, 11T minimum smallest sprocket and 22T maximum front chainring difference. The dated 15 April 2026 table agrees with the older 6 February 2018 253 g reference. The 32T minimum-largest-sprocket limit is retained independently.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=92",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 92 / printed p. 89: exact RD-T8000-SGS ten-speed Shadow rear derailleur, 253 g, 47T capacity, 36T maximum largest / 32T minimum largest sprocket, 11T smallest sprocket and 22T front difference"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=92",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 92 / printed p. 89: exact RD-T8000-SGS ten-speed Shadow rear derailleur, 253 g, 47T capacity, 36T maximum largest / 32T minimum largest sprocket, 11T smallest sprocket and 22T front difference"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=35",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 35 / printed p. 33: new DEORE XT trekking T8000 3×10 controls, crank and derailleur variants; exact rim/disc brake, hub, pedal, chain, BB and cassette options"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=108",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 108 / printed p. 105: exact RD-T670-A-SGS ten-speed double-servo rear derailleur, 275 g, 45T capacity, 34T maximum largest / 28T minimum largest sprocket, 11–12T smallest sprocket and 22T front difference; earlier RD-T8000-SGS 253 g"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "front_speeds": 3,
+    "cage": "SGS",
+    "total_capacity_teeth": 47,
+    "maximum_sprocket_teeth": 36,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 22,
+    "minimum_largest_sprocket_teeth": 32,
+    "specification_reference_note": "The smallest-sprocket range is 11–11T; this upper bound is distinct from the maximum largest sprocket.",
+    "compatible_chain": "HG-X 10-speed",
+    "cage_material": "Aluminum outer and inner plates"
+  }
+}

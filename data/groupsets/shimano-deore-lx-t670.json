@@ -1,0 +1,20 @@
+{
+  "id": "shimano-deore-lx-t670",
+  "slug": "deore-lx-t670",
+  "name": "Deore LX",
+  "manufacturer_id": "shimano",
+  "model_number": "T670",
+  "start_year": 2012,
+  "category": "mtb",
+  "generation": "Shimano trekking triple/ten-speed range with V-brake and hydraulic-disc options. Documented in the factory line-up dated 29 November 2012. The later RD-T670-A-SGS remains distinct from the original RD-T670-SGS. Component references retain their individual publication dates and weight configurations.",
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Line-up_chart_all_v017_public_en.pdf#page=20",
+      "title": "Shimano 2012–2013 line-up v1.7, explicitly dated 29 November 2012, PDF p. 20 / printed p. 18: DEORE LX trekking 3×10 SL-T670, FC-T671, original RD-T670-SGS, three FD variants, CN-HG74 and named brake/hub/pedal options"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=36",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 36 / printed p. 34: DEORE LX trekking T670 3×10, exact RD-T670-A-SGS, three FD variants, FC-T671 and named shared components; cassette ranges and non-chain-case BB restrictions"
+    }
+  ]
+}

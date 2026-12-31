@@ -1,0 +1,16 @@
+{
+  "id": "shimano-deore-xt-t8000",
+  "slug": "deore-xt-t8000",
+  "name": "Deore XT",
+  "manufacturer_id": "shimano",
+  "model_number": "T8000",
+  "start_year": 2016,
+  "category": "mtb",
+  "generation": "Shimano trekking triple/ten-speed range with V-brake and hydraulic-disc options. Documented in the factory line-up dated 7 June 2016, which marks the T8000 models new. Component references retain their individual publication dates and weight configurations.",
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=35",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 35 / printed p. 33: new DEORE XT trekking T8000 3×10 controls, crank and derailleur variants; exact rim/disc brake, hub, pedal, chain, BB and cassette options"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "slug": "cs-hg81-10-11-32",
   "name": "SLX 10-speed 11–32T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-slx-m670"],
+  "groupset_ids": ["shimano-slx-m670", "shimano-deore-lx-t670"],
   "type": "cassette",
   "model_number": "CS-HG81-10",
   "weight_g": 317,
@@ -18,6 +18,10 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2015_TSS_MANUAL.pdf#page=36",
       "title": "Shimano 2015 TSS manual, PDF/printed page 36: SLX RD-M675 GS 306 g / SGS 313 g with 35T / 43T capacities; CS-HG81-10 ten-speed 11–32T explicitly 317 g",
       "retrieved_on": "2026-11-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=36",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 36 / printed p. 34: DEORE LX trekking T670 3×10, exact RD-T670-A-SGS, three FD variants, FC-T671 and named shared components; cassette ranges and non-chain-case BB restrictions"
     }
   ],
   "specifications": {

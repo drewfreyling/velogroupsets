@@ -1,0 +1,41 @@
+{
+  "id": "shimano-fc-t671",
+  "slug": "fc-t671",
+  "name": "Deore LX trekking triple crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-lx-t670"],
+  "type": "crankset",
+  "model_number": "FC-T671",
+  "weight_g": 992,
+  "weight_description": "Manufacturer-listed 992 g for FC-T671, explicitly 175 mm, 48/36/26T and without bottom bracket. The 104/64 mm BCD, 50 mm chainline and 181.7 mm Q-factor describe this actual triple reference. The separately available 170 mm arms are not assigned the 175 mm figure. The dated 6 February 2018 table separately lists 958 g at 175 mm 44/32/24T; that gearing remains an option in this one model record, not another component or a replacement weight. The source offers versions with and without a chain guard but does not select the guard configuration in the weight row. No guard inclusion or BB deduction is invented.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=113",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 113 / printed p. 110: FC-T671 992 g at 175 mm 48/36/26T and 958 g at 44/32/24T, explicitly without BB; 104/64 mm PCD, 50 mm chainline, 181.7 mm Q-factor, SM-BB70 and chain-guard alternatives; earlier FC-T8000 868 g reference"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=113",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 113 / printed p. 110: FC-T671 992 g at 175 mm 48/36/26T and 958 g at 44/32/24T, explicitly without BB; 104/64 mm PCD, 50 mm chainline, 181.7 mm Q-factor, SM-BB70 and chain-guard alternatives; earlier FC-T8000 868 g reference"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=36",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 36 / printed p. 34: DEORE LX trekking T670 3×10, exact RD-T670-A-SGS, three FD variants, FC-T671 and named shared components; cassette ranges and non-chain-case BB restrictions"
+    }
+  ],
+  "specifications": {
+    "crank_length_mm": 175,
+    "chainrings_teeth": [48, 36, 26],
+    "includes_bottom_bracket": false,
+    "front_speeds": 3,
+    "rear_speeds": 10,
+    "chainring_count": 3,
+    "bolt_circle_diameters_mm": [104, 64],
+    "chainring_spider_arms": 4,
+    "chainline_mm": 50,
+    "q_factor_mm": 181.7,
+    "available_crank_lengths_mm": [170, 175],
+    "available_chainring_combinations": ["48/36/26T", "44/32/24T"],
+    "compatible_bottom_brackets": ["SM-BB70"],
+    "compatible_chain": "HG-X 10-speed"
+  }
+}

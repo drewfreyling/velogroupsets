@@ -1,0 +1,45 @@
+{
+  "id": "shimano-sl-t8000",
+  "slug": "sl-t8000",
+  "name": "Deore XT trekking 3×10 shifter pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-xt-t8000"],
+  "type": "shifters",
+  "model_number": "SL-T8000",
+  "weight_g": 246,
+  "weight_description": "Calculated complete left/right pair: SL-T8000-L 120 g + SL-T8000-R 126 g = 246 g. The exact dated 15 April 2026 columns independently identify the triple front and ten-speed rear controls and their side weights; the 6 February 2018 publication agrees on 120 / 126 g. This is a sum of manufacturer side weights, not a directly published pair figure, a doubled unidentified lever figure or a single-control reference.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=89",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 89 / printed p. 86: exact SL-T8000-R 126 g and SL-T8000-L 120 g; right ten-speed / left triple control, release functions and separate side weights"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=89",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 89 / printed p. 86: exact SL-T8000-R 126 g and SL-T8000-L 120 g; right ten-speed / left triple control, release functions and separate side weights"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=35",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 35 / printed p. 33: new DEORE XT trekking T8000 3×10 controls, crank and derailleur variants; exact rim/disc brake, hub, pedal, chain, BB and cassette options"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=103",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 103 / printed p. 100: SL-T670-R/L 3×10 set explicitly 260 g/pair in both side columns; earlier SL-T8000-R 126 g / L 120 g references agree"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 10,
+    "left_model": "SL-T8000-L",
+    "right_model": "SL-T8000-R",
+    "control_type": "Rapidfire Plus",
+    "maximum_multiple_rear_shifts": 4,
+    "rear_two_way_release": true,
+    "optical_gear_display": true,
+    "weight_method": "Sum of manufacturer side weights",
+    "left_weight_g": 120,
+    "right_weight_g": 126,
+    "rear_instant_release": true,
+    "rear_multi_release": true
+  }
+}

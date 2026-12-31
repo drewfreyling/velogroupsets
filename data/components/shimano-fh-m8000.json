@@ -3,7 +3,7 @@
   "slug": "fh-m8000",
   "name": "Deore XT 135 mm Center Lock rear hub",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-deore-xt-m8000", "shimano-deore-xt-di2-m8050"],
+  "groupset_ids": ["shimano-deore-xt-m8000", "shimano-deore-xt-di2-m8050", "shimano-deore-xt-t8000"],
   "type": "rear-hub",
   "model_number": "FH-M8000",
   "weight_g": 331,
@@ -34,6 +34,10 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=16",
       "title": "Shimano 2025–2026 line-up v3.3, PDF page 16: M8000/M8050 continuation explicitly lists FH-M8000",
       "retrieved_on": "2026-12-03"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=35",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 35 / printed p. 33: new DEORE XT trekking T8000 3×10 controls, crank and derailleur variants; exact rim/disc brake, hub, pedal, chain, BB and cassette options"
     }
   ],
   "specifications": {

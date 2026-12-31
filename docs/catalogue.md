@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [XT/LX trekking review](shimano-trekking-xt-lx.md) adds Deore XT T8000 (2016) and Deore LX T670 (2012), 29 components, 20 qualified weights and 20 memberships across 17 shared records. Actual clamp/175 mm crank references, 104/64 mm BCDs, calculated/published shifter pairs and newer dated PD-T8000 weight are retained. Existing fields represent the Trekking ranges under MTB; totals become 376 groupsets and 3,320 components.
+
 The [SRAM decimal-range review](sram-decimal-mtb-ranges.md) adds the missing 4.0 and 5.0 eight-speed MTB ranges, five component records and three qualified weights. The April 2002 availability references, complete 4.0 control pairs and explicit factory PG-850 / former 5.0 cassette association use existing fields. Earlier records and schemas remain unchanged; totals become 374 groupsets and 3,291 components.
 
 The [Alfine review](shimano-alfine.md) adds the missing Shimano mechanical eight-speed (2006 reference) and eleven-speed (2010 reference) ranges, fourteen components, three qualified hub weights and six shared memberships. The existing Road category, generic hub types and single right-hand control exception represent the urban internal-gear systems without schema changes. The catalogue now contains 372 groupsets and 3,286 components.

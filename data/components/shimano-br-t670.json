@@ -1,0 +1,30 @@
+{
+  "id": "shimano-br-t670",
+  "slug": "br-t670",
+  "name": "Deore LX trekking V-brake pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-lx-t670"],
+  "type": "brake-calipers",
+  "model_number": "BR-T670",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for a complete front/rear BR-T670 V-brake pair with pads and mounting bolts. The dated 6 February 2018 table gives an unpositioned average without establishing the required complete-pair basis; it is not silently relabelled, doubled or added to a lever figure. One canonical model record represents both front and rear brakes.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=112",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 112 / printed p. 109: BR-T780 / BR-T670 V-brake models, complete cartridge shoe equipment and 174 / 176 g figures without a qualified front/rear pair basis"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=112",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 112 / printed p. 109: BR-T780 / BR-T670 V-brake models, complete cartridge shoe equipment and 174 / 176 g figures without a qualified front/rear pair basis"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=36",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 36 / printed p. 34: DEORE LX trekking T670 3×10, exact RD-T670-A-SGS, three FD variants, FC-T671 and named shared components; cassette ranges and non-chain-case BB restrictions"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "brake_type": "V-brake",
+    "actuation": "Mechanical"
+  }
+}

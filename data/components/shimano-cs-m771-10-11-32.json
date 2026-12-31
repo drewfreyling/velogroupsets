@@ -3,7 +3,7 @@
   "slug": "cs-m771-10-11-32",
   "name": "Deore XT 10-speed 11–32T cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-deore-xt-m780"],
+  "groupset_ids": ["shimano-deore-xt-m780", "shimano-deore-xt-t8000"],
   "type": "cassette",
   "model_number": "CS-M771-10",
   "weight_g": 294,
@@ -23,6 +23,10 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=64",
       "title": "Shimano 2025–2026 specifications v3.5, PDF page 64 (printed page 61): exact cassette gearing, chain, spline and construction columns",
       "retrieved_on": "2026-12-02"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=35",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 35 / printed p. 33: new DEORE XT trekking T8000 3×10 controls, crank and derailleur variants; exact rim/disc brake, hub, pedal, chain, BB and cassette options"
     }
   ],
   "specifications": {

@@ -1,0 +1,38 @@
+{
+  "id": "shimano-rd-t670-a-sgs",
+  "slug": "rd-t670-a-sgs",
+  "name": "Deore LX double-servo trekking rear derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-lx-t670"],
+  "type": "rear-derailleur",
+  "model_number": "RD-T670-A-SGS",
+  "weight_g": 275,
+  "weight_description": "Manufacturer-listed 275 g for the exact RD-T670-A-SGS ten-speed SGS rear derailleur, with 45T total capacity, 34T maximum largest sprocket, 11T minimum smallest sprocket and 22T maximum front chainring difference. The dated 6 February 2018 table identifies the A revision explicitly; its 28T minimum largest sprocket and 12T maximum smallest sprocket are separate limits. The original non-A RD-T670-SGS in the 2012 line-up does not supply this weight.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=108",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 108 / printed p. 105: exact RD-T670-A-SGS ten-speed double-servo rear derailleur, 275 g, 45T capacity, 34T maximum largest / 28T minimum largest sprocket, 11–12T smallest sprocket and 22T front difference; earlier RD-T8000-SGS 253 g"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=108",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 108 / printed p. 105: exact RD-T670-A-SGS ten-speed double-servo rear derailleur, 275 g, 45T capacity, 34T maximum largest / 28T minimum largest sprocket, 11–12T smallest sprocket and 22T front difference; earlier RD-T8000-SGS 253 g"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=36",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 36 / printed p. 34: DEORE LX trekking T670 3×10, exact RD-T670-A-SGS, three FD variants, FC-T671 and named shared components; cassette ranges and non-chain-case BB restrictions"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "front_speeds": 3,
+    "cage": "SGS",
+    "total_capacity_teeth": 45,
+    "maximum_sprocket_teeth": 34,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 22,
+    "minimum_largest_sprocket_teeth": 28,
+    "specification_reference_note": "The smallest-sprocket range is 11–12T; this upper bound is distinct from the maximum largest sprocket.",
+    "compatible_chain": "HG-X 10-speed",
+    "cage_material": "Steel outer and inner plates"
+  }
+}

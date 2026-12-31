@@ -9,7 +9,8 @@
     "shimano-acera-m3000",
     "shimano-altus-m2000",
     "shimano-acera-m360",
-    "shimano-altus-m310"
+    "shimano-altus-m310",
+    "shimano-deore-lx-t670"
   ],
   "type": "pedals",
   "model_number": "PD-M324",
@@ -65,6 +66,10 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=37",
       "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 37: Acera/Altus eight/seven-speed pedal lineup: PD-ME700, PD-M520, PD-M505 and PD-M324",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=36",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 36 / printed p. 34: DEORE LX trekking T670 3×10, exact RD-T670-A-SGS, three FD variants, FC-T671 and named shared components; cassette ranges and non-chain-case BB restrictions"
     }
   ],
   "specifications": {

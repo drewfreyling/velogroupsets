@@ -1,0 +1,35 @@
+{
+  "id": "shimano-fh-t670",
+  "slug": "fh-t670",
+  "name": "Deore LX trekking rear freehub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-lx-t670"],
+  "type": "rear-hub",
+  "model_number": "FH-T670",
+  "weight_g": 365,
+  "weight_description": "Manufacturer-listed 365 g for the complete FH-T670 rear-hub reference, explicitly under Average weight, w/o axle, QR nor lockring in the dated 6 February 2018 table, PDF p. 116. This qualifies as a without-skewer reference under the accepted manufacturer hub-heading convention; it does not mean that a physical axle exclusion is only a skewer. The source identifies 135 mm OLD and 32/36-hole options but does not select the weighed drilling. Exact exclusions are preserved without estimating or adding hardware.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=116",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 116 / printed p. 113: exact FH-T780 / T670 / T675 eight-to-ten-speed rear hubs, 135 mm OLD, 32/36-hole options, 338 / 365 / 369 g explicitly under Average weight, w/o axle, QR nor lockring"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=116",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 116 / printed p. 113: exact FH-T780 / T670 / T675 eight-to-ten-speed rear hubs, 135 mm OLD, 32/36-hole options, 338 / 365 / 369 g explicitly under Average weight, w/o axle, QR nor lockring"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=36",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 36 / printed p. 34: DEORE LX trekking T670 3×10, exact RD-T670-A-SGS, three FD variants, FC-T671 and named shared components; cassette ranges and non-chain-case BB restrictions"
+    }
+  ],
+  "specifications": {
+    "axle_type": "Quick release",
+    "spoke_hole_options": [32, 36],
+    "over_locknut_dimension_mm": 135,
+    "brake_type": "Rim brake",
+    "rear_speeds": 10,
+    "available_rear_speeds": [8, 9, 10],
+    "weight_exclusions": ["Axle", "Quick release", "Lockring"]
+  },
+  "weight_excludes_skewers": true
+}
