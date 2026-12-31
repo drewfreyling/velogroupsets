@@ -1,0 +1,38 @@
+{
+  "id": "sram-pg-850",
+  "slug": "pg-850",
+  "name": "PG-850 eight-speed 11–32T cassette",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-5-0-8-speed"],
+  "type": "cassette",
+  "model_number": "PG-850",
+  "weight_g": 280,
+  "weight_description": "Manufacturer-listed 280 g for the PG-850 eight-sprocket 11–32T MTB cassette: 11–12–14–16–18–21–26–32T, SAPH 440 steel sprockets, forged-steel lockring and Ni-Chrome finish. The selected reference is New Technical Specifications 2008 Rev. A, explicitly released March 2007, PDF p. 37 / printed p. 35. Technical News 2004 (released March 2003) and New Technical Specifications 2006 (released February 2005) also list 280 g for 11–32T; these dated figures agree. The 11–30T, 11–28T and narrower road options have their own figures and do not inherit this mass. Lockring inclusion follows the catalogue convention; no hardware deduction is made. The March 2003 manual explicitly identifies PG 850 as formerly 5.0, establishing the historical family association independently of compatibility.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_RoadMTB_MY08_RevA.pdf#page=37",
+      "title": "Original SRAM New Technical Specifications 2008 Rev. A, publication 95.3115.003.000 E, released March 2007, PDF p. 37 / printed p. 35: exact PG 850 eight-speed 11–32T 280 g, tooth sequence, Power Glide II, SAPH 440 steel cogs, forged-steel lockring and Ni-Chrome finish"
+    },
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=31",
+      "title": "Original SRAM New Technical Specifications 2006, publication 2011 E, released February 2005, PDF p. 31 / printed p. 29: PG 850 eight-speed 11–32T 280 g with exact tooth sequence, separate 11–30T / 11–28T / road options, steel cogs and forged-steel lockring"
+    },
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/Technical_News_MY04_E.PDF#page=27",
+      "title": "Original SRAM Technical News 2004, released March 2003, PDF p. 27 / printed p. 25: PG 850 explicitly formerly 5.0; eight-speed MTB 11–32T 280 g and 11–28T 250 g, separate road options, steel cogs and forged-steel lockring"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 8,
+    "sprocket_range": "11–32T",
+    "sprockets_teeth": [11, 12, 14, 16, 18, 21, 26, 32],
+    "available_sprocket_ranges": ["11–32T", "11–30T", "11–28T", "12–26T", "12–23T"],
+    "material": "SAPH 440 steel sprockets",
+    "lockring_material": "Forged steel",
+    "finish": "Ni-Chrome plated",
+    "construction": "Power Glide II; steel / zinc-coated retaining screws",
+    "compatible_chain": "SRAM eight-speed indexed chain",
+    "weight_source_type": "Manufacturer-listed"
+  }
+}

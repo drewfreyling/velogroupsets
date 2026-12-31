@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [SRAM decimal-range review](sram-decimal-mtb-ranges.md) adds the missing 4.0 and 5.0 eight-speed MTB ranges, five component records and three qualified weights. The April 2002 availability references, complete 4.0 control pairs and explicit factory PG-850 / former 5.0 cassette association use existing fields. Earlier records and schemas remain unchanged; totals become 374 groupsets and 3,291 components.
+
 The [Alfine review](shimano-alfine.md) adds the missing Shimano mechanical eight-speed (2006 reference) and eleven-speed (2010 reference) ranges, fourteen components, three qualified hub weights and six shared memberships. The existing Road category, generic hub types and single right-hand control exception represent the urban internal-gear systems without schema changes. The catalogue now contains 372 groupsets and 3,286 components.
 
 The [Metrea U5000 review](shimano-metrea.md) adds the missing 2016 Shimano Urban Sport range with thirteen new components, eight qualified weights and five shared memberships. Its H-type and flat-bar 1×11 / 2×11 systems use the existing Road category, control-pair/single exception and schema. The eighteen-reference inventory brings the catalogue to 370 groupsets and 3,272 components.

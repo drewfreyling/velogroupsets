@@ -1,0 +1,39 @@
+{
+  "id": "sram-5-0-2003-8-speed-long-rear-derailleur",
+  "slug": "5-0-2003-8-speed-long-rear-derailleur",
+  "name": "5.0 long-cage eight-speed rear derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-5-0-8-speed"],
+  "type": "rear-derailleur",
+  "model_number": "5.0",
+  "weight_g": 320,
+  "weight_description": "Manufacturer-listed 320 g for the exact 5.0 Long rear-derailleur column in Technical News 2004, explicitly released March 2003, PDF p. 15 / printed p. 13. Selected eight-speed SRAM 1:1 reference with 45T total capacity, 34T largest sprocket, 11T smallest sprocket and 22T maximum front chainring difference. The earlier Technical News 2003, explicitly released April 2002, lists the same 320 g, cage and limits for 5.0; the newer dated reference is retained. Other decimal-named models, SRAM ESP, and the later SX/X families do not supply this figure.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/Technical_News_MY04_E.PDF#page=15",
+      "title": "Original SRAM Technical News 2004, publication 2009 E, released March 2003, PDF p. 15 / printed p. 13: exact 5.0 and 4.0 long-cage columns repeat 320 g / 285 g, all four limits, SRAM 1:1 actuation and distinct pulley references; 5.0 eight speeds and 4.0 nine/eight/seven-speed availability"
+    },
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/Technical_News_MY03_E.PDF#page=15",
+      "title": "Original SRAM Technical News 2003, publication 2008 E, released April 2002, PDF p. 15 / printed p. 13: separately named 5.0 and 4.0 long-cage rear derailleurs, 320 g / 285 g, 45T capacity, 34T largest / 11T smallest sprocket and 22T front difference"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 8,
+    "available_rear_speeds": [8],
+    "cage": "Long",
+    "total_capacity_teeth": 45,
+    "maximum_sprocket_teeth": 34,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 22,
+    "actuation": "SRAM 1:1 Actuation Ratio",
+    "pulley_bearing_type": "Bushing, hardened",
+    "spring_type": "Steel parallelogram spring",
+    "cage_material": "E-coated steel outer cage; Grilon composite inner cage",
+    "construction": "Aluminum upper knuckle; Grilon composite outer link; E-coated steel inner link; steel hanger bolt.",
+    "weight_reference_cage": "Long",
+    "reference_edition": "SRAM Technical News 2004, released March 2003, publication 2009 E",
+    "weight_source_type": "Manufacturer-listed"
+  }
+}

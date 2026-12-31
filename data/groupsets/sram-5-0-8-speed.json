@@ -1,0 +1,24 @@
+{
+  "id": "sram-5-0-8-speed",
+  "slug": "5-0-8-speed",
+  "name": "5.0",
+  "manufacturer_id": "sram",
+  "model_number": "8-speed",
+  "start_year": 2002,
+  "category": "mtb",
+  "generation": "Legacy decimal-named SRAM 1:1 MTB range documented in Technical News 2003, explicitly released April 2002. The year establishes dated availability, not the exact first retail introduction or the marketing model year. Eight-speed long-cage rear derailleur with the factory-renamed PG-850 cassette; the March 2003 publication explicitly calls that cassette formerly 5.0. Later documented references do not imply every listed component was offered at introduction. No hardware equivalence with the separately catalogued SX or X ranges is inferred.",
+  "sources": [
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/Technical_News_MY03_E.PDF#page=15",
+      "title": "Original SRAM Technical News 2003, publication 2008 E, released April 2002, PDF p. 15 / printed p. 13: separately named 5.0 and 4.0 long-cage rear derailleurs, 320 g / 285 g, 45T capacity, 34T largest / 11T smallest sprocket and 22T front difference"
+    },
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/Technical_News_MY04_E.PDF#page=15",
+      "title": "Original SRAM Technical News 2004, publication 2009 E, released March 2003, PDF p. 15 / printed p. 13: exact 5.0 and 4.0 long-cage columns repeat 320 g / 285 g, all four limits, SRAM 1:1 actuation and distinct pulley references; 5.0 eight speeds and 4.0 nine/eight/seven-speed availability"
+    },
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/Technical_News_MY04_E.PDF#page=27",
+      "title": "Original SRAM Technical News 2004, released March 2003, PDF p. 27 / printed p. 25: PG 850 explicitly formerly 5.0; eight-speed MTB 11–32T 280 g and 11–28T 250 g, separate road options, steel cogs and forged-steel lockring"
+    }
+  ]
+}
