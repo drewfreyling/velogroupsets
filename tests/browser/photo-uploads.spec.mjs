@@ -51,6 +51,21 @@ async function mockCommunity(page, { user = member, config = {}, manualTurnstile
   );
 }
 
+test('community photos align with the model on desktop and follow details on mobile', async ({ page }) => {
+  await page.goto('/components/shimano/rd-r7000-gs/');
+  const gallery = page.getByRole('region', { name: 'Community photos' });
+  await expect(gallery).toBeVisible();
+  const photos = await gallery.boundingBox();
+  if (page.viewportSize().width >= 1024) {
+    const title = await page.locator('h1').boundingBox();
+    expect(photos.x).toBeGreaterThanOrEqual(title.x + title.width);
+    expect(Math.abs(photos.y - title.y)).toBeLessThan(1);
+  } else {
+    const details = await page.locator('main dl').first().boundingBox();
+    expect(photos.y).toBeGreaterThanOrEqual(details.y + details.height);
+  }
+});
+
 test('async Turnstile loading waits for its provider callback before enabling sign-in', async ({ page }) => {
   const errors = [];
   page.on('pageerror', (error) => errors.push(error.message));
