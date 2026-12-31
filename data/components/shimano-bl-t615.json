@@ -1,0 +1,30 @@
+{
+  "id": "shimano-bl-t615",
+  "slug": "bl-t615",
+  "name": "Deore trekking hydraulic brake-lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-t610"],
+  "type": "brake-levers",
+  "model_number": "BL-T615",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for a complete left/right BL-T615 three-finger hydraulic brake-lever pair. A complete hydraulic system weight is not used as a lever-only figure.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=112",
+    "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 112 / printed p. 106: BL-T615 hydraulic trekking lever, three-finger blade, matching BR-T615 / SM-BH59 and unknown weight"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=112",
+      "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 112 / printed p. 106: BL-T615 hydraulic trekking lever, three-finger blade, matching BR-T615 / SM-BH59 and unknown weight"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=37",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 37 / printed p. 35: Deore T610 trekking 3×10, FC-T611 / FC-T521 and optional FC-M610 48/36/26T, exact controls/FD/RD, rim/disc brake and hub options, SM-BB52 / BB-MT500-PA / BB-ES300, CS-HG500-10 11–32T / 11–34T / 12–28T, CN-HG54 and pedals; press-fit BB is excluded for chain-case specifications"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Hydraulic",
+    "brake_type": "Hydraulic disc"
+  }
+}

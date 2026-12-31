@@ -3,7 +3,7 @@
   "slug": "sl-m3000",
   "name": "Acera triple shifter pair",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-acera-m3000"],
+  "groupset_ids": ["shimano-acera-m3000", "shimano-acera-t3000"],
   "type": "shifters",
   "model_number": "SL-M3000",
   "weight_g": null,
@@ -23,6 +23,10 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=31",
       "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 31: Acera nine-speed component offering; SL-M3000 triple control set is specified on page 32",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=39",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 39 / printed p. 37: Acera T3000 trekking 3×9, ST-T3000 / SL-M3000, FD-T3000-TS3/-TS6, RD-T3000, separate square-taper FC-T3010 and Octalink FC-T3010-8, BB-UN26 / BB-ES300, shared T4000 rim brakes, HB/FH-T3000 and HB/FH-M3050, CS-HG300-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
     }
   ],
   "specifications": {

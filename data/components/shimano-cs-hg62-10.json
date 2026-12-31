@@ -1,0 +1,22 @@
+{
+  "id": "shimano-cs-hg62-10",
+  "slug": "cs-hg62-10",
+  "name": "Trekking HG cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-t610"],
+  "type": "cassette",
+  "model_number": "CS-HG62-10",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for CS-HG62-10 with an identified complete tooth range and sprocket count. The named factory gearing options remain distinct from a weighed reference.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Line-up_chart_all_v019_en.pdf#page=28",
+      "title": "Shimano 2013–2014 line-up v1.9, dated 13 December 2013, PDF p. 28 / printed p. 26: new Deore T610 trekking 3×10, exact SL-T610 and SL-M610-I controls, three FD variants, RD-T610-SGS, FC-T611 / FC-T521, BBs, rim/disc options, hubs, CS-HG62-10 11–32T, CS-4600 12–28T / 12–30T and CN-HG54"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 10,
+    "specification_reference_note": "Original T610 chart offers 11–32T."
+  }
+}

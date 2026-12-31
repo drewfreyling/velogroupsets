@@ -1,0 +1,35 @@
+{
+  "id": "shimano-rd-t6000-sgs",
+  "slug": "rd-t6000-sgs",
+  "name": "Deore trekking SGS rear derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-t6000"],
+  "type": "rear-derailleur",
+  "model_number": "RD-T6000-SGS",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the exact RD-T6000-SGS configuration. The reviewed manufacturer publications identify this model but do not establish a qualified weight.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=92",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 92 / printed p. 89: RD-T6000-SGS ten-speed Shadow, 47T capacity, 36T maximum / 32T minimum largest sprocket, 11T smallest sprocket and 22T front difference; RD-T4000 / RD-T3000 nine-speed 45T, 34/28T largest, 11T smallest and 22T front difference; all three weights unpublished"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=92",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 92 / printed p. 89: RD-T6000-SGS ten-speed Shadow, 47T capacity, 36T maximum / 32T minimum largest sprocket, 11T smallest sprocket and 22T front difference; RD-T4000 / RD-T3000 nine-speed 45T, 34/28T largest, 11T smallest and 22T front difference; all three weights unpublished"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=53",
+      "title": "Shimano 2017–2018 line-up v2.4, dated 7 December 2017, PDF p. 53 / printed p. 51: new Deore T6000 trekking 3×10 with SL-T6000, exact three FD variants, RD-T6000-SGS, FC-T6010, BL-T6000 / BR-M6000 or shared T610 rim brakes/hubs, SM-BB52 / BB-MT500-PA, CS-HG500-10 11–32T / 11–34T and CS-HG50-10 11–36T, CN-HG54 and pedals"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 10,
+    "cage": "SGS",
+    "total_capacity_teeth": 47,
+    "maximum_sprocket_teeth": 36,
+    "minimum_largest_sprocket_teeth": 32,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 22
+  }
+}

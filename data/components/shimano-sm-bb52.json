@@ -9,7 +9,10 @@
     "shimano-deore-m5100",
     "shimano-deore-m4100",
     "shimano-acera-m3000",
-    "shimano-deore-di2-m6200"
+    "shimano-deore-di2-m6200",
+    "shimano-deore-t610",
+    "shimano-deore-t6000",
+    "shimano-alivio-t4000"
   ],
   "type": "bottom-bracket",
   "model_number": "SM-BB52",
@@ -50,6 +53,18 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Line-up_chart_v033_en.pdf#page=23",
       "title": "Shimano 2025–2026 line-up v3.3, 15 April 2026, PDF page 23: SM-BB52 explicitly listed in the M6200 range",
       "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=37",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 37 / printed p. 35: Deore T610 trekking 3×10, FC-T611 / FC-T521 and optional FC-M610 48/36/26T, exact controls/FD/RD, rim/disc brake and hub options, SM-BB52 / BB-MT500-PA / BB-ES300, CS-HG500-10 11–32T / 11–34T / 12–28T, CN-HG54 and pedals; press-fit BB is excluded for chain-case specifications"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=53",
+      "title": "Shimano 2017–2018 line-up v2.4, dated 7 December 2017, PDF p. 53 / printed p. 51: new Deore T6000 trekking 3×10 with SL-T6000, exact three FD variants, RD-T6000-SGS, FC-T6010, BL-T6000 / BR-M6000 or shared T610 rim brakes/hubs, SM-BB52 / BB-MT500-PA, CS-HG500-10 11–32T / 11–34T and CS-HG50-10 11–36T, CN-HG54 and pedals"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=38",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 38 / printed p. 36: Alivio T4000 trekking 3×9 controls, exact three FD models, RD-T4000, FC-T4060 / FC-T4010, BB options, HB/FH-T4000, rim/disc brakes, CS-HG400-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
     }
   ],
   "specifications": {

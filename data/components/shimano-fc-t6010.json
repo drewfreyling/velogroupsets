@@ -1,0 +1,37 @@
+{
+  "id": "shimano-fc-t6010",
+  "slug": "fc-t6010",
+  "name": "Deore trekking triple crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-t6000"],
+  "type": "crankset",
+  "model_number": "FC-T6010",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for FC-T6010 without bottom bracket and with an identified crank length and complete chainring combination. The documented ring combinations are options within one model, not separate component records.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=96",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 96 / printed p. 93: FC-T6010 3×10 Hollowtech II 48/36/26T, FC-T4060 two-piece and FC-T4010 Octalink 3×9 with 44/32/22T / 48/36/26T options; 104/64 mm PCD, four arms, 50 mm chainline, individual Q-factors/arm lengths; weights unpublished"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=96",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 96 / printed p. 93: FC-T6010 3×10 Hollowtech II 48/36/26T, FC-T4060 two-piece and FC-T4010 Octalink 3×9 with 44/32/22T / 48/36/26T options; 104/64 mm PCD, four arms, 50 mm chainline, individual Q-factors/arm lengths; weights unpublished"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=53",
+      "title": "Shimano 2017–2018 line-up v2.4, dated 7 December 2017, PDF p. 53 / printed p. 51: new Deore T6000 trekking 3×10 with SL-T6000, exact three FD variants, RD-T6000-SGS, FC-T6010, BL-T6000 / BR-M6000 or shared T610 rim brakes/hubs, SM-BB52 / BB-MT500-PA, CS-HG500-10 11–32T / 11–34T and CS-HG50-10 11–36T, CN-HG54 and pedals"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 10,
+    "chainring_count": 3,
+    "bolt_circle_diameters_mm": [104, 64],
+    "chainring_spider_arms": 4,
+    "chainline_mm": 50,
+    "q_factor_mm": 181.5,
+    "available_chainring_combinations": ["48/36/26T"],
+    "available_crank_lengths_mm": [170, 175],
+    "bottom_bracket_interface": "Hollowtech II"
+  }
+}

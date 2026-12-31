@@ -1,0 +1,20 @@
+{
+  "id": "shimano-deore-t610",
+  "slug": "deore-t610",
+  "name": "Deore",
+  "manufacturer_id": "shimano",
+  "model_number": "T610",
+  "start_year": 2013,
+  "category": "mtb",
+  "generation": "Shimano Trekking triple/10-speed range documented in a dated manufacturer publication from 2013. Later component and equipment references retain their individual publication dates. Original and later BB/cassette choices are recorded without implying that later parts existed at introduction.",
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Line-up_chart_all_v019_en.pdf#page=28",
+      "title": "Shimano 2013–2014 line-up v1.9, dated 13 December 2013, PDF p. 28 / printed p. 26: new Deore T610 trekking 3×10, exact SL-T610 and SL-M610-I controls, three FD variants, RD-T610-SGS, FC-T611 / FC-T521, BBs, rim/disc options, hubs, CS-HG62-10 11–32T, CS-4600 12–28T / 12–30T and CN-HG54"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=37",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 37 / printed p. 35: Deore T610 trekking 3×10, FC-T611 / FC-T521 and optional FC-M610 48/36/26T, exact controls/FD/RD, rim/disc brake and hub options, SM-BB52 / BB-MT500-PA / BB-ES300, CS-HG500-10 11–32T / 11–34T / 12–28T, CN-HG54 and pedals; press-fit BB is excluded for chain-case specifications"
+    }
+  ]
+}

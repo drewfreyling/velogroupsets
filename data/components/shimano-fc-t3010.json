@@ -1,0 +1,37 @@
+{
+  "id": "shimano-fc-t3010",
+  "slug": "fc-t3010",
+  "name": "Acera trekking triple crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-acera-t3000"],
+  "type": "crankset",
+  "model_number": "FC-T3010",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for FC-T3010 without bottom bracket and with an identified crank length and complete chainring combination. The documented ring combinations are options within one model, not separate component records.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=122",
+    "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 122 / printed p. 116: distinct FC-T3010-8 Octalink and FC-T3010 square-taper nine-speed triples, both 104/64 mm PCD, four arms, 50 mm chainline, 187.3 mm Q-factor, 44/32/22T / 48/36/26T and 165/170/175 mm options; no weights"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=122",
+      "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 122 / printed p. 116: distinct FC-T3010-8 Octalink and FC-T3010 square-taper nine-speed triples, both 104/64 mm PCD, four arms, 50 mm chainline, 187.3 mm Q-factor, 44/32/22T / 48/36/26T and 165/170/175 mm options; no weights"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=39",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 39 / printed p. 37: Acera T3000 trekking 3×9, ST-T3000 / SL-M3000, FD-T3000-TS3/-TS6, RD-T3000, separate square-taper FC-T3010 and Octalink FC-T3010-8, BB-UN26 / BB-ES300, shared T4000 rim brakes, HB/FH-T3000 and HB/FH-M3050, CS-HG300-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "chainring_count": 3,
+    "bolt_circle_diameters_mm": [104, 64],
+    "chainring_spider_arms": 4,
+    "chainline_mm": 50,
+    "q_factor_mm": 187.3,
+    "available_chainring_combinations": ["48/36/26T", "44/32/22T"],
+    "available_crank_lengths_mm": [165, 170, 175],
+    "bottom_bracket_interface": "Square taper"
+  }
+}

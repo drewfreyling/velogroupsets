@@ -3,7 +3,12 @@
   "slug": "bb-es25",
   "name": "Alfine OCTALINK bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-alfine-8-speed", "shimano-alfine-11-speed"],
+  "groupset_ids": [
+    "shimano-alfine-8-speed",
+    "shimano-alfine-11-speed",
+    "shimano-deore-t610",
+    "shimano-alivio-t4000"
+  ],
   "type": "bottom-bracket",
   "model_number": "BB-ES25",
   "weight_g": null,
@@ -24,6 +29,14 @@
     {
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_LINE-UP_CHART.pdf#page=30",
       "title": "Shimano 2011 line-up, explicitly updated 1 February 2010, PDF p. 30 / printed p. 29: new eleven-speed SG-S700 / SL-S700 and eight-speed SG-S501 / SL-S500 paths; shared FC-S500 / FC-S400, BL-S500 / BL-S502, BR-S501, DH-S501, CN-HG53 and PD-A530"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Line-up_chart_all_v019_en.pdf#page=28",
+      "title": "Shimano 2013–2014 line-up v1.9, dated 13 December 2013, PDF p. 28 / printed p. 26: new Deore T610 trekking 3×10, exact SL-T610 and SL-M610-I controls, three FD variants, RD-T610-SGS, FC-T611 / FC-T521, BBs, rim/disc options, hubs, CS-HG62-10 11–32T, CS-4600 12–28T / 12–30T and CN-HG54"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=34",
+      "title": "Shimano 2014–2015 line-up v1.6, dated 5 September 2014, PDF p. 34 / printed p. 32: Alivio T4000 trekking 3×9, SL-M4000 / ST-T4000, three FD variants, RD-T4000, FC-T4060 / FC-T4010, BB-ES25 / SM-BB52, HB/FH-T4000, rim/disc options, CS-HG400-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
     }
   ],
   "specifications": {

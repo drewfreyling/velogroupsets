@@ -1,0 +1,32 @@
+{
+  "id": "shimano-hb-t3000",
+  "slug": "hb-t3000",
+  "name": "Trekking rim-brake front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-acera-t3000"],
+  "type": "front-hub",
+  "model_number": "HB-T3000",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for HB-T3000 without skewer. The factory lists 32- and 36-hole options but supplies no qualified skewer-excluded figure; no drilling or hardware adjustment is guessed.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=115",
+    "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 115 / printed p. 112: exact HB-T610 / HB-T4000 / HB-T3000 rim-brake front hubs, 100 mm spacing, QR, 32/36-hole options; no skewer-excluded weights"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=115",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 115 / printed p. 112: exact HB-T610 / HB-T4000 / HB-T3000 rim-brake front hubs, 100 mm spacing, QR, 32/36-hole options; no skewer-excluded weights"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=39",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 39 / printed p. 37: Acera T3000 trekking 3×9, ST-T3000 / SL-M3000, FD-T3000-TS3/-TS6, RD-T3000, separate square-taper FC-T3010 and Octalink FC-T3010-8, BB-UN26 / BB-ES300, shared T4000 rim brakes, HB/FH-T3000 and HB/FH-M3050, CS-HG300-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
+    }
+  ],
+  "specifications": {
+    "axle_type": "Quick release",
+    "spoke_hole_options": [32, 36],
+    "over_locknut_dimension_mm": 100,
+    "brake_type": "Rim brake"
+  },
+  "weight_excludes_skewers": true
+}

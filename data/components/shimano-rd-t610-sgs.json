@@ -1,0 +1,43 @@
+{
+  "id": "shimano-rd-t610-sgs",
+  "slug": "rd-t610-sgs",
+  "name": "Deore trekking SGS rear derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-t610"],
+  "type": "rear-derailleur",
+  "model_number": "RD-T610-SGS",
+  "weight_g": 304,
+  "weight_description": "Manufacturer-listed 304 g for the exact ten-speed RD-T610-SGS rear derailleur. The dated 15 September 2015 table identifies its SGS cage, 45T total capacity, 34T maximum / 28T minimum largest sprocket, 11T smallest sprocket and 22T front difference. The later 27 September 2016 table leaves its weight blank; that omission supplies no replacement figure.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=115",
+    "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 115 / printed p. 109: RD-T610-SGS 304 g, ten speeds, SGS, 45T total capacity, 34T maximum / 28T minimum largest sprocket, 11T smallest sprocket and 22T front difference; RD-T4000 and RD-T3000 are nine-speed SGS with the same four limits and unknown weights"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=115",
+      "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 115 / printed p. 109: RD-T610-SGS 304 g, ten speeds, SGS, 45T total capacity, 34T maximum / 28T minimum largest sprocket, 11T smallest sprocket and 22T front difference; RD-T4000 and RD-T3000 are nine-speed SGS with the same four limits and unknown weights"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=37",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 37 / printed p. 35: Deore T610 trekking 3×10, FC-T611 / FC-T521 and optional FC-M610 48/36/26T, exact controls/FD/RD, rim/disc brake and hub options, SM-BB52 / BB-MT500-PA / BB-ES300, CS-HG500-10 11–32T / 11–34T / 12–28T, CN-HG54 and pedals; press-fit BB is excluded for chain-case specifications"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Specifications_v028_en.pdf#page=108",
+      "title": "Shimano 2017–2018 specifications v2.8, dated 6 February 2018, PDF p. 108 / printed p. 105: replacement Deore T6000 trekking RD and continuing T4000 / T3000 models; earlier RD-T610 is no longer tabulated"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Specifications_v023_en.pdf#page=108",
+      "title": "Shimano 2016–2017 specifications v2.3, issued 27 September 2016, PDF p. 108 / printed p. 105: exact RD-T610-SGS ten-speed SGS model retains 45T capacity, 34/28T largest, 11T smallest and 22T front difference; its weight cell is blank and does not replace the earlier dated 304 g figure"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 10,
+    "cage": "SGS",
+    "total_capacity_teeth": 45,
+    "maximum_sprocket_teeth": 34,
+    "minimum_largest_sprocket_teeth": 28,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 22
+  }
+}

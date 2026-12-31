@@ -1,0 +1,36 @@
+{
+  "id": "shimano-bl-t610",
+  "slug": "bl-t610",
+  "name": "Trekking 2-finger mechanical brake-lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-t610", "shimano-deore-t6000"],
+  "type": "brake-levers",
+  "model_number": "BL-T610",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete left/right BL-T610 2-finger brake-lever pair. The latest dated table leaves its weight blank.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=91",
+    "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 91 / printed p. 88: BL-T610 / BL-T4000 two-finger and BL-T611 / BL-T4010 three-finger mechanical levers, 22.2 mm handlebar clamps, V-brake / MTB mechanical-disc compatibility; three-finger front V-brake use requires SM-PM70 / SM-PM40; weights unpublished"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2025-2026_Specifications_v035_en.pdf#page=91",
+      "title": "Shimano 2025–2026 specifications v3.5, dated 15 April 2026, PDF p. 91 / printed p. 88: BL-T610 / BL-T4000 two-finger and BL-T611 / BL-T4010 three-finger mechanical levers, 22.2 mm handlebar clamps, V-brake / MTB mechanical-disc compatibility; three-finger front V-brake use requires SM-PM70 / SM-PM40; weights unpublished"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=37",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 37 / printed p. 35: Deore T610 trekking 3×10, FC-T611 / FC-T521 and optional FC-M610 48/36/26T, exact controls/FD/RD, rim/disc brake and hub options, SM-BB52 / BB-MT500-PA / BB-ES300, CS-HG500-10 11–32T / 11–34T / 12–28T, CN-HG54 and pedals; press-fit BB is excluded for chain-case specifications"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2017-2018_Line-up_chart_v024_en.pdf#page=53",
+      "title": "Shimano 2017–2018 line-up v2.4, dated 7 December 2017, PDF p. 53 / printed p. 51: new Deore T6000 trekking 3×10 with SL-T6000, exact three FD variants, RD-T6000-SGS, FC-T6010, BL-T6000 / BR-M6000 or shared T610 rim brakes/hubs, SM-BB52 / BB-MT500-PA, CS-HG500-10 11–32T / 11–34T and CS-HG50-10 11–36T, CN-HG54 and pedals"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Mechanical",
+    "handlebar_clamp_diameter_mm": 22.2,
+    "compatible_brake_types": ["V-brake", "MTB mechanical disc"],
+    "specification_reference_note": "Two-finger lever reference."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "shimano-sl-m4000",
+  "slug": "sl-m4000",
+  "name": "Alivio trekking shifter pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-alivio-t4000"],
+  "type": "shifters",
+  "model_number": "SL-M4000",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete left/right SL-M4000 control pair. No band-clamp, individual-side or neighbouring-model figure is transferred to this set.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=38",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 38 / printed p. 36: Alivio T4000 trekking 3×9 controls, exact three FD models, RD-T4000, FC-T4060 / FC-T4010, BB options, HB/FH-T4000, rim/disc brakes, CS-HG400-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "control_type": "Rapidfire Plus"
+  }
+}

@@ -3,7 +3,7 @@
   "slug": "cs-4600",
   "name": "Tiagra cassette",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-tiagra-4600"],
+  "groupset_ids": ["shimano-tiagra-4600", "shimano-deore-t610"],
   "type": "cassette",
   "model_number": "CS-4600",
   "weight_g": 310,
@@ -23,6 +23,10 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=135",
       "title": "Shimano 2014–2015 specifications, printed page 132 (PDF page 135): CS-4600, 310 g for 12–28T; 329 g for 12–30T",
       "retrieved_on": "2026-11-14"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Line-up_chart_all_v019_en.pdf#page=28",
+      "title": "Shimano 2013–2014 line-up v1.9, dated 13 December 2013, PDF p. 28 / printed p. 26: new Deore T610 trekking 3×10, exact SL-T610 and SL-M610-I controls, three FD variants, RD-T610-SGS, FC-T611 / FC-T521, BBs, rim/disc options, hubs, CS-HG62-10 11–32T, CS-4600 12–28T / 12–30T and CN-HG54"
     }
   ],
   "specifications": {

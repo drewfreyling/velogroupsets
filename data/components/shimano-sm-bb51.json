@@ -1,0 +1,21 @@
+{
+  "id": "shimano-sm-bb51",
+  "slug": "sm-bb51",
+  "name": "Deore outboard bottom bracket",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-t610"],
+  "type": "bottom-bracket",
+  "model_number": "SM-BB51",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete SM-BB51 bottom-bracket assembly. The original T610 factory chart names this model without a qualified weight; later SM-BB52 is a separate identity.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2013-2014_Line-up_chart_all_v019_en.pdf#page=28",
+      "title": "Shimano 2013–2014 line-up v1.9, dated 13 December 2013, PDF p. 28 / printed p. 26: new Deore T610 trekking 3×10, exact SL-T610 and SL-M610-I controls, three FD variants, RD-T610-SGS, FC-T611 / FC-T521, BBs, rim/disc options, hubs, CS-HG62-10 11–32T, CS-4600 12–28T / 12–30T and CN-HG54"
+    }
+  ],
+  "specifications": {
+    "bottom_bracket_type": "Outboard"
+  }
+}

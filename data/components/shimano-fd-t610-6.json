@@ -1,0 +1,39 @@
+{
+  "id": "shimano-fd-t610-6",
+  "slug": "fd-t610-6",
+  "name": "Deore trekking top swing triple front derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-deore-t610"],
+  "type": "front-derailleur",
+  "model_number": "FD-T610-6",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for FD-T610-6 with an identified weighed clamp diameter. The model’s swing and chainstay-angle configuration is preserved; available clamp sizes are not treated as a weighed reference.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=117",
+    "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 117 / printed p. 111: FD-T610-3/-6 and FD-T611-3 clamp/dual-pull triple ten-speed models, top/down swing, 50 mm chainline, model-specific 63–66° / 66–69° angles, 44/48T top rings, 22T total front difference and separate 12T top/middle difference; no weights"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=117",
+      "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 117 / printed p. 111: FD-T610-3/-6 and FD-T611-3 clamp/dual-pull triple ten-speed models, top/down swing, 50 mm chainline, model-specific 63–66° / 66–69° angles, 44/48T top rings, 22T total front difference and separate 12T top/middle difference; no weights"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=37",
+      "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 37 / printed p. 35: Deore T610 trekking 3×10, FC-T611 / FC-T521 and optional FC-M610 48/36/26T, exact controls/FD/RD, rim/disc brake and hub options, SM-BB52 / BB-MT500-PA / BB-ES300, CS-HG500-10 11–32T / 11–34T / 12–28T, CN-HG54 and pedals; press-fit BB is excluded for chain-case specifications"
+    }
+  ],
+  "specifications": {
+    "mount": "Clamp",
+    "front_speeds": 3,
+    "rear_speeds": 10,
+    "maximum_front_difference_teeth": 22,
+    "capacity_teeth": 22,
+    "maximum_chainring_teeth": 48,
+    "chainline_mm": 50,
+    "swing_type": "Top swing",
+    "chainstay_angle_range_degrees": [66, 69],
+    "compatible_chain": "HG-X 10-speed",
+    "applicable_top_middle_difference_teeth": 12,
+    "specification_reference_note": "Dual-pull cable routing. The 12T applicable top/middle difference is distinct from the 22T total capacity. No weighed clamp size is identified."
+  }
+}
