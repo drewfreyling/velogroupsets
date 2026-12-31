@@ -1,0 +1,50 @@
+<dialog
+  data-photo-viewer
+  aria-label="Community photo"
+  class="m-auto rounded-xl bg-surface text-ink backdrop:bg-black/75"
+>
+  <form method="dialog" class="flex items-center justify-end gap-6 px-5 py-2">
+    <button type="button" class="text-link min-h-11" data-zoom>
+      Full size
+    </button>
+    <button class="text-link min-h-11" autofocus>
+      Close
+    </button>
+  </form>
+  <div
+    data-viewport
+    class="max-h-[calc(90dvh-4rem)] max-w-[94vw] overflow-auto overscroll-contain"
+    tabindex="0"
+  ></div>
+</dialog>
+<script>
+  for (const viewer of document.querySelectorAll<HTMLDialogElement>('dialog[data-photo-viewer]')) {
+    const viewport = viewer.querySelector<HTMLElement>('[data-viewport]')!;
+    const zoom = viewer.querySelector<HTMLButtonElement>('[data-zoom]')!;
+    const fullImage = document.createElement('img');
+    let fullSize = false;
+    function setFullSize(full: boolean) {
+      fullSize = full;
+      fullImage.className = full
+        ? 'mx-auto max-w-none'
+        : 'mx-auto max-h-[calc(90dvh-4rem)] max-w-full object-contain';
+      zoom.textContent = full ? 'Fit to screen' : 'Full size';
+    }
+    zoom.addEventListener('click', () => setFullSize(!fullSize));
+    viewer.addEventListener('close', () => {
+      viewport.replaceChildren();
+      fullImage.removeAttribute('src');
+    });
+
+    viewer.parentElement!.addEventListener('click', (event) => {
+      if (!(event.target instanceof Element)) return;
+      const button = event.target.closest<HTMLButtonElement>('button[data-photo-src]');
+      if (!button) return;
+      fullImage.alt = button.dataset.alt!;
+      fullImage.src = button.dataset.photoSrc!;
+      setFullSize(false);
+      viewport.replaceChildren(fullImage);
+      viewer.showModal();
+    });
+  }
+</script>
