@@ -1,0 +1,50 @@
+{
+  "id": "shimano-sg-s700",
+  "slug": "sg-s700",
+  "name": "Alfine 11-speed internally geared Center Lock rear hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-alfine-11-speed"],
+  "type": "rear-hub",
+  "model_number": "SG-S700",
+  "weight_g": 1665,
+  "weight_description": "Manufacturer-listed 1,665 g for the complete SG-S700 11-speed internally geared hub, 135 mm over-locknut width and 187 mm axle reference. The factory exploded view identifies a solid threaded axle with cap nuts and non-turn washers, with no quick-release skewer; this is therefore a hub-without-skewer reference, not an estimated QR subtraction. The specification offers 32/36-hole drilling without identifying the weighed drilling. Sprocket, cassette-joint and loose fitting-kit inclusion are not specified by the weight row. The older handbook dated 1 February 2010 lists 1,590 g for the same SG-S700 / 135 mm OLD / 187 mm axle reference. The 29 November 2012 handbook and newer dated 5 December 2014 publication give 1,665 g, which is selected. The adjacent eight-speed SG-S7000-8 is not this model.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=153",
+    "title": "Shimano 2014–2015 specifications v2.0, dated 5 December 2014, PDF p. 153 / printed p. 150: exact SG-S700 eleven-speed Center Lock hub, 1,665 g, 135 mm OLD / 187 mm axle, 32/36-hole options; adjacent SG-S7000-8 is a different model"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=153",
+      "title": "Shimano 2014–2015 specifications v2.0, dated 5 December 2014, PDF p. 153 / printed p. 150: exact SG-S700 eleven-speed Center Lock hub, 1,665 g, 135 mm OLD / 187 mm axle, 32/36-hole options; adjacent SG-S7000-8 is a different model"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/SG-S700-3092/EV-SG-S700-3092A.pdf",
+      "title": "Shimano SG-S700 exploded view: eleven-speed internally geared rear hub with 187 mm axle, 3/8-inch cap nuts and non-turn washers; no quick-release skewer"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=210",
+      "title": "Shimano 2012–2013 specification handbook v1.8, dated 29 November 2012, PDF p. 210 / printed p. 209: exact SG-S501 eight-speed hub 1,680 g, distinct from SG-S700 eleven-speed 1,665 g; 135 mm OLD, 187 mm axle and 32/36-hole options"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=132",
+      "title": "Shimano 2011 specification handbook, page 132 dated 1 February 2010: SG-S700 eleven-speed and SG-S501 eight-speed internal-gear hubs, 135 mm OLD / 187 mm axles, 32/36-hole options; SL-S700 / SL-S500 rear controls and original 1,590 / 1,680 g hub figures"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_LINE-UP_CHART.pdf#page=30",
+      "title": "Shimano 2011 line-up, explicitly updated 1 February 2010, PDF p. 30 / printed p. 29: new eleven-speed SG-S700 / SL-S700 and eight-speed SG-S501 / SL-S500 paths; shared FC-S500 / FC-S400, BL-S500 / BL-S502, BR-S501, DH-S501, CN-HG53 and PD-A530"
+    }
+  ],
+  "specifications": {
+    "construction": "Internally geared hub",
+    "rear_speeds": 11,
+    "axle_type": "Solid, nut-fastened",
+    "axle_length_mm": 187,
+    "over_locknut_dimension_mm": 135,
+    "spoke_hole_options": [32, 36],
+    "rotor_mount": "Center Lock",
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "specification_reference_note": "The 11 rear speeds are internal hub ratios with one external sprocket, not a 11-sprocket cassette. The axle length is the cited weight-publication reference; available drilling is not a selected weighed drilling."
+  },
+  "weight_excludes_skewers": true
+}

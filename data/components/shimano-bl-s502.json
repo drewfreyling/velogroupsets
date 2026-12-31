@@ -1,0 +1,35 @@
+{
+  "id": "shimano-bl-s502",
+  "slug": "bl-s502",
+  "name": "Alfine hydraulic brake-lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-alfine-8-speed", "shimano-alfine-11-speed"],
+  "type": "brake-levers",
+  "model_number": "BL-S502",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete left/right BL-S502 hydraulic brake-lever pair. The reviewed factory specification identifies the exact model without a qualified pair weight; no per-piece weight is doubled.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=133",
+    "title": "Shimano 2011 specification handbook, page 133 dated 1 February 2010: FC-S500 / FC-S400, 170 mm, single 45T / 39T options, single/double guards and chainlines, SM-FC4500 / BB-ES25; BL-S500 / BL-S502 and two-piston BR-S501 mineral-oil brake equipment"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=133",
+      "title": "Shimano 2011 specification handbook, page 133 dated 1 February 2010: FC-S500 / FC-S400, 170 mm, single 45T / 39T options, single/double guards and chainlines, SM-FC4500 / BB-ES25; BL-S500 / BL-S502 and two-piston BR-S501 mineral-oil brake equipment"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=168",
+      "title": "Shimano 2008 specification handbook, page 168 dated 12 February 2007: FC-S500 with included SM-FC4500, FC-S400 with BB-ES25, 170 mm, single 45T / 39T options, guard-dependent chainlines; BL-S500 / BL-S502 and BR-S500 hydraulic equipment"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_LINE-UP_CHART.pdf#page=30",
+      "title": "Shimano 2011 line-up, explicitly updated 1 February 2010, PDF p. 30 / printed p. 29: new eleven-speed SG-S700 / SL-S700 and eight-speed SG-S501 / SL-S500 paths; shared FC-S500 / FC-S400, BL-S500 / BL-S502, BR-S501, DH-S501, CN-HG53 and PD-A530"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Hydraulic",
+    "brake_compatibility": "Hydraulic disc brake",
+    "fluid_type": "SHIMANO mineral oil"
+  }
+}

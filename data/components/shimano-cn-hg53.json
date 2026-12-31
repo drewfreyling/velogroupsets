@@ -3,7 +3,12 @@
   "slug": "cn-hg53",
   "name": "Sora and Deore nine-speed chain",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-sora-3400", "shimano-deore-m530"],
+  "groupset_ids": [
+    "shimano-sora-3400",
+    "shimano-deore-m530",
+    "shimano-alfine-8-speed",
+    "shimano-alfine-11-speed"
+  ],
   "type": "chain",
   "model_number": "CN-HG53",
   "weight_g": 299,
@@ -33,6 +38,14 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Specifications_v020_en.pdf#page=66",
       "title": "Shimano 2014–2015 specifications v2.0, 5 December 2014, PDF page 66 / printed 63: MTB chain table, exact CN-HG53 column, older average 304 g at 114 links with gray/brown plates",
       "retrieved_on": "2026-12-11"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2007_LINE-UP_CHART.pdf#page=27",
+      "title": "Shimano 2006–2007 line-up, explicitly updated 20 February 2006, PDF p. 27 / printed p. 26: new ALFINE SG-S500 internal-gear hub, SL-S500, FC-S500, BL/BR-S500, DH-S500 and CN-HG53; separate single-sprocket and chain-tensioner assemblies"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_LINE-UP_CHART.pdf#page=30",
+      "title": "Shimano 2011 line-up, explicitly updated 1 February 2010, PDF p. 30 / printed p. 29: new eleven-speed SG-S700 / SL-S700 and eight-speed SG-S501 / SL-S500 paths; shared FC-S500 / FC-S400, BL-S500 / BL-S502, BR-S501, DH-S501, CN-HG53 and PD-A530"
     }
   ],
   "specifications": {

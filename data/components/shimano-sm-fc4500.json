@@ -3,7 +3,12 @@
   "slug": "sm-fc4500",
   "name": "Tiagra HOLLOWTECH II bottom-bracket cup unit",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-tiagra-4500", "shimano-sora-3400"],
+  "groupset_ids": [
+    "shimano-tiagra-4500",
+    "shimano-sora-3400",
+    "shimano-alfine-8-speed",
+    "shimano-alfine-11-speed"
+  ],
   "type": "bottom-bracket",
   "model_number": "SM-FC4500",
   "weight_g": null,
@@ -33,6 +38,14 @@
       "url": "https://si.shimano.com/en/pdfs/si/0092A/SI-0092A-002-ENG.pdf",
       "title": "Shimano SI-0092A-002 road two-piece-crank bottom-bracket instructions, October 2010, manufacturer-indexed for SM-FC4500: paired 68 mm / 1.37 × 24 TPI and 70 mm / M36 × 24 TPI, inner cover and TL-FC32/36 adapter installation; triple spacer/ring supplied with the crankset",
       "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=168",
+      "title": "Shimano 2008 specification handbook, page 168 dated 12 February 2007: FC-S500 with included SM-FC4500, FC-S400 with BB-ES25, 170 mm, single 45T / 39T options, guard-dependent chainlines; BL-S500 / BL-S502 and BR-S500 hydraulic equipment"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=133",
+      "title": "Shimano 2011 specification handbook, page 133 dated 1 February 2010: FC-S500 / FC-S400, 170 mm, single 45T / 39T options, single/double guards and chainlines, SM-FC4500 / BB-ES25; BL-S500 / BL-S502 and two-piston BR-S501 mineral-oil brake equipment"
     }
   ],
   "specifications": {

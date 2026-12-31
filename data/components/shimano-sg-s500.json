@@ -1,0 +1,42 @@
+{
+  "id": "shimano-sg-s500",
+  "slug": "sg-s500",
+  "name": "Alfine 8-speed internally geared Center Lock rear hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-alfine-8-speed"],
+  "type": "rear-hub",
+  "model_number": "SG-S500",
+  "weight_g": 1590,
+  "weight_description": "Manufacturer-listed 1,590 g for the complete SG-S500 8-speed internally geared hub, 135 mm over-locknut width and 185 mm axle reference. The factory exploded view identifies a solid threaded axle with cap nuts and non-turn washers, with no quick-release skewer; this is therefore a hub-without-skewer reference, not an estimated QR subtraction. The specification offers 32/36-hole drilling without identifying the weighed drilling. Sprocket, cassette-joint and loose fitting-kit inclusion are not specified by the weight row. The original specification identifies a 185 mm axle; the later service exploded view supplies a 187 mm replacement assembly, which is not used to reconfigure the period weight.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=167",
+    "title": "Shimano 2008 specification handbook, page 167 dated 12 February 2007: exact SG-S500 eight-speed internal-gear hub, 1,590 g, 135 mm OLD, original 185 mm axle and 32/36-hole options; SL-S500 eight-speed rear control"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=167",
+      "title": "Shimano 2008 specification handbook, page 167 dated 12 February 2007: exact SG-S500 eight-speed internal-gear hub, 1,590 g, 135 mm OLD, original 185 mm axle and 32/36-hole options; SL-S500 eight-speed rear control"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/ev/SG-S500-2637/EV-SG-S500-2637C.pdf",
+      "title": "Shimano SG-S500 exploded view: internally geared rear hub with threaded axle, 3/8-inch cap nuts and non-turn washers; no quick-release skewer; later service axle assembly is 187 mm"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2007_LINE-UP_CHART.pdf#page=27",
+      "title": "Shimano 2006–2007 line-up, explicitly updated 20 February 2006, PDF p. 27 / printed p. 26: new ALFINE SG-S500 internal-gear hub, SL-S500, FC-S500, BL/BR-S500, DH-S500 and CN-HG53; separate single-sprocket and chain-tensioner assemblies"
+    }
+  ],
+  "specifications": {
+    "construction": "Internally geared hub",
+    "rear_speeds": 8,
+    "axle_type": "Solid, nut-fastened",
+    "axle_length_mm": 185,
+    "over_locknut_dimension_mm": 135,
+    "spoke_hole_options": [32, 36],
+    "rotor_mount": "Center Lock",
+    "hub_shell_material": "Aluminum",
+    "hub_shell_finish": "Anodized",
+    "specification_reference_note": "The 8 rear speeds are internal hub ratios with one external sprocket, not a 8-sprocket cassette. The axle length is the cited weight-publication reference; available drilling is not a selected weighed drilling."
+  },
+  "weight_excludes_skewers": true
+}

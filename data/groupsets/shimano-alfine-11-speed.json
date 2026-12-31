@@ -1,0 +1,16 @@
+{
+  "id": "shimano-alfine-11-speed",
+  "slug": "alfine-11-speed",
+  "name": "Alfine",
+  "manufacturer_id": "shimano",
+  "model_number": "11-speed",
+  "start_year": 2010,
+  "category": "road",
+  "generation": "Mechanical 11-speed internal-gear urban/comfort range with a single front chainring. The 2010 reference follows the explicitly dated manufacturer line-up, not its later marketing year or a claimed exact retail launch. Road is the existing category for this paved urban range. Rear speeds describe internal hub ratios, not cassette sprockets. Eight-speed SG-S500 and its later SG-S501 revision retain distinct component identities; Di2 equipment is not included.",
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_LINE-UP_CHART.pdf#page=30",
+      "title": "Shimano 2011 line-up, explicitly updated 1 February 2010, PDF p. 30 / printed p. 29: new eleven-speed SG-S700 / SL-S700 and eight-speed SG-S501 / SL-S500 paths; shared FC-S500 / FC-S400, BL-S500 / BL-S502, BR-S501, DH-S501, CN-HG53 and PD-A530"
+    }
+  ]
+}

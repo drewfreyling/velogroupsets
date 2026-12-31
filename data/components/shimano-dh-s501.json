@@ -1,0 +1,26 @@
+{
+  "id": "shimano-dh-s501",
+  "slug": "dh-s501",
+  "name": "Alfine 6 V / 3 W Center Lock dynamo front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-alfine-8-speed", "shimano-alfine-11-speed"],
+  "type": "front-hub",
+  "model_number": "DH-S501",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the complete DH-S501 dynamo front hub with the quick-release skewer explicitly excluded. The original range chart identifies the exact 6 V / 3 W Center Lock dynamo, but does not supply a qualified without-skewer weight. Unqualified catalogue dynamo masses are not assigned to this reference.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_LINE-UP_CHART.pdf#page=30",
+    "title": "Shimano 2011 line-up, explicitly updated 1 February 2010, PDF p. 30 / printed p. 29: new eleven-speed SG-S700 / SL-S700 and eight-speed SG-S501 / SL-S500 paths; shared FC-S500 / FC-S400, BL-S500 / BL-S502, BR-S501, DH-S501, CN-HG53 and PD-A530"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_LINE-UP_CHART.pdf#page=30",
+      "title": "Shimano 2011 line-up, explicitly updated 1 February 2010, PDF p. 30 / printed p. 29: new eleven-speed SG-S700 / SL-S700 and eight-speed SG-S501 / SL-S500 paths; shared FC-S500 / FC-S400, BL-S500 / BL-S502, BR-S501, DH-S501, CN-HG53 and PD-A530"
+    }
+  ],
+  "specifications": {
+    "construction": "Hub dynamo",
+    "rotor_mount": "Center Lock"
+  },
+  "weight_excludes_skewers": true
+}
