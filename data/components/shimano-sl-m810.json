@@ -1,0 +1,44 @@
+{
+  "id": "shimano-sl-m810",
+  "slug": "sl-m810",
+  "name": "Saint Rapidfire Plus shift-lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-saint-m810"],
+  "type": "shifters",
+  "model_number": "SL-M810",
+  "weight_g": 237,
+  "weight_description": "Manufacturer-listed 237 g for the complete left/right SL-M810 Rapidfire Plus shift-lever set, 3×9-speed, from the 2009 Trade Sales Support Manual, PDF/printed p. 206. The 2009 specification handbook p. 17 identifies both left and right controls under the exact model, with 3-speed front and 9-speed rear SIS. Accepted as a catalogue set weight under the pair rule; not a doubled individual-lever figure. Cable and housing inclusion in the weighed reference is not separately stated.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=17",
+    "title": "Shimano 2009 specification handbook (11 February 2008), PDF/printed p. 17: exact Saint SL-M810 column; complete left/right Rapidfire Plus control configuration, 3-speed front and 9-speed rear SIS"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=17",
+      "title": "Shimano 2009 specification handbook (11 February 2008), PDF/printed p. 17: exact Saint SL-M810 column; complete left/right Rapidfire Plus control configuration, 3-speed front and 9-speed rear SIS"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=206",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed p. 206: Saint SL-M810, 237 g in the Shift Lever Set table; matching triple-front, nine-speed Rapidfire Plus configuration"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_LINE-UP_CHART.pdf#page=4",
+      "title": "Shimano 2008–2009 Products Line-up Chart (10 February 2008), PDF p. 4 / printed p. 3: exact SL-M810 named in the Saint M810 factory range"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "control_type": "Rapidfire Plus",
+    "front_shift_mode": "3-speed SIS",
+    "rear_shift_mode": "9-speed SIS",
+    "rear_instant_release": true,
+    "rear_two_way_release": true,
+    "rear_multi_release": false,
+    "optical_gear_display": false,
+    "shift_cable_adjustable": true,
+    "shift_outer_casing_lever": "SP41 sealed",
+    "bracket_material": "Aluminum"
+  }
+}

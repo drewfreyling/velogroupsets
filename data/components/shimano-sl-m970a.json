@@ -1,0 +1,40 @@
+{
+  "id": "shimano-sl-m970a",
+  "slug": "sl-m970a",
+  "name": "XTR Rapidfire Plus shift-lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-xtr-m970"],
+  "type": "shifters",
+  "model_number": "SL-M970A",
+  "weight_g": 215,
+  "weight_description": "Manufacturer-listed 215 g for the complete left/right SL-M970A Rapidfire Plus shift-lever set, 3×9-speed, from the 2009 Trade Sales Support Manual, PDF/printed p. 206. The 2009 specification handbook p. 17 identifies both left and right controls under the exact model, with 3-speed front and 9-speed rear SIS. Accepted as a catalogue set weight under the pair rule; not a doubled individual-lever figure. Cable and housing inclusion in the weighed reference is not separately stated. The exact A-suffix model is retained separately from the earlier SL-M970; no weight or identity is transferred between them.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=17",
+    "title": "Shimano 2009 specification handbook (11 February 2008), PDF/printed p. 17: exact XTR SL-M970A column; complete left/right Rapidfire Plus control configuration, 3-speed front and 9-speed rear SIS"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2009_SPECIFICATION.pdf#page=17",
+      "title": "Shimano 2009 specification handbook (11 February 2008), PDF/printed p. 17: exact XTR SL-M970A column; complete left/right Rapidfire Plus control configuration, 3-speed front and 9-speed rear SIS"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2009_Trade_Sales_Support_Manual.pdf#page=206",
+      "title": "Shimano 2009 Trade Sales Support Manual, PDF/printed p. 206: XTR SL-M970A, 215 g in the Shift Lever Set table; matching triple-front, nine-speed Rapidfire Plus configuration"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 9,
+    "control_type": "Rapidfire Plus",
+    "front_shift_mode": "3-speed SIS",
+    "rear_shift_mode": "9-speed SIS",
+    "rear_instant_release": true,
+    "rear_two_way_release": true,
+    "rear_multi_release": true,
+    "optical_gear_display": false,
+    "shift_cable_adjustable": true,
+    "shift_outer_casing_lever": "SP41 sealed",
+    "bracket_material": "Aluminum"
+  }
+}

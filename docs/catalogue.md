@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [Saint/XTR control-set review](shimano-saint-xtr-control-set-weights.md) adds SL-M810 at 237 g and SL-M970A at 215 g as exact-model 3×9-speed left/right sets. Existing identities and weights remain unchanged, no schema fields are added, and totals become 395 groupsets and 3,495 components.
+
 The [January chain weight review](chain-weight-references-2027-01.md) fills CN-HG50 at 335 g, CN-FRC-E1 at 244 g and CN-RIV-E1 at 248 g, each at the manufacturer's actual 114-link reference. Exact model/generation evidence, connector unknowns and CN-HG50's documented seven/eight-speed use are retained. No records or schema fields are added.
 
 The [Nexave review](shimano-nexave.md) adds C600, C500 and T300 with 32 components, seven memberships across four existing models, complete rear-derailleur limits and six front-derailleur references. The original LinkGlide/SPCM configurations, three numeric crank BCDs and two riveted-ring assemblies retain their manufacturer distinctions. No schema fields change; totals become 395 groupsets and 3,493 components.
