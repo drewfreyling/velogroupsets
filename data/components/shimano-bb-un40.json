@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-deore-m510", "shimano-sora-3300"],
   "type": "bottom-bracket",
   "model_number": "BB-UN40",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the service table identifies the available spindle lengths but does not publish a weight for the bottom-bracket assembly.",
+  "weight_g": 314,
+  "weight_description": "Published Weight Weenies sample measurement: 314 g for the JIS square-taper bottom-bracket unit with a 110 mm spindle and 73 mm shell reference. Thread standard and bolt inclusion are not separately stated. Listing 319 has a Year label of unknown; neither a weighing date nor a publication date is supplied. This is an independently submitted sample reference, not a Shimano manufacturer-average claim. Scale resolution is not provided.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2001_Shimano_STI.pdf#page=136",
     "title": "Shimano 2001 STI technical manual, PDF page 136 / printed page 142: named Deore front-drive table: exact BB-UN40 / BB-UN40-K models and spindle-length rows",
@@ -23,10 +23,19 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2000_Shimano_STI.pdf#page=98",
       "title": "Shimano 2000 STI technical manual, PDF/printed page 98: named Sora FD-3303 triple service table separately lists BB-UN40, 113 mm",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=bottombrackets",
+      "title": "Weight Weenies bottombrackets listings, entry 319: Shimano BB-UN40; Year label ?; Real 314 g; size 73x110 mm; comments: JIS; independently submitted sample reference, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
     "spindle_interface": "Square taper",
-    "available_spindle_lengths_mm": [110, 113]
+    "available_spindle_lengths_mm": [110, 113],
+    "weight_source_type": "Published measurement",
+    "spindle_length_mm": 110,
+    "shell_width_mm": 73,
+    "interface": "Square taper"
   }
 }

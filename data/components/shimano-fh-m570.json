@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-deore-lx-m570"],
   "type": "rear-hub",
   "model_number": "FH-M570",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: selected 135 mm over-locknut reference. The manufacturer table does not establish a weight explicitly excluding the quick-release skewer; its printed weight, if present, is not used.",
+  "weight_g": 366,
+  "weight_description": "Published Weight Weenies sample measurement: 366 g for the rear hub alone, without its quick-release skewer. The source explicitly prints 366 g hub alone in the comment; its separate 426 g Real and Claimed values include the skewer and are not used. Drilling is not stated; no spoke-hole count is selected and no skewer mass is estimated or subtracted. Listing 3008 has a Year label of 2002; neither a weighing date nor a publication date is supplied. This is an independently submitted sample reference, not a Shimano manufacturer-average claim. Scale resolution is not provided.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2001_Shimano_STI.pdf#page=84",
     "title": "Shimano 2001 STI technical manual, PDF page 84 / printed page 90: FH-M570 exact hub row, named series column and 135 mm over-locknut geometry; weight does not establish skewer exclusion",
@@ -18,6 +18,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2001_Shimano_STI.pdf#page=84",
       "title": "Shimano 2001 STI technical manual, PDF page 84 / printed page 90: FH-M570 exact hub row, named series column and 135 mm over-locknut geometry; weight does not establish skewer exclusion",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=hubs",
+      "title": "Weight Weenies hubs listings, entry 3008: Shimano Deore LX FH-M570; Year label 2002; comment explicitly 366 g hub alone; Real 426 g includes skewer; size ?; comments: rear, incl. skewer (366 g hub alone); independently submitted sample reference, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
@@ -25,7 +30,8 @@
     "center_to_flange_right_mm": 23.2,
     "center_to_flange_left_mm": 36.8,
     "flange_diameter_mm": 45,
-    "rear_speeds": 9
+    "rear_speeds": 9,
+    "weight_source_type": "Published measurement"
   },
   "weight_excludes_skewers": true
 }

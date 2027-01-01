@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-alivio-mc18"],
   "type": "brake-levers",
   "model_number": "BL-MC18",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: complete left/right BL-MC18 brake-lever pair. The service table does not publish a pair weight.",
+  "weight_g": 178,
+  "weight_description": "Published Weight Weenies sample measurement: 178 g for the complete left/right mechanical brake-lever pair. Cable and housing inclusion are not separately stated; no single-lever weight is doubled. Listing 571 has a Year label of 2004; neither a weighing date nor a publication date is supplied. This is an independently submitted sample reference, not a Shimano manufacturer-average claim. Scale resolution is not provided.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1999_Shimano_STI.pdf#page=108",
     "title": "Shimano 1999 STI technical manual, PDF page 108 / printed page 107: exact BL-MC18 standalone lever, distinct from combined ST-MC18, in the named Alivio brake table",
@@ -18,10 +18,16 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1999_Shimano_STI.pdf#page=108",
       "title": "Shimano 1999 STI technical manual, PDF page 108 / printed page 107: exact BL-MC18 standalone lever, distinct from combined ST-MC18, in the named Alivio brake table",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=brakelevers",
+      "title": "Weight Weenies brakelevers listings, entry 571: Shimano Alivio BL-MC18; Year label 2004; Real 178 g; comments: pair; independently submitted sample reference, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
-    "brake_type": "V-Brake"
+    "brake_type": "V-Brake",
+    "weight_source_type": "Published measurement"
   }
 }

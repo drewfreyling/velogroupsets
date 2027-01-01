@@ -11,8 +11,8 @@
   ],
   "type": "bottom-bracket",
   "model_number": "SM-FC4500",
-  "weight_g": null,
-  "weight_description": "Not yet sourced for the complete SM-FC4500 external bottom-bracket cup unit with its inner cover. The reviewed manufacturer references identify the model and 68 mm BSA / 70 mm Italian shell/thread options without a separate numeric cup-unit weight; no weighed shell/thread variant is selected.",
+  "weight_g": 103,
+  "weight_description": "Published Weight Weenies sample measurement: 103 g for the BSA-threaded external bottom-bracket unit. Shell width and the inner cover are not separately itemised in the weight listing; no spindle length is invented for this cup unit. Listing 9783 has a Year label of 2007; neither a weighing date nor a publication date is supplied. This is an independently submitted sample reference, not a Shimano manufacturer-average claim. Scale resolution is not provided. This independent measurement is not substituted for a manufacturer BB input in a calculated crankset weight.",
   "technical_document": {
     "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=123",
     "title": "Shimano 2008 specification handbook, PDF/printed page 123: table dated 12 February 2007, exact Tiagra SM-FC4500 model, HOLLOWTECH II construction, applicable FC-4500/4503/4550/R600/R550/R553 cranksets and paired 68 mm BC1.37 / 70 mm M36 shell options",
@@ -46,6 +46,11 @@
     {
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2011_SPECIFICATION.pdf#page=133",
       "title": "Shimano 2011 specification handbook, page 133 dated 1 February 2010: FC-S500 / FC-S400, 170 mm, single 45T / 39T options, single/double guards and chainlines, SM-FC4500 / BB-ES25; BL-S500 / BL-S502 and two-piston BR-S501 mineral-oil brake equipment"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=bottombrackets",
+      "title": "Weight Weenies bottombrackets listings, entry 9783: Shimano Tiagra SM-FC4500; Year label 2007; Real 103 g; size ?; comments: BSA; independently submitted sample reference, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
@@ -64,6 +69,8 @@
       "FC-R600",
       "FC-R550",
       "FC-R553"
-    ]
+    ],
+    "weight_source_type": "Published measurement",
+    "thread": "BSA"
   }
 }

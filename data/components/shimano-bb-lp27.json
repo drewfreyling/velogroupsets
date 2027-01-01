@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-rsx"],
   "type": "bottom-bracket",
   "model_number": "BB-LP27",
-  "weight_g": null,
-  "weight_description": "A weight tied to a specific spindle length and thread variant has not yet been sourced.",
+  "weight_g": 360,
+  "weight_description": "Published Weight Weenies sample measurement: 360 g for the JIS square-taper bottom-bracket unit with a 110 mm spindle and 68 mm shell reference. Thread standard and bolt inclusion are not separately stated. Listing 301 has a Year label of unknown; neither a weighing date nor a publication date is supplied. This is an independently submitted sample reference, not a Shimano manufacturer-average claim. Scale resolution is not provided.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/BB-LP27-1856/EV-BB-LP27-1856.pdf",
     "title": "Shimano BB-LP27 exploded view and replacement parts",
@@ -18,9 +18,17 @@
       "url": "https://si.shimano.com/en/pdfs/si/1C20A/SI-1C20A-000-00-ENG.pdf",
       "title": "Shimano FC-A416 service instructions SI-1C20A",
       "retrieved_on": "2026-11-08"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=bottombrackets",
+      "title": "Weight Weenies bottombrackets listings, entry 301: Shimano BB-LP27; Year label ?; Real 360 g; size 68x110 mm; comments: JIS; independently submitted sample reference, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
-    "interface": "Square taper"
+    "interface": "Square taper",
+    "weight_source_type": "Published measurement",
+    "spindle_length_mm": 110,
+    "shell_width_mm": 68
   }
 }

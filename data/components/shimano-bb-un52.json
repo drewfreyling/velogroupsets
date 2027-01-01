@@ -12,8 +12,8 @@
   ],
   "type": "bottom-bracket",
   "model_number": "BB-UN52",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the table identifies multiple spindle references but leaves this bottom-bracket weight cell blank. A weight for BB-UN72 or BB-M950 is not reused.",
+  "weight_g": 310,
+  "weight_description": "Published Weight Weenies sample measurement: 310 g for the JIS square-taper bottom-bracket unit with a 113 mm spindle and 68 mm shell reference. Thread standard and bolt inclusion are not separately stated. Listing 325 has a Year label of 2000; neither a weighing date nor a publication date is supplied. This is an independently submitted sample reference, not a Shimano manufacturer-average claim. Scale resolution is not provided.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=32",
     "title": "Shimano 1997 dealer sales/support manual, PDF/printed page 32: BB-UN52 exact bottom-bracket model and STX-RC column",
@@ -44,10 +44,18 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2000_Shimano_STI.pdf#page=93",
       "title": "Shimano 2000 STI technical manual, PDF/printed page 93: named Sora STI table explicitly lists BB-UN52 in its double/triple drivetrain chart",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=bottombrackets",
+      "title": "Weight Weenies bottombrackets listings, entry 325: Shimano BB-UN52; Year label 2000; Real 310 g; size 68x113 mm; comments: JIS; independently submitted sample reference, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
     "interface": "Square taper",
-    "spindle_length_options_mm": [107, 110.5, 113]
+    "spindle_length_options_mm": [107, 110.5, 113],
+    "weight_source_type": "Published measurement",
+    "spindle_length_mm": 113,
+    "shell_width_mm": 68
   }
 }

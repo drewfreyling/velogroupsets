@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-dura-ace-7800"],
   "type": "bottom-bracket",
   "model_number": "SM-FC7800",
-  "weight_g": null,
-  "weight_description": "A configuration-specific weight has not yet been sourced.",
+  "weight_g": 98,
+  "weight_description": "Published Weight Weenies sample measurement: 98 g for the BSA-threaded external bottom-bracket unit. Shell width and the inner cover are not separately itemised in the weight listing; no spindle length is invented for this cup unit. Listing 9278 has a Year label of 2007; neither a weighing date nor a publication date is supplied. This is an independently submitted sample reference, not a Shimano manufacturer-average claim. Scale resolution is not provided. This independent measurement is not substituted for a manufacturer BB input in a calculated crankset weight.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/si/0076A/SI-0076A-002-ENG.pdf",
     "title": "Shimano service instructions SI-0076A-002, January 2009: explicitly names SM-BB7900, SM-FC7801 and SM-FC7800; paired 68 mm / 1.37 × 24 TPI and 70 mm / M36 × 24 TPI specifications, external adapters and TL-FC32/36 installation tools",
@@ -28,6 +28,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=122",
       "title": "Shimano 2008 specification table dated 12 February 2007, PDF/printed page 122: exact SM-FC7800 and SM-FC5600 Hollowtech II rows, applicable crank models, and BB-7703 hollow-spindle/cartridge and shell/spindle options",
       "retrieved_on": "2026-12-24"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=bottombrackets",
+      "title": "Weight Weenies bottombrackets listings, entry 9278: Shimano Dura-Ace SM-FC7800; Year label 2007; Real 98 g; size ?; comments: BSA; independently submitted sample reference, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
@@ -37,6 +42,8 @@
     "available_thread_standards": ["BSA", "Italian"],
     "assembly_options": ["68 mm shell; BC 1.37 × 24 TPI", "70 mm shell; M36 × 24 TPI"],
     "installation_tool": "TL-FC32 / TL-FC36",
-    "reference_cranksets": ["FC-7800", "FC-7803"]
+    "reference_cranksets": ["FC-7800", "FC-7803"],
+    "weight_source_type": "Published measurement",
+    "thread": "BSA"
   }
 }

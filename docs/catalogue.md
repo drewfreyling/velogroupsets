@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [bottom-bracket, lever and hub sample review](shimano-bottom-bracket-lever-sample-weights.md) fills twelve existing Shimano weight gaps: six square-taper units with actual spindle/shell dimensions, three BSA external units, two explicit brake-lever pairs and FH-M570 at its published 366 g hub-alone reference. These independent measurements retain their source limitations and do not change crankset calculations or the schema.
+
 The [front-derailleur and cassette sample review](shimano-front-derailleur-cassette-sample-weights.md) fills 18 existing Shimano weight gaps: thirteen front derailleurs with actual clamp/braze-on references, three cassettes with exact progressions and lockrings, and RD-A250/RD-MC38. All are labelled independent published measurements; existing values and schema fields are preserved.
 
 The [Shimano published-sample review](shimano-published-sample-weights.md) fills nine existing unknown weights: two rear derailleurs, six hubs explicitly excluding skewers and FC-7950 at 655 g for 170 mm / 50/34T without a bottom bracket. These are labelled independent published measurements, with exact source rows and year-label limitations; no records or schema fields are added.
