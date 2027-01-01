@@ -1,0 +1,35 @@
+{
+  "id": "shimano-fc-f800",
+  "slug": "fc-f800",
+  "name": "Capreo single-ring crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-capreo-f800"],
+  "type": "crankset",
+  "model_number": "FC-F800",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for FC-F800 without bottom bracket and with an identified weighed arm length and 45T ring. The 130 mm BCD and available crank lengths do not establish a weight configuration.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=150",
+    "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 150 / printed p. 144: FC-F800 single 45T, five arms, 130 mm PCD, 170 mm crank length, BB-UN26 and double resin chain guard; no weight"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=150",
+      "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 150 / printed p. 144: FC-F800 single 45T, five arms, 130 mm PCD, 170 mm crank length, BB-UN26 and double resin chain guard; no weight"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_LINE-UP_CAHRT.pdf#page=33",
+      "title": "Shimano 2012 line-up, archive explicitly updated 1 February 2011, PDF p. 33 / printed p. 31: Capreo F800 single-chainring nine-speed system, SL-F800, RD-F800-SS / GS, FC-F800, BL/BR-F800, BB-UN26, shared HB/FH-F700, CS-HG70-S 9–26T and CN-HG53; 135 mm standard / 130 mm optional rear spacing"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "rear_speeds": 9,
+    "chainring_count": 1,
+    "bolt_circle_diameter_mm": 130,
+    "chainring_spider_arms": 5,
+    "available_chainring_combinations": ["45T"],
+    "available_crank_lengths_mm": [170],
+    "compatible_bottom_brackets": ["BB-UN26"]
+  }
+}

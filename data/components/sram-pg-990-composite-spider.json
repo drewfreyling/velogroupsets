@@ -1,0 +1,34 @@
+{
+  "id": "sram-pg-990-composite-spider",
+  "slug": "pg-990-composite-spider",
+  "name": "Period composite-spider PowerGlide cassette",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-9-0-9-speed"],
+  "type": "cassette",
+  "model_number": "PG-990",
+  "weight_g": 290,
+  "weight_description": "Manufacturer-listed 290 g for the period composite-spider PG-990 nine-sprocket 11–32T cassette in the February 2004 publication, agreeing with the March 2003 table explicitly labelled formerly 9.0. Actual sequence is 11–12–14–16–18–21–24–28–32T. This composite-spider assembly is physically distinct from the new aluminum-spider revision listed at 275 g in February 2005 and from the later red-alloy-spider reference. Their weights are not transferred. The optional 11–34T configuration does not inherit the 11–32T weight.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY05.pdf#page=28",
+      "title": "Original SRAM New Technical Specifications 2005, released February 2004, PDF p. 28 / printed p. 26: period PG-990 with composite spider, nine-speed 11–32T 290 g, 11–12–14–16–18–21–24–28–32T, steel cogs and forged-steel lockring; separate 11–34T reference"
+    },
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/Technical_News_MY04_E.PDF#page=26",
+      "title": "Original SRAM Technical News 2004, released March 2003, PDF p. 26 / printed p. 24: PG 990 (formerly 9.0), explicitly Grilon Composite spider and 290 g at nine-speed 11–32T; establishes family association and agrees with the later composite reference"
+    },
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_MY06.pdf#page=30",
+      "title": "Original SRAM New Technical Specifications 2006, released February 2005, PDF p. 30 / printed p. 28: new PG-990 aluminum-spider revision, 275 g at 11–32T; a physically different reference from the earlier composite-spider assembly"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "sprocket_range": "11–32T",
+    "sprockets_teeth": [11, 12, 14, 16, 18, 21, 24, 28, 32],
+    "available_sprocket_ranges": ["11–32T", "11–34T"],
+    "material": "Steel sprockets with composite spider and forged-steel lockring",
+    "weight_source_type": "Manufacturer-listed"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "shimano-rd-f800-gs",
+  "slug": "rd-f800-gs",
+  "name": "Capreo Shadow rear derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-capreo-f800"],
+  "type": "rear-derailleur",
+  "model_number": "RD-F800-GS",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for the exact RD-F800-GS configuration. The reviewed factory publications identify the model without a qualified numeric weight.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=148",
+    "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 148 / printed p. 142: exact RD-F800-SS and RD-F800-GS nine-speed Shadow models; both 17T capacity, fixed 26T largest and 9T smallest sprockets, explicitly single-front-chainring only, with unpublished weights"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=148",
+      "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 148 / printed p. 142: exact RD-F800-SS and RD-F800-GS nine-speed Shadow models; both 17T capacity, fixed 26T largest and 9T smallest sprockets, explicitly single-front-chainring only, with unpublished weights"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_LINE-UP_CAHRT.pdf#page=33",
+      "title": "Shimano 2012 line-up, archive explicitly updated 1 February 2011, PDF p. 33 / printed p. 31: Capreo F800 single-chainring nine-speed system, SL-F800, RD-F800-SS / GS, FC-F800, BL/BR-F800, BB-UN26, shared HB/FH-F700, CS-HG70-S 9–26T and CN-HG53; 135 mm standard / 130 mm optional rear spacing"
+    }
+  ],
+  "specifications": {
+    "cage": "GS",
+    "rear_speeds": 9,
+    "front_speeds": 1,
+    "total_capacity_teeth": 17,
+    "maximum_sprocket_teeth": 26,
+    "minimum_largest_sprocket_teeth": 26,
+    "minimum_sprocket_teeth": 9,
+    "maximum_front_difference_teeth": 0,
+    "compatible_chain": "HG 9-speed",
+    "construction": "SHIMANO SHADOW RD",
+    "specification_reference_note": "The exact factory column says single-front-chainring only; zero front difference is retained. SS and GS share these published limits."
+  }
+}

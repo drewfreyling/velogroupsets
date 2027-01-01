@@ -1,0 +1,30 @@
+{
+  "id": "shimano-br-f800",
+  "slug": "br-f800",
+  "name": "Capreo front/rear short-shoe V-brake pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-capreo-f800"],
+  "type": "brake-calipers",
+  "model_number": "BR-F800",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for a complete front/rear BR-F800 pair including pads and mounting bolts. Front and rear use one model record; no incomplete or single-brake figure is doubled.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=149",
+    "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 149 / printed p. 143: BR-F800 V-brake, R55C F700/F800 shoe and cartridge holder; no complete front/rear pair weight"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=149",
+      "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 149 / printed p. 143: BR-F800 V-brake, R55C F700/F800 shoe and cartridge holder; no complete front/rear pair weight"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_LINE-UP_CAHRT.pdf#page=33",
+      "title": "Shimano 2012 line-up, archive explicitly updated 1 February 2011, PDF p. 33 / printed p. 31: Capreo F800 single-chainring nine-speed system, SL-F800, RD-F800-SS / GS, FC-F800, BL/BR-F800, BB-UN26, shared HB/FH-F700, CS-HG70-S 9–26T and CN-HG53; 135 mm standard / 130 mm optional rear spacing"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "brake_type": "V-brake",
+    "actuation": "Mechanical"
+  }
+}

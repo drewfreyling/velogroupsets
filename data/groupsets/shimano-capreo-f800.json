@@ -1,0 +1,16 @@
+{
+  "id": "shimano-capreo-f800",
+  "slug": "capreo-f800",
+  "name": "Capreo",
+  "manufacturer_id": "shimano",
+  "model_number": "F800",
+  "start_year": 2011,
+  "category": "road",
+  "generation": "Revised F800 small-wheel 1×9 Capreo system in the factory line-up explicitly updated 1 February 2011. New Shadow rear-derailleur, Rapidfire control, crank and brake identities retain the shared F700 hubs and proprietary nine-tooth cassette. GS and SS have their own exact factory model codes.",
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_LINE-UP_CAHRT.pdf#page=33",
+      "title": "Shimano 2012 line-up, archive explicitly updated 1 February 2011, PDF p. 33 / printed p. 31: Capreo F800 single-chainring nine-speed system, SL-F800, RD-F800-SS / GS, FC-F800, BL/BR-F800, BB-UN26, shared HB/FH-F700, CS-HG70-S 9–26T and CN-HG53; 135 mm standard / 130 mm optional rear spacing"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "sram-7-0-2003-9-speed-long-rear-derailleur",
+  "slug": "7-0-2003-9-speed-long-rear-derailleur",
+  "name": "Original 7.0 long-cage rear derailleur",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-7-0-9-speed"],
+  "type": "rear-derailleur",
+  "model_number": "7.0",
+  "weight_g": 265,
+  "weight_description": "Manufacturer-listed 265 g for the original decimal-named 7.0 Long rear derailleur in Technical News released April 2002: selected nine-speed reference, also factory-listed for eight speeds, 45T total capacity, 34T largest / 11T smallest sprocket and 22T front difference. The neighboring X.0 and later X.9/X.7 weights are not substituted; the manufacturer’s Long cage label is retained.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/Technical_News_MY03_E.PDF#page=15",
+      "title": "Original SRAM Technical News 2003, publication 2008 E released April 2002, PDF p. 15 / printed p. 13: decimal 9.0 Medium 260 g / Long 270 g, decimal 7.0 Long 265 g, 9/8 speeds, 37T / 45T cage-specific capacities, 34T largest / 11T smallest and 22T maximum front difference; visually verified exact columns"
+    }
+  ],
+  "specifications": {
+    "cage": "Long",
+    "rear_speeds": 9,
+    "available_rear_speeds": [8, 9],
+    "total_capacity_teeth": 45,
+    "maximum_sprocket_teeth": 34,
+    "minimum_sprocket_teeth": 11,
+    "maximum_front_difference_teeth": 22,
+    "specification_reference_note": "Original SRAM 1:1 rear actuation; no later X.9/X.7 hardware equivalence is assumed.",
+    "actuation": "Mechanical"
+  }
+}

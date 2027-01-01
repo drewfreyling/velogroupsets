@@ -40,6 +40,6 @@ The selected weight is **280 g** for the **eight-sprocket 11–32T** MTB configu
 
 ## Remaining inventory gaps and verification
 
-These are sourced starter inventories. A matching 5.0 control pair, and range-specific front derailleurs, chains, cranks and brakes, still need direct evidence. The reviewed books also name 7.0 and 9.0, but no extra groupset or fabricated matching control inventory is added in this batch. The later X.7/X.9 tables do not establish identity with those decimal-named models.
+These are sourced starter inventories. A matching 5.0 control pair, and range-specific front derailleurs, chains, cranks and brakes, still need direct evidence. The [Capreo/original SRAM follow-up](capreo-sram-decimal-ranges.md) now adds the named 7.0 and 9.0 ranges with exact rear-cage references and factory-associated cassette models. Matching original control sets remain pending. The later X.7/X.9 tables do not establish identity with those decimal-named models.
 
 Validate the existing schema and relationships, all four RD limits, complete-pair unknowns, source links and unchanged earlier records. Check the generated HTML, static API, search, comparisons, manufacturer ordering and Git-derived sitemap dates. Keep catalogue facts out of Playwright tests and website deployment manual.

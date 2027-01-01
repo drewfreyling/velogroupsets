@@ -1,0 +1,30 @@
+{
+  "id": "sram-pg-970",
+  "slug": "pg-970",
+  "name": "PowerGlide nine-speed MTB cassette",
+  "manufacturer_id": "sram",
+  "groupset_ids": ["sram-7-0-9-speed"],
+  "type": "cassette",
+  "model_number": "PG-970",
+  "weight_g": 330,
+  "weight_description": "Manufacturer-listed 330 g for the complete PG-970 nine-sprocket 11–32T cassette in the March 2007 MY2008 Rev. A table, agreeing with the March 2003 edition. Actual sequence is 11–12–14–16–18–21–24–28–32T. The factory explicitly identifies PG-970 as formerly 7.0. Other gearing options, including 11–34T, do not inherit the 11–32T weight; lockring inclusion follows the catalogue convention.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/NewTechSpecifications_RoadMTB_MY08_RevA.pdf#page=36",
+      "title": "Original SRAM New Technical Specifications Road/MTB MY2008 Rev. A, released March 2007, PDF p. 36 / printed p. 34: PG-970 nine-speed 11–32T 330 g, actual 11–12–14–16–18–21–24–28–32T progression, SAPH 440 steel cogs, forged-steel lockring, zinc-coated steel screws and matte Ni-Chrome finish"
+    },
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/Technical_News_MY04_E.PDF#page=26",
+      "title": "Original SRAM Technical News 2004, publication 2009 E released March 2003, PDF p. 26 / printed p. 24: explicitly PG 970 (formerly 7.0), including nine-speed MTB 11–32T at 330 g; separate PG 990 (formerly 9.0) uses a period composite spider"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "sprocket_range": "11–32T",
+    "sprockets_teeth": [11, 12, 14, 16, 18, 21, 24, 28, 32],
+    "available_sprocket_ranges": ["11–32T", "11–34T"],
+    "material": "SAPH 440 steel sprockets with forged-steel lockring",
+    "weight_source_type": "Manufacturer-listed"
+  }
+}

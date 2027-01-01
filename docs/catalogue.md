@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [Capreo and original SRAM decimal review](capreo-sram-decimal-ranges.md) adds Capreo F700/F800 and SRAM 7.0/9.0 nine-speed ranges: 21 components, five qualified weights and four memberships across two shared records. Capreo retains exact single-control, cage, 130 mm BCD and proprietary-cassette references; period composite-spider PG-990 remains separate from the later alloy version. Existing fields and schemas are preserved; totals become 389 groupsets and 3,435 components.
+
 The [2026 mechanical XT/Deore review](shimano-2026-mechanical-ranges.md) adds Deore XT M8200, Deore M7200 and Deore M6200 as separate mechanical ranges: 20 components, six complete rear-derailleur limit references, twelve genuine single right-hand controls and two cassettes. RD-M6200-SGS gains a manufacturer-listed 360 g weight. Existing records and schemas are preserved; totals become 385 groupsets and 3,414 components.
 
 The [Deore/Alivio/Acera trekking review](shimano-trekking-deore-alivio-acera.md) adds Deore T610 and T6000, Alivio T4000 and Acera T3000: 49 components, a sourced 304 g RD-T610-SGS weight and 37 memberships across 19 shared records. All four have populated inventories, with sourced derailleur limits, seven crank BCD references, pair controls and explicit unknown weights. Existing fields and schemas are preserved; totals become 382 groupsets and 3,394 components.

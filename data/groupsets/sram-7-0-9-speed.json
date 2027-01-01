@@ -1,0 +1,20 @@
+{
+  "id": "sram-7-0-9-speed",
+  "slug": "7-0-9-speed",
+  "name": "7.0",
+  "manufacturer_id": "sram",
+  "model_number": "9-speed",
+  "start_year": 2002,
+  "category": "mtb",
+  "generation": "Original decimal-named SRAM 1:1 nine-speed reference, also factory-listed for eight speeds, documented in Technical News released April 2002. The later PG-970 cassette association follows the manufacturer’s explicit formerly-7.0 statement rather than generic compatibility. Not silently renamed to X.7.",
+  "sources": [
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/Technical_News_MY03_E.PDF#page=15",
+      "title": "Original SRAM Technical News 2003, publication 2008 E released April 2002, PDF p. 15 / printed p. 13: decimal 9.0 Medium 260 g / Long 270 g, decimal 7.0 Long 265 g, 9/8 speeds, 37T / 45T cage-specific capacities, 34T largest / 11T smallest and 22T maximum front difference; visually verified exact columns"
+    },
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/Technical_News_MY04_E.PDF#page=26",
+      "title": "Original SRAM Technical News 2004, publication 2009 E released March 2003, PDF p. 26 / printed p. 24: explicitly PG 970 (formerly 7.0), including nine-speed MTB 11–32T at 330 g; separate PG 990 (formerly 9.0) uses a period composite spider"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "shimano-hb-f700",
+  "slug": "hb-f700",
+  "name": "Capreo front hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-capreo-f700", "shimano-capreo-f800"],
+  "type": "front-hub",
+  "model_number": "HB-F700",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for HB-F700 without skewer. The factory lists multiple drillings; none is assigned a weighed reference.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=153",
+    "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 153 / printed p. 147: HB-F700 front hub, 100 mm OLD, QR, 24/32/36 holes, 38 mm flange PCD, 71.6 mm flange distance and 108 mm M9 axle; no weight"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=153",
+      "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 153 / printed p. 147: HB-F700 front hub, 100 mm OLD, QR, 24/32/36 holes, 38 mm flange PCD, 71.6 mm flange distance and 108 mm M9 axle; no weight"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=166",
+      "title": "Shimano 2008 specifications, dated 12 February 2007, PDF / printed p. 166: FC-F700 single 45T, 130 mm PCD, five arms and 165/170 mm options; HB-F700 100 mm / FH-F700 135 mm, QR and 24/32/36-hole references"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=29",
+      "title": "Shimano 2004–2005 line-up, issued 1 March 2004 and updated 13 May 2004, PDF p. 29 / printed p. 28: Capreo small-wheel 1×9, original F700 controls/crank/brakes, RD-F700-SS / SGS, BB-UN25, HB/FH-F700, CS-HG70-S 9–26T and CN-HG53"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_LINE-UP_CAHRT.pdf#page=33",
+      "title": "Shimano 2012 line-up, archive explicitly updated 1 February 2011, PDF p. 33 / printed p. 31: Capreo F800 single-chainring nine-speed system, SL-F800, RD-F800-SS / GS, FC-F800, BL/BR-F800, BB-UN26, shared HB/FH-F700, CS-HG70-S 9–26T and CN-HG53; 135 mm standard / 130 mm optional rear spacing"
+    }
+  ],
+  "specifications": {
+    "axle_type": "Quick release",
+    "over_locknut_dimension_mm": 100,
+    "spoke_hole_options": [24, 32, 36],
+    "axle_length_mm": 108,
+    "flange_distance_mm": 71.6,
+    "flange_pitch_circle_diameter_mm": 38,
+    "brake_type": "Rim brake"
+  },
+  "weight_excludes_skewers": true
+}

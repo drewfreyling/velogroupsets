@@ -1,0 +1,20 @@
+{
+  "id": "sram-9-0-9-speed",
+  "slug": "9-0-9-speed",
+  "name": "9.0",
+  "manufacturer_id": "sram",
+  "model_number": "9-speed",
+  "start_year": 2002,
+  "category": "mtb",
+  "generation": "Original decimal-named SRAM 1:1 nine-speed reference, also factory-listed for eight speeds, documented in Technical News released April 2002. Medium and Long rear derailleurs retain exact cage-specific weights/capacities. Not silently identified with later X.9 or nine-speed X9 revisions. The period composite-spider PG-990 follows the manufacturer’s explicit formerly-9.0 statement; later alloy-spider references retain their own identity.",
+  "sources": [
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/Technical_News_MY03_E.PDF#page=15",
+      "title": "Original SRAM Technical News 2003, publication 2008 E released April 2002, PDF p. 15 / printed p. 13: decimal 9.0 Medium 260 g / Long 270 g, decimal 7.0 Long 265 g, 9/8 speeds, 37T / 45T cage-specific capacities, 34T largest / 11T smallest and 22T maximum front difference; visually verified exact columns"
+    },
+    {
+      "url": "https://nuxx.net/files/bicycle/sram/Technical_News_MY04_E.PDF#page=26",
+      "title": "Original SRAM Technical News 2004, released March 2003, PDF p. 26 / printed p. 24: PG 990 (formerly 9.0), explicitly Grilon Composite spider and 290 g at nine-speed 11–32T; establishes family association and agrees with the later composite reference"
+    }
+  ]
+}

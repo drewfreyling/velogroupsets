@@ -1,0 +1,35 @@
+{
+  "id": "shimano-fc-f700",
+  "slug": "fc-f700",
+  "name": "Capreo single-ring crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-capreo-f700"],
+  "type": "crankset",
+  "model_number": "FC-F700",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for FC-F700 without bottom bracket and with an identified weighed arm length and 45T ring. The 130 mm BCD and available crank lengths do not establish a weight configuration.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=166",
+    "title": "Shimano 2008 specifications, dated 12 February 2007, PDF / printed p. 166: FC-F700 single 45T, 130 mm PCD, five arms and 165/170 mm options; HB-F700 100 mm / FH-F700 135 mm, QR and 24/32/36-hole references"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=166",
+      "title": "Shimano 2008 specifications, dated 12 February 2007, PDF / printed p. 166: FC-F700 single 45T, 130 mm PCD, five arms and 165/170 mm options; HB-F700 100 mm / FH-F700 135 mm, QR and 24/32/36-hole references"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=29",
+      "title": "Shimano 2004–2005 line-up, issued 1 March 2004 and updated 13 May 2004, PDF p. 29 / printed p. 28: Capreo small-wheel 1×9, original F700 controls/crank/brakes, RD-F700-SS / SGS, BB-UN25, HB/FH-F700, CS-HG70-S 9–26T and CN-HG53"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 1,
+    "rear_speeds": 9,
+    "chainring_count": 1,
+    "bolt_circle_diameter_mm": 130,
+    "chainring_spider_arms": 5,
+    "available_chainring_combinations": ["45T"],
+    "available_crank_lengths_mm": [165, 170],
+    "compatible_bottom_brackets": ["BB-UN25", "BB-UN26"]
+  }
+}

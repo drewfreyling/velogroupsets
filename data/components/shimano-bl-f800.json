@@ -1,0 +1,32 @@
+{
+  "id": "shimano-bl-f800",
+  "slug": "bl-f800",
+  "name": "Capreo mechanical brake-lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-capreo-f800"],
+  "type": "brake-levers",
+  "model_number": "BL-F800",
+  "weight_g": null,
+  "weight_description": "Not yet sourced for a complete left/right BL-F800 brake-lever pair. The reviewed factory publication supplies no qualified pair weight.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=147",
+    "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 147 / printed p. 141: BL-F800 mechanical V-brake lever, 22.2 mm clamp, internal bumper and SM-PM60; table says two-finger while the older February 2011 line-up says three-finger; no weight"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=147",
+      "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 147 / printed p. 141: BL-F800 mechanical V-brake lever, 22.2 mm clamp, internal bumper and SM-PM60; table says two-finger while the older February 2011 line-up says three-finger; no weight"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_LINE-UP_CAHRT.pdf#page=33",
+      "title": "Shimano 2012 line-up, archive explicitly updated 1 February 2011, PDF p. 33 / printed p. 31: Capreo F800 single-chainring nine-speed system, SL-F800, RD-F800-SS / GS, FC-F800, BL/BR-F800, BB-UN26, shared HB/FH-F700, CS-HG70-S 9–26T and CN-HG53; 135 mm standard / 130 mm optional rear spacing"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "actuation": "Mechanical",
+    "brake_compatibility": "V-brake",
+    "handlebar_clamp_diameter_mm": 22.2,
+    "specification_reference_note": "The September 2015 specification says two-finger; the February 2011 line-up says three-finger. The publication discrepancy is retained without a weighed blade-length assumption."
+  }
+}

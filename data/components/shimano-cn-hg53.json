@@ -9,7 +9,9 @@
     "shimano-alfine-8-speed",
     "shimano-alfine-11-speed",
     "shimano-alivio-t4000",
-    "shimano-acera-t3000"
+    "shimano-acera-t3000",
+    "shimano-capreo-f700",
+    "shimano-capreo-f800"
   ],
   "type": "chain",
   "model_number": "CN-HG53",
@@ -56,6 +58,14 @@
     {
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2016-2017_Line-up_chart_v017_en.pdf#page=39",
       "title": "Shimano 2016–2017 line-up v1.7, dated 7 June 2016, PDF p. 39 / printed p. 37: Acera T3000 trekking 3×9, ST-T3000 / SL-M3000, FD-T3000-TS3/-TS6, RD-T3000, separate square-taper FC-T3010 and Octalink FC-T3010-8, BB-UN26 / BB-ES300, shared T4000 rim brakes, HB/FH-T3000 and HB/FH-M3050, CS-HG300-9 11–28T / 11–32T / 11–34T, CN-HG53 and pedals"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2010_LINE-UP_CHART.pdf#page=25",
+      "title": "Shimano 2009–2010 line-up, issued 21 April 2009, PDF p. 25 / printed p. 24: continuing Capreo F700 1×9 with explicitly new BB-UN26, both rear cages, F700 parts, HB/FH-F700, CS-HG70-S and CN-HG53"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_LINE-UP_CAHRT.pdf#page=33",
+      "title": "Shimano 2012 line-up, archive explicitly updated 1 February 2011, PDF p. 33 / printed p. 31: Capreo F800 single-chainring nine-speed system, SL-F800, RD-F800-SS / GS, FC-F800, BL/BR-F800, BB-UN26, shared HB/FH-F700, CS-HG70-S 9–26T and CN-HG53; 135 mm standard / 130 mm optional rear spacing"
     }
   ],
   "specifications": {
