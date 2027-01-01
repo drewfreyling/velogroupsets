@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-deore-xt-m750"],
   "type": "front-derailleur",
   "model_number": "FD-M751",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the manufacturer service table identifies this exact model and configuration but does not publish an assembly weight.",
+  "weight_g": 138,
+  "weight_description": "Published Weight Weenies sample measurement: 138 g for the 31.8 mm clamp-mounted front derailleur. Listing 1875 has a Year label of 2002; neither a weighing date nor a publication date is supplied. The Real value is an independently submitted measurement, not a Shimano manufacturer-average or Claimed figure. Scale resolution is not provided.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2004_Shimano_STI.pdf#page=134",
     "title": "Shimano 2004 STI technical manual, PDF page 134 / printed page 130: XT / LX named-series front-drive table: exact front-derailleur models, 22T front difference, 12T top/middle minimum and mounting options",
@@ -33,6 +33,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=8",
       "title": "Shimano 2008 specification handbook, PDF page 8: FD-M751; chainline: 47.5 / 50mm; exact column reference",
       "retrieved_on": "2026-12-04"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=frontderailleurs",
+      "title": "Weight Weenies frontderailleurs listings, entry 1875: Shimano Deore XT FD-M751; Year label 2002; Real 138 g; size 31.8 mm; comments: TP, DS; independently submitted sample measurement, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
@@ -44,6 +49,8 @@
     "maximum_front_difference_teeth": 22,
     "maximum_chainring_teeth": 48,
     "largest_chainring_options_teeth": [44, 48],
-    "available_chainlines_mm": [47.5, 50]
+    "available_chainlines_mm": [47.5, 50],
+    "weight_source_type": "Published measurement",
+    "clamp_diameter_mm": 31.8
   }
 }

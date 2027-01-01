@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-exage-motion"],
   "type": "rear-derailleur",
   "model_number": "RD-A250",
-  "weight_g": null,
-  "weight_description": "A configuration-specific weight has not yet been sourced.",
+  "weight_g": 271,
+  "weight_description": "Published Weight Weenies sample measurement: 271 g for the SS short-cage rear derailleur. Listing 4480 has a Year label of 1989; neither a weighing date nor a publication date is supplied. The Real value is an independently submitted measurement, not a Shimano manufacturer-average or Claimed figure. Scale resolution is not provided.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/RD-A250-0951/EV-RD-A250-0951.pdf",
     "title": "Shimano RD-A250 exploded view and replacement parts",
@@ -28,6 +28,11 @@
       "url": "https://si.shimano.com/en/pdfs/ev/RD-A250-0951/EV-RD-A250-0951.pdf",
       "title": "Shimano RD-A250 original exploded view 0951: exact Exage Motion model explicitly identified as Short Cage; recorded as SS without changing the model number",
       "retrieved_on": "2026-12-10"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=rearderailleurs",
+      "title": "Weight Weenies rearderailleurs listings, entry 4480: Shimano Exage Motion RD-A250; Year label 1989; Real 271 g; comments: short cage; independently submitted sample measurement, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
@@ -36,6 +41,7 @@
     "minimum_sprocket_teeth": 13,
     "maximum_front_difference_teeth": 13,
     "rear_speeds": 6,
-    "cage": "SS"
+    "cage": "SS",
+    "weight_source_type": "Published measurement"
   }
 }

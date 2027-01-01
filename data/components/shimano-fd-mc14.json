@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-alivio-mc16"],
   "type": "front-derailleur",
   "model_number": "FD-MC14",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the manufacturer front-drive table identifies FD-MC14 and its available bands but does not publish a mass for an actual weighed clamp configuration.",
+  "weight_g": 141,
+  "weight_description": "Published Weight Weenies sample measurement: 141 g for the 28.6 mm clamp-mounted front derailleur. Listing 1881 has a Year label of 1996; neither a weighing date nor a publication date is supplied. The Real value is an independently submitted measurement, not a Shimano manufacturer-average or Claimed figure. Scale resolution is not provided.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1997_Shimano_STI.pdf#page=119",
     "title": "Shimano 1997 STI technical manual, PDF page 119 / printed page 120: named Alivio front-drive table: exact FD-MC14, 18T capacity, 8T top/middle minimum, band options and chainline",
@@ -18,6 +18,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1997_Shimano_STI.pdf#page=119",
       "title": "Shimano 1997 STI technical manual, PDF page 119 / printed page 120: named Alivio front-drive table: exact FD-MC14, 18T capacity, 8T top/middle minimum, band options and chainline",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=frontderailleurs",
+      "title": "Weight Weenies frontderailleurs listings, entry 1881: Shimano Alivio FD-MC14; Year label 1996; Real 141 g; size 28.6 mm; comments: DP, TS; independently submitted sample measurement, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
@@ -27,6 +32,8 @@
     "capacity_teeth": 18,
     "minimum_top_middle_difference_teeth": 8,
     "available_chainlines_mm": [47.5, 50],
-    "maximum_front_difference_teeth": 18
+    "maximum_front_difference_teeth": 18,
+    "weight_source_type": "Published measurement",
+    "clamp_diameter_mm": 28.6
   }
 }

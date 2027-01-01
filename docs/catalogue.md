@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [front-derailleur and cassette sample review](shimano-front-derailleur-cassette-sample-weights.md) fills 18 existing Shimano weight gaps: thirteen front derailleurs with actual clamp/braze-on references, three cassettes with exact progressions and lockrings, and RD-A250/RD-MC38. All are labelled independent published measurements; existing values and schema fields are preserved.
+
 The [Shimano published-sample review](shimano-published-sample-weights.md) fills nine existing unknown weights: two rear derailleurs, six hubs explicitly excluding skewers and FC-7950 at 655 g for 170 mm / 50/34T without a bottom bracket. These are labelled independent published measurements, with exact source rows and year-label limitations; no records or schema fields are added.
 
 The [Saint/XTR control-set review](shimano-saint-xtr-control-set-weights.md) adds SL-M810 at 237 g and SL-M970A at 215 g as exact-model 3×9-speed left/right sets. Existing identities and weights remain unchanged, no schema fields are added, and totals become 395 groupsets and 3,495 components.

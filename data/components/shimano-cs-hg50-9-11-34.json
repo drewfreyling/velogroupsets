@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-nexave-c600"],
   "type": "cassette",
   "model_number": "CS-HG50-9",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: CS-HG50-9, 9 sprockets, 11–34T. The exact configuration is published, but a qualified numeric weight is not; lockring inclusion follows the catalogue convention.",
+  "weight_g": 406,
+  "weight_description": "Published Weight Weenies sample measurement: 406 g for the complete 11–34T nine-speed cassette, including its lockring. Listing 842 has a Year label of 2003; neither a weighing date nor a publication date is supplied. The Real value is an independently submitted measurement, not a Shimano manufacturer-average or Claimed figure. Scale resolution is not provided.",
   "technical_document": {
     "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=89",
     "title": "Shimano specification handbook, 1 March 2004 edition, archived as 2005_SPECIFICATION, PDF p. 89: CS-HG50-9 aligned speed, sprocket progression and tooth-group column",
@@ -23,12 +23,19 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=89",
       "title": "Shimano specification handbook, 1 March 2004 edition, archived as 2005_SPECIFICATION, PDF p. 89: CS-HG50-9 aligned speed, sprocket progression and tooth-group column",
       "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=cassettes",
+      "title": "Weight Weenies cassettes listings, entry 842: Shimano Deore CS-HG50-9; Year label 2003; Real 406 g; size 11-34 9-speed; comments: w/ lockring; independently submitted sample measurement, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
     "rear_speeds": 9,
     "sprocket_range": "11–34T",
     "sprockets_teeth": [11, 13, 15, 17, 20, 23, 26, 30, 34],
-    "sprocket_group": "au"
+    "sprocket_group": "au",
+    "weight_source_type": "Published measurement",
+    "includes_lockring": true
   }
 }

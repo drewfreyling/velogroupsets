@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-deore-lx-m570"],
   "type": "front-derailleur",
   "model_number": "FD-M571",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the manufacturer service table identifies this exact model and configuration but does not publish an assembly weight.",
+  "weight_g": 139,
+  "weight_description": "Published Weight Weenies sample measurement: 139 g for the 34.9 mm clamp-mounted front derailleur. Listing 1911 has a Year label of 2004; neither a weighing date nor a publication date is supplied. The Real value is an independently submitted measurement, not a Shimano manufacturer-average or Claimed figure. Scale resolution is not provided.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/2004_Shimano_STI.pdf#page=134",
     "title": "Shimano 2004 STI technical manual, PDF page 134 / printed page 130: XT / LX named-series front-drive table: exact front-derailleur models, 22T front difference, 12T top/middle minimum and mounting options",
@@ -28,6 +28,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=11",
       "title": "Shimano 2005 specification handbook, PDF page 11: FD-M571; chainline: 47.5 / 50mm; maximum chainring teeth: 44 / 48T; exact column reference",
       "retrieved_on": "2026-12-04"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=frontderailleurs",
+      "title": "Weight Weenies frontderailleurs listings, entry 1911: Shimano Deore LX FD-M571; Year label 2004; Real 139 g; size 34.9 mm; comments: TP, DS; independently submitted sample measurement, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
@@ -39,6 +44,8 @@
     "maximum_front_difference_teeth": 22,
     "available_chainlines_mm": [47.5, 50],
     "maximum_chainring_teeth": 48,
-    "largest_chainring_options_teeth": [44, 48]
+    "largest_chainring_options_teeth": [44, 48],
+    "weight_source_type": "Published measurement",
+    "clamp_diameter_mm": 34.9
   }
 }

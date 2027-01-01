@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-ultegra-6500"],
   "type": "front-derailleur",
   "model_number": "FD-6503",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: FD-6503 triple front derailleur, available in band or braze-on configurations. The overview’s 81 g figure explicitly identifies the double braze-on model and is not transferred to this triple assembly.",
+  "weight_g": 98,
+  "weight_description": "Published Weight Weenies sample measurement: 98 g for the braze-on nine-speed triple front derailleur. Listing 8747 has a Year label of 2004; neither a weighing date nor a publication date is supplied. The Real value is an independently submitted measurement, not a Shimano manufacturer-average or Claimed figure. Scale resolution is not provided.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1998_Shimano_STI.pdf#page=85",
     "title": "Shimano 1998 STI technical manual, PDF page 85 / printed page 84: FD-6503 exact triple model, 22T capacity, 10T top/middle minimum, 45 mm chainline and band / braze-on options",
@@ -18,6 +18,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1998_Shimano_STI.pdf#page=85",
       "title": "Shimano 1998 STI technical manual, PDF page 85 / printed page 84: FD-6503 exact triple model, 22T capacity, 10T top/middle minimum, 45 mm chainline and band / braze-on options",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=frontderailleurs",
+      "title": "Weight Weenies frontderailleurs listings, entry 8747: Shimano Ultegra FD-6503; Year label 2004; Real 98 g; size braze-on; comments: 9-speed, triple; independently submitted sample measurement, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
@@ -27,6 +32,8 @@
     "minimum_top_middle_difference_teeth": 10,
     "chainline_mm": 45,
     "available_mount_types": ["Clamp", "Braze-on"],
-    "maximum_front_difference_teeth": 22
+    "maximum_front_difference_teeth": 22,
+    "weight_source_type": "Published measurement",
+    "mount": "Braze-on"
   }
 }

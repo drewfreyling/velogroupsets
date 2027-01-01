@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-deore-lx-m570"],
   "type": "front-derailleur",
   "model_number": "FD-M570",
-  "weight_g": null,
-  "weight_description": "Weight not yet sourced for an identified clamp diameter. The 2000 table lists 28.6, 31.8 and 34.9 mm band options without identifying the weighed diameter; the E-type and other model columns are distinct assemblies.",
+  "weight_g": 125,
+  "weight_description": "Published Weight Weenies sample measurement: 125 g for the 31.8 mm clamp-mounted front derailleur. Listing 1826 has a Year label of 2001; neither a weighing date nor a publication date is supplied. The Real value is an independently submitted measurement, not a Shimano manufacturer-average or Claimed figure. Scale resolution is not provided.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/FD-M570-1804/EV-FD-M570-1804B.pdf",
     "title": "Shimano FD-M570 manufacturer exploded view: model identification, series and replacement parts",
@@ -38,6 +38,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=11",
       "title": "Shimano 2005 specification handbook, PDF page 11: FD-M570; chainline: 47.5 / 50mm; exact column reference",
       "retrieved_on": "2026-12-04"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=frontderailleurs",
+      "title": "Weight Weenies frontderailleurs listings, entry 1826: Shimano Deore LX FD-M570; Year label 2001; Real 125 g; size 31.8 mm; comments: DP, TS; independently submitted sample measurement, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
@@ -49,6 +54,8 @@
     "front_speeds": 3,
     "maximum_front_difference_teeth": 22,
     "maximum_chainring_teeth": 44,
-    "available_chainlines_mm": [47.5, 50]
+    "available_chainlines_mm": [47.5, 50],
+    "weight_source_type": "Published measurement",
+    "clamp_diameter_mm": 31.8
   }
 }

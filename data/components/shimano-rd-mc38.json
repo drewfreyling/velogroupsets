@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-stx-rc"],
   "type": "rear-derailleur",
   "model_number": "RD-MC38",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the RD-MC38 eight-speed weight cell is blank. The adjacent 293 g RD-MC36 seven-speed figure is not transferred.",
+  "weight_g": 292,
+  "weight_description": "Published Weight Weenies sample measurement: 292 g for the long-cage rear derailleur; the existing manufacturer SGS designation is retained. Listing 4515 has a Year label of 1997; neither a weighing date nor a publication date is supplied. The Real value is an independently submitted measurement, not a Shimano manufacturer-average or Claimed figure. Scale resolution is not provided.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=30",
     "title": "Shimano 1997 dealer sales/support manual, PDF/printed page 30: RD-MC38 speed, all four limits and exact weight-cell reference",
@@ -23,6 +23,11 @@
       "url": "https://si.shimano.com/en/pdfs/ev/RD-MC38-SGS-1630/EV-RD-MC38-SGS-1630.pdf",
       "title": "Shimano RD-MC38 original exploded view: exact manufacturer SGS cage designation in the model heading",
       "retrieved_on": "2026-12-10"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=rearderailleurs",
+      "title": "Weight Weenies rearderailleurs listings, entry 4515: Shimano STX-RC RD-MC38; Year label 1997; Real 292 g; comments: long cage; independently submitted sample measurement, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
@@ -31,6 +36,7 @@
     "maximum_sprocket_teeth": 32,
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": 20,
-    "cage": "SGS"
+    "cage": "SGS",
+    "weight_source_type": "Published measurement"
   }
 }

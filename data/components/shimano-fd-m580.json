@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-deore-lx-m580"],
   "type": "front-derailleur",
   "model_number": "FD-M580",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the reviewed manufacturer service drawing identifies this assembly but does not give a compliant configuration-specific weight.",
+  "weight_g": 168,
+  "weight_description": "Published Weight Weenies sample measurement: 168 g for the 34.9 mm clamp-mounted front derailleur; no smaller-diameter reducer mass is added. Listing 1915 has a Year label of 2005; neither a weighing date nor a publication date is supplied. The Real value is an independently submitted measurement, not a Shimano manufacturer-average or Claimed figure. Scale resolution is not provided.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/FD-M580-2352/EV-FD-M580-2352.pdf",
     "title": "Shimano FD-M580 manufacturer exploded view: model identification, series and replacement parts",
@@ -33,6 +33,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=10",
       "title": "Shimano 2005 specification handbook, PDF page 10: FD-M580; maximum chainring teeth: 44T; exact column reference",
       "retrieved_on": "2026-12-04"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=frontderailleurs",
+      "title": "Weight Weenies frontderailleurs listings, entry 1915: Shimano Deore LX FD-M580; Year label 2005; Real 168 g; size 34.9 mm; comments: Dual Pull, TS, add 6.7 g for 31.8 mm and an additional 11.1 g for 28.6 mm shims; independently submitted sample measurement, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
@@ -40,6 +45,9 @@
     "front_speeds": 3,
     "rear_speeds": 9,
     "chainline_mm": 50,
-    "maximum_chainring_teeth": 44
+    "maximum_chainring_teeth": 44,
+    "weight_source_type": "Published measurement",
+    "mount": "Clamp",
+    "clamp_diameter_mm": 34.9
   }
 }

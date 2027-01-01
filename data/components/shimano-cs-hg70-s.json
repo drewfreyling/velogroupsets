@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-capreo-f700", "shimano-capreo-f800"],
   "type": "cassette",
   "model_number": "CS-HG70-S",
-  "weight_g": null,
-  "weight_description": "Not yet sourced for the complete nine-sprocket CS-HG70-S 9–26T cassette. This is the proprietary Capreo FH-F700 reference, not a generic HG cassette with an assumed nine-tooth option.",
+  "weight_g": 245,
+  "weight_description": "Published Weight Weenies sample measurement: 245 g for the complete 9–26T nine-speed cassette, including its Capreo lockring. Listing 905 has a Year label of 2004; neither a weighing date nor a publication date is supplied. The Real value is an independently submitted measurement, not a Shimano manufacturer-average or Claimed figure. Scale resolution is not provided.",
   "technical_document": {
     "url": "https://productinfo.shimano.com/pdfs/product/archive/2015-2016_Specifications_v024_en.pdf#page=151",
     "title": "Shimano 2015–2016 specifications v2.4, dated 15 September 2015, PDF p. 151 / printed p. 145: CS-HG70-S nine-speed 9–10–11–13–15–17–20–23–26T cassette, steel cogs/lockring and proprietary FH-F700 association; no weight"
@@ -24,6 +24,11 @@
     {
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2012_LINE-UP_CAHRT.pdf#page=33",
       "title": "Shimano 2012 line-up, archive explicitly updated 1 February 2011, PDF p. 33 / printed p. 31: Capreo F800 single-chainring nine-speed system, SL-F800, RD-F800-SS / GS, FC-F800, BL/BR-F800, BB-UN26, shared HB/FH-F700, CS-HG70-S 9–26T and CN-HG53; 135 mm standard / 130 mm optional rear spacing"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=cassettes",
+      "title": "Weight Weenies cassettes listings, entry 905: Shimano Capreo CS-HG70-S; Year label 2004; Real 245 g; size 9-26 9-speed; comments: incl. 4 g Capreo lockring; special 9, 10 & intermediate 11t, standard 13&15(as),17,20,23,26(au); independently submitted sample measurement, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
@@ -32,6 +37,8 @@
     "sprockets_teeth": [9, 10, 11, 13, 15, 17, 20, 23, 26],
     "freehub_interface": "Shimano Capreo FH-F700",
     "compatible_chain": "HG 9-speed",
-    "material": "Steel sprockets and steel lockring"
+    "material": "Steel sprockets and steel lockring",
+    "weight_source_type": "Published measurement",
+    "includes_lockring": true
   }
 }
