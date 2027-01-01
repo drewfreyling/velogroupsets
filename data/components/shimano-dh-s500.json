@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-alfine-8-speed"],
   "type": "front-hub",
   "model_number": "DH-S500",
-  "weight_g": null,
-  "weight_description": "Not yet sourced for the complete DH-S500 dynamo front hub with the quick-release skewer explicitly excluded. The original range chart identifies the exact 6 V / 3 W Center Lock dynamo, but does not supply a qualified without-skewer weight. Unqualified catalogue dynamo masses are not assigned to this reference.",
+  "weight_g": 678,
+  "weight_description": "Published Weight Weenies sample measurement: 678 g for the 36-hole dynamo front hub without the quick-release skewer, including its Center Lock cap. Listing 9799 has a Year label of 2007; neither a weighing date nor a publication date is supplied. The value comes from the Real column, not the Claimed column, and is not a Shimano manufacturer-average figure. Weighing date and scale resolution are not provided. The listing separately identifies the cap as 4 g and the excluded skewer as +57 g; neither is added to or subtracted from the published 678 g reference.",
   "technical_document": {
     "url": "https://productinfo.shimano.com/pdfs/product/archive/2007_LINE-UP_CHART.pdf#page=27",
     "title": "Shimano 2006–2007 line-up, explicitly updated 20 February 2006, PDF p. 27 / printed p. 26: new ALFINE SG-S500 internal-gear hub, SL-S500, FC-S500, BL/BR-S500, DH-S500 and CN-HG53; separate single-sprocket and chain-tensioner assemblies"
@@ -16,11 +16,18 @@
     {
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2007_LINE-UP_CHART.pdf#page=27",
       "title": "Shimano 2006–2007 line-up, explicitly updated 20 February 2006, PDF p. 27 / printed p. 26: new ALFINE SG-S500 internal-gear hub, SL-S500, FC-S500, BL/BR-S500, DH-S500 and CN-HG53; separate single-sprocket and chain-tensioner assemblies"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=hubs",
+      "title": "Weight Weenies hubs listings, entry 9799: Shimano Alfine DH-S500 dynamo hub, Year label 2007; Real 678 g; size 36H; comments: w/out QR (+57 g), incl. Centerlock cap (4 g); independent submitted measurement, not a manufacturer weight or a dated manufacturer publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
     "construction": "Hub dynamo",
-    "rotor_mount": "Center Lock"
+    "rotor_mount": "Center Lock",
+    "weight_source_type": "Published measurement",
+    "spoke_holes": 36
   },
   "weight_excludes_skewers": true
 }

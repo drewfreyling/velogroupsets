@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-ultegra-6500"],
   "type": "rear-derailleur",
   "model_number": "RD-6500-GS",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: RD-6500-GS nine-speed triple rear derailleur. The overview’s 215 g figure is not tied to an exact cage; the existing SS reference is not copied into the GS record.",
+  "weight_g": 225,
+  "weight_description": "Published Weight Weenies sample measurement: 225 g for the GS long-cage rear derailleur. Listing 4473 has a Year label of 2004; neither a weighing date nor a publication date is supplied. The value comes from the Real column, not the Claimed column, and is not a Shimano manufacturer-average figure. Weighing date and scale resolution are not provided.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1998_Shimano_STI.pdf#page=81",
     "title": "Shimano 1998 STI technical manual, PDF page 81 / printed page 80: RD-6500-GS exact GS triple column and all four gearing limits",
@@ -18,6 +18,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1998_Shimano_STI.pdf#page=81",
       "title": "Shimano 1998 STI technical manual, PDF page 81 / printed page 80: RD-6500-GS exact GS triple column and all four gearing limits",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=rearderailleurs",
+      "title": "Weight Weenies rearderailleurs listings, entry 4473: Shimano Ultegra RD-6500-GS, Year label 2004; Real 225 g; comments: long cage; independent submitted measurement, not a manufacturer weight or a dated manufacturer publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
@@ -26,6 +31,7 @@
     "total_capacity_teeth": 37,
     "maximum_sprocket_teeth": 27,
     "minimum_sprocket_teeth": 11,
-    "maximum_front_difference_teeth": 22
+    "maximum_front_difference_teeth": 22,
+    "weight_source_type": "Published measurement"
   }
 }

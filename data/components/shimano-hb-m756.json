@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-deore-xt-m760", "shimano-deore-xt-m780"],
   "type": "front-hub",
   "model_number": "HB-M756",
-  "weight_g": null,
-  "weight_description": "Not yet sourced with a verified skewer exclusion. The dated 16 December 2022 manufacturer table lists 239 g for HB-M756 under an unqualified “Average weight (g)” heading, without stating that the quick-release skewer is excluded. That figure is not used as the catalogue weight; no skewer mass is estimated or subtracted.",
+  "weight_g": 243,
+  "weight_description": "Published Weight Weenies sample measurement: 243 g for the 32-hole front disc hub without the quick-release skewer. Listing 3023 has a Year label of 2003; neither a weighing date nor a publication date is supplied. The value comes from the Real column, not the Claimed column, and is not a Shimano manufacturer-average figure. Weighing date and scale resolution are not provided. The unqualified 239 g average in the 16 December 2022 manufacturer table still does not establish skewer exclusion and is not used for this measured 32-hole reference.",
   "weight_excludes_skewers": true,
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/HB-M756-2098/EV-HB-M756-2098A.pdf",
@@ -34,13 +34,18 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2014-2015_Line-up_chart_all_v016_en.pdf#page=11",
       "title": "Shimano 2014–2015 Deore XT 3×10 lineup, PDF page 11 / printed page 9: M780-family six-bolt HB-M756 and FH-M756A hubs; factory drawing identifies the rear model as FH-M756-A",
       "retrieved_on": "2026-12-23"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=hubs",
+      "title": "Weight Weenies hubs listings, entry 3023: Shimano Deore XT HB-M756 Disc, Year label 2003; Real 243 g; size 32H; comments: front, w/out skewer; independent submitted measurement, not a manufacturer weight or a dated manufacturer publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
     "axle_type": "Quick release",
     "over_locknut_dimension_mm": 100,
     "available_spoke_holes": [24, 32, 36],
-    "spoke_hole_variant_note": "The 2022 table marks 32H and 36H in the main rows and separately notes that a 24H specification is available. No actual weighed drilling is selected.",
+    "spoke_hole_variant_note": "32H identifies the independently published measured sample. The 2022 manufacturer table separately marks 32H and 36H in the main rows and notes a 24H specification; those alternatives are not assigned this sample weight.",
     "rotor_mount": "6-bolt",
     "flange_distance_mm": 59.4,
     "dish_mm": 5.5,
@@ -56,6 +61,8 @@
     "internal_grease_sleeve": false,
     "cone_finish": "CBN",
     "quick_release_lever_material": "Aluminum",
-    "available_model_variants": ["HB-M756-L (black)", "HB-M756-S (silver)"]
+    "available_model_variants": ["HB-M756-L (black)", "HB-M756-S (silver)"],
+    "weight_source_type": "Published measurement",
+    "spoke_holes": 32
   }
 }

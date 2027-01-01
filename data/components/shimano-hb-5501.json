@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-105-5500"],
   "type": "front-hub",
   "model_number": "HB-5501",
-  "weight_g": null,
-  "weight_description": "HB-5501 front hub covering the manufacturer's silver S and black L versions, with 100 mm over-locknut spacing and a 108 mm quick-release hub axle. No qualified skewerless weight is established for this exact unsuffixed model. The distinct HB-5501-A revision retains its own 148 g reference.",
+  "weight_g": 149,
+  "weight_description": "Published Weight Weenies sample measurement: 149 g for the 32-hole front hub without the quick-release skewer; the exact unsuffixed HB-5501, not HB-5501-A. Listing 3102 has a Year label of 2004; neither a weighing date nor a publication date is supplied. The value comes from the Real column, not the Claimed column, and is not a Shimano manufacturer-average figure. Weighing date and scale resolution are not provided.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/HB-5501-2169/EV-HB-5501-2169.pdf",
     "title": "Shimano HB-5501-S / HB-5501-L front-hub assemblies: exact unsuffixed model, silver/black versions, 100 mm spacing and 108 mm axle; separate from HB-5501-A",
@@ -23,12 +23,19 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=25",
       "title": "Shimano 2005 line-up chart, PDF page 25 / printed page 24: 105 range explicitly lists HB-5501, HB-5501-A and FH-5501 as hub options",
       "retrieved_on": "2026-12-26"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=hubs",
+      "title": "Weight Weenies hubs listings, entry 3102: Shimano 105 HB-5501, Year label 2004; Real 149 g; size 32H; comments: front, w/out skewer; independent submitted measurement, not a manufacturer weight or a dated manufacturer publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
     "over_locknut_dimension_mm": 100,
     "axle_length_mm": 108,
-    "axle_type": "Quick release"
+    "axle_type": "Quick release",
+    "weight_source_type": "Published measurement",
+    "spoke_holes": 32
   },
   "weight_excludes_skewers": true
 }

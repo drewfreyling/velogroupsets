@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-tiagra-4500"],
   "type": "rear-derailleur",
   "model_number": "RD-4500-SS",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: a compliant configuration-specific weight for RD-4500-SS has not been established.",
+  "weight_g": 257,
+  "weight_description": "Published Weight Weenies sample measurement: 257 g for the SS short-cage rear derailleur. Listing 9110 has a Year label of 2007; neither a weighing date nor a publication date is supplied. The value comes from the Real column, not the Claimed column, and is not a Shimano manufacturer-average figure. Weighing date and scale resolution are not provided.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/RD-4500-2588/EV-RD-4500-2588.pdf",
     "title": "Shimano RD-4500-SS exploded view and replacement parts",
@@ -23,6 +23,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=97",
       "title": "Shimano 2008 specification handbook, page 97: rear derailleur road specification table",
       "retrieved_on": "2026-11-10"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=rearderailleurs",
+      "title": "Weight Weenies rearderailleurs listings, entry 9110: Shimano Tiagra RD-4500-SS, Year label 2007; Real 257 g; independent submitted measurement, not a manufacturer weight or a dated manufacturer publication",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
@@ -31,6 +36,7 @@
     "maximum_sprocket_teeth": 27,
     "minimum_sprocket_teeth": 11,
     "maximum_front_difference_teeth": 16,
-    "cage": "SS"
+    "cage": "SS",
+    "weight_source_type": "Published measurement"
   }
 }
