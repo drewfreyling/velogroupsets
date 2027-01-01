@@ -1,0 +1,32 @@
+{
+  "id": "shimano-bl-t400",
+  "slug": "bl-t400",
+  "name": "Nexave flat-bar brake-lever pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-nexave-t300"],
+  "type": "brake-levers",
+  "model_number": "BL-T400",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: complete left/right BL-T400 flat-bar brake-lever pair. No numeric qualified pair weight is printed.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=87",
+    "title": "Shimano specification handbook, 12 February 2007 edition, archived as 2008_SPECIFICATION, PDF p. 87: BL-T400 brake-lever specification column",
+    "retrieved_on": "2027-01-01"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=16",
+      "title": "Shimano 2004–2005 line-up, issued 1 March 2004, updated 13 May 2004, PDF p. 16: BL-T400 exact range membership",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=87",
+      "title": "Shimano specification handbook, 12 February 2007 edition, archived as 2008_SPECIFICATION, PDF p. 87: BL-T400 brake-lever specification column",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "brake_lever_style": "Flat bar"
+  }
+}

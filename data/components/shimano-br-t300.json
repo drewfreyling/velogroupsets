@@ -1,0 +1,32 @@
+{
+  "id": "shimano-br-t300",
+  "slug": "br-t300",
+  "name": "Nexave V-brake pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-nexave-t300"],
+  "type": "brake-calipers",
+  "model_number": "BR-T300",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: complete front/rear BR-T300 V-brake pair. No complete numeric pair weight with pads and mounting bolts is published in the reviewed sources.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=41",
+    "title": "Shimano specification handbook, 1 March 2004 edition, archived as 2005_SPECIFICATION, PDF p. 41: BR-T300 V-brake specification column",
+    "retrieved_on": "2027-01-01"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=16",
+      "title": "Shimano 2004–2005 line-up, issued 1 March 2004, updated 13 May 2004, PDF p. 16: BR-T300 V-brake branch",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=41",
+      "title": "Shimano specification handbook, 1 March 2004 edition, archived as 2005_SPECIFICATION, PDF p. 41: BR-T300 V-brake specification column",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "brake_type": "V-brake"
+  }
+}

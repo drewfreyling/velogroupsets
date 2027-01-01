@@ -1,0 +1,42 @@
+{
+  "id": "shimano-fh-c500",
+  "slug": "fh-c500",
+  "name": "Nexave rim-brake rear hub",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-nexave-c600", "shimano-nexave-c500"],
+  "type": "rear-hub",
+  "model_number": "FH-C500",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: FH-C500 in the documented V-brake build. The reviewed tables give no numeric weight explicitly excluding the skewer; no drilling is selected from available hole counts.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=70",
+    "title": "Shimano specification handbook, 1 March 2004 edition, archived as 2005_SPECIFICATION, PDF p. 70: FH-C500 exact hub dimensions and speed column",
+    "retrieved_on": "2027-01-01"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=13",
+      "title": "Shimano 2004–2005 line-up, issued 1 March 2004, updated 13 May 2004, PDF p. 13: FH-C500 exact V-brake range membership",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=15",
+      "title": "Shimano 2004–2005 line-up, issued 1 March 2004, updated 13 May 2004, PDF p. 15: C500 V-brake branch explicitly lists FH-C500",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=70",
+      "title": "Shimano specification handbook, 1 March 2004 edition, archived as 2005_SPECIFICATION, PDF p. 70: FH-C500 exact hub dimensions and speed column",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 9,
+    "available_rear_speeds": [8, 9],
+    "over_locknut_dimension_mm": 135,
+    "flange_pitch_circle_diameter_mm": 45,
+    "axle_length_mm": 146,
+    "axle_diameter_mm": 10
+  },
+  "weight_excludes_skewers": true
+}

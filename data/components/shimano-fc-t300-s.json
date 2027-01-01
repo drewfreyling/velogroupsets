@@ -1,0 +1,39 @@
+{
+  "id": "shimano-fc-t300-s",
+  "slug": "fc-t300-s",
+  "name": "Nexave triple crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-nexave-t300"],
+  "type": "crankset",
+  "model_number": "FC-T300-S",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: FC-T300-S, 170 mm arms and 42/34/24T. This is a catalogue configuration, not a weighing; no numeric crankset-only mass is supplied, and the bottom bracket is not included or subtracted by inference.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=90",
+    "title": "Shimano specification handbook, 12 February 2007 edition, archived as 2008_SPECIFICATION, PDF p. 90: FC-T300-S exact chainrings, arm lengths and PCD/chainring mount",
+    "retrieved_on": "2027-01-01"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=16",
+      "title": "Shimano 2004–2005 line-up, issued 1 March 2004, updated 13 May 2004, PDF p. 16: FC-T300-S ring configuration and exact range membership",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=90",
+      "title": "Shimano specification handbook, 12 February 2007 edition, archived as 2008_SPECIFICATION, PDF p. 90: FC-T300-S exact chainrings, arm lengths and PCD/chainring mount",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 7,
+    "crank_length_mm": 170,
+    "chainrings_teeth": [42, 34, 24],
+    "available_crank_lengths_mm": [170],
+    "available_chainring_combinations": ["42/34/24T"],
+    "chainring_spider_arms": 4,
+    "chainring_mount": "Riveted",
+    "configuration_reference_note": "The exact table explicitly says Riveted rather than giving a numeric PCD. Documented for 7/8 rear speeds. The original line-up lists BB-UN25; the February 2007 table lists BB-UN26(-E)."
+  }
+}

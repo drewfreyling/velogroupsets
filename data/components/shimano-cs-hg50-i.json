@@ -1,0 +1,35 @@
+{
+  "id": "shimano-cs-hg50-i",
+  "slug": "cs-hg50-i",
+  "name": "Nexave 7-speed 11–34T cassette",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-nexave-t300"],
+  "type": "cassette",
+  "model_number": "CS-HG50-I",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: CS-HG50-I, 7 sprockets, 11–34T. The exact configuration is published, but a qualified numeric weight is not; lockring inclusion follows the catalogue convention.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=90",
+    "title": "Shimano specification handbook, 1 March 2004 edition, archived as 2005_SPECIFICATION, PDF p. 90: CS-HG50-I aligned speed, sprocket progression and tooth-group column",
+    "retrieved_on": "2027-01-01"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=16",
+      "title": "Shimano 2004–2005 line-up, issued 1 March 2004, updated 13 May 2004, PDF p. 16: CS-HG50-I exact range membership",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=90",
+      "title": "Shimano specification handbook, 1 March 2004 edition, archived as 2005_SPECIFICATION, PDF p. 90: CS-HG50-I aligned speed, sprocket progression and tooth-group column",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "rear_speeds": 7,
+    "sprocket_range": "11–34T",
+    "sprockets_teeth": [11, 13, 15, 18, 22, 26, 34],
+    "sprocket_group": "at",
+    "specification_reference_note": "Exact manufacturer model CS-HG50-I, seven-speed 11–34T group at. This is not an inferred equivalence to the older CS-HG50 cassette whose tooth-group letter is I."
+  }
+}

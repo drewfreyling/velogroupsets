@@ -1,0 +1,40 @@
+{
+  "id": "shimano-fd-c510",
+  "slug": "fd-c510",
+  "name": "Nexave clamp front derailleur",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-nexave-c500"],
+  "type": "front-derailleur",
+  "model_number": "FD-C510",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: FD-C510, clamp mounted; no qualified numeric weight or actual weighed clamp diameter is published.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=13",
+    "title": "Shimano specification handbook, 1 March 2004 edition, archived as 2005_SPECIFICATION, PDF p. 13: FD-C510: conventional triple, top swing, dual pull, 50 mm chainline, 46T top gear and 22T capacity",
+    "retrieved_on": "2027-01-01"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=15",
+      "title": "Shimano 2004–2005 line-up, issued 1 March 2004, updated 13 May 2004, PDF p. 15: FD-C510 exact range/configuration membership",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=13",
+      "title": "Shimano specification handbook, 1 March 2004 edition, archived as 2005_SPECIFICATION, PDF p. 13: FD-C510: conventional triple, top swing, dual pull, 50 mm chainline, 46T top gear and 22T capacity",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 8,
+    "maximum_chainring_teeth": 46,
+    "maximum_front_difference_teeth": 22,
+    "chainline_mm": 50,
+    "mounting_type_detail": "Clamp",
+    "swing_type": "Top swing",
+    "cable_route": "Dual pull",
+    "minimum_top_middle_difference_teeth": 12,
+    "mount": "Clamp"
+  }
+}

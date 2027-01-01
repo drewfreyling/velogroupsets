@@ -1,0 +1,37 @@
+{
+  "id": "shimano-sl-c600-pair",
+  "slug": "sl-c600-pair",
+  "name": "Nexave SPCM2 control pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-nexave-c600"],
+  "type": "shifters",
+  "model_number": "SL-C600-L / SL-C600-R",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: complete left/right SL-C600-L / SL-C600-R control set in the documented 2×9 configuration. The source gives no qualified complete-pair mass; no isolated lever figure is doubled.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=20",
+    "title": "Shimano specification handbook, 1 March 2004 edition, archived as 2005_SPECIFICATION, PDF p. 20: SL-C600-L / SL-C600-R control operation and exact front/rear speed references",
+    "retrieved_on": "2027-01-01"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=13",
+      "title": "Shimano 2004–2005 line-up, issued 1 March 2004, updated 13 May 2004, PDF p. 13: SL-C600-L / SL-C600-R exact matched left/right pair and configuration",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=20",
+      "title": "Shimano specification handbook, 1 March 2004 edition, archived as 2005_SPECIFICATION, PDF p. 20: SL-C600-L / SL-C600-R control operation and exact front/rear speed references",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 2,
+    "rear_speeds": 9,
+    "control_type": "Tap-Fire",
+    "left_model": "SL-C600-L",
+    "right_model": "SL-C600-R",
+    "system": "SPCM2 / Linear Action rear derailleur"
+  }
+}

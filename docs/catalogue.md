@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [Nexave review](shimano-nexave.md) adds C600, C500 and T300 with 32 components, seven memberships across four existing models, complete rear-derailleur limits and six front-derailleur references. The original LinkGlide/SPCM configurations, three numeric crank BCDs and two riveted-ring assemblies retain their manufacturer distinctions. No schema fields change; totals become 395 groupsets and 3,493 components.
+
 The [original Xenon, Record Pista and Themis review](campagnolo-xenon-pista-themis.md) adds three missing Campagnolo ranges and 26 components from the dated January 1991 manufacturer catalogue. Six shared Xenon/Olympus models retain one identity across the documented inventories. Standard Pista and special-thread Keirin equipment remain distinct, all unqualified weights stay null, and every earlier data record and schema is preserved. Totals become 392 groupsets and 3,461 components.
 
 The [Capreo and original SRAM decimal review](capreo-sram-decimal-ranges.md) adds Capreo F700/F800 and SRAM 7.0/9.0 nine-speed ranges: 21 components, five qualified weights and four memberships across two shared records. Capreo retains exact single-control, cage, 130 mm BCD and proprietary-cassette references; period composite-spider PG-990 remains separate from the later alloy version. Existing fields and schemas are preserved; totals become 389 groupsets and 3,435 components.

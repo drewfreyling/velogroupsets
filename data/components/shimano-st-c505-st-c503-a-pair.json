@@ -1,0 +1,37 @@
+{
+  "id": "shimano-st-c505-st-c503-a-pair",
+  "slug": "st-c505-st-c503-a-pair",
+  "name": "Nexave SPCM3 shifting/brake control pair",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-nexave-c500"],
+  "type": "shifters",
+  "model_number": "ST-C505 (L) / ST-C503-A (R)",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: complete left/right ST-C505 (L) / ST-C503-A (R) control set in the documented 3×8 configuration. The source gives no qualified complete-pair mass; no isolated lever figure is doubled.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=87",
+    "title": "Shimano specification handbook, 12 February 2007 edition, archived as 2008_SPECIFICATION, PDF p. 87: ST-C505 (L) / ST-C503-A (R) control operation and exact front/rear speed references",
+    "retrieved_on": "2027-01-01"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=15",
+      "title": "Shimano 2004–2005 line-up, issued 1 March 2004, updated 13 May 2004, PDF p. 15: ST-C505 (L) / ST-C503-A (R) exact matched left/right pair and configuration",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=87",
+      "title": "Shimano specification handbook, 12 February 2007 edition, archived as 2008_SPECIFICATION, PDF p. 87: ST-C505 (L) / ST-C503-A (R) control operation and exact front/rear speed references",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 8,
+    "control_type": "Tap-Fire",
+    "left_model": "ST-C505 (L)",
+    "right_model": "ST-C503-A (R)",
+    "system": "SPCM3 front / original eight-speed LinkGlide rear"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "shimano-nexave-t300",
+  "slug": "nexave-t300",
+  "name": "Nexave",
+  "manufacturer_id": "shimano",
+  "model_number": "T300",
+  "start_year": 2004,
+  "category": "road",
+  "generation": "Dated March/May 2004 catalogue availability reference, not a claim of first introduction. Shimano classifies the range as Comfort; Road is the existing catalogue category for its urban/comfort role. Three-by-seven HG comfort range with low-normal RD-T300 and ST-T300-S. This reference inventories the V-brake branch; the separately charted roller-brake equipment is not a rim or disc caliper.",
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=1",
+      "title": "Shimano 2004–2005 line-up, issued 1 March 2004, updated 13 May 2004, PDF p. 1: manufacturer issue/update dates",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=2",
+      "title": "Shimano 2004–2005 line-up, issued 1 March 2004, updated 13 May 2004, PDF p. 2: Comfort index lists Nexave C600, C500 and T300 separately from Mountain Bike and Road Bike",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=16",
+      "title": "Shimano 2004–2005 line-up, issued 1 March 2004, updated 13 May 2004, PDF p. 16: Three-by-seven HG comfort range with low-normal RD-T300 and ST-T300-S. This reference inventories the V-brake branch; the separately charted roller-brake equipment is not a rim or disc caliper.",
+      "retrieved_on": "2027-01-01"
+    }
+  ]
+}

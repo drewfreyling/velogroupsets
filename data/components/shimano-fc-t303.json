@@ -1,0 +1,39 @@
+{
+  "id": "shimano-fc-t303",
+  "slug": "fc-t303",
+  "name": "Nexave triple crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-nexave-t300"],
+  "type": "crankset",
+  "model_number": "FC-T303",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: FC-T303, 170 mm arms and 48/38/28T. This is a catalogue configuration, not a weighing; no numeric crankset-only mass is supplied, and the bottom bracket is not included or subtracted by inference.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=90",
+    "title": "Shimano specification handbook, 12 February 2007 edition, archived as 2008_SPECIFICATION, PDF p. 90: FC-T303 exact chainrings, arm lengths and PCD/chainring mount",
+    "retrieved_on": "2027-01-01"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=16",
+      "title": "Shimano 2004–2005 line-up, issued 1 March 2004, updated 13 May 2004, PDF p. 16: FC-T303 ring configuration and exact range membership",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=90",
+      "title": "Shimano specification handbook, 12 February 2007 edition, archived as 2008_SPECIFICATION, PDF p. 90: FC-T303 exact chainrings, arm lengths and PCD/chainring mount",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 3,
+    "rear_speeds": 7,
+    "crank_length_mm": 170,
+    "chainrings_teeth": [48, 38, 28],
+    "available_crank_lengths_mm": [170],
+    "available_chainring_combinations": ["48/38/28T"],
+    "chainring_spider_arms": 4,
+    "chainring_mount": "Riveted",
+    "configuration_reference_note": "Separate manufacturer model for the alternative FD-T301 build, not a gearing-only duplicate of FC-T300-S. The exact table explicitly says Riveted and documents 7/8 rear speeds."
+  }
+}

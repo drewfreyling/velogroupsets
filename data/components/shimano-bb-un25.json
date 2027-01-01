@@ -1,9 +1,9 @@
 {
   "id": "shimano-bb-un25",
   "slug": "bb-un25",
-  "name": "Capreo original bottom bracket",
+  "name": "UN25 bottom bracket",
   "manufacturer_id": "shimano",
-  "groupset_ids": ["shimano-capreo-f700"],
+  "groupset_ids": ["shimano-capreo-f700", "shimano-nexave-c500", "shimano-nexave-t300"],
   "type": "bottom-bracket",
   "model_number": "BB-UN25",
   "weight_g": null,
@@ -13,6 +13,16 @@
     {
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=29",
       "title": "Shimano 2004–2005 line-up, issued 1 March 2004 and updated 13 May 2004, PDF p. 29 / printed p. 28: Capreo small-wheel 1×9, original F700 controls/crank/brakes, RD-F700-SS / SGS, BB-UN25, HB/FH-F700, CS-HG70-S 9–26T and CN-HG53"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=15",
+      "title": "Shimano 2004–2005 line-up, issued 1 March 2004, updated 13 May 2004, PDF p. 15: C500 original BB-UN25: 130 mm spindle for SPCM3 and 123SP for conventional front shifting",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=16",
+      "title": "Shimano 2004–2005 line-up, issued 1 March 2004, updated 13 May 2004, PDF p. 16: T300 original line-up explicitly lists BB-UN25",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {

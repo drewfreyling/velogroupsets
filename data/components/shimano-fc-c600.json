@@ -1,0 +1,39 @@
+{
+  "id": "shimano-fc-c600",
+  "slug": "fc-c600",
+  "name": "Nexave double crankset",
+  "manufacturer_id": "shimano",
+  "groupset_ids": ["shimano-nexave-c600"],
+  "type": "crankset",
+  "model_number": "FC-C600",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: FC-C600, 170 mm arms and 46/34T. This is a catalogue configuration, not a weighing; no numeric crankset-only mass is supplied, and the bottom bracket is not included or subtracted by inference.",
+  "technical_document": {
+    "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=89",
+    "title": "Shimano specification handbook, 12 February 2007 edition, archived as 2008_SPECIFICATION, PDF p. 89: FC-C600 exact chainrings, arm lengths and PCD/chainring mount",
+    "retrieved_on": "2027-01-01"
+  },
+  "sources": [
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=13",
+      "title": "Shimano 2004–2005 line-up, issued 1 March 2004, updated 13 May 2004, PDF p. 13: FC-C600 ring configuration and exact range membership",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=89",
+      "title": "Shimano specification handbook, 12 February 2007 edition, archived as 2008_SPECIFICATION, PDF p. 89: FC-C600 exact chainrings, arm lengths and PCD/chainring mount",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "front_speeds": 2,
+    "rear_speeds": 9,
+    "crank_length_mm": 170,
+    "chainrings_teeth": [46, 34],
+    "available_crank_lengths_mm": [170, 175],
+    "available_chainring_combinations": ["46/34T"],
+    "chainring_spider_arms": 4,
+    "bolt_circle_diameter_mm": 112,
+    "configuration_reference_note": "SPCM2 double. The March 2004 table lists BB-UN25-K with a 117.5 mm spindle at 52.5 mm chainline; the February 2007 edition instead lists BB-UN26-K at the same documented dimensions. These model codes are not merged."
+  }
+}
