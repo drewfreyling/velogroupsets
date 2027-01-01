@@ -1,5 +1,7 @@
 # Chains
 
+The [1 January 2027 weight review](chain-weight-references-2027-01.md) fills CN-HG50 at **335 g**, Force E1 CN-FRC-E1 at **244 g** and Rival E1 CN-RIV-E1 at **248 g**, all at their explicitly published **114-link** reference lengths. It preserves current memberships and distinguishes the E1 figures from older D2/D1 chains.
+
 The [25 December 105 5500 review](shimano-105-5500-chain-headset.md) adds the missing **CN-HG72**, explicitly listed in Shimano's 2001 105 lineup at **304 g for 116 links**. Its reference length is retained without conversion to 114 links; joining-pin inclusion remains unspecified.
 
 The [21 December Campagnolo 1999 review](campagnolo-1999-cassette-chain-weights.md#chains) adds CN-19RE and CN-09VL at 300 g and CN-11AV at 330 g, each at the manufacturer’s explicit 114-link reference length. Memberships follow the exact group tables.
@@ -222,7 +224,7 @@ Field audits require exact template keys and unchanged older records. Generated 
 
 ## Validation
 
-The [12 December road and Eagle 70 follow-up](sram-road-chain-followup.md) adds five chains to five existing groupsets, including two explicit weight references, bringing coverage to **52 chain records**. Three unweighted chains retain unknown reference lengths; E1 road descriptions retain their additional thirteen-speed approval while the scalar catalogue reference remains twelve-speed.
+The [12 December road and Eagle 70 follow-up](sram-road-chain-followup.md) added five chains to five existing groupsets, initially including two explicit weight references and three unknowns, bringing coverage to **52 chain records**. The [January weight review](chain-weight-references-2027-01.md) now fills the E1 chains and their reference lengths. Their road descriptions retain additional thirteen-speed approval while the scalar catalogue reference remains twelve-speed.
 
 The [12 December Campagnolo ten-speed follow-up](campagnolo-2008-chain-follow-up.md) adds CN6-REX, CN6-CHX and CN6-VL across six existing groupsets, retaining publisher-printed 108-link nominal examples. Chain coverage after that batch is **41 records**; all existing chain field sets and schemas are preserved.
 

@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [January chain weight review](chain-weight-references-2027-01.md) fills CN-HG50 at 335 g, CN-FRC-E1 at 244 g and CN-RIV-E1 at 248 g, each at the manufacturer's actual 114-link reference. Exact model/generation evidence, connector unknowns and CN-HG50's documented seven/eight-speed use are retained. No records or schema fields are added.
+
 The [Nexave review](shimano-nexave.md) adds C600, C500 and T300 with 32 components, seven memberships across four existing models, complete rear-derailleur limits and six front-derailleur references. The original LinkGlide/SPCM configurations, three numeric crank BCDs and two riveted-ring assemblies retain their manufacturer distinctions. No schema fields change; totals become 395 groupsets and 3,493 components.
 
 The [original Xenon, Record Pista and Themis review](campagnolo-xenon-pista-themis.md) adds three missing Campagnolo ranges and 26 components from the dated January 1991 manufacturer catalogue. Six shared Xenon/Olympus models retain one identity across the documented inventories. Standard Pista and special-thread Keirin equipment remain distinct, all unqualified weights stay null, and every earlier data record and schema is preserved. Totals become 392 groupsets and 3,461 components.

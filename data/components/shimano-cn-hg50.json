@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-nexave-t300"],
   "type": "chain",
   "model_number": "CN-HG50",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: CN-HG50 in the documented seven-speed T300 build. The reviewed source does not provide a qualified numeric weight with a weighed link count; a retail chain length is not assumed.",
+  "weight_g": 335,
+  "weight_description": "Manufacturer-listed CN-HG50 HG Narrow chain reference: 335 g for 114 links, from the exact CN-HG50 column in the 2008 Trade Support Manual, PDF/printed p. 205. The table documents the eight-speed 2200 build; the existing Nexave T300 line-up independently documents seven-speed use of this same model. The integer rear_speeds reference is eight, with seven/eight recorded as documented options. Joining-pin inclusion in the published figure is unspecified; no connector weight or length conversion is assumed.",
   "technical_document": {
     "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=80",
     "title": "Shimano specification handbook, 12 February 2007 edition, archived as 2008_SPECIFICATION, PDF p. 80: CN-HG50 exact HG chain specification column",
@@ -23,9 +23,16 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=80",
       "title": "Shimano specification handbook, 12 February 2007 edition, archived as 2008_SPECIFICATION, PDF p. 80: CN-HG50 exact HG chain specification column",
       "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/2008_Trade_Support_Manual.pdf#page=205",
+      "title": "Shimano 2008 Trade Support Manual, PDF/printed p. 205: exact CN-HG50 HG Narrow column under eight-speed 2200, 335 g at 114 links; original Nexave T300 seven-speed membership retained",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
-    "rear_speeds": 7
+    "rear_speeds": 8,
+    "available_rear_speeds": [7, 8],
+    "link_count": 114
   }
 }

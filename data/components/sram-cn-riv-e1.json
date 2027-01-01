@@ -6,8 +6,8 @@
   "groupset_ids": ["sram-rival-axs-e1"],
   "type": "chain",
   "model_number": "CN-RIV-E1",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: SRAM identifies the CN-RIV-E1 Rival Road Flattop chain but publishes no weight or weight-reference length. This record uses the twelve-speed Rival AXS road reference; the manufacturer also approves this exact model for thirteen-speed XPLR. Listed retail lengths do not establish a weighed length, and no mass is copied from an older Rival chain. The supplied chain includes a Flattop PowerLock; no connector mass is assumed.",
+  "weight_g": 248,
+  "weight_description": "Manufacturer-listed Rival E1 Flattop chain reference: 248 g at 114 links, from SRAM’s 2025 Force/Rival weight sheet, PDF pp. 1–2. Page 1 states the 114-link methodology; page 2 identifies the Rival E1 2× rows and the matching Rival 114-link chain. This record retains the twelve-speed road reference; SRAM also approves this exact E1 model for thirteen-speed XPLR. The retail chain includes a Flattop PowerLock, but connector inclusion and finish in the weighing are not separately specified. No retail-length scaling, connector adjustment or older-generation chain weight is used.",
   "technical_document": {
     "url": "https://www.sram.com/en/sram/models/cn-riv-e1",
     "title": "SRAM CN-RIV-E1 official manufacturer product specification: Rival Flattop chain, twelve-speed reference; weight and weight-reference length not published",
@@ -23,10 +23,20 @@
       "url": "https://support.sram.com/hc/en-us/articles/36350045647515-What-parts-are-available-with-the-Rival-AXS-product-line-When-will-they-be-available",
       "title": "SRAM official 2025 Rival AXS product-line FAQ: named chain included in the 17 June 2025 range",
       "retrieved_on": "2026-12-12"
+    },
+    {
+      "url": "https://www.slowtwitch.com/wp-content/uploads/2025/06/SR_ForceRival_AXS_WeightSheets_en_v05.pdf#page=1",
+      "title": "Original SRAM Force/Rival AXS Weight Overview, 2025 manufacturer sheet preserved by Slowtwitch, PDF p. 1: two-by methodology explicitly defines the chain reference as 114 links",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://www.slowtwitch.com/wp-content/uploads/2025/06/SR_ForceRival_AXS_WeightSheets_en_v05.pdf#page=2",
+      "title": "Original SRAM Force/Rival AXS Weight Overview, 2025 manufacturer sheet preserved by Slowtwitch, PDF p. 2: every Rival E1 2× row gives the chain as 248 g; component map identifies Rival 114 links. Distinct older D2/D1 rows give 255 g and are not substituted.",
+      "retrieved_on": "2027-01-01"
     }
   ],
   "specifications": {
     "rear_speeds": 12,
-    "link_count": null
+    "link_count": 114
   }
 }
