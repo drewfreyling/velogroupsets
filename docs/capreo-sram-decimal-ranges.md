@@ -1,6 +1,6 @@
 # Capreo generations and original SRAM decimal ranges
 
-Reviewed on **31 December 2026**. Adds **four groupsets**, **21 components**, **five qualified weights** and **four memberships across two existing components**. The four inventories contain **28 references across 23 distinct components**. Totals become **eight manufacturers, 389 groupsets and 3,435 components**. Existing facts, IDs and schemas are preserved.
+Reviewed on **1 January 2027**. Adds **four groupsets**, **21 components**, **five qualified weights** and **four memberships across two existing components**. The four inventories contain **28 references across 23 distinct components**. Totals become **eight manufacturers, 389 groupsets and 3,435 components**. Existing facts, IDs and schemas are preserved.
 
 ## Dated availability references
 
