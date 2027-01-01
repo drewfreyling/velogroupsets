@@ -1,0 +1,29 @@
+{
+  "id": "campagnolo-record-pista-1991-crankset",
+  "slug": "record-pista-1991-crankset",
+  "name": "Record Pista 1991 track crankset",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-record-pista-1991"],
+  "type": "crankset",
+  "model_number": "Record Pista",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: standard non-Keirin Record Pista single-ring crankset, 170 mm arms and 48T. A future crankset weight must exclude the bottom bracket; no mass or BCD is published on this plate. The reviewed publication supplies no qualified numeric weight and does not establish a later numerical assembly code.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=7",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 7 / printed p. 6: Record Pista right-hand configuration table: standard 170 mm arms and 48T ring, arm options and 42–70T ring range; separate Keirin table is not used; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)",
+    "front_speeds": 1,
+    "rear_speeds": 1,
+    "crank_length_mm": 170,
+    "chainrings_teeth": [48],
+    "available_crank_lengths_mm": [165, 167.5, 170, 172.5, 175, 177.5, 180],
+    "available_chainring_combinations": ["48T"],
+    "chainring_options": "The standard Record Pista table gives 48T as standard and a 42–70T optional range; it does not enumerate every ring in that range. The separate NJS Keirin 44–54T choices are not applied to this record."
+  }
+}

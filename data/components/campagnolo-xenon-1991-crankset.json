@@ -1,0 +1,29 @@
+{
+  "id": "campagnolo-xenon-1991-crankset",
+  "slug": "xenon-1991-crankset",
+  "name": "Xenon 1991 double crankset",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-xenon-7-speed"],
+  "type": "crankset",
+  "model_number": "Xenon",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: Xenon double chainset, standard 170 mm arms and 52/42T. This is a catalogue configuration, not a weighing; any future weight must exclude the bottom bracket. The reviewed publication supplies no qualified numeric weight and does not establish a later numerical assembly code.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=2",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 2 / printed p. 1: Xenon chainwheel table: standard 170 mm arms, 52/42T; optional 172.5 mm arms and individually listed rings; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)",
+    "front_speeds": 2,
+    "rear_speeds": 7,
+    "crank_length_mm": 170,
+    "chainrings_teeth": [52, 42],
+    "available_crank_lengths_mm": [170, 172.5],
+    "available_chainring_combinations": ["52/42T"],
+    "chainring_options": "The table separately lists central 39/40/41/42/43T and outer 50/51/52/53T rings, plus inner 28/30/34T for the optional triple touring conversion. These are individual options, not every possible compatible combination or another canonical crankset record."
+  }
+}

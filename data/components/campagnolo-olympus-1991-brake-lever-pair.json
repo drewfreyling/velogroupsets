@@ -1,0 +1,29 @@
+{
+  "id": "campagnolo-olympus-1991-brake-lever-pair",
+  "slug": "olympus-1991-brake-lever-pair",
+  "name": "Olympus 1991 flat-bar brake-lever pair",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-olympus-7-8-speed", "campagnolo-themis-7-8-speed"],
+  "type": "brake-levers",
+  "model_number": "Olympus",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: complete left/right Olympus flat-bar brake-lever pair, explicitly selected as standard for Themis. The separately described hybrid/drop-bar levers are not this assembly. The reviewed publication supplies no qualified numeric weight and does not establish a later numerical assembly code.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=9",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 9 / printed p. 8: Olympus flat-bar left/right lever pair illustrated; modified drop-bar lever is separate equipment; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=8",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 8 / printed p. 7: Themis brake-lever table explicitly selects Olympus as standard, separately from the optional hybrid lever; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)",
+    "weight_basis": "Pair",
+    "brake_lever_style": "Flat bar"
+  }
+}

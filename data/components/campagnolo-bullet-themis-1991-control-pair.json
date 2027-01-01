@@ -1,0 +1,27 @@
+{
+  "id": "campagnolo-bullet-themis-1991-control-pair",
+  "slug": "bullet-themis-1991-control-pair",
+  "name": "Bullet Themis 1991 seven-speed control pair",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-themis-7-8-speed"],
+  "type": "shifters",
+  "model_number": "Bullet Themis",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: complete left/right Bullet Themis twist-control pair for the triple/seven-speed standard build. No per-side or pair figure is published. The reviewed publication supplies no qualified numeric weight and does not establish a later numerical assembly code.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=8",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 8 / printed p. 7: Themis text and shift-lever table: standard seven-speed Bullet Themis controls, complete left/right pair with foam grips illustrated; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)",
+    "weight_basis": "Pair",
+    "front_speeds": 3,
+    "rear_speeds": 7,
+    "control_type": "Twist grip",
+    "configuration_reference_note": "The table distinguishes standard seven-speed Bullet Themis from optional Bullet ATB, bar-end and Syncro seven/eight-speed controls. These are not silently combined with the other Bullet control family."
+  }
+}

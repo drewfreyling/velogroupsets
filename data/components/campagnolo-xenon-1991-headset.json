@@ -1,0 +1,28 @@
+{
+  "id": "campagnolo-xenon-1991-headset",
+  "slug": "xenon-1991-headset",
+  "name": "Xenon 1991 headset",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-xenon-7-speed", "campagnolo-themis-7-8-speed"],
+  "type": "headset",
+  "model_number": "Xenon",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: Xenon headset illustrated in the January 1991 range and explicitly selected as standard for Themis. The reviewed publication supplies no qualified numeric weight and does not establish a later numerical assembly code.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=2",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 2 / printed p. 1: Xenon illustrated headset assembly; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=8",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 8 / printed p. 7: Themis headset table explicitly selects Xenon as standard; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)",
+    "configuration_reference_note": "Themis lists separate Olympus headset alternatives in several sizes. Those sizes are not assigned to this Xenon assembly."
+  }
+}

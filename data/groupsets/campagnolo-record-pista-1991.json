@@ -1,0 +1,22 @@
+{
+  "id": "campagnolo-record-pista-1991",
+  "slug": "record-pista-1991",
+  "name": "Record",
+  "manufacturer_id": "campagnolo",
+  "model_number": "Pista",
+  "start_year": 1991,
+  "category": "track",
+  "generation": "January 1991 catalogue availability reference, not a claim of first introduction. Record Pista track range, standard non-Keirin configuration. The separately described NJS-approved Keirin equipment has special threadings and is not treated as interchangeable or assigned to these standard records.",
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=1",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 1: dated 1/91 English-language GB edition; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=7",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 7 / printed p. 6: Record named range, illustrated components and standard/optional configuration table; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    }
+  ]
+}

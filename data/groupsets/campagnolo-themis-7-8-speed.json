@@ -1,0 +1,22 @@
+{
+  "id": "campagnolo-themis-7-8-speed",
+  "slug": "themis-7-8-speed",
+  "name": "Themis",
+  "manufacturer_id": "campagnolo",
+  "model_number": "7/8-speed",
+  "start_year": 1991,
+  "category": "road",
+  "generation": "January 1991 catalogue availability reference, not a claim of first introduction. Touring, city and hybrid range: seven-speed Bullet Themis build as standard, with separately documented seven/eight-speed control and cassette options. The existing Road category covers its city/touring role; this is not a manufacturer MTB designation.",
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=1",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 1: dated 1/91 English-language GB edition; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=8",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 8 / printed p. 7: Themis named range, illustrated components and standard/optional configuration table; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "campagnolo-olympus-1991-cantilever-brake-pair",
+  "slug": "olympus-1991-cantilever-brake-pair",
+  "name": "Olympus 1991 cantilever brake pair",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-olympus-7-8-speed", "campagnolo-themis-7-8-speed"],
+  "type": "brake-calipers",
+  "model_number": "Olympus",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: complete front/rear Olympus cantilever brake pair explicitly selected by both 1991 range tables. A future weight must include the pads and mounting bolts. The reviewed publication supplies no qualified numeric weight and does not establish a later numerical assembly code.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=9",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 9 / printed p. 8: Olympus range plate: front/rear cantilever assemblies illustrated, cantilever selected as standard; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=8",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 8 / printed p. 7: Themis brake table explicitly selects Olympus cantilevers as standard; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)",
+    "weight_basis": "Pair",
+    "brake_type": "Cantilever"
+  }
+}

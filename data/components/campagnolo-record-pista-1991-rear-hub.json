@@ -1,0 +1,28 @@
+{
+  "id": "campagnolo-record-pista-1991-rear-hub",
+  "slug": "record-pista-1991-rear-hub",
+  "name": "Record Pista 1991 large-flange rear hub",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-record-pista-1991"],
+  "type": "rear-hub",
+  "model_number": "Record Pista",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: standard non-Keirin Record Pista large-flange track rear hub, 120 mm and 36 holes, illustrated with axle nuts. No numeric weight is supplied. The reviewed publication supplies no qualified numeric weight and does not establish a later numerical assembly code.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=7",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 7 / printed p. 6: Record Pista hub table: standard large flange, 120 mm rear width and 36 holes; 110 mm and other drillings optional; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)",
+    "rear_speeds": 1,
+    "flange_type": "Large flange",
+    "over_locknut_dimension_mm": 120,
+    "spoke_holes": 36,
+    "configuration_reference_note": "The right-hand Record Pista table selects 120 mm / 36 holes as standard; 110 mm width and 24/28/32-hole drillings are optional. The separately described Keirin special threading is not inferred for this assembly."
+  },
+  "weight_excludes_skewers": true
+}

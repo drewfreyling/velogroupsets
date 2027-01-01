@@ -1,0 +1,25 @@
+{
+  "id": "campagnolo-record-pista-1991-seatpost",
+  "slug": "record-pista-1991-seatpost",
+  "name": "Record Pista 1991 seatpost",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-record-pista-1991"],
+  "type": "seatpost",
+  "model_number": "Record Pista",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: standard Record Pista seatpost, 180 mm length and 27.2 mm diameter. These are table configurations, not weighings. The reviewed publication supplies no qualified numeric weight and does not establish a later numerical assembly code.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=7",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 7 / printed p. 6: Record Pista seat pin: standard 180 mm length and 27.2 mm diameter; 130 mm is optional; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)",
+    "length_mm": 180,
+    "diameter_mm": 27.2,
+    "available_lengths_mm": [130, 180]
+  }
+}

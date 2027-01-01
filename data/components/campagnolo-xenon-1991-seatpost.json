@@ -1,0 +1,30 @@
+{
+  "id": "campagnolo-xenon-1991-seatpost",
+  "slug": "xenon-1991-seatpost",
+  "name": "Xenon 1991 fluted seatpost",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-xenon-7-speed", "campagnolo-themis-7-8-speed"],
+  "type": "seatpost",
+  "model_number": "Xenon",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: Xenon fluted seatpost, standard 180 mm length and 27.2 mm diameter in both range tables. These identify a catalogue configuration, not a measured weight. The reviewed publication supplies no qualified numeric weight and does not establish a later numerical assembly code.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=2",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 2 / printed p. 1: Xenon seat pin: standard 180 mm length and 27.2 mm diameter; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=8",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 8 / printed p. 7: Themis seat pin explicitly selects the 180 mm Xenon reference and standard 27.2 mm diameter; text describes the short post as fluted; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)",
+    "length_mm": 180,
+    "diameter_mm": 27.2,
+    "available_lengths_mm": [130, 180]
+  }
+}

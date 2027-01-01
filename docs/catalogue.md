@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [original Xenon, Record Pista and Themis review](campagnolo-xenon-pista-themis.md) adds three missing Campagnolo ranges and 26 components from the dated January 1991 manufacturer catalogue. Six shared Xenon/Olympus models retain one identity across the documented inventories. Standard Pista and special-thread Keirin equipment remain distinct, all unqualified weights stay null, and every earlier data record and schema is preserved. Totals become 392 groupsets and 3,461 components.
+
 The [Capreo and original SRAM decimal review](capreo-sram-decimal-ranges.md) adds Capreo F700/F800 and SRAM 7.0/9.0 nine-speed ranges: 21 components, five qualified weights and four memberships across two shared records. Capreo retains exact single-control, cage, 130 mm BCD and proprietary-cassette references; period composite-spider PG-990 remains separate from the later alloy version. Existing fields and schemas are preserved; totals become 389 groupsets and 3,435 components.
 
 The [2026 mechanical XT/Deore review](shimano-2026-mechanical-ranges.md) adds Deore XT M8200, Deore M7200 and Deore M6200 as separate mechanical ranges: 20 components, six complete rear-derailleur limit references, twelve genuine single right-hand controls and two cassettes. RD-M6200-SGS gains a manufacturer-listed 360 g weight. Existing records and schemas are preserved; totals become 385 groupsets and 3,414 components.

@@ -1,0 +1,27 @@
+{
+  "id": "campagnolo-themis-1991-clamp-front-derailleur",
+  "slug": "themis-1991-clamp-front-derailleur",
+  "name": "Themis 1991 clamp front derailleur",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-themis-7-8-speed"],
+  "type": "front-derailleur",
+  "model_number": "Themis",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: Themis fixed clip-on triple front derailleur. No numeric weight or actual weighed clamp diameter is supplied. The reviewed publication supplies no qualified numeric weight and does not establish a later numerical assembly code.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=8",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 8 / printed p. 7: Themis front changer: fixed clip-on clamp standard; triple/seven-speed build; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)",
+    "front_speeds": 3,
+    "rear_speeds": 7,
+    "mount": "Clamp",
+    "maximum_front_difference_teeth": null,
+    "mounting_type_detail": "Fixed clip-on clamp, standard catalogue configuration"
+  }
+}

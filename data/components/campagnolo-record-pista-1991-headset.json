@@ -1,0 +1,23 @@
+{
+  "id": "campagnolo-record-pista-1991-headset",
+  "slug": "record-pista-1991-headset",
+  "name": "Record Pista 1991 headset",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-record-pista-1991"],
+  "type": "headset",
+  "model_number": "Record Pista",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: standard non-Keirin Record Pista headset. No numeric weight, stack height or exact thread dimensions are printed. The reviewed publication supplies no qualified numeric weight and does not establish a later numerical assembly code.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=7",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 7 / printed p. 6: Record Pista illustrated headset; text distinguishes special-thread Keirin equipment; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)",
+    "configuration_reference_note": "The manufacturer explicitly distinguishes Keirin headset threading; no interchangeability or NJS approval is claimed for this standard Record Pista reference."
+  }
+}

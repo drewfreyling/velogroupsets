@@ -1,0 +1,22 @@
+{
+  "id": "campagnolo-xenon-7-speed",
+  "slug": "xenon-7-speed",
+  "name": "Xenon",
+  "manufacturer_id": "campagnolo",
+  "model_number": "7-speed",
+  "start_year": 1991,
+  "category": "road",
+  "generation": "January 1991 catalogue availability reference, not a claim of first introduction. Original Syncro seven-speed racing range, distinct from the later nine- and ten-speed Xenon generations. The standard build has a double chainset; the optional Olympus touring conversion is separate equipment.",
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=1",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 1: dated 1/91 English-language GB edition; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=2",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 2 / printed p. 1: Xenon named range, illustrated components and standard/optional configuration table; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    }
+  ]
+}

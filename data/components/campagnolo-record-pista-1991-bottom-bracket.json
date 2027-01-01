@@ -1,0 +1,24 @@
+{
+  "id": "campagnolo-record-pista-1991-bottom-bracket",
+  "slug": "record-pista-1991-bottom-bracket",
+  "name": "Record Pista 1991 bottom bracket",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-record-pista-1991"],
+  "type": "bottom-bracket",
+  "model_number": "Record Pista",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: standard non-Keirin Record Pista bottom bracket, 70 mm shell reference. The spindle length and qualified weight are not given; no NJS threading equivalence is inferred. The reviewed publication supplies no qualified numeric weight and does not establish a later numerical assembly code.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=7",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 7 / printed p. 6: Record Pista table: 70 mm shell standard, 68 mm optional; separate Keirin threading requirements described in text; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)",
+    "shell_width_mm": 70,
+    "available_shell_widths_mm": [68, 70]
+  }
+}

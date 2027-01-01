@@ -1,0 +1,23 @@
+{
+  "id": "campagnolo-xenon-1991-pedals",
+  "slug": "xenon-1991-pedals",
+  "name": "Xenon 1991 road pedal pair",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-xenon-7-speed"],
+  "type": "pedals",
+  "model_number": "Xenon",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: complete left/right Xenon pedal pair. The plate supplies no mass or weighed toe-clip/strap inclusion. The reviewed publication supplies no qualified numeric weight and does not establish a later numerical assembly code.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=2",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 2 / printed p. 1: Xenon illustrated left/right pedal pair, with toe clips shown separately; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)",
+    "weight_basis": "Pair"
+  }
+}

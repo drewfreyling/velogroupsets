@@ -1,0 +1,24 @@
+{
+  "id": "campagnolo-record-pista-1991-pedals",
+  "slug": "record-pista-1991-pedals",
+  "name": "Record Pista 1991 track pedal pair",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-record-pista-1991"],
+  "type": "pedals",
+  "model_number": "Record Pista",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: complete left/right standard non-Keirin Record Pista pedal pair. The source gives no numeric pair mass or weighed toe-clip/strap inclusion. The reviewed publication supplies no qualified numeric weight and does not establish a later numerical assembly code.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=7",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 7 / printed p. 6: Record Pista illustrated pedal pair; toe clips and straps shown separately; text distinguishes Keirin pedal threading; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)",
+    "weight_basis": "Pair",
+    "configuration_reference_note": "The separate Keirin/NJS equipment uses specially specified threading; it is not merged into this standard pair."
+  }
+}

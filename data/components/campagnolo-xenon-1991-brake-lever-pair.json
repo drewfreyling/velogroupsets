@@ -1,0 +1,25 @@
+{
+  "id": "campagnolo-xenon-1991-brake-lever-pair",
+  "slug": "xenon-1991-brake-lever-pair",
+  "name": "Xenon 1991 road brake-lever pair",
+  "manufacturer_id": "campagnolo",
+  "groupset_ids": ["campagnolo-xenon-7-speed"],
+  "type": "brake-levers",
+  "model_number": "Xenon",
+  "weight_g": null,
+  "weight_description": "Not yet sourced: complete left/right Xenon drop-bar brake-lever pair with the manufacturer-described brake quick release. The reviewed publication supplies no qualified numeric weight and does not establish a later numerical assembly code.",
+  "technical_document": null,
+  "sources": [
+    {
+      "url": "https://www.bikecatalogs.com/download/2341#page=2",
+      "title": "Original Campagnolo English catalogue, January 1991 (cover marked 1/91, GB), PDF p. 2 / printed p. 1: Xenon illustrated left/right drop-bar lever pair; text explicitly locates the quick release on the brake levers; original manufacturer scan preserved by Bike Catalogs",
+      "retrieved_on": "2027-01-01"
+    }
+  ],
+  "specifications": {
+    "reference_edition": "Campagnolo English catalogue, January 1991 (cover marked 1/91, GB)",
+    "weight_basis": "Pair",
+    "brake_lever_style": "Drop bar",
+    "configuration_reference_note": "The manufacturer explicitly describes the brake quick release as mounted on the levers."
+  }
+}
