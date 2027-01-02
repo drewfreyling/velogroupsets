@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-capreo-f700"],
   "type": "rear-derailleur",
   "model_number": "RD-F700-SS",
-  "weight_g": null,
-  "weight_description": "Not yet sourced for the exact RD-F700-SS nine-speed cage reference. The factory’s combined SS/SGS specification does not establish a numeric weight for either cage.",
+  "weight_g": 265,
+  "weight_description": "Independent Disraeli Gears sample reference: 265 g for the photographed Capreo F700 SS short-cage sample, dated 2008 by the publisher, date code GK. The source gives 49 mm pulley-centre spacing. This is the published Weight value for that identified example, not a Shimano manufacturer-average claim. The example year/date code does not establish a publication or weighing date; scale resolution is not supplied.",
   "technical_document": {
     "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=165",
     "title": "Shimano 2008 specifications, explicitly issued 12 February 2007, PDF / printed p. 165: exact RD-F700 SS/SGS cages and common 17T capacity / 26T largest / 9T smallest limits, right-only SL-F700(R), BL-F700 and BR-F700; maximum front difference and numeric weights are not published"
@@ -20,6 +20,11 @@
     {
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_LINE-UP_CHART.pdf#page=29",
       "title": "Shimano 2004–2005 line-up, issued 1 March 2004 and updated 13 May 2004, PDF p. 29 / printed p. 28: Capreo small-wheel 1×9, original F700 controls/crank/brakes, RD-F700-SS / SGS, BB-UN25, HB/FH-F700, CS-HG70-S 9–26T and CN-HG53"
+    },
+    {
+      "url": "https://www.disraeligears.co.uk/site/shimano_capreo_f700_ss_derailleur.html",
+      "title": "Disraeli Gears: Shimano F700 SS; photographed sample Weight 265 g, 49 mm pulley-centre spacing; Capreo F700 SS short-cage sample, dated 2008 by the publisher, date code GK; sample reference only, not a dated manufacturer specification",
+      "retrieved_on": "2027-01-02"
     }
   ],
   "specifications": {
@@ -30,6 +35,8 @@
     "minimum_sprocket_teeth": 9,
     "maximum_front_difference_teeth": null,
     "compatible_chain": "HG 9-speed",
-    "specification_reference_note": "The factory RD-F700 column explicitly combines SS/SGS under the same three published limits. It does not state maximum front difference; no generic cage-length compatibility is substituted."
+    "specification_reference_note": "The factory RD-F700 column explicitly combines SS/SGS under the same three published limits. It does not state maximum front difference; no generic cage-length compatibility is substituted.",
+    "weight_source_type": "Independent published sample",
+    "weight_reference_pulley_spacing_mm": 49
   }
 }

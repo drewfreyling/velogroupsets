@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-alivio-m410"],
   "type": "rear-derailleur",
   "model_number": "RD-M410",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the reviewed manufacturer service drawing identifies this assembly but does not give a compliant configuration-specific weight.",
+  "weight_g": 301,
+  "weight_description": "Independent Disraeli Gears sample reference: 301 g for the photographed black-finish Alivio M410 L sample, dated 2012 by the publisher, date code KG; L identifies the black finish, while the existing manufacturer SGS cage reference is retained. The source gives 81 mm pulley-centre spacing. This is the published Weight value for that identified example, not a Shimano manufacturer-average claim. The example year/date code does not establish a publication or weighing date; scale resolution is not supplied.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/RD-M410-2454/EV-RD-M410-2454A.pdf",
     "title": "Shimano RD-M410 manufacturer exploded view: model identification, series and replacement parts",
@@ -28,6 +28,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2012-2013_Specifications_v018_public_en.pdf#page=8",
       "title": "Shimano 2013 specification archive, PDF p. 8: RD-M410 rear speeds",
       "retrieved_on": "2026-12-04"
+    },
+    {
+      "url": "https://www.disraeligears.co.uk/site/shimano_alivio_black_m410_l_derailleur.html",
+      "title": "Disraeli Gears: Shimano M410 L, the 'L' stands for 'black', not for any particular cage length; photographed sample Weight 301 g, 81 mm pulley-centre spacing; black-finish Alivio M410 L sample, dated 2012 by the publisher, date code KG; L identifies the black finish, while the existing manufacturer SGS cage reference is retained; sample reference only, not a dated manufacturer specification",
+      "retrieved_on": "2027-01-02"
     }
   ],
   "specifications": {
@@ -37,6 +42,8 @@
     "maximum_front_difference_teeth": 20,
     "cage": "SGS",
     "reference_configuration": "Selected manufacturer cage/table reference; limits are not combined with another cage option.",
-    "rear_speeds": [7, 8]
+    "rear_speeds": [7, 8],
+    "weight_source_type": "Independent published sample",
+    "weight_reference_pulley_spacing_mm": 81
   }
 }

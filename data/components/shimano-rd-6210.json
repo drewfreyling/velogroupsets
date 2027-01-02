@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-600-ex-6200"],
   "type": "rear-derailleur",
   "model_number": "RD-6210",
-  "weight_g": null,
-  "weight_description": "Weight not yet sourced: the reviewed original catalogue and manufacturer assembly document identify RD-6210 but do not establish a compliant configuration-specific weight.",
+  "weight_g": 243,
+  "weight_description": "Independent Disraeli Gears sample reference: 243 g for the photographed 600 EX GS Arabesque long-cage sample, dated 1981 by the publisher, date code FC. The source gives 70 mm pulley-centre spacing. This is the published Weight value for that identified example, not a Shimano manufacturer-average claim. The example year/date code does not establish a publication or weighing date; scale resolution is not supplied.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/RD-6210-0397/EV-RD-6210-0397A.pdf",
     "title": "Shimano RD-6210 original manufacturer assembly document: complete model and replacement parts",
@@ -28,6 +28,11 @@
       "url": "https://drive.google.com/file/d/17QiI_JPy9NX1NiRCOWtYQDXxmGbQAJ5N/view",
       "title": "Shimano Bicycle System Components, April 1982, PDF page 53 / printed page 50: RD-6200 / RD-6210 shared specification block explicitly names both cage models: 28T total, 28T largest sprocket and 13T front difference",
       "retrieved_on": "2026-11-29"
+    },
+    {
+      "url": "https://www.disraeligears.co.uk/site/shimano_600_ex_gs_arabesque_derailleur_6210.html",
+      "title": "Disraeli Gears: Shimano 6210; photographed sample Weight 243 g, 70 mm pulley-centre spacing; 600 EX GS Arabesque long-cage sample, dated 1981 by the publisher, date code FC; sample reference only, not a dated manufacturer specification",
+      "retrieved_on": "2027-01-02"
     }
   ],
   "specifications": {
@@ -36,6 +41,8 @@
     "minimum_sprocket_teeth": null,
     "maximum_front_difference_teeth": 13,
     "cage": "Long",
-    "reference_configuration": "April 1982 catalogue: common specification block explicitly names RD-6200 / RD-6210 and publishes 28T total capacity, 28T largest sprocket and 13T front difference. No separate long-cage limit table is provided."
+    "reference_configuration": "April 1982 catalogue: common specification block explicitly names RD-6200 / RD-6210 and publishes 28T total capacity, 28T largest sprocket and 13T front difference. No separate long-cage limit table is provided.",
+    "weight_source_type": "Independent published sample",
+    "weight_reference_pulley_spacing_mm": 70
   }
 }

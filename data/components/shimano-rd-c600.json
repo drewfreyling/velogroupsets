@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-nexave-c600"],
   "type": "rear-derailleur",
   "model_number": "RD-C600",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: RD-C600 in the documented Smart cage configuration; the reviewed manufacturer tables publish no numeric weight.",
+  "weight_g": 445,
+  "weight_description": "Independent Disraeli Gears sample reference: 445 g for the photographed original Nexave C600 sample, dated 2001 by the publisher, date code ZF; the existing manufacturer Smart cage designation is retained. The source gives 69 mm pulley-centre spacing. This is the published Weight value for that identified example, not a Shimano manufacturer-average claim. The example year/date code does not establish a publication or weighing date; scale resolution is not supplied.",
   "technical_document": {
     "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=5",
     "title": "Shimano specification handbook, 1 March 2004 edition, archived as 2005_SPECIFICATION, PDF p. 5: RD-C600 exact cage, speed, low-normal spring and four derailleur limits",
@@ -23,6 +23,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=5",
       "title": "Shimano specification handbook, 1 March 2004 edition, archived as 2005_SPECIFICATION, PDF p. 5: RD-C600 exact cage, speed, low-normal spring and four derailleur limits",
       "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://www.disraeligears.co.uk/site/shimano_nexave_c600_derailleur.html",
+      "title": "Disraeli Gears: Shimano C600; photographed sample Weight 445 g, 69 mm pulley-centre spacing; original Nexave C600 sample, dated 2001 by the publisher, date code ZF; the existing manufacturer Smart cage designation is retained; sample reference only, not a dated manufacturer specification",
+      "retrieved_on": "2027-01-02"
     }
   ],
   "specifications": {
@@ -35,6 +40,8 @@
     "maximum_front_difference_teeth": 12,
     "construction": "Low-normal spring",
     "minimum_largest_sprocket_teeth": 32,
-    "specification_reference_note": "The exact RD-C600 column states a 32–34T largest-sprocket range and a 12T maximum front difference. Smart is Shimano’s published cage label; it is not relabelled SS/GS."
+    "specification_reference_note": "The exact RD-C600 column states a 32–34T largest-sprocket range and a 12T maximum front difference. Smart is Shimano’s published cage label; it is not relabelled SS/GS.",
+    "weight_source_type": "Independent published sample",
+    "weight_reference_pulley_spacing_mm": 69
   }
 }

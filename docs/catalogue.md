@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [rear-derailleur sample review](shimano-derailleur-sample-weights.md) fills ten existing Shimano weights from identified Disraeli Gears examples, including RD-6210, RD-M739-SGS, the three Nexave models and Capreo SS. Each retains the actual sample/date-code/finish and pulley-spacing reference. Factory limits, cage labels, existing values and the schema are unchanged.
+
 The [control sample review](shimano-control-sample-weights.md) fills seven existing Shimano weight gaps: five left/right control pairs, the single right-hand SL-F700 at 150 g and FD-M760's explicitly labelled 167.75 g published mean for a 34.9 mm clamp. References retain cable/display details and source limitations, without new records, field names or calculated totals.
 
 The [bottom-bracket, lever and hub sample review](shimano-bottom-bracket-lever-sample-weights.md) fills twelve existing Shimano weight gaps: six square-taper units with actual spindle/shell dimensions, three BSA external units, two explicit brake-lever pairs and FH-M570 at its published 366 g hub-alone reference. These independent measurements retain their source limitations and do not change crankset calculations or the schema.

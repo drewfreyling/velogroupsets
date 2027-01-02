@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-nexave-t300"],
   "type": "rear-derailleur",
   "model_number": "RD-T300",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: RD-T300 in the documented MGS cage configuration; the reviewed manufacturer tables publish no numeric weight.",
+  "weight_g": 343,
+  "weight_description": "Independent Disraeli Gears sample reference: 343 g for the photographed Nexave T300 sample, dated 2007 by the publisher, date code FC; the existing manufacturer MGS cage designation is retained. The source gives 96 mm pulley-centre spacing. This is the published Weight value for that identified example, not a Shimano manufacturer-average claim. The example year/date code does not establish a publication or weighing date; scale resolution is not supplied.",
   "technical_document": {
     "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=85",
     "title": "Shimano specification handbook, 12 February 2007 edition, archived as 2008_SPECIFICATION, PDF p. 85: RD-T300 exact cage, speed, low-normal spring and four derailleur limits",
@@ -23,6 +23,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=85",
       "title": "Shimano specification handbook, 12 February 2007 edition, archived as 2008_SPECIFICATION, PDF p. 85: RD-T300 exact cage, speed, low-normal spring and four derailleur limits",
       "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://www.disraeligears.co.uk/site/shimano_nexave_t300_derailleur.html",
+      "title": "Disraeli Gears: Shimano T300; photographed sample Weight 343 g, 96 mm pulley-centre spacing; Nexave T300 sample, dated 2007 by the publisher, date code FC; the existing manufacturer MGS cage designation is retained; sample reference only, not a dated manufacturer specification",
+      "retrieved_on": "2027-01-02"
     }
   ],
   "specifications": {
@@ -35,6 +40,8 @@
     "maximum_front_difference_teeth": 20,
     "construction": "Low-normal spring",
     "compatible_chain": "HG/IG",
-    "specification_reference_note": "The manufacturer prints cage MGS, not GS or SGS. Its 20T maximum front difference is an absolute derailleur limit, independent of the 18T standard crankset difference."
+    "specification_reference_note": "The manufacturer prints cage MGS, not GS or SGS. Its 20T maximum front difference is an absolute derailleur limit, independent of the 18T standard crankset difference.",
+    "weight_source_type": "Independent published sample",
+    "weight_reference_pulley_spacing_mm": 96
   }
 }

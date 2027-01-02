@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-altus-m310"],
   "type": "rear-derailleur",
   "model_number": "RD-M310",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the reviewed manufacturer service drawing identifies this assembly but does not give a compliant configuration-specific weight.",
+  "weight_g": 311,
+  "weight_description": "Independent Disraeli Gears sample reference: 311 g for the photographed black-finish Altus M310 L sample, tentatively dated 2017? by the publisher, date code PD; L identifies the black finish, while the existing Smart Cage reference is retained. The source gives 65 mm pulley-centre spacing. This is the published Weight value for that identified example, not a Shimano manufacturer-average claim. The example year/date code does not establish a publication or weighing date; scale resolution is not supplied.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/RD-M310-2678/EV-RD-M310-2678C.pdf",
     "title": "Shimano RD-M310 manufacturer exploded view: model identification, series and replacement parts",
@@ -33,6 +33,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/2021_Entry_Catalog_ENG_v01.pdf#page=42",
       "title": "Shimano 2021 Entry Catalog ENG v01, PDF/printed page 42: RD-M310-Smart: 13T guide and 15T tension pulleys, top-normal action",
       "retrieved_on": "2026-12-06"
+    },
+    {
+      "url": "https://www.disraeligears.co.uk/site/shimano_altus_black_m310_l_derailleur.html",
+      "title": "Disraeli Gears: Shimano M310 L, the 'L' stands for 'black', not for any particular cage length; photographed sample Weight 311 g, 65 mm pulley-centre spacing; black-finish Altus M310 L sample, tentatively dated 2017? by the publisher, date code PD; L identifies the black finish, while the existing Smart Cage reference is retained; sample reference only, not a dated manufacturer specification",
+      "retrieved_on": "2027-01-02"
     }
   ],
   "specifications": {
@@ -45,6 +50,8 @@
     "rear_speeds": [7, 8],
     "guide_pulley_teeth": 13,
     "tension_pulley_teeth": 15,
-    "spring_type": "Top normal"
+    "spring_type": "Top normal",
+    "weight_source_type": "Independent published sample",
+    "weight_reference_pulley_spacing_mm": 65
   }
 }

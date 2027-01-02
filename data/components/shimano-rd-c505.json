@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-nexave-c500"],
   "type": "rear-derailleur",
   "model_number": "RD-C505",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: RD-C505 in the documented Smart cage configuration; the reviewed manufacturer tables publish no numeric weight.",
+  "weight_g": 392,
+  "weight_description": "Independent Disraeli Gears sample reference: 392 g for the photographed original Nexave C500-family C505 sample, dated 2003 by the publisher, date code BI; the existing Smart cage and original eight-speed LinkGlide reference are retained. The source gives 69 mm pulley-centre spacing. This is the published Weight value for that identified example, not a Shimano manufacturer-average claim. The example year/date code does not establish a publication or weighing date; scale resolution is not supplied.",
   "technical_document": {
     "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=85",
     "title": "Shimano specification handbook, 12 February 2007 edition, archived as 2008_SPECIFICATION, PDF p. 85: RD-C505 exact cage, speed, low-normal spring and four derailleur limits",
@@ -23,6 +23,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=85",
       "title": "Shimano specification handbook, 12 February 2007 edition, archived as 2008_SPECIFICATION, PDF p. 85: RD-C505 exact cage, speed, low-normal spring and four derailleur limits",
       "retrieved_on": "2027-01-01"
+    },
+    {
+      "url": "https://www.disraeligears.co.uk/site/shimano_nexave_c500_c505_derailleur.html",
+      "title": "Disraeli Gears: Shimano C505; photographed sample Weight 392 g, 69 mm pulley-centre spacing; original Nexave C500-family C505 sample, dated 2003 by the publisher, date code BI; the existing Smart cage and original eight-speed LinkGlide reference are retained; sample reference only, not a dated manufacturer specification",
+      "retrieved_on": "2027-01-02"
     }
   ],
   "specifications": {
@@ -36,6 +41,8 @@
     "construction": "Low-normal spring",
     "compatible_chain": "Super Narrow HG for 9-speed",
     "system": "Original Nexave eight-speed LinkGlide",
-    "specification_reference_note": "The exact column says Only for C505. This original LinkGlide system is not equated with modern LINKGLIDE/CUES."
+    "specification_reference_note": "The exact column says Only for C505. This original LinkGlide system is not equated with modern LINKGLIDE/CUES.",
+    "weight_source_type": "Independent published sample",
+    "weight_reference_pulley_spacing_mm": 69
   }
 }

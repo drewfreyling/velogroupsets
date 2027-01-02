@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-deore-xt-m739"],
   "type": "rear-derailleur",
   "model_number": "RD-M739-SGS",
-  "weight_g": null,
-  "weight_description": "Weight not yet sourced: the 1997 table identifies RD-M739-SGS and its limits but leaves this cage variant’s weight blank. No other cage or model weight is transferred.",
+  "weight_g": 251,
+  "weight_description": "Independent Disraeli Gears sample reference: 251 g for the photographed Deore XT M739 SGS sample, dated 1996 by the publisher, date code UA. The source gives 87 mm pulley-centre spacing. This is the published Weight value for that identified example, not a Shimano manufacturer-average claim. The example year/date code does not establish a publication or weighing date; scale resolution is not supplied.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=30",
     "title": "Shimano 1997 dealer sales/support manual, PDF page 30: RD-M739-SGS exact cage column, capacities and weight-table entry",
@@ -18,6 +18,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=30",
       "title": "Shimano 1997 dealer sales/support manual, PDF page 30: RD-M739-SGS exact cage column, capacities and weight-table entry",
       "retrieved_on": "2026-11-21"
+    },
+    {
+      "url": "https://www.disraeligears.co.uk/site/shimano_deore_xt_derailleur_m739_sgs.html",
+      "title": "Disraeli Gears: Shimano M739 SGS; photographed sample Weight 251 g, 87 mm pulley-centre spacing; Deore XT M739 SGS sample, dated 1996 by the publisher, date code UA; sample reference only, not a dated manufacturer specification",
+      "retrieved_on": "2027-01-02"
     }
   ],
   "specifications": {
@@ -26,6 +31,8 @@
     "total_capacity_teeth": 39,
     "maximum_sprocket_teeth": 32,
     "minimum_sprocket_teeth": 11,
-    "maximum_front_difference_teeth": 20
+    "maximum_front_difference_teeth": 20,
+    "weight_source_type": "Independent published sample",
+    "weight_reference_pulley_spacing_mm": 87
   }
 }
