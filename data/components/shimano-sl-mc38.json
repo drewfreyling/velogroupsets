@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-stx-rc"],
   "type": "shifters",
   "model_number": "SL-MC38",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: complete left/right SL-MC38 standalone triple-front/eight-speed-rear shifter pair. Its weight cell is blank; the ST-MC36 combined seven-speed control total is not transferred.",
+  "weight_g": 289,
+  "weight_description": "Published Weight Weenies sample reference: 289 g for complete 3×8-speed STX-RC shift-lever set without optical gear display. Shimano’s 1997 table identifies this exact triple-front/eight-speed model as a pair; the Weight Weenies row identifies the matching 3×8-speed set. Cable inclusion is not stated. Listing 2283 has a Year label of 1997; neither a weighing date nor a publication date is supplied. This is an independent published reference, not a Shimano manufacturer-average claim. Scale resolution is not provided.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=31",
     "title": "Shimano 1997 dealer sales/support manual, PDF/printed page 31: SL-MC38 exact control/set configuration and pair-weight row",
@@ -18,11 +18,17 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1997_Shimano_Dealer_Sales_Support_Manual.pdf#page=31",
       "title": "Shimano 1997 dealer sales/support manual, PDF/printed page 31: SL-MC38 exact control/set configuration and pair-weight row",
       "retrieved_on": "2026-11-22"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=gearshifters",
+      "title": "Weight Weenies gearshifters listings, entry 2283: Shimano STX-RC SL-MC38; Year label 1997; Real 289 g; comments: 3x8-speed, comes w/out optical gear display; independently published sample reference, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-02"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
     "front_speeds": 3,
-    "rear_speeds": 8
+    "rear_speeds": 8,
+    "weight_source_type": "Published measurement"
   }
 }

@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-alivio-mc12"],
   "type": "shifters",
   "model_number": "ST-MC12",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: complete left/right 3×7 combined-control pair. The unsuffixed manufacturer model is retained separately from later -C references; no pair weight is published.",
+  "weight_g": 390,
+  "weight_description": "Published Weight Weenies sample reference: 390 g for complete left/right 3×7-speed combined shift/brake control pair, with optical gear display and cantilever-brake compatibility. The source publishes the 390 g total and separately reports left/right 198/192 g; cable and housing inclusion are not stated. Listing 7366 has a Year label of 1996; neither a weighing date nor a publication date is supplied. This is an independent published reference, not a Shimano manufacturer-average claim. Scale resolution is not provided. The published total is used directly; this project does not sum side measurements or double a single control.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1995_Shimano_STI_ENG-Spanish_Manual.pdf#page=39",
     "title": "Shimano 1995 STI technical manual, PDF page 39 / printed 6-1: named STX RC / STX / Alivio front-drive table, exact control/crank models, chainrings, arm lengths, bands and separate bottom brackets",
@@ -28,6 +28,11 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/Catalogs/1990-2000_TSS_Manuals/1995_Shimano_Dealer_Sales_Support_Manual.pdf#page=32",
       "title": "Shimano 1995 dealer sales/support manual, PDF page 32 / printed 32: Alivio exact ST-MC12/ST-MC15 3x7 pairs, BR-MC12, FH/HB-MC12, CS-IG50 ag, BB-LP25 and derailleur limits",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=stiunits",
+      "title": "Weight Weenies stiunits listings, entry 7366: Shimano Alivio ST-MC12; Year label 1996; Real 390 g; comments: 3x7 speed, w/ OGD, canti brakes compatible, left/right: 198/192 g; independently published sample reference, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-02"
     }
   ],
   "specifications": {
@@ -35,6 +40,7 @@
     "front_speeds": 3,
     "rear_speeds": 7,
     "lever_length_fingers": 2.5,
-    "clamp_diameter_mm": 22.2
+    "clamp_diameter_mm": 22.2,
+    "weight_source_type": "Published measurement"
   }
 }

@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-deore-lx-m580"],
   "type": "shifters",
   "model_number": "SL-M580",
-  "weight_g": null,
-  "weight_description": "Complete left/right SL-M580 control pair. A published pair total or both matching manufacturer side weights have not yet been established for this exact model and configuration.",
+  "weight_g": 257,
+  "weight_description": "Published Weight Weenies sample reference: 257 g for complete left/right Deore LX 3×9-speed control pair. The source explicitly labels the reference pair; cable and housing inclusion are not stated. Listing 9005 has a Year label of 2007; neither a weighing date nor a publication date is supplied. This is an independent published reference, not a Shimano manufacturer-average claim. Scale resolution is not provided.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/SL-M580-2554/EV-SL-M580-2554.pdf",
     "title": "SL-M580 Shimano manufacturer exploded view: model, series and complete assembly",
@@ -23,6 +23,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2008_SPECIFICATION.pdf#page=17",
       "title": "Shimano 2008 specification archive, PDF p. 17: exact SL-M580 control columns; bracket material, control type, front shift mode, front speeds, optical gear display, rear instant release, rear multi release, rear shift mode, rear speeds, rear two way release, shift cable adjustable, shift outer casing lever",
       "retrieved_on": "2026-12-05"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=gearshifters",
+      "title": "Weight Weenies gearshifters listings, entry 9005: Shimano Deore LX SL-M580; Year label 2007; Real 257 g; comments: pair; independently published sample reference, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-02"
     }
   ],
   "specifications": {
@@ -38,6 +43,7 @@
     "rear_instant_release": false,
     "rear_two_way_release": true,
     "front_shift_mode": "3-speed SIS",
-    "rear_shift_mode": "9-speed SIS"
+    "rear_shift_mode": "9-speed SIS",
+    "weight_source_type": "Published measurement"
   }
 }

@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-deore-xt-m760"],
   "type": "front-derailleur",
   "model_number": "FD-M760",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: the reviewed manufacturer service drawing identifies this assembly but does not give a compliant configuration-specific weight.",
+  "weight_g": 167.75,
+  "weight_description": "Published Weight Weenies sample reference: 167.75 g for 34.9 mm clamp-mounted Dual Pull, top-swing front derailleur. This is the source’s published mean of the reported 166.5 g and 169 g samples, copied unchanged. The source separately mentions a 31.8 mm insert; no insert mass is added or subtracted. Listing 1883 has a Year label of 2004; neither a weighing date nor a publication date is supplied. This is an independent published reference, not a Shimano manufacturer-average claim. Scale resolution is not provided.",
   "technical_document": {
     "url": "https://si.shimano.com/en/pdfs/ev/FD-M760_M760-E-2270/EV-FD-M760_M760-E-2270.pdf",
     "title": "Shimano FD-M760 manufacturer exploded view: model identification, series and replacement parts",
@@ -33,6 +33,11 @@
       "url": "https://productinfo.shimano.com/pdfs/product/archive/2005_SPECIFICATION.pdf#page=9",
       "title": "Shimano 2005 specification handbook, PDF page 9: FD-M760; chainline: 50mm; exact column reference",
       "retrieved_on": "2026-12-04"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=frontderailleurs",
+      "title": "Weight Weenies frontderailleurs listings, entry 1883: Shimano Deore XT FD-M760; Year label 2004; Real 167.75 g; size 34.9 mm; comments: Dual Pull, TS, (+6 g for 31.8 mm insert), averaged (166.5/169); independently published sample reference, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-02"
     }
   ],
   "specifications": {
@@ -44,6 +49,8 @@
     "largest_chainring_options_teeth": [44],
     "maximum_front_difference_teeth": 22,
     "maximum_chainring_teeth": 44,
-    "chainline_mm": 50
+    "chainline_mm": 50,
+    "weight_source_type": "Published measurement",
+    "clamp_diameter_mm": 34.9
   }
 }

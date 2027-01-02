@@ -1,5 +1,7 @@
 # Catalogue and UI foundation
 
+The [control sample review](shimano-control-sample-weights.md) fills seven existing Shimano weight gaps: five left/right control pairs, the single right-hand SL-F700 at 150 g and FD-M760's explicitly labelled 167.75 g published mean for a 34.9 mm clamp. References retain cable/display details and source limitations, without new records, field names or calculated totals.
+
 The [bottom-bracket, lever and hub sample review](shimano-bottom-bracket-lever-sample-weights.md) fills twelve existing Shimano weight gaps: six square-taper units with actual spindle/shell dimensions, three BSA external units, two explicit brake-lever pairs and FH-M570 at its published 366 g hub-alone reference. These independent measurements retain their source limitations and do not change crankset calculations or the schema.
 
 The [front-derailleur and cassette sample review](shimano-front-derailleur-cassette-sample-weights.md) fills 18 existing Shimano weight gaps: thirteen front derailleurs with actual clamp/braze-on references, three cassettes with exact progressions and lockrings, and RD-A250/RD-MC38. All are labelled independent published measurements; existing values and schema fields are preserved.

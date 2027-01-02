@@ -6,8 +6,8 @@
   "groupset_ids": ["shimano-alivio-mc18"],
   "type": "shifters",
   "model_number": "SL-MC18",
-  "weight_g": null,
-  "weight_description": "Not yet sourced: complete left/right SL-MC18 triple-front / eight-speed-rear standalone shifter pair. The service table does not publish a pair weight; no individual-side figure is doubled.",
+  "weight_g": 301,
+  "weight_description": "Published Weight Weenies sample reference: 301 g for complete left/right 3×8-speed control pair, without cables. The source publishes the 301 g total and separately reports left/right 154/147 g. Listing 2282 has a Year label of 2000; neither a weighing date nor a publication date is supplied. This is an independent published reference, not a Shimano manufacturer-average claim. Scale resolution is not provided. The published total is used directly; this project does not sum side measurements or double a single control.",
   "technical_document": {
     "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1999_Shimano_STI.pdf#page=105",
     "title": "Shimano 1999 STI technical manual, PDF page 105 / printed page 104: named Alivio ST-MC18 / SL-MC18 control models and eight-speed triple drivetrain",
@@ -18,11 +18,17 @@
       "url": "https://na.s-tec.shimano.com/s3_assets/filelibrary/STI/1993-2012_STI/1999_Shimano_STI.pdf#page=105",
       "title": "Shimano 1999 STI technical manual, PDF page 105 / printed page 104: named Alivio ST-MC18 / SL-MC18 control models and eight-speed triple drivetrain",
       "retrieved_on": "2026-11-23"
+    },
+    {
+      "url": "https://weightweenies.starbike.com/listings/components.php?type=gearshifters",
+      "title": "Weight Weenies gearshifters listings, entry 2282: Shimano Alivio SL-MC18; Year label 2000; Real 301 g; comments: 3x8 speed, w/o cables, left/right: 154/147 g; independently published sample reference, not a manufacturer claim or dated publication",
+      "retrieved_on": "2027-01-02"
     }
   ],
   "specifications": {
     "weight_basis": "Pair",
     "front_speeds": 3,
-    "rear_speeds": 8
+    "rear_speeds": 8,
+    "weight_source_type": "Published measurement"
   }
 }
